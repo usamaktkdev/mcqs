@@ -1,0 +1,2186 @@
+[
+  {
+    "id": "c4_ch5_q1",
+    "qNum": 1,
+    "question": "Faiq visits an aquarium with his friends. They saw a turtle and a sea horse. Which animal is heavier?",
+    "options": [
+      "Turtle",
+      "Cannot be compared using metric units",
+      "Sea horse",
+      "Both have equal mass"
+    ],
+    "answerIndex": 0,
+    "reason": "A turtle is significantly heavier than a small seahorse (p. 94 opening comparison)."
+  },
+  {
+    "id": "c4_ch5_q2",
+    "qNum": 2,
+    "question": "Fawaz wants to know the length of his classroom. How will he measure its length?",
+    "options": [
+      "Using a balance (in grams)",
+      "Using a thermometer (in °C)",
+      "Using a measuring cylinder (in litres)",
+      "Using a measuring tape (in metres)"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 95: To measure the length of a classroom, we use a measuring tape (in metres)."
+  },
+  {
+    "id": "c4_ch5_q3",
+    "qNum": 3,
+    "question": "Choose the correct units of length for: a) a pencil, b) an ant, c) a school building, d) a long road (Ex 1 Q1).",
+    "options": [
+      "mm, cm, m, km",
+      "cm, mm, km, m",
+      "cm, mm, m, km",
+      "m, cm, cm, m"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex 1 Q1 (p. 98): pencil → cm; ant → mm; school → m; road → km."
+  },
+  {
+    "id": "c4_ch5_q4",
+    "qNum": 4,
+    "question": "Which two physical quantities are compared in the Unit 5 opening question ('Which animal is taller and heavier?')?",
+    "options": [
+      "Mass and Capacity",
+      "Length (height) and Mass",
+      "Length and Capacity",
+      "Time and Temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "'Taller' compares length/height; 'heavier' compares mass."
+  },
+  {
+    "id": "c4_ch5_q5",
+    "qNum": 5,
+    "question": "According to p. 95, which metric unit do we use to measure the length of short objects versus the distance between two places?",
+    "options": [
+      "Centimetres for short objects; kilometres for distance between two places",
+      "Millimetres for short objects; metres for distance between two places",
+      "Kilometres for short objects; metres for distance between two places",
+      "Metres for short objects; centimetres for distance between two places"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 95: short objects (book, table, geometry box) → cm; long objects → m; distance between two places → km."
+  },
+  {
+    "id": "c4_ch5_q6",
+    "qNum": 6,
+    "question": "Convert 56 km 930 m into metres (Ex 1 Q2b).",
+    "options": [
+      "56,093 m",
+      "5,693 m",
+      "569,300 m",
+      "56,930 m"
+    ],
+    "answerIndex": 3,
+    "reason": "56 × 1,000 + 930 = 56,930 m."
+  },
+  {
+    "id": "c4_ch5_q7",
+    "qNum": 7,
+    "question": "Which three measurement quantities are covered in Unit 5: Measurements?",
+    "options": [
+      "Mass, Weight, and Temperature",
+      "Capacity, Speed, and Volume",
+      "Length, Mass, and Capacity",
+      "Length, Area, and Time"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 94 SLOs: length, mass, and capacity."
+  },
+  {
+    "id": "c4_ch5_q8",
+    "qNum": 8,
+    "question": "Which of the following is best measured in metres (m)?",
+    "options": [
+      "Distance between Peshawar and Lahore",
+      "Length of a school building",
+      "Length of an ant",
+      "Length of a pencil"
+    ],
+    "answerIndex": 1,
+    "reason": "School building → m; ant → mm; pencil → cm; inter-city distance → km."
+  },
+  {
+    "id": "c4_ch5_q9",
+    "qNum": 9,
+    "question": "Convert 3.2 cm and 55 cm 2 mm into millimetres respectively (Ex 1 Q2e, f).",
+    "options": [
+      "32 mm and 552 mm",
+      "320 mm and 5,502 mm",
+      "32 mm and 5,520 mm",
+      "3.2 mm and 550.2 mm"
+    ],
+    "answerIndex": 0,
+    "reason": "3.2 × 10 = 32 mm; 55 × 10 + 2 = 552 mm."
+  },
+  {
+    "id": "c4_ch5_q10",
+    "qNum": 10,
+    "question": "The distance between the first and last station of Lahore Metro Bus is 27 km. How do we find this distance in metres?",
+    "options": [
+      "27 × 10 = 270 m",
+      "27 × 1,000 = 27,000 m",
+      "27 ÷ 1,000 = 0.027 m",
+      "27 × 100 = 2,700 m"
+    ],
+    "answerIndex": 1,
+    "reason": "1 km = 1,000 m → 27 km = 27 × 1,000 = 27,000 m."
+  },
+  {
+    "id": "c4_ch5_q11",
+    "qNum": 11,
+    "question": "The distance between Faisal Masjid and Damen-e-Koh is 7.7 kilometres. Convert this distance in metres?",
+    "options": [
+      "7,700 m",
+      "770 m",
+      "707 m",
+      "77,000 m"
+    ],
+    "answerIndex": 0,
+    "reason": "7.7 × 1,000 = 7,700 m (shift decimal 3 places right)."
+  },
+  {
+    "id": "c4_ch5_q12",
+    "qNum": 12,
+    "question": "The height of the wall of China is 8 metres approximately. What will be its height in centimetres?",
+    "options": [
+      "80 cm",
+      "8,000 cm",
+      "0.08 cm",
+      "800 cm"
+    ],
+    "answerIndex": 3,
+    "reason": "1 m = 100 cm → 8 × 100 = 800 cm."
+  },
+  {
+    "id": "c4_ch5_q13",
+    "qNum": 13,
+    "question": "The length of whale is about 25 metres. What will be its length in centimetres?",
+    "options": [
+      "25,000 cm",
+      "250 cm",
+      "2,500 cm",
+      "2.5 cm"
+    ],
+    "answerIndex": 2,
+    "reason": "25 × 100 = 2,500 cm."
+  },
+  {
+    "id": "c4_ch5_q14",
+    "qNum": 14,
+    "question": "Tania has a 78 cm long toy car. What will be its length in millimetres?",
+    "options": [
+      "7.8 mm",
+      "780 mm",
+      "7,800 mm",
+      "78 mm"
+    ],
+    "answerIndex": 1,
+    "reason": "1 cm = 10 mm → 78 × 10 = 780 mm."
+  },
+  {
+    "id": "c4_ch5_q15",
+    "qNum": 15,
+    "question": "Ahmad buys a bag. The length of the bag is 42 centimetres. What is the length of the bag in millimetres?",
+    "options": [
+      "420 mm",
+      "4,200 mm",
+      "42,000 mm",
+      "4.2 mm"
+    ],
+    "answerIndex": 0,
+    "reason": "42 × 10 = 420 mm."
+  },
+  {
+    "id": "c4_ch5_q16",
+    "qNum": 16,
+    "question": "Convert 45 km 7 m into metres.",
+    "options": [
+      "4,507 m",
+      "45,070 m",
+      "45,007 m",
+      "45,700 m"
+    ],
+    "answerIndex": 2,
+    "reason": "45 × 1,000 + 7 = 45,007 m (two zero placeholders!)."
+  },
+  {
+    "id": "c4_ch5_q17",
+    "qNum": 17,
+    "question": "Which distance in kilometres is equal to 7,700 metres?",
+    "options": [
+      "7.07 km",
+      "7.7 km",
+      "77 km",
+      "0.77 km"
+    ],
+    "answerIndex": 1,
+    "reason": "7,700 ÷ 1,000 = 7.7 km."
+  },
+  {
+    "id": "c4_ch5_q18",
+    "qNum": 18,
+    "question": "To convert a height from metres into centimetres, we multiply by:",
+    "options": [
+      "100",
+      "10",
+      "10,000",
+      "1,000"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Fact (p. 96): 1 m = 100 cm."
+  },
+  {
+    "id": "c4_ch5_q19",
+    "qNum": 19,
+    "question": "Convert 13 m 38 cm into centimetres.",
+    "options": [
+      "13,038 cm",
+      "168 cm",
+      "1,308 cm",
+      "1,338 cm"
+    ],
+    "answerIndex": 3,
+    "reason": "13 × 100 + 38 = 1,338 cm."
+  },
+  {
+    "id": "c4_ch5_q20",
+    "qNum": 20,
+    "question": "Convert 56 cm 7 mm into millimetres.",
+    "options": [
+      "560.7 mm",
+      "5,607 mm",
+      "567 mm",
+      "63 mm"
+    ],
+    "answerIndex": 2,
+    "reason": "56 × 10 + 7 = 567 mm."
+  },
+  {
+    "id": "c4_ch5_q21",
+    "qNum": 21,
+    "question": "If the length of an alligator is 4.1 metres (p. 97 Try Yourself), what is its length in centimetres?",
+    "options": [
+      "41 cm",
+      "410 cm",
+      "0.041 cm",
+      "4,100 cm"
+    ],
+    "answerIndex": 1,
+    "reason": "4.1 × 100 = 410 cm."
+  },
+  {
+    "id": "c4_ch5_q22",
+    "qNum": 22,
+    "question": "Convert 19 km 8 m into metres.",
+    "options": [
+      "19,080 m",
+      "19,800 m",
+      "1,908 m",
+      "19,008 m"
+    ],
+    "answerIndex": 3,
+    "reason": "19 × 1,000 + 8 = 19,008 m."
+  },
+  {
+    "id": "c4_ch5_q23",
+    "qNum": 23,
+    "question": "The distance between two parks is 4.3 kilometres. What is this distance in metres?",
+    "options": [
+      "430 m",
+      "43,000 m",
+      "4,300 m",
+      "4,030 m"
+    ],
+    "answerIndex": 2,
+    "reason": "4.3 × 1,000 = 4,300 m."
+  },
+  {
+    "id": "c4_ch5_q24",
+    "qNum": 24,
+    "question": "A flagpole is 14 metres tall. What is its height in centimetres?",
+    "options": [
+      "140 cm",
+      "1,400 cm",
+      "14,000 cm",
+      "1.4 cm"
+    ],
+    "answerIndex": 1,
+    "reason": "14 × 100 = 1,400 cm."
+  },
+  {
+    "id": "c4_ch5_q25",
+    "qNum": 25,
+    "question": "Convert 60 m 78 cm into centimetres (Ex 1 Q2d).",
+    "options": [
+      "6,078 cm",
+      "60,078 cm",
+      "678 cm",
+      "6,780 cm"
+    ],
+    "answerIndex": 0,
+    "reason": "60 × 100 + 78 = 6,078 cm."
+  },
+  {
+    "id": "c4_ch5_q26",
+    "qNum": 26,
+    "question": "Convert 90 cm into millimetres (Review Q2h).",
+    "options": [
+      "90 mm",
+      "9,000 mm",
+      "9 mm",
+      "900 mm"
+    ],
+    "answerIndex": 3,
+    "reason": "90 × 10 = 900 mm."
+  },
+  {
+    "id": "c4_ch5_q27",
+    "qNum": 27,
+    "question": "A tree is 7.5 metres high. What is its height in centimetres (ETEA TT Buner 2025 #51)?",
+    "options": [
+      "0.75 cm",
+      "7,500 cm",
+      "750 cm",
+      "75 cm"
+    ],
+    "answerIndex": 2,
+    "reason": "7.5 × 100 = 750 cm."
+  },
+  {
+    "id": "c4_ch5_q28",
+    "qNum": 28,
+    "question": "The distance between Faiza's house and her office is 2 km 600 m and the distance between her office and the market is 3 km 200 m. What will be the distance between her house and the market, in metres?",
+    "options": [
+      "5,080 m",
+      "6,800 m",
+      "580 m",
+      "5,800 m"
+    ],
+    "answerIndex": 3,
+    "reason": "2 km 600 m + 3 km 200 m = 5 km 800 m = 5,800 m."
+  },
+  {
+    "id": "c4_ch5_q29",
+    "qNum": 29,
+    "question": "The height of the minaret of Faisal Masjid is 90 metres and the height of the minaret of Badshahi Masjid is 60 metres. What is the difference between the heights of the two minarets? Give your answer in centimetres.",
+    "options": [
+      "30,000 cm",
+      "30 cm",
+      "3,000 cm",
+      "300 cm"
+    ],
+    "answerIndex": 2,
+    "reason": "verify: 90 m − 60 m = 30 m = 30 × 100 = 3,000 cm (textbook p. 99 stops at 30 m and omits the cm conversion!)."
+  },
+  {
+    "id": "c4_ch5_q30",
+    "qNum": 30,
+    "question": "Solve: 74 km 122 m − 13 m (Ex 2 Q2f).",
+    "options": [
+      "61 km 122 m",
+      "74 km 109 m",
+      "73 km 109 m",
+      "74 km 135 m"
+    ],
+    "answerIndex": 1,
+    "reason": "Subtract m from m: 122 m − 13 m = 109 m → 74 km 109 m."
+  },
+  {
+    "id": "c4_ch5_q31",
+    "qNum": 31,
+    "question": "Ahmad buys 140 centimetres ribbon to wrap the gift box. Convert the length into millimetres.",
+    "options": [
+      "1,400 mm",
+      "14,000 mm",
+      "14 mm",
+      "1.4 mm"
+    ],
+    "answerIndex": 0,
+    "reason": "140 × 10 = 1,400 mm (VERBATIM ETEA DM Malakand 2025 #83!)."
+  },
+  {
+    "id": "c4_ch5_q32",
+    "qNum": 32,
+    "question": "In Faiza's route (house to office = 2 km 600 m; office to market = 3 km 200 m), how much LONGER is the office-to-market distance than the house-to-office distance?",
+    "options": [
+      "600 m",
+      "1 km 400 m",
+      "1,600 m",
+      "400 m"
+    ],
+    "answerIndex": 0,
+    "reason": "3,200 m − 2,600 m = 600 m."
+  },
+  {
+    "id": "c4_ch5_q33",
+    "qNum": 33,
+    "question": "What is the COMBINED height of the Faisal Masjid minaret (90 m) and Badshahi Masjid minaret (60 m) in centimetres?",
+    "options": [
+      "150 cm",
+      "1,500 cm",
+      "150,000 cm",
+      "15,000 cm"
+    ],
+    "answerIndex": 3,
+    "reason": "(90 + 60) m = 150 m = 150 × 100 = 15,000 cm."
+  },
+  {
+    "id": "c4_ch5_q34",
+    "qNum": 34,
+    "question": "Solve: 88 km + 6 km 17 m (Ex 2 Q1b).",
+    "options": [
+      "88 km 23 m",
+      "105 km 6 m",
+      "94 km 17 m",
+      "94 km 170 m"
+    ],
+    "answerIndex": 2,
+    "reason": "Add km to km: 88 + 6 = 94 km, plus 17 m → 94 km 17 m."
+  },
+  {
+    "id": "c4_ch5_q35",
+    "qNum": 35,
+    "question": "The length of Ahmad's room is 12 m 56 cm and his sister's room is 10 m 44 cm (Ex 2 Q6a). What is the total length of both rooms in centimetres?",
+    "options": [
+      "2,200 cm",
+      "2,300 cm",
+      "230 cm",
+      "2,290 cm"
+    ],
+    "answerIndex": 1,
+    "reason": "56 cm + 44 cm = 100 cm = 1 m; 12 + 10 + 1 = 23 m = 2,300 cm."
+  },
+  {
+    "id": "c4_ch5_q36",
+    "qNum": 36,
+    "question": "Salman walks 1 km 750 m to school and then 2 km 350 m to the library. What is his total distance in metres?",
+    "options": [
+      "3,100 m",
+      "4,100 m",
+      "4,000 m",
+      "3,900 m"
+    ],
+    "answerIndex": 1,
+    "reason": "1,750 + 2,350 = 4,100 m (= 4 km 100 m)."
+  },
+  {
+    "id": "c4_ch5_q37",
+    "qNum": 37,
+    "question": "Tower A is 75 m tall and Tower B is 48 m tall. What is the difference in their heights in centimetres?",
+    "options": [
+      "2,700 cm",
+      "27,000 cm",
+      "27 cm",
+      "270 cm"
+    ],
+    "answerIndex": 0,
+    "reason": "75 − 48 = 27 m = 2,700 cm."
+  },
+  {
+    "id": "c4_ch5_q38",
+    "qNum": 38,
+    "question": "Solve: 48 cm 8 mm − 19 cm 3 mm.",
+    "options": [
+      "67 cm 11 mm",
+      "31 cm 5 mm",
+      "29 cm 11 mm",
+      "29 cm 5 mm"
+    ],
+    "answerIndex": 3,
+    "reason": "48 − 19 = 29 cm; 8 − 3 = 5 mm → 29 cm 5 mm."
+  },
+  {
+    "id": "c4_ch5_q39",
+    "qNum": 39,
+    "question": "Kamal's distance from school to house is 2 km 712 m and from house to masjid is 1 km 216 m (Ex 2 Q5b). What is the difference in metres?",
+    "options": [
+      "1,504 m",
+      "1,596 m",
+      "1,496 m",
+      "1,406 m"
+    ],
+    "answerIndex": 2,
+    "reason": "2,712 − 1,216 = 1,496 m (= 1 km 496 m)."
+  },
+  {
+    "id": "c4_ch5_q40",
+    "qNum": 40,
+    "question": "Wajid bought a computer table. He wants to find the mass of his table. Which unit will he use to find its mass?",
+    "options": [
+      "Milligram",
+      "Metre",
+      "Litre",
+      "Kilogram"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 101: We use kilogram to measure the mass of heavy objects like a computer table or an elephant."
+  },
+  {
+    "id": "c4_ch5_q41",
+    "qNum": 41,
+    "question": "According to the Key Fact on p. 101, which unit is used to measure the mass of very small objects like beads, a grain of wheat, or medicines?",
+    "options": [
+      "Milligram (mg)",
+      "Gram (g)",
+      "Millilitre (mL)",
+      "Kilogram (kg)"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Fact (p. 101): We use milligram to measure the mass of small objects like beads, a grain of wheat or medicines."
+  },
+  {
+    "id": "c4_ch5_q42",
+    "qNum": 42,
+    "question": "Which of the following pairs matches the object with the MOST suitable unit of mass?",
+    "options": [
+      "A sack of flour → milligram",
+      "A vitamin tablet → milligram",
+      "An elephant → gram",
+      "A grain of wheat → kilogram"
+    ],
+    "answerIndex": 1,
+    "reason": "Medicines/tablets → mg; elephant & sack of flour → kg."
+  },
+  {
+    "id": "c4_ch5_q43",
+    "qNum": 43,
+    "question": "The mass of the human brain is 1.5 kg. What will be the mass of brain in grams?",
+    "options": [
+      "15 g",
+      "15,000 g",
+      "1,500 g",
+      "150 g"
+    ],
+    "answerIndex": 2,
+    "reason": "1.5 × 1,000 = 1,500 g."
+  },
+  {
+    "id": "c4_ch5_q44",
+    "qNum": 44,
+    "question": "The mass of the human heart is 230 grams. What will be the mass of the heart in milligrams?",
+    "options": [
+      "23,000 mg",
+      "230,000 mg",
+      "0.0023 mg",
+      "2,300 mg"
+    ],
+    "answerIndex": 1,
+    "reason": "230 × 1,000 = 230,000 mg (VERBATIM ETEA CT Malakand 2025 #87!)."
+  },
+  {
+    "id": "c4_ch5_q45",
+    "qNum": 45,
+    "question": "Convert 60 kg 234 g into grams.",
+    "options": [
+      "6,234 g",
+      "602,340 g",
+      "60,034 g",
+      "60,234 g"
+    ],
+    "answerIndex": 3,
+    "reason": "verify: 60 × 1,000 + 234 = 60,234 g (textbook p. 102 misplaces the comma as '6,0234g')."
+  },
+  {
+    "id": "c4_ch5_q46",
+    "qNum": 46,
+    "question": "The mass of a bulb is 12 milligrams and the mass of a tubelight is 25 grams (p. 103 Try It!). How much heavier is the tubelight than the bulb, in milligrams?",
+    "options": [
+      "13 mg",
+      "24,880 mg",
+      "24,988 mg",
+      "2,488 mg"
+    ],
+    "answerIndex": 2,
+    "reason": "25 g = 25,000 mg → 25,000 − 12 = 24,988 mg (= 24.988 g, ETEA PST Bannu 2025 #16!)."
+  },
+  {
+    "id": "c4_ch5_q47",
+    "qNum": 47,
+    "question": "A watermelon has a mass of 3.4 kg. What is its mass in grams?",
+    "options": [
+      "3,400 g",
+      "340 g",
+      "34,000 g",
+      "3,040 g"
+    ],
+    "answerIndex": 0,
+    "reason": "3.4 × 1,000 = 3,400 g."
+  },
+  {
+    "id": "c4_ch5_q48",
+    "qNum": 48,
+    "question": "Convert 60 g 498 mg into milligrams (Review Q2d).",
+    "options": [
+      "604,980 mg",
+      "6,498 mg",
+      "60,098 mg",
+      "60,498 mg"
+    ],
+    "answerIndex": 3,
+    "reason": "60 × 1,000 + 498 = 60,498 mg."
+  },
+  {
+    "id": "c4_ch5_q49",
+    "qNum": 49,
+    "question": "The mass of two boxes is 6.9 kilograms. If the mass of one box is 4.5 kilograms, what will be the mass of the other box?",
+    "options": [
+      "2.4 kg",
+      "11.4 kg",
+      "2.5 kg",
+      "3.4 kg"
+    ],
+    "answerIndex": 0,
+    "reason": "6.9 − 4.5 = 2.4 kg."
+  },
+  {
+    "id": "c4_ch5_q50",
+    "qNum": 50,
+    "question": "Convert 1.9 g to mg and 0.8 kg to g respectively (Ex 3 Q1e, f).",
+    "options": [
+      "190 mg and 80 g",
+      "19,000 mg and 8,000 g",
+      "19 mg and 8 g",
+      "1,900 mg and 800 g"
+    ],
+    "answerIndex": 3,
+    "reason": "1.9 × 1,000 = 1,900 mg; 0.8 × 1,000 = 800 g."
+  },
+  {
+    "id": "c4_ch5_q51",
+    "qNum": 51,
+    "question": "Usman has two fish in a jar. The mass of one fish is 29 g 20 mg and the mass of the other is 20 g 14 mg. What is the difference between the mass of the two fish in mg?",
+    "options": [
+      "9,600 mg",
+      "906 mg",
+      "9,006 mg",
+      "9,060 mg"
+    ],
+    "answerIndex": 2,
+    "reason": "29 g 20 mg − 20 g 14 mg = 9 g 6 mg = 9,006 mg."
+  },
+  {
+    "id": "c4_ch5_q52",
+    "qNum": 52,
+    "question": "Ammar's bag of coins weighs 5 kg 600 g and Imran's weighs 2 kg 200 g. What is the total mass of both bags in grams?",
+    "options": [
+      "780 g",
+      "7,800 g",
+      "7,080 g",
+      "78,000 g"
+    ],
+    "answerIndex": 1,
+    "reason": "5 kg 600 g + 2 kg 200 g = 7 kg 800 g = 7,800 g."
+  },
+  {
+    "id": "c4_ch5_q53",
+    "qNum": 53,
+    "question": "Solve: 58 kg 458 g − 29 kg 303 g (Ex 3 Q3b).",
+    "options": [
+      "29 kg 155 g",
+      "31 kg 155 g",
+      "28 kg 155 g",
+      "29 kg 761 g"
+    ],
+    "answerIndex": 0,
+    "reason": "58 − 29 = 29 kg; 458 − 303 = 155 g → 29 kg 155 g."
+  },
+  {
+    "id": "c4_ch5_q54",
+    "qNum": 54,
+    "question": "A shopkeeper sells 49 kg 208 g of sugar and 65 kg 750 g of flour (Ex 3 Q5). What is the total quantity in grams?",
+    "options": [
+      "11,495 g",
+      "114,558 g",
+      "113,958 g",
+      "114,958 g"
+    ],
+    "answerIndex": 3,
+    "reason": "49+65 = 114 kg; 208+750 = 958 g → 114,958 g."
+  },
+  {
+    "id": "c4_ch5_q55",
+    "qNum": 55,
+    "question": "One cake weighs 750 g and another weighs 500 g. What is their COMBINED mass in kilograms?",
+    "options": [
+      "1.250 g",
+      "0.25 kg",
+      "1.25 kg",
+      "12.5 kg"
+    ],
+    "answerIndex": 2,
+    "reason": "750 + 500 = 1,250 g = 1.25 kg."
+  },
+  {
+    "id": "c4_ch5_q56",
+    "qNum": 56,
+    "question": "Solve: 71 g 2 mg + 11 g 560 mg (Ex 3 Q2d).",
+    "options": [
+      "82 g 580 mg",
+      "82 g 562 mg",
+      "82 g 760 mg",
+      "60 g 558 mg"
+    ],
+    "answerIndex": 1,
+    "reason": "71 + 11 = 82 g; 2 + 560 = 562 mg → 82 g 562 mg."
+  },
+  {
+    "id": "c4_ch5_q57",
+    "qNum": 57,
+    "question": "Jamal's mass is 67 kg 278 g and his father's mass is 89 kg 924 g (Ex 3 Q6b). What is the difference between their masses in grams?",
+    "options": [
+      "22,646 g",
+      "22,746 g",
+      "21,646 g",
+      "22,654 g"
+    ],
+    "answerIndex": 0,
+    "reason": "89,924 − 67,278 = 22,646 g (= 22 kg 646 g)."
+  },
+  {
+    "id": "c4_ch5_q58",
+    "qNum": 58,
+    "question": "In a human body the quantity of water is 42 l. Convert this quantity into millilitres.",
+    "options": [
+      "420,000 ml",
+      "42,000 ml",
+      "420 ml",
+      "4,200 ml"
+    ],
+    "answerIndex": 1,
+    "reason": "1 l = 1,000 ml → 42 × 1,000 = 42,000 ml."
+  },
+  {
+    "id": "c4_ch5_q59",
+    "qNum": 59,
+    "question": "Faria uses 1.7 litres of milk to make milkshake. Convert the quantity of milk into millilitres.",
+    "options": [
+      "1,700 ml",
+      "17,000 ml",
+      "1.70 ml",
+      "170 ml"
+    ],
+    "answerIndex": 0,
+    "reason": "1.7 × 1,000 = 1,700 ml."
+  },
+  {
+    "id": "c4_ch5_q60",
+    "qNum": 60,
+    "question": "According to p. 107, we use millilitre (mL) to measure the capacity of small containers (glass, cup) and ______ to measure the capacity of large containers (tub).",
+    "options": [
+      "Metre (m)",
+      "Kilogram (kg)",
+      "Litre (L)",
+      "Centimetre (cm)"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 107: Litre is the standard unit of capacity for large containers (ETEA PST Mardan 2025 #66!)."
+  },
+  {
+    "id": "c4_ch5_q61",
+    "qNum": 61,
+    "question": "Convert 56 l 506 ml into millilitres (Ex 4 Q1c).",
+    "options": [
+      "56,056 ml",
+      "56,506 ml",
+      "565,060 ml",
+      "5,656 ml"
+    ],
+    "answerIndex": 1,
+    "reason": "56 × 1,000 + 506 = 56,506 ml."
+  },
+  {
+    "id": "c4_ch5_q62",
+    "qNum": 62,
+    "question": "Convert 10 l 345 ml into millilitres.",
+    "options": [
+      "103,450 ml",
+      "10,034 ml",
+      "1,345 ml",
+      "10,345 ml"
+    ],
+    "answerIndex": 3,
+    "reason": "10 × 1,000 + 345 = 10,345 ml."
+  },
+  {
+    "id": "c4_ch5_q63",
+    "qNum": 63,
+    "question": "An oil tanker holds 98 litres (Ex 4 Q2). If 1.6 litres are poured out, how many millilitres remain?",
+    "options": [
+      "97,400 ml",
+      "96,600 ml",
+      "96,400 ml",
+      "9,640 ml"
+    ],
+    "answerIndex": 2,
+    "reason": "98,000 − 1,600 = 96,400 ml."
+  },
+  {
+    "id": "c4_ch5_q64",
+    "qNum": 64,
+    "question": "A juice pack has 250 millilitres of juice and another juice pack has 400 millilitres. What is the difference between the capacity of both juice packs?",
+    "options": [
+      "250 ml",
+      "650 ml",
+      "200 ml",
+      "150 ml"
+    ],
+    "answerIndex": 3,
+    "reason": "400 − 250 = 150 ml."
+  },
+  {
+    "id": "c4_ch5_q65",
+    "qNum": 65,
+    "question": "A shopkeeper sells 72.8 litres of milk on Saturday and 92.6 litres of milk on Sunday. On what day does he sell less milk, and by how many millilitres?",
+    "options": [
+      "Saturday, by 20,200 ml",
+      "Saturday, by 1,980 ml",
+      "Saturday, by 19,800 ml",
+      "Sunday, by 19,800 ml"
+    ],
+    "answerIndex": 2,
+    "reason": "92.6 − 72.8 = 19.8 l = 19,800 ml; 72.8 < 92.6 so less on Saturday."
+  },
+  {
+    "id": "c4_ch5_q66",
+    "qNum": 66,
+    "question": "Add 1.2 l and 7.6 l and convert the sum into millilitres.",
+    "options": [
+      "8,800 ml",
+      "88,000 ml",
+      "8,080 ml",
+      "880 ml"
+    ],
+    "answerIndex": 0,
+    "reason": "1.2 + 7.6 = 8.8 l = 8,800 ml."
+  },
+  {
+    "id": "c4_ch5_q67",
+    "qNum": 67,
+    "question": "Zara has two containers of capacity 67 l 198 ml and 84 l 300 ml (Ex 5 Q3). Find BOTH their total capacity and their difference.",
+    "options": [
+      "Total: 141 l 498 ml; Difference: 17 l 102 ml",
+      "Total: 151 l 498 ml; Difference: 23 l 102 ml",
+      "Total: 151 l 498 ml; Difference: 17 l 202 ml",
+      "Total: 151 l 498 ml; Difference: 17 l 102 ml"
+    ],
+    "answerIndex": 3,
+    "reason": "67+84=151 l, 198+300=498 ml; 84−67=17 l, 300−198=102 ml."
+  },
+  {
+    "id": "c4_ch5_q68",
+    "qNum": 68,
+    "question": "Tank A has 24 litres of water and Tank B has 17.5 litres. How much more water is in Tank A, in millilitres?",
+    "options": [
+      "7,500 ml",
+      "6,500 ml",
+      "650 ml",
+      "65,000 ml"
+    ],
+    "answerIndex": 1,
+    "reason": "24.0 − 17.5 = 6.5 l = 6,500 ml."
+  },
+  {
+    "id": "c4_ch5_q69",
+    "qNum": 69,
+    "question": "Solve: 22 l 500 ml − 10 l 109 ml (Ex 5 Q2a).",
+    "options": [
+      "12 l 391 ml",
+      "11 l 391 ml",
+      "12 l 409 ml",
+      "12 l 491 ml"
+    ],
+    "answerIndex": 0,
+    "reason": "22−10=12 l; 500−109=391 ml → 12 l 391 ml."
+  },
+  {
+    "id": "c4_ch5_q70",
+    "qNum": 70,
+    "question": "There are _____________ metres in one kilometre.",
+    "options": [
+      "1",
+      "10",
+      "100",
+      "1,000"
+    ],
+    "answerIndex": 3,
+    "reason": "Review Q1a (p. 111): 1 km = 1,000 m → D."
+  },
+  {
+    "id": "c4_ch5_q71",
+    "qNum": 71,
+    "question": "There are _____________ grams in one kilogram.",
+    "options": [
+      "1",
+      "10",
+      "1,000",
+      "1,000"
+    ],
+    "answerIndex": 2,
+    "reason": "verify: 1 kg = 1,000 g. Textbook p. 111 prints '1,000' in BOTH iii) and iv) (print duplicate; intended one of them as 100). Marked C (1,000)."
+  },
+  {
+    "id": "c4_ch5_q72",
+    "qNum": 72,
+    "question": "To convert cm to mm multiply it with _____________.",
+    "options": [
+      "1",
+      "100",
+      "10",
+      "1,000"
+    ],
+    "answerIndex": 2,
+    "reason": "Review Q1c (p. 111): 1 cm = 10 mm → multiply by 10 → C."
+  },
+  {
+    "id": "c4_ch5_q73",
+    "qNum": 73,
+    "question": "One metre is equal to _____________ centimetres.",
+    "options": [
+      "1,000",
+      "10",
+      "1",
+      "100"
+    ],
+    "answerIndex": 3,
+    "reason": "Review Q1d (p. 112): 1 m = 100 cm → D."
+  },
+  {
+    "id": "c4_ch5_q74",
+    "qNum": 74,
+    "question": "One litre is equal to 1,000 _____________.",
+    "options": [
+      "grams",
+      "metres",
+      "millilitres",
+      "litres"
+    ],
+    "answerIndex": 2,
+    "reason": "Review Q1e (p. 112): 1 litre = 1,000 millilitres → C."
+  },
+  {
+    "id": "c4_ch5_q75",
+    "qNum": 75,
+    "question": "Half a kilometre (0.5 km) is equal to how many metres?",
+    "options": [
+      "5 m",
+      "500 m",
+      "5,000 m",
+      "50 m"
+    ],
+    "answerIndex": 1,
+    "reason": "0.5 × 1,000 = 500 m."
+  },
+  {
+    "id": "c4_ch5_q76",
+    "qNum": 76,
+    "question": "One quarter of a kilogram (1/4 kg = 0.25 kg) equals how many grams?",
+    "options": [
+      "400 g",
+      "2,500 g",
+      "25 g",
+      "250 g"
+    ],
+    "answerIndex": 3,
+    "reason": "1,000 ÷ 4 = 250 g."
+  },
+  {
+    "id": "c4_ch5_q77",
+    "qNum": 77,
+    "question": "To convert millimetres (mm) back into centimetres (cm), we:",
+    "options": [
+      "Multiply by 100",
+      "Divide by 10",
+      "Multiply by 10",
+      "Divide by 100"
+    ],
+    "answerIndex": 1,
+    "reason": "Reverse of cm→mm (×10) is mm→cm (÷10)."
+  },
+  {
+    "id": "c4_ch5_q78",
+    "qNum": 78,
+    "question": "There are ______ metres in 600 cm (ETEA CT Kohat 2025 #50).",
+    "options": [
+      "0.6",
+      "60",
+      "600",
+      "6"
+    ],
+    "answerIndex": 3,
+    "reason": "600 ÷ 100 = 6 m."
+  },
+  {
+    "id": "c4_ch5_q79",
+    "qNum": 79,
+    "question": "Which of the following is NOT in the Unit 5 Vocabulary list?",
+    "options": [
+      "millilitre",
+      "milligram",
+      "millimetre",
+      "kilometre"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 111 Vocabulary lists 11 terms: length, km, m, cm, mm, mass, kg, g, capacity, litre, millilitre (omits milligram even though it is taught on pp. 101–103!)."
+  },
+  {
+    "id": "c4_ch5_q80",
+    "qNum": 80,
+    "question": "How many metres are in 105 kilometres (Review Q2a)?",
+    "options": [
+      "1,050,000 m",
+      "10,500 m",
+      "105,000 m",
+      "1,050 m"
+    ],
+    "answerIndex": 2,
+    "reason": "105 × 1,000 = 105,000 m."
+  },
+  {
+    "id": "c4_ch5_q81",
+    "qNum": 81,
+    "question": "How many grams are in 66 kilograms (Review Q2c)?",
+    "options": [
+      "66,000 g",
+      "6,600 g",
+      "660,000 g",
+      "660 g"
+    ],
+    "answerIndex": 0,
+    "reason": "66 × 1,000 = 66,000 g."
+  },
+  {
+    "id": "c4_ch5_q82",
+    "qNum": 82,
+    "question": "How many millimetres are in 7.2 centimetres (ETEA CT Kohat 2025 #57)?",
+    "options": [
+      "0.72 mm",
+      "7,200 mm",
+      "72 mm",
+      "720 mm"
+    ],
+    "answerIndex": 2,
+    "reason": "7.2 × 10 = 72 mm."
+  },
+  {
+    "id": "c4_ch5_q83",
+    "qNum": 83,
+    "question": "Convert 3.4 metres into centimetres (Review Q2b).",
+    "options": [
+      "340 cm",
+      "34 cm",
+      "0.034 cm",
+      "3,400 cm"
+    ],
+    "answerIndex": 0,
+    "reason": "3.4 × 100 = 340 cm."
+  },
+  {
+    "id": "c4_ch5_q84",
+    "qNum": 84,
+    "question": "Convert 9.8 litres into millilitres (Review Q2g).",
+    "options": [
+      "98 ml",
+      "98,000 ml",
+      "9,800 ml",
+      "980 ml"
+    ],
+    "answerIndex": 2,
+    "reason": "9.8 × 1,000 = 9,800 ml."
+  },
+  {
+    "id": "c4_ch5_q85",
+    "qNum": 85,
+    "question": "Convert 76 l 2 ml into millilitres (Review Q2f).",
+    "options": [
+      "7,602 ml",
+      "76,200 ml",
+      "76,020 ml",
+      "76,002 ml"
+    ],
+    "answerIndex": 3,
+    "reason": "76 × 1,000 + 2 = 76,002 ml (two zero placeholders!)."
+  },
+  {
+    "id": "c4_ch5_q86",
+    "qNum": 86,
+    "question": "Evaluate 85 m 405 cm − 13 m 21 cm in standard normalised metres and centimetres (Review Q4b).",
+    "options": [
+      "75 m 84 cm",
+      "72 m 384 m",
+      "72 m 84 cm",
+      "76 m 84 cm"
+    ],
+    "answerIndex": 0,
+    "reason": "verify: 85 m 405 cm − 13 m 21 cm = 72 m 384 cm; since 384 cm = 3 m 84 cm, normalised answer = 75 m 84 cm."
+  },
+  {
+    "id": "c4_ch5_q87",
+    "qNum": 87,
+    "question": "Solve: 78 kg 700 g + 81 kg 172 g (Review Q3c).",
+    "options": [
+      "158 kg 872 g",
+      "159 kg 872 g",
+      "160 kg 872 g",
+      "159 kg 772 g"
+    ],
+    "answerIndex": 1,
+    "reason": "78+81=159 kg; 700+172=872 g → 159 kg 872 g."
+  },
+  {
+    "id": "c4_ch5_q88",
+    "qNum": 88,
+    "question": "Solve: 65 g 313 mg + 98 g 198 mg (Review Q3f).",
+    "options": [
+      "153 g 511 mg",
+      "164 g 511 mg",
+      "163 g 511 mg",
+      "163 g 411 mg"
+    ],
+    "answerIndex": 2,
+    "reason": "65+98=163 g; 313+198=511 mg → 163 g 511 mg."
+  },
+  {
+    "id": "c4_ch5_q89",
+    "qNum": 89,
+    "question": "The height of K-2 is 8 km 611 m and Mount Everest is 8 km 848 m. What is the difference between the heights of the mountains?",
+    "options": [
+      "1 km 237 m",
+      "233 m",
+      "247 m",
+      "237 m"
+    ],
+    "answerIndex": 3,
+    "reason": "8 km 848 m − 8 km 611 m = 237 m."
+  },
+  {
+    "id": "c4_ch5_q90",
+    "qNum": 90,
+    "question": "What is the TOTAL height of K-2 (8 km 611 m) and Mount Everest (8 km 848 m) combined (Review Q5b)?",
+    "options": [
+      "17 km 459 m",
+      "17 km 559 m",
+      "16 km 459 m",
+      "16 km 1,459 m"
+    ],
+    "answerIndex": 0,
+    "reason": "611+848 = 1,459 m = 1 km 459 m; 8+8+1 = 17 km → 17 km 459 m."
+  },
+  {
+    "id": "c4_ch5_q91",
+    "qNum": 91,
+    "question": "On Eid, Asim buys a goat of 55 kg and a camel of 200 kg (Review Q6b). What is their total mass in grams?",
+    "options": [
+      "2,550,000 g",
+      "255,000 g",
+      "25,500 g",
+      "145,000 g"
+    ],
+    "answerIndex": 1,
+    "reason": "55 + 200 = 255 kg = 255,000 g."
+  },
+  {
+    "id": "c4_ch5_q92",
+    "qNum": 92,
+    "question": "The capacity of a bucket is 87 litres and a tub is 112 l 456 ml (Review Q7). What is the total capacity in millilitres?",
+    "options": [
+      "19,945 ml",
+      "200,456 ml",
+      "199,456 ml",
+      "199,056 ml"
+    ],
+    "answerIndex": 2,
+    "reason": "87 + 112 = 199 l, plus 456 ml → 199,456 ml."
+  },
+  {
+    "id": "c4_ch5_q93",
+    "qNum": 93,
+    "question": "Fatima bought 19 m 61 cm of lace and used 8 m 89 cm (ETEA DM Mardan 2025 #21 pattern). Find the length of remaining lace in metres.",
+    "options": [
+      "10.62 m",
+      "11.28 m",
+      "10.82 m",
+      "10.72 m"
+    ],
+    "answerIndex": 3,
+    "reason": "19.61 − 8.89 = 10.72 m (borrow 1 m = 100 cm: 161 − 89 = 72 cm; 18 − 8 = 10 m)."
+  },
+  {
+    "id": "c4_ch5_q94",
+    "qNum": 94,
+    "question": "Convert 4 m 20 cm and 5 m 70 cm into millimetres respectively (ETEA CT CBT 2025 #52).",
+    "options": [
+      "4,200 mm and 5,700 mm",
+      "42,000 mm and 57,000 mm",
+      "420 mm and 570 mm",
+      "4,020 mm and 5,070 mm"
+    ],
+    "answerIndex": 0,
+    "reason": "420 cm × 10 = 4,200 mm; 570 cm × 10 = 5,700 mm."
+  },
+  {
+    "id": "c4_ch5_q95",
+    "qNum": 95,
+    "question": "One bottle has 3 litres 240 ml and another has 5 litres 350 ml of water (ETEA AT 2025 #84). What is the total water in both bottles?",
+    "options": [
+      "8 litres 490 ml",
+      "8 litres 590 ml",
+      "8 litres 580 ml",
+      "2 litres 110 ml"
+    ],
+    "answerIndex": 1,
+    "reason": "3 + 5 = 8 l; 240 + 350 = 590 ml."
+  },
+  {
+    "id": "c4_ch5_q96",
+    "qNum": 96,
+    "question": "Which of the following equalities is FALSE?",
+    "options": [
+      "1 kg = 1,000 g",
+      "1 l = 1,000 ml",
+      "1 km = 10,000 cm",
+      "1 km = 1,000 m"
+    ],
+    "answerIndex": 2,
+    "reason": "1 km = 1,000 × 100 cm = 100,000 cm (NOT 10,000 cm)."
+  },
+  {
+    "id": "c4_ch5_q97",
+    "qNum": 97,
+    "question": "Convert 12 km into metres (Ex 1 Q2a).",
+    "options": [
+      "1,200 m",
+      "120 m",
+      "120,000 m",
+      "12,000 m"
+    ],
+    "answerIndex": 3,
+    "reason": "12 × 1,000 = 12,000 m."
+  },
+  {
+    "id": "c4_ch5_q98",
+    "qNum": 98,
+    "question": "Convert 88 m into centimetres (Ex 1 Q2c).",
+    "options": [
+      "8,800 cm",
+      "0.88 cm",
+      "880 cm",
+      "88,000 cm"
+    ],
+    "answerIndex": 0,
+    "reason": "88 × 100 = 8,800 cm."
+  },
+  {
+    "id": "c4_ch5_q99",
+    "qNum": 99,
+    "question": "Convert 63 cm into millimetres.",
+    "options": [
+      "6.3 mm",
+      "630 mm",
+      "6,300 mm",
+      "63,000 mm"
+    ],
+    "answerIndex": 1,
+    "reason": "63 × 10 = 630 mm."
+  },
+  {
+    "id": "c4_ch5_q100",
+    "qNum": 100,
+    "question": "Which conversion factor is used to change metres to centimetres?",
+    "options": [
+      "÷ 100",
+      "× 10",
+      "× 100",
+      "× 1,000"
+    ],
+    "answerIndex": 2,
+    "reason": "1 m = 100 cm."
+  },
+  {
+    "id": "c4_ch5_q101",
+    "qNum": 101,
+    "question": "If □ km = 34,000 m, what is □?",
+    "options": [
+      "3,400",
+      "340",
+      "3.4",
+      "34"
+    ],
+    "answerIndex": 3,
+    "reason": "34,000 ÷ 1,000 = 34 km."
+  },
+  {
+    "id": "c4_ch5_q102",
+    "qNum": 102,
+    "question": "Which of the following length conversions is INCORRECT?",
+    "options": [
+      "5 m = 50 cm",
+      "5 km = 5,000 m",
+      "50 m = 5,000 cm",
+      "5 cm = 50 mm"
+    ],
+    "answerIndex": 0,
+    "reason": "5 m = 500 cm, NOT 50 cm."
+  },
+  {
+    "id": "c4_ch5_q103",
+    "qNum": 103,
+    "question": "1 km = ______ mm (ETEA AT 2025 #83).",
+    "options": [
+      "1,000",
+      "1,000,000",
+      "10,000",
+      "100,000"
+    ],
+    "answerIndex": 1,
+    "reason": "1 km = 1,000 m × 100 cm × 10 mm = 1,000,000 mm."
+  },
+  {
+    "id": "c4_ch5_q104",
+    "qNum": 104,
+    "question": "How many millimetres are in 1 metre?",
+    "options": [
+      "10,000 mm",
+      "100 mm",
+      "1,000 mm",
+      "10 mm"
+    ],
+    "answerIndex": 2,
+    "reason": "1 m = 100 cm × 10 mm = 1,000 mm."
+  },
+  {
+    "id": "c4_ch5_q105",
+    "qNum": 105,
+    "question": "How many centimetres are in 1 kilometre?",
+    "options": [
+      "1,000 cm",
+      "10,000 cm",
+      "1,000,000 cm",
+      "100,000 cm"
+    ],
+    "answerIndex": 3,
+    "reason": "1 km = 1,000 × 100 cm = 100,000 cm."
+  },
+  {
+    "id": "c4_ch5_q106",
+    "qNum": 106,
+    "question": "Convert 3.5 metres into millimetres.",
+    "options": [
+      "3,500 mm",
+      "350 mm",
+      "35,000 mm",
+      "35 mm"
+    ],
+    "answerIndex": 0,
+    "reason": "3.5 × 1,000 = 3,500 mm."
+  },
+  {
+    "id": "c4_ch5_q107",
+    "qNum": 107,
+    "question": "Convert 2 km into centimetres.",
+    "options": [
+      "2,000 cm",
+      "200,000 cm",
+      "2,000,000 cm",
+      "20,000 cm"
+    ],
+    "answerIndex": 1,
+    "reason": "2 × 100,000 = 200,000 cm."
+  },
+  {
+    "id": "c4_ch5_q108",
+    "qNum": 108,
+    "question": "Which of the following equals 4,000 mm?",
+    "options": [
+      "4 km",
+      "40 cm",
+      "4 m",
+      "40 m"
+    ],
+    "answerIndex": 2,
+    "reason": "4,000 ÷ 1,000 = 4 m."
+  },
+  {
+    "id": "c4_ch5_q109",
+    "qNum": 109,
+    "question": "Convert 9 km 5 m into metres.",
+    "options": [
+      "95 m",
+      "9,500 m",
+      "9,050 m",
+      "9,005 m"
+    ],
+    "answerIndex": 3,
+    "reason": "9 × 1,000 + 5 = 9,005 m."
+  },
+  {
+    "id": "c4_ch5_q110",
+    "qNum": 110,
+    "question": "Convert 18 m 6 cm into centimetres.",
+    "options": [
+      "1,806 cm",
+      "1,860 cm",
+      "18,006 cm",
+      "186 cm"
+    ],
+    "answerIndex": 0,
+    "reason": "18 × 100 + 6 = 1,806 cm."
+  },
+  {
+    "id": "c4_ch5_q111",
+    "qNum": 111,
+    "question": "Convert 55 cm 2 mm into millimetres (Ex 1 Q2f).",
+    "options": [
+      "57 mm",
+      "552 mm",
+      "5,502 mm",
+      "5,520 mm"
+    ],
+    "answerIndex": 1,
+    "reason": "55 × 10 + 2 = 552 mm."
+  },
+  {
+    "id": "c4_ch5_q112",
+    "qNum": 112,
+    "question": "Which compound length equals 7,040 m?",
+    "options": [
+      "70 km 4 m",
+      "7 km 4 m",
+      "7 km 40 m",
+      "7 km 400 m"
+    ],
+    "answerIndex": 2,
+    "reason": "7,040 = 7×1,000 + 40 = 7 km 40 m."
+  },
+  {
+    "id": "c4_ch5_q113",
+    "qNum": 113,
+    "question": "A student converted 6 km 25 m to 6,250 m. What error did the student make?",
+    "options": [
+      "Subtracted 25 instead of adding",
+      "Multiplied 6 by 100 instead of 1,000",
+      "Used cm instead of m",
+      "Treated 25 m as 250 m (omitted the hundreds placeholder zero)"
+    ],
+    "answerIndex": 3,
+    "reason": "6,000 + 25 = 6,025 m, NOT 6,250 m."
+  },
+  {
+    "id": "c4_ch5_q114",
+    "qNum": 114,
+    "question": "Convert 24 m 9 cm into centimetres.",
+    "options": [
+      "2,409 cm",
+      "24,009 cm",
+      "249 cm",
+      "2,490 cm"
+    ],
+    "answerIndex": 0,
+    "reason": "24 × 100 + 9 = 2,409 cm."
+  },
+  {
+    "id": "c4_ch5_q115",
+    "qNum": 115,
+    "question": "Which unit is MOST suitable to measure the thickness of a coin or the length of an ant?",
+    "options": [
+      "Metre (m)",
+      "Millimetre (mm)",
+      "Centimetre (cm)",
+      "Kilometre (km)"
+    ],
+    "answerIndex": 1,
+    "reason": "Tiny lengths are measured in millimetres (Ex 1 Q1b)."
+  },
+  {
+    "id": "c4_ch5_q116",
+    "qNum": 116,
+    "question": "Which unit is MOST suitable to measure the length of a geometry box?",
+    "options": [
+      "Metre (m)",
+      "Kilometre (km)",
+      "Centimetre (cm)",
+      "Millimetre (mm)"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 95 explicitly lists book, table, and geometry box under centimetres."
+  },
+  {
+    "id": "c4_ch5_q117",
+    "qNum": 117,
+    "question": "Arrange the four metric units of length in DESCENDING order (largest to smallest).",
+    "options": [
+      "mm, cm, m, km",
+      "m, km, cm, mm",
+      "km, cm, m, mm",
+      "km, m, cm, mm"
+    ],
+    "answerIndex": 3,
+    "reason": "1 km > 1 m > 1 cm > 1 mm."
+  },
+  {
+    "id": "c4_ch5_q118",
+    "qNum": 118,
+    "question": "Which of the following is NOT a standard metric unit of length?",
+    "options": [
+      "Litre",
+      "Millimetre",
+      "Kilometre",
+      "Centimetre"
+    ],
+    "answerIndex": 0,
+    "reason": "Litre measures capacity, not length."
+  },
+  {
+    "id": "c4_ch5_q119",
+    "qNum": 119,
+    "question": "The distance between Islamabad and Peshawar is measured in:",
+    "options": [
+      "Centimetres (cm)",
+      "Kilometres (km)",
+      "Metres (m)",
+      "Millimetres (mm)"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 95: Distance between two places is measured in kilometres."
+  },
+  {
+    "id": "c4_ch5_q120",
+    "qNum": 120,
+    "question": "Which object is LEAST likely to be measured in kilometres?",
+    "options": [
+      "Distance between two towns",
+      "Length of a motorway",
+      "Height of a classroom door",
+      "Length of a river"
+    ],
+    "answerIndex": 2,
+    "reason": "Classroom door height is ~2 m, not kilometres."
+  },
+  {
+    "id": "c4_ch5_q121",
+    "qNum": 121,
+    "question": "Convert 65 kg into grams (Ex 3 Q1a).",
+    "options": [
+      "650,000 g",
+      "650 g",
+      "6,500 g",
+      "65,000 g"
+    ],
+    "answerIndex": 3,
+    "reason": "65 × 1,000 = 65,000 g."
+  },
+  {
+    "id": "c4_ch5_q122",
+    "qNum": 122,
+    "question": "Convert 89 g into milligrams (Ex 3 Q1c).",
+    "options": [
+      "89,000 mg",
+      "8,900 mg",
+      "890 mg",
+      "890,000 mg"
+    ],
+    "answerIndex": 0,
+    "reason": "89 × 1,000 = 89,000 mg."
+  },
+  {
+    "id": "c4_ch5_q123",
+    "qNum": 123,
+    "question": "How many milligrams are in 1 kilogram?",
+    "options": [
+      "1,000 mg",
+      "1,000,000 mg",
+      "10,000 mg",
+      "100,000 mg"
+    ],
+    "answerIndex": 1,
+    "reason": "1 kg = 1,000 g × 1,000 mg = 1,000,000 mg."
+  },
+  {
+    "id": "c4_ch5_q124",
+    "qNum": 124,
+    "question": "Convert 0.5 g into milligrams (Review Q2e).",
+    "options": [
+      "5 mg",
+      "50 mg",
+      "500 mg",
+      "5,000 mg"
+    ],
+    "answerIndex": 2,
+    "reason": "0.5 × 1,000 = 500 mg."
+  },
+  {
+    "id": "c4_ch5_q125",
+    "qNum": 125,
+    "question": "Which unit is best for measuring the mass of a single grain of wheat?",
+    "options": [
+      "Kilogram (kg)",
+      "Litre (L)",
+      "Gram (g)",
+      "Milligram (mg)"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Fact (p. 101): beads, grain of wheat, medicines → mg."
+  },
+  {
+    "id": "c4_ch5_q126",
+    "qNum": 126,
+    "question": "Convert 203 grams into milligrams (ETEA PET CBT 2025 #35).",
+    "options": [
+      "203,000 mg",
+      "0.203 mg",
+      "2,030 mg",
+      "20,300 mg"
+    ],
+    "answerIndex": 0,
+    "reason": "203 × 1,000 = 203,000 mg."
+  },
+  {
+    "id": "c4_ch5_q127",
+    "qNum": 127,
+    "question": "45 g + 12 mg = ______ mg (p. 103 & ETEA PST 2022 #50!).",
+    "options": [
+      "4,512 mg",
+      "45,012 mg",
+      "462 mg",
+      "45,120 mg"
+    ],
+    "answerIndex": 1,
+    "reason": "45 × 1,000 + 12 = 45,012 mg."
+  },
+  {
+    "id": "c4_ch5_q128",
+    "qNum": 128,
+    "question": "Convert 23 kg 139 g into grams (Ex 3 Q1b).",
+    "options": [
+      "23,039 g",
+      "231,390 g",
+      "23,139 g",
+      "2,339 g"
+    ],
+    "answerIndex": 2,
+    "reason": "23 × 1,000 + 139 = 23,139 g."
+  },
+  {
+    "id": "c4_ch5_q129",
+    "qNum": 129,
+    "question": "Convert 43 g 699 mg into milligrams (Ex 3 Q1d).",
+    "options": [
+      "43,069 mg",
+      "436,990 mg",
+      "4,399 mg",
+      "43,699 mg"
+    ],
+    "answerIndex": 3,
+    "reason": "43 × 1,000 + 699 = 43,699 mg."
+  },
+  {
+    "id": "c4_ch5_q130",
+    "qNum": 130,
+    "question": "Convert 8 kg 9 g into grams.",
+    "options": [
+      "8,009 g",
+      "89 g",
+      "8,090 g",
+      "8,900 g"
+    ],
+    "answerIndex": 0,
+    "reason": "8 × 1,000 + 9 = 8,009 g."
+  },
+  {
+    "id": "c4_ch5_q131",
+    "qNum": 131,
+    "question": "Which compound mass is equal to 34,075 g?",
+    "options": [
+      "340 kg 75 g",
+      "34 kg 75 g",
+      "3 kg 475 g",
+      "34 kg 750 g"
+    ],
+    "answerIndex": 1,
+    "reason": "34,075 = 34×1,000 + 75 = 34 kg 75 g."
+  },
+  {
+    "id": "c4_ch5_q132",
+    "qNum": 132,
+    "question": "Convert 12 g 5 mg into milligrams.",
+    "options": [
+      "12,050 mg",
+      "1,205 mg",
+      "12,005 mg",
+      "12,500 mg"
+    ],
+    "answerIndex": 2,
+    "reason": "12 × 1,000 + 5 = 12,005 mg."
+  },
+  {
+    "id": "c4_ch5_q133",
+    "qNum": 133,
+    "question": "Litre is the standard unit of ______ (ETEA PST Mardan 2025 #66!).",
+    "options": [
+      "Mass",
+      "Time",
+      "Length",
+      "Capacity"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 106: We use the unit of litre to find capacity."
+  },
+  {
+    "id": "c4_ch5_q134",
+    "qNum": 134,
+    "question": "Convert 74 litres into millilitres (Ex 4 Q1b).",
+    "options": [
+      "74,000 ml",
+      "740,000 ml",
+      "7,400 ml",
+      "740 ml"
+    ],
+    "answerIndex": 0,
+    "reason": "74 × 1,000 = 74,000 ml."
+  },
+  {
+    "id": "c4_ch5_q135",
+    "qNum": 135,
+    "question": "Convert 1.6 litres into millilitres (Ex 4 Q1f).",
+    "options": [
+      "16 ml",
+      "1,600 ml",
+      "16,000 ml",
+      "160 ml"
+    ],
+    "answerIndex": 1,
+    "reason": "1.6 × 1,000 = 1,600 ml."
+  },
+  {
+    "id": "c4_ch5_q136",
+    "qNum": 136,
+    "question": "Which container's capacity is best measured in millilitres (mL)?",
+    "options": [
+      "An oil tanker",
+      "A swimming pool",
+      "A teacup",
+      "A water storage tank"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 107: Small containers (glass, cup) → mL."
+  },
+  {
+    "id": "c4_ch5_q137",
+    "qNum": 137,
+    "question": "How many 250 mL glasses can be completely filled from a 2-litre jug?",
+    "options": [
+      "4 glasses",
+      "10 glasses",
+      "6 glasses",
+      "8 glasses"
+    ],
+    "answerIndex": 3,
+    "reason": "2 l = 2,000 ml; 2,000 ÷ 250 = 8 glasses."
+  },
+  {
+    "id": "c4_ch5_q138",
+    "qNum": 138,
+    "question": "Convert 90 litres into millilitres (Ex 4 Q1d).",
+    "options": [
+      "90,000 ml",
+      "900,000 ml",
+      "9,000 ml",
+      "900 ml"
+    ],
+    "answerIndex": 0,
+    "reason": "90 × 1,000 = 90,000 ml."
+  },
+  {
+    "id": "c4_ch5_q139",
+    "qNum": 139,
+    "question": "Convert 6.8 km into metres.",
+    "options": [
+      "68,000 m",
+      "6,800 m",
+      "680 m",
+      "68 m"
+    ],
+    "answerIndex": 1,
+    "reason": "6.8 × 1,000 = 6,800 m."
+  },
+  {
+    "id": "c4_ch5_q140",
+    "qNum": 140,
+    "question": "Convert 5.3 m into centimetres.",
+    "options": [
+      "0.53 cm",
+      "5,300 cm",
+      "530 cm",
+      "53 cm"
+    ],
+    "answerIndex": 2,
+    "reason": "5.3 × 100 = 530 cm."
+  },
+  {
+    "id": "c4_ch5_q141",
+    "qNum": 141,
+    "question": "Convert 8.4 cm into millimetres.",
+    "options": [
+      "0.84 mm",
+      "840 mm",
+      "8.4 mm",
+      "84 mm"
+    ],
+    "answerIndex": 3,
+    "reason": "8.4 × 10 = 84 mm."
+  },
+  {
+    "id": "c4_ch5_q142",
+    "qNum": 142,
+    "question": "Convert 2.9 kg into grams.",
+    "options": [
+      "2,900 g",
+      "29 g",
+      "290 g",
+      "29,000 g"
+    ],
+    "answerIndex": 0,
+    "reason": "2.9 × 1,000 = 2,900 g."
+  },
+  {
+    "id": "c4_ch5_q143",
+    "qNum": 143,
+    "question": "Convert 0.4 l into millilitres.",
+    "options": [
+      "40 ml",
+      "400 ml",
+      "4 ml",
+      "4,000 ml"
+    ],
+    "answerIndex": 1,
+    "reason": "0.4 × 1,000 = 400 ml."
+  },
+  {
+    "id": "c4_ch5_q144",
+    "qNum": 144,
+    "question": "Which of the following conversions is INCORRECT?",
+    "options": [
+      "3.6 km = 3,600 m",
+      "3.6 l = 3,600 ml",
+      "3.6 m = 3,600 cm",
+      "3.6 kg = 3,600 g"
+    ],
+    "answerIndex": 2,
+    "reason": "1 m = 100 cm (not 1,000), so 3.6 m = 360 cm!"
+  },
+  {
+    "id": "c4_ch5_q145",
+    "qNum": 145,
+    "question": "The length of a rod is 250 cm. What is its length in metres (ETEA PST Hazara 2025 #56)?",
+    "options": [
+      "25 m",
+      "0.025 m",
+      "0.25 m",
+      "2.5 m"
+    ],
+    "answerIndex": 3,
+    "reason": "250 ÷ 100 = 2.5 m."
+  },
+  {
+    "id": "c4_ch5_q146",
+    "qNum": 146,
+    "question": "Convert 750 mL into litres.",
+    "options": [
+      "0.75 L",
+      "0.075 L",
+      "7.5 L",
+      "75 L"
+    ],
+    "answerIndex": 0,
+    "reason": "750 ÷ 1,000 = 0.75 L."
+  },
+  {
+    "id": "c4_ch5_q147",
+    "qNum": 147,
+    "question": "Convert 7.5 mm into metres (ETEA CT Bannu 2022 #12).",
+    "options": [
+      "0.075 m",
+      "0.0075 m",
+      "0.75 m",
+      "75 m"
+    ],
+    "answerIndex": 1,
+    "reason": "7.5 ÷ 1,000 = 0.0075 m."
+  },
+  {
+    "id": "c4_ch5_q148",
+    "qNum": 148,
+    "question": "Convert 1.7 cm into metres (ETEA PST CBT 2025 #24).",
+    "options": [
+      "0.0017 m",
+      "0.17 m",
+      "0.017 m",
+      "17 m"
+    ],
+    "answerIndex": 2,
+    "reason": "1.7 ÷ 100 = 0.017 m."
+  },
+  {
+    "id": "c4_ch5_q149",
+    "qNum": 149,
+    "question": "Convert 3,450 g into kilograms.",
+    "options": [
+      "0.345 kg",
+      "34.5 kg",
+      "345 kg",
+      "3.45 kg"
+    ],
+    "answerIndex": 3,
+    "reason": "3,450 ÷ 1,000 = 3.45 kg."
+  },
+  {
+    "id": "c4_ch5_q150",
+    "qNum": 150,
+    "question": "To convert from a SMALLER metric unit to a LARGER metric unit, we always:",
+    "options": [
+      "Divide by the conversion factor",
+      "Add the conversion factor",
+      "Multiply by the conversion factor",
+      "Subtract the conversion factor"
+    ],
+    "answerIndex": 0,
+    "reason": "Smaller → larger requires dividing (e.g., cm→m: ÷100)."
+  },
+  {
+    "id": "c4_ch5_q151",
+    "qNum": 151,
+    "question": "Solve: 3 kg 100 g + 1 kg 150 g (ETEA Qari/Qaria #17).",
+    "options": [
+      "5 kg 250 g",
+      "4 kg 250 g",
+      "4 kg 150 g",
+      "4 kg 50 g"
+    ],
+    "answerIndex": 1,
+    "reason": "3+1=4 kg; 100+150=250 g."
+  },
+  {
+    "id": "c4_ch5_q152",
+    "qNum": 152,
+    "question": "Solve: 98 l 788 ml − 45 l 659 ml (Review Q4e).",
+    "options": [
+      "53 l 229 ml",
+      "52 l 129 ml",
+      "53 l 129 ml",
+      "53 l 139 ml"
+    ],
+    "answerIndex": 2,
+    "reason": "98−45=53 l; 788−659=129 ml."
+  },
+  {
+    "id": "c4_ch5_q153",
+    "qNum": 153,
+    "question": "Solve: 84 kg 711 g − 75 kg 680 g (Review Q4c).",
+    "options": [
+      "11 kg 31 g",
+      "9 kg 69 g",
+      "9 kg 131 g",
+      "9 kg 31 g"
+    ],
+    "answerIndex": 3,
+    "reason": "84−75=9 kg; 711−680=31 g."
+  },
+  {
+    "id": "c4_ch5_q154",
+    "qNum": 154,
+    "question": "Solve: 4.5 m + 2.8 m (Review Q3b).",
+    "options": [
+      "7.3 m",
+      "7.13 m",
+      "6.13 m",
+      "6.3 m"
+    ],
+    "answerIndex": 0,
+    "reason": "4.5 + 2.8 = 7.3 m."
+  },
+  {
+    "id": "c4_ch5_q155",
+    "qNum": 155,
+    "question": "Solve: 34 l 200 ml + 92 l (Ex 5 Q1d).",
+    "options": [
+      "126 l 292 ml",
+      "126 l 200 ml",
+      "34 l 292 ml",
+      "116 l 200 ml"
+    ],
+    "answerIndex": 1,
+    "reason": "Add litres to litres: 34 + 92 = 126 l, plus 200 ml."
+  },
+  {
+    "id": "c4_ch5_q156",
+    "qNum": 156,
+    "question": "Why can you NOT directly subtract 12 mg from 25 g to get 13?",
+    "options": [
+      "Because 12 is smaller than 25",
+      "Because grams are smaller than milligrams",
+      "Because they are in different units (must convert 25 g to 25,000 mg first)",
+      "Because mg cannot be subtracted"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Fact: Always convert to the SAME unit before adding/ subtracting."
+  },
+  {
+    "id": "c4_ch5_q157",
+    "qNum": 157,
+    "question": "Solve: 4 m 75 cm + 3 m 65 cm.",
+    "options": [
+      "8 m 140 cm",
+      "7 m 40 cm",
+      "7 m 140 m",
+      "8 m 40 cm"
+    ],
+    "answerIndex": 3,
+    "reason": "75+65 = 140 cm = 1 m 40 cm; 4+3+1 = 8 m → 8 m 40 cm."
+  },
+  {
+    "id": "c4_ch5_q158",
+    "qNum": 158,
+    "question": "Solve: 5 km 200 m − 2 km 650 m.",
+    "options": [
+      "2 km 550 m",
+      "2 km 450 m",
+      "3 km 450 m",
+      "3 km 550 m"
+    ],
+    "answerIndex": 0,
+    "reason": "Borrow 1 km = 1,000 m: 1,200−650 = 550 m; 4−2 = 2 km."
+  },
+  {
+    "id": "c4_ch5_q159",
+    "qNum": 159,
+    "question": "Solve: 6 kg 800 g + 4 kg 500 g.",
+    "options": [
+      "10 kg 130 g",
+      "11 kg 300 g",
+      "10 kg 300 g",
+      "11 kg 1,300 g"
+    ],
+    "answerIndex": 1,
+    "reason": "800+500 = 1,300 g = 1 kg 300 g; 6+4+1 = 11 kg."
+  },
+  {
+    "id": "c4_ch5_q160",
+    "qNum": 160,
+    "question": "Solve: 10 l 150 ml − 4 l 400 ml.",
+    "options": [
+      "5 l 250 ml",
+      "6 l 750 ml",
+      "5 l 750 ml",
+      "6 l 250 ml"
+    ],
+    "answerIndex": 2,
+    "reason": "Borrow 1 l = 1,000 ml: 1,150−400 = 750 ml; 9−4 = 5 l."
+  },
+  {
+    "id": "c4_ch5_q161",
+    "qNum": 161,
+    "question": "When borrowing 1 metre in a metres-and-centimetres subtraction, how many centimetres are added to the cm column?",
+    "options": [
+      "60 cm",
+      "1,000 cm",
+      "10 cm",
+      "100 cm"
+    ],
+    "answerIndex": 3,
+    "reason": "1 m = 100 cm (unlike time which borrows 60!)."
+  },
+  {
+    "id": "c4_ch5_q162",
+    "qNum": 162,
+    "question": "Solve: 8 cm 7 mm + 4 cm 6 mm.",
+    "options": [
+      "13 cm 3 mm",
+      "12 cm 3 mm",
+      "13 cm 13 mm",
+      "12 cm 13 m"
+    ],
+    "answerIndex": 0,
+    "reason": "7+6 = 13 mm = 1 cm 3 mm; 8+4+1 = 13 cm."
+  },
+  {
+    "id": "c4_ch5_q163",
+    "qNum": 163,
+    "question": "A rope is 4 m long. If 125 cm is cut off, how many centimetres of rope remain?",
+    "options": [
+      "121 cm",
+      "275 cm",
+      "375 cm",
+      "2,750 cm"
+    ],
+    "answerIndex": 1,
+    "reason": "4 m = 400 cm → 400 − 125 = 275 cm."
+  },
+  {
+    "id": "c4_ch5_q164",
+    "qNum": 164,
+    "question": "A bag holds 3 kg of rice. If 750 g is used for cooking, how many grams of rice remain?",
+    "options": [
+      "747 g",
+      "2,350 g",
+      "2,250 g",
+      "2,750 g"
+    ],
+    "answerIndex": 2,
+    "reason": "3 kg = 3,000 g → 3,000 − 750 = 2,250 g."
+  },
+  {
+    "id": "c4_ch5_q165",
+    "qNum": 165,
+    "question": "A bottle has 1.5 L of juice. If Sara drinks 350 mL, how many millilitres are left?",
+    "options": [
+      "1,250 mL",
+      "115 mL",
+      "1,050 mL",
+      "1,150 mL"
+    ],
+    "answerIndex": 3,
+    "reason": "1.5 L = 1,500 mL → 1,500 − 350 = 1,150 mL."
+  },
+  {
+    "id": "c4_ch5_q166",
+    "qNum": 166,
+    "question": "Two pieces of wire measure 1.8 m and 65 cm. What is their total length in centimetres?",
+    "options": [
+      "245 cm",
+      "83 cm",
+      "2.45 cm",
+      "1,865 cm"
+    ],
+    "answerIndex": 0,
+    "reason": "1.8 m = 180 cm → 180 + 65 = 245 cm."
+  },
+  {
+    "id": "c4_ch5_q167",
+    "qNum": 167,
+    "question": "A packet of tea weighs 500 g and a jar of honey weighs 1.2 kg. What is their combined mass in grams?",
+    "options": [
+      "620 g",
+      "1,700 g",
+      "1,250 g",
+      "17,000 g"
+    ],
+    "answerIndex": 1,
+    "reason": "1.2 kg = 1,200 g → 1,200 + 500 = 1,700 g."
+  },
+  {
+    "id": "c4_ch5_q168",
+    "qNum": 168,
+    "question": "A car travels 3.4 km in the morning and 850 m in the afternoon. What is the total distance in metres?",
+    "options": [
+      "3,485 m",
+      "4,150 m",
+      "4,250 m",
+      "1,190 m"
+    ],
+    "answerIndex": 2,
+    "reason": "3.4 km = 3,400 m → 3,400 + 850 = 4,250 m."
+  }
+]

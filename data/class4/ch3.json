@@ -1,0 +1,2199 @@
+[
+  {
+    "id": "c4_ch3_q1",
+    "qNum": 1,
+    "question": "Danyal designed a garden in his home. On one tenth of the garden he grew roses. On the remaining part he grew other plants. On what part of the garden did he grow the other plants?",
+    "options": [
+      "9/10",
+      "1/10",
+      "8/10",
+      "10/9"
+    ],
+    "answerIndex": 0,
+    "reason": "Whole garden = 1 = 10/10; remaining part = 10/10 − 1/10 = 9/10."
+  },
+  {
+    "id": "c4_ch3_q2",
+    "qNum": 2,
+    "question": "In Danyal's garden (1/10 roses, 9/10 other plants), how much MORE of the garden has other plants than roses (in simplest form)?",
+    "options": [
+      "3/5",
+      "4/5",
+      "9/10",
+      "7/10"
+    ],
+    "answerIndex": 1,
+    "reason": "9/10 − 1/10 = 8/10 = 4/5."
+  },
+  {
+    "id": "c4_ch3_q3",
+    "qNum": 3,
+    "question": "A farmer planted wheat on 3/8 of his field and vegetables on the remaining part. What fraction of the field has vegetables?",
+    "options": [
+      "3/8",
+      "4/8",
+      "5/8",
+      "5/3"
+    ],
+    "answerIndex": 2,
+    "reason": "1 − 3/8 = 8/8 − 3/8 = 5/8."
+  },
+  {
+    "id": "c4_ch3_q4",
+    "qNum": 4,
+    "question": "A tank is 2/7 filled with water. What fraction of the tank is EMPTY?",
+    "options": [
+      "2/7",
+      "4/7",
+      "6/7",
+      "5/7"
+    ],
+    "answerIndex": 3,
+    "reason": "1 − 2/7 = 5/7."
+  },
+  {
+    "id": "c4_ch3_q5",
+    "qNum": 5,
+    "question": "Komal reads 3/4 pages of the book and Waleed reads 1/4 pages of the book. What do you think which types of fractions are these?",
+    "options": [
+      "Like fractions",
+      "Improper fractions",
+      "Mixed numbers",
+      "Unlike fractions"
+    ],
+    "answerIndex": 0,
+    "reason": "Both 3/4 and 1/4 have the same denominator (4) → like fractions."
+  },
+  {
+    "id": "c4_ch3_q6",
+    "qNum": 6,
+    "question": "Separate the like and unlike fractions (p. 52 Try Yourself): a) 1/8, 3/8; b) 4/5, 7/11, 1/9; c) 3/7, 4/5; d) 4/6, 5/6, 1/6. Which pairs/groups are LIKE fractions?",
+    "options": [
+      "a), c), and d)",
+      "a) and d) only",
+      "b) and c) only",
+      "All four"
+    ],
+    "answerIndex": 1,
+    "reason": "a) shares denominator 8 and d) shares denominator 6; b) and c) have different denominators."
+  },
+  {
+    "id": "c4_ch3_q7",
+    "qNum": 7,
+    "question": "On p. 51, the textbook lists 2/7, 4/7, and 6/7 as like fractions (while the middle pie diagram misprints 3/7). Why are all of them like fractions?",
+    "options": [
+      "Because 7 is a prime number",
+      "Because they all have even numerators",
+      "Because they all share the same denominator, 7",
+      "Because their numerators are smaller than 7"
+    ],
+    "answerIndex": 2,
+    "reason": "Like fractions are defined solely by having the same denominator (p. 51 diagram typo 3/7 vs text 4/7 flagged verify)."
+  },
+  {
+    "id": "c4_ch3_q8",
+    "qNum": 8,
+    "question": "Which of the following groups is a set of UNLIKE fractions?",
+    "options": [
+      "2/9, 5/9, 7/9",
+      "4/6, 5/6, 1/6",
+      "1/8, 3/8",
+      "3/7, 4/5"
+    ],
+    "answerIndex": 3,
+    "reason": "3/7 and 4/5 have different denominators (7 and 5)."
+  },
+  {
+    "id": "c4_ch3_q9",
+    "qNum": 9,
+    "question": "Which fraction is a LIKE fraction to 5/12?",
+    "options": [
+      "11/12",
+      "12/5",
+      "5/6",
+      "5/11"
+    ],
+    "answerIndex": 0,
+    "reason": "Like fractions must have the same denominator (12), not the same numerator."
+  },
+  {
+    "id": "c4_ch3_q10",
+    "qNum": 10,
+    "question": "Which of the following is NOT a set of like fractions?",
+    "options": [
+      "2/10, 7/10, 9/10",
+      "4/9, 4/7, 4/5",
+      "3/11, 5/11, 9/11",
+      "1/14, 6/14, 13/14"
+    ],
+    "answerIndex": 1,
+    "reason": "4/9, 4/7, 4/5 share the same numerator, NOT the same denominator, so they are unlike fractions."
+  },
+  {
+    "id": "c4_ch3_q11",
+    "qNum": 11,
+    "question": "Hadia and Muaz have 2 pizzas of the same size. Hadia cut her pizza into two equal pieces and ate one piece of it. Muaz cut his pizza into 5 equal pieces and ate 3 pieces of it. Who ate more?",
+    "options": [
+      "Cannot be compared",
+      "Hadia (1/2 > 3/5)",
+      "Muaz (3/5 = 6/10 > 5/10 = 1/2)",
+      "Both ate the same amount"
+    ],
+    "answerIndex": 2,
+    "reason": "1/2 = 5/10 and 3/5 = 6/10; 6/10 > 5/10, so Muaz ate more."
+  },
+  {
+    "id": "c4_ch3_q12",
+    "qNum": 12,
+    "question": "Compare the fractions from p. 53 Try Yourself (d): 7/8 ___ 2/4.",
+    "options": [
+      "≤",
+      "=",
+      "<",
+      ">"
+    ],
+    "answerIndex": 3,
+    "reason": "2/4 = 4/8, and 7/8 > 4/8."
+  },
+  {
+    "id": "c4_ch3_q13",
+    "qNum": 13,
+    "question": "Which of the following comparisons is INCORRECT?",
+    "options": [
+      "9/10 < 2/5",
+      "6/7 > 2/9",
+      "1/4 < 3/5",
+      "7/8 > 2/4"
+    ],
+    "answerIndex": 0,
+    "reason": "2/5 = 4/10, so 9/10 > 2/5 (not <)."
+  },
+  {
+    "id": "c4_ch3_q14",
+    "qNum": 14,
+    "question": "Which fraction is NOT equivalent to 3/5?",
+    "options": [
+      "15/25",
+      "12/15",
+      "9/15",
+      "6/10"
+    ],
+    "answerIndex": 1,
+    "reason": "12/15 simplifies to 4/5 ≠ 3/5."
+  },
+  {
+    "id": "c4_ch3_q15",
+    "qNum": 15,
+    "question": "Asad has 18 candies. He eats 6 candies i.e. 6/18 candies. Write this fraction in simplest form?",
+    "options": [
+      "2/6",
+      "1/2",
+      "1/3",
+      "3/9"
+    ],
+    "answerIndex": 2,
+    "reason": "Divide numerator and denominator by 6: 6/18 = 1/3."
+  },
+  {
+    "id": "c4_ch3_q16",
+    "qNum": 16,
+    "question": "Hamid solves 5 questions out of 10 (5/10). What is the simplest form of 5/10, and what common factor did we divide by?",
+    "options": [
+      "1/5 (divided by 5)",
+      "5/2 (divided by 5)",
+      "1/2 (divided by 2)",
+      "1/2 (divided by 5)"
+    ],
+    "answerIndex": 3,
+    "reason": "5 ÷ 5 = 1, 10 ÷ 5 = 2 → 1/2."
+  },
+  {
+    "id": "c4_ch3_q17",
+    "qNum": 17,
+    "question": "Write 30/45 in its simplest form (Exercise 1 Q3c).",
+    "options": [
+      "2/3",
+      "10/15",
+      "3/5",
+      "6/9"
+    ],
+    "answerIndex": 0,
+    "reason": "Divide by HCF(30, 45) = 15 → 30/45 = 2/3."
+  },
+  {
+    "id": "c4_ch3_q18",
+    "qNum": 18,
+    "question": "Which of the following fractions is ALREADY in its simplest (lowest) form?",
+    "options": [
+      "22/33",
+      "9/19",
+      "14/20",
+      "17/51"
+    ],
+    "answerIndex": 1,
+    "reason": "HCF(9, 19) = 1; others simplify to 1/3, 2/3, and 7/10 (Review Q4)."
+  },
+  {
+    "id": "c4_ch3_q19",
+    "qNum": 19,
+    "question": "Subhan has two packs of juice. He drinks one full pack and other half. How can we write it in fraction form (as a mixed number)?",
+    "options": [
+      "1/2",
+      "2 1/2",
+      "1 1/2",
+      "1 1/4"
+    ],
+    "answerIndex": 2,
+    "reason": "1 + 1/2 = 1 1/2 (mixed number, p. 56)."
+  },
+  {
+    "id": "c4_ch3_q20",
+    "qNum": 20,
+    "question": "Ali has three full and one half pizza. How can we write this in mixed number form?",
+    "options": [
+      "2 1/3",
+      "1 3/2",
+      "3/2",
+      "3 1/2"
+    ],
+    "answerIndex": 3,
+    "reason": "Three full + one half = 3 + 1/2 = 3 1/2."
+  },
+  {
+    "id": "c4_ch3_q21",
+    "qNum": 21,
+    "question": "A mixed number like 1 1/2 consists of:",
+    "options": [
+      "A whole number and a proper fraction",
+      "Two proper fractions",
+      "Two unit fractions",
+      "A whole number and an improper fraction"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Fact (p. 56): A mixed number consists of a whole number and a proper fraction."
+  },
+  {
+    "id": "c4_ch3_q22",
+    "qNum": 22,
+    "question": "Which of the following is BOTH a unit fraction AND a proper fraction?",
+    "options": [
+      "6/1",
+      "1/6",
+      "3/6",
+      "1 1/6"
+    ],
+    "answerIndex": 1,
+    "reason": "1/6 has numerator 1 (unit) and 1 < 6 (proper)."
+  },
+  {
+    "id": "c4_ch3_q23",
+    "qNum": 23,
+    "question": "Which of the following is an IMPROPER fraction according to p. 56?",
+    "options": [
+      "1/9",
+      "8/9",
+      "9/9",
+      "1 1/9"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 56 Key Fact: when numerator equals or exceeds denominator (like 3/3 or 9/9), it is an improper fraction."
+  },
+  {
+    "id": "c4_ch3_q24",
+    "qNum": 24,
+    "question": "Which of the following is NOT a valid mixed number?",
+    "options": [
+      "2 3/5",
+      "11 1/2",
+      "3 4/7",
+      "2 5/3"
+    ],
+    "answerIndex": 3,
+    "reason": "In 2 5/3, the fractional part 5/3 is improper instead of proper."
+  },
+  {
+    "id": "c4_ch3_q25",
+    "qNum": 25,
+    "question": "Waheed covers a distance of 7/3 kilometres from his school to his home. Write the distance in mixed number.",
+    "options": [
+      "2 1/3",
+      "2 2/3",
+      "3 1/2",
+      "1 2/3"
+    ],
+    "answerIndex": 0,
+    "reason": "7 ÷ 3 = 2 R 1 → 2 1/3 km."
+  },
+  {
+    "id": "c4_ch3_q26",
+    "qNum": 26,
+    "question": "Ahmad plays 2 1/3 hours in the garden daily. Convert the mixed number into an improper fraction.",
+    "options": [
+      "5/3",
+      "7/3",
+      "7/2",
+      "6/3"
+    ],
+    "answerIndex": 1,
+    "reason": "(2 × 3 + 1)/3 = 7/3."
+  },
+  {
+    "id": "c4_ch3_q27",
+    "qNum": 27,
+    "question": "Convert 9/4 and 11/6 into mixed numbers (p. 57 Try Yourself).",
+    "options": [
+      "1 5/4 and 1 5/6",
+      "2 3/4 and 1 5/6",
+      "2 1/4 and 1 5/6",
+      "2 1/4 and 2 1/6"
+    ],
+    "answerIndex": 2,
+    "reason": "9 ÷ 4 = 2 R 1 → 2 1/4; 11 ÷ 6 = 1 R 5 → 1 5/6."
+  },
+  {
+    "id": "c4_ch3_q28",
+    "qNum": 28,
+    "question": "Convert 4 1/4 into an improper fraction (p. 58 Try Yourself).",
+    "options": [
+      "16/4",
+      "17/5",
+      "9/4",
+      "17/4"
+    ],
+    "answerIndex": 3,
+    "reason": "(4 × 4 + 1)/4 = 17/4."
+  },
+  {
+    "id": "c4_ch3_q29",
+    "qNum": 29,
+    "question": "Convert the improper fraction 20/9 into a mixed number (Exercise 1 Q5d).",
+    "options": [
+      "2 2/9",
+      "2 1/9",
+      "1 11/9",
+      "3 2/9"
+    ],
+    "answerIndex": 0,
+    "reason": "20 ÷ 9 = 2 R 2 → 2 2/9."
+  },
+  {
+    "id": "c4_ch3_q30",
+    "qNum": 30,
+    "question": "Convert 7 5/6 into an improper fraction (Exercise 1 Q6b).",
+    "options": [
+      "42/6",
+      "47/6",
+      "47/5",
+      "41/6"
+    ],
+    "answerIndex": 1,
+    "reason": "(7 × 6 + 5)/6 = 47/6."
+  },
+  {
+    "id": "c4_ch3_q31",
+    "qNum": 31,
+    "question": "Ali, Faisal and Kamal invest in a business. Ali's share is 2/3, Faisal's share is 1/2 and Kamal's share is 1/4. Write their shares in descending order.",
+    "options": [
+      "1/4, 1/2, 2/3",
+      "1/2, 2/3, 1/4",
+      "2/3, 1/2, 1/4",
+      "2/3, 1/4, 1/2"
+    ],
+    "answerIndex": 2,
+    "reason": "Common denominator 12: 8/12 > 6/12 > 3/12 → 2/3, 1/2, 1/4."
+  },
+  {
+    "id": "c4_ch3_q32",
+    "qNum": 32,
+    "question": "From the p. 59 Try It! Challenge: 'I am a mixed number between 2 and 10. I am nearer to 8 than 4. If you separate my fractional part then I am an odd number.' Which of the following satisfies ALL clues?",
+    "options": [
+      "8 1/2",
+      "3 1/4",
+      "5 1/2",
+      "7 1/2"
+    ],
+    "answerIndex": 3,
+    "reason": "7 1/2 is between 2 and 10, closer to 8 (0.5 away) than 4 (3.5 away), and its whole part 7 is odd (9 1/2 also works; 5 1/2 is closer to 4, 8 is even, 3 is closer to 4)."
+  },
+  {
+    "id": "c4_ch3_q33",
+    "qNum": 33,
+    "question": "Arrange 3/5, 3/9, 3/7 in ASCENDING order.",
+    "options": [
+      "3/9, 3/7, 3/5",
+      "3/7, 3/9, 3/5",
+      "3/5, 3/7, 3/9",
+      "3/9, 3/5, 3/7"
+    ],
+    "answerIndex": 0,
+    "reason": "Same numerator 3: larger denominator = smaller fraction → 3/9 < 3/7 < 3/5."
+  },
+  {
+    "id": "c4_ch3_q34",
+    "qNum": 34,
+    "question": "Arrange 3/4, 1/3, 6/7 in DESCENDING order.",
+    "options": [
+      "6/7, 1/3, 3/4",
+      "6/7, 3/4, 1/3",
+      "1/3, 3/4, 6/7",
+      "3/4, 6/7, 1/3"
+    ],
+    "answerIndex": 1,
+    "reason": "6/7 ≈ 0.857 > 3/4 = 0.75 > 1/3 ≈ 0.333."
+  },
+  {
+    "id": "c4_ch3_q35",
+    "qNum": 35,
+    "question": "Shehzad walks 5/7 kilometres on Saturday and 2/7 kilometres on Sunday. How many kilometres does he walk in two days?",
+    "options": [
+      "7/14 km",
+      "3/7 km",
+      "1 km",
+      "10/7 km"
+    ],
+    "answerIndex": 2,
+    "reason": "5/7 + 2/7 = 7/7 = 1 km."
+  },
+  {
+    "id": "c4_ch3_q36",
+    "qNum": 36,
+    "question": "Faria buys 9/10 metres of ribbon for her shirt and 7/10 metres of ribbon for her scarf. How much more ribbon does she buy for the shirt?",
+    "options": [
+      "16/10 m",
+      "2/20 m",
+      "3/10 m",
+      "2/10 m (or 1/5 m)"
+    ],
+    "answerIndex": 3,
+    "reason": "9/10 − 7/10 = 2/10 m = 1/5 m."
+  },
+  {
+    "id": "c4_ch3_q37",
+    "qNum": 37,
+    "question": "Maryam wants to make three kinds of biscuits. She needs 2/7 cups of flour for the first kind, 5/7 cups of flour for the second kind, and 3/7 cups of flour for the third kind. How many cups of flour will she need to make the three kinds of biscuits?",
+    "options": [
+      "10/7 cups (or 1 3/7 cups)",
+      "1 2/7 cups",
+      "10/21 cups",
+      "1 cup"
+    ],
+    "answerIndex": 0,
+    "reason": "2/7 + 5/7 + 3/7 = 10/7 = 1 3/7 cups."
+  },
+  {
+    "id": "c4_ch3_q38",
+    "qNum": 38,
+    "question": "If 5/16 kilograms of artificial fertilizer and 7/16 kilograms of natural fertilizer have been used in a field. How much quantity of both fertilizers is used (in simplest form)?",
+    "options": [
+      "7/8 kg",
+      "3/4",
+      "12/32 kg",
+      "1/2 kg"
+    ],
+    "answerIndex": 1,
+    "reason": "5/16 + 7/16 = 12/16 = 3/4 kg."
+  },
+  {
+    "id": "c4_ch3_q39",
+    "qNum": 39,
+    "question": "Solve 9/10 + 7/10 and express the answer in simplest form (p. 61 Try Yourself b).",
+    "options": [
+      "16/20",
+      "7/5",
+      "8/5",
+      "1 2/5"
+    ],
+    "answerIndex": 2,
+    "reason": "9/10 + 7/10 = 16/10 = 8/5 (or 1 3/5)."
+  },
+  {
+    "id": "c4_ch3_q40",
+    "qNum": 40,
+    "question": "Solve 7/12 − 5/12 in simplest form (p. 62 Try Yourself c).",
+    "options": [
+      "2/0",
+      "1/4",
+      "1/12",
+      "1/6"
+    ],
+    "answerIndex": 3,
+    "reason": "7/12 − 5/12 = 2/12 = 1/6."
+  },
+  {
+    "id": "c4_ch3_q41",
+    "qNum": 41,
+    "question": "In Maryam's biscuit problem (2/7, 5/7, 3/7 cups of flour), how much MORE flour does the second kind need than the first kind?",
+    "options": [
+      "3/7",
+      "4/7",
+      "2/7",
+      "7/7"
+    ],
+    "answerIndex": 0,
+    "reason": "5/7 − 2/7 = 3/7 cups."
+  },
+  {
+    "id": "c4_ch3_q42",
+    "qNum": 42,
+    "question": "Shiraz gets 7/11 share and Omar gets 10/11 share of a profit. Whose share is more, and by how much?",
+    "options": [
+      "Omar, by 3/22",
+      "Omar, by 3/11",
+      "Shiraz, by 3/11",
+      "Omar, by 17/11"
+    ],
+    "answerIndex": 1,
+    "reason": "10/11 − 7/11 = 3/11 more for Omar."
+  },
+  {
+    "id": "c4_ch3_q43",
+    "qNum": 43,
+    "question": "Solve 5/16 + 5/16 in simplest form (Exercise 2 Q1e).",
+    "options": [
+      "10/32",
+      "3/8",
+      "5/8",
+      "5/16"
+    ],
+    "answerIndex": 2,
+    "reason": "10/16 = 5/8."
+  },
+  {
+    "id": "c4_ch3_q44",
+    "qNum": 44,
+    "question": "Subtract the smaller fraction from the greater: 7/21 and 15/21 (in simplest form, Exercise 2 Q2d).",
+    "options": [
+      "8/42",
+      "4/7",
+      "22/21",
+      "8/21"
+    ],
+    "answerIndex": 3,
+    "reason": "15/21 − 7/21 = 8/21."
+  },
+  {
+    "id": "c4_ch3_q45",
+    "qNum": 45,
+    "question": "Find the sum: 4/9 + 2/9 + 6/9 (in simplest form).",
+    "options": [
+      "4/3",
+      "1",
+      "5/3",
+      "12/27"
+    ],
+    "answerIndex": 0,
+    "reason": "12/9 = 4/3 (or 1 1/3)."
+  },
+  {
+    "id": "c4_ch3_q46",
+    "qNum": 46,
+    "question": "A painter paints 7/13 of a wall on Day 1 and 3/13 on Day 2. What fraction of the wall is STILL unpainted?",
+    "options": [
+      "2/13",
+      "3/13",
+      "10/13",
+      "4/13"
+    ],
+    "answerIndex": 1,
+    "reason": "Painted = 10/13; remaining unpainted = 1 − 10/13 = 3/13."
+  },
+  {
+    "id": "c4_ch3_q47",
+    "qNum": 47,
+    "question": "The government wants to construct 90 houses in an area. 5/6 of total houses are completed. How many houses are completed?",
+    "options": [
+      "70",
+      "80",
+      "75",
+      "15"
+    ],
+    "answerIndex": 2,
+    "reason": "(5/6) × 90 = 5 × 15 = 75 houses."
+  },
+  {
+    "id": "c4_ch3_q48",
+    "qNum": 48,
+    "question": "The distance between Hamid's house and Masjid is 2 3/4 kilometres. If Hamid goes to Masjid for the five prayers then how much distance does he cover daily (one-way trips × 5, as intended by Exercise 3 Q7)?",
+    "options": [
+      "10 3/4 km",
+      "11 3/4 km",
+      "13 1/4 km",
+      "13 3/4 km"
+    ],
+    "answerIndex": 3,
+    "reason": "2 3/4 × 5 = (11/4) × 5 = 55/4 = 13 3/4 km."
+  },
+  {
+    "id": "c4_ch3_q49",
+    "qNum": 49,
+    "question": "Evaluate 5/11 × 22 (p. 64 Try Yourself b).",
+    "options": [
+      "10",
+      "20",
+      "110",
+      "5"
+    ],
+    "answerIndex": 0,
+    "reason": "5 × (22 ÷ 11) = 5 × 2 = 10."
+  },
+  {
+    "id": "c4_ch3_q50",
+    "qNum": 50,
+    "question": "Ayesha's age is 1/2 of her sister's age. If her sister is 30 years old, how old is Ayesha?",
+    "options": [
+      "60 years",
+      "15 years",
+      "20 years",
+      "10 years"
+    ],
+    "answerIndex": 1,
+    "reason": "(1/2) × 30 = 15 years."
+  },
+  {
+    "id": "c4_ch3_q51",
+    "qNum": 51,
+    "question": "In the government housing project (90 houses total, 5/6 completed), how many houses are STILL incomplete?",
+    "options": [
+      "18",
+      "12",
+      "15",
+      "75"
+    ],
+    "answerIndex": 2,
+    "reason": "90 − 75 = 15 (or 1/6 of 90 = 15)."
+  },
+  {
+    "id": "c4_ch3_q52",
+    "qNum": 52,
+    "question": "Calculate 8/9 × 6 in simplest form (Exercise 3 Q1d).",
+    "options": [
+      "8/3",
+      "48/54",
+      "16/9",
+      "16/3"
+    ],
+    "answerIndex": 3,
+    "reason": "(8 × 6)/9 = 48/9 = 16/3 (or 5 1/3)."
+  },
+  {
+    "id": "c4_ch3_q53",
+    "qNum": 53,
+    "question": "Nadia has 6 2/3 kilograms of bird grain. Haris takes 3/4 of it from Nadia. How many kilograms of grain does he take from Nadia?",
+    "options": [
+      "5 kg",
+      "6 kg",
+      "15/4 kg",
+      "4 kg"
+    ],
+    "answerIndex": 0,
+    "reason": "6 2/3 × 3/4 = (20/3) × (3/4) = 60/12 = 5 kg."
+  },
+  {
+    "id": "c4_ch3_q54",
+    "qNum": 54,
+    "question": "Evaluate the p. 65 Try Yourself statement: 'When we multiply two mixed numbers, the answer will always be a mixed number.' Is this statement TRUE or FALSE?",
+    "options": [
+      "False — the product can be a proper fraction",
+      "False — for example, 1 1/2 × 1 1/3 = 2 (a whole number)",
+      "True — the product always has a fractional remainder",
+      "True — unless both fractions are unit fractions"
+    ],
+    "answerIndex": 1,
+    "reason": "Counterexample: (3/2) × (4/3) = 12/6 = 2, which is a whole number, NOT a mixed number (p. 65 claim flagged verify)."
+  },
+  {
+    "id": "c4_ch3_q55",
+    "qNum": 55,
+    "question": "Multiply 4 2/5 by 5 1/2 (p. 65 worked example).",
+    "options": [
+      "22 1/5",
+      "20 1/5",
+      "24 1/5",
+      "24 2/5"
+    ],
+    "answerIndex": 2,
+    "reason": "(22/5) × (11/2) = 121/5 = 24 1/5."
+  },
+  {
+    "id": "c4_ch3_q56",
+    "qNum": 56,
+    "question": "Evaluate: 7 1/7 × 1 5/8.",
+    "options": [
+      "12 17/28",
+      "11 15/28",
+      "7 5/56",
+      "11 17/28"
+    ],
+    "answerIndex": 3,
+    "reason": "(50/7) × (13/8) = 325/28 = 11 17/28."
+  },
+  {
+    "id": "c4_ch3_q57",
+    "qNum": 57,
+    "question": "Zaman drinks 35 1/2 litres of water in 10 days. How much water does he drink daily?",
+    "options": [
+      "3 11/20 litres",
+      "7 1/20 litres",
+      "3 1/2 litres",
+      "3 11/10 litres"
+    ],
+    "answerIndex": 0,
+    "reason": "(71/2) ÷ 10 = (71/2) × (1/10) = 71/20 = 3 11/20 litres."
+  },
+  {
+    "id": "c4_ch3_q58",
+    "qNum": 58,
+    "question": "4/8 of 480 animals in the Zoo are rabbits and half of the rabbits are white. How many white rabbits are there?",
+    "options": [
+      "240",
+      "120",
+      "160",
+      "60"
+    ],
+    "answerIndex": 1,
+    "reason": "Rabbits = (4/8) × 480 = 240; white rabbits = (1/2) × 240 = 120 (ETEA PST 2022 #26 adapted this directly!)."
+  },
+  {
+    "id": "c4_ch3_q59",
+    "qNum": 59,
+    "question": "When dividing 3/4 by 7 (p. 66 worked example), what do we multiply 3/4 by, and what is the result?",
+    "options": [
+      "Multiply by 7; result is 21/4",
+      "Multiply by 4/3; result is 7",
+      "Multiply by 1/7; result is 3/28",
+      "Multiply by 1/7; result is 21/4"
+    ],
+    "answerIndex": 2,
+    "reason": "3/4 ÷ 7 = 3/4 × 1/7 = 3/28."
+  },
+  {
+    "id": "c4_ch3_q60",
+    "qNum": 60,
+    "question": "If the weight of 5 packets of sugar is 4 7/8 kilograms, what is the weight of 1 packet of sugar?",
+    "options": [
+      "195/8 kg",
+      "7/8 kg",
+      "39/8 kg",
+      "39/40 kg"
+    ],
+    "answerIndex": 3,
+    "reason": "(39/8) ÷ 5 = 39/40 kg (adapted in ETEA CT CBT 2025 #33!)."
+  },
+  {
+    "id": "c4_ch3_q61",
+    "qNum": 61,
+    "question": "Kamal distributes 4 1/2 packets of candies equally among 6 children. How many packets does each child get?",
+    "options": [
+      "3/4",
+      "3/2",
+      "1/2",
+      "9/6"
+    ],
+    "answerIndex": 0,
+    "reason": "(9/2) ÷ 6 = 9/12 = 3/4 packet."
+  },
+  {
+    "id": "c4_ch3_q62",
+    "qNum": 62,
+    "question": "_______ is an proper fraction.",
+    "options": [
+      "5/4",
+      "9/7",
+      "1/2",
+      "4/2"
+    ],
+    "answerIndex": 2,
+    "reason": "1/2 has numerator 1 < denominator 2 (proper fraction); 5/4, 9/7, 4/2 are improper."
+  },
+  {
+    "id": "c4_ch3_q63",
+    "qNum": 63,
+    "question": "_______ is an improper fraction.",
+    "options": [
+      "5/4",
+      "1/2",
+      "3 5/9",
+      "4/7"
+    ],
+    "answerIndex": 0,
+    "reason": "5/4 has numerator 5 > denominator 4 (improper); 1/2 and 4/7 are proper; 3 5/9 is mixed."
+  },
+  {
+    "id": "c4_ch3_q64",
+    "qNum": 64,
+    "question": "1/4 + 3/4 is equal to.",
+    "options": [
+      "1/4",
+      "3/4",
+      "1",
+      "2/4"
+    ],
+    "answerIndex": 2,
+    "reason": "(1 + 3)/4 = 4/4 = 1."
+  },
+  {
+    "id": "c4_ch3_q65",
+    "qNum": 65,
+    "question": "7/6 − 2/6 is equal to.",
+    "options": [
+      "9/6",
+      "2/6",
+      "1/6",
+      "5/6"
+    ],
+    "answerIndex": 3,
+    "reason": "(7 − 2)/6 = 5/6."
+  },
+  {
+    "id": "c4_ch3_q66",
+    "qNum": 66,
+    "question": "The product of 7/6 and 5 is _______.",
+    "options": [
+      "34/6",
+      "34/7",
+      "35/7",
+      "35/6"
+    ],
+    "answerIndex": 3,
+    "reason": "(7 × 5)/6 = 35/6."
+  },
+  {
+    "id": "c4_ch3_q67",
+    "qNum": 67,
+    "question": "Hania has 12 8/14 meters of ribbon. She wants to cut it into 8 equal pieces. What will be the length of each piece?",
+    "options": [
+      "1 1/2 m",
+      "1 4/7 m",
+      "1 3/7 m",
+      "2 4/7 m"
+    ],
+    "answerIndex": 1,
+    "reason": "12 8/14 = 12 4/7 = 88/7; (88/7) ÷ 8 = 11/7 = 1 4/7 m."
+  },
+  {
+    "id": "c4_ch3_q68",
+    "qNum": 68,
+    "question": "Jamal Reads 2/7 of 140 pages of a book and Farhan reads 2 times more pages than Jamal. How many pages does Farhan read?",
+    "options": [
+      "40 pages",
+      "60 pages",
+      "80 pages",
+      "100 pages"
+    ],
+    "answerIndex": 2,
+    "reason": "Jamal = (2/7) × 140 = 40 pages; following KPK/ETEA convention ('2 times more' = 2 × 40, as in PET 2025 #53), Farhan = 80 pages (wording 'times more' flagged verify)."
+  },
+  {
+    "id": "c4_ch3_q69",
+    "qNum": 69,
+    "question": "Write 52/18 into simplest form (Review Exercise Q4a).",
+    "options": [
+      "24/9",
+      "13/9",
+      "26/18",
+      "26/9"
+    ],
+    "answerIndex": 3,
+    "reason": "Divide by 2: 52/18 = 26/9."
+  },
+  {
+    "id": "c4_ch3_q70",
+    "qNum": 70,
+    "question": "Which of the following is NOT a proper fraction?",
+    "options": [
+      "7/7",
+      "5/9",
+      "6/7",
+      "1/7"
+    ],
+    "answerIndex": 0,
+    "reason": "7/7 has numerator equal to denominator (improper = 1)."
+  },
+  {
+    "id": "c4_ch3_q71",
+    "qNum": 71,
+    "question": "Which of the following is NOT an improper fraction?",
+    "options": [
+      "9/9",
+      "5/4",
+      "3 5/9",
+      "11/5"
+    ],
+    "answerIndex": 2,
+    "reason": "3 5/9 is a mixed number, not written in improper fraction form."
+  },
+  {
+    "id": "c4_ch3_q72",
+    "qNum": 72,
+    "question": "If 3/8 + □ = 1, what fraction replaces □?",
+    "options": [
+      "5/8",
+      "1/8",
+      "3/8",
+      "8/3"
+    ],
+    "answerIndex": 0,
+    "reason": "1 − 3/8 = 5/8."
+  },
+  {
+    "id": "c4_ch3_q73",
+    "qNum": 73,
+    "question": "What is 9/10 − 3/10 in simplest form (Review Q10a)?",
+    "options": [
+      "6/20",
+      "2/5",
+      "3/5",
+      "1/2"
+    ],
+    "answerIndex": 2,
+    "reason": "6/10 = 3/5."
+  },
+  {
+    "id": "c4_ch3_q74",
+    "qNum": 74,
+    "question": "What is the product of 9/5 and 7 (Review Q11a)?",
+    "options": [
+      "63/5",
+      "63/7",
+      "63/35",
+      "16/5"
+    ],
+    "answerIndex": 0,
+    "reason": "(9 × 7)/5 = 63/5."
+  },
+  {
+    "id": "c4_ch3_q75",
+    "qNum": 75,
+    "question": "Evaluate 1/6 ÷ 9 and 4 7/12 ÷ 1 (Review Q11f–g — note Q11 heading says 'Multiply' as a print mismatch).",
+    "options": [
+      "9/6 and 4 7/12",
+      "3/2 and 55/12",
+      "1/54 and 4 7/12",
+      "1/54 and 1"
+    ],
+    "answerIndex": 2,
+    "reason": "1/6 × 1/9 = 1/54; dividing any number by 1 leaves it unchanged (p. 70 Q11 heading mismatch flagged verify)."
+  },
+  {
+    "id": "c4_ch3_q76",
+    "qNum": 76,
+    "question": "In one garden, 7/12 of the trees are mango trees; in another, 9/12 are mango trees. What is the sum 7/12 + 9/12 in simplest form?",
+    "options": [
+      "4/3",
+      "4/6",
+      "16/24",
+      "3/2"
+    ],
+    "answerIndex": 0,
+    "reason": "16/12 = 4/3 (or 1 1/3)."
+  },
+  {
+    "id": "c4_ch3_q77",
+    "qNum": 77,
+    "question": "In Review Q14 (Jamal reads 2/7 of a 140-page book), how many pages did Jamal read?",
+    "options": [
+      "70 pages",
+      "80 pages",
+      "40 pages",
+      "20 pages"
+    ],
+    "answerIndex": 2,
+    "reason": "(2/7) × 140 = 40 pages."
+  },
+  {
+    "id": "c4_ch3_q78",
+    "qNum": 78,
+    "question": "_______ is a proper fraction.",
+    "options": [
+      "8/8",
+      "7/8",
+      "1 7/8",
+      "8/7"
+    ],
+    "answerIndex": 1,
+    "reason": "7 < 8 → proper fraction (ETEA PST Mardan 2025 #65!)."
+  },
+  {
+    "id": "c4_ch3_q79",
+    "qNum": 79,
+    "question": "20/3 is an example of:",
+    "options": [
+      "A proper fraction",
+      "A mixed number",
+      "A unit fraction",
+      "An improper fraction"
+    ],
+    "answerIndex": 3,
+    "reason": "20 > 3 → improper fraction (ETEA PET 2025 #52!)."
+  },
+  {
+    "id": "c4_ch3_q80",
+    "qNum": 80,
+    "question": "What is 7/15 + 8/15 equal to?",
+    "options": [
+      "1/15",
+      "1",
+      "15/30",
+      "2"
+    ],
+    "answerIndex": 1,
+    "reason": "15/15 = 1 (Exercise 2 Q1d)."
+  },
+  {
+    "id": "c4_ch3_q81",
+    "qNum": 81,
+    "question": "What is 13/20 − 7/20 in simplest form?",
+    "options": [
+      "6/20",
+      "3/5",
+      "6/10",
+      "3/10"
+    ],
+    "answerIndex": 3,
+    "reason": "6/20 = 3/10 (ETEA PET 2021 #71!)."
+  },
+  {
+    "id": "c4_ch3_q82",
+    "qNum": 82,
+    "question": "What is the product of 6/7 and 4 expressed as a mixed number (Exercise 3 Q1a)?",
+    "options": [
+      "4 3/7",
+      "3 3/7",
+      "24/28",
+      "3 2/7"
+    ],
+    "answerIndex": 1,
+    "reason": "24/7 = 3 3/7."
+  },
+  {
+    "id": "c4_ch3_q83",
+    "qNum": 83,
+    "question": "Evaluate: 1/2 × 7 8/9.",
+    "options": [
+      "7 4/9",
+      "3 15/18",
+      "4 17/18",
+      "3 17/18"
+    ],
+    "answerIndex": 3,
+    "reason": "(1/2) × (71/9) = 71/18 = 3 17/18."
+  },
+  {
+    "id": "c4_ch3_q84",
+    "qNum": 84,
+    "question": "A 10 2/3 m rope is cut into 8 equal pieces. What is the length of each piece?",
+    "options": [
+      "4/5 m",
+      "1 1/3 m",
+      "1 2/3 m",
+      "1 1/4 m"
+    ],
+    "answerIndex": 1,
+    "reason": "(32/3) ÷ 8 = 4/3 = 1 1/3 m."
+  },
+  {
+    "id": "c4_ch3_q85",
+    "qNum": 85,
+    "question": "Sara reads 3/8 of a 160-page book and Hina reads 3/5 as many pages as Sara. How many pages does Hina read?",
+    "options": [
+      "24",
+      "60",
+      "48",
+      "36"
+    ],
+    "answerIndex": 3,
+    "reason": "Sara = (3/8)×160 = 60; Hina = (3/5)×60 = 36 pages."
+  },
+  {
+    "id": "c4_ch3_q86",
+    "qNum": 86,
+    "question": "Fractions having the same denominator are called:",
+    "options": [
+      "Like fractions",
+      "Unlike fractions",
+      "Unit fractions",
+      "Equivalent fractions"
+    ],
+    "answerIndex": 0,
+    "reason": "R1 (p. 51): Same denominator = like fractions."
+  },
+  {
+    "id": "c4_ch3_q87",
+    "qNum": 87,
+    "question": "Which pair consists of LIKE fractions?",
+    "options": [
+      "5/13 and 5/11",
+      "5/13 and 11/13",
+      "1/2 and 2/4",
+      "3/4 and 4/3"
+    ],
+    "answerIndex": 1,
+    "reason": "Both share denominator 13."
+  },
+  {
+    "id": "c4_ch3_q88",
+    "qNum": 88,
+    "question": "Which group consists of UNLIKE fractions?",
+    "options": [
+      "1/10, 3/10, 9/10",
+      "2/5, 3/5, 4/5",
+      "2/5, 2/7, 2/9",
+      "5/12, 7/12, 11/12"
+    ],
+    "answerIndex": 2,
+    "reason": "Different denominators (5, 7, 9) → unlike fractions, even though numerators match."
+  },
+  {
+    "id": "c4_ch3_q89",
+    "qNum": 89,
+    "question": "Which statement is TRUE about 1/2 and 2/4?",
+    "options": [
+      "They are neither equivalent nor unlike",
+      "They are like fractions",
+      "1/2 is greater than 2/4",
+      "They are equivalent unlike fractions"
+    ],
+    "answerIndex": 3,
+    "reason": "Different denominators (2 ≠ 4) → unlike; same value → equivalent."
+  },
+  {
+    "id": "c4_ch3_q90",
+    "qNum": 90,
+    "question": "To make 3/5 and 4/□ like fractions, what number must replace □?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "10"
+    ],
+    "answerIndex": 0,
+    "reason": "Like fractions must have identical denominators → □ = 5."
+  },
+  {
+    "id": "c4_ch3_q91",
+    "qNum": 91,
+    "question": "Which of the following is the odd one out from {1/9, 4/9, 7/9, 9/4}?",
+    "options": [
+      "4/9",
+      "9/4",
+      "1/9",
+      "7/9"
+    ],
+    "answerIndex": 1,
+    "reason": "9/4 has denominator 4 instead of 9 (and is improper)."
+  },
+  {
+    "id": "c4_ch3_q92",
+    "qNum": 92,
+    "question": "Fractions with different numbers representing the same part of a whole are called:",
+    "options": [
+      "Improper fractions",
+      "Unit fractions",
+      "Equivalent fractions",
+      "Like fractions"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Fact (p. 53) — verbatim ETEA PST 2022 #24!"
+  },
+  {
+    "id": "c4_ch3_q93",
+    "qNum": 93,
+    "question": "Which fraction is equivalent to 4/7?",
+    "options": [
+      "16/21",
+      "8/15",
+      "12/28",
+      "20/35"
+    ],
+    "answerIndex": 3,
+    "reason": "4×5 / 7×5 = 20/35."
+  },
+  {
+    "id": "c4_ch3_q94",
+    "qNum": 94,
+    "question": "Which of the following is NOT equivalent to 3/4?",
+    "options": [
+      "15/16",
+      "6/8",
+      "18/24",
+      "9/12"
+    ],
+    "answerIndex": 0,
+    "reason": "15/16 ≠ 3/4 (12/16 = 3/4)."
+  },
+  {
+    "id": "c4_ch3_q95",
+    "qNum": 95,
+    "question": "Find the missing numerator □ so that 5/6 = □/42.",
+    "options": [
+      "36",
+      "35",
+      "30",
+      "40"
+    ],
+    "answerIndex": 1,
+    "reason": "6 × 7 = 42 → 5 × 7 = 35."
+  },
+  {
+    "id": "c4_ch3_q96",
+    "qNum": 96,
+    "question": "Find the missing denominator □ so that 7/9 = 28/□.",
+    "options": [
+      "45",
+      "27",
+      "36",
+      "32"
+    ],
+    "answerIndex": 2,
+    "reason": "7 × 4 = 28 → 9 × 4 = 36."
+  },
+  {
+    "id": "c4_ch3_q97",
+    "qNum": 97,
+    "question": "Adding the SAME positive number (e.g., +2) to both numerator and denominator of 2/5 produces:",
+    "options": [
+      "Always a unit fraction",
+      "An equivalent fraction",
+      "Always an improper fraction",
+      "A different (non-equivalent) fraction"
+    ],
+    "answerIndex": 3,
+    "reason": "(2+2)/(5+2) = 4/7 ≠ 2/5; only multiplying/dividing preserves equivalence."
+  },
+  {
+    "id": "c4_ch3_q98",
+    "qNum": 98,
+    "question": "In like fractions, the greater the numerator, the:",
+    "options": [
+      "Greater the fraction",
+      "Same the fraction",
+      "Closer to zero the fraction",
+      "Smaller the fraction"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Fact (p. 53): Same denominator → larger numerator = larger fraction."
+  },
+  {
+    "id": "c4_ch3_q99",
+    "qNum": 99,
+    "question": "Which fraction is the GREATEST among 7/15, 11/15, 4/15, 13/15?",
+    "options": [
+      "7/15",
+      "13/15",
+      "4/15",
+      "11/15"
+    ],
+    "answerIndex": 1,
+    "reason": "Largest numerator (13) → greatest like fraction."
+  },
+  {
+    "id": "c4_ch3_q100",
+    "qNum": 100,
+    "question": "Which fraction is the SMALLEST among 9/13, 5/13, 12/13, 8/13?",
+    "options": [
+      "12/13",
+      "9/13",
+      "5/13",
+      "8/13"
+    ],
+    "answerIndex": 2,
+    "reason": "Smallest numerator (5) → smallest like fraction."
+  },
+  {
+    "id": "c4_ch3_q101",
+    "qNum": 101,
+    "question": "If □/11 > 7/11 and □/11 is a proper fraction, what is the SMALLEST whole number for □?",
+    "options": [
+      "10",
+      "9",
+      "7",
+      "8"
+    ],
+    "answerIndex": 3,
+    "reason": "8 > 7 and 8 < 11."
+  },
+  {
+    "id": "c4_ch3_q102",
+    "qNum": 102,
+    "question": "Which list of like fractions is arranged in DESCENDING order?",
+    "options": [
+      "11/12, 7/12, 5/12, 1/12",
+      "7/12, 11/12, 5/12, 1/12",
+      "1/12, 5/12, 7/12, 11/12",
+      "11/12, 5/12, 7/12, 1/12"
+    ],
+    "answerIndex": 0,
+    "reason": "11 > 7 > 5 > 1."
+  },
+  {
+    "id": "c4_ch3_q103",
+    "qNum": 103,
+    "question": "Between 6/17 and 14/17, how many like fractions with denominator 17 have whole-number numerators strictly between them?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answerIndex": 1,
+    "reason": "Numerators 7, 8, 9, 10, 11, 12, 13 → 7 fractions."
+  },
+  {
+    "id": "c4_ch3_q104",
+    "qNum": 104,
+    "question": "Using cross-multiplication, which symbol correctly compares 8/12 ___ 5/7 (Exercise 1 Q2f)?",
+    "options": [
+      ">",
+      "≥",
+      "<",
+      "="
+    ],
+    "answerIndex": 2,
+    "reason": "8 × 7 = 56 < 12 × 5 = 60 → 8/12 < 5/7."
+  },
+  {
+    "id": "c4_ch3_q105",
+    "qNum": 105,
+    "question": "Compare 3/5 ___ 6/11 (Review Q3c).",
+    "options": [
+      "<",
+      "≤",
+      "=",
+      ">"
+    ],
+    "answerIndex": 3,
+    "reason": "3 × 11 = 33 > 5 × 6 = 30 → 3/5 > 6/11."
+  },
+  {
+    "id": "c4_ch3_q106",
+    "qNum": 106,
+    "question": "Which of the following fractions is the GREATEST: 2/3, 5/8, 4/9, 7/12?",
+    "options": [
+      "2/3",
+      "5/8",
+      "4/9",
+      "7/12"
+    ],
+    "answerIndex": 0,
+    "reason": "Common denominator 72: 48/72, 45/72, 32/72, 42/72 → 2/3 is greatest."
+  },
+  {
+    "id": "c4_ch3_q107",
+    "qNum": 107,
+    "question": "Which of the following fractions is the SMALLEST: 4/5, 7/9, 5/6, 8/9?",
+    "options": [
+      "4/5",
+      "7/9",
+      "8/9",
+      "5/6"
+    ],
+    "answerIndex": 1,
+    "reason": "7/9 ≈ 0.778 < 4/5 = 0.80 < 5/6 ≈ 0.833 < 8/9 ≈ 0.889."
+  },
+  {
+    "id": "c4_ch3_q108",
+    "qNum": 108,
+    "question": "Which pair of unlike fractions is EQUAL (=)?",
+    "options": [
+      "4/9 and 5/12",
+      "3/5 and 6/11",
+      "6/15 and 10/25",
+      "6/12 and 3/4"
+    ],
+    "answerIndex": 2,
+    "reason": "6 × 25 = 150 = 15 × 10 (both simplify to 2/5)."
+  },
+  {
+    "id": "c4_ch3_q109",
+    "qNum": 109,
+    "question": "Which of the following fractions does NOT lie between 1/2 and 4/5?",
+    "options": [
+      "3/5",
+      "2/3",
+      "3/4",
+      "2/5"
+    ],
+    "answerIndex": 3,
+    "reason": "2/5 = 0.4 < 1/2 = 0.5; others are 0.6, 0.67, 0.75 (ETEA PET 2019 #57 style!)."
+  },
+  {
+    "id": "c4_ch3_q110",
+    "qNum": 110,
+    "question": "Among positive fractions with the SAME numerator, the fraction with the SMALLER denominator is:",
+    "options": [
+      "Greater",
+      "Equal",
+      "Smaller",
+      "Always improper"
+    ],
+    "answerIndex": 0,
+    "reason": "Standard rule: dividing the same amount into fewer pieces makes each piece larger."
+  },
+  {
+    "id": "c4_ch3_q111",
+    "qNum": 111,
+    "question": "Which fraction is the GREATEST: 1/3, 1/4, 1/7, 1/9?",
+    "options": [
+      "1/4",
+      "1/3",
+      "1/7",
+      "1/9"
+    ],
+    "answerIndex": 1,
+    "reason": "Smallest denominator (3) → greatest unit fraction."
+  },
+  {
+    "id": "c4_ch3_q112",
+    "qNum": 112,
+    "question": "Which fraction is the SMALLEST: 5/6, 5/8, 5/11, 5/7?",
+    "options": [
+      "5/8",
+      "5/7",
+      "5/11",
+      "5/6"
+    ],
+    "answerIndex": 2,
+    "reason": "Largest denominator (11) → smallest fraction."
+  },
+  {
+    "id": "c4_ch3_q113",
+    "qNum": 113,
+    "question": "Arrange 4/5, 4/11, 4/7, 4/9 in DESCENDING order.",
+    "options": [
+      "4/7, 4/5, 4/9, 4/11",
+      "4/5, 4/9, 4/7, 4/11",
+      "4/11, 4/9, 4/7, 4/5",
+      "4/5, 4/7, 4/9, 4/11"
+    ],
+    "answerIndex": 3,
+    "reason": "Descending value = ascending denominators: 5 < 7 < 9 < 11."
+  },
+  {
+    "id": "c4_ch3_q114",
+    "qNum": 114,
+    "question": "If 5/□ > 5/8 (with □ a positive whole number), which value CANNOT replace □?",
+    "options": [
+      "9",
+      "6",
+      "7",
+      "4"
+    ],
+    "answerIndex": 0,
+    "reason": "To be greater than 5/8, denominator □ must be < 8; 9 > 8 makes 5/9 < 5/8."
+  },
+  {
+    "id": "c4_ch3_q115",
+    "qNum": 115,
+    "question": "Compare 7/12 ___ 7/9 without converting to a common denominator.",
+    "options": [
+      ">",
+      "<",
+      "≥",
+      "="
+    ],
+    "answerIndex": 1,
+    "reason": "Same numerator 7: 12 > 9 ⇒ 7/12 < 7/9."
+  },
+  {
+    "id": "c4_ch3_q116",
+    "qNum": 116,
+    "question": "To write a fraction in simplest form in ONE step, divide numerator and denominator by their:",
+    "options": [
+      "Lowest Common Multiple (LCM)",
+      "Product",
+      "Highest Common Factor (HCF)",
+      "Sum"
+    ],
+    "answerIndex": 2,
+    "reason": "Dividing by HCF leaves no common factor > 1."
+  },
+  {
+    "id": "c4_ch3_q117",
+    "qNum": 117,
+    "question": "What is the simplest form of 17/51 (Review Q4b)?",
+    "options": [
+      "3/9",
+      "17/51 (already simplest)",
+      "1/4",
+      "1/3"
+    ],
+    "answerIndex": 3,
+    "reason": "51 = 3 × 17 → divide by 17 gives 1/3."
+  },
+  {
+    "id": "c4_ch3_q118",
+    "qNum": 118,
+    "question": "What is the simplest form of 16/24 (Exercise 1 Q3g)?",
+    "options": [
+      "2/3",
+      "8/12",
+      "3/4",
+      "4/6"
+    ],
+    "answerIndex": 0,
+    "reason": "Divide by HCF(16, 24) = 8 → 2/3."
+  },
+  {
+    "id": "c4_ch3_q119",
+    "qNum": 119,
+    "question": "Which of the following fractions is NOT in its lowest (simplest) form?",
+    "options": [
+      "11/18",
+      "14/35",
+      "8/15",
+      "13/25"
+    ],
+    "answerIndex": 1,
+    "reason": "14 and 35 share common factor 7 (14/35 = 2/5)."
+  },
+  {
+    "id": "c4_ch3_q120",
+    "qNum": 120,
+    "question": "When a fraction a/b is in its lowest form, what is the ONLY common factor of a and b?",
+    "options": [
+      "a",
+      "2",
+      "1",
+      "0"
+    ],
+    "answerIndex": 2,
+    "reason": "Lowest form means numerator and denominator are co-prime (HCF = 1)."
+  },
+  {
+    "id": "c4_ch3_q121",
+    "qNum": 121,
+    "question": "What is the simplest form of 17/34 (Exercise 1 Q3j)?",
+    "options": [
+      "1/3",
+      "17/34",
+      "2/4",
+      "1/2"
+    ],
+    "answerIndex": 3,
+    "reason": "34 = 2 × 17 → 17/34 = 1/2."
+  },
+  {
+    "id": "c4_ch3_q122",
+    "qNum": 122,
+    "question": "A fraction with 1 as its numerator is called a:",
+    "options": [
+      "Unit fraction",
+      "Like fraction",
+      "Improper fraction",
+      "Mixed number"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Fact (p. 55): numerator = 1 → unit fraction."
+  },
+  {
+    "id": "c4_ch3_q123",
+    "qNum": 123,
+    "question": "A fraction whose numerator is SMALLER than its denominator is called a:",
+    "options": [
+      "Whole fraction",
+      "Proper fraction",
+      "Mixed number",
+      "Improper fraction"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Fact (p. 55): numerator < denominator → proper fraction (always < 1)."
+  },
+  {
+    "id": "c4_ch3_q124",
+    "qNum": 124,
+    "question": "A fraction whose numerator is GREATER than or EQUAL to its denominator is called an:",
+    "options": [
+      "Proper fraction",
+      "Unit fraction",
+      "Improper fraction",
+      "Equivalent fraction"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 56 Key Facts: 3/3 and 7/4 are both improper fractions (ETEA TT 2025 #80!)."
+  },
+  {
+    "id": "c4_ch3_q125",
+    "qNum": 125,
+    "question": "Which statement is ALWAYS TRUE about every proper fraction?",
+    "options": [
+      "It can be written as a mixed number",
+      "Its numerator is 1",
+      "Its value is greater than 1",
+      "Its value is less than 1"
+    ],
+    "answerIndex": 3,
+    "reason": "Numerator < denominator ⇒ value < 1."
+  },
+  {
+    "id": "c4_ch3_q126",
+    "qNum": 126,
+    "question": "Which of the following is NOT a unit fraction?",
+    "options": [
+      "4/1",
+      "1/4",
+      "1/9",
+      "1/12"
+    ],
+    "answerIndex": 0,
+    "reason": "4/1 has numerator 4 (not 1); it is an improper fraction equal to 4."
+  },
+  {
+    "id": "c4_ch3_q127",
+    "qNum": 127,
+    "question": "If x/9 is a proper fraction and x is a positive whole number, what is the GREATEST possible value of x?",
+    "options": [
+      "10",
+      "8",
+      "1",
+      "9"
+    ],
+    "answerIndex": 1,
+    "reason": "For proper fraction x/9, x < 9 → greatest whole number is 8."
+  },
+  {
+    "id": "c4_ch3_q128",
+    "qNum": 128,
+    "question": "When converting an improper fraction to a mixed number by division, the QUOTIENT becomes the:",
+    "options": [
+      "Denominator",
+      "Numerator",
+      "Whole number part",
+      "Remainder"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 57: Quotient = whole number, Remainder = numerator, Divisor = denominator."
+  },
+  {
+    "id": "c4_ch3_q129",
+    "qNum": 129,
+    "question": "Convert 17/4 into a mixed number (Review Q6c).",
+    "options": [
+      "1 4/4",
+      "4 3/4",
+      "3 5/4",
+      "4 1/4"
+    ],
+    "answerIndex": 3,
+    "reason": "17 ÷ 4 = 4 R 1 → 4 1/4."
+  },
+  {
+    "id": "c4_ch3_q130",
+    "qNum": 130,
+    "question": "Convert 15/2 into a mixed number (Exercise 1 Q5e).",
+    "options": [
+      "7 1/2",
+      "7 1/5",
+      "6 3/2",
+      "8 1/2"
+    ],
+    "answerIndex": 0,
+    "reason": "15 ÷ 2 = 7 R 1 → 7 1/2."
+  },
+  {
+    "id": "c4_ch3_q131",
+    "qNum": 131,
+    "question": "Convert 11/8 into a mixed number (Review Q6b).",
+    "options": [
+      "2 3/8",
+      "1 3/8",
+      "1 5/8",
+      "3 1/8"
+    ],
+    "answerIndex": 1,
+    "reason": "11 ÷ 8 = 1 R 3 → 1 3/8."
+  },
+  {
+    "id": "c4_ch3_q132",
+    "qNum": 132,
+    "question": "When an improper fraction like 12/4 has remainder 0 upon division, it converts to:",
+    "options": [
+      "0",
+      "A proper fraction",
+      "A whole number (3)",
+      "3 1/4"
+    ],
+    "answerIndex": 2,
+    "reason": "12 ÷ 4 = 3 R 0 → whole number 3."
+  },
+  {
+    "id": "c4_ch3_q133",
+    "qNum": 133,
+    "question": "Which improper fraction converts to 3 2/7?",
+    "options": [
+      "23/2",
+      "17/7",
+      "21/7",
+      "23/7"
+    ],
+    "answerIndex": 3,
+    "reason": "3 × 7 + 2 = 23 → 23/7."
+  },
+  {
+    "id": "c4_ch3_q134",
+    "qNum": 134,
+    "question": "According to the Key Fact on p. 58, when we convert a mixed number into an improper fraction, its denominator:",
+    "options": [
+      "Does not change",
+      "Doubles",
+      "Is added to the whole number",
+      "Becomes 1"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Fact (p. 58): 'When we convert a mixed number into an improper fraction, its denominator does not change.'"
+  },
+  {
+    "id": "c4_ch3_q135",
+    "qNum": 135,
+    "question": "Convert 5 3/11 into an improper fraction (Exercise 1 Q6d).",
+    "options": [
+      "19/11",
+      "58/11",
+      "58/3",
+      "55/11"
+    ],
+    "answerIndex": 1,
+    "reason": "(5 × 11 + 3)/11 = 58/11."
+  },
+  {
+    "id": "c4_ch3_q136",
+    "qNum": 136,
+    "question": "Convert 6 4/7 into an improper fraction (Review Q7c).",
+    "options": [
+      "42/7",
+      "46/4",
+      "46/7",
+      "28/7"
+    ],
+    "answerIndex": 2,
+    "reason": "(6 × 7 + 4)/7 = 46/7."
+  },
+  {
+    "id": "c4_ch3_q137",
+    "qNum": 137,
+    "question": "Convert 2 4/13 into an improper fraction (Exercise 1 Q6f).",
+    "options": [
+      "32/13",
+      "19/13",
+      "26/13",
+      "30/13"
+    ],
+    "answerIndex": 3,
+    "reason": "(2 × 13 + 4)/13 = 30/13."
+  },
+  {
+    "id": "c4_ch3_q138",
+    "qNum": 138,
+    "question": "If W 3/5 = 23/5, what is the missing whole number W?",
+    "options": [
+      "4",
+      "20",
+      "5",
+      "3"
+    ],
+    "answerIndex": 0,
+    "reason": "W × 5 + 3 = 23 → 5W = 20 → W = 4."
+  },
+  {
+    "id": "c4_ch3_q139",
+    "qNum": 139,
+    "question": "Convert 3 5/10 into an improper fraction in SIMPLEST form (Review Q7b).",
+    "options": [
+      "18/5",
+      "7/2",
+      "35/5",
+      "35/10"
+    ],
+    "answerIndex": 1,
+    "reason": "3 5/10 = 35/10 = 7/2."
+  },
+  {
+    "id": "c4_ch3_q140",
+    "qNum": 140,
+    "question": "When adding two like fractions a/d + b/d, we:",
+    "options": [
+      "Keep the numerator and add denominators",
+      "Multiply numerators and add denominators",
+      "Add the numerators and keep the common denominator d",
+      "Add both numerators and denominators"
+    ],
+    "answerIndex": 2,
+    "reason": "a/d + b/d = (a + b)/d (never add denominators!)."
+  },
+  {
+    "id": "c4_ch3_q141",
+    "qNum": 141,
+    "question": "Evaluate: 11/13 + 11/13 (Exercise 2 Q1b).",
+    "options": [
+      "11/26",
+      "1",
+      "22/26",
+      "22/13"
+    ],
+    "answerIndex": 3,
+    "reason": "(11 + 11)/13 = 22/13 (or 1 9/13)."
+  },
+  {
+    "id": "c4_ch3_q142",
+    "qNum": 142,
+    "question": "Evaluate: 11/12 − 7/12 in simplest form (Exercise 2 Q2c).",
+    "options": [
+      "1/3",
+      "1/6",
+      "18/12",
+      "4/12"
+    ],
+    "answerIndex": 0,
+    "reason": "4/12 = 1/3."
+  },
+  {
+    "id": "c4_ch3_q143",
+    "qNum": 143,
+    "question": "Find the missing numerator □: 4/9 + □/9 = 11/9.",
+    "options": [
+      "15",
+      "7",
+      "8",
+      "6"
+    ],
+    "answerIndex": 1,
+    "reason": "4 + 7 = 11."
+  },
+  {
+    "id": "c4_ch3_q144",
+    "qNum": 144,
+    "question": "Which calculation is INCORRECT?",
+    "options": [
+      "4/5 + 1/5 = 1",
+      "8/9 − 5/9 = 1/3",
+      "3/7 + 2/7 = 5/14",
+      "3/7 + 2/7 = 5/7"
+    ],
+    "answerIndex": 2,
+    "reason": "Adding denominators (7 + 7 = 14) is a classic error; 3/7 + 2/7 = 5/7."
+  },
+  {
+    "id": "c4_ch3_q145",
+    "qNum": 145,
+    "question": "What is 11/12 + 7/12 in simplest form (Review Q9b)?",
+    "options": [
+      "1 1/4",
+      "4/3",
+      "18/24",
+      "3/2"
+    ],
+    "answerIndex": 3,
+    "reason": "18/12 = 3/2 (or 1 1/2)."
+  },
+  {
+    "id": "c4_ch3_q146",
+    "qNum": 146,
+    "question": "To multiply a fraction a/b by a whole number W, we multiply:",
+    "options": [
+      "Only the numerator a by W, keeping denominator b",
+      "Both a and b by W",
+      "a by b and add W",
+      "Only the denominator b by W"
+    ],
+    "answerIndex": 0,
+    "reason": "(a/b) × W = (a×W)/b (multiplying both a and b would give an equivalent fraction!)."
+  },
+  {
+    "id": "c4_ch3_q147",
+    "qNum": 147,
+    "question": "Find 3/8 of 40.",
+    "options": [
+      "120",
+      "15",
+      "5",
+      "12"
+    ],
+    "answerIndex": 1,
+    "reason": "(3/8) × 40 = 3 × 5 = 15 (ETEA PST 2019 #41!)."
+  },
+  {
+    "id": "c4_ch3_q148",
+    "qNum": 148,
+    "question": "Evaluate: 5/8 × 12 (p. 64 Try Yourself a).",
+    "options": [
+      "6 1/2",
+      "15/4",
+      "7 1/2",
+      "60/96"
+    ],
+    "answerIndex": 2,
+    "reason": "60/8 = 15/2 = 7 1/2."
+  },
+  {
+    "id": "c4_ch3_q149",
+    "qNum": 149,
+    "question": "Evaluate: 13/11 × 11 (Exercise 3 Q1c).",
+    "options": [
+      "1",
+      "143/121",
+      "11",
+      "13"
+    ],
+    "answerIndex": 3,
+    "reason": "11 cancels 11 → 13."
+  },
+  {
+    "id": "c4_ch3_q150",
+    "qNum": 150,
+    "question": "Find 2 3/5 of 45.",
+    "options": [
+      "117",
+      "121",
+      "90",
+      "115"
+    ],
+    "answerIndex": 0,
+    "reason": "(13/5) × 45 = 13 × 9 = 117 (ETEA CT Hazara 2025 #11!)."
+  },
+  {
+    "id": "c4_ch3_q151",
+    "qNum": 151,
+    "question": "If (3/5) × □ = 24, what is the whole number □?",
+    "options": [
+      "15",
+      "40",
+      "35",
+      "45"
+    ],
+    "answerIndex": 1,
+    "reason": "24 × 5 ÷ 3 = 40."
+  },
+  {
+    "id": "c4_ch3_q152",
+    "qNum": 152,
+    "question": "Evaluate 3/4 × 5/6 in simplest form (p. 65 worked example).",
+    "options": [
+      "15/10",
+      "3/8",
+      "5/8",
+      "8/10"
+    ],
+    "answerIndex": 2,
+    "reason": "15/24 = 5/8."
+  },
+  {
+    "id": "c4_ch3_q153",
+    "qNum": 153,
+    "question": "Evaluate: 9/11 × 5/10 (Exercise 3 Q2b).",
+    "options": [
+      "14/21",
+      "45/110",
+      "9/11",
+      "9/22"
+    ],
+    "answerIndex": 3,
+    "reason": "5/10 = 1/2 → 9/11 × 1/2 = 9/22."
+  },
+  {
+    "id": "c4_ch3_q154",
+    "qNum": 154,
+    "question": "Evaluate the 3-fraction product: 4/3 × 1/4 × 7 7/10 (Exercise 3 Q2g).",
+    "options": [
+      "2 17/30",
+      "7 7/30",
+      "3 17/30",
+      "2 7/30"
+    ],
+    "answerIndex": 0,
+    "reason": "(4/3)×(1/4)×(77/10) = 77/30 = 2 17/30."
+  },
+  {
+    "id": "c4_ch3_q155",
+    "qNum": 155,
+    "question": "When two POSITIVE PROPER fractions are multiplied together (e.g., 1/2 × 3/4), their product is ALWAYS:",
+    "options": [
+      "An improper fraction",
+      "Smaller than both fractions",
+      "Equal to 1",
+      "Greater than both fractions"
+    ],
+    "answerIndex": 1,
+    "reason": "Standard property: multiplying by a number < 1 shrinks the value."
+  },
+  {
+    "id": "c4_ch3_q156",
+    "qNum": 156,
+    "question": "Evaluate 4 2/11 × 9/10 in simplest mixed form (Review Q11b).",
+    "options": [
+      "4 18/55",
+      "3 37/55",
+      "3 42/55",
+      "4 42/55"
+    ],
+    "answerIndex": 2,
+    "reason": "(46/11) × (9/10) = (23×9)/(11×5) = 207/55 = 3 42/55."
+  },
+  {
+    "id": "c4_ch3_q157",
+    "qNum": 157,
+    "question": "Evaluate: 2/9 × 1 5/6 × 5/6 (Exercise 3 Q2e).",
+    "options": [
+      "55/81",
+      "110/162",
+      "55/324",
+      "55/162"
+    ],
+    "answerIndex": 3,
+    "reason": "(2/9)×(11/6)×(5/6) = 110/324 = 55/162."
+  },
+  {
+    "id": "c4_ch3_q158",
+    "qNum": 158,
+    "question": "To divide a fraction by a non-zero whole number W, we change ÷ to × and replace W with:",
+    "options": [
+      "1/W (its reciprocal)",
+      "−W",
+      "W/1",
+      "W itself"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 66: 'Change the division sign with multiplication; 10 will change to 1/10.'"
+  },
+  {
+    "id": "c4_ch3_q159",
+    "qNum": 159,
+    "question": "Evaluate: 7/20 ÷ 2 (Exercise 3 Q3a).",
+    "options": [
+      "7/10",
+      "7/40",
+      "7/22",
+      "14/20"
+    ],
+    "answerIndex": 1,
+    "reason": "7/20 × 1/2 = 7/40."
+  },
+  {
+    "id": "c4_ch3_q160",
+    "qNum": 160,
+    "question": "Evaluate: 21/27 ÷ 3 in simplest form (Exercise 3 Q3d).",
+    "options": [
+      "7/9",
+      "1/3",
+      "7/27",
+      "21/9"
+    ],
+    "answerIndex": 2,
+    "reason": "21/27 × 1/3 = 7/27."
+  },
+  {
+    "id": "c4_ch3_q161",
+    "qNum": 161,
+    "question": "Evaluate: 14/16 ÷ 7 in simplest form (Exercise 3 Q3e).",
+    "options": [
+      "1/4",
+      "7/8",
+      "2/16",
+      "1/8"
+    ],
+    "answerIndex": 3,
+    "reason": "(14/16) × (1/7) = 2/16 = 1/8."
+  },
+  {
+    "id": "c4_ch3_q162",
+    "qNum": 162,
+    "question": "Evaluate: 15/20 ÷ 21 in simplest form (Exercise 3 Q3f).",
+    "options": [
+      "1/28",
+      "5/28",
+      "1/21",
+      "3/28"
+    ],
+    "answerIndex": 0,
+    "reason": "15/20 = 3/4; (3/4) × (1/21) = 1/28."
+  },
+  {
+    "id": "c4_ch3_q163",
+    "qNum": 163,
+    "question": "If (4/5) ÷ □ = 1/10, what is the whole number □?",
+    "options": [
+      "2",
+      "8",
+      "10",
+      "4"
+    ],
+    "answerIndex": 1,
+    "reason": "(4/5) ÷ 8 = 4/40 = 1/10."
+  },
+  {
+    "id": "c4_ch3_q164",
+    "qNum": 164,
+    "question": "For any non-zero whole number a, what is the value of a/a?",
+    "options": [
+      "a",
+      "0",
+      "1",
+      "2"
+    ],
+    "answerIndex": 2,
+    "reason": "Any non-zero number divided by itself equals 1 (e.g., 7/7 = 1, p. 61)."
+  },
+  {
+    "id": "c4_ch3_q165",
+    "qNum": 165,
+    "question": "What is the result of multiplying 3 2/3 by 1 (Exercise 3 Q1h)?",
+    "options": [
+      "11/3 + 1",
+      "1",
+      "3 2/3 + 1",
+      "3 2/3"
+    ],
+    "answerIndex": 3,
+    "reason": "1 is the multiplicative identity: any fraction × 1 = itself."
+  },
+  {
+    "id": "c4_ch3_q166",
+    "qNum": 166,
+    "question": "What is the result of dividing 4 7/12 by 1 (Review Q11g)?",
+    "options": [
+      "4 7/12",
+      "4 7/13",
+      "12/55",
+      "1"
+    ],
+    "answerIndex": 0,
+    "reason": "Dividing any number by 1 leaves it unchanged."
+  },
+  {
+    "id": "c4_ch3_q167",
+    "qNum": 167,
+    "question": "Which number has NO reciprocal?",
+    "options": [
+      "1/2",
+      "0",
+      "1",
+      "2"
+    ],
+    "answerIndex": 1,
+    "reason": "1/0 is undefined, so 0 has no reciprocal (ETEA PET 2021 #70!)."
+  },
+  {
+    "id": "c4_ch3_q168",
+    "qNum": 168,
+    "question": "What is the value of 0/7 + 3/7?",
+    "options": [
+      "3/14",
+      "0",
+      "3/7",
+      "1"
+    ],
+    "answerIndex": 2,
+    "reason": "0/7 = 0, so 0 + 3/7 = 3/7."
+  },
+  {
+    "id": "c4_ch3_q169",
+    "qNum": 169,
+    "question": "Junaid spent 2/10 of his income on rent, 3/10 on food, and 4/10 on other costs. What fraction of his income did he SAVE?",
+    "options": [
+      "9/10",
+      "3/10",
+      "2/10",
+      "1/10"
+    ],
+    "answerIndex": 3,
+    "reason": "Total spent = (2+3+4)/10 = 9/10; saved = 1 − 9/10 = 1/10 (ETEA CT Malakand 2025 #84!)."
+  }
+]

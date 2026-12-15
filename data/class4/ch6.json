@@ -1,0 +1,2212 @@
+[
+  {
+    "id": "c4_ch6_q1",
+    "qNum": 1,
+    "question": "The Koala likes to sleep. It can sleep 20 h in a day. How many seconds does it sleep in a day?",
+    "options": [
+      "72,000 seconds",
+      "720,000 seconds",
+      "7,200 seconds",
+      "1,200 seconds"
+    ],
+    "answerIndex": 0,
+    "reason": "20 h = 20 × 60 × 60 = 72,000 seconds."
+  },
+  {
+    "id": "c4_ch6_q2",
+    "qNum": 2,
+    "question": "Hour's hand is on 10 and the minute's hand is on 2. It means that the time is 10 past 10. What is the third hand use for?",
+    "options": [
+      "Days",
+      "Hours",
+      "Minutes",
+      "Seconds"
+    ],
+    "answerIndex": 3,
+    "reason": "The third (thin) hand of an analog clock measures seconds (p. 114)."
+  },
+  {
+    "id": "c4_ch6_q3",
+    "qNum": 3,
+    "question": "How is the time '20 past 1 and 30 seconds' written in h:min:sec format?",
+    "options": [
+      "20:1:30",
+      "1:30:20",
+      "1:20:30",
+      "1:04:06"
+    ],
+    "answerIndex": 2,
+    "reason": "Hours:Minutes:Seconds → 1:20:30 (p. 114)."
+  },
+  {
+    "id": "c4_ch6_q4",
+    "qNum": 4,
+    "question": "A Koala sleeps 72,000 seconds in a day. How many hours is this?",
+    "options": [
+      "12 hours",
+      "20 hours",
+      "2 hours",
+      "24 hours"
+    ],
+    "answerIndex": 1,
+    "reason": "72,000 ÷ 3,600 = 20 hours."
+  },
+  {
+    "id": "c4_ch6_q5",
+    "qNum": 5,
+    "question": "An analog clock shows 10:10:30. What time will it show after 5 seconds?",
+    "options": [
+      "10:10:35",
+      "15:10:30",
+      "10:15:30",
+      "10:10:50"
+    ],
+    "answerIndex": 0,
+    "reason": "Adding 5 seconds moves the second hand from 6 (30 s) to 7 (35 s) → 10:10:35."
+  },
+  {
+    "id": "c4_ch6_q6",
+    "qNum": 6,
+    "question": "The clock time 3:45:15 is read in words as:",
+    "options": [
+      "15 past 3 and 45 seconds",
+      "45 past 15 and 3 seconds",
+      "3 past 45 and 15 seconds",
+      "45 past 3 and 15 seconds"
+    ],
+    "answerIndex": 3,
+    "reason": "3 hours, 45 minutes, 15 seconds = 45 past 3 and 15 seconds (p. 114)."
+  },
+  {
+    "id": "c4_ch6_q7",
+    "qNum": 7,
+    "question": "A sloth sleeps 15 hours in a day. How many seconds does it sleep in a day?",
+    "options": [
+      "900 seconds",
+      "540,000 seconds",
+      "54,000 seconds",
+      "5,400 seconds"
+    ],
+    "answerIndex": 2,
+    "reason": "15 × 3,600 = 54,000 seconds."
+  },
+  {
+    "id": "c4_ch6_q8",
+    "qNum": 8,
+    "question": "A clock shows 4:25:40. What time will it show after 15 seconds?",
+    "options": [
+      "4:26:05",
+      "4:25:55",
+      "4:40:40",
+      "4:25:45"
+    ],
+    "answerIndex": 1,
+    "reason": "40 sec + 15 sec = 55 sec → 4:25:55."
+  },
+  {
+    "id": "c4_ch6_q9",
+    "qNum": 9,
+    "question": "How is '35 past 7 and 25 seconds' written in h:min:sec format?",
+    "options": [
+      "7:35:25",
+      "7:07:05",
+      "35:7:25",
+      "7:25:35"
+    ],
+    "answerIndex": 0,
+    "reason": "7 hours, 35 minutes, 25 seconds → 7:35:25."
+  },
+  {
+    "id": "c4_ch6_q10",
+    "qNum": 10,
+    "question": "To see the time, we also use another clock other than an analog clock. Can you tell what type of clock it is?",
+    "options": [
+      "Pendulum clock",
+      "Digital clock",
+      "Sundial clock",
+      "Sand clock"
+    ],
+    "answerIndex": 1,
+    "reason": "Digital clocks display time directly in digits (p. 115)."
+  },
+  {
+    "id": "c4_ch6_q11",
+    "qNum": 11,
+    "question": "Write 5 a.m and 5 p.m in 24-hours format.",
+    "options": [
+      "05:00 and 17:00",
+      "5:00 and 15:00",
+      "05:00 and 15:00",
+      "17:00 and 05:00"
+    ],
+    "answerIndex": 0,
+    "reason": "5 a.m. = 05:00; 5 p.m. = 5 + 12 = 17:00 (p. 116)."
+  },
+  {
+    "id": "c4_ch6_q12",
+    "qNum": 12,
+    "question": "A digital clock displays '11:09:45 p.m'. What does 'p.m' mean here?",
+    "options": [
+      "The clock is in 24-hour format",
+      "The time is between 12 midnight and 12 noon",
+      "The time is between 12 noon and 12 midnight",
+      "The time is exactly 12 noon"
+    ],
+    "answerIndex": 2,
+    "reason": "p.m. denotes time after 12 noon to before 12 midnight (p. 115)."
+  },
+  {
+    "id": "c4_ch6_q13",
+    "qNum": 13,
+    "question": "In 24-hour format, the time '3:03:42 p.m' is written as:",
+    "options": [
+      "13:03:42",
+      "15:03:42",
+      "03:03:42",
+      "16:03:42"
+    ],
+    "answerIndex": 1,
+    "reason": "3 + 12 = 15 → 15:03:42 (p. 116)."
+  },
+  {
+    "id": "c4_ch6_q14",
+    "qNum": 14,
+    "question": "A digital clock displays '08:05:19 a.m'. How is this time read?",
+    "options": [
+      "5 past 8 and 19 seconds at night",
+      "8 past 5 and 19 seconds in the morning",
+      "19 past 8 and 5 seconds in the morning",
+      "5 past 8 and 19 seconds in the morning"
+    ],
+    "answerIndex": 3,
+    "reason": "08 = hour, 05 = minutes past 8, 19 = seconds, a.m. = morning."
+  },
+  {
+    "id": "c4_ch6_q15",
+    "qNum": 15,
+    "question": "Write 8 a.m. and 8 p.m. in 24-hour format.",
+    "options": [
+      "08:00 and 18:00",
+      "08:00 and 22:00",
+      "08:00 and 20:00",
+      "20:00 and 08:00"
+    ],
+    "answerIndex": 2,
+    "reason": "8 a.m. = 08:00; 8 p.m. = 8 + 12 = 20:00."
+  },
+  {
+    "id": "c4_ch6_q16",
+    "qNum": 16,
+    "question": "Using the 12-hours clock time, which is the correct time for 'Lunch time in the school'?",
+    "options": [
+      "12:30 a.m.",
+      "00:30 a.m.",
+      "12:30 midnight",
+      "12:30 p.m."
+    ],
+    "answerIndex": 3,
+    "reason": "12:30 in the afternoon is after 12 noon, so it is 12:30 p.m. (p. 117)."
+  },
+  {
+    "id": "c4_ch6_q17",
+    "qNum": 17,
+    "question": "Farheen's playing time in the evening is shown on an analog clock with hour hand past 5, minute hand on 6, and second hand on 7. Write this time in 24-hours format.",
+    "options": [
+      "05:30:35",
+      "17:06:07",
+      "17:30:35",
+      "15:30:35"
+    ],
+    "answerIndex": 2,
+    "reason": "5:30:35 p.m. → 5 + 12 = 17 → 17:30:35 (p. 118)."
+  },
+  {
+    "id": "c4_ch6_q18",
+    "qNum": 18,
+    "question": "Write the time in hours, minutes and seconds for an analog clock whose hour hand is on 5, minute hand is on 12, and second hand is on 3.",
+    "options": [
+      "3:00:25",
+      "5:00:15",
+      "5:15:00",
+      "5:12:03"
+    ],
+    "answerIndex": 1,
+    "reason": "Hour = 5, minute on 12 = 00 min, second on 3 = 3 × 5 = 15 sec → 5:00:15."
+  },
+  {
+    "id": "c4_ch6_q19",
+    "qNum": 19,
+    "question": "To draw the hands for the time 2:15:30 on an analog clock, where should the minute hand and second hand point?",
+    "options": [
+      "Minute hand on 3, second hand on 6",
+      "Minute hand on 2, second hand on 3",
+      "Minute hand on 15, second hand on 30",
+      "Minute hand on 6, second hand on 3"
+    ],
+    "answerIndex": 0,
+    "reason": "15 min ÷ 5 = 3; 30 sec ÷ 5 = 6 (p. 119)."
+  },
+  {
+    "id": "c4_ch6_q20",
+    "qNum": 20,
+    "question": "Which daily activity from Exercise 1 is INCORRECTLY matched with a.m./p.m.?",
+    "options": [
+      "Isha prayer — 8:00 a.m.",
+      "Playing time in the evening — 4:30 p.m.",
+      "Sleeping time at night — 10:25 p.m.",
+      "Getting up for the school — 6:00 a.m."
+    ],
+    "answerIndex": 0,
+    "reason": "Isha prayer is at night → 8:00 p.m., not 8:00 a.m. (p. 117)."
+  },
+  {
+    "id": "c4_ch6_q21",
+    "qNum": 21,
+    "question": "In Exercise 1 Q2, Numan's breakfast clock shows 7:30:15 a.m. and Junaid's sleeping clock shows 9:00 p.m. What are both times in 24-hour format?",
+    "options": [
+      "19:30:15 and 09:00",
+      "07:15:30 and 21:00",
+      "07:30:15 and 19:00",
+      "07:30:15 and 21:00"
+    ],
+    "answerIndex": 3,
+    "reason": "Morning 7:30:15 a.m. = 07:30:15; night 9:00 p.m. = 9 + 12 = 21:00."
+  },
+  {
+    "id": "c4_ch6_q22",
+    "qNum": 22,
+    "question": "On an analog clock, the hour hand is on 7, the minute hand is on 8, and the second hand is on 12. What is the time?",
+    "options": [
+      "7:08:12",
+      "7:40:12",
+      "7:40:00",
+      "8:35:00"
+    ],
+    "answerIndex": 2,
+    "reason": "Hour = 7, minute on 8 = 8 × 5 = 40 min, second on 12 = 00 sec → 7:40:00."
+  },
+  {
+    "id": "c4_ch6_q23",
+    "qNum": 23,
+    "question": "For the time 10:22:55, which numeral does the second hand point to?",
+    "options": [
+      "12",
+      "11",
+      "10",
+      "5"
+    ],
+    "answerIndex": 1,
+    "reason": "55 seconds ÷ 5 = numeral 11."
+  },
+  {
+    "id": "c4_ch6_q24",
+    "qNum": 24,
+    "question": "A student leaves for school at 7:45 in the morning and prays Isha at 8:15 at night. How are these written in 12-hour format?",
+    "options": [
+      "7:45 a.m. and 8:15 a.m.",
+      "7:45 a.m. and 8:15 p.m.",
+      "7:45 p.m. and 8:15 p.m.",
+      "7:45 p.m. and 8:15 a.m."
+    ],
+    "answerIndex": 1,
+    "reason": "Morning = a.m.; night = p.m."
+  },
+  {
+    "id": "c4_ch6_q25",
+    "qNum": 25,
+    "question": "A boy eats dinner at 8:45:20 in the evening. What is this time in 24-hour format?",
+    "options": [
+      "20:45:20",
+      "22:45:20",
+      "08:45:20",
+      "18:45:20"
+    ],
+    "answerIndex": 0,
+    "reason": "8 + 12 = 20 → 20:45:20."
+  },
+  {
+    "id": "c4_ch6_q26",
+    "qNum": 26,
+    "question": "On an analog clock, the hour hand is on 4, the minute hand is on 9, and the second hand is on 11. What is the time?",
+    "options": [
+      "4:55:45",
+      "9:20:55",
+      "4:09:11",
+      "4:45:55"
+    ],
+    "answerIndex": 3,
+    "reason": "Hour = 4, minute on 9 = 45 min, second on 11 = 55 sec → 4:45:55."
+  },
+  {
+    "id": "c4_ch6_q27",
+    "qNum": 27,
+    "question": "For the time 6:25:03, how many small marks past 12 does the second hand point to?",
+    "options": [
+      "15 small marks",
+      "25 small marks",
+      "3 small marks",
+      "6 small marks"
+    ],
+    "answerIndex": 2,
+    "reason": "Each small mark = 1 second, so 03 seconds = 3 small marks past 12."
+  },
+  {
+    "id": "c4_ch6_q28",
+    "qNum": 28,
+    "question": "In a day, eight hours of sleep is essential for good health. Can we convert this time into minutes?",
+    "options": [
+      "4,800 min",
+      "420 min",
+      "48 min",
+      "480 min"
+    ],
+    "answerIndex": 3,
+    "reason": "8 h = 8 × 60 = 480 min (p. 119)."
+  },
+  {
+    "id": "c4_ch6_q29",
+    "qNum": 29,
+    "question": "Convert 5 hours, 5 min into minutes.",
+    "options": [
+      "300 min",
+      "505 min",
+      "305 min",
+      "350 min"
+    ],
+    "answerIndex": 2,
+    "reason": "5 × 60 + 5 = 300 + 5 = 305 min (p. 120)."
+  },
+  {
+    "id": "c4_ch6_q30",
+    "qNum": 30,
+    "question": "Convert 14 h 12 min in minutes.",
+    "options": [
+      "840 min",
+      "852 min",
+      "862 min",
+      "1,412 min"
+    ],
+    "answerIndex": 1,
+    "reason": "14 × 60 + 12 = 840 + 12 = 852 min (Ex 2 Q1c)."
+  },
+  {
+    "id": "c4_ch6_q31",
+    "qNum": 31,
+    "question": "A student slept for 480 minutes. How many hours did the student sleep?",
+    "options": [
+      "8 hours",
+      "48 hours",
+      "10 hours",
+      "6 hours"
+    ],
+    "answerIndex": 0,
+    "reason": "480 ÷ 60 = 8 hours."
+  },
+  {
+    "id": "c4_ch6_q32",
+    "qNum": 32,
+    "question": "212 minutes is equal to:",
+    "options": [
+      "3 h 12 min",
+      "2 h 12 min",
+      "3 h 52 min",
+      "3 h 32 min"
+    ],
+    "answerIndex": 3,
+    "reason": "212 = 3 × 60 + 32 = 3 h 32 min (p. 120)."
+  },
+  {
+    "id": "c4_ch6_q33",
+    "qNum": 33,
+    "question": "Which of the following equals 201 hours in minutes?",
+    "options": [
+      "1,260 min",
+      "2,010 min",
+      "12,060 min",
+      "12,600 min"
+    ],
+    "answerIndex": 2,
+    "reason": "201 × 60 = 12,060 min (Ex 2 Q1b)."
+  },
+  {
+    "id": "c4_ch6_q34",
+    "qNum": 34,
+    "question": "A child sleeps 9 hours a night. How many minutes is that?",
+    "options": [
+      "5,400 min",
+      "540 min",
+      "450 min",
+      "54 min"
+    ],
+    "answerIndex": 1,
+    "reason": "9 × 60 = 540 min."
+  },
+  {
+    "id": "c4_ch6_q35",
+    "qNum": 35,
+    "question": "Convert 7 hours 8 minutes into minutes.",
+    "options": [
+      "428 min",
+      "708 min",
+      "420 min",
+      "480 min"
+    ],
+    "answerIndex": 0,
+    "reason": "7 × 60 + 8 = 420 + 8 = 428 min."
+  },
+  {
+    "id": "c4_ch6_q36",
+    "qNum": 36,
+    "question": "Convert 18 h 6 min into minutes.",
+    "options": [
+      "1,140 min",
+      "1,806 min",
+      "1,080 min",
+      "1,086 min"
+    ],
+    "answerIndex": 3,
+    "reason": "18 × 60 + 6 = 1,080 + 6 = 1,086 min (Ex 2 Q1j)."
+  },
+  {
+    "id": "c4_ch6_q37",
+    "qNum": 37,
+    "question": "Saad solved the division question in 6 minutes. In how many seconds did he solve the question?",
+    "options": [
+      "360 sec",
+      "60 sec",
+      "3,600 sec",
+      "300 sec"
+    ],
+    "answerIndex": 0,
+    "reason": "6 × 60 = 360 sec (p. 120)."
+  },
+  {
+    "id": "c4_ch6_q38",
+    "qNum": 38,
+    "question": "How many seconds are there in one day?",
+    "options": [
+      "8,640 seconds",
+      "1,440 seconds",
+      "3,600 seconds",
+      "86,400 seconds"
+    ],
+    "answerIndex": 3,
+    "reason": "1 day = 24 × 60 × 60 = 86,400 seconds (p. 120)."
+  },
+  {
+    "id": "c4_ch6_q39",
+    "qNum": 39,
+    "question": "Convert 100 min 11 sec into seconds.",
+    "options": [
+      "60,011 sec",
+      "6,110 sec",
+      "6,011 sec",
+      "1,011 sec"
+    ],
+    "answerIndex": 2,
+    "reason": "100 × 60 + 11 = 6,000 + 11 = 6,011 sec (Ex 2 Q2j; ETEA DM 2025 style!)."
+  },
+  {
+    "id": "c4_ch6_q40",
+    "qNum": 40,
+    "question": "732 seconds is equal to:",
+    "options": [
+      "7 min 32 sec",
+      "12 min 12 sec",
+      "11 min 72 sec",
+      "12 min 20 sec"
+    ],
+    "answerIndex": 1,
+    "reason": "732 = 12 × 60 + 12 = 12 min 12 sec (p. 120)."
+  },
+  {
+    "id": "c4_ch6_q41",
+    "qNum": 41,
+    "question": "Half a day (12 hours) contains how many seconds?",
+    "options": [
+      "43,200 seconds",
+      "720 seconds",
+      "4,320 seconds",
+      "86,400 seconds"
+    ],
+    "answerIndex": 0,
+    "reason": "86,400 ÷ 2 = 43,200 seconds."
+  },
+  {
+    "id": "c4_ch6_q42",
+    "qNum": 42,
+    "question": "What is 432 min 03 sec expressed in seconds?",
+    "options": [
+      "43,203 sec",
+      "25,950 sec",
+      "25,920 sec",
+      "25,923 sec"
+    ],
+    "answerIndex": 3,
+    "reason": "432 × 60 + 3 = 25,920 + 3 = 25,923 sec (Ex 2 Q2l)."
+  },
+  {
+    "id": "c4_ch6_q43",
+    "qNum": 43,
+    "question": "Convert 15 min 15 sec into seconds.",
+    "options": [
+      "1,515 sec",
+      "900 sec",
+      "915 sec",
+      "925 sec"
+    ],
+    "answerIndex": 2,
+    "reason": "15 × 60 + 15 = 900 + 15 = 915 sec."
+  },
+  {
+    "id": "c4_ch6_q44",
+    "qNum": 44,
+    "question": "How many seconds are there in 2 days?",
+    "options": [
+      "86,400 seconds",
+      "172,800 seconds",
+      "2,880 seconds",
+      "17,280 seconds"
+    ],
+    "answerIndex": 1,
+    "reason": "2 × 86,400 = 172,800 seconds."
+  },
+  {
+    "id": "c4_ch6_q45",
+    "qNum": 45,
+    "question": "Convert 102 min 5 sec into seconds.",
+    "options": [
+      "6,125 sec",
+      "6,025 sec",
+      "6,115 sec",
+      "6,170 sec"
+    ],
+    "answerIndex": 0,
+    "reason": "102 × 60 + 5 = 6,120 + 5 = 6,125 sec."
+  },
+  {
+    "id": "c4_ch6_q46",
+    "qNum": 46,
+    "question": "The planet Jupiter completes one revolution around the Sun in about 12 years. How many months does it take to complete one revolution?",
+    "options": [
+      "24 months",
+      "144 months",
+      "132 months",
+      "120 months"
+    ],
+    "answerIndex": 1,
+    "reason": "12 years = 12 × 12 = 144 months (p. 121)."
+  },
+  {
+    "id": "c4_ch6_q47",
+    "qNum": 47,
+    "question": "Convert 17 years 10 months into months.",
+    "options": [
+      "214 months",
+      "204 months",
+      "180 months",
+      "224 months"
+    ],
+    "answerIndex": 0,
+    "reason": "17 × 12 + 10 = 204 + 10 = 214 months (Ex 3 Q1h)."
+  },
+  {
+    "id": "c4_ch6_q48",
+    "qNum": 48,
+    "question": "59 months is equivalent to:",
+    "options": [
+      "4 years 9 months",
+      "5 years 9 months",
+      "4 years 11 months",
+      "5 years 11 months"
+    ],
+    "answerIndex": 2,
+    "reason": "59 = 4 × 12 + 11 = 4 years 11 months (p. 122)."
+  },
+  {
+    "id": "c4_ch6_q49",
+    "qNum": 49,
+    "question": "Which of the following is equal to 30 years 11 months?",
+    "options": [
+      "360 months",
+      "371 months",
+      "311 months",
+      "381 months"
+    ],
+    "answerIndex": 1,
+    "reason": "30 × 12 + 11 = 360 + 11 = 371 months (Ex 3 Q1i)."
+  },
+  {
+    "id": "c4_ch6_q50",
+    "qNum": 50,
+    "question": "How many months are there in 11 years and 7 months?",
+    "options": [
+      "117 months",
+      "132 months",
+      "143 months",
+      "139 months"
+    ],
+    "answerIndex": 3,
+    "reason": "11 × 12 + 7 = 132 + 7 = 139 months (ETEA TT 2025 style!)."
+  },
+  {
+    "id": "c4_ch6_q51",
+    "qNum": 51,
+    "question": "Convert 25 years 9 months into months.",
+    "options": [
+      "259 months",
+      "319 months",
+      "309 months",
+      "300 months"
+    ],
+    "answerIndex": 2,
+    "reason": "25 × 12 + 9 = 300 + 9 = 309 months."
+  },
+  {
+    "id": "c4_ch6_q52",
+    "qNum": 52,
+    "question": "Convert 10 months, 22 days to days.",
+    "options": [
+      "300 days",
+      "1,022 days",
+      "332 days",
+      "322 days"
+    ],
+    "answerIndex": 3,
+    "reason": "10 × 30 + 22 = 300 + 22 = 322 days (p. 122)."
+  },
+  {
+    "id": "c4_ch6_q53",
+    "qNum": 53,
+    "question": "A shark can live about 10 weeks without food. How many days are there in 10 weeks?",
+    "options": [
+      "17 days",
+      "300 days",
+      "70 days",
+      "700 days"
+    ],
+    "answerIndex": 2,
+    "reason": "10 × 7 = 70 days (p. 123)."
+  },
+  {
+    "id": "c4_ch6_q54",
+    "qNum": 54,
+    "question": "How many weeks are there in 4 years? (Using standard 1 year = 52 weeks)",
+    "options": [
+      "48 weeks",
+      "208 weeks",
+      "212 weeks",
+      "192 weeks"
+    ],
+    "answerIndex": 1,
+    "reason": "verify: 4 × 52 = 208 weeks (ignoring extra ~5 days / leap day)."
+  },
+  {
+    "id": "c4_ch6_q55",
+    "qNum": 55,
+    "question": "Using the textbook rule (1 month = 30 days), 5 months 44 days equals:",
+    "options": [
+      "194 days",
+      "544 days",
+      "150 days",
+      "184 days"
+    ],
+    "answerIndex": 0,
+    "reason": "5 × 30 + 44 = 150 + 44 = 194 days (p. 122)."
+  },
+  {
+    "id": "c4_ch6_q56",
+    "qNum": 56,
+    "question": "Convert 8 weeks 20 days to days.",
+    "options": [
+      "66 days",
+      "820 days",
+      "56 days",
+      "76 days"
+    ],
+    "answerIndex": 3,
+    "reason": "8 × 7 + 20 = 56 + 20 = 76 days (p. 123)."
+  },
+  {
+    "id": "c4_ch6_q57",
+    "qNum": 57,
+    "question": "How many days are there in 12 standard (non-leap) years (1 year = 365 days)?",
+    "options": [
+      "4,392 days",
+      "3,650 days",
+      "4,380 days",
+      "4,320 days"
+    ],
+    "answerIndex": 2,
+    "reason": "verify: 12 × 365 = 4,380 days (with 3 leap years: 4,383; textbook 12×30=360 gives 4,320)."
+  },
+  {
+    "id": "c4_ch6_q58",
+    "qNum": 58,
+    "question": "Convert 27 months 3 days into days (taking 1 month = 30 days).",
+    "options": [
+      "840 days",
+      "813 days",
+      "810 days",
+      "273 days"
+    ],
+    "answerIndex": 1,
+    "reason": "27 × 30 + 3 = 810 + 3 = 813 days (Ex 3 Q2j)."
+  },
+  {
+    "id": "c4_ch6_q59",
+    "qNum": 59,
+    "question": "Convert 32 weeks 4 days into days.",
+    "options": [
+      "228 days",
+      "238 days",
+      "324 days",
+      "224 days"
+    ],
+    "answerIndex": 0,
+    "reason": "32 × 7 + 4 = 224 + 4 = 228 days (Ex 3 Q2i)."
+  },
+  {
+    "id": "c4_ch6_q60",
+    "qNum": 60,
+    "question": "How many days are there in 3 standard (non-leap) years?",
+    "options": [
+      "1,080 days",
+      "1,098 days",
+      "1,065 days",
+      "1,095 days"
+    ],
+    "answerIndex": 3,
+    "reason": "3 × 365 = 1,095 days."
+  },
+  {
+    "id": "c4_ch6_q61",
+    "qNum": 61,
+    "question": "During an information tour, the students spend 3 hours 15 minutes in the Army museum and 2 hours 22 minutes in the Science museum. How much time did they spend at both places, in minutes?",
+    "options": [
+      "337 min",
+      "327 min",
+      "347 min",
+      "537 min"
+    ],
+    "answerIndex": 0,
+    "reason": "3 h 15 min + 2 h 22 min = 5 h 37 min = 5×60 + 37 = 337 min (p. 124)."
+  },
+  {
+    "id": "c4_ch6_q62",
+    "qNum": 62,
+    "question": "The first project takes 3 years, 7 months to complete. It takes 1 year, 2 months to complete the second project. Find how much less time it takes to complete the second project, in months.",
+    "options": [
+      "31 months",
+      "25 months",
+      "57 months",
+      "29 months"
+    ],
+    "answerIndex": 3,
+    "reason": "3 y 7 m − 1 y 2 m = 2 y 5 m = 2×12 + 5 = 29 months (p. 125)."
+  },
+  {
+    "id": "c4_ch6_q63",
+    "qNum": 63,
+    "question": "In the museum tour example (3 h 15 min + 2 h 22 min), what is the total time in hours and minutes before converting to minutes?",
+    "options": [
+      "6 h 37 min",
+      "5 h 37 min",
+      "1 h 07 min",
+      "5 h 27 min"
+    ],
+    "answerIndex": 1,
+    "reason": "15 + 22 = 37 min; 3 + 2 = 5 h → 5 h 37 min."
+  },
+  {
+    "id": "c4_ch6_q64",
+    "qNum": 64,
+    "question": "According to the Key Fact on p. 125, to add or subtract units of time we always start from the:",
+    "options": [
+      "Smaller unit",
+      "Left-most digit",
+      "Larger unit",
+      "Middle unit"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Fact (p. 125): Always start from the smaller unit."
+  },
+  {
+    "id": "c4_ch6_q65",
+    "qNum": 65,
+    "question": "Students spend 4 h 18 min at a fort and 2 h 30 min at a park. What is the total time spent in minutes?",
+    "options": [
+      "398 min",
+      "418 min",
+      "408 min",
+      "648 min"
+    ],
+    "answerIndex": 2,
+    "reason": "6 h 48 min = 6 × 60 + 48 = 408 min."
+  },
+  {
+    "id": "c4_ch6_q66",
+    "qNum": 66,
+    "question": "Bridge A took 5 years 9 months to build and Bridge B took 2 years 5 months. How many months less did Bridge B take?",
+    "options": [
+      "34 months",
+      "40 months",
+      "44 months",
+      "38 months"
+    ],
+    "answerIndex": 1,
+    "reason": "3 years 4 months = 3 × 12 + 4 = 40 months."
+  },
+  {
+    "id": "c4_ch6_q67",
+    "qNum": 67,
+    "question": "Solve: 34 h 11 min 13 sec + 11 h 18 min 32 sec",
+    "options": [
+      "45 h 29 min 55 sec",
+      "45 h 39 min 45 sec",
+      "45 h 29 min 45 sec",
+      "44 h 29 min 45 sec"
+    ],
+    "answerIndex": 2,
+    "reason": "13+32=45 sec; 11+18=29 min; 34+11=45 h (Ex 4 Q1a)."
+  },
+  {
+    "id": "c4_ch6_q68",
+    "qNum": 68,
+    "question": "Ahmad stayed at his grandmother's home for 2 hours and 20 minutes, and at his aunt's home for 4 hours and 23 minutes. Write the total time he spent at his relatives' homes in minutes.",
+    "options": [
+      "393 minutes",
+      "403 minutes",
+      "643 minutes",
+      "413 minutes"
+    ],
+    "answerIndex": 1,
+    "reason": "6 h 43 min = 6 × 60 + 43 = 403 minutes (Ex 4 Q3)."
+  },
+  {
+    "id": "c4_ch6_q69",
+    "qNum": 69,
+    "question": "Solve: 45 h 45 min 49 sec − 10 h 23 min 38 sec",
+    "options": [
+      "35 h 32 min 11 sec",
+      "35 h 22 min 21 sec",
+      "55 h 68 min 87 sec",
+      "35 h 22 min 11 sec"
+    ],
+    "answerIndex": 3,
+    "reason": "49−38=11 sec; 45−23=22 min; 45−10=35 h (Ex 4 Q2a)."
+  },
+  {
+    "id": "c4_ch6_q70",
+    "qNum": 70,
+    "question": "Ejaz travelled 6 h 34 min 45 sec in a bus and 4 h 20 min 12 sec in a train. How much more time did he travel in the bus than the train?",
+    "options": [
+      "10 h 54 min 57 sec",
+      "2 h 14 min 23 sec",
+      "2 h 14 min 33 sec",
+      "2 h 24 min 33 sec"
+    ],
+    "answerIndex": 2,
+    "reason": "45−12=33 sec; 34−20=14 min; 6−4=2 h (Ex 4 Q4a)."
+  },
+  {
+    "id": "c4_ch6_q71",
+    "qNum": 71,
+    "question": "Solve: 14 years 7 months 2 days + 7 years 4 months 2 days",
+    "options": [
+      "21 years 11 months 4 days",
+      "7 years 3 months 0 days",
+      "22 years 11 months 4 days",
+      "21 years 10 months 4 days"
+    ],
+    "answerIndex": 0,
+    "reason": "2+2=4 d; 7+4=11 mo; 14+7=21 yr (Ex 4 Q1e)."
+  },
+  {
+    "id": "c4_ch6_q72",
+    "qNum": 72,
+    "question": "Maha takes 9 h 23 min to complete a picture while Rohan takes 7 h 10 min. Find the total time they take altogether.",
+    "options": [
+      "15 h 33 min",
+      "2 h 13 min",
+      "16 h 23 min",
+      "16 h 33 min"
+    ],
+    "answerIndex": 3,
+    "reason": "23+10=33 min; 9+7=16 h (Ex 4 Q5b)."
+  },
+  {
+    "id": "c4_ch6_q73",
+    "qNum": 73,
+    "question": "In the 12 hours format, 13:50 hours can be written as:",
+    "options": [
+      "1:50 a.m",
+      "3:50 p.m",
+      "1:50 p.m",
+      "12:50 p.m"
+    ],
+    "answerIndex": 2,
+    "reason": "13 − 12 = 1 → 1:50 p.m. (Review Q1a)."
+  },
+  {
+    "id": "c4_ch6_q74",
+    "qNum": 74,
+    "question": "In the 24 hours format, 3:55 p.m can be written as:",
+    "options": [
+      "13:55",
+      "14:55",
+      "15:55",
+      "16:55"
+    ],
+    "answerIndex": 2,
+    "reason": "3 + 12 = 15 → 15:55 (Review Q1b)."
+  },
+  {
+    "id": "c4_ch6_q75",
+    "qNum": 75,
+    "question": "Which is the longest time?",
+    "options": [
+      "2 years",
+      "12 months",
+      "1 year 3 months",
+      "350 days"
+    ],
+    "answerIndex": 0,
+    "reason": "2 yr = 24 mo > 15 mo (1 y 3 m) > 12 mo > 350 d (< 1 yr) (Review Q1c)."
+  },
+  {
+    "id": "c4_ch6_q76",
+    "qNum": 76,
+    "question": "There are _____________ months in 2 years, 6 months.",
+    "options": [
+      "21",
+      "28",
+      "26",
+      "30"
+    ],
+    "answerIndex": 3,
+    "reason": "2 × 12 + 6 = 24 + 6 = 30 months (Review Q1d)."
+  },
+  {
+    "id": "c4_ch6_q77",
+    "qNum": 77,
+    "question": "To convert years into months, we multiply the given years by _____________.",
+    "options": [
+      "24",
+      "10",
+      "11",
+      "12"
+    ],
+    "answerIndex": 3,
+    "reason": "1 year = 12 months → multiply by 12 (Review Q1e)."
+  },
+  {
+    "id": "c4_ch6_q78",
+    "qNum": 78,
+    "question": "Which 24-hour clock time corresponds to 1:50 p.m.?",
+    "options": [
+      "13:50 hours",
+      "15:50 hours",
+      "01:50 hours",
+      "12:50 hours"
+    ],
+    "answerIndex": 0,
+    "reason": "1 + 12 = 13 → 13:50 hours."
+  },
+  {
+    "id": "c4_ch6_q79",
+    "qNum": 79,
+    "question": "Which statement is TRUE about converting 3:55 p.m. to 24-hour format?",
+    "options": [
+      "Subtract 12 from the minutes",
+      "Keep 03:55 unchanged",
+      "Add 12 to the hours to get 15:55",
+      "Add 10 to the hours to get 13:55"
+    ],
+    "answerIndex": 2,
+    "reason": "For p.m. hours (1–11), add 12 to the hour."
+  },
+  {
+    "id": "c4_ch6_q80",
+    "qNum": 80,
+    "question": "Among the four durations in Review Q1c (2 years, 12 months, 1 year 3 months, 350 days), which is the SHORTEST time?",
+    "options": [
+      "350 days",
+      "12 months",
+      "2 years",
+      "1 year 3 months"
+    ],
+    "answerIndex": 0,
+    "reason": "350 days < 360/365 days (12 months)."
+  },
+  {
+    "id": "c4_ch6_q81",
+    "qNum": 81,
+    "question": "30 months is equal to:",
+    "options": [
+      "3 years, 0 months",
+      "2 years, 4 months",
+      "2 years, 6 months",
+      "2 years, 8 months"
+    ],
+    "answerIndex": 2,
+    "reason": "30 ÷ 12 = 2 remainder 6 → 2 years, 6 months."
+  },
+  {
+    "id": "c4_ch6_q82",
+    "qNum": 82,
+    "question": "To convert months back into years, we divide the given months by:",
+    "options": [
+      "12",
+      "7",
+      "30",
+      "24"
+    ],
+    "answerIndex": 0,
+    "reason": "Inverse of ×12 is ÷12."
+  },
+  {
+    "id": "c4_ch6_q83",
+    "qNum": 83,
+    "question": "In the 12-hour format, 19:40 hours can be written as:",
+    "options": [
+      "6:40 p.m.",
+      "7:40 p.m.",
+      "9:40 p.m.",
+      "7:40 a.m."
+    ],
+    "answerIndex": 1,
+    "reason": "19 − 12 = 7 → 7:40 p.m."
+  },
+  {
+    "id": "c4_ch6_q84",
+    "qNum": 84,
+    "question": "In the 24-hour format, 6:45 p.m. is written as:",
+    "options": [
+      "16:45",
+      "06:45",
+      "19:45",
+      "18:45"
+    ],
+    "answerIndex": 3,
+    "reason": "6 + 12 = 18 → 18:45."
+  },
+  {
+    "id": "c4_ch6_q85",
+    "qNum": 85,
+    "question": "Which of the following is the longest duration?",
+    "options": [
+      "2 years",
+      "25 months",
+      "700 days",
+      "1 year 11 months"
+    ],
+    "answerIndex": 1,
+    "reason": "25 mo > 24 mo (2 yr) > 23 mo (1 y 11 m) > ~23.3 mo (700 d)."
+  },
+  {
+    "id": "c4_ch6_q86",
+    "qNum": 86,
+    "question": "There are _____________ months in 3 years, 8 months.",
+    "options": [
+      "38",
+      "42",
+      "46",
+      "44"
+    ],
+    "answerIndex": 3,
+    "reason": "3 × 12 + 8 = 36 + 8 = 44 months."
+  },
+  {
+    "id": "c4_ch6_q87",
+    "qNum": 87,
+    "question": "To convert weeks into days, we multiply the given weeks by:",
+    "options": [
+      "30",
+      "7",
+      "24",
+      "12"
+    ],
+    "answerIndex": 1,
+    "reason": "1 week = 7 days → multiply by 7."
+  },
+  {
+    "id": "c4_ch6_q88",
+    "qNum": 88,
+    "question": "Asfand Yar spends 7 years 4 months 2 days in Saudi Arabia and 2 years 7 months 7 days in the UAE. How much total time does he spend out of Pakistan?",
+    "options": [
+      "10 years 11 months 9 days",
+      "9 years 10 months 9 days",
+      "9 years 11 months 9 days",
+      "5 years 3 months 5 days"
+    ],
+    "answerIndex": 2,
+    "reason": "2+7=9 d; 4+7=11 mo; 7+2=9 yr (Review Q11a; for part b in days: 119×30+9 = 3,579 d )."
+  },
+  {
+    "id": "c4_ch6_q89",
+    "qNum": 89,
+    "question": "A cook takes 2 h 43 min 54 sec for a savoury dish and 1 h 12 min 24 sec for a dessert. How much more time does the savoury dish take?",
+    "options": [
+      "3 h 55 min 78 sec",
+      "1 h 31 min 20 sec",
+      "1 h 21 min 30 sec",
+      "1 h 31 min 30 sec"
+    ],
+    "answerIndex": 3,
+    "reason": "54−24=30 sec; 43−12=31 min; 2−1=1 h (Review Q10)."
+  },
+  {
+    "id": "c4_ch6_q90",
+    "qNum": 90,
+    "question": "Farheen completes her medical education in 4 years 10 months 7 days and her house job in 2 years 2 days. How much time did she spend altogether?",
+    "options": [
+      "6 years 10 months 9 days",
+      "6 years 10 months 5 days",
+      "2 years 10 months 5 days",
+      "6 years 12 months 9 days"
+    ],
+    "answerIndex": 0,
+    "reason": "7+2=9 d; 10+0=10 mo; 4+2=6 yr (Review Q12)."
+  },
+  {
+    "id": "c4_ch6_q91",
+    "qNum": 91,
+    "question": "A train leaves Peshawar at 11:20 a.m. and reaches its destination after 4 hours 35 minutes. At what time does it arrive (in 24-hour format)?",
+    "options": [
+      "03:55",
+      "15:55",
+      "14:55",
+      "16:05"
+    ],
+    "answerIndex": 1,
+    "reason": "11:20 + 4 h 35 min = 15:55 (3:55 p.m.)."
+  },
+  {
+    "id": "c4_ch6_q92",
+    "qNum": 92,
+    "question": "What fraction of 1 hour is 90 seconds?",
+    "options": [
+      "1/60",
+      "1/20",
+      "1/40",
+      "3/2"
+    ],
+    "answerIndex": 2,
+    "reason": "1 h = 3,600 sec; 90 / 3,600 = 1/40 (ETEA DM 2022 #71 style!)."
+  },
+  {
+    "id": "c4_ch6_q93",
+    "qNum": 93,
+    "question": "Find the sum: 7 h 48 min + 5 h 27 min.",
+    "options": [
+      "12 h 75 min",
+      "12 h 15 min",
+      "13 h 25 min",
+      "13 h 15 min"
+    ],
+    "answerIndex": 3,
+    "reason": "48+27 = 75 min = 1 h 15 min; 7+5+1 = 13 h → 13 h 15 min (ETEA PST 2022 #94 style!)."
+  },
+  {
+    "id": "c4_ch6_q94",
+    "qNum": 94,
+    "question": "Subtract: 8 h 15 min − 3 h 40 min.",
+    "options": [
+      "4 h 35 min",
+      "5 h 25 min",
+      "4 h 75 min",
+      "5 h 35 min"
+    ],
+    "answerIndex": 0,
+    "reason": "Borrow 1 h = 60 min → 7 h 75 min − 3 h 40 min = 4 h 35 min."
+  },
+  {
+    "id": "c4_ch6_q95",
+    "qNum": 95,
+    "question": "Arrange in ascending order: 180 seconds, 2 minutes 40 seconds, 0.05 hours.",
+    "options": [
+      "0.05 h, 2 min 40 sec, 180 sec",
+      "2 min 40 sec, 180 sec, 0.05 h (tied with 180 sec)",
+      "180 sec, 2 min 40 sec, 0.05 h",
+      "2 min 40 sec, 0.05 h, 180 sec"
+    ],
+    "answerIndex": 1,
+    "reason": "2 min 40 sec = 160 sec; 180 sec = 180 sec; 0.05 × 3,600 = 180 sec."
+  },
+  {
+    "id": "c4_ch6_q96",
+    "qNum": 96,
+    "question": "How many minutes are there in 1 week?",
+    "options": [
+      "604,800 minutes",
+      "168 minutes",
+      "10,080 minutes",
+      "1,440 minutes"
+    ],
+    "answerIndex": 2,
+    "reason": "1 wk = 7 × 24 × 60 = 10,080 minutes."
+  },
+  {
+    "id": "c4_ch6_q97",
+    "qNum": 97,
+    "question": "A flight takes off at 22:30 and lands at 01:15 the next morning. How long is the flight?",
+    "options": [
+      "3 h 45 min",
+      "21 h 15 min",
+      "2 h 15 min",
+      "2 h 45 min"
+    ],
+    "answerIndex": 3,
+    "reason": "22:30 → 24:00 is 1 h 30 min; + 1 h 15 min = 2 h 45 min."
+  },
+  {
+    "id": "c4_ch6_q98",
+    "qNum": 98,
+    "question": "Convert 3 hours 10 minutes 25 seconds completely into seconds.",
+    "options": [
+      "11,425 seconds",
+      "3,625 seconds",
+      "10,825 seconds",
+      "11,400 seconds"
+    ],
+    "answerIndex": 0,
+    "reason": "3×3,600 + 10×60 + 25 = 10,800 + 600 + 25 = 11,425 sec."
+  },
+  {
+    "id": "c4_ch6_q99",
+    "qNum": 99,
+    "question": "When the second hand completes one full rotation around the clock face, how much time passes?",
+    "options": [
+      "1 second",
+      "1 minute",
+      "1 hour",
+      "12 minutes"
+    ],
+    "answerIndex": 1,
+    "reason": "1 full rotation of the second hand = 60 seconds = 1 minute (p. 114)."
+  },
+  {
+    "id": "c4_ch6_q100",
+    "qNum": 100,
+    "question": "When the minute hand completes one full rotation around the clock face, how much time passes?",
+    "options": [
+      "24 hours",
+      "1 minute",
+      "1 hour",
+      "12 hours"
+    ],
+    "answerIndex": 2,
+    "reason": "1 full rotation of the minute hand = 60 minutes = 1 hour (p. 114)."
+  },
+  {
+    "id": "c4_ch6_q101",
+    "qNum": 101,
+    "question": "How many small marks are there around the entire face of an analog clock?",
+    "options": [
+      "12",
+      "24",
+      "100",
+      "60"
+    ],
+    "answerIndex": 3,
+    "reason": "12 numerals × 5 small marks each = 60 small marks (60 sec / 60 min)."
+  },
+  {
+    "id": "c4_ch6_q102",
+    "qNum": 102,
+    "question": "The second hand moves from numeral 4 to numeral 9. How many seconds have passed?",
+    "options": [
+      "25 seconds",
+      "5 seconds",
+      "45 seconds",
+      "20 seconds"
+    ],
+    "answerIndex": 0,
+    "reason": "(9 − 4) × 5 = 25 seconds."
+  },
+  {
+    "id": "c4_ch6_q103",
+    "qNum": 103,
+    "question": "If the second hand completes 5 full rotations, how many minutes have passed?",
+    "options": [
+      "60 minutes",
+      "5 minutes",
+      "300 minutes",
+      "5 hours"
+    ],
+    "answerIndex": 1,
+    "reason": "1 rotation = 1 minute → 5 rotations = 5 minutes."
+  },
+  {
+    "id": "c4_ch6_q104",
+    "qNum": 104,
+    "question": "Which of the following statements about an analog clock is FALSE?",
+    "options": [
+      "There are 5 small marks between two consecutive numbers",
+      "The second hand moves 1 small mark per second",
+      "The hour hand completes one rotation in 1 hour",
+      "The minute hand completes one rotation in 1 hour"
+    ],
+    "answerIndex": 2,
+    "reason": "The hour hand takes 12 hours (not 1 hour) for one full rotation."
+  },
+  {
+    "id": "c4_ch6_q105",
+    "qNum": 105,
+    "question": "In the 12-hour clock, we use 'a.m.' for the time from:",
+    "options": [
+      "After 12 noon to before 12 midnight",
+      "12 noon to 6:00 evening",
+      "6:00 morning to 6:00 evening",
+      "After 12 midnight to before 12 noon"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact textbook definition on p. 115."
+  },
+  {
+    "id": "c4_ch6_q106",
+    "qNum": 106,
+    "question": "In the 12-hour clock, we use 'p.m.' for the time from:",
+    "options": [
+      "After 12 noon to before 12 midnight",
+      "6:00 p.m. to 6:00 a.m.",
+      "12 midnight to 12 noon",
+      "After 12 midnight to before 12 noon"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact textbook definition on p. 115."
+  },
+  {
+    "id": "c4_ch6_q107",
+    "qNum": 107,
+    "question": "Which of the following times occurs 15 minutes AFTER midnight?",
+    "options": [
+      "12:15 p.m.",
+      "12:15 a.m.",
+      "1:15 a.m.",
+      "11:45 p.m."
+    ],
+    "answerIndex": 1,
+    "reason": "After 12 midnight starts a.m. → 12:15 a.m."
+  },
+  {
+    "id": "c4_ch6_q108",
+    "qNum": 108,
+    "question": "Which time is 10 minutes BEFORE 12 noon?",
+    "options": [
+      "11:50 p.m.",
+      "12:10 p.m.",
+      "11:50 a.m.",
+      "12:10 a.m."
+    ],
+    "answerIndex": 2,
+    "reason": "Before 12 noon is still a.m. → 11:50 a.m."
+  },
+  {
+    "id": "c4_ch6_q109",
+    "qNum": 109,
+    "question": "Which of the following activities normally takes place in the 'p.m.' period?",
+    "options": [
+      "Breakfast at 7:30",
+      "School assembly at 8:00",
+      "Fajr prayer at 5:00",
+      "Eating dinner at 9:00"
+    ],
+    "answerIndex": 3,
+    "reason": "9:00 at night is 9:00 p.m. (Review Q2, p. 128)."
+  },
+  {
+    "id": "c4_ch6_q110",
+    "qNum": 110,
+    "question": "How many hours are in the a.m. period of a single day?",
+    "options": [
+      "12 hours",
+      "24 hours",
+      "10 hours",
+      "6 hours"
+    ],
+    "answerIndex": 0,
+    "reason": "A 24-hour day splits into 12 hours a.m. and 12 hours p.m."
+  },
+  {
+    "id": "c4_ch6_q111",
+    "qNum": 111,
+    "question": "In the 24-hour clock, 12 o'clock midnight and 12 o'clock noon are expressed respectively as:",
+    "options": [
+      "2400 hours and 0000 hours",
+      "0000 hours and 1200 hours",
+      "0000 hours and 2400 hours",
+      "1200 hours and 0000 hours"
+    ],
+    "answerIndex": 1,
+    "reason": "Textbook p. 115: midnight = 0000 hours; noon = 1200 hours."
+  },
+  {
+    "id": "c4_ch6_q112",
+    "qNum": 112,
+    "question": "In the 24-hour clock format, time (hours and minutes) is always shown in how many digits?",
+    "options": [
+      "2 digits",
+      "3 digits",
+      "4 digits",
+      "6 digits"
+    ],
+    "answerIndex": 2,
+    "reason": "Textbook p. 115: 'Time is shown in 4 digits' (e.g., 0500, 1555)."
+  },
+  {
+    "id": "c4_ch6_q113",
+    "qNum": 113,
+    "question": "Convert 9:25 p.m. to 24-hour clock format.",
+    "options": [
+      "09:25",
+      "19:25",
+      "22:25",
+      "21:25"
+    ],
+    "answerIndex": 3,
+    "reason": "9 + 12 = 21 → 21:25."
+  },
+  {
+    "id": "c4_ch6_q114",
+    "qNum": 114,
+    "question": "Convert 22:15 hours to 12-hour clock format.",
+    "options": [
+      "10:15 p.m.",
+      "8:15 p.m.",
+      "10:15 a.m.",
+      "12:15 p.m."
+    ],
+    "answerIndex": 0,
+    "reason": "22 − 12 = 10 → 10:15 p.m."
+  },
+  {
+    "id": "c4_ch6_q115",
+    "qNum": 115,
+    "question": "How is 12:35 a.m. written in 24-hour format?",
+    "options": [
+      "24:35",
+      "00:35",
+      "13:35",
+      "12:35"
+    ],
+    "answerIndex": 1,
+    "reason": "12:xx a.m. (after midnight) becomes 00:xx → 00:35."
+  },
+  {
+    "id": "c4_ch6_q116",
+    "qNum": 116,
+    "question": "Which of the following 12-hour and 24-hour pairs is INCORRECT?",
+    "options": [
+      "7:15 a.m. = 07:15",
+      "11:00 p.m. = 23:00",
+      "12:20 p.m. = 00:20",
+      "12:00 noon = 12:00"
+    ],
+    "answerIndex": 2,
+    "reason": "12:20 p.m. is 12:20 in 24-hour format (00:20 is 12:20 a.m.)."
+  },
+  {
+    "id": "c4_ch6_q117",
+    "qNum": 117,
+    "question": "Convert 11 h 48 min into minutes.",
+    "options": [
+      "1,148 min",
+      "660 min",
+      "718 min",
+      "708 min"
+    ],
+    "answerIndex": 3,
+    "reason": "11 × 60 + 48 = 660 + 48 = 708 min (Ex 2 Q1g)."
+  },
+  {
+    "id": "c4_ch6_q118",
+    "qNum": 118,
+    "question": "Convert 15 h 13 min into minutes.",
+    "options": [
+      "913 min",
+      "923 min",
+      "900 min",
+      "1,513 min"
+    ],
+    "answerIndex": 0,
+    "reason": "15 × 60 + 13 = 900 + 13 = 913 min."
+  },
+  {
+    "id": "c4_ch6_q119",
+    "qNum": 119,
+    "question": "Convert 450 minutes into hours and minutes.",
+    "options": [
+      "4 h 50 min",
+      "7 h 30 min",
+      "8 h 30 min",
+      "7 h 50 min"
+    ],
+    "answerIndex": 1,
+    "reason": "450 ÷ 60 = 7 remainder 30 → 7 h 30 min."
+  },
+  {
+    "id": "c4_ch6_q120",
+    "qNum": 120,
+    "question": "If ___ hours 20 minutes = 500 minutes, what is the missing number of hours?",
+    "options": [
+      "9",
+      "7",
+      "8",
+      "5"
+    ],
+    "answerIndex": 2,
+    "reason": "(500 − 20) ÷ 60 = 480 ÷ 60 = 8 hours."
+  },
+  {
+    "id": "c4_ch6_q121",
+    "qNum": 121,
+    "question": "How many minutes are there in 2.5 hours?",
+    "options": [
+      "125 min",
+      "130 min",
+      "250 min",
+      "150 min"
+    ],
+    "answerIndex": 3,
+    "reason": "2.5 × 60 = 150 min (NOT 250 min!)."
+  },
+  {
+    "id": "c4_ch6_q122",
+    "qNum": 122,
+    "question": "To convert hours into minutes, we multiply the number of hours by:",
+    "options": [
+      "60",
+      "100",
+      "24",
+      "3,600"
+    ],
+    "answerIndex": 0,
+    "reason": "1 hour = 60 minutes (p. 119)."
+  },
+  {
+    "id": "c4_ch6_q123",
+    "qNum": 123,
+    "question": "Convert 77 minutes into seconds.",
+    "options": [
+      "4,680 sec",
+      "4,620 sec",
+      "770 sec",
+      "4,260 sec"
+    ],
+    "answerIndex": 1,
+    "reason": "77 × 60 = 4,620 sec (Ex 2 Q2a)."
+  },
+  {
+    "id": "c4_ch6_q124",
+    "qNum": 124,
+    "question": "Convert 8 min 32 sec into seconds.",
+    "options": [
+      "502 sec",
+      "832 sec",
+      "512 sec",
+      "480 sec"
+    ],
+    "answerIndex": 2,
+    "reason": "8 × 60 + 32 = 480 + 32 = 512 sec (Ex 2 Q2d)."
+  },
+  {
+    "id": "c4_ch6_q125",
+    "qNum": 125,
+    "question": "Convert 540 seconds into minutes.",
+    "options": [
+      "8 minutes",
+      "90 minutes",
+      "6 minutes",
+      "9 minutes"
+    ],
+    "answerIndex": 3,
+    "reason": "540 ÷ 60 = 9 minutes."
+  },
+  {
+    "id": "c4_ch6_q126",
+    "qNum": 126,
+    "question": "If 9 min ___ sec = 585 sec, find the missing seconds.",
+    "options": [
+      "45",
+      "15",
+      "55",
+      "35"
+    ],
+    "answerIndex": 0,
+    "reason": "585 − 9×60 = 585 − 540 = 45 sec."
+  },
+  {
+    "id": "c4_ch6_q127",
+    "qNum": 127,
+    "question": "Which of the following is NOT equal to 180 seconds?",
+    "options": [
+      "2 min 60 sec",
+      "2 min 40 sec",
+      "3 minutes",
+      "1 min 120 sec"
+    ],
+    "answerIndex": 1,
+    "reason": "2 min 40 sec = 160 sec ≠ 180 sec."
+  },
+  {
+    "id": "c4_ch6_q128",
+    "qNum": 128,
+    "question": "How many seconds are there in 1.5 minutes?",
+    "options": [
+      "105 seconds",
+      "75 seconds",
+      "90 seconds",
+      "150 seconds"
+    ],
+    "answerIndex": 2,
+    "reason": "1.5 × 60 = 90 seconds."
+  },
+  {
+    "id": "c4_ch6_q129",
+    "qNum": 129,
+    "question": "How many seconds are there in 1 hour?",
+    "options": [
+      "600 seconds",
+      "60 seconds",
+      "36,000 seconds",
+      "3,600 seconds"
+    ],
+    "answerIndex": 3,
+    "reason": "1 h = 60 × 60 = 3,600 seconds."
+  },
+  {
+    "id": "c4_ch6_q130",
+    "qNum": 130,
+    "question": "How many minutes are there in 1 day (24 hours)?",
+    "options": [
+      "1,440 minutes",
+      "1,200 minutes",
+      "86,400 minutes",
+      "2,400 minutes"
+    ],
+    "answerIndex": 0,
+    "reason": "24 × 60 = 1,440 minutes."
+  },
+  {
+    "id": "c4_ch6_q131",
+    "qNum": 131,
+    "question": "Convert 5 hours into seconds.",
+    "options": [
+      "300 seconds",
+      "18,000 seconds",
+      "36,000 seconds",
+      "1,800 seconds"
+    ],
+    "answerIndex": 1,
+    "reason": "5 × 3,600 = 18,000 seconds."
+  },
+  {
+    "id": "c4_ch6_q132",
+    "qNum": 132,
+    "question": "Convert 10,800 seconds into hours.",
+    "options": [
+      "18 hours",
+      "180 hours",
+      "3 hours",
+      "30 hours"
+    ],
+    "answerIndex": 2,
+    "reason": "10,800 ÷ 3,600 = 3 hours."
+  },
+  {
+    "id": "c4_ch6_q133",
+    "qNum": 133,
+    "question": "How many minutes are there in 3 days?",
+    "options": [
+      "720 minutes",
+      "259,200 minutes",
+      "1,440 minutes",
+      "4,320 minutes"
+    ],
+    "answerIndex": 3,
+    "reason": "3 × 24 × 60 = 4,320 minutes."
+  },
+  {
+    "id": "c4_ch6_q134",
+    "qNum": 134,
+    "question": "If ___ hours = 14,400 seconds, find the missing number of hours.",
+    "options": [
+      "4",
+      "40",
+      "24",
+      "2.4"
+    ],
+    "answerIndex": 0,
+    "reason": "14,400 ÷ 3,600 = 4 hours."
+  },
+  {
+    "id": "c4_ch6_q135",
+    "qNum": 135,
+    "question": "Convert 21 years into months.",
+    "options": [
+      "242 months",
+      "252 months",
+      "210 months",
+      "262 months"
+    ],
+    "answerIndex": 1,
+    "reason": "21 × 12 = 252 months (Ex 3 Q1d)."
+  },
+  {
+    "id": "c4_ch6_q136",
+    "qNum": 136,
+    "question": "Convert 15 years 10 months into months.",
+    "options": [
+      "200 months",
+      "160 months",
+      "190 months",
+      "180 months"
+    ],
+    "answerIndex": 2,
+    "reason": "15 × 12 + 10 = 180 + 10 = 190 months (ETEA CT 2022 #56 uses this exact age!)."
+  },
+  {
+    "id": "c4_ch6_q137",
+    "qNum": 137,
+    "question": "Convert 96 months into years.",
+    "options": [
+      "6 years",
+      "9 years",
+      "12 years",
+      "8 years"
+    ],
+    "answerIndex": 3,
+    "reason": "96 ÷ 12 = 8 years."
+  },
+  {
+    "id": "c4_ch6_q138",
+    "qNum": 138,
+    "question": "100 months is equal to:",
+    "options": [
+      "8 years 4 months",
+      "8 years 2 months",
+      "9 years 4 months",
+      "10 years 0 months"
+    ],
+    "answerIndex": 0,
+    "reason": "100 ÷ 12 = 8 remainder 4 → 8 years 4 months."
+  },
+  {
+    "id": "c4_ch6_q139",
+    "qNum": 139,
+    "question": "If ___ years 5 months = 89 months, what is the missing number of years?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answerIndex": 1,
+    "reason": "(89 − 5) ÷ 12 = 84 ÷ 12 = 7 years."
+  },
+  {
+    "id": "c4_ch6_q140",
+    "qNum": 140,
+    "question": "How many months are there in 2.5 years?",
+    "options": [
+      "25 months",
+      "36 months",
+      "30 months",
+      "24 months"
+    ],
+    "answerIndex": 2,
+    "reason": "2.5 × 12 = 30 months."
+  },
+  {
+    "id": "c4_ch6_q141",
+    "qNum": 141,
+    "question": "According to the textbook rule, to convert months into days we multiply the number of months by:",
+    "options": [
+      "24",
+      "12",
+      "7",
+      "30"
+    ],
+    "answerIndex": 3,
+    "reason": "Textbook p. 122: 'multiply the number of months by 30'."
+  },
+  {
+    "id": "c4_ch6_q142",
+    "qNum": 142,
+    "question": "Convert 41 months 12 days into days (1 month = 30 days).",
+    "options": [
+      "1,242 days",
+      "4,112 days",
+      "1,252 days",
+      "1,230 days"
+    ],
+    "answerIndex": 0,
+    "reason": "41 × 30 + 12 = 1,230 + 12 = 1,242 days (Ex 3 Q2k)."
+  },
+  {
+    "id": "c4_ch6_q143",
+    "qNum": 143,
+    "question": "Taking 1 month = 30 days, 270 days equals:",
+    "options": [
+      "27 months",
+      "9 months",
+      "90 months",
+      "8 months"
+    ],
+    "answerIndex": 1,
+    "reason": "270 ÷ 30 = 9 months."
+  },
+  {
+    "id": "c4_ch6_q144",
+    "qNum": 144,
+    "question": "How many days are there in a leap year?",
+    "options": [
+      "360 days",
+      "365 days",
+      "366 days",
+      "364 days"
+    ],
+    "answerIndex": 2,
+    "reason": "A standard year has 365 days; a leap year has 366 days (Feb has 29)."
+  },
+  {
+    "id": "c4_ch6_q145",
+    "qNum": 145,
+    "question": "73 days is what fraction of a standard 365-day year?",
+    "options": [
+      "1/6",
+      "1/4",
+      "1/3",
+      "1/5"
+    ],
+    "answerIndex": 3,
+    "reason": "73 / 365 = 1/5 (used in ETEA PST 2022 #8!)."
+  },
+  {
+    "id": "c4_ch6_q146",
+    "qNum": 146,
+    "question": "If ___ months 15 days = 225 days (taking 1 month = 30 days), find the missing months.",
+    "options": [
+      "7",
+      "9",
+      "6",
+      "8"
+    ],
+    "answerIndex": 0,
+    "reason": "(225 − 15) ÷ 30 = 210 ÷ 30 = 7 months."
+  },
+  {
+    "id": "c4_ch6_q147",
+    "qNum": 147,
+    "question": "Convert 25 weeks into days.",
+    "options": [
+      "250 days",
+      "175 days",
+      "150 days",
+      "185 days"
+    ],
+    "answerIndex": 1,
+    "reason": "25 × 7 = 175 days (Ex 3 Q2d)."
+  },
+  {
+    "id": "c4_ch6_q148",
+    "qNum": 148,
+    "question": "Convert 56 weeks 4 days into days.",
+    "options": [
+      "564 days",
+      "400 days",
+      "396 days",
+      "392 days"
+    ],
+    "answerIndex": 2,
+    "reason": "56 × 7 + 4 = 392 + 4 = 396 days (Review Q6h)."
+  },
+  {
+    "id": "c4_ch6_q149",
+    "qNum": 149,
+    "question": "Convert 84 days into weeks.",
+    "options": [
+      "11 weeks",
+      "7 weeks",
+      "14 weeks",
+      "12 weeks"
+    ],
+    "answerIndex": 3,
+    "reason": "84 ÷ 7 = 12 weeks."
+  },
+  {
+    "id": "c4_ch6_q150",
+    "qNum": 150,
+    "question": "50 days is equal to:",
+    "options": [
+      "7 weeks 1 day",
+      "7 weeks 2 days",
+      "5 weeks 0 days",
+      "6 weeks 8 days"
+    ],
+    "answerIndex": 0,
+    "reason": "50 = 7 × 7 + 1 = 7 weeks 1 day (Ex 3 Q2f)."
+  },
+  {
+    "id": "c4_ch6_q151",
+    "qNum": 151,
+    "question": "If ___ weeks 5 days = 68 days, what is the missing number of weeks?",
+    "options": [
+      "10",
+      "9",
+      "8",
+      "7"
+    ],
+    "answerIndex": 1,
+    "reason": "(68 − 5) ÷ 7 = 63 ÷ 7 = 9 weeks."
+  },
+  {
+    "id": "c4_ch6_q152",
+    "qNum": 152,
+    "question": "Which conversion factor from the Key Fact box is INCORRECT?",
+    "options": [
+      "30 days = 1 month",
+      "12 months = 1 year",
+      "1 week = 12 days",
+      "1 day = 24 hours"
+    ],
+    "answerIndex": 2,
+    "reason": "1 week = 7 days, not 12 days."
+  },
+  {
+    "id": "c4_ch6_q153",
+    "qNum": 153,
+    "question": "Add: 54 h 19 min 45 sec + 43 h 20 min 10 sec.",
+    "options": [
+      "97 h 39 min 45 sec",
+      "97 h 49 min 55 sec",
+      "11 h 01 min 35 sec",
+      "97 h 39 min 55 sec"
+    ],
+    "answerIndex": 3,
+    "reason": "45+10=55 sec; 19+20=39 min; 54+43=97 h (Ex 4 Q1c)."
+  },
+  {
+    "id": "c4_ch6_q154",
+    "qNum": 154,
+    "question": "Subtract: 65 h 28 min 56 sec − 54 h 20 min 45 sec.",
+    "options": [
+      "11 h 08 min 11 sec",
+      "11 h 18 min 11 sec",
+      "11 h 08 min 21 sec",
+      "10 h 08 min 11 sec"
+    ],
+    "answerIndex": 0,
+    "reason": "56−45=11 sec; 28−20=8 min; 65−54=11 h (Ex 4 Q2c)."
+  },
+  {
+    "id": "c4_ch6_q155",
+    "qNum": 155,
+    "question": "Add: 37 h 11 min 38 sec + 32 h 34 min 16 sec.",
+    "options": [
+      "5 h 23 min 22 sec",
+      "69 h 45 min 54 sec",
+      "69 h 45 min 44 sec",
+      "69 h 55 min 54 sec"
+    ],
+    "answerIndex": 1,
+    "reason": "38+16=54 sec; 11+34=45 min; 37+32=69 h (Review Q7a)."
+  },
+  {
+    "id": "c4_ch6_q156",
+    "qNum": 156,
+    "question": "Subtract: 56 h 56 min 58 sec − 44 h 43 min 37 sec.",
+    "options": [
+      "11 h 13 min 21 sec",
+      "12 h 13 min 11 sec",
+      "12 h 13 min 21 sec",
+      "12 h 23 min 21 sec"
+    ],
+    "answerIndex": 2,
+    "reason": "58−37=21 sec; 56−43=13 min; 56−44=12 h (Review Q8b)."
+  },
+  {
+    "id": "c4_ch6_q157",
+    "qNum": 157,
+    "question": "If 15 h 25 min + ___ = 28 h 49 min, find the missing duration.",
+    "options": [
+      "43 h 74 min",
+      "12 h 24 min",
+      "13 h 34 min",
+      "13 h 24 min"
+    ],
+    "answerIndex": 3,
+    "reason": "49−25=24 min; 28−15=13 h."
+  },
+  {
+    "id": "c4_ch6_q158",
+    "qNum": 158,
+    "question": "When subtracting 25 years 8 months 3 days − 23 years 6 months 1 day, which unit should be subtracted FIRST?",
+    "options": [
+      "Days",
+      "Either years or months",
+      "Months",
+      "Years"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Fact (p. 125): Always start from the smaller unit (days)."
+  },
+  {
+    "id": "c4_ch6_q159",
+    "qNum": 159,
+    "question": "Add: 4 h 45 min + 3 h 35 min.",
+    "options": [
+      "7 h 80 min",
+      "8 h 20 min",
+      "7 h 20 min",
+      "8 h 10 min"
+    ],
+    "answerIndex": 1,
+    "reason": "45+35 = 80 min = 1 h 20 min; 4+3+1 = 8 h → 8 h 20 min."
+  },
+  {
+    "id": "c4_ch6_q160",
+    "qNum": 160,
+    "question": "Add: 12 min 50 sec + 8 min 30 sec.",
+    "options": [
+      "21 min 10 sec",
+      "20 min 20 sec",
+      "21 min 20 sec",
+      "20 min 80 sec"
+    ],
+    "answerIndex": 2,
+    "reason": "50+30 = 80 sec = 1 min 20 sec; 12+8+1 = 21 min."
+  },
+  {
+    "id": "c4_ch6_q161",
+    "qNum": 161,
+    "question": "Subtract: 6 h 10 min − 2 h 45 min.",
+    "options": [
+      "4 h 35 min",
+      "3 h 35 min",
+      "3 h 65 min",
+      "3 h 25 min"
+    ],
+    "answerIndex": 3,
+    "reason": "Borrow 1 h = 60 min → 5 h 70 min − 2 h 45 min = 3 h 25 min."
+  },
+  {
+    "id": "c4_ch6_q162",
+    "qNum": 162,
+    "question": "Add: 5 years 9 months + 3 years 8 months.",
+    "options": [
+      "9 years 5 months",
+      "8 years 5 months",
+      "9 years 7 months",
+      "8 years 17 months"
+    ],
+    "answerIndex": 0,
+    "reason": "9+8 = 17 mo = 1 yr 5 mo; 5+3+1 = 9 yr → 9 yr 5 mo."
+  },
+  {
+    "id": "c4_ch6_q163",
+    "qNum": 163,
+    "question": "Subtract: 7 years 3 months − 2 years 8 months.",
+    "options": [
+      "5 years 5 months",
+      "4 years 7 months",
+      "4 years 15 months",
+      "4 years 5 months"
+    ],
+    "answerIndex": 1,
+    "reason": "Borrow 1 yr = 12 mo → 6 yr 15 mo − 2 yr 8 mo = 4 yr 7 mo."
+  },
+  {
+    "id": "c4_ch6_q164",
+    "qNum": 164,
+    "question": "A student wrote '6 h 52 min + 9 h 12 min = 15 h 64 min' and stopped. What is the correct regrouped answer?",
+    "options": [
+      "16 h 14 min",
+      "15 h 40 min",
+      "16 h 04 min",
+      "15 h 04 min"
+    ],
+    "answerIndex": 2,
+    "reason": "64 min = 1 h 04 min → 15 + 1 = 16 h 04 min (ETEA PST 2022 #94!)."
+  },
+  {
+    "id": "c4_ch6_q165",
+    "qNum": 165,
+    "question": "Bilal started studying at 10:30 a.m. and studied for 4 hours. At what time did he finish?",
+    "options": [
+      "1:30 p.m.",
+      "3:30 p.m.",
+      "2:30 a.m.",
+      "2:30 p.m."
+    ],
+    "answerIndex": 3,
+    "reason": "10:30 + 4:00 = 14:30 = 2:30 p.m. (ETEA DM 2025 #33 style!)."
+  },
+  {
+    "id": "c4_ch6_q166",
+    "qNum": 166,
+    "question": "A cricket match started at 9:45 a.m. and ended at 1:15 p.m. How long did the match last?",
+    "options": [
+      "3 h 30 min",
+      "4 h 30 min",
+      "2 h 30 min",
+      "3 h 15 min"
+    ],
+    "answerIndex": 0,
+    "reason": "13:15 − 09:45 = 12:75 − 09:45 = 3 h 30 min."
+  },
+  {
+    "id": "c4_ch6_q167",
+    "qNum": 167,
+    "question": "Which of the following is the SHORTEST time?",
+    "options": [
+      "100 minutes",
+      "1.5 hours",
+      "6,000 seconds",
+      "1 h 45 min"
+    ],
+    "answerIndex": 1,
+    "reason": "1.5 h = 90 min; 100 min = 100 min; 6,000 s = 100 min; 1 h 45 m = 105 min."
+  },
+  {
+    "id": "c4_ch6_q168",
+    "qNum": 168,
+    "question": "Which of the following is the LONGEST duration?",
+    "options": [
+      "3 months (90 days)",
+      "100 days",
+      "15 weeks",
+      "14 weeks 2 days"
+    ],
+    "answerIndex": 2,
+    "reason": "15 wk = 105 d > 100 d = 14 wk 2 d > 90 d."
+  },
+  {
+    "id": "c4_ch6_q169",
+    "qNum": 169,
+    "question": "A night guard starts duty at 10:00 p.m. and finishes at 6:00 a.m. How many hours does he work?",
+    "options": [
+      "10 hours",
+      "6 hours",
+      "4 hours",
+      "8 hours"
+    ],
+    "answerIndex": 3,
+    "reason": "10 p.m. to midnight = 2 h; midnight to 6 a.m. = 6 h → 8 hours."
+  },
+  {
+    "id": "c4_ch6_q170",
+    "qNum": 170,
+    "question": "A bus arrived at 2:15 p.m. after a 3-hour 30-minute journey. At what time did it depart?",
+    "options": [
+      "10:45 a.m.",
+      "11:45 a.m.",
+      "10:45 p.m.",
+      "11:15 a.m."
+    ],
+    "answerIndex": 0,
+    "reason": "14:15 − 3:30 = 13:75 − 3:30 = 10:45 a.m."
+  }
+]

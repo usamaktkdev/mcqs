@@ -1,0 +1,2290 @@
+[
+  {
+    "id": "c4_ch7_q1",
+    "qNum": 1,
+    "question": "In the stop-barrier figure on p. 131, the flat barrier arm going left-to-right represents a:",
+    "options": [
+      "Horizontal line",
+      "Curved line",
+      "Slanted line",
+      "Vertical line"
+    ],
+    "answerIndex": 0,
+    "reason": "A line running left-to-right (flat) is a horizontal line (p. 131)."
+  },
+  {
+    "id": "c4_ch7_q2",
+    "qNum": 2,
+    "question": "On p. 131, lines YZ and WX go straight up and down. They are examples of:",
+    "options": [
+      "Horizontal lines",
+      "Vertical lines",
+      "Intersecting lines",
+      "Curved lines"
+    ],
+    "answerIndex": 1,
+    "reason": "Up-and-down lines (WX and YZ) are vertical lines (p. 131)."
+  },
+  {
+    "id": "c4_ch7_q3",
+    "qNum": 3,
+    "question": "A standing flagpole and the flat ground beneath it represent which pair of lines?",
+    "options": [
+      "Two vertical lines",
+      "Two parallel horizontal lines",
+      "Vertical line and horizontal line",
+      "Two curved lines"
+    ],
+    "answerIndex": 2,
+    "reason": "Flagpole = vertical; flat ground = horizontal."
+  },
+  {
+    "id": "c4_ch7_q4",
+    "qNum": 4,
+    "question": "Which of the following real-life examples from p. 132 represents parallel lines?",
+    "options": [
+      "Hands of a clock at 3:00",
+      "A folding beach chair",
+      "Open scissors",
+      "Railway tracks"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 132 explicitly cites railway tracks and road markings as parallel lines."
+  },
+  {
+    "id": "c4_ch7_q5",
+    "qNum": 5,
+    "question": "Non-parallel lines are those lines which:",
+    "options": [
+      "Never meet each other",
+      "Always stay at the same distance",
+      "Intersect each other at some point, if they are extended",
+      "Are always horizontal"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact textbook definition on p. 133."
+  },
+  {
+    "id": "c4_ch7_q6",
+    "qNum": 6,
+    "question": "In Exercise 1 Q1, which parts show PARALLEL lines?",
+    "options": [
+      "a, b, and c",
+      "a, c, and e",
+      "b, d, and f",
+      "c, d, and e"
+    ],
+    "answerIndex": 1,
+    "reason": "a (horizontal), c (vertical), and e (slanted) are equidistant parallel pairs; b, d, f intersect."
+  },
+  {
+    "id": "c4_ch7_q7",
+    "qNum": 7,
+    "question": "Which mathematical symbol is used to show that line AB is parallel to line CD?",
+    "options": [
+      "AB || CD",
+      "AB ∠ CD",
+      "AB = CD",
+      "AB ⊥ CD"
+    ],
+    "answerIndex": 0,
+    "reason": "Parallel lines are denoted using the double vertical bar '||' (p. 132)."
+  },
+  {
+    "id": "c4_ch7_q8",
+    "qNum": 8,
+    "question": "On p. 133, open scissors and a folding beach chair illustrate lines AB and CD meeting at point O. These lines are:",
+    "options": [
+      "Horizontal lines",
+      "Curved lines",
+      "Parallel lines",
+      "Non-parallel lines"
+    ],
+    "answerIndex": 3,
+    "reason": "Lines intersecting at point O are non-parallel lines (p. 133)."
+  },
+  {
+    "id": "c4_ch7_q9",
+    "qNum": 9,
+    "question": "Can two slanted (diagonal) lines still be parallel, as in Exercise 1 Q1e?",
+    "options": [
+      "No, only horizontal lines can be parallel",
+      "No, slanted lines always intersect",
+      "Yes, as long as the distance between them always remains the same",
+      "No, only vertical lines can be parallel"
+    ],
+    "answerIndex": 2,
+    "reason": "Parallel lines can be horizontal, vertical, or slanted (Ex 1 Q1e)."
+  },
+  {
+    "id": "c4_ch7_q10",
+    "qNum": 10,
+    "question": "Two lines in the same plane remain 4 cm apart at every point. These lines are:",
+    "options": [
+      "Intersecting lines",
+      "Parallel lines",
+      "Perpendicular lines",
+      "Non-parallel lines"
+    ],
+    "answerIndex": 1,
+    "reason": "Constant distance between lines guarantees they never meet → parallel."
+  },
+  {
+    "id": "c4_ch7_q11",
+    "qNum": 11,
+    "question": "Two lines drawn on paper do not touch inside the box, but get closer toward the right. What type of lines are they?",
+    "options": [
+      "Non-parallel lines",
+      "Perpendicular lines only",
+      "Parallel lines",
+      "Vertical lines"
+    ],
+    "answerIndex": 0,
+    "reason": "Because they converge, they will intersect when extended → non-parallel."
+  },
+  {
+    "id": "c4_ch7_q12",
+    "qNum": 12,
+    "question": "Which of the following is NOT an example of parallel lines?",
+    "options": [
+      "Opposite sides of a rectangular door",
+      "Two rails of a straight train track",
+      "Opposite edges of a ruler",
+      "Blades of open scissors"
+    ],
+    "answerIndex": 3,
+    "reason": "Open scissors blades cross at a pivot point → non-parallel."
+  },
+  {
+    "id": "c4_ch7_q13",
+    "qNum": 13,
+    "question": "When two non-parallel rays OA and OB meet at a common point O to form ∠AOB, point O is called the:",
+    "options": [
+      "Vertex of the angle",
+      "Baseline of the angle",
+      "Diameter of the angle",
+      "Radius of the angle"
+    ],
+    "answerIndex": 0,
+    "reason": "The common endpoint O of the two rays is the vertex (p. 135)."
+  },
+  {
+    "id": "c4_ch7_q14",
+    "qNum": 14,
+    "question": "What is the unit of measurement of an angle and its symbol?",
+    "options": [
+      "Centimetre (cm)",
+      "Metre (m)",
+      "Second (s)",
+      "Degree (°)"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Fact (p. 136): unit = degree, symbol = °."
+  },
+  {
+    "id": "c4_ch7_q15",
+    "qNum": 15,
+    "question": "To measure ∠AOB = 50° with ray OA pointing right, where should you place the centre point of the protractor?",
+    "options": [
+      "On point B",
+      "Anywhere along ray OA",
+      "On the vertex O",
+      "On point A"
+    ],
+    "answerIndex": 2,
+    "reason": "Step 1 (p. 137): Place the centre point of the protractor on vertex O."
+  },
+  {
+    "id": "c4_ch7_q16",
+    "qNum": 16,
+    "question": "When constructing ∠ABC = 180° (pp. 137–138), what shape do rays BA and BC form together?",
+    "options": [
+      "A right angle",
+      "A straight line",
+      "A closed triangle",
+      "An acute angle"
+    ],
+    "answerIndex": 1,
+    "reason": "180° is a straight angle forming a straight line CBA (p. 138)."
+  },
+  {
+    "id": "c4_ch7_q17",
+    "qNum": 17,
+    "question": "How many degrees are there in a full circle, a half circle, and a quarter circle respectively?",
+    "options": [
+      "360°, 180°, 90°",
+      "360°, 90°, 45°",
+      "180°, 360°, 90°",
+      "180°, 90°, 45°"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact facts on p. 138: circle = 360°, half = 180°, quarter = 90°."
+  },
+  {
+    "id": "c4_ch7_q18",
+    "qNum": 18,
+    "question": "In angle ∠AOB on p. 135, ray OA is called the initial ray. What is ray OB called?",
+    "options": [
+      "Vertical ray",
+      "Terminal ray",
+      "Centre ray",
+      "Parallel ray"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 135 labels OA as initial ray and OB as terminal ray."
+  },
+  {
+    "id": "c4_ch7_q19",
+    "qNum": 19,
+    "question": "On a standard protractor, the inner scale and outer scale are read in which directions?",
+    "options": [
+      "Inner scale: right to left; Outer scale: left to right",
+      "Both scales: left to right",
+      "Both scales: right to left",
+      "Inner scale: left to right; Outer scale: right to left"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 136: Inner scale 0°→180° right to left; Outer scale 0°→180° left to right."
+  },
+  {
+    "id": "c4_ch7_q20",
+    "qNum": 20,
+    "question": "When measuring ∠AOB = 50° with ray OA pointing to the right, ray OB passes through both 50° (inner scale) and 130° (outer scale). Why is the angle 50° and not 130°?",
+    "options": [
+      "Because outer scale is never used",
+      "Because 130° is not on a protractor",
+      "Because 50° is always smaller",
+      "Because ray OA aligns with 0° on the inner scale"
+    ],
+    "answerIndex": 3,
+    "reason": "Always read from the scale whose 0° lies on the initial ray OA."
+  },
+  {
+    "id": "c4_ch7_q21",
+    "qNum": 21,
+    "question": "In the Try Yourself box on p. 138, students draw angles of 60° and 140°. What types of angles are 60° and 140° respectively?",
+    "options": [
+      "Acute and right",
+      "Obtuse and acute",
+      "Acute and obtuse",
+      "Right and obtuse"
+    ],
+    "answerIndex": 2,
+    "reason": "60° < 90° (acute); 90° < 140° < 180° (obtuse)."
+  },
+  {
+    "id": "c4_ch7_q22",
+    "qNum": 22,
+    "question": "How many quarter circles (right angles) make one complete circle of 360°?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "6"
+    ],
+    "answerIndex": 1,
+    "reason": "360° ÷ 90° = 4 right angles."
+  },
+  {
+    "id": "c4_ch7_q23",
+    "qNum": 23,
+    "question": "What is the name of the D-shaped instrument in Fozia's geometry box used to draw and measure angles?",
+    "options": [
+      "Divider",
+      "Set square",
+      "Protractor",
+      "Compass"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 135: D-shaped instrument = protractor."
+  },
+  {
+    "id": "c4_ch7_q24",
+    "qNum": 24,
+    "question": "The straight line at the bottom of a protractor is called the:",
+    "options": [
+      "Outer scale",
+      "Baseline",
+      "Radius",
+      "Vertex"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 136: Baseline = straight line at the bottom of the protractor."
+  },
+  {
+    "id": "c4_ch7_q25",
+    "qNum": 25,
+    "question": "If an angle's initial ray points to the LEFT (aligning with 0° on the outer scale), which scale should you read to measure the angle?",
+    "options": [
+      "Outer scale",
+      "Baseline only",
+      "Either scale gives the same number for every angle",
+      "Inner scale"
+    ],
+    "answerIndex": 0,
+    "reason": "Left-pointing initial ray aligns with 0° on the outer scale (left to right)."
+  },
+  {
+    "id": "c4_ch7_q26",
+    "qNum": 26,
+    "question": "According to the Key Fact on p. 138, can an angle of 180° be drawn using the inner scale as well as the outer scale?",
+    "options": [
+      "Only if the protractor is flipped upside down",
+      "No, only the outer scale reaches 180°",
+      "No, the inner scale stops at 90°",
+      "Yes, because 180° lies at both ends of the baseline"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Fact (p. 138): 180° can be drawn using either inner or outer scale."
+  },
+  {
+    "id": "c4_ch7_q27",
+    "qNum": 27,
+    "question": "How many straight angles (180°) are there in a complete rotation of 360°?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "answerIndex": 2,
+    "reason": "360° ÷ 180° = 2 (verbatim ETEA PST 2022 #92!)."
+  },
+  {
+    "id": "c4_ch7_q28",
+    "qNum": 28,
+    "question": "On p. 139 (Try Yourself), one clock shows 3:00 and another shows 1:00. Which clock's hands form an ACUTE angle?",
+    "options": [
+      "Both clocks",
+      "Neither clock",
+      "The clock showing 3:00 (90°)",
+      "The clock showing 1:00 (30°)"
+    ],
+    "answerIndex": 3,
+    "reason": "1:00 = 30° < 90° (acute); 3:00 = 90° (right)."
+  },
+  {
+    "id": "c4_ch7_q29",
+    "qNum": 29,
+    "question": "On p. 140 (Try Yourself), one clock shows 5:00 and another shows 3:00. Which clock's hands form an OBTUSE angle?",
+    "options": [
+      "The clock showing 3:00 (90°)",
+      "Both clocks",
+      "The clock showing 5:00 (150°)",
+      "Neither clock"
+    ],
+    "answerIndex": 2,
+    "reason": "5:00 = 5 × 30° = 150° (between 90° and 180° → obtuse)."
+  },
+  {
+    "id": "c4_ch7_q30",
+    "qNum": 30,
+    "question": "Dania has a square picture frame and Hina has a rectangular colour box. What angles are formed at each corner of both shapes?",
+    "options": [
+      "Obtuse angles",
+      "Right angles (90°)",
+      "Acute angles",
+      "Two acute and two obtuse angles"
+    ],
+    "answerIndex": 1,
+    "reason": "All 4 angles of both a square and a rectangle are 90° right angles (p. 141)."
+  },
+  {
+    "id": "c4_ch7_q31",
+    "qNum": 31,
+    "question": "In Exercise 2 Q1, the four angles ∠ABC, ∠DEF, ∠GHI, and ∠JKL are respectively:",
+    "options": [
+      "Acute, Right, Obtuse, Acute",
+      "Acute, Obtuse, Right, Acute",
+      "Right, Acute, Obtuse, Acute",
+      "Obtuse, Right, Acute, Obtuse"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex 2 Q1: a) ∠ABC acute, b) ∠DEF right (90° square mark), c) ∠GHI obtuse, d) ∠JKL acute."
+  },
+  {
+    "id": "c4_ch7_q32",
+    "qNum": 32,
+    "question": "In the pizza slice figure on p. 139, m∠EFG = 45°. This angle is classified as:",
+    "options": [
+      "An acute angle",
+      "A straight angle",
+      "A right angle",
+      "An obtuse angle"
+    ],
+    "answerIndex": 0,
+    "reason": "45° < 90° → acute angle (p. 139)."
+  },
+  {
+    "id": "c4_ch7_q33",
+    "qNum": 33,
+    "question": "All angles that measure greater than 90° and less than 180° (such as m∠QRS = 135°) are called:",
+    "options": [
+      "Reflex angles",
+      "Acute angles",
+      "Right angles",
+      "Obtuse angles"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact textbook definition on p. 140."
+  },
+  {
+    "id": "c4_ch7_q34",
+    "qNum": 34,
+    "question": "How does a rectangle differ from a square according to p. 141?",
+    "options": [
+      "A rectangle has 3 sides while a square has 4",
+      "A square has no right angles",
+      "In a rectangle opposite sides are equal, whereas in a square all four sides are equal",
+      "A rectangle has obtuse angles while a square has right angles"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 141: Both have 4 right angles; square has all sides equal, rectangle has opposite sides equal."
+  },
+  {
+    "id": "c4_ch7_q35",
+    "qNum": 35,
+    "question": "Exercise 2 Q3 asks to construct 60°, 30°, 115°, and 90°. How many of these four angles are ACUTE?",
+    "options": [
+      "None",
+      "2 (60° and 30°)",
+      "3 (60°, 30°, 90°)",
+      "1 (30° only)"
+    ],
+    "answerIndex": 1,
+    "reason": "60° and 30° are < 90° (acute); 90° is right; 115° is obtuse."
+  },
+  {
+    "id": "c4_ch7_q36",
+    "qNum": 36,
+    "question": "Which of the following angle measures is an acute angle?",
+    "options": [
+      "90°",
+      "60°",
+      "180°",
+      "120°"
+    ],
+    "answerIndex": 1,
+    "reason": "60° < 90° is acute (ETEA CT Hazara 2025 #53!)."
+  },
+  {
+    "id": "c4_ch7_q37",
+    "qNum": 37,
+    "question": "Which of the following is NOT an obtuse angle?",
+    "options": [
+      "90°",
+      "95°",
+      "179°",
+      "135°"
+    ],
+    "answerIndex": 0,
+    "reason": "90° is a right angle, not obtuse (obtuse must be strictly > 90°)."
+  },
+  {
+    "id": "c4_ch7_q38",
+    "qNum": 38,
+    "question": "In a square, each interior angle measures:",
+    "options": [
+      "60°",
+      "180°",
+      "45°",
+      "90°"
+    ],
+    "answerIndex": 3,
+    "reason": "Each corner of a square is a 90° right angle (ETEA DM 2019 #48!)."
+  },
+  {
+    "id": "c4_ch7_q39",
+    "qNum": 39,
+    "question": "When a diagonal is drawn across a square (as in Exercise 2 Q4), each 90° corner it bisects is split into two equal angles of:",
+    "options": [
+      "60° (acute)",
+      "30° (acute)",
+      "45° (acute)",
+      "90° (right)"
+    ],
+    "answerIndex": 2,
+    "reason": "90° ÷ 2 = 45° (acute)."
+  },
+  {
+    "id": "c4_ch7_q40",
+    "qNum": 40,
+    "question": "According to p. 143, a circle is a set of points in which all points are at an equal distance from its:",
+    "options": [
+      "Corner",
+      "Edge",
+      "Diameter",
+      "Centre"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact definition on p. 143."
+  },
+  {
+    "id": "c4_ch7_q41",
+    "qNum": 41,
+    "question": "Tahir has a cycle. The distance its wheel covers in one complete revolution is equal to the:",
+    "options": [
+      "Area of the circle",
+      "Diameter of the circle",
+      "Circumference of the circle",
+      "Radius of the circle"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact textbook statement on p. 145."
+  },
+  {
+    "id": "c4_ch7_q42",
+    "qNum": 42,
+    "question": "In Exercise 3 Q2a, a circle has centre R, line segment PQ passing through R, and segment RS from R to the boundary. What are PQ and RS?",
+    "options": [
+      "PQ is the circumference and RS is the centre",
+      "PQ is the diameter and RS is a radius",
+      "PQ is a radius and RS is the diameter",
+      "Both PQ and RS are diameters"
+    ],
+    "answerIndex": 1,
+    "reason": "PQ joins two points through centre R (diameter); RS joins centre to boundary (radius)."
+  },
+  {
+    "id": "c4_ch7_q43",
+    "qNum": 43,
+    "question": "According to the Key Fact on p. 144, what is true about the lengths of all radial segments (OB, OC, OD, OE, OF, OG) in the same circle?",
+    "options": [
+      "They are all the same (equal)",
+      "Only two of them are equal",
+      "They equal the diameter",
+      "They double from one spoke to the next"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Fact (p. 144): The length of all radial segments in a circle is the same."
+  },
+  {
+    "id": "c4_ch7_q44",
+    "qNum": 44,
+    "question": "According to the Key Fact on p. 145, the diameter of a circle is:",
+    "options": [
+      "Equal to its radius",
+      "Half its radius",
+      "Four times its radius",
+      "Twice its radius (d = 2r)"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Fact (p. 145): Diameter = 2 × radius."
+  },
+  {
+    "id": "c4_ch7_q45",
+    "qNum": 45,
+    "question": "In Exercise 3 Q2c, a circle has centre C, diameter AB, and point D on the circle. Which of the following is NOT a radius of circle C?",
+    "options": [
+      "CB",
+      "CD",
+      "AB",
+      "CA"
+    ],
+    "answerIndex": 2,
+    "reason": "AB is the diameter (= 2r); CA, CB, CD are radii."
+  },
+  {
+    "id": "c4_ch7_q46",
+    "qNum": 46,
+    "question": "How many edges or straight sides does a circular figure have?",
+    "options": [
+      "2",
+      "0 (no edge or side)",
+      "1",
+      "4"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 143: 'The figures which have no edge or side are called circular figures.'"
+  },
+  {
+    "id": "c4_ch7_q47",
+    "qNum": 47,
+    "question": "If the diameter of a circle is 16 cm, what is its radius?",
+    "options": [
+      "8 cm",
+      "32 cm",
+      "4 cm",
+      "16 cm"
+    ],
+    "answerIndex": 0,
+    "reason": "r = d ÷ 2 = 16 ÷ 2 = 8 cm (ETEA DM 2019 #39!)."
+  },
+  {
+    "id": "c4_ch7_q48",
+    "qNum": 48,
+    "question": "A circle has centre L and radius LJ = 7 cm. What is the length of its diameter JK?",
+    "options": [
+      "3.5 cm",
+      "21 cm",
+      "7 cm",
+      "14 cm"
+    ],
+    "answerIndex": 3,
+    "reason": "d = 2 × 7 = 14 cm."
+  },
+  {
+    "id": "c4_ch7_q49",
+    "qNum": 49,
+    "question": "Zahid's room is rectangular, measuring 5 m long and 3 m wide on a 1 m square grid. What is its perimeter?",
+    "options": [
+      "16 m",
+      "30 m",
+      "8 m",
+      "15 m"
+    ],
+    "answerIndex": 0,
+    "reason": "5 + 3 + 5 + 3 = 16 m (pp. 146–147)."
+  },
+  {
+    "id": "c4_ch7_q50",
+    "qNum": 50,
+    "question": "A square on a 1 cm grid has side 3 cm (p. 147 worked example). What is its complete perimeter?",
+    "options": [
+      "9 cm",
+      "12 cm",
+      "15 cm",
+      "6 cm"
+    ],
+    "answerIndex": 1,
+    "reason": "verify: p. 147 prints truncated '3 cm + 3 cm.'; complete perimeter = 3+3+3+3 = 12 cm."
+  },
+  {
+    "id": "c4_ch7_q51",
+    "qNum": 51,
+    "question": "Find the perimeter of the 3 cm × 4 cm rectangle shown in the Try Yourself grid on p. 147.",
+    "options": [
+      "16 cm",
+      "12 cm",
+      "14 cm",
+      "7 cm"
+    ],
+    "answerIndex": 2,
+    "reason": "3 + 4 + 3 + 4 = 14 cm."
+  },
+  {
+    "id": "c4_ch7_q52",
+    "qNum": 52,
+    "question": "Fawaz's room is of square shape measuring 7 m by 7 m. How many tiles of 1 square metre are required to cover the floor of the room?",
+    "options": [
+      "56 tiles",
+      "14 tiles",
+      "28 tiles",
+      "49 tiles"
+    ],
+    "answerIndex": 3,
+    "reason": "Area = 7 × 7 = 49 m² → 49 tiles of 1 m² (p. 148)."
+  },
+  {
+    "id": "c4_ch7_q53",
+    "qNum": 53,
+    "question": "In Exercise 4 Q2b, a shaded rectangle on a 1 m grid is 12 m long and 7 m wide. What is its area?",
+    "options": [
+      "72 m²",
+      "38 m²",
+      "84 m²",
+      "19 m²"
+    ],
+    "answerIndex": 2,
+    "reason": "12 × 7 = 84 m² (Ex 4 Q2b)."
+  },
+  {
+    "id": "c4_ch7_q54",
+    "qNum": 54,
+    "question": "The second grid figure on p. 148 has 6 columns and 7 rows of 1 m² squares. What is its area, and what shape is it actually?",
+    "options": [
+      "42 m²; it is a rectangle (not a square)",
+      "26 m²; it is a rectangle",
+      "42 m²; it is a square",
+      "49 m²; it is a square"
+    ],
+    "answerIndex": 0,
+    "reason": "verify: p. 148 mislabels the 6×7 grid (42 m²) as 'square figure'; since 6 ≠ 7 it is a rectangle."
+  },
+  {
+    "id": "c4_ch7_q55",
+    "qNum": 55,
+    "question": "The Try Yourself box on p. 149 asks to draw a square and a (non-square) rectangle with the SAME perimeter AND the SAME area. Mathematically, is this possible?",
+    "options": [
+      "Yes, any rectangle with the same perimeter has the same area",
+      "Yes, for example a 4×4 square and a 2×8 rectangle",
+      "Yes, a 6×6 square and a 4×9 rectangle",
+      "No — only a square itself can have the same perimeter and area as a given square"
+    ],
+    "answerIndex": 3,
+    "reason": "verify: If 2(l+w)=4s and lw=s², then (l−w)²=0 → l=w=s. No non-square rectangle works!"
+  },
+  {
+    "id": "c4_ch7_q56",
+    "qNum": 56,
+    "question": "A T-shaped figure on a 1 m square grid covers 1 square on top and 5 squares in the row below (p. 148 Try Yourself). What is its area?",
+    "options": [
+      "12 m²",
+      "6 m²",
+      "14 m²",
+      "5 m²"
+    ],
+    "answerIndex": 1,
+    "reason": "1 + 5 = 6 squares of 1 m² = 6 m²."
+  },
+  {
+    "id": "c4_ch7_q57",
+    "qNum": 57,
+    "question": "In Exercise 4 Q1, the three shaded figures have dimensions 5 m × 5 m, 7 cm × 4 cm, and 6 m × 4 m. What are their perimeters?",
+    "options": [
+      "20 m, 22 cm, 20 m",
+      "10 m, 11 cm, 10 m",
+      "16 m, 18 cm, 16 m",
+      "25 m, 28 cm, 24 m"
+    ],
+    "answerIndex": 0,
+    "reason": "4×5=20 m; 2(7+4)=22 cm; 2(6+4)=20 m."
+  },
+  {
+    "id": "c4_ch7_q58",
+    "qNum": 58,
+    "question": "According to the Key Fact on p. 150, symmetry means that when we turn, flip, or slide a figure, it:",
+    "options": [
+      "Changes into a circle",
+      "Takes exactly the same shape as before",
+      "Becomes a 3-D shape",
+      "Doubles its area"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact Key Fact on p. 150."
+  },
+  {
+    "id": "c4_ch7_q59",
+    "qNum": 59,
+    "question": "In Exercise 5 Q1, which figures correctly show a line of symmetry?",
+    "options": [
+      "a (candy along its axis) and b (regular hexagon horizontally)",
+      "All four figures a, b, c, d",
+      "c (arrow cut horizontally) and d (star cut off-centre)",
+      "Only b"
+    ],
+    "answerIndex": 0,
+    "reason": "a and b divide into identical mirror halves; c and d do not."
+  },
+  {
+    "id": "c4_ch7_q60",
+    "qNum": 60,
+    "question": "Can a 2-D figure have more than one line of symmetry (Key Fact, p. 151)?",
+    "options": [
+      "Only triangles can have more than 1",
+      "No, every figure has at most 1 line of symmetry",
+      "Yes, different figures can have more than one line of symmetry",
+      "No, lines of symmetry are always vertical"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Fact (p. 151): There can be more than one line of symmetry."
+  },
+  {
+    "id": "c4_ch7_q61",
+    "qNum": 61,
+    "question": "Why is the horizontal dotted line across the arrow in Exercise 5 Q1c NOT a line of symmetry?",
+    "options": [
+      "Because lines of symmetry cannot be horizontal",
+      "Because the top half (rectangle) and bottom half (arrowhead) do not match",
+      "Because arrows never have any line of symmetry",
+      "Because the arrow has 4 sides"
+    ],
+    "answerIndex": 1,
+    "reason": "The two halves on either side of the line are not identical."
+  },
+  {
+    "id": "c4_ch7_q62",
+    "qNum": 62,
+    "question": "If one half of a symmetrical figure drawn on a 1 cm square grid has an area of 9 cm², what is the area of the complete symmetrical figure?",
+    "options": [
+      "9 cm²",
+      "4.5 cm²",
+      "27 cm²",
+      "18 cm²"
+    ],
+    "answerIndex": 3,
+    "reason": "Line of symmetry splits a figure into 2 equal halves → 2 × 9 = 18 cm²."
+  },
+  {
+    "id": "c4_ch7_q63",
+    "qNum": 63,
+    "question": "How many lines of symmetry does a square have?",
+    "options": [
+      "8",
+      "1",
+      "4",
+      "2"
+    ],
+    "answerIndex": 2,
+    "reason": "A square has 4 lines of symmetry (2 midlines + 2 diagonals)."
+  },
+  {
+    "id": "c4_ch7_q64",
+    "qNum": 64,
+    "question": "Faraz's birthday gift box is a cube. How many vertices, surfaces, and edges does a cube have?",
+    "options": [
+      "4 vertices, 6 surfaces, 8 edges",
+      "6 vertices, 8 surfaces, 12 edges",
+      "8 vertices, 12 surfaces, 6 edges",
+      "8 vertices, 6 surfaces, 12 edges"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact properties box on p. 154."
+  },
+  {
+    "id": "c4_ch7_q65",
+    "qNum": 65,
+    "question": "What are the number and types of surfaces in a square-based pyramid?",
+    "options": [
+      "4 surfaces: all triangular",
+      "5 surfaces: 1 triangular and 4 square",
+      "5 surfaces: 1 square and 4 triangular",
+      "6 surfaces: 2 square and 4 triangular"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 156: Square pyramid has 5 surfaces (1 square + 4 triangular; verbatim ETEA CT 2025 #29!)."
+  },
+  {
+    "id": "c4_ch7_q66",
+    "qNum": 66,
+    "question": "Which 3-D shape has 0 vertices, 3 surfaces, and 2 edges (Exercise 6 Q3a)?",
+    "options": [
+      "Square pyramid",
+      "Cylinder",
+      "Cone",
+      "Sphere"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex 6 Q3a (p. 158): Cylinder = 0V, 3S, 2E."
+  },
+  {
+    "id": "c4_ch7_q67",
+    "qNum": 67,
+    "question": "According to the Key Fact on p. 154, how do 3-D shapes differ from 2-D figures?",
+    "options": [
+      "2-D figures have length and width only; 3-D shapes have length, width, and height",
+      "3-D shapes have no surfaces",
+      "2-D figures have height only; 3-D shapes have length only",
+      "2-D figures are made by combining 3-D shapes"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact Key Fact on p. 154."
+  },
+  {
+    "id": "c4_ch7_q68",
+    "qNum": 68,
+    "question": "How many vertices, surfaces, and edges does a CONE have?",
+    "options": [
+      "0 vertices, 1 surface, 0 edges",
+      "5 vertices, 5 surfaces, 8 edges",
+      "0 vertices, 3 surfaces, 2 edges",
+      "1 vertex, 2 surfaces, 1 edge"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 155: Cone = 1 vertex, 2 surfaces (1 curved + 1 circular), 1 curved edge."
+  },
+  {
+    "id": "c4_ch7_q69",
+    "qNum": 69,
+    "question": "Which 3-D shape has 5 vertices, 5 surfaces, and 8 edges (Exercise 6 Q3d)?",
+    "options": [
+      "Cone",
+      "Cuboid",
+      "Square pyramid",
+      "Cube"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex 6 Q3d (p. 158): Square pyramid = 5V, 5S, 8E."
+  },
+  {
+    "id": "c4_ch7_q70",
+    "qNum": 70,
+    "question": "A 3-D shape has 6 rectangular surfaces, 12 edges, and 8 vertices. What is its name?",
+    "options": [
+      "Square pyramid",
+      "Cuboid",
+      "Sphere",
+      "Cylinder"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact cuboid properties (p. 154; verbatim ETEA PST 2025 #54!)."
+  },
+  {
+    "id": "c4_ch7_q71",
+    "qNum": 71,
+    "question": "Which 3-D shape has 0 vertices, 1 curved surface, and 0 edges?",
+    "options": [
+      "Sphere",
+      "Cylinder",
+      "Cube",
+      "Cone"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 155: Sphere = 0V, 1 curved surface, 0E (verbatim ETEA PST 2025 #57!)."
+  },
+  {
+    "id": "c4_ch7_q72",
+    "qNum": 72,
+    "question": "Which pair of 3-D shapes has the EXACT SAME number of vertices (8), edges (12), and surfaces (6)?",
+    "options": [
+      "Sphere and cone",
+      "Cube and pyramid",
+      "Cylinder and cone",
+      "Cube and cuboid"
+    ],
+    "answerIndex": 3,
+    "reason": "Both cube and cuboid have 8V, 12E, 6S (differing only in square vs rectangular faces)."
+  },
+  {
+    "id": "c4_ch7_q73",
+    "qNum": 73,
+    "question": "The lines which keep going straight and never meet each other are called:",
+    "options": [
+      "horizontal lines",
+      "vertical lines",
+      "non-parallel lines",
+      "parallel lines"
+    ],
+    "answerIndex": 3,
+    "reason": "Definition of parallel lines (Review Q1a, p. 160; ETEA DM 2022 #6!)."
+  },
+  {
+    "id": "c4_ch7_q74",
+    "qNum": 74,
+    "question": "There are _____________ small parts in a protractor and each part is equal to 1 degree.",
+    "options": [
+      "150",
+      "120",
+      "180",
+      "360"
+    ],
+    "answerIndex": 2,
+    "reason": "Protractor is a semicircle of 180° → 180 small parts (Review Q1b, p. 160)."
+  },
+  {
+    "id": "c4_ch7_q75",
+    "qNum": 75,
+    "question": "When horizontal and vertical lines intersect each other at a point, they form:",
+    "options": [
+      "right angles",
+      "obtuse angles",
+      "acute angles",
+      "horizontal angles"
+    ],
+    "answerIndex": 0,
+    "reason": "Horizontal ⊥ vertical → 90° right angles (Review Q1c, p. 160)."
+  },
+  {
+    "id": "c4_ch7_q76",
+    "qNum": 76,
+    "question": "An angle less than _____________ is called an acute angle.",
+    "options": [
+      "90°",
+      "80°",
+      "100°",
+      "180°"
+    ],
+    "answerIndex": 0,
+    "reason": "Acute angle < 90° (Review Q1d, p. 160; verbatim ETEA DM 2025 #26!)."
+  },
+  {
+    "id": "c4_ch7_q77",
+    "qNum": 77,
+    "question": "The length of boundary a circle is called _____________ of the circle.",
+    "options": [
+      "circumference",
+      "centre",
+      "diameter",
+      "radius"
+    ],
+    "answerIndex": 0,
+    "reason": "Boundary length of a circle = circumference (Review Q1e, p. 160)."
+  },
+  {
+    "id": "c4_ch7_q78",
+    "qNum": 78,
+    "question": "The surface covered by a closed figure is the _____________ of that figure.",
+    "options": [
+      "length",
+      "side",
+      "perimeter",
+      "area"
+    ],
+    "answerIndex": 3,
+    "reason": "Surface covered = area (Review Q1f, p. 160)."
+  },
+  {
+    "id": "c4_ch7_q79",
+    "qNum": 79,
+    "question": "The line of symmetry divides a figure into _____________ equal parts.",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "answerIndex": 3,
+    "reason": "A line of symmetry divides a figure into 2 equal parts (Review Q1g, p. 160)."
+  },
+  {
+    "id": "c4_ch7_q80",
+    "qNum": 80,
+    "question": "Which statement is FALSE about parallel lines?",
+    "options": [
+      "They intersect when extended far enough",
+      "The distance between them stays constant",
+      "They never meet each other",
+      "They keep going straight"
+    ],
+    "answerIndex": 0,
+    "reason": "Intersecting when extended defines non-parallel lines."
+  },
+  {
+    "id": "c4_ch7_q81",
+    "qNum": 81,
+    "question": "Each small part on a standard protractor represents how many degrees?",
+    "options": [
+      "10°",
+      "5°",
+      "1°",
+      "180°"
+    ],
+    "answerIndex": 2,
+    "reason": "180 small parts = 180° → 1 small part = 1°."
+  },
+  {
+    "id": "c4_ch7_q82",
+    "qNum": 82,
+    "question": "When a horizontal line and a vertical line cross each other, how many right angles are formed around the intersection point?",
+    "options": [
+      "4 right angles",
+      "2 right angles",
+      "1 right angle",
+      "3 right angles"
+    ],
+    "answerIndex": 0,
+    "reason": "4 × 90° = 360° around the intersection point."
+  },
+  {
+    "id": "c4_ch7_q83",
+    "qNum": 83,
+    "question": "An angle greater than 90° and less than 180° is called:",
+    "options": [
+      "A straight angle",
+      "An acute angle",
+      "An obtuse angle",
+      "A right angle"
+    ],
+    "answerIndex": 2,
+    "reason": "Definition of obtuse angle (p. 140)."
+  },
+  {
+    "id": "c4_ch7_q84",
+    "qNum": 84,
+    "question": "The line segment joining any two points on a circle and passing through its centre is called the:",
+    "options": [
+      "Diameter",
+      "Centre",
+      "Circumference",
+      "Radius"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact definition of diameter (p. 145)."
+  },
+  {
+    "id": "c4_ch7_q85",
+    "qNum": 85,
+    "question": "Which unit is used to measure the AREA of a closed 2-D figure?",
+    "options": [
+      "m or cm",
+      "degrees (°)",
+      "m² or cm²",
+      "kg or g"
+    ],
+    "answerIndex": 2,
+    "reason": "Area is measured in square units: m² or cm² (p. 149)."
+  },
+  {
+    "id": "c4_ch7_q86",
+    "qNum": 86,
+    "question": "Which statement is TRUE about a line of symmetry?",
+    "options": [
+      "Folding the figure along the line makes both halves overlap exactly",
+      "Every polygon has exactly 1 line of symmetry",
+      "It changes the size of the figure",
+      "It always divides a figure into 4 parts"
+    ],
+    "answerIndex": 0,
+    "reason": "A line of symmetry creates 2 identical mirror halves."
+  },
+  {
+    "id": "c4_ch7_q87",
+    "qNum": 87,
+    "question": "Lines that meet or cross each other at a common point are called:",
+    "options": [
+      "Parallel lines",
+      "Non-parallel (intersecting) lines",
+      "Equidistant lines",
+      "Curved lines"
+    ],
+    "answerIndex": 1,
+    "reason": "Lines that meet at a point are non-parallel."
+  },
+  {
+    "id": "c4_ch7_q88",
+    "qNum": 88,
+    "question": "How many small 1-degree parts would a full circular (360°) protractor have?",
+    "options": [
+      "720",
+      "90",
+      "180",
+      "360"
+    ],
+    "answerIndex": 3,
+    "reason": "Full circle = 360° → 360 parts of 1°."
+  },
+  {
+    "id": "c4_ch7_q89",
+    "qNum": 89,
+    "question": "What is the measure of the angle formed where a vertical wall meets a flat horizontal floor?",
+    "options": [
+      "60°",
+      "90°",
+      "180°",
+      "45°"
+    ],
+    "answerIndex": 1,
+    "reason": "Vertical meets horizontal at a 90° right angle."
+  },
+  {
+    "id": "c4_ch7_q90",
+    "qNum": 90,
+    "question": "What is the largest whole-number degree measure of an acute angle?",
+    "options": [
+      "91°",
+      "90°",
+      "85°",
+      "89°"
+    ],
+    "answerIndex": 3,
+    "reason": "Must be strictly less than 90° → largest integer is 89°."
+  },
+  {
+    "id": "c4_ch7_q91",
+    "qNum": 91,
+    "question": "Circumference is to a circle as _____________ is to a rectangle.",
+    "options": [
+      "Vertex",
+      "Perimeter",
+      "Diagonal",
+      "Area"
+    ],
+    "answerIndex": 1,
+    "reason": "Both measure the total length of the outer boundary."
+  },
+  {
+    "id": "c4_ch7_q92",
+    "qNum": 92,
+    "question": "The total length of the surroundings (boundary) of a closed figure is its:",
+    "options": [
+      "Volume",
+      "Area",
+      "Symmetry",
+      "Perimeter"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Fact (p. 147): boundary length = perimeter."
+  },
+  {
+    "id": "c4_ch7_q93",
+    "qNum": 93,
+    "question": "If a figure has NO line along which it can be folded into two identical halves, it is called:",
+    "options": [
+      "Parallel",
+      "Asymmetrical (not symmetrical)",
+      "Circular",
+      "Symmetrical"
+    ],
+    "answerIndex": 1,
+    "reason": "Zero lines of symmetry → asymmetrical."
+  },
+  {
+    "id": "c4_ch7_q94",
+    "qNum": 94,
+    "question": "In Review Exercise Q6, figure (a) is a 5 m × 3 m rectangle and figure (b) is a 3 cm × 3 cm square. What are their areas respectively?",
+    "options": [
+      "15 m and 9 cm",
+      "8 m² and 6 cm²",
+      "15 m² and 9 cm²",
+      "16 m² and 12 cm²"
+    ],
+    "answerIndex": 2,
+    "reason": "5×3 = 15 m²; 3×3 = 9 cm² (Review Q6a,b)."
+  },
+  {
+    "id": "c4_ch7_q95",
+    "qNum": 95,
+    "question": "In Review Exercise Q9, which figures have (a) 6 flat surfaces and (b) 1 vertex respectively?",
+    "options": [
+      "(a) Cuboid and cylinder; (b) Sphere",
+      "(a) Cylinder only; (b) Cuboid",
+      "(a) Cube only; (b) Cylinder",
+      "(a) Cube and cuboid; (b) Cone"
+    ],
+    "answerIndex": 3,
+    "reason": "Cube & cuboid each have 6 flat surfaces; cone has 1 vertex (Review Q9)."
+  },
+  {
+    "id": "c4_ch7_q96",
+    "qNum": 96,
+    "question": "In Review Exercise Q6c, a shaded rectangle on a 1 m grid is 8 m long and 4 m wide. What are its perimeter and area?",
+    "options": [
+      "Perimeter = 24 m, Area = 32 m²",
+      "Perimeter = 32 m, Area = 24 m²",
+      "Perimeter = 24 m, Area = 12 m²",
+      "Perimeter = 12 m, Area = 32 m²"
+    ],
+    "answerIndex": 0,
+    "reason": "P = 2(8+4) = 24 m; A = 8×4 = 32 m²."
+  },
+  {
+    "id": "c4_ch7_q97",
+    "qNum": 97,
+    "question": "The perimeter of a rectangular room is 26 m and its length is 7 m. What is its width?",
+    "options": [
+      "19 m",
+      "6 m",
+      "13 m",
+      "5 m"
+    ],
+    "answerIndex": 1,
+    "reason": "W = P/2 − L = 13 − 7 = 6 m (ETEA TT 2025 #18 — Zahid's room!)."
+  },
+  {
+    "id": "c4_ch7_q98",
+    "qNum": 98,
+    "question": "The area of a square field is 225 m². What is its perimeter?",
+    "options": [
+      "90 m",
+      "45 m",
+      "60 m",
+      "15 m"
+    ],
+    "answerIndex": 2,
+    "reason": "Side L = √225 = 15 m → P = 4 × 15 = 60 m (ETEA PST 2025 #58 style!)."
+  },
+  {
+    "id": "c4_ch7_q99",
+    "qNum": 99,
+    "question": "If the perimeter of a rectangle is 34 cm and we increase its length by 2.5 cm, by how much does its perimeter increase?",
+    "options": [
+      "10 cm",
+      "7.5 cm",
+      "2.5 cm",
+      "5 cm"
+    ],
+    "answerIndex": 3,
+    "reason": "Two opposite lengths each increase by 2.5 cm → ΔP = 2 × 2.5 = 5 cm (ETEA PST 2025 #11!)."
+  },
+  {
+    "id": "c4_ch7_q100",
+    "qNum": 100,
+    "question": "A square garden has side 20 m. If a person walks 5 complete rounds around its boundary, what total distance does he cover?",
+    "options": [
+      "400 m",
+      "200 m",
+      "100 m",
+      "500 m"
+    ],
+    "answerIndex": 0,
+    "reason": "1 round = P = 4×20 = 80 m → 5 rounds = 400 m (ETEA CT 2025 #82!)."
+  },
+  {
+    "id": "c4_ch7_q101",
+    "qNum": 101,
+    "question": "The area of a rectangle is 96 m². If its width is 3 m, what is its length?",
+    "options": [
+      "29 m",
+      "32 m",
+      "28 m",
+      "45 m"
+    ],
+    "answerIndex": 1,
+    "reason": "L = Area ÷ Width = 96 ÷ 3 = 32 m (ETEA PST/DM 2025!)."
+  },
+  {
+    "id": "c4_ch7_q102",
+    "qNum": 102,
+    "question": "Which of the following is NOT a 2-D shape?",
+    "options": [
+      "Square",
+      "Rectangle",
+      "Sphere",
+      "Circle"
+    ],
+    "answerIndex": 2,
+    "reason": "Sphere is a 3-D shape (ETEA DM 2021 #92!)."
+  },
+  {
+    "id": "c4_ch7_q103",
+    "qNum": 103,
+    "question": "The perimeter of a book is 100 cm. If its width is 22 cm, what is its area?",
+    "options": [
+      "628 cm²",
+      "618 cm²",
+      "560 cm²",
+      "616 cm²"
+    ],
+    "answerIndex": 3,
+    "reason": "L = 100/2 − 22 = 28 cm → Area = 28 × 22 = 616 cm² (ETEA PST 2025 #9!)."
+  },
+  {
+    "id": "c4_ch7_q104",
+    "qNum": 104,
+    "question": "A bicycle wheel has a circumference of 2.2 m. How far does it travel in 10 complete revolutions?",
+    "options": [
+      "22 m",
+      "44 m",
+      "11 m",
+      "2.2 m"
+    ],
+    "answerIndex": 0,
+    "reason": "Distance = 10 × 2.2 = 22 m (p. 145 circumference rule)."
+  },
+  {
+    "id": "c4_ch7_q105",
+    "qNum": 105,
+    "question": "If two lines in a plane are parallel, the perpendicular distance between them:",
+    "options": [
+      "Alternates between 0 and 1",
+      "Always remains the same",
+      "Decreases to zero",
+      "Increases steadily"
+    ],
+    "answerIndex": 1,
+    "reason": "Definition of parallel lines (p. 132)."
+  },
+  {
+    "id": "c4_ch7_q106",
+    "qNum": 106,
+    "question": "Two distinct horizontal lines drawn on a page are always:",
+    "options": [
+      "Perpendicular to each other",
+      "Intersecting at 90°",
+      "Parallel to each other",
+      "Non-parallel"
+    ],
+    "answerIndex": 2,
+    "reason": "Both run flat left-to-right at constant distance → parallel."
+  },
+  {
+    "id": "c4_ch7_q107",
+    "qNum": 107,
+    "question": "Two distinct vertical lines drawn on a page are always:",
+    "options": [
+      "Non-parallel",
+      "Horizontal",
+      "Intersecting at 90°",
+      "Parallel to each other"
+    ],
+    "answerIndex": 3,
+    "reason": "Both run straight up-and-down → parallel."
+  },
+  {
+    "id": "c4_ch7_q108",
+    "qNum": 108,
+    "question": "At most how many points can two distinct straight non-parallel lines intersect at?",
+    "options": [
+      "1 point",
+      "2 points",
+      "0 points",
+      "Infinite points"
+    ],
+    "answerIndex": 0,
+    "reason": "Two distinct straight lines intersect at exactly 1 point."
+  },
+  {
+    "id": "c4_ch7_q109",
+    "qNum": 109,
+    "question": "The notation 'PQ || RS' is read as:",
+    "options": [
+      "Line PQ intersects line RS",
+      "Line PQ is parallel to line RS",
+      "Line PQ is shorter than line RS",
+      "Line PQ is perpendicular to line RS"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 132: '||' denotes 'is parallel to'."
+  },
+  {
+    "id": "c4_ch7_q110",
+    "qNum": 110,
+    "question": "Which of the following pairs of lines will NEVER form an angle?",
+    "options": [
+      "Two non-parallel rays with a common endpoint",
+      "A horizontal and a vertical line",
+      "Two parallel lines",
+      "Two intersecting slanted lines"
+    ],
+    "answerIndex": 2,
+    "reason": "Parallel lines never meet, so they form no angle."
+  },
+  {
+    "id": "c4_ch7_q111",
+    "qNum": 111,
+    "question": "On a protractor, the inner scale starts from 0° on the right and goes up to:",
+    "options": [
+      "90° on the left",
+      "100° on the left",
+      "360° on the left",
+      "180° on the left"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 136: Inner scale runs 0° to 180° from right to left."
+  },
+  {
+    "id": "c4_ch7_q112",
+    "qNum": 112,
+    "question": "On a protractor, the outer scale reads angle measurements from:",
+    "options": [
+      "Left to right (0° to 180°)",
+      "Bottom to top",
+      "Top to bottom",
+      "Right to left (0° to 180°)"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 136: Outer scale runs 0° to 180° left to right."
+  },
+  {
+    "id": "c4_ch7_q113",
+    "qNum": 113,
+    "question": "At any mark on a protractor, what is the sum of the inner scale reading and the outer scale reading (e.g., 50° and 130°)?",
+    "options": [
+      "360°",
+      "180°",
+      "90°",
+      "100°"
+    ],
+    "answerIndex": 1,
+    "reason": "Inner + outer = 180° at every tick mark (50° + 130° = 180°)."
+  },
+  {
+    "id": "c4_ch7_q114",
+    "qNum": 114,
+    "question": "At a certain mark on a protractor, the inner scale reads 65°. What does the outer scale read at the exact same mark?",
+    "options": [
+      "105°",
+      "25°",
+      "115°",
+      "125°"
+    ],
+    "answerIndex": 2,
+    "reason": "180° − 65° = 115°."
+  },
+  {
+    "id": "c4_ch7_q115",
+    "qNum": 115,
+    "question": "At which angle do the inner scale and outer scale of a protractor show the EXACT same number?",
+    "options": [
+      "45°",
+      "180°",
+      "0°",
+      "90°"
+    ],
+    "answerIndex": 3,
+    "reason": "90° + 90° = 180° → midpoint of the protractor."
+  },
+  {
+    "id": "c4_ch7_q116",
+    "qNum": 116,
+    "question": "What fraction of a full circle (360°) is a right angle (90°)?",
+    "options": [
+      "1/4 (quarter circle)",
+      "1/6",
+      "1/2 (half circle)",
+      "1/3"
+    ],
+    "answerIndex": 0,
+    "reason": "90° / 360° = 1/4 (p. 138)."
+  },
+  {
+    "id": "c4_ch7_q117",
+    "qNum": 117,
+    "question": "Classify the angle 125°.",
+    "options": [
+      "Right angle",
+      "Obtuse angle",
+      "Straight angle",
+      "Acute angle"
+    ],
+    "answerIndex": 1,
+    "reason": "90° < 125° < 180° → obtuse."
+  },
+  {
+    "id": "c4_ch7_q118",
+    "qNum": 118,
+    "question": "Which of the following is a straight angle?",
+    "options": [
+      "215°",
+      "25°",
+      "180°",
+      "90°"
+    ],
+    "answerIndex": 2,
+    "reason": "Straight angle = 180° (ETEA PST 2022 #60!)."
+  },
+  {
+    "id": "c4_ch7_q119",
+    "qNum": 119,
+    "question": "Which of the following is a reflex angle (greater than 180° and less than 360°)?",
+    "options": [
+      "180°",
+      "75°",
+      "90°",
+      "215°"
+    ],
+    "answerIndex": 3,
+    "reason": "180° < 215° < 360° → reflex angle (ETEA CT 2025 #59!)."
+  },
+  {
+    "id": "c4_ch7_q120",
+    "qNum": 120,
+    "question": "Which angle measure is NEITHER acute NOR obtuse?",
+    "options": [
+      "90°",
+      "91°",
+      "179°",
+      "89°"
+    ],
+    "answerIndex": 0,
+    "reason": "90° is a right angle (acute < 90°; obtuse > 90°)."
+  },
+  {
+    "id": "c4_ch7_q121",
+    "qNum": 121,
+    "question": "If two acute angles measure 45° and 45°, their sum forms a:",
+    "options": [
+      "Obtuse angle",
+      "Right angle (90°)",
+      "Straight angle",
+      "Acute angle"
+    ],
+    "answerIndex": 1,
+    "reason": "45° + 45° = 90° = right angle."
+  },
+  {
+    "id": "c4_ch7_q122",
+    "qNum": 122,
+    "question": "Find the odd one out: 15°, 45°, 88°, 92°.",
+    "options": [
+      "45°",
+      "15°",
+      "92° (it is obtuse; the others are acute)",
+      "88°"
+    ],
+    "answerIndex": 2,
+    "reason": "15°, 45°, 88° are < 90° (acute); 92° > 90° (obtuse)."
+  },
+  {
+    "id": "c4_ch7_q123",
+    "qNum": 123,
+    "question": "What is the sum of all four interior angles of a rectangle or square?",
+    "options": [
+      "90° (1 right angle)",
+      "180° (2 right angles)",
+      "270° (3 right angles)",
+      "360° (4 right angles)"
+    ],
+    "answerIndex": 3,
+    "reason": "4 × 90° = 360° (ETEA CT 2022 #18!)."
+  },
+  {
+    "id": "c4_ch7_q124",
+    "qNum": 124,
+    "question": "A 2-D shape has 4 equal sides and 4 right angles. It is a:",
+    "options": [
+      "Square",
+      "Triangle",
+      "Circle",
+      "Pentagon"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact square properties (p. 141)."
+  },
+  {
+    "id": "c4_ch7_q125",
+    "qNum": 125,
+    "question": "How many pairs of parallel sides does a rectangle have?",
+    "options": [
+      "1 pair",
+      "2 pairs",
+      "4 pairs",
+      "0 pairs"
+    ],
+    "answerIndex": 1,
+    "reason": "Top || bottom and left || right → 2 pairs of parallel sides."
+  },
+  {
+    "id": "c4_ch7_q126",
+    "qNum": 126,
+    "question": "In rectangle ABCD, if side AB = 9 cm and side BD = 4 cm, what are the lengths of CD and AC?",
+    "options": [
+      "CD = 4 cm and AC = 9 cm",
+      "CD = 9 cm and AC = 9 cm",
+      "CD = 9 cm and AC = 4 cm",
+      "CD = 4 cm and AC = 4 cm"
+    ],
+    "answerIndex": 2,
+    "reason": "Opposite sides of a rectangle are equal."
+  },
+  {
+    "id": "c4_ch7_q127",
+    "qNum": 127,
+    "question": "Which of the following statements about a square is FALSE?",
+    "options": [
+      "All four sides are equal",
+      "Opposite sides are parallel",
+      "All four angles are 90°",
+      "Only opposite sides are equal (adjacent sides must be different)"
+    ],
+    "answerIndex": 3,
+    "reason": "In a square, ALL 4 sides are equal."
+  },
+  {
+    "id": "c4_ch7_q128",
+    "qNum": 128,
+    "question": "How many right angles are there inside a square AND a rectangle combined?",
+    "options": [
+      "8 right angles",
+      "6 right angles",
+      "4 right angles",
+      "2 right angles"
+    ],
+    "answerIndex": 0,
+    "reason": "4 + 4 = 8 right angles."
+  },
+  {
+    "id": "c4_ch7_q129",
+    "qNum": 129,
+    "question": "If the radius of a circle is 11.5 cm, what is its diameter?",
+    "options": [
+      "5.75 cm",
+      "23 cm",
+      "11.5 cm",
+      "22 cm"
+    ],
+    "answerIndex": 1,
+    "reason": "d = 2 × 11.5 = 23 cm."
+  },
+  {
+    "id": "c4_ch7_q130",
+    "qNum": 130,
+    "question": "If the diameter of a circle is 25 cm, what is its radius?",
+    "options": [
+      "12 cm",
+      "50 cm",
+      "12.5 cm",
+      "13 cm"
+    ],
+    "answerIndex": 2,
+    "reason": "r = 25 ÷ 2 = 12.5 cm."
+  },
+  {
+    "id": "c4_ch7_q131",
+    "qNum": 131,
+    "question": "How many radii can be drawn inside a single circle?",
+    "options": [
+      "Only 1",
+      "Only 4",
+      "Only 2",
+      "Infinitely many"
+    ],
+    "answerIndex": 3,
+    "reason": "Any point on the circle can be joined to the centre → infinitely many."
+  },
+  {
+    "id": "c4_ch7_q132",
+    "qNum": 132,
+    "question": "A line segment joins two points on a circle but does NOT pass through the centre. Is it a diameter?",
+    "options": [
+      "No — a diameter must pass through the centre",
+      "Yes, any segment between two circle points is a diameter",
+      "Yes, if it is horizontal",
+      "Yes, if it is longer than the radius"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 145: Diameter must pass through the centre (otherwise it is just a chord)."
+  },
+  {
+    "id": "c4_ch7_q133",
+    "qNum": 133,
+    "question": "How is a circle identified/named according to p. 143?",
+    "options": [
+      "By its diameter letters only",
+      "By the name of its centre point (e.g., circle 'O')",
+      "By its radius length only",
+      "By three vertices"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 143: 'A circle is identified by the name of its centre.'"
+  },
+  {
+    "id": "c4_ch7_q134",
+    "qNum": 134,
+    "question": "What is the ratio of the diameter to the radius of any circle?",
+    "options": [
+      "1 : 1",
+      "4 : 1",
+      "2 : 1",
+      "1 : 2"
+    ],
+    "answerIndex": 2,
+    "reason": "d : r = 2r : r = 2 : 1."
+  },
+  {
+    "id": "c4_ch7_q135",
+    "qNum": 135,
+    "question": "What is the formula for the perimeter of a square of side length L?",
+    "options": [
+      "2L",
+      "L × L",
+      "4 + L",
+      "4L"
+    ],
+    "answerIndex": 3,
+    "reason": "P = L + L + L + L = 4L (ETEA CT Kohat 2025 #60!)."
+  },
+  {
+    "id": "c4_ch7_q136",
+    "qNum": 136,
+    "question": "What is the formula for the perimeter of a rectangle of length L and width W?",
+    "options": [
+      "2(L + W)",
+      "L × W",
+      "4(L + W)",
+      "2(L × W)"
+    ],
+    "answerIndex": 0,
+    "reason": "P = 2(L + W) (ETEA PST 2022 #73!)."
+  },
+  {
+    "id": "c4_ch7_q137",
+    "qNum": 137,
+    "question": "If the side of a square crop field is 31 m, what is its perimeter?",
+    "options": [
+      "248 m",
+      "124 m",
+      "961 m",
+      "62 m"
+    ],
+    "answerIndex": 1,
+    "reason": "P = 4 × 31 = 124 m (ETEA PST Hazara/Mardan 2025!)."
+  },
+  {
+    "id": "c4_ch7_q138",
+    "qNum": 138,
+    "question": "The perimeter of a square is 64 cm. What is the length of one side?",
+    "options": [
+      "8 cm",
+      "256 cm",
+      "16 cm",
+      "32 cm"
+    ],
+    "answerIndex": 2,
+    "reason": "Side = 64 ÷ 4 = 16 cm."
+  },
+  {
+    "id": "c4_ch7_q139",
+    "qNum": 139,
+    "question": "The perimeter of a rectangular field is 66 m and its length is 18 m. Find its width.",
+    "options": [
+      "48 m",
+      "33 m",
+      "12 m",
+      "15 m"
+    ],
+    "answerIndex": 3,
+    "reason": "W = 66/2 − 18 = 33 − 18 = 15 m (ETEA CT Bannu 2025 #32!)."
+  },
+  {
+    "id": "c4_ch7_q140",
+    "qNum": 140,
+    "question": "Perimeter is measured in units of:",
+    "options": [
+      "Length (such as m or cm)",
+      "Area (such as m² or cm²)",
+      "Degrees (°)",
+      "Volume (such as m³)"
+    ],
+    "answerIndex": 0,
+    "reason": "SLO p. 130 & I Have Learnt p. 159: perimeter is measured in units of length."
+  },
+  {
+    "id": "c4_ch7_q141",
+    "qNum": 141,
+    "question": "What is the area of a square whose side length is 8 m?",
+    "options": [
+      "36 m²",
+      "64 m²",
+      "32 m²",
+      "16 m²"
+    ],
+    "answerIndex": 1,
+    "reason": "A = 8 × 8 = 64 m² (ETEA DM 2021 #42!)."
+  },
+  {
+    "id": "c4_ch7_q142",
+    "qNum": 142,
+    "question": "Find the area of a rectangle with length 14 cm and width 6 cm.",
+    "options": [
+      "40 cm²",
+      "48 cm²",
+      "84 cm²",
+      "20 cm²"
+    ],
+    "answerIndex": 2,
+    "reason": "A = 14 × 6 = 84 cm²."
+  },
+  {
+    "id": "c4_ch7_q143",
+    "qNum": 143,
+    "question": "The area of a square garden is 81 m². What is the length of each side?",
+    "options": [
+      "81 m",
+      "18 m",
+      "20.25 m",
+      "9 m"
+    ],
+    "answerIndex": 3,
+    "reason": "Side = √81 = 9 m."
+  },
+  {
+    "id": "c4_ch7_q144",
+    "qNum": 144,
+    "question": "The area of a rectangle is 108 cm² and its length is 12 cm. Find its width.",
+    "options": [
+      "9 cm",
+      "8 cm",
+      "120 cm",
+      "96 cm"
+    ],
+    "answerIndex": 0,
+    "reason": "W = 108 ÷ 12 = 9 cm."
+  },
+  {
+    "id": "c4_ch7_q145",
+    "qNum": 145,
+    "question": "A room is 12 ft long and 10 ft wide. How many tiles of 2 sq ft each are needed to cover the floor?",
+    "options": [
+      "120 tiles",
+      "60 tiles",
+      "22 tiles",
+      "44 tiles"
+    ],
+    "answerIndex": 1,
+    "reason": "Area = 120 sq ft; 120 ÷ 2 = 60 tiles (ETEA PST CBT 2025 #25!)."
+  },
+  {
+    "id": "c4_ch7_q146",
+    "qNum": 146,
+    "question": "If the side of a square is doubled (e.g., from 3 cm to 6 cm), its area becomes how many times larger?",
+    "options": [
+      "2 times",
+      "8 times",
+      "4 times",
+      "3 times"
+    ],
+    "answerIndex": 2,
+    "reason": "3² = 9 cm² → 6² = 36 cm² = 4 × 9 cm²."
+  },
+  {
+    "id": "c4_ch7_q147",
+    "qNum": 147,
+    "question": "How many lines of symmetry does a non-square rectangle have?",
+    "options": [
+      "4",
+      "1",
+      "0",
+      "2"
+    ],
+    "answerIndex": 3,
+    "reason": "1 vertical midline + 1 horizontal midline = 2 (diagonals are NOT lines of symmetry of a non-square rectangle)."
+  },
+  {
+    "id": "c4_ch7_q148",
+    "qNum": 148,
+    "question": "How many lines of symmetry does a circle have?",
+    "options": [
+      "Infinitely many",
+      "1",
+      "4",
+      "2"
+    ],
+    "answerIndex": 0,
+    "reason": "Every diameter is a line of symmetry of a circle."
+  },
+  {
+    "id": "c4_ch7_q149",
+    "qNum": 149,
+    "question": "How many lines of symmetry does an equilateral triangle have?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "1"
+    ],
+    "answerIndex": 1,
+    "reason": "A regular 3-sided polygon has 3 lines of symmetry."
+  },
+  {
+    "id": "c4_ch7_q150",
+    "qNum": 150,
+    "question": "How many lines of symmetry does a scalene triangle (no equal sides) have?",
+    "options": [
+      "2",
+      "3",
+      "0",
+      "1"
+    ],
+    "answerIndex": 2,
+    "reason": "No equal sides → no fold produces matching halves → 0."
+  },
+  {
+    "id": "c4_ch7_q151",
+    "qNum": 151,
+    "question": "Which capital English letter has BOTH a vertical AND a horizontal line of symmetry?",
+    "options": [
+      "E",
+      "F",
+      "A",
+      "H"
+    ],
+    "answerIndex": 3,
+    "reason": "H is symmetric both left-right and top-bottom (A: vertical only; E: horizontal only; F: none)."
+  },
+  {
+    "id": "c4_ch7_q152",
+    "qNum": 152,
+    "question": "When completing a symmetrical figure on dot paper across a vertical line, a dot 3 units to the LEFT of the line reflects to:",
+    "options": [
+      "3 units to the RIGHT of the line at the same height",
+      "6 units to the RIGHT",
+      "3 units BELOW the line",
+      "3 units to the LEFT"
+    ],
+    "answerIndex": 0,
+    "reason": "Mirror reflection preserves perpendicular distance on the opposite side."
+  },
+  {
+    "id": "c4_ch7_q153",
+    "qNum": 153,
+    "question": "All 6 surfaces of a cube are of what 2-D shape?",
+    "options": [
+      "Circular",
+      "Square",
+      "Triangular",
+      "Rectangular (non-square)"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 154: All surfaces of a cube are squares."
+  },
+  {
+    "id": "c4_ch7_q154",
+    "qNum": 154,
+    "question": "How many edges does a square-based pyramid have?",
+    "options": [
+      "6",
+      "5",
+      "8",
+      "12"
+    ],
+    "answerIndex": 2,
+    "reason": "4 base edges + 4 slant edges = 8 edges (p. 156; ETEA PET CBT 2025 #41!)."
+  },
+  {
+    "id": "c4_ch7_q155",
+    "qNum": 155,
+    "question": "How many vertices does a square-based pyramid have?",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "5"
+    ],
+    "answerIndex": 3,
+    "reason": "4 base corners + 1 apex = 5 vertices (p. 156)."
+  },
+  {
+    "id": "c4_ch7_q156",
+    "qNum": 156,
+    "question": "How many edges are there in a cuboid?",
+    "options": [
+      "12",
+      "8",
+      "6",
+      "10"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 154: Cuboid has 12 edges (ETEA PST CBT 2025 #9!)."
+  },
+  {
+    "id": "c4_ch7_q157",
+    "qNum": 157,
+    "question": "For any flat-faced polyhedron (cube, cuboid, square pyramid), Euler's formula V − E + F is always equal to:",
+    "options": [
+      "4",
+      "2",
+      "0",
+      "1"
+    ],
+    "answerIndex": 1,
+    "reason": "Cube/cuboid: 8−12+6 = 2; Square pyramid: 5−8+5 = 2."
+  },
+  {
+    "id": "c4_ch7_q158",
+    "qNum": 158,
+    "question": "Which of the following 3-D shapes has NO triangular surfaces?",
+    "options": [
+      "Triangular pyramid",
+      "Triangular prism",
+      "Cuboid",
+      "Square pyramid"
+    ],
+    "answerIndex": 2,
+    "reason": "A cuboid has 6 rectangular surfaces only."
+  },
+  {
+    "id": "c4_ch7_q159",
+    "qNum": 159,
+    "question": "How many edges does a cone have?",
+    "options": [
+      "2",
+      "0",
+      "3",
+      "1"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 155: Cone has 1 curved edge (ETEA CT Mardan 2025 #79!)."
+  },
+  {
+    "id": "c4_ch7_q160",
+    "qNum": 160,
+    "question": "A cylinder has 3 surfaces. What are their shapes?",
+    "options": [
+      "1 curved surface and 2 circular surfaces",
+      "2 curved surfaces and 1 circular surface",
+      "1 curved surface and 1 circular surface",
+      "3 flat rectangular surfaces"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 155: Cylinder = 1 curved + 2 circular surfaces."
+  },
+  {
+    "id": "c4_ch7_q161",
+    "qNum": 161,
+    "question": "How many vertices does a sphere have?",
+    "options": [
+      "1",
+      "0",
+      "Infinite",
+      "2"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 155: Sphere has 0 vertices, 0 edges, 1 curved surface."
+  },
+  {
+    "id": "c4_ch7_q162",
+    "qNum": 162,
+    "question": "Which two 3-D shapes from pp. 154–156 both have ZERO vertices?",
+    "options": [
+      "Cone and cylinder",
+      "Cube and cylinder",
+      "Sphere and cylinder",
+      "Sphere and cone"
+    ],
+    "answerIndex": 2,
+    "reason": "Sphere (0V) and cylinder (0V); cone has 1V."
+  },
+  {
+    "id": "c4_ch7_q163",
+    "qNum": 163,
+    "question": "A cone has 2 surfaces. What are they?",
+    "options": [
+      "1 triangular and 1 circular surface",
+      "2 curved surfaces",
+      "2 circular surfaces",
+      "1 curved surface and 1 circular surface"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 155: Cone = 1 curved + 1 circular surface."
+  },
+  {
+    "id": "c4_ch7_q164",
+    "qNum": 164,
+    "question": "Which of the following 3-D shapes has NO curved surface?",
+    "options": [
+      "Square pyramid",
+      "Sphere",
+      "Cylinder",
+      "Cone"
+    ],
+    "answerIndex": 0,
+    "reason": "Square pyramid has only flat surfaces (1 square + 4 triangles)."
+  },
+  {
+    "id": "c4_ch7_q165",
+    "qNum": 165,
+    "question": "The area of a square field is 144 m². What is its perimeter?",
+    "options": [
+      "72 m",
+      "48 m",
+      "12 m",
+      "36 m"
+    ],
+    "answerIndex": 1,
+    "reason": "Side = √144 = 12 m → P = 4 × 12 = 48 m."
+  },
+  {
+    "id": "c4_ch7_q166",
+    "qNum": 166,
+    "question": "The perimeter of a square is 40 cm. What is its area?",
+    "options": [
+      "40 cm²",
+      "80 cm²",
+      "100 cm²",
+      "160 cm²"
+    ],
+    "answerIndex": 2,
+    "reason": "Side = 40 ÷ 4 = 10 cm → Area = 10 × 10 = 100 cm²."
+  },
+  {
+    "id": "c4_ch7_q167",
+    "qNum": 167,
+    "question": "A square garden has area 100 m². Find the cost of fencing around it at Rs. 50 per metre.",
+    "options": [
+      "Rs. 5,000",
+      "Rs. 1,000",
+      "Rs. 500",
+      "Rs. 2,000"
+    ],
+    "answerIndex": 3,
+    "reason": "Side = 10 m; P = 40 m; Cost = 40 × 50 = Rs. 2,000."
+  },
+  {
+    "id": "c4_ch7_q168",
+    "qNum": 168,
+    "question": "If the length of a rectangle is increased by 4 cm (keeping width unchanged), its perimeter increases by:",
+    "options": [
+      "8 cm",
+      "16 cm",
+      "4 cm",
+      "2 cm"
+    ],
+    "answerIndex": 0,
+    "reason": "ΔP = 2 × ΔL = 2 × 4 = 8 cm."
+  },
+  {
+    "id": "c4_ch7_q169",
+    "qNum": 169,
+    "question": "A rectangle has perimeter 30 cm and length 9 cm. What is its area?",
+    "options": [
+      "270 cm²",
+      "54 cm²",
+      "135 cm²",
+      "63 cm²"
+    ],
+    "answerIndex": 1,
+    "reason": "W = 30/2 − 9 = 6 cm → Area = 9 × 6 = 54 cm²."
+  },
+  {
+    "id": "c4_ch7_q170",
+    "qNum": 170,
+    "question": "A 5 m × 5 m square and a 7 m × 3 m rectangle both have perimeter 20 m. Which has the LARGER area?",
+    "options": [
+      "Cannot be determined",
+      "Both have the same area",
+      "The square (25 m² > 21 m²)",
+      "The rectangle (21 m² > 25 m²)"
+    ],
+    "answerIndex": 2,
+    "reason": "5×5 = 25 m² > 7×3 = 21 m² (for fixed perimeter, square maximizes area)."
+  },
+  {
+    "id": "c4_ch7_q171",
+    "qNum": 171,
+    "question": "What is the smaller angle between the hour and minute hands of a clock at 2:00?",
+    "options": [
+      "120° (obtuse)",
+      "30° (acute)",
+      "90° (right)",
+      "60° (acute)"
+    ],
+    "answerIndex": 3,
+    "reason": "2 hour gaps × 30° = 60°."
+  },
+  {
+    "id": "c4_ch7_q172",
+    "qNum": 172,
+    "question": "What is the smaller angle between the hands of a clock at 4:00?",
+    "options": [
+      "120° (obtuse)",
+      "150° (obtuse)",
+      "90° (right)",
+      "60° (acute)"
+    ],
+    "answerIndex": 0,
+    "reason": "4 × 30° = 120° (obtuse)."
+  },
+  {
+    "id": "c4_ch7_q173",
+    "qNum": 173,
+    "question": "At which of the following o'clock times do the clock hands form a STRAIGHT angle (180°)?",
+    "options": [
+      "3:00",
+      "6:00",
+      "12:00",
+      "9:00"
+    ],
+    "answerIndex": 1,
+    "reason": "6 × 30° = 180°."
+  },
+  {
+    "id": "c4_ch7_q174",
+    "qNum": 174,
+    "question": "At 9:00, what type of angle is the smaller angle between the clock hands?",
+    "options": [
+      "Straight angle",
+      "Obtuse angle",
+      "Right angle (90°)",
+      "Acute angle"
+    ],
+    "answerIndex": 2,
+    "reason": "3 hour gaps (9 to 12) × 30° = 90°."
+  },
+  {
+    "id": "c4_ch7_q175",
+    "qNum": 175,
+    "question": "A wheel of circumference 1.5 m makes 20 complete revolutions. How far does it travel?",
+    "options": [
+      "3 m",
+      "45 m",
+      "15 m",
+      "30 m"
+    ],
+    "answerIndex": 3,
+    "reason": "Distance = 20 × 1.5 = 30 m."
+  },
+  {
+    "id": "c4_ch7_q176",
+    "qNum": 176,
+    "question": "A cycle wheel travels 60 m in 25 complete revolutions. What is the circumference of the wheel?",
+    "options": [
+      "2.4 m",
+      "1,500 m",
+      "2.5 m",
+      "1.5 m"
+    ],
+    "answerIndex": 0,
+    "reason": "Circumference = 60 ÷ 25 = 2.4 m."
+  }
+]

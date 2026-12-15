@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0e17">
+  <meta name="description" content="Fast, mobile-first dark-mode ETEA Maths MCQ Practice App for Classes 4–10.">
+  <title>ETEA Maths — MCQ Practice</title>
+
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Lightweight KaTeX auto-render (gracefully optional offline) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div id="app" class="app-shell">
+
+    <!-- Loading / Error Banner -->
+    <div id="global-status" class="status-banner hidden" role="status" aria-live="polite"></div>
+
+    <!-- ==================== VIEW: HOME ==================== -->
+    <section id="view-home" class="view active" aria-label="Home">
+      <header class="home-header">
+        <div class="brand-row">
+          <div class="brand-mark" aria-hidden="true">∑</div>
+          <div>
+            <h1 class="brand-title">ETEA Maths</h1>
+            <p class="brand-subtitle">Fast One-Handed MCQ Practice</p>
+          </div>
+        </div>
+        <div id="home-total-badge" class="pill pill-muted">Loading…</div>
+      </header>
+
+      <div class="home-actions">
+        <button id="btn-grand-mix" class="hero-card hero-primary" type="button">
+          <div class="hero-icon" aria-hidden="true">⚡</div>
+          <div class="hero-content">
+            <span class="hero-title">Grand Mix (All Classes)</span>
+            <span id="grand-mix-meta" class="hero-meta">Combine MCQs across every class</span>
+          </div>
+          <span class="chevron" aria-hidden="true">›</span>
+        </button>
+
+        <button id="btn-home-mistakes" class="hero-card hero-mistakes" type="button">
+          <div class="hero-icon" aria-hidden="true">↺</div>
+          <div class="hero-content">
+            <span id="home-mistakes-title" class="hero-title">Mistakes Bank (0)</span>
+            <span class="hero-meta">Review &amp; redo wrong answers across all classes</span>
+          </div>
+          <span class="chevron" aria-hidden="true">›</span>
+        </button>
+      </div>
+
+      <div class="section-heading">
+        <h2>Classes</h2>
+        <span id="home-class-count" class="section-meta"></span>
+      </div>
+
+      <div id="class-list" class="card-list" role="list">
+        <!-- Populated dynamically from data/manifest.json -->
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: CLASS ==================== -->
+    <section id="view-class" class="view" aria-label="Class Chapters">
+      <header class="top-bar">
+        <button id="btn-class-back" class="icon-btn" type="button" aria-label="Back to Home">
+          <span aria-hidden="true">←</span>
+        </button>
+        <div class="top-bar-title-group">
+          <h2 id="class-screen-title" class="top-bar-title">Class 4</h2>
+          <span id="class-screen-subtitle" class="top-bar-subtitle"></span>
+        </div>
+      </header>
+
+      <div class="class-actions">
+        <button id="btn-class-mix" class="hero-card hero-primary" type="button">
+          <div class="hero-icon" aria-hidden="true">⇄</div>
+          <div class="hero-content">
+            <span id="class-mix-title" class="hero-title">Random Mix (All Chapters)</span>
+            <span id="class-mix-meta" class="hero-meta">Shuffled questions from all chapters</span>
+          </div>
+          <span class="chevron" aria-hidden="true">›</span>
+        </button>
+
+        <button id="btn-class-mistakes" class="hero-card hero-mistakes" type="button">
+          <div class="hero-icon" aria-hidden="true">↺</div>
+          <div class="hero-content">
+            <span id="class-mistakes-title" class="hero-title">Class Mistakes (0)</span>
+            <span class="hero-meta">Review or redo missed questions in this class</span>
+          </div>
+          <span class="chevron" aria-hidden="true">›</span>
+        </button>
+      </div>
+
+      <div class="section-heading">
+        <h3>Chapters</h3>
+        <span id="class-chapter-count" class="section-meta"></span>
+      </div>
+
+      <div id="chapter-list" class="card-list" role="list">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: SESSION SIZE PICKER ==================== -->
+    <section id="view-picker" class="view" aria-label="Session Size Picker">
+      <header class="top-bar">
+        <button id="btn-picker-back" class="icon-btn" type="button" aria-label="Go Back">
+          <span aria-hidden="true">←</span>
+        </button>
+        <div class="top-bar-title-group">
+          <h2 id="picker-title" class="top-bar-title">Session Setup</h2>
+          <span id="picker-subtitle" class="top-bar-subtitle"></span>
+        </div>
+      </header>
+
+      <div class="picker-body">
+        <div class="picker-info-card">
+          <div class="picker-pool-label">Available Pool</div>
+          <div id="picker-pool-count" class="picker-pool-value">0 Questions</div>
+          <p class="picker-pool-note">Questions and options are freshly shuffled on every session.</p>
+        </div>
+
+        <div class="picker-controls">
+          <div class="picker-prompt">Select number of questions</div>
+          <div id="picker-grid" class="size-grid">
+            <!-- Dynamic preset buttons strictly < total -->
+          </div>
+          <button id="btn-picker-all" class="btn-primary-lg" type="button">
+            All (0)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: QUIZ ==================== -->
+    <section id="view-quiz" class="view view-quiz" aria-label="Quiz">
+      <header class="quiz-header">
+        <div class="quiz-header-row">
+          <button id="btn-quiz-exit" class="icon-btn icon-btn-sm" type="button" aria-label="Exit Quiz">
+            <span aria-hidden="true">✕</span>
+          </button>
+          <div id="quiz-progress-text" class="quiz-counter">Q 1 / 10</div>
+          <div id="quiz-score-pill" class="score-pill">Score: 0</div>
+        </div>
+        <div class="quiz-meta-row">
+          <span id="quiz-source-tag" class="source-tag">Class 4 · Unit 1</span>
+          <span id="quiz-mode-badge" class="mode-badge hidden">Redo Mistakes</span>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div id="quiz-progress-bar" class="progress-fill" style="width: 0%"></div>
+        </div>
+      </header>
+
+      <div id="quiz-scroll-area" class="quiz-main">
+        <article class="question-card">
+          <div id="quiz-question-text" class="question-text"></div>
+        </article>
+
+        <div class="quiz-thumb-zone">
+          <div id="quiz-options" class="options-stack" role="group" aria-label="Answer options">
+            <!-- 4 full-width option buttons -->
+          </div>
+
+          <div id="quiz-reason-box" class="reason-box hidden" aria-live="polite">
+            <div class="reason-header">
+              <span class="reason-label">Shortest Method / Reason</span>
+              <span id="quiz-mistake-status" class="reason-status hidden"></span>
+            </div>
+            <p id="quiz-reason-text" class="reason-text"></p>
+          </div>
+        </div>
+      </div>
+
+      <footer id="quiz-footer" class="quiz-footer hidden">
+        <button id="btn-quiz-next" class="btn-primary-lg" type="button">
+          Next →
+        </button>
+      </footer>
+    </section>
+
+    <!-- ==================== VIEW: RESULTS ==================== -->
+    <section id="view-results" class="view" aria-label="Quiz Results">
+      <header class="top-bar">
+        <button id="btn-results-home" class="icon-btn" type="button" aria-label="Home">
+          <span aria-hidden="true">⌂</span>
+        </button>
+        <div class="top-bar-title-group">
+          <h2 class="top-bar-title">Session Complete</h2>
+          <span id="results-subtitle" class="top-bar-subtitle"></span>
+        </div>
+      </header>
+
+      <div class="results-body">
+        <div class="results-hero">
+          <div class="ring-wrap" aria-hidden="true">
+            <svg class="score-ring" viewBox="0 0 120 120">
+              <circle class="ring-bg" cx="60" cy="60" r="52"></circle>
+              <circle id="results-ring-fg" class="ring-fg" cx="60" cy="60" r="52"></circle>
+            </svg>
+            <div class="ring-center">
+              <div id="results-accuracy" class="ring-pct">0%</div>
+              <div class="ring-label">Accuracy</div>
+            </div>
+          </div>
+
+          <div id="results-score-big" class="results-score-big">0 / 0</div>
+          <div id="results-message" class="results-message"></div>
+
+          <div class="results-stats">
+            <div class="stat-chip stat-correct">
+              <span class="stat-num" id="results-correct-count">0</span>
+              <span class="stat-lbl">Correct</span>
+            </div>
+            <div class="stat-chip stat-wrong">
+              <span class="stat-num" id="results-wrong-count">0</span>
+              <span class="stat-lbl">Wrong</span>
+            </div>
+            <div id="results-cleared-chip" class="stat-chip stat-cleared hidden">
+              <span class="stat-num" id="results-cleared-count">0</span>
+              <span class="stat-lbl">Cleared</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-actions">
+          <button id="btn-results-mistakes" class="btn-amber-lg hidden" type="button">
+            Review / Redo Mistakes (0)
+          </button>
+          <button id="btn-results-again" class="btn-primary-lg" type="button">
+            Practice Again (Shuffled)
+          </button>
+          <button id="btn-results-back" class="btn-secondary-lg" type="button">
+            Done
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: MISTAKES ==================== -->
+    <section id="view-mistakes" class="view" aria-label="Mistakes Review Mode">
+      <header class="top-bar">
+        <button id="btn-mistakes-back" class="icon-btn" type="button" aria-label="Go Back">
+          <span aria-hidden="true">←</span>
+        </button>
+        <div class="top-bar-title-group">
+          <h2 id="mistakes-title" class="top-bar-title">Mistakes Bank</h2>
+          <span id="mistakes-subtitle" class="top-bar-subtitle">0 saved</span>
+        </div>
+      </header>
+
+      <div id="mistakes-toolbar" class="mistakes-toolbar hidden">
+        <button id="btn-mistakes-redo" class="btn-primary-lg" type="button">
+          Redo Mistakes as Quiz
+        </button>
+        <button id="btn-mistakes-clear" class="btn-ghost-danger" type="button">
+          Clear Shown
+        </button>
+      </div>
+
+      <div id="mistakes-list" class="mistakes-list">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Confirmation Modal (exit quiz / clear mistakes) -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <h3 id="modal-title" class="modal-title">Confirm</h3>
+      <p id="modal-body" class="modal-body"></p>
+      <div class="modal-actions">
+        <button id="btn-modal-cancel" class="btn-secondary" type="button">Cancel</button>
+        <button id="btn-modal-confirm" class="btn-danger" type="button">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

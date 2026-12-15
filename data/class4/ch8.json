@@ -1,0 +1,1926 @@
+[
+  {
+    "id": "c4_ch8_q1",
+    "qNum": 1,
+    "question": "The chart on p. 164 shows the types and number of vertebrates: Fish (32,900), Reptiles (10,711), Birds (10,425), Animals living in water and on land both (7,302), and Mammals (5,513). By looking at the chart, can you write these types of vertebrates in the ascending order?",
+    "options": [
+      "Mammals, Animals living in water and on land both, Birds, Reptiles, Fish",
+      "Fish, Reptiles, Birds, Animals living in water and on land both, Mammals",
+      "Mammals, Birds, Animals living in water and on land both, Reptiles, Fish",
+      "Birds, Mammals, Reptiles, Animals living in water and on land both, Fish"
+    ],
+    "answerIndex": 0,
+    "reason": "Ascending = smallest to largest: 5,513 < 7,302 < 10,425 < 10,711 < 32,900."
+  },
+  {
+    "id": "c4_ch8_q2",
+    "qNum": 2,
+    "question": "In the Types of Vertebrates pie chart on p. 164, what is the total number of vertebrates shown across all five sectors?",
+    "options": [
+      "65,851",
+      "66,851",
+      "66,751",
+      "67,851"
+    ],
+    "answerIndex": 1,
+    "reason": "5,513 + 7,302 + 10,425 + 10,711 + 32,900 = 66,851."
+  },
+  {
+    "id": "c4_ch8_q3",
+    "qNum": 3,
+    "question": "In the Types of Vertebrates pie chart (Fish 32,900; Reptiles 10,711; Birds 10,425; Amphibians 7,302; Mammals 5,513), how many MORE Reptiles are there than Birds?",
+    "options": [
+      "186",
+      "386",
+      "286",
+      "296"
+    ],
+    "answerIndex": 2,
+    "reason": "10,711 − 10,425 = 286."
+  },
+  {
+    "id": "c4_ch8_q4",
+    "qNum": 4,
+    "question": "Which of the following graph types is NOT listed in the Learning Outcomes of Class 4 Unit 7 (Data Handling)?",
+    "options": [
+      "Pie chart",
+      "Bar graph (horizontal and vertical)",
+      "Line graph",
+      "Histogram"
+    ],
+    "answerIndex": 3,
+    "reason": "Unit 7 SLOs cover bar graphs, line graphs, and pie charts; histograms are introduced in higher grades."
+  },
+  {
+    "id": "c4_ch8_q5",
+    "qNum": 5,
+    "question": "Nida did a survey of three sections of her class on blood groups (AB+=15, A+=25, B+=20, O+=35, A−=5, O−=0; scale: 1 vertical square = 5 students). Based on her vertical bar graph, which statement is TRUE?",
+    "options": [
+      "O+ students are maximum (35), A− are minimum among present groups (5), and total students = 100",
+      "A+ students are maximum (35) and total students = 95",
+      "O− has 5 students and B+ has 25 students",
+      "Total students with A+ and AB+ is 35"
+    ],
+    "answerIndex": 0,
+    "reason": "O+ = 35 (max), A− = 5 (min non-zero), O− = 0, total = 15+25+20+35+5+0 = 100."
+  },
+  {
+    "id": "c4_ch8_q6",
+    "qNum": 6,
+    "question": "In Nida's vertical bar graph on p. 165 (scale: 1 vertical square = 5 students), how many students have blood group O−?",
+    "options": [
+      "5",
+      "0",
+      "10",
+      "15"
+    ],
+    "answerIndex": 1,
+    "reason": "There is no bar above O−, meaning 0 students have blood group O−."
+  },
+  {
+    "id": "c4_ch8_q7",
+    "qNum": 7,
+    "question": "In Nida's blood group bar graph (AB+=15, A+=25, B+=20, O+=35, A−=5, O−=0), how many vertical grid squares tall is the bar for blood group O+ if 1 square = 5 students?",
+    "options": [
+      "6 squares",
+      "5 squares",
+      "7 squares",
+      "8 squares"
+    ],
+    "answerIndex": 2,
+    "reason": "35 ÷ 5 = 7 vertical squares."
+  },
+  {
+    "id": "c4_ch8_q8",
+    "qNum": 8,
+    "question": "In Nida's blood group bar graph (AB+=15, A+=25, B+=20, O+=35, A−=5, O−=0), what is the difference between the number of O+ students and AB+ students?",
+    "options": [
+      "10",
+      "15",
+      "25",
+      "20"
+    ],
+    "answerIndex": 3,
+    "reason": "O+ (35) − AB+ (15) = 20 students."
+  },
+  {
+    "id": "c4_ch8_q9",
+    "qNum": 9,
+    "question": "In which classes, is the difference between the number of absent students, the least in the above graph? (Class 1=14, Class 2=10, Class 3=12, Class 4=4, Class 5=2, Class 6=1, Class 7=2, Class 8=1)",
+    "options": [
+      "Classes 5 & 7 (or Classes 6 & 8), with difference 0",
+      "Classes 1 & 3, with difference 2",
+      "Classes 2 & 3, with difference 2",
+      "Classes 4 & 5, with difference 2"
+    ],
+    "answerIndex": 0,
+    "reason": "Classes 5 & 7 both have 2 (diff = 0) and Classes 6 & 8 both have 1 (diff = 0) — the least possible difference."
+  },
+  {
+    "id": "c4_ch8_q10",
+    "qNum": 10,
+    "question": "In the absent students horizontal bar graph on p. 166 (Class 1=14, Class 2=10, Class 3=12, Class 4=4, Class 5=2, Class 6=1, Class 7=2, Class 8=1), what is the ACTUAL sum of all 8 bars?",
+    "options": [
+      "45",
+      "46 (textbook bullet prints 45)",
+      "44",
+      "48"
+    ],
+    "answerIndex": 1,
+    "reason": "14 + 10 + 12 + 4 + 2 + 1 + 2 + 1 = 46; textbook bullet on p. 166 prints 45 (off by 1 — verify)."
+  },
+  {
+    "id": "c4_ch8_q11",
+    "qNum": 11,
+    "question": "In a horizontal bar graph with scale 1 horizontal square = 2 students, a bar for Class 3 reaches 12 students and Class 6 reaches 1 student. How many horizontal squares long are those two bars?",
+    "options": [
+      "6 squares and 1 square",
+      "12 squares and 1 square",
+      "6 squares and 0.5 square",
+      "5 squares and 0.5 square"
+    ],
+    "answerIndex": 2,
+    "reason": "12 ÷ 2 = 6 squares; 1 ÷ 2 = 0.5 (half) square."
+  },
+  {
+    "id": "c4_ch8_q12",
+    "qNum": 12,
+    "question": "According to the Key Fact on p. 166, what MUST remain the same for every bar in a bar graph?",
+    "options": [
+      "The value of each bar",
+      "The height of each bar",
+      "The colour of each bar",
+      "The width of each bar"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Fact (p. 166): 'The width of each bar in a bar graph is same.'"
+  },
+  {
+    "id": "c4_ch8_q13",
+    "qNum": 13,
+    "question": "In Exercise 1 Q1 (p. 167, suggested sleep horizontal bar graph: Infants=14 h, 1–2 yrs=12 h, 3–5 yrs=10 h, 6–12 yrs=9 h, 13–18 yrs=7 h), for children of 6 to 12 years, the time duration of suggested sleep is ____, and for 13 to 18 years it is ____ hours less than for 3 to 5 years.",
+    "options": [
+      "9 hours; 3 hours",
+      "8 hours; 4 hours",
+      "9 hours; 2 hours",
+      "10 hours; 3 hours"
+    ],
+    "answerIndex": 0,
+    "reason": "6–12 yrs = 9 h (halfway 8–10); 13–18 yrs (7 h) is 10 − 7 = 3 h less than 3–5 yrs (10 h)."
+  },
+  {
+    "id": "c4_ch8_q14",
+    "qNum": 14,
+    "question": "From the suggested sleep bar graph in Exercise 1 Q1, which age group has the MAXIMUM sleep duration and which has the MINIMUM?",
+    "options": [
+      "Maximum: 1–2 years (12 h); Minimum: 6–12 years (9 h)",
+      "Maximum: Infants (14 h); Minimum: 13–18 years (7 h)",
+      "Maximum: Infants (14 h); Minimum: 6–12 years (9 h)",
+      "Maximum: 13–18 years (14 h); Minimum: Infants (7 h)"
+    ],
+    "answerIndex": 1,
+    "reason": "Infants = 14 h (max), 13–18 years = 7 h (min)."
+  },
+  {
+    "id": "c4_ch8_q15",
+    "qNum": 15,
+    "question": "In the suggested sleep bar graph (Infants=14 h, 1–2 yrs=12 h, 3–5 yrs=10 h, 6–12 yrs=9 h, 13–18 yrs=7 h), how many times as much sleep do Infants need compared to 13–18 year olds?",
+    "options": [
+      "3 times",
+      "1.5 times",
+      "2 times",
+      "7 times"
+    ],
+    "answerIndex": 2,
+    "reason": "14 ÷ 7 = 2 times."
+  },
+  {
+    "id": "c4_ch8_q16",
+    "qNum": 16,
+    "question": "In April 2020, people from different areas and provinces of Pakistan participated in games (AJ&K=5, Balochistan=10, Gilgit Baltistan=15, Islamabad=20, KPK=10, Punjab=40, Sindh=30). What is the total number of people who participated in the games?",
+    "options": [
+      "140",
+      "120",
+      "125",
+      "130"
+    ],
+    "answerIndex": 3,
+    "reason": "5 + 10 + 15 + 20 + 10 + 40 + 30 = 130 people."
+  },
+  {
+    "id": "c4_ch8_q17",
+    "qNum": 17,
+    "question": "In Exercise 1 Q2 (p. 168, Pakistan games participants bar graph), from which TWO areas did the same number of people participate, and from which area did 30 people participate?",
+    "options": [
+      "Balochistan & Khyber Pakhtunkhwa (10 each); Sindh (30)",
+      "AJ&K & Balochistan (10 each); Punjab (30)",
+      "Islamabad & Gilgit Baltistan (15 each); Sindh (30)",
+      "Balochistan & Khyber Pakhtunkhwa (20 each); Islamabad (30)"
+    ],
+    "answerIndex": 0,
+    "reason": "Balochistan = 10 and KPK = 10; Sindh = 30."
+  },
+  {
+    "id": "c4_ch8_q18",
+    "qNum": 18,
+    "question": "In the April 2020 Pakistan games bar graph (AJ&K=5, Balochistan=10, GB=15, Islamabad=20, KPK=10, Punjab=40, Sindh=30), what is the difference between the greatest and least number of participants?",
+    "options": [
+      "30",
+      "35",
+      "40",
+      "25"
+    ],
+    "answerIndex": 1,
+    "reason": "Max (Punjab = 40) − Min (AJ&K = 5) = 35."
+  },
+  {
+    "id": "c4_ch8_q19",
+    "qNum": 19,
+    "question": "The number of people who came to a Masjid every day to offer Zuhr prayer for a week is represented on p. 169 (Mon=55, Tue=70, Wed=60, Thu=60, Fri=80, Sat=70, Sun=50). What type of graph is it, and on which days were the maximum and least attendance recorded?",
+    "options": [
+      "Line graph; maximum 70 on Tuesday, least 50 on Sunday",
+      "Bar graph; maximum 80 on Friday, least 55 on Monday",
+      "Line graph; maximum 80 on Friday, least 50 on Sunday",
+      "Pie chart; maximum 80 on Friday, least 60 on Wednesday"
+    ],
+    "answerIndex": 2,
+    "reason": "It is a line graph; Friday = 80 (max), Sunday = 50 (min)."
+  },
+  {
+    "id": "c4_ch8_q20",
+    "qNum": 20,
+    "question": "In the Zuhr prayer line graph on p. 169 (Mon=55, Tue=70, Wed=60, Thu=60, Fri=80, Sat=70, Sun=50), which two pairs of days had the exact same attendance?",
+    "options": [
+      "Monday & Tuesday (55), and Thursday & Saturday (60)",
+      "Monday & Sunday (50), and Tuesday & Friday (70)",
+      "Wednesday & Friday (60), and Tuesday & Saturday (70)",
+      "Wednesday & Thursday (60), and Tuesday & Saturday (70)"
+    ],
+    "answerIndex": 3,
+    "reason": "Wed = Thu = 60, and Tue = Sat = 70."
+  },
+  {
+    "id": "c4_ch8_q21",
+    "qNum": 21,
+    "question": "In the Zuhr prayer line graph (Mon=55, Tue=70, Wed=60, Thu=60, Fri=80, Sat=70, Sun=50), what is the total number of people who came to offer Zuhr prayer during the entire week?",
+    "options": [
+      "445",
+      "435",
+      "455",
+      "440"
+    ],
+    "answerIndex": 0,
+    "reason": "55 + 70 + 60 + 60 + 80 + 70 + 50 = 445."
+  },
+  {
+    "id": "c4_ch8_q22",
+    "qNum": 22,
+    "question": "The line graph on p. 170 shows maximum temperatures of a city during 5 weeks (1st=6°C, 2nd=9°C, 3rd=9°C, 4th=12°C, 5th=17°C). What is the difference between the maximum and minimum temperatures in these five weeks?",
+    "options": [
+      "9°C",
+      "11°C",
+      "12°C",
+      "17°C"
+    ],
+    "answerIndex": 1,
+    "reason": "Max (17°C in 5th week) − Min (6°C in 1st week) = 11°C."
+  },
+  {
+    "id": "c4_ch8_q23",
+    "qNum": 23,
+    "question": "In the 5-week temperature line graph on p. 170 (1st=6°C, 2nd=9°C, 3rd=9°C, 4th=12°C, 5th=17°C), during which two consecutive weeks did the temperature remain unchanged?",
+    "options": [
+      "Third and fourth week (12°C)",
+      "First and second week (6°C)",
+      "Second and third week (9°C)",
+      "Fourth and fifth week (17°C)"
+    ],
+    "answerIndex": 2,
+    "reason": "The flat horizontal segment between the 2nd and 3rd weeks stays at 9°C."
+  },
+  {
+    "id": "c4_ch8_q24",
+    "qNum": 24,
+    "question": "In the 5-week temperature line graph (6°C, 9°C, 9°C, 12°C, 17°C), between which two consecutive weeks did the temperature increase the MOST?",
+    "options": [
+      "Second to third week (0°C)",
+      "First to second week (+3°C)",
+      "Third to fourth week (+3°C)",
+      "Fourth to fifth week (+5°C)"
+    ],
+    "answerIndex": 3,
+    "reason": "17 − 12 = +5°C (largest jump; 1st→2nd and 3rd→4th are +3°C each)."
+  },
+  {
+    "id": "c4_ch8_q25",
+    "qNum": 25,
+    "question": "Observe the Try It! line graph and table on p. 170 (Distance from Islamabad in km: Jhelum=125, Sialkot=275, Mansehra=150, Peshawar=175, Kalar Kahar=150). What is the mistake in the line graph?",
+    "options": [
+      "Sialkot is plotted at 225 km instead of 275 km",
+      "Jhelum is plotted at 150 km instead of 125 km",
+      "Peshawar is plotted at 150 km instead of 175 km",
+      "Kalar Kahar is plotted at 175 km instead of 150 km"
+    ],
+    "answerIndex": 0,
+    "reason": "The table gives Sialkot = 275 km, but the dot for Sialkot is plotted halfway between 200 and 250 (at 225 km)."
+  },
+  {
+    "id": "c4_ch8_q26",
+    "qNum": 26,
+    "question": "In the p. 170 Try It! table (Jhelum=125 km, Sialkot=275 km, Mansehra=150 km, Peshawar=175 km, Kalar Kahar=150 km), by how many kilometres is the plotted point for Sialkot (225 km) LOWER than its true table value?",
+    "options": [
+      "25 km",
+      "50 km",
+      "75 km",
+      "100 km"
+    ],
+    "answerIndex": 1,
+    "reason": "275 km − 225 km = 50 km lower (one full vertical grid square)."
+  },
+  {
+    "id": "c4_ch8_q27",
+    "qNum": 27,
+    "question": "From the p. 170 Try It! table (Jhelum=125, Sialkot=275, Mansehra=150, Peshawar=175, Kalar Kahar=150 km), which two cities are at the same distance from Islamabad?",
+    "options": [
+      "Peshawar and Kalar Kahar (175 km)",
+      "Jhelum and Mansehra (125 km)",
+      "Mansehra and Kalar Kahar (150 km)",
+      "Sialkot and Peshawar (275 km)"
+    ],
+    "answerIndex": 2,
+    "reason": "Both Mansehra and Kalar Kahar are 150 km from Islamabad."
+  },
+  {
+    "id": "c4_ch8_q28",
+    "qNum": 28,
+    "question": "In Exercise 2 Q1 (p. 171, superstore customers line graph: Mon=700, Tue=300, Wed=500, Thu=400, Fri=600, Sat=900, Sun=1000), find the total number of customers coming on Monday and Thursday, and compare it with Sunday.",
+    "options": [
+      "1,000 customers; EQUAL to Sunday (1,000)",
+      "1,100 customers; LESS than Sunday (1,000)",
+      "900 customers; LESS than Sunday (1,000)",
+      "1,100 customers; MORE than Sunday (1,000)"
+    ],
+    "answerIndex": 3,
+    "reason": "Mon (700) + Thu (400) = 1,100, which is 100 more than Sunday (1,000)."
+  },
+  {
+    "id": "c4_ch8_q29",
+    "qNum": 29,
+    "question": "From the superstore line graph in Exercise 2 Q1, what were the maximum, minimum, and Friday customer counts respectively?",
+    "options": [
+      "Sunday: 1,000; Tuesday: 300; Friday: 600",
+      "Saturday: 900; Thursday: 400; Friday: 600",
+      "Sunday: 1,000; Tuesday: 200; Friday: 500",
+      "Sunday: 1,000; Monday: 700; Friday: 600"
+    ],
+    "answerIndex": 0,
+    "reason": "Max = 1,000 (Sun), Min = 300 (Tue), Friday = 600."
+  },
+  {
+    "id": "c4_ch8_q30",
+    "qNum": 30,
+    "question": "In the superstore line graph (Mon=700, Tue=300, Wed=500, Thu=400, Fri=600, Sat=900, Sun=1000), what is the range (maximum minus minimum) of daily customers?",
+    "options": [
+      "600",
+      "700",
+      "800",
+      "500"
+    ],
+    "answerIndex": 1,
+    "reason": "Range = 1,000 − 300 = 700 customers."
+  },
+  {
+    "id": "c4_ch8_q31",
+    "qNum": 31,
+    "question": "In Exercise 2 Q2 (pp. 171–172, Peshawar August temperature line graph: Mon=38°C, Tue=36°C, Wed=30°C, Thu=35°C, Fri=35°C, Sat=34°C, Sun=32°C), which two days had the same temperature, and what was the lowest temperature?",
+    "options": [
+      "Thursday and Friday (34°C); lowest 30°C on Wednesday",
+      "Monday and Tuesday (36°C); lowest 32°C on Sunday",
+      "Thursday and Friday (35°C); lowest 30°C on Wednesday",
+      "Friday and Saturday (35°C); lowest 30°C on Sunday"
+    ],
+    "answerIndex": 2,
+    "reason": "Thu = Fri = 35°C; lowest = 30°C on Wednesday."
+  },
+  {
+    "id": "c4_ch8_q32",
+    "qNum": 32,
+    "question": "From the Peshawar temperature line graph in Exercise 2 Q2, on which day was the temperature highest, and what was the temperature on Wednesday?",
+    "options": [
+      "Thursday (35°C); Wednesday was 30°C",
+      "Tuesday (36°C); Wednesday was 32°C",
+      "Monday (38°C); Wednesday was 32°C",
+      "Monday (38°C); Wednesday was 30°C"
+    ],
+    "answerIndex": 3,
+    "reason": "Highest = Monday (38°C); Wednesday = 30°C."
+  },
+  {
+    "id": "c4_ch8_q33",
+    "qNum": 33,
+    "question": "In the Peshawar temperature line graph (Mon=38°C, Tue=36°C, Wed=30°C, Thu=35°C, Fri=35°C, Sat=34°C, Sun=32°C), by how many degrees did the temperature drop from Tuesday to Wednesday?",
+    "options": [
+      "6°C",
+      "8°C",
+      "4°C",
+      "5°C"
+    ],
+    "answerIndex": 0,
+    "reason": "36°C − 30°C = 6°C drop."
+  },
+  {
+    "id": "c4_ch8_q34",
+    "qNum": 34,
+    "question": "The pie chart on p. 172 shows traffic passing a road in 10 minutes: Cars=68, Motorcycles=44, Buses=5, Rickshaws=18, Cycles=12, Trucks=6. What is the total number of vehicles and which vehicle passed the least?",
+    "options": [
+      "143 vehicles; Trucks (6)",
+      "153 vehicles; Buses (5)",
+      "153 vehicles; Trucks (6)",
+      "155 vehicles; Buses (5)"
+    ],
+    "answerIndex": 1,
+    "reason": "68 + 44 + 5 + 18 + 12 + 6 = 153 vehicles; Buses (5) is the least."
+  },
+  {
+    "id": "c4_ch8_q35",
+    "qNum": 35,
+    "question": "In the traffic pie chart on p. 172 (Cars=68, Motorcycles=44, Buses=5, Rickshaws=18, Cycles=12, Trucks=6), which vehicle is the SECOND most frequently passing vehicle?",
+    "options": [
+      "Rickshaws (18)",
+      "Cars (68)",
+      "Motorcycles (44)",
+      "Cycles (12)"
+    ],
+    "answerIndex": 2,
+    "reason": "Cars = 68 (1st), Motorcycles = 44 (2nd)."
+  },
+  {
+    "id": "c4_ch8_q36",
+    "qNum": 36,
+    "question": "In the traffic pie chart (Cars=68, Motorcycles=44, Buses=5, Rickshaws=18, Cycles=12, Trucks=6), how many MORE cars passed than motorcycles?",
+    "options": [
+      "14",
+      "22",
+      "26",
+      "24"
+    ],
+    "answerIndex": 3,
+    "reason": "68 − 44 = 24 more cars."
+  },
+  {
+    "id": "c4_ch8_q37",
+    "qNum": 37,
+    "question": "In the pie chart on p. 173, information of 1,250 people taking admission in different courses during their vacation is shown: Calligraphy=500, Graphic designing=400, Painting=200, Baking=?. How many people took admission in Baking, and what fraction took Graphic designing?",
+    "options": [
+      "150 people; 8/25",
+      "150 people; 4/25",
+      "250 people; 8/25",
+      "100 people; 2/5"
+    ],
+    "answerIndex": 0,
+    "reason": "Baking = 1,250 − (500 + 400 + 200) = 150; Graphic designing = 400/1250 = 8/25."
+  },
+  {
+    "id": "c4_ch8_q38",
+    "qNum": 38,
+    "question": "In the 1,250-person vacation courses pie chart on p. 173 (Calligraphy=500, Graphic designing=400, Painting=200, Baking=150), what fraction of total admissions was for Baking? (Exact ETEA DM Mardan 2025 pattern)",
+    "options": [
+      "2/25",
+      "3/25",
+      "4/25",
+      "1/25"
+    ],
+    "answerIndex": 1,
+    "reason": "150 / 1250 = 15 / 125 = 3/25."
+  },
+  {
+    "id": "c4_ch8_q39",
+    "qNum": 39,
+    "question": "In the 1,250-person vacation courses pie chart (Calligraphy=500, Graphic designing=400, Painting=200, Baking=150), what fraction of total admissions was for Calligraphy?",
+    "options": [
+      "1/5",
+      "3/5",
+      "2/5",
+      "4/25"
+    ],
+    "answerIndex": 2,
+    "reason": "500 / 1250 = 50 / 125 = 2/5."
+  },
+  {
+    "id": "c4_ch8_q40",
+    "qNum": 40,
+    "question": "In Exercise 3 Q1 (p. 173, boiled egg pie chart: Cholesterol=187, Potassium=63, Sodium=62, Proteins=6, Fat=5, Starch=0.6), what is the total quantity of fat and proteins, and how much less is proteins than sodium?",
+    "options": [
+      "10; 58 less",
+      "11; 57 less",
+      "12; 56 less",
+      "11; 56 less"
+    ],
+    "answerIndex": 3,
+    "reason": "Fat + Proteins = 5 + 6 = 11; Sodium − Proteins = 62 − 6 = 56."
+  },
+  {
+    "id": "c4_ch8_q41",
+    "qNum": 41,
+    "question": "In the boiled egg pie chart on p. 173 (Cholesterol=187, Potassium=63, Sodium=62, Proteins=6, Fat=5, Starch=0.6), which component is present in the MOST amount and which in the LEAST amount?",
+    "options": [
+      "Most: Cholesterol (187); Least: Starch (0.6)",
+      "Most: Potassium (63); Least: Fat (5)",
+      "Most: Cholesterol (187); Least: Fat (5)",
+      "Most: Sodium (62); Least: Starch (0.6)"
+    ],
+    "answerIndex": 0,
+    "reason": "Cholesterol = 187 (most); Starch = 0.6 (least)."
+  },
+  {
+    "id": "c4_ch8_q42",
+    "qNum": 42,
+    "question": "In the boiled egg pie chart (Cholesterol=187, Potassium=63, Sodium=62, Proteins=6, Fat=5, Starch=0.6), what is the difference between Potassium and Sodium?",
+    "options": [
+      "2",
+      "1",
+      "5",
+      "11"
+    ],
+    "answerIndex": 1,
+    "reason": "63 − 62 = 1."
+  },
+  {
+    "id": "c4_ch8_q43",
+    "qNum": 43,
+    "question": "In Exercise 3 Q2 (p. 174, Cattle of Village pie chart: Goats=100, Buffaloes=98, Bulls=74, Sheep=58, Donkeys=35), what fraction is the number of bulls to the total number of cattle?",
+    "options": [
+      "37/180",
+      "74/355",
+      "74/365",
+      "74/375"
+    ],
+    "answerIndex": 2,
+    "reason": "Total = 100 + 98 + 74 + 58 + 35 = 365; fraction = 74/365 (simplest form since gcd(74, 365) = 1)."
+  },
+  {
+    "id": "c4_ch8_q44",
+    "qNum": 44,
+    "question": "In the Cattle of Village pie chart on p. 174 (Goats=100, Buffaloes=98, Bulls=74, Sheep=58, Donkeys=35), compare the total of sheep & goats with the total of donkeys & buffaloes.",
+    "options": [
+      "Sheep & goats = 133; Donkeys & buffaloes = 158; donkeys & buffaloes is more by 25",
+      "Sheep & goats = 148; Donkeys & buffaloes = 133; sheep & goats is more by 15",
+      "Sheep & goats = 158; Donkeys & buffaloes = 143; sheep & goats is more by 15",
+      "Sheep & goats = 158; Donkeys & buffaloes = 133; sheep & goats is more by 25"
+    ],
+    "answerIndex": 3,
+    "reason": "58 + 100 = 158; 35 + 98 = 133; 158 − 133 = 25 more."
+  },
+  {
+    "id": "c4_ch8_q45",
+    "qNum": 45,
+    "question": "In the Cattle of Village pie chart (Goats=100, Buffaloes=98, Bulls=74, Sheep=58, Donkeys=35; total=365), what is the simplified fraction of Donkeys to the total number of cattle?",
+    "options": [
+      "7/73",
+      "35/365 only (cannot simplify)",
+      "5/73",
+      "7/75"
+    ],
+    "answerIndex": 0,
+    "reason": "35 / 365 = (35÷5)/(365÷5) = 7/73."
+  },
+  {
+    "id": "c4_ch8_q46",
+    "qNum": 46,
+    "question": "It is important that in a bar graph, the ____________ of each bar is same.",
+    "options": [
+      "length",
+      "colour",
+      "width",
+      "value"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim Review Q1a (p. 174): width of every bar must be equal (p. 166 Key Fact)."
+  },
+  {
+    "id": "c4_ch8_q47",
+    "qNum": 47,
+    "question": "A bar graph can be of ____________ types.",
+    "options": [
+      "two",
+      "three",
+      "four",
+      "five"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim Review Q1b (p. 174): two types — vertical bar graph and horizontal bar graph."
+  },
+  {
+    "id": "c4_ch8_q48",
+    "qNum": 48,
+    "question": "____________ is also called a circle graph.",
+    "options": [
+      "pie chart",
+      "line graph",
+      "vertical bar graph",
+      "horizontal bar graph"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim Review Q1c (p. 174): a pie chart is also called a circle chart/ graph (p. 172 Key Fact)."
+  },
+  {
+    "id": "c4_ch8_q49",
+    "qNum": 49,
+    "question": "A ____________ is drawn by joining the dots representing the quantity of a given value in the question.",
+    "options": [
+      "pie chart",
+      "line graph",
+      "vertical bar graph",
+      "horizontal bar graph"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim Review Q1d (p. 175): a line graph is drawn by joining plotted dots (p. 169)."
+  },
+  {
+    "id": "c4_ch8_q50",
+    "qNum": 50,
+    "question": "Which of the following is NOT required to be the same for all bars in a bar graph?",
+    "options": [
+      "Width of each bar",
+      "Height/length of each bar",
+      "Scale along the value axis",
+      "Uniform spacing along the axis"
+    ],
+    "answerIndex": 1,
+    "reason": "Heights/lengths vary according to data values; only width must stay the same."
+  },
+  {
+    "id": "c4_ch8_q51",
+    "qNum": 51,
+    "question": "If a student draws one bar 1 cm wide and another bar 3 cm wide in the same bar graph, which Key Fact rule is violated?",
+    "options": [
+      "Joining dots with lines",
+      "Equal height of each bar",
+      "Equal width of each bar",
+      "Dividing a circle into sectors"
+    ],
+    "answerIndex": 2,
+    "reason": "Every bar in a bar graph must have identical width."
+  },
+  {
+    "id": "c4_ch8_q52",
+    "qNum": 52,
+    "question": "What are the two types of bar graphs taught in Class 4 Unit 7?",
+    "options": [
+      "Square bar graph and triangular bar graph",
+      "Line bar graph and circle bar graph",
+      "Positive bar graph and negative bar graph",
+      "Vertical bar graph and horizontal bar graph"
+    ],
+    "answerIndex": 3,
+    "reason": "Vertical (p. 165) and horizontal (p. 166) bar graphs."
+  },
+  {
+    "id": "c4_ch8_q53",
+    "qNum": 53,
+    "question": "In a horizontal bar graph, the bars extend left-to-right parallel to the ____ axis.",
+    "options": [
+      "X-axis (horizontal)",
+      "Y-axis (vertical)",
+      "Z-axis",
+      "Diagonal axis"
+    ],
+    "answerIndex": 0,
+    "reason": "Horizontal bars run parallel to the horizontal X-axis (p. 166)."
+  },
+  {
+    "id": "c4_ch8_q54",
+    "qNum": 54,
+    "question": "Another name for a circle chart/graph divided into sectors is:",
+    "options": [
+      "Line graph",
+      "Pie chart",
+      "Vertical bar graph",
+      "Pictograph"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Fact (p. 172): A pie chart is also called a circle chart/graph."
+  },
+  {
+    "id": "c4_ch8_q55",
+    "qNum": 55,
+    "question": "Which of the following is FALSE about a pie chart?",
+    "options": [
+      "It is divided into sectors",
+      "It is also called a circle graph",
+      "Each sector can represent two or more unrelated categories at once",
+      "The complete pie chart represents the total (whole)"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Fact (p. 172): 'each sector represents only one type of things.'"
+  },
+  {
+    "id": "c4_ch8_q56",
+    "qNum": 56,
+    "question": "Which graph is constructed by plotting points for data values and joining consecutive points with line segments?",
+    "options": [
+      "Histogram",
+      "Bar graph",
+      "Pie chart",
+      "Line graph"
+    ],
+    "answerIndex": 3,
+    "reason": "Definition on p. 169 and Review Q1d (p. 175)."
+  },
+  {
+    "id": "c4_ch8_q57",
+    "qNum": 57,
+    "question": "According to the Key Fact on p. 169, a line graph USUALLY represents data that:",
+    "options": [
+      "Changes with time",
+      "Never changes",
+      "Has no numerical values",
+      "Cannot be plotted on axes"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Fact (p. 169): 'Usually, a line graph represents data which changes with time.'"
+  },
+  {
+    "id": "c4_ch8_q58",
+    "qNum": 58,
+    "question": "In Review Exercise Q2 (p. 175, Marwa's weight bar graph, scale 1 vertical square = 10 kg: 1st≈8, 2nd≈12, 3rd=15, 4th=15, 5th≈18, 6th≈22, 7th=30 kg), in which two years was Marwa's weight the SAME, and in which interval did it increase the MOST?",
+    "options": [
+      "First and Second year (10 kg); most increase from 1st to 2nd year",
+      "Third and Fourth year (15 kg); most increase from 6th to 7th year (~8 kg)",
+      "Fifth and Sixth year (20 kg); most increase from 4th to 5th year",
+      "Third and Fourth year (20 kg); most increase from 2nd to 3rd year"
+    ],
+    "answerIndex": 1,
+    "reason": "3rd & 4th bars are both 15 kg (halfway 10–20); 6th (~22 kg) to 7th (30 kg) is the largest jump (~8 kg). Intermediate bars lack minor gridlines (verify)."
+  },
+  {
+    "id": "c4_ch8_q59",
+    "qNum": 59,
+    "question": "In Marwa's weight bar graph on p. 175 (1st year ≈ 8 kg, 7th year = 30 kg), approximately how much did Marwa's weight increase in total from the first year to the seventh year?",
+    "options": [
+      "15 kg",
+      "30 kg",
+      "22 kg",
+      "38 kg"
+    ],
+    "answerIndex": 2,
+    "reason": "30 kg − 8 kg = 22 kg (1st-year bar sits slightly below 10 kg; verify)."
+  },
+  {
+    "id": "c4_ch8_q60",
+    "qNum": 60,
+    "question": "If a child's weight is 10 kg at age 1 and 28 kg at age 7, what is the total weight gain over those 6 years?",
+    "options": [
+      "16 kg",
+      "28 kg",
+      "38 kg",
+      "18 kg"
+    ],
+    "answerIndex": 3,
+    "reason": "28 − 10 = 18 kg."
+  },
+  {
+    "id": "c4_ch8_q61",
+    "qNum": 61,
+    "question": "In Review Exercise Q3 (p. 175, Ahad's garden horizontal bar graph: Rose=10, Chrysanthemum≈8, Tulip≈11, Daffodil≈9, Gul e qasidi≈12, Spring flower=20), how many Roses are there, and which flower is present in the MOST number?",
+    "options": [
+      "10 roses; Spring flower (20)",
+      "15 roses; Spring flower (20)",
+      "10 roses; Gul e qasidi (12)",
+      "5 roses; Tulip (11)"
+    ],
+    "answerIndex": 0,
+    "reason": "Rose bar ends exactly at 10; Spring flower ends exactly at 20. (Note: p. 175 scale box misprints 'vertical' instead of 'horizontal' — verify.)"
+  },
+  {
+    "id": "c4_ch8_q62",
+    "qNum": 62,
+    "question": "In Ahad's garden bar graph on p. 175, which flower is present in the LEAST number, and what printing error appears in the scale box below the graph?",
+    "options": [
+      "Daffodil (~9); scale box says 'horizontal' instead of 'vertical'",
+      "Chrysanthemum (~8); scale box says 'vertical' instead of 'horizontal'",
+      "Rose (10); scale box says '10 flowers' instead of '5 flowers'",
+      "Tulip (~11); scale box omits the number 5"
+    ],
+    "answerIndex": 1,
+    "reason": "Chrysanthemum has the shortest bar (~8); bars run horizontally along X-axis but scale box says 'vertical direction' (verify)."
+  },
+  {
+    "id": "c4_ch8_q63",
+    "qNum": 63,
+    "question": "In a garden with 10 Roses, 8 Chrysanthemums, 12 Tulips, 10 Daffodils, 15 Gul-e-Qasidi, and 20 Spring flowers (total 75), what fraction of the flowers are Tulips?",
+    "options": [
+      "1/5",
+      "12/70",
+      "4/25",
+      "3/25"
+    ],
+    "answerIndex": 2,
+    "reason": "12 / 75 = (12÷3)/(75÷3) = 4/25."
+  },
+  {
+    "id": "c4_ch8_q64",
+    "qNum": 64,
+    "question": "In Review Exercise Q4 (p. 176, Ibrahim's cupcakes line graph: Hour 2=15, Hour 3=20, Hour 4=35, Hour 5=15), if Ibrahim sold 92 cakes in total, how many cakes were sold in the first hour?",
+    "options": [
+      "5 cupcakes",
+      "10 cupcakes",
+      "12 cupcakes",
+      "7 cupcakes"
+    ],
+    "answerIndex": 3,
+    "reason": "92 − (15 + 20 + 35 + 15) = 92 − 85 = 7 cupcakes. (If Hour 4 dot is read as 36, 92−86=6 — verify.)"
+  },
+  {
+    "id": "c4_ch8_q65",
+    "qNum": 65,
+    "question": "In Ibrahim's cupcakes line graph on p. 176, how many cupcakes were sold in the 3rd hour, and in which TWO hours were the same number of cupcakes sold?",
+    "options": [
+      "20 cupcakes; 2nd and 5th hours (15 each)",
+      "15 cupcakes; 2nd and 3rd hours (20 each)",
+      "20 cupcakes; 1st and 5th hours (15 each)",
+      "35 cupcakes; 2nd and 5th hours (15 each)"
+    ],
+    "answerIndex": 0,
+    "reason": "Hour 3 = 20; Hours 2 and 5 both = 15."
+  },
+  {
+    "id": "c4_ch8_q66",
+    "qNum": 66,
+    "question": "A baker sold 12, 18, 25, 30, and 15 cupcakes in five consecutive hours. How many cupcakes did he sell in total?",
+    "options": [
+      "95",
+      "100",
+      "105",
+      "90"
+    ],
+    "answerIndex": 1,
+    "reason": "12 + 18 + 25 + 30 + 15 = 100 cupcakes."
+  },
+  {
+    "id": "c4_ch8_q67",
+    "qNum": 67,
+    "question": "In Review Exercise Q5 (p. 176, Arham's ice cream pie chart for 20 family members: Qulfa=7, Chocolate=4, Mango=3, Strawberry=3, Vanilla=2, Pistachio=1), how will you show the 4 people preferring chocolate ice cream as a fraction in simplest form?",
+    "options": [
+      "4/16",
+      "1/4",
+      "1/5",
+      "2/5"
+    ],
+    "answerIndex": 2,
+    "reason": "4 / 20 = 1/5."
+  },
+  {
+    "id": "c4_ch8_q68",
+    "qNum": 68,
+    "question": "In Arham's ice cream pie chart on p. 176 (Qulfa=7, Chocolate=4, Mango=3, Strawberry=3, Vanilla=2, Pistachio=1), which two flavours are equally liked, and how many fewer people prefer Pistachio than Qulfa?",
+    "options": [
+      "Vanilla and Pistachio (2 each); 5 fewer",
+      "Chocolate and Mango (3 each); 6 fewer",
+      "Mango and Strawberry (3 each); 5 fewer",
+      "Mango and Strawberry (3 each); 6 fewer"
+    ],
+    "answerIndex": 3,
+    "reason": "Mango = Strawberry = 3; Qulfa (7) − Pistachio (1) = 6 fewer."
+  },
+  {
+    "id": "c4_ch8_q69",
+    "qNum": 69,
+    "question": "In Arham's 20-member family ice cream pie chart (Qulfa=7, Chocolate=4, Mango=3, Strawberry=3, Vanilla=2, Pistachio=1), what central angle represents Chocolate (4 out of 20)?",
+    "options": [
+      "72°",
+      "60°",
+      "90°",
+      "36°"
+    ],
+    "answerIndex": 0,
+    "reason": "(4 / 20) × 360° = (1/5) × 360° = 72°."
+  },
+  {
+    "id": "c4_ch8_q70",
+    "qNum": 70,
+    "question": "In a pie chart of a family's monthly income of Rs. 18,000, food is represented by a central angle of 120°. How much is spent on food?",
+    "options": [
+      "Rs. 4,500",
+      "Rs. 6,000",
+      "Rs. 5,400",
+      "Rs. 7,200"
+    ],
+    "answerIndex": 1,
+    "reason": "(120° / 360°) × 18,000 = (1/3) × 18,000 = Rs. 6,000."
+  },
+  {
+    "id": "c4_ch8_q71",
+    "qNum": 71,
+    "question": "In a pie chart, a sector represents 35% of the total data. What is its central angle?",
+    "options": [
+      "140°",
+      "105°",
+      "126°",
+      "120°"
+    ],
+    "answerIndex": 2,
+    "reason": "35% of 360° = 35 × 3.6° = 126°."
+  },
+  {
+    "id": "c4_ch8_q72",
+    "qNum": 72,
+    "question": "The daily temperatures recorded in a line graph are 24°C, 29°C, 31°C, 22°C, and 35°C. What is the range of this data?",
+    "options": [
+      "57°C",
+      "11°C",
+      "15°C",
+      "13°C"
+    ],
+    "answerIndex": 3,
+    "reason": "Range = Max − Min = 35 − 22 = 13°C."
+  },
+  {
+    "id": "c4_ch8_q73",
+    "qNum": 73,
+    "question": "What is the key visual difference between a standard vertical bar graph and a histogram?",
+    "options": [
+      "A bar graph has spaces between bars; a histogram has no spaces between bars",
+      "A bar graph uses circles; a histogram uses lines",
+      "A bar graph has unequal bar widths; a histogram has equal widths",
+      "A histogram can only be drawn horizontally"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA PST 2022 #15: A histogram is a vertical bar graph with no space between bars."
+  },
+  {
+    "id": "c4_ch8_q74",
+    "qNum": 74,
+    "question": "Which property MUST hold true for every bar in a correctly drawn bar graph?",
+    "options": [
+      "All bars have the same height",
+      "All bars have the same width",
+      "All bars touch each other without gaps",
+      "All bars are coloured blue"
+    ],
+    "answerIndex": 1,
+    "reason": "Equal bar width ensures fair visual comparison (p. 166 Key Fact)."
+  },
+  {
+    "id": "c4_ch8_q75",
+    "qNum": 75,
+    "question": "Which of the following is NOT a type of bar graph?",
+    "options": [
+      "Horizontal bar graph",
+      "Vertical bar graph",
+      "Circular bar graph",
+      "All are types of bar graphs"
+    ],
+    "answerIndex": 2,
+    "reason": "Bar graphs have two types: vertical and horizontal; a circular chart is a pie chart."
+  },
+  {
+    "id": "c4_ch8_q76",
+    "qNum": 76,
+    "question": "A vertical bar graph with NO space between adjacent bars is called a:",
+    "options": [
+      "Pictograph",
+      "Line graph",
+      "Pie chart",
+      "Histogram"
+    ],
+    "answerIndex": 3,
+    "reason": "Standard statistics definition (ETEA PST 2022 #15)."
+  },
+  {
+    "id": "c4_ch8_q77",
+    "qNum": 77,
+    "question": "In a vertical bar graph, categories (such as blood groups or provinces) are placed along the ____ axis and numerical frequencies along the ____ axis.",
+    "options": [
+      "X-axis (horizontal); Y-axis (vertical)",
+      "Y-axis (vertical); X-axis (horizontal)",
+      "Both on the X-axis",
+      "Both on the Y-axis"
+    ],
+    "answerIndex": 0,
+    "reason": "Vertical bars rise upward from categories on X to values on Y (p. 165)."
+  },
+  {
+    "id": "c4_ch8_q78",
+    "qNum": 78,
+    "question": "In a horizontal bar graph, categories (such as classes or age groups) are placed along the ____ axis and numerical values along the ____ axis.",
+    "options": [
+      "X-axis (horizontal); Y-axis (vertical)",
+      "Y-axis (vertical); X-axis (horizontal)",
+      "Both on the Y-axis",
+      "Neither axis"
+    ],
+    "answerIndex": 1,
+    "reason": "Horizontal bars extend rightward from categories on Y to values on X (pp. 166–167)."
+  },
+  {
+    "id": "c4_ch8_q79",
+    "qNum": 79,
+    "question": "If a category in a bar graph has a frequency of 0 (like blood group O− on p. 165), how is it shown?",
+    "options": [
+      "The category is removed from the table",
+      "A full-height bar is drawn",
+      "No bar is drawn above/beside that category label",
+      "A half-square bar is drawn"
+    ],
+    "answerIndex": 2,
+    "reason": "Zero frequency = zero bar length/height (p. 165, O− has no bar)."
+  },
+  {
+    "id": "c4_ch8_q80",
+    "qNum": 80,
+    "question": "Which statement about bar graphs is FALSE?",
+    "options": [
+      "A scale tells what each grid square represents",
+      "The width of each bar must be the same",
+      "Bar length/height represents the data value",
+      "Bars must always be drawn vertically"
+    ],
+    "answerIndex": 3,
+    "reason": "Bar graphs can be either vertical OR horizontal (p. 165–166)."
+  },
+  {
+    "id": "c4_ch8_q81",
+    "qNum": 81,
+    "question": "If the scale of a bar graph is 1 square = 5 students, how many students are represented by a bar that is 6 squares tall?",
+    "options": [
+      "30 students",
+      "11 students",
+      "25 students",
+      "35 students"
+    ],
+    "answerIndex": 0,
+    "reason": "6 × 5 = 30 students."
+  },
+  {
+    "id": "c4_ch8_q82",
+    "qNum": 82,
+    "question": "If the scale of a bar graph is 1 square = 10 people, how many people are represented by 3.5 squares?",
+    "options": [
+      "30 people",
+      "35 people",
+      "40 people",
+      "13.5 people"
+    ],
+    "answerIndex": 1,
+    "reason": "3.5 × 10 = 35 people."
+  },
+  {
+    "id": "c4_ch8_q83",
+    "qNum": 83,
+    "question": "A bar represents 45 books on a graph where 1 square = 10 books. How many squares tall is the bar?",
+    "options": [
+      "5 squares",
+      "4 squares",
+      "4.5 squares",
+      "9 squares"
+    ],
+    "answerIndex": 2,
+    "reason": "45 ÷ 10 = 4.5 squares."
+  },
+  {
+    "id": "c4_ch8_q84",
+    "qNum": 84,
+    "question": "If 1 horizontal square equals 2 hours, what value does a bar of length 4.5 squares represent?",
+    "options": [
+      "6.5 hours",
+      "8 hours",
+      "10 hours",
+      "9 hours"
+    ],
+    "answerIndex": 3,
+    "reason": "4.5 × 2 = 9 hours (same scale as p. 167 Ex1 Q1)."
+  },
+  {
+    "id": "c4_ch8_q85",
+    "qNum": 85,
+    "question": "A vertical axis starts at 40 (not 0) with scale 1 square = 10 units. What value is 2.5 squares ABOVE the 40-line?",
+    "options": [
+      "65",
+      "25",
+      "60",
+      "70"
+    ],
+    "answerIndex": 0,
+    "reason": "40 + 2.5 × 10 = 40 + 25 = 65 (non-zero axis baseline trap, p. 169)."
+  },
+  {
+    "id": "c4_ch8_q86",
+    "qNum": 86,
+    "question": "A vertical axis starts at 30°C with scale 1 square = 2°C. A dot is placed 2.5 squares above the 30°C line. What temperature does it show?",
+    "options": [
+      "32.5°C",
+      "35°C",
+      "34°C",
+      "36°C"
+    ],
+    "answerIndex": 1,
+    "reason": "30 + 2.5 × 2 = 30 + 5 = 35°C (same axis as p. 171 Ex2 Q2)."
+  },
+  {
+    "id": "c4_ch8_q87",
+    "qNum": 87,
+    "question": "On a superstore graph where 1 square = 200 customers, a dot lies halfway between 600 and 800. How many customers is that?",
+    "options": [
+      "750",
+      "650",
+      "700",
+      "600"
+    ],
+    "answerIndex": 2,
+    "reason": "Halfway between 600 and 800 = 600 + 200÷2 = 700."
+  },
+  {
+    "id": "c4_ch8_q88",
+    "qNum": 88,
+    "question": "If a bar of height 8 squares represents 64 trees, what is the scale of 1 square?",
+    "options": [
+      "16 trees",
+      "7 trees",
+      "10 trees",
+      "8 trees"
+    ],
+    "answerIndex": 3,
+    "reason": "Scale = 64 ÷ 8 = 8 trees per square."
+  },
+  {
+    "id": "c4_ch8_q89",
+    "qNum": 89,
+    "question": "The range of a data set is defined as the ____ between the largest and smallest values.",
+    "options": [
+      "Difference",
+      "Sum",
+      "Product",
+      "Average"
+    ],
+    "answerIndex": 0,
+    "reason": "Range = Max − Min (ETEA PST 2022 #8)."
+  },
+  {
+    "id": "c4_ch8_q90",
+    "qNum": 90,
+    "question": "A bar graph shows monthly rainfall (in mm): 18, 42, 65, 30, 12. What is the range of the rainfall?",
+    "options": [
+      "47 mm",
+      "53 mm",
+      "77 mm",
+      "35 mm"
+    ],
+    "answerIndex": 1,
+    "reason": "Range = 65 − 12 = 53 mm."
+  },
+  {
+    "id": "c4_ch8_q91",
+    "qNum": 91,
+    "question": "If the maximum value in a graph is 84 and the range is 29, what is the minimum value?",
+    "options": [
+      "53",
+      "113",
+      "55",
+      "65"
+    ],
+    "answerIndex": 2,
+    "reason": "Min = Max − Range = 84 − 29 = 55."
+  },
+  {
+    "id": "c4_ch8_q92",
+    "qNum": 92,
+    "question": "If the minimum value in a line graph is 14°C and the range is 19°C, what is the maximum temperature?",
+    "options": [
+      "35°C",
+      "5°C",
+      "31°C",
+      "33°C"
+    ],
+    "answerIndex": 3,
+    "reason": "Max = Min + Range = 14 + 19 = 33°C."
+  },
+  {
+    "id": "c4_ch8_q93",
+    "qNum": 93,
+    "question": "Five bars in a graph have values 12, 18, 25, 18, and 27. What is the total and the least difference between any two bars?",
+    "options": [
+      "Total = 100; least difference = 0",
+      "Total = 100; least difference = 6",
+      "Total = 90; least difference = 0",
+      "Total = 100; least difference = 2"
+    ],
+    "answerIndex": 0,
+    "reason": "Sum = 12+18+25+18+27 = 100; two bars both equal 18 so least diff = 18−18 = 0."
+  },
+  {
+    "id": "c4_ch8_q94",
+    "qNum": 94,
+    "question": "In a bar graph of 4 classes, the total is 120 students. Three classes have 28, 35, and 32 students. How many students are in the fourth class?",
+    "options": [
+      "35",
+      "25",
+      "20",
+      "30"
+    ],
+    "answerIndex": 1,
+    "reason": "120 − (28 + 35 + 32) = 120 − 95 = 25."
+  },
+  {
+    "id": "c4_ch8_q95",
+    "qNum": 95,
+    "question": "Which of the following data sets has the LARGEST range?",
+    "options": [
+      "50, 52, 58, 61",
+      "20, 25, 30, 35",
+      "15, 22, 48, 9",
+      "10, 18, 24, 38"
+    ],
+    "answerIndex": 2,
+    "reason": "Ranges: 48−9=39 (largest), 35−20=15, 61−50=11, 38−10=28."
+  },
+  {
+    "id": "c4_ch8_q96",
+    "qNum": 96,
+    "question": "If every bar in a bar graph increases by 5 units, what happens to the range (Max − Min)?",
+    "options": [
+      "It decreases by 5",
+      "It increases by 5",
+      "It increases by 10",
+      "It stays the same"
+    ],
+    "answerIndex": 3,
+    "reason": "(Max + 5) − (Min + 5) = Max − Min (unchanged)."
+  },
+  {
+    "id": "c4_ch8_q97",
+    "qNum": 97,
+    "question": "On a line graph showing temperature over 5 days, a completely horizontal (flat) line segment between Day 2 and Day 3 means the temperature:",
+    "options": [
+      "Remained constant (unchanged)",
+      "Increased rapidly",
+      "Dropped to zero",
+      "Could not be measured"
+    ],
+    "answerIndex": 0,
+    "reason": "Flat segment = zero change between consecutive points (p. 170, 2nd– 3rd week)."
+  },
+  {
+    "id": "c4_ch8_q98",
+    "qNum": 98,
+    "question": "On a line graph, a line segment slanting sharply UPWARD from left to right shows:",
+    "options": [
+      "A decrease",
+      "A large increase",
+      "No change",
+      "A negative value"
+    ],
+    "answerIndex": 1,
+    "reason": "Upward slope = increase; steeper slope = larger increase."
+  },
+  {
+    "id": "c4_ch8_q99",
+    "qNum": 99,
+    "question": "On a line graph of daily sales (Mon=200, Tue=350, Wed=300, Thu=500, Fri=450), between which two consecutive days was there the GREATEST increase?",
+    "options": [
+      "Thursday to Friday (−50)",
+      "Monday to Tuesday (+150)",
+      "Wednesday to Thursday (+200)",
+      "Tuesday to Wednesday (−50)"
+    ],
+    "answerIndex": 2,
+    "reason": "Thu − Wed = 500 − 300 = +200 (largest positive jump)."
+  },
+  {
+    "id": "c4_ch8_q100",
+    "qNum": 100,
+    "question": "On a line graph of daily sales (Mon=200, Tue=350, Wed=300, Thu=500, Fri=450), during which intervals did sales DECREASE?",
+    "options": [
+      "Sales never decreased",
+      "Mon→Tue and Wed→Thu",
+      "Only Tue→Wed",
+      "Tue→Wed and Thu→Fri"
+    ],
+    "answerIndex": 3,
+    "reason": "350→300 (−50) and 500→450 (−50) are the two downward segments."
+  },
+  {
+    "id": "c4_ch8_q101",
+    "qNum": 101,
+    "question": "Why is a line graph preferred over a pie chart to show a city's temperature every week for 5 weeks?",
+    "options": [
+      "A line graph clearly shows trends and changes over time",
+      "A pie chart cannot show numbers",
+      "A line graph has no axes",
+      "A pie chart only works for 2 categories"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Fact (p. 169): Line graphs best show data changing with time."
+  },
+  {
+    "id": "c4_ch8_q102",
+    "qNum": 102,
+    "question": "How is a line graph constructed from a data table?",
+    "options": [
+      "Draw vertical bars of equal width",
+      "Plot dots for each value and join consecutive dots with straight line segments",
+      "Divide a circle into proportional sectors",
+      "Shade squares without axes"
+    ],
+    "answerIndex": 1,
+    "reason": "Definition on p. 169 & Review Q1d (p. 175)."
+  },
+  {
+    "id": "c4_ch8_q103",
+    "qNum": 103,
+    "question": "In a line graph where time is on the X-axis, moving from left to right along the X-axis represents:",
+    "options": [
+      "Decreasing values",
+      "Time moving backward",
+      "Time moving forward",
+      "Total sum of data"
+    ],
+    "answerIndex": 2,
+    "reason": "Standard time-series convention (days/weeks/hours ordered left to right)."
+  },
+  {
+    "id": "c4_ch8_q104",
+    "qNum": 104,
+    "question": "A table lists distances: City A=100 km, City B=250 km, City C=150 km. On a line graph, City B's dot is placed at 200 km. What is the error?",
+    "options": [
+      "The table total is wrong",
+      "City B is plotted 50 km too high",
+      "City A is plotted wrongly",
+      "City B is plotted 50 km too low"
+    ],
+    "answerIndex": 3,
+    "reason": "250 − 200 = 50 km below the true table value (p. 170 Try It! pattern)."
+  },
+  {
+    "id": "c4_ch8_q105",
+    "qNum": 105,
+    "question": "A horizontal bar graph has numbers 0, 5, 10, 15, 20 along the X-axis. Its caption says 'Scale: 1 square in the vertical direction = 5 units.' What is the mistake?",
+    "options": [
+      "The scale direction should say 'horizontal', not 'vertical'",
+      "The scale should be 10 units instead of 5",
+      "The X-axis should have no numbers",
+      "There is no mistake"
+    ],
+    "answerIndex": 0,
+    "reason": "Horizontal bars are measured along the horizontal X-axis (exact p. 175 Q3 typo!)."
+  },
+  {
+    "id": "c4_ch8_q106",
+    "qNum": 106,
+    "question": "A bar graph shows four classes with 12, 16, 14, and 8 students. A student writes 'Total = 48 students' below the graph. What is the error?",
+    "options": [
+      "Actual total is 46, not 48",
+      "Actual total is 50, not 48",
+      "Actual total is 52, not 48",
+      "There is no error"
+    ],
+    "answerIndex": 1,
+    "reason": "12 + 16 + 14 + 8 = 50 (same error-check pattern as p. 166's 46 vs 45!)."
+  },
+  {
+    "id": "c4_ch8_q107",
+    "qNum": 107,
+    "question": "In a pie chart of 200 students, the four sectors are labelled 70, 50, 45, and 45. What is wrong with this pie chart?",
+    "options": [
+      "Two sectors cannot be equal",
+      "The sectors sum to 190 instead of 200",
+      "The sectors sum to 210 instead of 200",
+      "A pie chart must have 5 sectors"
+    ],
+    "answerIndex": 2,
+    "reason": "70 + 50 + 45 + 45 = 210 ≠ 200; sectors must sum to the stated total."
+  },
+  {
+    "id": "c4_ch8_q108",
+    "qNum": 108,
+    "question": "A line graph plots Mon=20, Tue=30, Wed=25, Thu=40. A student says 'The value decreased from Wednesday to Thursday.' Why is the student wrong?",
+    "options": [
+      "Thursday is not on the graph",
+      "It stayed constant at 25",
+      "It decreased by 15",
+      "It increased from 25 to 40 (+15)"
+    ],
+    "answerIndex": 3,
+    "reason": "25 → 40 is an increase of 15, not a decrease."
+  },
+  {
+    "id": "c4_ch8_q109",
+    "qNum": 109,
+    "question": "When checking a bar graph for errors, which of the following is NOT an error?",
+    "options": [
+      "Bars having different heights",
+      "Bars having different widths",
+      "A bar height not matching its table value",
+      "Missing scale or axis labels"
+    ],
+    "answerIndex": 0,
+    "reason": "Different heights reflect different data values and are completely normal."
+  },
+  {
+    "id": "c4_ch8_q110",
+    "qNum": 110,
+    "question": "A pie graph is divided into parts called:",
+    "options": [
+      "Segments",
+      "Sectors",
+      "Chords",
+      "Secants"
+    ],
+    "answerIndex": 1,
+    "reason": "Direct ETEA PST 2022 #41 & p. 172 Key Fact: pie chart is divided into sectors."
+  },
+  {
+    "id": "c4_ch8_q111",
+    "qNum": 111,
+    "question": "In a pie chart representing 600 books, four sectors show 180, 150, 120, and? books. What is the missing sector value?",
+    "options": [
+      "160",
+      "140",
+      "150",
+      "120"
+    ],
+    "answerIndex": 2,
+    "reason": "600 − (180 + 150 + 120) = 600 − 450 = 150."
+  },
+  {
+    "id": "c4_ch8_q112",
+    "qNum": 112,
+    "question": "A pie chart shows 1,000 voters across 4 candidates: A=340, B=260, C=215, D=?. How many votes did candidate D get?",
+    "options": [
+      "205",
+      "195",
+      "175",
+      "185"
+    ],
+    "answerIndex": 3,
+    "reason": "1,000 − (340 + 260 + 215) = 1,000 − 815 = 185."
+  },
+  {
+    "id": "c4_ch8_q113",
+    "qNum": 113,
+    "question": "A complete pie chart represents the ____, and each sector represents ____.",
+    "options": [
+      "Total (whole); one specific category/part",
+      "Average; two categories",
+      "Difference; the maximum value",
+      "Scale; one grid square"
+    ],
+    "answerIndex": 0,
+    "reason": "Teaching Point (p. 173) & Key Fact (p. 172)."
+  },
+  {
+    "id": "c4_ch8_q114",
+    "qNum": 114,
+    "question": "In a pie chart of 240 fruits, Apples=90, Bananas=60, Oranges=50, and Mangoes=?. Which fruit has the SMALLEST sector?",
+    "options": [
+      "Oranges (50)",
+      "Mangoes (40)",
+      "Bananas (60)",
+      "Apples (90)"
+    ],
+    "answerIndex": 1,
+    "reason": "Mangoes = 240 − (90 + 60 + 50) = 40 (smallest)."
+  },
+  {
+    "id": "c4_ch8_q115",
+    "qNum": 115,
+    "question": "If three sectors of a pie chart represent 25%, 35%, and 15%, what percentage does the fourth (remaining) sector represent?",
+    "options": [
+      "20%",
+      "30%",
+      "25%",
+      "15%"
+    ],
+    "answerIndex": 2,
+    "reason": "100% − (25% + 35% + 15%) = 100% − 75% = 25%."
+  },
+  {
+    "id": "c4_ch8_q116",
+    "qNum": 116,
+    "question": "In a pie chart, the largest sector always corresponds to the category with the:",
+    "options": [
+      "Zero value",
+      "Smallest value",
+      "Average value",
+      "Greatest value (frequency)"
+    ],
+    "answerIndex": 3,
+    "reason": "Sector size is proportional to category value."
+  },
+  {
+    "id": "c4_ch8_q117",
+    "qNum": 117,
+    "question": "A pie chart shows 800 students: 200 travel by bus, 300 by van, 180 on foot, and the rest by cycle. What fraction of total students travel by cycle?",
+    "options": [
+      "3/20",
+      "3/25",
+      "1/8",
+      "1/5"
+    ],
+    "answerIndex": 0,
+    "reason": "Cycle = 800 − (200+300+180) = 120; 120/800 = 12/80 = 3/20."
+  },
+  {
+    "id": "c4_ch8_q118",
+    "qNum": 118,
+    "question": "In a pie chart of 500 people, 125 prefer tea. What fraction of the whole pie chart represents tea?",
+    "options": [
+      "1/5",
+      "1/4",
+      "1/3",
+      "2/5"
+    ],
+    "answerIndex": 1,
+    "reason": "125 / 500 = 1/4."
+  },
+  {
+    "id": "c4_ch8_q119",
+    "qNum": 119,
+    "question": "A pie chart of 1,500 books shows 450 Science, 600 Maths, 300 English, and the rest Urdu. What fraction of the books are Urdu?",
+    "options": [
+      "3/20",
+      "1/5",
+      "1/10",
+      "1/15"
+    ],
+    "answerIndex": 2,
+    "reason": "Urdu = 1,500 − 1,350 = 150; 150/1500 = 1/10."
+  },
+  {
+    "id": "c4_ch8_q120",
+    "qNum": 120,
+    "question": "If 2/5 of a pie chart is Rent and 1/4 is Food, what fraction of the pie chart represents all remaining expenses?",
+    "options": [
+      "9/20",
+      "3/20",
+      "13/20",
+      "7/20"
+    ],
+    "answerIndex": 3,
+    "reason": "1 − (2/5 + 1/4) = 1 − (8/20 + 5/20) = 1 − 13/20 = 7/20."
+  },
+  {
+    "id": "c4_ch8_q121",
+    "qNum": 121,
+    "question": "In a pie chart of 40 students, 16 like cricket. What is this as a fraction in simplest form?",
+    "options": [
+      "2/5",
+      "4/10",
+      "1/4",
+      "3/5"
+    ],
+    "answerIndex": 0,
+    "reason": "16 / 40 = (16÷8)/(40÷8) = 2/5."
+  },
+  {
+    "id": "c4_ch8_q122",
+    "qNum": 122,
+    "question": "A sector represents 3/8 of a pie chart whose total is 320. What is the numerical value of that sector?",
+    "options": [
+      "100",
+      "120",
+      "160",
+      "96"
+    ],
+    "answerIndex": 1,
+    "reason": "(3/8) × 320 = 3 × 40 = 120."
+  },
+  {
+    "id": "c4_ch8_q123",
+    "qNum": 123,
+    "question": "If a sector of value 45 represents 3/10 of a pie chart, what is the TOTAL value of the entire pie chart?",
+    "options": [
+      "120",
+      "135",
+      "150",
+      "180"
+    ],
+    "answerIndex": 2,
+    "reason": "Total = 45 ÷ (3/10) = 45 × 10 / 3 = 150."
+  },
+  {
+    "id": "c4_ch8_q124",
+    "qNum": 124,
+    "question": "In a pie chart of 900 items, Category X has 225 items and Category Y has 150 items. What fraction of the total do X and Y represent TOGETHER?",
+    "options": [
+      "5/18",
+      "1/3",
+      "7/12",
+      "5/12"
+    ],
+    "answerIndex": 3,
+    "reason": "(225 + 150) / 900 = 375 / 900 = 5/12."
+  },
+  {
+    "id": "c4_ch8_q125",
+    "qNum": 125,
+    "question": "The sum of all central angles in a pie chart is always equal to:",
+    "options": [
+      "360°",
+      "180°",
+      "270°",
+      "90°"
+    ],
+    "answerIndex": 0,
+    "reason": "A complete circle = 360° (ETEA PST Ex-FATA 2021 #7)."
+  },
+  {
+    "id": "c4_ch8_q126",
+    "qNum": 126,
+    "question": "A pie chart shows Rs. 9,000 monthly income. If house rent is represented by 100°, how much is spent on house rent?",
+    "options": [
+      "Rs. 2,250",
+      "Rs. 2,500",
+      "Rs. 3,000",
+      "Rs. 2,000"
+    ],
+    "answerIndex": 1,
+    "reason": "(100 / 360) × 9,000 = 100 × 25 = Rs. 2,500."
+  },
+  {
+    "id": "c4_ch8_q127",
+    "qNum": 127,
+    "question": "A shop sells 360 toys in a week. If toy cars are represented by 85° on a pie chart, how many toy cars were sold?",
+    "options": [
+      "90",
+      "72",
+      "85",
+      "170"
+    ],
+    "answerIndex": 2,
+    "reason": "(85 / 360) × 360 = 85 toys (when Total = 360, 1° = 1 unit!)."
+  },
+  {
+    "id": "c4_ch8_q128",
+    "qNum": 128,
+    "question": "A pie chart displays 1,440 students. If 50° represents students playing hockey, how many students play hockey?",
+    "options": [
+      "240",
+      "180",
+      "220",
+      "200"
+    ],
+    "answerIndex": 3,
+    "reason": "(50 / 360) × 1,440 = 50 × 4 = 200 students."
+  },
+  {
+    "id": "c4_ch8_q129",
+    "qNum": 129,
+    "question": "A farmer produces 540 kg of crops. If wheat is 216 kg, what central angle represents wheat on a pie chart?",
+    "options": [
+      "144°",
+      "120°",
+      "150°",
+      "136°"
+    ],
+    "answerIndex": 0,
+    "reason": "(216 / 540) × 360° = (2/5) × 360° = 144°."
+  },
+  {
+    "id": "c4_ch8_q130",
+    "qNum": 130,
+    "question": "In a pie chart of 720 books, 180 books are History. What is the central angle for History?",
+    "options": [
+      "45°",
+      "90°",
+      "120°",
+      "180°"
+    ],
+    "answerIndex": 1,
+    "reason": "(180 / 720) × 360° = (1/4) × 360° = 90°."
+  },
+  {
+    "id": "c4_ch8_q131",
+    "qNum": 131,
+    "question": "In a pie chart, a sector of 72° represents 140 students. What is the TOTAL number of students in the pie chart?",
+    "options": [
+      "720",
+      "560",
+      "700",
+      "640"
+    ],
+    "answerIndex": 2,
+    "reason": "Total = 140 × (360 / 72) = 140 × 5 = 700 students."
+  },
+  {
+    "id": "c4_ch8_q132",
+    "qNum": 132,
+    "question": "Four sectors of a pie chart have central angles 110°, 85°, 95°, and x°. Find x.",
+    "options": [
+      "65°",
+      "60°",
+      "80°",
+      "70°"
+    ],
+    "answerIndex": 3,
+    "reason": "360° − (110° + 85° + 95°) = 360° − 290° = 70°."
+  },
+  {
+    "id": "c4_ch8_q133",
+    "qNum": 133,
+    "question": "A dairy sells 240 litres of milk. If 105° on the pie chart represents shop sales, how many litres are sold to shops?",
+    "options": [
+      "70 litres",
+      "60 litres",
+      "75 litres",
+      "80 litres"
+    ],
+    "answerIndex": 0,
+    "reason": "(105 / 360) × 240 = 105 × (2/3) = 70 litres."
+  },
+  {
+    "id": "c4_ch8_q134",
+    "qNum": 134,
+    "question": "A pie chart shows 3,600 visitors in a month. How many visitors are represented by a 1° central angle?",
+    "options": [
+      "100 visitors",
+      "10 visitors",
+      "36 visitors",
+      "1 visitor"
+    ],
+    "answerIndex": 1,
+    "reason": "3,600 ÷ 360 = 10 visitors per degree."
+  },
+  {
+    "id": "c4_ch8_q135",
+    "qNum": 135,
+    "question": "If a sector of a pie chart represents 20% of the total, what is its central angle?",
+    "options": [
+      "36°",
+      "60°",
+      "72°",
+      "90°"
+    ],
+    "answerIndex": 2,
+    "reason": "20% of 360° = 20 × 3.6° = 72°."
+  },
+  {
+    "id": "c4_ch8_q136",
+    "qNum": 136,
+    "question": "If the central angle of a sector in a pie chart is 144°, what percentage of the whole does it represent?",
+    "options": [
+      "30%",
+      "36%",
+      "45%",
+      "40%"
+    ],
+    "answerIndex": 3,
+    "reason": "(144 / 360) × 100% = (2/5) × 100% = 40%."
+  },
+  {
+    "id": "c4_ch8_q137",
+    "qNum": 137,
+    "question": "If a central angle in a pie chart is 45°, what percentage of the total data is in that sector?",
+    "options": [
+      "12.5%",
+      "15%",
+      "25%",
+      "10%"
+    ],
+    "answerIndex": 0,
+    "reason": "(45 / 360) × 100% = (1/8) × 100% = 12.5%."
+  },
+  {
+    "id": "c4_ch8_q138",
+    "qNum": 138,
+    "question": "A student spends 15% of his study time on Urdu, 25% on Maths, 20% on Science, and the rest on English. What is the central angle for English?",
+    "options": [
+      "108°",
+      "144°",
+      "126°",
+      "162°"
+    ],
+    "answerIndex": 1,
+    "reason": "English = 100% − 60% = 40%; 40 × 3.6° = 144°."
+  },
+  {
+    "id": "c4_ch8_q139",
+    "qNum": 139,
+    "question": "Which central angle in a pie chart corresponds to exactly 1% of the total?",
+    "options": [
+      "36°",
+      "1°",
+      "3.6°",
+      "0.36°"
+    ],
+    "answerIndex": 2,
+    "reason": "360° ÷ 100 = 3.6° per 1%."
+  },
+  {
+    "id": "c4_ch8_q140",
+    "qNum": 140,
+    "question": "If a central angle in a pie chart is 270°, what percentage of the total does it represent?",
+    "options": [
+      "70%",
+      "60%",
+      "80%",
+      "75%"
+    ],
+    "answerIndex": 3,
+    "reason": "(270 / 360) × 100% = (3/4) × 100% = 75%."
+  },
+  {
+    "id": "c4_ch8_q141",
+    "qNum": 141,
+    "question": "In a pie chart, a 18° sector represents what percentage of the total?",
+    "options": [
+      "5%",
+      "10%",
+      "18%",
+      "2%"
+    ],
+    "answerIndex": 0,
+    "reason": "(18 / 360) × 100% = (1/20) × 100% = 5%."
+  },
+  {
+    "id": "c4_ch8_q142",
+    "qNum": 142,
+    "question": "If 65% of a pie chart is shaded, what is the central angle of the UNSHADED part?",
+    "options": [
+      "234°",
+      "126°",
+      "116°",
+      "144°"
+    ],
+    "answerIndex": 1,
+    "reason": "Unshaded = 35%; 35 × 3.6° = 126°."
+  },
+  {
+    "id": "c4_ch8_q143",
+    "qNum": 143,
+    "question": "Which type of graph is BEST suited to show how a patient's body temperature changes every hour during a day?",
+    "options": [
+      "Horizontal bar graph",
+      "Pie chart",
+      "Line graph",
+      "Venn diagram"
+    ],
+    "answerIndex": 2,
+    "reason": "Line graphs best display continuous change over time (p. 169 Key Fact)."
+  },
+  {
+    "id": "c4_ch8_q144",
+    "qNum": 144,
+    "question": "Which type of graph is BEST suited to show how a family divides 100% of its monthly budget into Rent, Food, Bills, and Savings?",
+    "options": [
+      "Number line",
+      "Line graph",
+      "Scatter plot",
+      "Pie chart"
+    ],
+    "answerIndex": 3,
+    "reason": "Pie charts show parts/proportions of a single whole (pp. 172–173)."
+  },
+  {
+    "id": "c4_ch8_q145",
+    "qNum": 145,
+    "question": "Which type of graph is BEST suited to compare the number of absent students across 8 different classes?",
+    "options": [
+      "Bar graph",
+      "Line graph",
+      "Pie chart",
+      "Coordinate grid"
+    ],
+    "answerIndex": 0,
+    "reason": "Bar graphs compare discrete categories clearly (p. 166)."
+  },
+  {
+    "id": "c4_ch8_q146",
+    "qNum": 146,
+    "question": "In a bar graph, Group A = 25, Group B = 40, Group C = 15, Group D = 30. Which pair has a COMBINED total greater than Group B + Group D?",
+    "options": [
+      "Group A + Group B",
+      "None of the other pairs (B + D = 70 is the largest pair)",
+      "Group A + Group D",
+      "Group C + Group D"
+    ],
+    "answerIndex": 1,
+    "reason": "B+D = 70; A+B = 65; A+D = 55; C+D = 45."
+  },
+  {
+    "id": "c4_ch8_q147",
+    "qNum": 147,
+    "question": "Arrange these four categories from a pie chart in DESCENDING order: P = 1/4, Q = 1/5, R = 3/10, S = 1/4.",
+    "options": [
+      "R, Q, P, S",
+      "Q, P, S, R",
+      "R (30%), P (25%) = S (25%), Q (20%)",
+      "P, R, Q, S"
+    ],
+    "answerIndex": 2,
+    "reason": "R = 0.30, P = S = 0.25, Q = 0.20 (check: 0.30+0.25+0.25+0.20 = 1.00)."
+  },
+  {
+    "id": "c4_ch8_q148",
+    "qNum": 148,
+    "question": "A bar graph shows 30 boys and 20 girls in Section A, and 25 boys and 35 girls in Section B. Which section has MORE students in total, and by how many?",
+    "options": [
+      "Section B, by 5 students",
+      "Section A, by 10 students",
+      "Both have 50 students",
+      "Section B, by 10 students"
+    ],
+    "answerIndex": 3,
+    "reason": "Section A = 50; Section B = 60; 60 − 50 = 10 more in Section B."
+  }
+]

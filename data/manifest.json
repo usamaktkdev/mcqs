@@ -1,0 +1,58 @@
+{
+  "classes": [
+    {
+      "id": "class4",
+      "name": "Class 4",
+      "chapters": [
+        {
+          "id": "c4_ch1",
+          "title": "Unit 1: Whole Numbers",
+          "file": "data/class4/ch1.json",
+          "count": 228
+        },
+        {
+          "id": "c4_ch2",
+          "title": "Unit 2: Factors and Multiples",
+          "file": "data/class4/ch2.json",
+          "count": 160
+        },
+        {
+          "id": "c4_ch3",
+          "title": "Unit 3: Fractions",
+          "file": "data/class4/ch3.json",
+          "count": 169
+        },
+        {
+          "id": "c4_ch4",
+          "title": "Unit 4: Decimals",
+          "file": "data/class4/ch4.json",
+          "count": 171
+        },
+        {
+          "id": "c4_ch5",
+          "title": "Unit 5: Measurements",
+          "file": "data/class4/ch5.json",
+          "count": 168
+        },
+        {
+          "id": "c4_ch6",
+          "title": "Unit 6: Time",
+          "file": "data/class4/ch6.json",
+          "count": 170
+        },
+        {
+          "id": "c4_ch7",
+          "title": "Unit 6 (Ch. 7): Geometry",
+          "file": "data/class4/ch7.json",
+          "count": 176
+        },
+        {
+          "id": "c4_ch8",
+          "title": "Unit 7 (Ch. 8): Data Handling",
+          "file": "data/class4/ch8.json",
+          "count": 148
+        }
+      ]
+    }
+  ]
+}

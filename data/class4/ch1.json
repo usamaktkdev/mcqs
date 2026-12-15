@@ -1,0 +1,2966 @@
+[
+  {
+    "id": "c4_ch1_q1",
+    "qNum": 1,
+    "question": "According to the International place value system used in whole numbers, commas are inserted after every:",
+    "options": [
+      "3 digits from the right",
+      "2 digits from the right",
+      "4 digits from the right",
+      "3 digits from the left"
+    ],
+    "answerIndex": 0,
+    "reason": "Comma rule (p. 2): place a comma after every 3 digits starting from the right."
+  },
+  {
+    "id": "c4_ch1_q2",
+    "qNum": 2,
+    "question": "Which of the following shows the number 408219 with commas placed correctly?",
+    "options": [
+      "40,82,19",
+      "408,219",
+      "4,08,219",
+      "4082,19"
+    ],
+    "answerIndex": 1,
+    "reason": "Counting 3 digits from the right (219) places the comma after 408 → 408,219."
+  },
+  {
+    "id": "c4_ch1_q3",
+    "qNum": 3,
+    "question": "Which of the following numbers is NOT formatted correctly according to the 3-digit comma rule?",
+    "options": [
+      "21,196",
+      "39,916",
+      "52,34,18",
+      "619,273"
+    ],
+    "answerIndex": 2,
+    "reason": "52,34,18 groups by 2 digits instead of 3 digits from the right."
+  },
+  {
+    "id": "c4_ch1_q4",
+    "qNum": 4,
+    "question": "When writing a 6-digit whole number in standard form with commas, how many commas are used?",
+    "options": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "answerIndex": 3,
+    "reason": "A 6-digit number has two 3-digit periods (thousands and ones), separated by 1 comma."
+  },
+  {
+    "id": "c4_ch1_q5",
+    "qNum": 5,
+    "question": "In the number 39,916, how many digits lie to the left of the comma?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "answerIndex": 0,
+    "reason": "39,916 has 5 digits; 3 digits (916) are to the right of the comma, leaving 2 digits (39) to the left."
+  },
+  {
+    "id": "c4_ch1_q6",
+    "qNum": 6,
+    "question": "In the number 21,196, the comma separates the thousands period from the:",
+    "options": [
+      "Hundred thousands period",
+      "Ones period (hundreds, tens, ones)",
+      "Ten thousands period",
+      "Tens period only"
+    ],
+    "answerIndex": 1,
+    "reason": "The first comma from the right separates the 3-digit ones period (196) from the thousands period (21)."
+  },
+  {
+    "id": "c4_ch1_q7",
+    "qNum": 7,
+    "question": "Which statement about placing commas in whole numbers is FALSE?",
+    "options": [
+      "Commas are placed after every 3 digits from the right",
+      "Commas make large numbers easier to read",
+      "Commas change the numerical value of a number",
+      "A 5-digit number has exactly one comma"
+    ],
+    "answerIndex": 2,
+    "reason": "Commas only improve readability; they never change a number's value."
+  },
+  {
+    "id": "c4_ch1_q8",
+    "qNum": 8,
+    "question": "Which of the following is the odd one out based on correct 3-digit comma grouping?",
+    "options": [
+      "99,999",
+      "12,104",
+      "12,742",
+      "121,04"
+    ],
+    "answerIndex": 3,
+    "reason": "121,04 has only 2 digits after the comma instead of 3 (note: this typo appears on p. 6 of the textbook)."
+  },
+  {
+    "id": "c4_ch1_q9",
+    "qNum": 9,
+    "question": "Adding 1 to the greatest 5-digit whole number gives:",
+    "options": [
+      "The smallest 6-digit whole number",
+      "The smallest 5-digit whole number",
+      "The greatest 6-digit whole number",
+      "99,998"
+    ],
+    "answerIndex": 0,
+    "reason": "99,999 + 1 = 100,000, which is the smallest 6-digit whole number."
+  },
+  {
+    "id": "c4_ch1_q10",
+    "qNum": 10,
+    "question": "Subtracting 1 from the smallest 6-digit whole number produces:",
+    "options": [
+      "99,990",
+      "99,999",
+      "90,000",
+      "999,999"
+    ],
+    "answerIndex": 1,
+    "reason": "100,000 − 1 = 99,999, the greatest 5-digit whole number."
+  },
+  {
+    "id": "c4_ch1_q11",
+    "qNum": 11,
+    "question": "Which of the following is the greatest 6-digit whole number?",
+    "options": [
+      "1,000,000",
+      "999,990",
+      "999,999",
+      "900,000"
+    ],
+    "answerIndex": 2,
+    "reason": "Putting the largest digit 9 in all six places gives 999,999."
+  },
+  {
+    "id": "c4_ch1_q12",
+    "qNum": 12,
+    "question": "Which of the following is NOT true about 100,000?",
+    "options": [
+      "It is read as one hundred thousand",
+      "It is the smallest 6-digit number",
+      "It equals 99,999 + 1",
+      "It is the greatest 5-digit number"
+    ],
+    "answerIndex": 3,
+    "reason": "99,999 is the greatest 5-digit number; 100,000 has 6 digits."
+  },
+  {
+    "id": "c4_ch1_q13",
+    "qNum": 13,
+    "question": "How many ten thousands are there in one hundred thousand?",
+    "options": [
+      "10",
+      "1,000",
+      "1",
+      "100"
+    ],
+    "answerIndex": 0,
+    "reason": "100,000 ÷ 10,000 = 10."
+  },
+  {
+    "id": "c4_ch1_q14",
+    "qNum": 14,
+    "question": "How many thousands are there in one hundred thousand?",
+    "options": [
+      "10",
+      "100",
+      "1,000",
+      "10,000"
+    ],
+    "answerIndex": 1,
+    "reason": "100,000 ÷ 1,000 = 100."
+  },
+  {
+    "id": "c4_ch1_q15",
+    "qNum": 15,
+    "question": "How many hundreds are there in one hundred thousand?",
+    "options": [
+      "10,000",
+      "100",
+      "1,000",
+      "10"
+    ],
+    "answerIndex": 2,
+    "reason": "100,000 ÷ 100 = 1,000."
+  },
+  {
+    "id": "c4_ch1_q16",
+    "qNum": 16,
+    "question": "How many ten thousands are there in 700,000?",
+    "options": [
+      "7,000",
+      "700",
+      "7",
+      "70"
+    ],
+    "answerIndex": 3,
+    "reason": "700,000 ÷ 10,000 = 70."
+  },
+  {
+    "id": "c4_ch1_q17",
+    "qNum": 17,
+    "question": "Which of the following expressions is NOT equal to 100,000?",
+    "options": [
+      "100 ten thousands",
+      "10 ten thousands",
+      "1,000 hundreds",
+      "100 thousands"
+    ],
+    "answerIndex": 0,
+    "reason": "100 × 10,000 = 1,000,000 (not 100,000)."
+  },
+  {
+    "id": "c4_ch1_q18",
+    "qNum": 18,
+    "question": "What is the place value of 7 in the number 574,829?",
+    "options": [
+      "700,000",
+      "70,000",
+      "7",
+      "7,000"
+    ],
+    "answerIndex": 1,
+    "reason": "7 is in the ten thousands place → 7 × 10,000 = 70,000."
+  },
+  {
+    "id": "c4_ch1_q19",
+    "qNum": 19,
+    "question": "What is the PLACE (not place value) of the digit 6 in 619,273?",
+    "options": [
+      "Ten thousands",
+      "600,000",
+      "Hundred thousands",
+      "Six hundred thousand"
+    ],
+    "answerIndex": 2,
+    "reason": "The position/place of 6 is hundred thousands; 600,000 is its place value."
+  },
+  {
+    "id": "c4_ch1_q20",
+    "qNum": 20,
+    "question": "In the number 804,352, what is the place value of the digit 0?",
+    "options": [
+      "00,000",
+      "80,000",
+      "10,000",
+      "0"
+    ],
+    "answerIndex": 3,
+    "reason": "Zero always has a place value of 0 regardless of its position (0 × 10,000 = 0)."
+  },
+  {
+    "id": "c4_ch1_q21",
+    "qNum": 21,
+    "question": "In which of the following numbers does the digit 8 have a place value of 8,000?",
+    "options": [
+      "738,101",
+      "731,801",
+      "873,101",
+      "783,101"
+    ],
+    "answerIndex": 0,
+    "reason": "In 738,101, 8 is in the thousands place → 8 × 1,000 = 8,000."
+  },
+  {
+    "id": "c4_ch1_q22",
+    "qNum": 22,
+    "question": "What is the difference between the place values of the two 5s in 545,210?",
+    "options": [
+      "499,500",
+      "495,000",
+      "450,000",
+      "505,000"
+    ],
+    "answerIndex": 1,
+    "reason": "500,000 − 5,000 = 495,000."
+  },
+  {
+    "id": "c4_ch1_q23",
+    "qNum": 23,
+    "question": "What is the sum of the place values of 4 and 9 in the number 429,106?",
+    "options": [
+      "49,000",
+      "490,000",
+      "409,000",
+      "400,900"
+    ],
+    "answerIndex": 2,
+    "reason": "400,000 + 9,000 = 409,000."
+  },
+  {
+    "id": "c4_ch1_q24",
+    "qNum": 24,
+    "question": "In the number 362,641, the place value of the first 6 (from left) is how many times the place value of the second 6?",
+    "options": [
+      "10 times",
+      "600 times",
+      "1,000 times",
+      "100 times"
+    ],
+    "answerIndex": 3,
+    "reason": "60,000 ÷ 600 = 100."
+  },
+  {
+    "id": "c4_ch1_q25",
+    "qNum": 25,
+    "question": "In 200,490, which two places both contain digits with a place value of 0?",
+    "options": [
+      "Ten thousands, thousands, and ones",
+      "Thousands and hundreds",
+      "Hundreds and ones only",
+      "Hundred thousands and tens"
+    ],
+    "answerIndex": 0,
+    "reason": "In 200,490, the digits in ten thousands, thousands, and ones places are all 0 (note: p. 4 text has a typo '200,496' vs table '200,490')."
+  },
+  {
+    "id": "c4_ch1_q26",
+    "qNum": 26,
+    "question": "What is the difference between the place value and face value of 6 in 264,135?",
+    "options": [
+      "59,940",
+      "59,994",
+      "60,000",
+      "60,006"
+    ],
+    "answerIndex": 1,
+    "reason": "Place value 60,000 − face value 6 = 59,994."
+  },
+  {
+    "id": "c4_ch1_q27",
+    "qNum": 27,
+    "question": "How is 402,918 written in words?",
+    "options": [
+      "Four hundred two thousand, nine hundred eighty",
+      "Four hundred twenty thousand, nine hundred eighteen",
+      "Four hundred two thousand, nine hundred eighteen",
+      "Forty-two thousand, nine hundred eighteen"
+    ],
+    "answerIndex": 2,
+    "reason": "402 in thousands period = four hundred two thousand; 918 = nine hundred eighteen."
+  },
+  {
+    "id": "c4_ch1_q28",
+    "qNum": 28,
+    "question": "Murree is 228,600 cm above sea level. How is 228,600 written in words?",
+    "options": [
+      "Two hundred eighty-two thousand, six hundred",
+      "Twenty-two thousand, eight hundred sixty",
+      "Two hundred twenty-eight thousand, sixty",
+      "Two hundred twenty-eight thousand, six hundred"
+    ],
+    "answerIndex": 3,
+    "reason": "228 in thousands period + 600 in ones period."
+  },
+  {
+    "id": "c4_ch1_q29",
+    "qNum": 29,
+    "question": "Which numeral represents 'Three hundred five thousand, forty-seven'?",
+    "options": [
+      "305,047",
+      "35,047",
+      "350,047",
+      "305,470"
+    ],
+    "answerIndex": 0,
+    "reason": "305 in thousands period, 0 in hundreds, 47 in tens/ones → 305,047."
+  },
+  {
+    "id": "c4_ch1_q30",
+    "qNum": 30,
+    "question": "Which numeral represents 'Nine hundred thousand, nine'?",
+    "options": [
+      "900,090",
+      "900,009",
+      "90,009",
+      "909,000"
+    ],
+    "answerIndex": 1,
+    "reason": "9 in hundred thousands, zeros in ten-thousands/thousands/hundreds/tens, 9 in ones → 900,009."
+  },
+  {
+    "id": "c4_ch1_q31",
+    "qNum": 31,
+    "question": "Which of the following pairs of numeral and words is INCORRECT?",
+    "options": [
+      "500,302 — Five hundred thousand, three hundred two",
+      "610,005 — Six hundred ten thousand, five",
+      "704,080 — Seven hundred forty thousand, eighty",
+      "89,014 — Eighty-nine thousand, fourteen"
+    ],
+    "answerIndex": 2,
+    "reason": "704,080 is 'Seven hundred four thousand, eighty', not 'forty thousand'."
+  },
+  {
+    "id": "c4_ch1_q32",
+    "qNum": 32,
+    "question": "A number is written as 'Six hundred seventy thousand, eight'. How many zeros appear in its standard numeral form?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "answerIndex": 3,
+    "reason": "670,008 contains three zeros (thousands, hundreds, and tens places)."
+  },
+  {
+    "id": "c4_ch1_q33",
+    "qNum": 33,
+    "question": "Which number has NO zero in its numeral form?",
+    "options": [
+      "Two hundred thirteen thousand, four hundred fifty-six",
+      "Two hundred thirty thousand, four hundred fifty-six",
+      "Two hundred thirteen thousand, four hundred six",
+      "Two hundred three thousand, four hundred fifty-six"
+    ],
+    "answerIndex": 0,
+    "reason": "213,456 has no zeros; the others are 203,456, 213,406, and 230,456."
+  },
+  {
+    "id": "c4_ch1_q34",
+    "qNum": 34,
+    "question": "How is 39,916 written in words?",
+    "options": [
+      "Three hundred ninety-nine thousand, sixteen",
+      "Thirty-nine thousand, nine hundred sixteen",
+      "Thirty-nine thousand, one hundred ninety-six",
+      "Thirty-nine thousand, nine hundred sixty"
+    ],
+    "answerIndex": 1,
+    "reason": "39 in thousands period + 916 in ones period."
+  },
+  {
+    "id": "c4_ch1_q35",
+    "qNum": 35,
+    "question": "Writing a whole number as the sum of the place values of all its digits is called its:",
+    "options": [
+      "Ascending form",
+      "Standard form",
+      "Expanded form",
+      "Short form"
+    ],
+    "answerIndex": 2,
+    "reason": "Definition (p. 3): Expanded form expresses a number as the sum of its digits' place values."
+  },
+  {
+    "id": "c4_ch1_q36",
+    "qNum": 36,
+    "question": "What is the expanded form of 508,042?",
+    "options": [
+      "50,000 + 8,000 + 400 + 2",
+      "500,000 + 8,000 + 400 + 20",
+      "500,000 + 80,000 + 40 + 2",
+      "500,000 + 8,000 + 40 + 2"
+    ],
+    "answerIndex": 3,
+    "reason": "5×100,000 + 0×10,000 + 8×1,000 + 0×100 + 4×10 + 2×1."
+  },
+  {
+    "id": "c4_ch1_q37",
+    "qNum": 37,
+    "question": "Write in standard form: 700,000 + 4,000 + 600 + 9.",
+    "options": [
+      "704,609",
+      "740,609",
+      "74,609",
+      "704,690"
+    ],
+    "answerIndex": 0,
+    "reason": "704,609."
+  },
+  {
+    "id": "c4_ch1_q38",
+    "qNum": 38,
+    "question": "Write in standard form (terms out of order): 300 + 80,000 + 5 + 400,000 + 20.",
+    "options": [
+      "408,325",
+      "480,325",
+      "483,025",
+      "385,420"
+    ],
+    "answerIndex": 1,
+    "reason": "400,000 + 80,000 + 300 + 20 + 5 = 480,325."
+  },
+  {
+    "id": "c4_ch1_q39",
+    "qNum": 39,
+    "question": "If 619,273 = 600,000 + ___ + 9,000 + 200 + 70 + 3, what is the missing term?",
+    "options": [
+      "100,000",
+      "100",
+      "10,000",
+      "1,000"
+    ],
+    "answerIndex": 2,
+    "reason": "The digit 1 is in the ten thousands place → 10,000."
+  },
+  {
+    "id": "c4_ch1_q40",
+    "qNum": 40,
+    "question": "Which of the following is NOT equal to 340,506?",
+    "options": [
+      "34 ten thousands + 506 ones",
+      "340 thousands + 5 hundreds + 6 ones",
+      "300,000 + 40,000 + 500 + 6",
+      "300,000 + 4,000 + 500 + 6"
+    ],
+    "answerIndex": 3,
+    "reason": "300,000 + 4,000 + 500 + 6 = 304,506 ≠ 340,506."
+  },
+  {
+    "id": "c4_ch1_q41",
+    "qNum": 41,
+    "question": "What number is formed by 9 hundred thousands + 3 thousands + 7 tens + 4 ones?",
+    "options": [
+      "903,074",
+      "903,740",
+      "93,074",
+      "930,074"
+    ],
+    "answerIndex": 0,
+    "reason": "903,074."
+  },
+  {
+    "id": "c4_ch1_q42",
+    "qNum": 42,
+    "question": "What is the missing value in: 805,120 = 800,000 + ___ + 100 + 20?",
+    "options": [
+      "500",
+      "5,000",
+      "5",
+      "50,000"
+    ],
+    "answerIndex": 1,
+    "reason": "The digit 5 is in the thousands place → 5,000."
+  },
+  {
+    "id": "c4_ch1_q43",
+    "qNum": 43,
+    "question": "Using the digits 7, 2, 9, 3, 1, 6, 5 without repeating any digit, what is the greatest 6-digit number?",
+    "options": [
+      "976,531",
+      "967,532",
+      "976,532",
+      "976,521"
+    ],
+    "answerIndex": 2,
+    "reason": "Pick the 6 largest digits (9, 7, 6, 5, 3, 2) in descending order → 976,532."
+  },
+  {
+    "id": "c4_ch1_q44",
+    "qNum": 44,
+    "question": "Using the digits 7, 2, 9, 3, 1, 6, 5 without repeating any digit, what is the smallest 6-digit number?",
+    "options": [
+      "123,657",
+      "132,567",
+      "123,569",
+      "123,567"
+    ],
+    "answerIndex": 3,
+    "reason": "Pick the 6 smallest digits (1, 2, 3, 5, 6, 7) in ascending order → 123,567."
+  },
+  {
+    "id": "c4_ch1_q45",
+    "qNum": 45,
+    "question": "What is the smallest 6-digit number formed using the digits 4, 0, 8, 2, 5, 1 each exactly once?",
+    "options": [
+      "102,458",
+      "120,458",
+      "012,458",
+      "102,548"
+    ],
+    "answerIndex": 0,
+    "reason": "0 cannot be the leading digit of a 6-digit number, so 1 goes first, then 0, 2, 4, 5, 8 → 102,458."
+  },
+  {
+    "id": "c4_ch1_q46",
+    "qNum": 46,
+    "question": "What is the greatest 6-digit number formed using the digits 3, 0, 7, 5, 8, 2 each exactly once?",
+    "options": [
+      "875,230",
+      "875,320",
+      "857,320",
+      "875,302"
+    ],
+    "answerIndex": 1,
+    "reason": "Arrange all 6 digits in descending order → 875,320."
+  },
+  {
+    "id": "c4_ch1_q47",
+    "qNum": 47,
+    "question": "A 6-digit number uses distinct digits from {1, 2, 3, 5, 6, 7, 9}. The sum of its hundred-thousands digit and tens digit is 8, and their difference is 2. Which pair of digits must occupy those two places?",
+    "options": [
+      "7 and 1",
+      "6 and 2",
+      "5 and 3",
+      "5 and 2"
+    ],
+    "answerIndex": 2,
+    "reason": "5 + 3 = 8 and 5 − 3 = 2 (unique solution)."
+  },
+  {
+    "id": "c4_ch1_q48",
+    "qNum": 48,
+    "question": "Which of the following 6-digit numbers has NO repeated digits and has 3 in the thousands place?",
+    "options": [
+      "723,936",
+      "732,916",
+      "72,391",
+      "723,916"
+    ],
+    "answerIndex": 3,
+    "reason": "723,916 has 6 distinct digits and 3 in the thousands place."
+  },
+  {
+    "id": "c4_ch1_q49",
+    "qNum": 49,
+    "question": "What is the difference between the greatest and smallest 6-digit numbers formed using 1, 2, 3, 4, 5, 6 without repetition?",
+    "options": [
+      "530,865",
+      "530,765",
+      "540,865",
+      "531,865"
+    ],
+    "answerIndex": 0,
+    "reason": "654,321 − 123,456 = 530,865."
+  },
+  {
+    "id": "c4_ch1_q50",
+    "qNum": 50,
+    "question": "If 0 is NOT allowed to repeat, what is the smallest 6-digit number with 6 different digits?",
+    "options": [
+      "100,234",
+      "102,345",
+      "102,354",
+      "123,456"
+    ],
+    "answerIndex": 1,
+    "reason": "Smallest 6 distinct digits are 0, 1, 2, 3, 4, 5; placing 1 first gives 102,345."
+  },
+  {
+    "id": "c4_ch1_q51",
+    "qNum": 51,
+    "question": "When comparing two whole numbers with the same number of digits, we compare their digits starting from:",
+    "options": [
+      "The middle digit",
+      "The ones place first",
+      "Left to right",
+      "Right to left"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Fact (p. 6): Compare digits from left to right until you find two different digits."
+  },
+  {
+    "id": "c4_ch1_q52",
+    "qNum": 52,
+    "question": "Which symbol correctly fills the blank: 62,323 ___ 62,199?",
+    "options": [
+      "<",
+      "=",
+      "≤",
+      ">"
+    ],
+    "answerIndex": 3,
+    "reason": "Ten-thousands (6=6) and thousands (2=2) match; at hundreds, 3 > 1, so 62,323 > 62,199."
+  },
+  {
+    "id": "c4_ch1_q53",
+    "qNum": 53,
+    "question": "At which place value do the numbers 48,735 and 48,791 first differ when compared from left to right?",
+    "options": [
+      "Tens place",
+      "Ones place",
+      "Hundreds place",
+      "Thousands place"
+    ],
+    "answerIndex": 0,
+    "reason": "4, 8, and 7 match; the first differing digits are 3 and 9 in the tens place."
+  },
+  {
+    "id": "c4_ch1_q54",
+    "qNum": 54,
+    "question": "Which of the following comparisons is TRUE?",
+    "options": [
+      "52,040 = 52,400",
+      "348,011 > 347,999",
+      "431,108 < 431,089",
+      "99,999 > 100,000"
+    ],
+    "answerIndex": 1,
+    "reason": "348,011 > 347,999 (8 > 7 in the thousands place); all other statements are false."
+  },
+  {
+    "id": "c4_ch1_q55",
+    "qNum": 55,
+    "question": "Which number makes the statement true: 348,011 > ___?",
+    "options": [
+      "384,011",
+      "348,011",
+      "347,998",
+      "348,101"
+    ],
+    "answerIndex": 2,
+    "reason": "Only 347,998 is strictly less than 348,011."
+  },
+  {
+    "id": "c4_ch1_q56",
+    "qNum": 56,
+    "question": "Which number makes the statement true: 431,108 < ___?",
+    "options": [
+      "431,098",
+      "430,999",
+      "413,908",
+      "431,180"
+    ],
+    "answerIndex": 3,
+    "reason": "431,180 > 431,108 because 8 > 0 in the tens place."
+  },
+  {
+    "id": "c4_ch1_q57",
+    "qNum": 57,
+    "question": "The diameter of Earth is 12,742 km and the diameter of Venus is 12,104 km. By how many km is Earth's diameter greater than Venus's?",
+    "options": [
+      "638 km",
+      "538 km",
+      "648 km",
+      "738 km"
+    ],
+    "answerIndex": 0,
+    "reason": "12,742 − 12,104 = 638 km."
+  },
+  {
+    "id": "c4_ch1_q58",
+    "qNum": 58,
+    "question": "Between any 5-digit whole number and any 4-digit whole number, which statement is ALWAYS true?",
+    "options": [
+      "They are compared starting from the ones place",
+      "Every 5-digit whole number is greater than every 4-digit whole number",
+      "A 4-digit number starting with 9 is greater than a 5-digit number starting with 1",
+      "The number with the larger last digit is greater"
+    ],
+    "answerIndex": 1,
+    "reason": "The smallest 5-digit number (10,000) is greater than the greatest 4-digit number (9,999)."
+  },
+  {
+    "id": "c4_ch1_q59",
+    "qNum": 59,
+    "question": "The arrangement of numbers from the greatest to the smallest is called:",
+    "options": [
+      "Ascending order",
+      "Standard order",
+      "Descending order",
+      "Expanded order"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point (p. 8): Greatest to smallest = descending order; smallest to greatest = ascending order."
+  },
+  {
+    "id": "c4_ch1_q60",
+    "qNum": 60,
+    "question": "Which list is arranged in ASCENDING order?",
+    "options": [
+      "32,979; 22,234; 22,229; 8,799",
+      "22,229; 8,799; 22,234; 32,979",
+      "8,799; 22,234; 22,229; 32,979",
+      "8,799; 22,229; 22,234; 32,979"
+    ],
+    "answerIndex": 3,
+    "reason": "8,799 < 22,229 < 22,234 < 32,979."
+  },
+  {
+    "id": "c4_ch1_q61",
+    "qNum": 61,
+    "question": "Three mobile phones cost Rs. 62,870, Rs. 78,200, and Rs. 75,110. Arranged in DESCENDING order of price, they are:",
+    "options": [
+      "Rs. 78,200; Rs. 75,110; Rs. 62,870",
+      "Rs. 78,200; Rs. 62,870; Rs. 75,110",
+      "Rs. 62,870; Rs. 75,110; Rs. 78,200",
+      "Rs. 75,110; Rs. 78,200; Rs. 62,870"
+    ],
+    "answerIndex": 0,
+    "reason": "78,200 > 75,110 > 62,870."
+  },
+  {
+    "id": "c4_ch1_q62",
+    "qNum": 62,
+    "question": "Which list is NOT in descending order?",
+    "options": [
+      "94,210; 94,120; 91,420; 89,999",
+      "94,120; 94,210; 91,420; 89,999",
+      "55,555; 55,550; 55,500; 55,000",
+      "60,500; 60,050; 60,005; 6,500"
+    ],
+    "answerIndex": 1,
+    "reason": "94,120 < 94,210 breaks the descending order."
+  },
+  {
+    "id": "c4_ch1_q63",
+    "qNum": 63,
+    "question": "If 45,609; 45,069; 45,906; 45,690 are arranged in ascending order, which number is THIRD?",
+    "options": [
+      "45,069",
+      "45,609",
+      "45,690",
+      "45,906"
+    ],
+    "answerIndex": 2,
+    "reason": "Ascending: 45,069 (1st), 45,609 (2nd), 45,690 (3rd), 45,906 (4th)."
+  },
+  {
+    "id": "c4_ch1_q64",
+    "qNum": 64,
+    "question": "If 81,204; 8,999; 81,024; 81,240 are arranged in descending order, which number is SECOND?",
+    "options": [
+      "8,999",
+      "81,024",
+      "81,240",
+      "81,204"
+    ],
+    "answerIndex": 3,
+    "reason": "Descending: 81,240 (1st), 81,204 (2nd), 81,024 (3rd), 8,999 (4th)."
+  },
+  {
+    "id": "c4_ch1_q65",
+    "qNum": 65,
+    "question": "Which of the following sets consists of 5-digit numbers all having 6 in the thousands place and 9 in the units place, ordered in descending order?",
+    "options": [
+      "56,419; 46,829; 26,109",
+      "26,109; 46,829; 56,419",
+      "65,419; 64,829; 62,109",
+      "56,491; 46,892; 26,190"
+    ],
+    "answerIndex": 0,
+    "reason": "56,419 > 46,829 > 26,109 all have 6 in thousands and 9 in ones (Try It! p. 8)."
+  },
+  {
+    "id": "c4_ch1_q66",
+    "qNum": 66,
+    "question": "Which number falls strictly between 50,899 and 51,010?",
+    "options": [
+      "50,890",
+      "50,990",
+      "50,099",
+      "51,019"
+    ],
+    "answerIndex": 1,
+    "reason": "50,899 < 50,990 < 51,010."
+  },
+  {
+    "id": "c4_ch1_q67",
+    "qNum": 67,
+    "question": "Find the sum of 54,372 and 25,617.",
+    "options": [
+      "80,089",
+      "79,979",
+      "79,989",
+      "80,989"
+    ],
+    "answerIndex": 2,
+    "reason": "54,372 + 25,617 = 79,989 (no carrying)."
+  },
+  {
+    "id": "c4_ch1_q68",
+    "qNum": 68,
+    "question": "What is 25,575 + 42,915?",
+    "options": [
+      "68,590",
+      "67,490",
+      "68,480",
+      "68,490"
+    ],
+    "answerIndex": 3,
+    "reason": "25,575 + 42,915 = 68,490 (carrying at ones and hundreds)."
+  },
+  {
+    "id": "c4_ch1_q69",
+    "qNum": 69,
+    "question": "Calculate: 38,649 + 47,586.",
+    "options": [
+      "86,235",
+      "86,135",
+      "85,235",
+      "86,225"
+    ],
+    "answerIndex": 0,
+    "reason": "38,649 + 47,586 = 86,235."
+  },
+  {
+    "id": "c4_ch1_q70",
+    "qNum": 70,
+    "question": "An aeroplane flies 11,270 km from Peshawar to Toronto and 10,921 km from Toronto to Lahore. What is the total distance flown?",
+    "options": [
+      "22,291 km",
+      "22,191 km",
+      "21,191 km",
+      "22,091 km"
+    ],
+    "answerIndex": 1,
+    "reason": "11,270 + 10,921 = 22,191 km (p. 13 opening bubble)."
+  },
+  {
+    "id": "c4_ch1_q71",
+    "qNum": 71,
+    "question": "If 34,825 + ___ = 81,500, what is the missing number?",
+    "options": [
+      "46,775",
+      "47,675",
+      "46,675",
+      "45,675"
+    ],
+    "answerIndex": 2,
+    "reason": "81,500 − 34,825 = 46,675."
+  },
+  {
+    "id": "c4_ch1_q72",
+    "qNum": 72,
+    "question": "Which of the following sums is GREATER than 90,000?",
+    "options": [
+      "61,400 + 28,590",
+      "45,200 + 44,799",
+      "52,310 + 37,680",
+      "46,850 + 43,210"
+    ],
+    "answerIndex": 3,
+    "reason": "46,850 + 43,210 = 90,060 > 90,000; the others are 89,999, 89,990, and 89,990."
+  },
+  {
+    "id": "c4_ch1_q73",
+    "qNum": 73,
+    "question": "When adding two 5-digit numbers, we always start adding from the:",
+    "options": [
+      "Ones place (right to left)",
+      "Thousands place",
+      "Ten thousands place (left to right)",
+      "Hundreds place"
+    ],
+    "answerIndex": 0,
+    "reason": "Column addition always proceeds from right to left (ones to ten thousands) so carries propagate."
+  },
+  {
+    "id": "c4_ch1_q74",
+    "qNum": 74,
+    "question": "What number is 15,640 more than 64,875?",
+    "options": [
+      "79,515",
+      "80,515",
+      "80,525",
+      "80,415"
+    ],
+    "answerIndex": 1,
+    "reason": "64,875 + 15,640 = 80,515."
+  },
+  {
+    "id": "c4_ch1_q75",
+    "qNum": 75,
+    "question": "What is the sum of the greatest 5-digit whole number and the smallest 4-digit whole number?",
+    "options": [
+      "100,998",
+      "109,999",
+      "100,999",
+      "98,999"
+    ],
+    "answerIndex": 2,
+    "reason": "99,999 + 1,000 = 100,999 (p. 15 Try Yourself)."
+  },
+  {
+    "id": "c4_ch1_q76",
+    "qNum": 76,
+    "question": "What is the sum of the greatest 4-digit whole number and the smallest 5-digit whole number?",
+    "options": [
+      "10,999",
+      "20,000",
+      "19,990",
+      "19,999"
+    ],
+    "answerIndex": 3,
+    "reason": "9,999 + 10,000 = 19,999."
+  },
+  {
+    "id": "c4_ch1_q77",
+    "qNum": 77,
+    "question": "Find the sum of the smallest 5-digit number and the smallest 4-digit number.",
+    "options": [
+      "11,000",
+      "10,010",
+      "11,100",
+      "10,100"
+    ],
+    "answerIndex": 0,
+    "reason": "10,000 + 1,000 = 11,000."
+  },
+  {
+    "id": "c4_ch1_q78",
+    "qNum": 78,
+    "question": "Find the sum of the greatest 5-digit number and the smallest 5-digit number.",
+    "options": [
+      "109,998",
+      "109,999",
+      "100,999",
+      "110,000"
+    ],
+    "answerIndex": 1,
+    "reason": "99,999 + 10,000 = 109,999."
+  },
+  {
+    "id": "c4_ch1_q79",
+    "qNum": 79,
+    "question": "In the addition 5A,43B + 22,9C4 = 79,418, what is the value of the digit B?",
+    "options": [
+      "8",
+      "2",
+      "4",
+      "6"
+    ],
+    "answerIndex": 2,
+    "reason": "Ones column: B + 4 ends in 8 → B = 4 (verified: 56,434 + 22,984 = 79,418)."
+  },
+  {
+    "id": "c4_ch1_q80",
+    "qNum": 80,
+    "question": "In the addition 56,434 + 22,9C4 = 79,418, what is the value of the digit C?",
+    "options": [
+      "9",
+      "2",
+      "7",
+      "8"
+    ],
+    "answerIndex": 3,
+    "reason": "Tens column: 3 + C = 11 → C = 8 (carry 1 to hundreds: 1 + 4 + 9 = 14)."
+  },
+  {
+    "id": "c4_ch1_q81",
+    "qNum": 81,
+    "question": "In the addition 34,A72 + 18,549 = 53,221, what is the missing digit A?",
+    "options": [
+      "6",
+      "8",
+      "5",
+      "7"
+    ],
+    "answerIndex": 0,
+    "reason": "34,672 + 18,549 = 53,221: hundreds column 1 (carry) + A + 5 = 12 → A = 6."
+  },
+  {
+    "id": "c4_ch1_q82",
+    "qNum": 82,
+    "question": "In the addition 4A,315 + 27,8B6 = 76,201, what is the sum A + B?",
+    "options": [
+      "15",
+      "16",
+      "14",
+      "17"
+    ],
+    "answerIndex": 1,
+    "reason": "Ones: 5+6=11 (carry 1); Tens: 1+1+B=10 → B=8; Hundreds: 1+3+8=12 (carry 1); Thousands: 1+A+7=16 → A=8; A+B = 8+8 = 16 (48,315+27,886=76,201)."
+  },
+  {
+    "id": "c4_ch1_q83",
+    "qNum": 83,
+    "question": "Nida bought a laptop for Rs. 59,453 and spent Rs. 12,652 on its accessories. What was her total spending?",
+    "options": [
+      "Rs. 72,005",
+      "Rs. 72,115",
+      "Rs. 72,105",
+      "Rs. 71,105"
+    ],
+    "answerIndex": 2,
+    "reason": "59,453 + 12,652 = Rs. 72,105 (p. 16 Ex 1)."
+  },
+  {
+    "id": "c4_ch1_q84",
+    "qNum": 84,
+    "question": "A library has 24,680 Urdu books and 15,435 more English books than Urdu books. How many English books are in the library?",
+    "options": [
+      "39,115",
+      "40,015",
+      "40,125",
+      "40,115"
+    ],
+    "answerIndex": 3,
+    "reason": "24,680 + 15,435 = 40,115."
+  },
+  {
+    "id": "c4_ch1_q85",
+    "qNum": 85,
+    "question": "In the previous type of library problem, if a library has 18,500 Urdu books and 6,250 MORE English books than Urdu books, how many books are there IN TOTAL?",
+    "options": [
+      "43,250",
+      "24,750",
+      "42,250",
+      "43,750"
+    ],
+    "answerIndex": 0,
+    "reason": "English = 18,500 + 6,250 = 24,750; Total = 18,500 + 24,750 = 43,250."
+  },
+  {
+    "id": "c4_ch1_q86",
+    "qNum": 86,
+    "question": "A bus covered 14,325 km in March and 16,890 km in April. How many kilometres did it cover in both months combined?",
+    "options": [
+      "31,225 km",
+      "31,215 km",
+      "30,215 km",
+      "31,115 km"
+    ],
+    "answerIndex": 1,
+    "reason": "14,325 + 16,890 = 31,215 km."
+  },
+  {
+    "id": "c4_ch1_q87",
+    "qNum": 87,
+    "question": "An airline carried 28,450 passengers in week 1 and 33,785 passengers in week 2. What was the total number of passengers?",
+    "options": [
+      "62,245",
+      "61,235",
+      "62,235",
+      "62,135"
+    ],
+    "answerIndex": 2,
+    "reason": "28,450 + 33,785 = 62,235."
+  },
+  {
+    "id": "c4_ch1_q88",
+    "qNum": 88,
+    "question": "Three charities collected Rs. 12,400, Rs. 23,550, and Rs. 14,050. What was the total amount collected?",
+    "options": [
+      "Rs. 50,100",
+      "Rs. 49,000",
+      "Rs. 49,900",
+      "Rs. 50,000"
+    ],
+    "answerIndex": 3,
+    "reason": "12,400 + 23,550 + 14,050 = Rs. 50,000."
+  },
+  {
+    "id": "c4_ch1_q89",
+    "qNum": 89,
+    "question": "A factory produced 31,420 items in January. In February, it produced 4,580 more items than in January. How many items did it produce in the two months altogether?",
+    "options": [
+      "67,420",
+      "66,420",
+      "36,000",
+      "67,400"
+    ],
+    "answerIndex": 0,
+    "reason": "Feb = 31,420 + 4,580 = 36,000; Total = 31,420 + 36,000 = 67,420."
+  },
+  {
+    "id": "c4_ch1_q90",
+    "qNum": 90,
+    "question": "Town A has 51,292 residents and Town B has 32,602 residents. What is their combined population?",
+    "options": [
+      "83,994",
+      "83,894",
+      "82,894",
+      "83,884"
+    ],
+    "answerIndex": 1,
+    "reason": "51,292 + 32,602 = 83,894 (p. 14 Try Yourself)."
+  },
+  {
+    "id": "c4_ch1_q91",
+    "qNum": 91,
+    "question": "Find the difference: 66,178 − 32,900.",
+    "options": [
+      "33,378",
+      "33,178",
+      "33,278",
+      "34,278"
+    ],
+    "answerIndex": 2,
+    "reason": "66,178 − 32,900 = 33,278 (p. 17 vertebrates example)."
+  },
+  {
+    "id": "c4_ch1_q92",
+    "qNum": 92,
+    "question": "Calculate: 55,661 − 42,255.",
+    "options": [
+      "13,416",
+      "13,306",
+      "43,406",
+      "13,406"
+    ],
+    "answerIndex": 3,
+    "reason": "55,661 − 42,255 = 13,406 (note: p. 18 table misprints 12,255 giving 43,406)."
+  },
+  {
+    "id": "c4_ch1_q93",
+    "qNum": 93,
+    "question": "Evaluate: 70,000 − 24,638.",
+    "options": [
+      "45,362",
+      "45,372",
+      "46,362",
+      "45,462"
+    ],
+    "answerIndex": 0,
+    "reason": "70,000 − 24,638 = 45,362 (borrowing across zeros)."
+  },
+  {
+    "id": "c4_ch1_q94",
+    "qNum": 94,
+    "question": "What must be added to 37,845 to get 80,210?",
+    "options": [
+      "42,375",
+      "42,365",
+      "43,365",
+      "42,465"
+    ],
+    "answerIndex": 1,
+    "reason": "80,210 − 37,845 = 42,365."
+  },
+  {
+    "id": "c4_ch1_q95",
+    "qNum": 95,
+    "question": "If ___ − 28,450 = 41,765, what is the missing number?",
+    "options": [
+      "69,215",
+      "13,315",
+      "70,215",
+      "70,115"
+    ],
+    "answerIndex": 2,
+    "reason": "Minuend = 41,765 + 28,450 = 70,215."
+  },
+  {
+    "id": "c4_ch1_q96",
+    "qNum": 96,
+    "question": "If 92,400 − ___ = 36,875, what is the missing number?",
+    "options": [
+      "56,525",
+      "55,535",
+      "55,625",
+      "55,525"
+    ],
+    "answerIndex": 3,
+    "reason": "Subtrahend = 92,400 − 36,875 = 55,525."
+  },
+  {
+    "id": "c4_ch1_q97",
+    "qNum": 97,
+    "question": "How much smaller is 49,876 than 65,000?",
+    "options": [
+      "15,124",
+      "15,134",
+      "16,124",
+      "15,224"
+    ],
+    "answerIndex": 0,
+    "reason": "65,000 − 49,876 = 15,124."
+  },
+  {
+    "id": "c4_ch1_q98",
+    "qNum": 98,
+    "question": "Which of the following statements about whole-number subtraction is FALSE?",
+    "options": [
+      "Subtracting 0 from a number leaves it unchanged",
+      "Changing the order of two unequal numbers gives the same difference",
+      "Borrowing moves 1 ten from the next higher place as 10 units",
+      "Subtraction is checked by adding the difference and the subtracted number"
+    ],
+    "answerIndex": 1,
+    "reason": "Subtraction is not commutative (a − b ≠ b − a when a ≠ b)."
+  },
+  {
+    "id": "c4_ch1_q99",
+    "qNum": 99,
+    "question": "What is the result of subtracting the greatest 4-digit whole number from the smallest 5-digit whole number?",
+    "options": [
+      "0",
+      "10",
+      "1",
+      "100"
+    ],
+    "answerIndex": 2,
+    "reason": "10,000 − 9,999 = 1 (p. 18 Try Yourself)."
+  },
+  {
+    "id": "c4_ch1_q100",
+    "qNum": 100,
+    "question": "What is the difference between the greatest 5-digit number and the smallest 5-digit number?",
+    "options": [
+      "89,990",
+      "90,000",
+      "88,999",
+      "89,999"
+    ],
+    "answerIndex": 3,
+    "reason": "99,999 − 10,000 = 89,999."
+  },
+  {
+    "id": "c4_ch1_q101",
+    "qNum": 101,
+    "question": "What is the difference between the greatest 6-digit number and the smallest 6-digit number?",
+    "options": [
+      "899,999",
+      "900,000",
+      "899,990",
+      "899,998"
+    ],
+    "answerIndex": 0,
+    "reason": "999,999 − 100,000 = 899,999."
+  },
+  {
+    "id": "c4_ch1_q102",
+    "qNum": 102,
+    "question": "Subtract the smallest 4-digit number from the greatest 5-digit number.",
+    "options": [
+      "90,000",
+      "98,999",
+      "99,000",
+      "98,990"
+    ],
+    "answerIndex": 1,
+    "reason": "99,999 − 1,000 = 98,999."
+  },
+  {
+    "id": "c4_ch1_q103",
+    "qNum": 103,
+    "question": "From the set {46,924; 72,876; 31,524; 66,234; 89,076}, which two numbers have a sum of 78,448 and a difference of 15,400?",
+    "options": [
+      "89,076 and 72,876",
+      "72,876 and 31,524",
+      "46,924 and 31,524",
+      "66,234 and 46,924"
+    ],
+    "answerIndex": 2,
+    "reason": "46,924 + 31,524 = 78,448 and 46,924 − 31,524 = 15,400 (p. 18 Try It!)."
+  },
+  {
+    "id": "c4_ch1_q104",
+    "qNum": 104,
+    "question": "Two whole numbers have a sum of 50,000 and a difference of 12,000. What is the GREATER number?",
+    "options": [
+      "25,000",
+      "38,000",
+      "19,000",
+      "31,000"
+    ],
+    "answerIndex": 3,
+    "reason": "Greater = (50,000 + 12,000) ÷ 2 = 31,000."
+  },
+  {
+    "id": "c4_ch1_q105",
+    "qNum": 105,
+    "question": "Two whole numbers have a sum of 64,000 and a difference of 16,000. What is the SMALLER number?",
+    "options": [
+      "24,000",
+      "32,000",
+      "40,000",
+      "48,000"
+    ],
+    "answerIndex": 0,
+    "reason": "Smaller = (64,000 − 16,000) ÷ 2 = 24,000."
+  },
+  {
+    "id": "c4_ch1_q106",
+    "qNum": 106,
+    "question": "Which pair of numbers has a difference of 20,500?",
+    "options": [
+      "54,750 and 33,250",
+      "54,750 and 34,250",
+      "54,250 and 34,750",
+      "64,750 and 43,250"
+    ],
+    "answerIndex": 1,
+    "reason": "54,750 − 34,250 = 20,500."
+  },
+  {
+    "id": "c4_ch1_q107",
+    "qNum": 107,
+    "question": "A granary holds 85,400 kg of grain in total. If 48,750 kg is wheat and the rest is rice, how much rice is in the granary?",
+    "options": [
+      "37,650 kg",
+      "36,750 kg",
+      "36,650 kg",
+      "36,550 kg"
+    ],
+    "answerIndex": 2,
+    "reason": "85,400 − 48,750 = 36,650 kg."
+  },
+  {
+    "id": "c4_ch1_q108",
+    "qNum": 108,
+    "question": "In an election, Candidate A received 54,820 votes and Candidate B received 39,945 votes. By how many votes did Candidate A win?",
+    "options": [
+      "15,875",
+      "14,975",
+      "14,885",
+      "14,875"
+    ],
+    "answerIndex": 3,
+    "reason": "54,820 − 39,945 = 14,875 votes."
+  },
+  {
+    "id": "c4_ch1_q109",
+    "qNum": 109,
+    "question": "Saad had Rs. 45,000. He bought a bicycle for Rs. 18,750 and a helmet for Rs. 2,450. How much money was left with him?",
+    "options": [
+      "Rs. 23,800",
+      "Rs. 24,800",
+      "Rs. 26,250",
+      "Rs. 23,900"
+    ],
+    "answerIndex": 0,
+    "reason": "45,000 − (18,750 + 2,450) = 45,000 − 21,200 = Rs. 23,800."
+  },
+  {
+    "id": "c4_ch1_q110",
+    "qNum": 110,
+    "question": "A welfare fund needs Rs. 95,000. It collected Rs. 38,450 in week 1 and Rs. 29,800 in week 2. How much more money is still needed?",
+    "options": [
+      "Rs. 27,750",
+      "Rs. 26,750",
+      "Rs. 68,250",
+      "Rs. 26,850"
+    ],
+    "answerIndex": 1,
+    "reason": "95,000 − (38,450 + 29,800) = 95,000 − 68,250 = Rs. 26,750."
+  },
+  {
+    "id": "c4_ch1_q111",
+    "qNum": 111,
+    "question": "A bookstore had 62,500 books. It sold 14,320 books on Monday and received 8,450 new books on Tuesday. How many books does it have now?",
+    "options": [
+      "39,730",
+      "56,530",
+      "56,630",
+      "48,180"
+    ],
+    "answerIndex": 2,
+    "reason": "62,500 − 14,320 + 8,450 = 56,630."
+  },
+  {
+    "id": "c4_ch1_q112",
+    "qNum": 112,
+    "question": "Out of 74,000 registered voters in a town, 12,480 did not vote and 1,520 votes were rejected. How many valid votes were cast?",
+    "options": [
+      "59,000",
+      "61,520",
+      "60,100",
+      "60,000"
+    ],
+    "answerIndex": 3,
+    "reason": "74,000 − (12,480 + 1,520) = 74,000 − 14,000 = 60,000."
+  },
+  {
+    "id": "c4_ch1_q113",
+    "qNum": 113,
+    "question": "In December, 55,661 people visited a monument. In January, 13,406 fewer people visited. How many people visited in January?",
+    "options": [
+      "42,255",
+      "42,265",
+      "69,067",
+      "42,155"
+    ],
+    "answerIndex": 0,
+    "reason": "55,661 − 13,406 = 42,255."
+  },
+  {
+    "id": "c4_ch1_q114",
+    "qNum": 114,
+    "question": "The sum of three numbers is 90,000. Two of the numbers are 27,340 and 35,890. What is the third number?",
+    "options": [
+      "27,770",
+      "26,770",
+      "26,870",
+      "63,230"
+    ],
+    "answerIndex": 1,
+    "reason": "90,000 − (27,340 + 35,890) = 90,000 − 63,230 = 26,770."
+  },
+  {
+    "id": "c4_ch1_q115",
+    "qNum": 115,
+    "question": "In the multiplication 1,023 × 65 = 66,495, the number 1,023 is called the:",
+    "options": [
+      "Product",
+      "Multiplier",
+      "Multiplicand",
+      "Dividend"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 23 diagram: the number being multiplied (1,023) is the multiplicand; 65 is the multiplier; 66,495 is the product."
+  },
+  {
+    "id": "c4_ch1_q116",
+    "qNum": 116,
+    "question": "In the multiplication 1,023 × 65 = 66,495, the number 65 is called the:",
+    "options": [
+      "Product",
+      "Divisor",
+      "Multiplicand",
+      "Multiplier"
+    ],
+    "answerIndex": 3,
+    "reason": "65 is the multiplier (the number by which we multiply)."
+  },
+  {
+    "id": "c4_ch1_q117",
+    "qNum": 117,
+    "question": "When multiplying 1,023 × 65 using partial products, what is the second partial product (from the tens digit 6)?",
+    "options": [
+      "61,380",
+      "6,138",
+      "5,115",
+      "66,495"
+    ],
+    "answerIndex": 0,
+    "reason": "The tens digit 6 represents 60, so 1,023 × 60 = 61,380 (p. 23)."
+  },
+  {
+    "id": "c4_ch1_q118",
+    "qNum": 118,
+    "question": "The result obtained after multiplying a multiplicand by a multiplier is called the:",
+    "options": [
+      "Sum",
+      "Product",
+      "Factor",
+      "Quotient"
+    ],
+    "answerIndex": 1,
+    "reason": "Multiplicand × Multiplier = Product."
+  },
+  {
+    "id": "c4_ch1_q119",
+    "qNum": 119,
+    "question": "Earth completes 1 revolution around the Sun in 365 days. How many days does it take to complete 3 revolutions?",
+    "options": [
+      "1,105 days",
+      "1,090 days",
+      "1,095 days",
+      "1,085 days"
+    ],
+    "answerIndex": 2,
+    "reason": "365 × 3 = 1,095 days (p. 22 opening bubble)."
+  },
+  {
+    "id": "c4_ch1_q120",
+    "qNum": 120,
+    "question": "Find the product of 6,213 and 3.",
+    "options": [
+      "19,639",
+      "18,629",
+      "18,539",
+      "18,639"
+    ],
+    "answerIndex": 3,
+    "reason": "6,213 × 3 = 18,639 (p. 23 worked example)."
+  },
+  {
+    "id": "c4_ch1_q121",
+    "qNum": 121,
+    "question": "Calculate: 2,408 × 35.",
+    "options": [
+      "84,280",
+      "83,280",
+      "84,180",
+      "84,240"
+    ],
+    "answerIndex": 0,
+    "reason": "2,408 × 35 = 84,280."
+  },
+  {
+    "id": "c4_ch1_q122",
+    "qNum": 122,
+    "question": "Without doing full multiplication, how many trailing zeros does the product 250 × 40 have?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "answerIndex": 1,
+    "reason": "250 × 40 = 10,000, which has 4 trailing zeros (25×4 = 100 adds two more zeros)."
+  },
+  {
+    "id": "c4_ch1_q123",
+    "qNum": 123,
+    "question": "What is the product of the greatest 4-digit whole number and the greatest 2-digit whole number?",
+    "options": [
+      "999,900",
+      "989,991",
+      "989,901",
+      "989,001"
+    ],
+    "answerIndex": 2,
+    "reason": "9,999 × 99 = 9,999 × (100 − 1) = 999,900 − 9,999 = 989,901 (p. 24 Try Yourself)."
+  },
+  {
+    "id": "c4_ch1_q124",
+    "qNum": 124,
+    "question": "What is the product of the smallest 4-digit whole number and the smallest 2-digit whole number?",
+    "options": [
+      "1,010",
+      "1,000",
+      "100,000",
+      "10,000"
+    ],
+    "answerIndex": 3,
+    "reason": "1,000 × 10 = 10,000 (p. 24 Try Yourself)."
+  },
+  {
+    "id": "c4_ch1_q125",
+    "qNum": 125,
+    "question": "What is the product of the greatest 4-digit whole number and the smallest 2-digit whole number?",
+    "options": [
+      "99,990",
+      "9,990",
+      "999,900",
+      "99,999"
+    ],
+    "answerIndex": 0,
+    "reason": "9,999 × 10 = 99,990."
+  },
+  {
+    "id": "c4_ch1_q126",
+    "qNum": 126,
+    "question": "What is the product of the smallest 4-digit whole number and the greatest 2-digit whole number?",
+    "options": [
+      "99,990",
+      "99,000",
+      "990,000",
+      "9,900"
+    ],
+    "answerIndex": 1,
+    "reason": "1,000 × 99 = 99,000."
+  },
+  {
+    "id": "c4_ch1_q127",
+    "qNum": 127,
+    "question": "What is the product of the greatest 3-digit whole number and the greatest 2-digit whole number?",
+    "options": [
+      "99,900",
+      "98,991",
+      "98,901",
+      "98,801"
+    ],
+    "answerIndex": 2,
+    "reason": "999 × 99 = 99,900 − 999 = 98,901."
+  },
+  {
+    "id": "c4_ch1_q128",
+    "qNum": 128,
+    "question": "How many digits are in the product of the greatest 4-digit number and the greatest 2-digit number?",
+    "options": [
+      "8",
+      "5",
+      "7",
+      "6"
+    ],
+    "answerIndex": 3,
+    "reason": "9,999 × 99 = 989,901, which has 6 digits."
+  },
+  {
+    "id": "c4_ch1_q129",
+    "qNum": 129,
+    "question": "Which of the following equals 999,900?",
+    "options": [
+      "Greatest 4-digit number × smallest 3-digit number",
+      "Smallest 4-digit number × greatest 3-digit number",
+      "Greatest 5-digit number × smallest 2-digit number",
+      "Greatest 4-digit number × greatest 2-digit number"
+    ],
+    "answerIndex": 0,
+    "reason": "9,999 × 100 = 999,900."
+  },
+  {
+    "id": "c4_ch1_q130",
+    "qNum": 130,
+    "question": "Multiplying the smallest 3-digit number by the smallest 4-digit number gives:",
+    "options": [
+      "1,000,000",
+      "100,000",
+      "10,000",
+      "1,100"
+    ],
+    "answerIndex": 1,
+    "reason": "100 × 1,000 = 100,000."
+  },
+  {
+    "id": "c4_ch1_q131",
+    "qNum": 131,
+    "question": "A school buys 25 tablets at Rs. 8,450 each. What is the total cost of the tablets?",
+    "options": [
+      "Rs. 210,250",
+      "Rs. 201,250",
+      "Rs. 211,250",
+      "Rs. 211,750"
+    ],
+    "answerIndex": 2,
+    "reason": "8,450 × 25 = Rs. 211,250 (p. 24 worked example)."
+  },
+  {
+    "id": "c4_ch1_q132",
+    "qNum": 132,
+    "question": "A printing press prints 2,015 notebooks in one day. How many notebooks will it print in 24 days?",
+    "options": [
+      "48,340",
+      "48,260",
+      "48,460",
+      "48,360"
+    ],
+    "answerIndex": 3,
+    "reason": "2,015 × 24 = 48,360 (adapted from p. 25 Ex 1 Q4 / PET 2025)."
+  },
+  {
+    "id": "c4_ch1_q133",
+    "qNum": 133,
+    "question": "Liaquat earns Rs. 1,450 per day. How much will he earn in 45 days?",
+    "options": [
+      "Rs. 65,250",
+      "Rs. 64,250",
+      "Rs. 65,150",
+      "Rs. 65,350"
+    ],
+    "answerIndex": 0,
+    "reason": "1,450 × 45 = Rs. 65,250."
+  },
+  {
+    "id": "c4_ch1_q134",
+    "qNum": 134,
+    "question": "A tour to Naran and Kaghan costs Rs. 7,850 per student. What is the total cost for 36 students?",
+    "options": [
+      "Rs. 283,600",
+      "Rs. 282,600",
+      "Rs. 282,500",
+      "Rs. 281,600"
+    ],
+    "answerIndex": 1,
+    "reason": "7,850 × 36 = Rs. 282,600."
+  },
+  {
+    "id": "c4_ch1_q135",
+    "qNum": 135,
+    "question": "What is the product of 250 and 22?",
+    "options": [
+      "5,000",
+      "5,250",
+      "5,500",
+      "5,750"
+    ],
+    "answerIndex": 2,
+    "reason": "250 × 22 = 5,500 (p. 34 Review Q1b)."
+  },
+  {
+    "id": "c4_ch1_q136",
+    "qNum": 136,
+    "question": "One roll of cloth has 125 metres. A tailor buys 18 rolls of cotton and 14 rolls of silk. How many metres of cloth did he buy in total?",
+    "options": [
+      "2,250 m",
+      "3,750 m",
+      "4,250 m",
+      "4,000 m"
+    ],
+    "answerIndex": 3,
+    "reason": "125 × (18 + 14) = 125 × 32 = 4,000 m."
+  },
+  {
+    "id": "c4_ch1_q137",
+    "qNum": 137,
+    "question": "A worker saves Rs. 1,250 every month. How much does he save in 2 years?",
+    "options": [
+      "Rs. 30,000",
+      "Rs. 15,000",
+      "Rs. 25,000",
+      "Rs. 36,000"
+    ],
+    "answerIndex": 0,
+    "reason": "2 years = 24 months; 1,250 × 24 = Rs. 30,000."
+  },
+  {
+    "id": "c4_ch1_q138",
+    "qNum": 138,
+    "question": "A box holds 48 apples. A truck carries 135 such boxes. How many apples are on the truck?",
+    "options": [
+      "6,380",
+      "6,480",
+      "6,580",
+      "6,440"
+    ],
+    "answerIndex": 1,
+    "reason": "135 × 48 = 6,480."
+  },
+  {
+    "id": "c4_ch1_q139",
+    "qNum": 139,
+    "question": "In the division 84 ÷ 6 = 14, the number 84 is called the:",
+    "options": [
+      "Remainder",
+      "Divisor",
+      "Dividend",
+      "Quotient"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 26 diagram: Dividend (84) ÷ Divisor (6) = Quotient (14)."
+  },
+  {
+    "id": "c4_ch1_q140",
+    "qNum": 140,
+    "question": "In the division 96 ÷ 8 = 12, the number 8 is called the:",
+    "options": [
+      "Dividend",
+      "Quotient",
+      "Factor only",
+      "Divisor"
+    ],
+    "answerIndex": 3,
+    "reason": "The number we divide by (8) is the divisor."
+  },
+  {
+    "id": "c4_ch1_q141",
+    "qNum": 141,
+    "question": "In the division 105 ÷ 15 = 7, the number 7 is called the:",
+    "options": [
+      "Quotient",
+      "Remainder",
+      "Dividend",
+      "Divisor"
+    ],
+    "answerIndex": 0,
+    "reason": "The result of division (7) is the quotient."
+  },
+  {
+    "id": "c4_ch1_q142",
+    "qNum": 142,
+    "question": "Which formula correctly checks every division problem?",
+    "options": [
+      "Divisor = (Dividend × Quotient) + Remainder",
+      "Dividend = (Divisor × Quotient) + Remainder",
+      "Dividend = (Divisor + Quotient) × Remainder",
+      "Quotient = (Dividend × Divisor) + Remainder"
+    ],
+    "answerIndex": 1,
+    "reason": "Fundamental division algorithm: Dividend = Divisor × Quotient + Remainder."
+  },
+  {
+    "id": "c4_ch1_q143",
+    "qNum": 143,
+    "question": "When a whole number is divided by 19, which of the following CANNOT be the remainder?",
+    "options": [
+      "0",
+      "1",
+      "19",
+      "18"
+    ],
+    "answerIndex": 2,
+    "reason": "The remainder must always be strictly less than the divisor (0 ≤ R < 19)."
+  },
+  {
+    "id": "c4_ch1_q144",
+    "qNum": 144,
+    "question": "When a whole number is divided by 25, what is the GREATEST possible remainder?",
+    "options": [
+      "25",
+      "26",
+      "1",
+      "24"
+    ],
+    "answerIndex": 3,
+    "reason": "Greatest possible remainder = Divisor − 1 = 25 − 1 = 24."
+  },
+  {
+    "id": "c4_ch1_q145",
+    "qNum": 145,
+    "question": "In a division problem, the divisor is 24, the quotient is 135, and the remainder is 17. What is the dividend?",
+    "options": [
+      "3,257",
+      "3,281",
+      "3,240",
+      "3,223"
+    ],
+    "answerIndex": 0,
+    "reason": "Dividend = 24 × 135 + 17 = 3,240 + 17 = 3,257."
+  },
+  {
+    "id": "c4_ch1_q146",
+    "qNum": 146,
+    "question": "If 1,850 divided by a number gives quotient 45 and remainder 5, what is the divisor?",
+    "options": [
+      "40",
+      "41",
+      "42",
+      "45"
+    ],
+    "answerIndex": 1,
+    "reason": "Divisor = (1,850 − 5) ÷ 45 = 1,845 ÷ 45 = 41."
+  },
+  {
+    "id": "c4_ch1_q147",
+    "qNum": 147,
+    "question": "Find the quotient: 4,500 ÷ 90.",
+    "options": [
+      "45",
+      "5",
+      "50",
+      "500"
+    ],
+    "answerIndex": 2,
+    "reason": "4,500 ÷ 90 = 450 ÷ 9 = 50 (p. 34 Review Q1a)."
+  },
+  {
+    "id": "c4_ch1_q148",
+    "qNum": 148,
+    "question": "Find the quotient: 3,960 ÷ 88.",
+    "options": [
+      "46",
+      "44",
+      "42",
+      "45"
+    ],
+    "answerIndex": 3,
+    "reason": "88 × 45 = 3,960 → 3,960 ÷ 88 = 45 (p. 34 Review Q1c)."
+  },
+  {
+    "id": "c4_ch1_q149",
+    "qNum": 149,
+    "question": "When 7,632 is divided by 24, the quotient is:",
+    "options": [
+      "318",
+      "316",
+      "308",
+      "328"
+    ],
+    "answerIndex": 0,
+    "reason": "7,632 ÷ 24 = 318 (remainder 0)."
+  },
+  {
+    "id": "c4_ch1_q150",
+    "qNum": 150,
+    "question": "When 8,415 is divided by 45, the quotient is:",
+    "options": [
+      "189",
+      "187",
+      "177",
+      "185"
+    ],
+    "answerIndex": 1,
+    "reason": "8,415 ÷ 45 = 187 (remainder 0)."
+  },
+  {
+    "id": "c4_ch1_q151",
+    "qNum": 151,
+    "question": "When 9,528 is divided by 48, what are the quotient and remainder?",
+    "options": [
+      "Q = 197, R = 24",
+      "Q = 199, R = 24",
+      "Q = 198, R = 24",
+      "Q = 198, R = 14"
+    ],
+    "answerIndex": 2,
+    "reason": "9,528 = 48 × 198 + 24 (p. 26 worked example)."
+  },
+  {
+    "id": "c4_ch1_q152",
+    "qNum": 152,
+    "question": "Find the remainder when 1,455 is divided by 12.",
+    "options": [
+      "9",
+      "5",
+      "1",
+      "3"
+    ],
+    "answerIndex": 3,
+    "reason": "1,455 = 12 × 121 + 3 (p. 27 Lego blocks example)."
+  },
+  {
+    "id": "c4_ch1_q153",
+    "qNum": 153,
+    "question": "Find the remainder when 5,320 is divided by 37.",
+    "options": [
+      "29",
+      "25",
+      "27",
+      "31"
+    ],
+    "answerIndex": 0,
+    "reason": "5,320 = 37 × 143 + 29."
+  },
+  {
+    "id": "c4_ch1_q154",
+    "qNum": 154,
+    "question": "What is the least whole number that must be subtracted from 2,500 so that it becomes exactly divisible by 32?",
+    "options": [
+      "28",
+      "4",
+      "8",
+      "12"
+    ],
+    "answerIndex": 1,
+    "reason": "2,500 = 32 × 78 + 4, so subtract the remainder 4."
+  },
+  {
+    "id": "c4_ch1_q155",
+    "qNum": 155,
+    "question": "What is the least whole number that must be ADDED to 2,500 so that it becomes exactly divisible by 32?",
+    "options": [
+      "4",
+      "8",
+      "28",
+      "32"
+    ],
+    "answerIndex": 2,
+    "reason": "Remainder is 4; we need 32 − 4 = 28 more."
+  },
+  {
+    "id": "c4_ch1_q156",
+    "qNum": 156,
+    "question": "2,340 blankets are distributed equally among 45 relief camps. How many blankets does each camp receive?",
+    "options": [
+      "56",
+      "48",
+      "54",
+      "52"
+    ],
+    "answerIndex": 3,
+    "reason": "2,340 ÷ 45 = 52 blankets (p. 29 Ex 2)."
+  },
+  {
+    "id": "c4_ch1_q157",
+    "qNum": 157,
+    "question": "A baker packs 1,455 biscuits into boxes holding 12 biscuits each. How many FULL boxes can be packed, and how many biscuits remain?",
+    "options": [
+      "121 full boxes, 3 remaining",
+      "121 full boxes, 5 remaining",
+      "120 full boxes, 15 remaining",
+      "122 full boxes, 3 remaining"
+    ],
+    "answerIndex": 0,
+    "reason": "1,455 ÷ 12 = 121 R 3."
+  },
+  {
+    "id": "c4_ch1_q158",
+    "qNum": 158,
+    "question": "A school has 1,030 chairs to arrange in rows of 24 chairs. What is the MINIMUM number of rows needed to seat all 1,030 chairs?",
+    "options": [
+      "41",
+      "43",
+      "44",
+      "42"
+    ],
+    "answerIndex": 1,
+    "reason": "1,030 = 24 × 42 + 22; the remaining 22 chairs require 1 extra row → 43 rows."
+  },
+  {
+    "id": "c4_ch1_q159",
+    "qNum": 159,
+    "question": "If 18 identical chairs cost Rs. 9,720, what is the cost of 1 chair?",
+    "options": [
+      "Rs. 520",
+      "Rs. 530",
+      "Rs. 540",
+      "Rs. 560"
+    ],
+    "answerIndex": 2,
+    "reason": "9,720 ÷ 18 = Rs. 540."
+  },
+  {
+    "id": "c4_ch1_q160",
+    "qNum": 160,
+    "question": "30 packets of rice cost Rs. 1,350. What is the cost of 38 such packets?",
+    "options": [
+      "Rs. 1,680",
+      "Rs. 1,620",
+      "Rs. 1,740",
+      "Rs. 1,710"
+    ],
+    "answerIndex": 3,
+    "reason": "1 packet = 1,350 ÷ 30 = Rs. 45; 38 packets = 45 × 38 = Rs. 1,710 (p. 29 Ex 2 Q6)."
+  },
+  {
+    "id": "c4_ch1_q161",
+    "qNum": 161,
+    "question": "16 boxes of pencils cost Rs. 1,440. What will 25 such boxes cost?",
+    "options": [
+      "Rs. 2,250",
+      "Rs. 2,350",
+      "Rs. 2,150",
+      "Rs. 2,200"
+    ],
+    "answerIndex": 0,
+    "reason": "1 box = 1,440 ÷ 16 = Rs. 90; 25 boxes = 90 × 25 = Rs. 2,250."
+  },
+  {
+    "id": "c4_ch1_q162",
+    "qNum": 162,
+    "question": "A car travels 1,080 km in 15 hours at a uniform speed. How far will it travel in 22 hours?",
+    "options": [
+      "1,540 km",
+      "1,584 km",
+      "1,484 km",
+      "1,620 km"
+    ],
+    "answerIndex": 1,
+    "reason": "Speed = 1,080 ÷ 15 = 72 km/h; 72 × 22 = 1,584 km."
+  },
+  {
+    "id": "c4_ch1_q163",
+    "qNum": 163,
+    "question": "Saad bought 4 washing machines for Rs. 64,000 in total and 1 oven for Rs. 12,500. How much more did 1 washing machine cost than the oven?",
+    "options": [
+      "Rs. 4,500",
+      "Rs. 3,000",
+      "Rs. 3,500",
+      "Rs. 51,500"
+    ],
+    "answerIndex": 2,
+    "reason": "1 washing machine = 64,000 ÷ 4 = Rs. 16,000; 16,000 − 12,500 = Rs. 3,500."
+  },
+  {
+    "id": "c4_ch1_q164",
+    "qNum": 164,
+    "question": "In a number triangle, each edge shows the product of its two corner numbers. If the left corner is 12 and the left edge is 2,808, what is the top corner number?",
+    "options": [
+      "232",
+      "224",
+      "244",
+      "234"
+    ],
+    "answerIndex": 3,
+    "reason": "2,808 ÷ 12 = 234 (p. 29 Try It! Challenge)."
+  },
+  {
+    "id": "c4_ch1_q165",
+    "qNum": 165,
+    "question": "Continuing the same number triangle: the top corner is 234 and the right edge (product of top and right corners) is 2,340. What is the right corner number?",
+    "options": [
+      "10",
+      "12",
+      "20",
+      "100"
+    ],
+    "answerIndex": 0,
+    "reason": "2,340 ÷ 234 = 10 (p. 29 Try It! Challenge)."
+  },
+  {
+    "id": "c4_ch1_q166",
+    "qNum": 166,
+    "question": "In the same triangle with left corner 12 and right corner 10, what must the bottom edge (product of left and right corners) be?",
+    "options": [
+      "140",
+      "120",
+      "22",
+      "110"
+    ],
+    "answerIndex": 1,
+    "reason": "12 × 10 = 120."
+  },
+  {
+    "id": "c4_ch1_q167",
+    "qNum": 167,
+    "question": "In another product triangle, the three corners are A, B, and C. If A × B = 1,560, A = 15, and B × C = 2,600, what is C?",
+    "options": [
+      "24",
+      "20",
+      "25",
+      "30"
+    ],
+    "answerIndex": 2,
+    "reason": "B = 1,560 ÷ 15 = 104; C = 2,600 ÷ 104 = 25."
+  },
+  {
+    "id": "c4_ch1_q168",
+    "qNum": 168,
+    "question": "If 34 × □ = 4,250, what number goes in □?",
+    "options": [
+      "135",
+      "120",
+      "115",
+      "125"
+    ],
+    "answerIndex": 3,
+    "reason": "4,250 ÷ 34 = 125."
+  },
+  {
+    "id": "c4_ch1_q169",
+    "qNum": 169,
+    "question": "If □ ÷ 26 = 145 (with no remainder), what number goes in □?",
+    "options": [
+      "3,770",
+      "3,760",
+      "3,670",
+      "3,870"
+    ],
+    "answerIndex": 0,
+    "reason": "145 × 26 = 3,770."
+  },
+  {
+    "id": "c4_ch1_q170",
+    "qNum": 170,
+    "question": "The product of two whole numbers is 6,300. If one of the numbers is 45, what is the other number?",
+    "options": [
+      "130",
+      "140",
+      "145",
+      "150"
+    ],
+    "answerIndex": 1,
+    "reason": "6,300 ÷ 45 = 140."
+  },
+  {
+    "id": "c4_ch1_q171",
+    "qNum": 171,
+    "question": "A number multiplied by 18 gives 4,320. What will the same number give when divided by 12?",
+    "options": [
+      "18",
+      "24",
+      "20",
+      "15"
+    ],
+    "answerIndex": 2,
+    "reason": "Number = 4,320 ÷ 18 = 240; 240 ÷ 12 = 20."
+  },
+  {
+    "id": "c4_ch1_q172",
+    "qNum": 172,
+    "question": "When an expression contains only addition (+) and subtraction (−), we perform the operations:",
+    "options": [
+      "From right to left",
+      "Addition always before subtraction",
+      "Subtraction always before addition",
+      "From left to right"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Fact 1 (p. 28): When only + and − appear, work strictly from left to right."
+  },
+  {
+    "id": "c4_ch1_q173",
+    "qNum": 173,
+    "question": "When an expression contains +, −, ×, and ÷ (without brackets), which operations are performed first?",
+    "options": [
+      "× and ÷ from left to right, then + and − from left to right",
+      "Always strictly left to right ignoring priority",
+      "× before ÷, and − before +",
+      "+ and − first, then × and ÷"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Fact 2 (p. 28): Do × and ÷ first (left to right), then + and − (left to right)."
+  },
+  {
+    "id": "c4_ch1_q174",
+    "qNum": 174,
+    "question": "Evaluate: 68 − 13 + 21.",
+    "options": [
+      "74",
+      "76",
+      "78",
+      "34"
+    ],
+    "answerIndex": 1,
+    "reason": "Left to right: (68 − 13) + 21 = 55 + 21 = 76 (trap: 68 − 34 = 34; p. 28 example)."
+  },
+  {
+    "id": "c4_ch1_q175",
+    "qNum": 175,
+    "question": "Evaluate: 95 − 28 + 17 − 14.",
+    "options": [
+      "36",
+      "72",
+      "70",
+      "68"
+    ],
+    "answerIndex": 2,
+    "reason": "Left to right: 95 − 28 = 67; 67 + 17 = 84; 84 − 14 = 70."
+  },
+  {
+    "id": "c4_ch1_q176",
+    "qNum": 176,
+    "question": "Evaluate: 1,830 + 20 × 50 − 397.",
+    "options": [
+      "92,103",
+      "2,443",
+      "2,333",
+      "2,433"
+    ],
+    "answerIndex": 3,
+    "reason": "20 × 50 = 1,000; 1,830 + 1,000 − 397 = 2,433 (p. 28 example)."
+  },
+  {
+    "id": "c4_ch1_q177",
+    "qNum": 177,
+    "question": "Evaluate: 48 ÷ 6 × 4 + 12.",
+    "options": [
+      "44",
+      "40",
+      "14",
+      "48"
+    ],
+    "answerIndex": 0,
+    "reason": "Left to right for ÷ and ×: 48 ÷ 6 = 8; 8 × 4 = 32; 32 + 12 = 44 (trap: 48 ÷ 24 + 12 = 14)."
+  },
+  {
+    "id": "c4_ch1_q178",
+    "qNum": 178,
+    "question": "Evaluate: 120 − 15 × 6 + 36 ÷ 4.",
+    "options": [
+      "41",
+      "39",
+      "21",
+      "639"
+    ],
+    "answerIndex": 1,
+    "reason": "15 × 6 = 90 and 36 ÷ 4 = 9; then 120 − 90 + 9 = 39."
+  },
+  {
+    "id": "c4_ch1_q179",
+    "qNum": 179,
+    "question": "Which of the following expressions evaluates to 50?",
+    "options": [
+      "10 + 10 × 2",
+      "100 ÷ 5 × 2",
+      "60 − 30 ÷ 3",
+      "(60 − 30) ÷ 3"
+    ],
+    "answerIndex": 2,
+    "reason": "60 − (30 ÷ 3) = 60 − 10 = 50; others are 10, 30, and 40."
+  },
+  {
+    "id": "c4_ch1_q180",
+    "qNum": 180,
+    "question": "Which of the following calculations is INCORRECT?",
+    "options": [
+      "18 + 6 × 5 = 48",
+      "40 − 12 + 8 = 36",
+      "72 ÷ 8 × 3 = 27",
+      "40 − 12 + 8 = 20"
+    ],
+    "answerIndex": 3,
+    "reason": "40 − 12 + 8 = 28 + 8 = 36 (working left to right), NOT 40 − 20 = 20."
+  },
+  {
+    "id": "c4_ch1_q181",
+    "qNum": 181,
+    "question": "Walking burns 8 calories per minute and running burns 10 calories per minute. How many total calories are burned by walking for 5 minutes and running for 15 minutes?",
+    "options": [
+      "190",
+      "180",
+      "170",
+      "200"
+    ],
+    "answerIndex": 0,
+    "reason": "5 × 8 + 15 × 10 = 40 + 150 = 190 calories (p. 28 table)."
+  },
+  {
+    "id": "c4_ch1_q182",
+    "qNum": 182,
+    "question": "Using the same calorie rates (Walking = 8 cal/min, Running = 10 cal/min), how many MORE calories are burned by running for 12 minutes than by walking for 12 minutes?",
+    "options": [
+      "36",
+      "24",
+      "20",
+      "216"
+    ],
+    "answerIndex": 1,
+    "reason": "12 × 10 − 12 × 8 = 120 − 96 = 24 calories."
+  },
+  {
+    "id": "c4_ch1_q183",
+    "qNum": 183,
+    "question": "A family buys 4 burgers at Rs. 320 each, 3 juices at Rs. 150 each, and 1 salad for Rs. 270. What is the total bill?",
+    "options": [
+      "Rs. 2,100",
+      "Rs. 1,900",
+      "Rs. 2,000",
+      "Rs. 1,980"
+    ],
+    "answerIndex": 2,
+    "reason": "4×320 + 3×150 + 270 = 1,280 + 450 + 270 = Rs. 2,000."
+  },
+  {
+    "id": "c4_ch1_q184",
+    "qNum": 184,
+    "question": "A student paid Rs. 2,000 for 6 notebooks at Rs. 180 each and 4 pens at Rs. 65 each. How much change should he receive?",
+    "options": [
+      "Rs. 640",
+      "Rs. 1,340",
+      "Rs. 680",
+      "Rs. 660"
+    ],
+    "answerIndex": 3,
+    "reason": "Cost = 1,080 + 260 = 1,340; Change = 2,000 − 1,340 = Rs. 660."
+  },
+  {
+    "id": "c4_ch1_q185",
+    "qNum": 185,
+    "question": "There are 245 blue blocks. The number of red blocks is 3 times the blue blocks, and the number of green blocks is 415 less than the red blocks. What is the TOTAL number of blocks?",
+    "options": [
+      "1,300",
+      "1,200",
+      "980",
+      "1,310"
+    ],
+    "answerIndex": 0,
+    "reason": "Blue = 245, Red = 735, Green = 735 − 415 = 320; Total = 245 + 735 + 320 = 1,300 (p. 28 Try Yourself)."
+  },
+  {
+    "id": "c4_ch1_q186",
+    "qNum": 186,
+    "question": "In a jar, there are 120 red marbles, twice as many blue marbles as red, and 85 fewer yellow marbles than blue. How many yellow marbles are in the jar?",
+    "options": [
+      "35",
+      "155",
+      "325",
+      "165"
+    ],
+    "answerIndex": 1,
+    "reason": "Blue = 2 × 120 = 240; Yellow = 240 − 85 = 155."
+  },
+  {
+    "id": "c4_ch1_q187",
+    "qNum": 187,
+    "question": "Ali has Rs. 450. Bilal has 4 times as much money as Ali, and Danish has Rs. 350 less than Bilal. How much money do all three have together?",
+    "options": [
+      "Rs. 3,250",
+      "Rs. 3,800",
+      "Rs. 3,700",
+      "Rs. 3,600"
+    ],
+    "answerIndex": 2,
+    "reason": "Ali = 450, Bilal = 1,800, Danish = 1,450; Total = Rs. 3,700."
+  },
+  {
+    "id": "c4_ch1_q188",
+    "qNum": 188,
+    "question": "A hall has 140 men, 2 times as many women as men, and half as many children as men. How many people are in the hall altogether?",
+    "options": [
+      "470",
+      "560",
+      "420",
+      "490"
+    ],
+    "answerIndex": 3,
+    "reason": "Men = 140, Women = 280, Children = 70; Total = 490."
+  },
+  {
+    "id": "c4_ch1_q189",
+    "qNum": 189,
+    "question": "What does the 'rule' of a number pattern tell us?",
+    "options": [
+      "How one term in the pattern is derived from another term",
+      "Only how many digits each number has",
+      "Whether the numbers are odd or even only",
+      "Only the largest number in the pattern"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Fact (p. 30): The rule tells how one member/number in the pattern is derived from another."
+  },
+  {
+    "id": "c4_ch1_q190",
+    "qNum": 190,
+    "question": "A number pattern in which each term is obtained by adding or subtracting the same fixed number is called an:",
+    "options": [
+      "Descending factor",
+      "Arithmetic sequence",
+      "Place value chart",
+      "Random list"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 30: Constant step addition/subtraction forms an arithmetic sequence."
+  },
+  {
+    "id": "c4_ch1_q191",
+    "qNum": 191,
+    "question": "Find the next term in the pattern: 6, 18, 30, 42, 54, ___.",
+    "options": [
+      "60",
+      "64",
+      "66",
+      "68"
+    ],
+    "answerIndex": 2,
+    "reason": "Rule is +12; 54 + 12 = 66 (p. 34 Review Q1d)."
+  },
+  {
+    "id": "c4_ch1_q192",
+    "qNum": 192,
+    "question": "What is the 8th term of the pattern 3, 5, 7, 9, 11, ...?",
+    "options": [
+      "15",
+      "19",
+      "16",
+      "17"
+    ],
+    "answerIndex": 3,
+    "reason": "Rule +2: 3, 5, 7, 9, 11, 13, 15, 17 → 8th term is 17 (p. 30 Abrar's words)."
+  },
+  {
+    "id": "c4_ch1_q193",
+    "qNum": 193,
+    "question": "What is the rule for the pattern 2, 5, 8, 11, 14, 17?",
+    "options": [
+      "Add 3 to the previous term",
+      "Multiply by 2",
+      "Add 2 to the previous term",
+      "Add 4 to the previous term"
+    ],
+    "answerIndex": 0,
+    "reason": "5 − 2 = 3, 8 − 5 = 3, ..., constant rule +3 (p. 32 Try It!)."
+  },
+  {
+    "id": "c4_ch1_q194",
+    "qNum": 194,
+    "question": "Which of the following is NOT an increasing arithmetic sequence?",
+    "options": [
+      "7, 14, 21, 28, 35",
+      "2, 4, 8, 16, 32",
+      "5, 10, 15, 20, 25",
+      "11, 18, 25, 32, 39"
+    ],
+    "answerIndex": 1,
+    "reason": "2, 4, 8, 16, 32 multiplies by 2 (differences 2, 4, 8, 16 are not constant)."
+  },
+  {
+    "id": "c4_ch1_q195",
+    "qNum": 195,
+    "question": "Find the missing term in the increasing pattern: 14, 23, 32, ___, 50, 59.",
+    "options": [
+      "40",
+      "39",
+      "41",
+      "42"
+    ],
+    "answerIndex": 2,
+    "reason": "Constant difference is +9; 32 + 9 = 41, and 41 + 9 = 50."
+  },
+  {
+    "id": "c4_ch1_q196",
+    "qNum": 196,
+    "question": "In the pattern 10, 40, 160, 640, ___, each term is multiplied by 4. What is the next term?",
+    "options": [
+      "2,460",
+      "2,640",
+      "1,280",
+      "2,560"
+    ],
+    "answerIndex": 3,
+    "reason": "640 × 4 = 2,560."
+  },
+  {
+    "id": "c4_ch1_q197",
+    "qNum": 197,
+    "question": "Find the next two terms of the decreasing pattern: 88, 78, 68, 58, ___, ___.",
+    "options": [
+      "48, 38",
+      "48, 28",
+      "46, 36",
+      "50, 40"
+    ],
+    "answerIndex": 0,
+    "reason": "Rule is −10; 58 − 10 = 48 and 48 − 10 = 38 (p. 34 Review Q1e)."
+  },
+  {
+    "id": "c4_ch1_q198",
+    "qNum": 198,
+    "question": "In the pattern 30, 27, 24, 21, 18, 15, 12, what is the rule?",
+    "options": [
+      "Divide by 3",
+      "Subtract 3 from the previous term",
+      "Subtract 4 from the previous term",
+      "Add 3 to the previous term"
+    ],
+    "answerIndex": 1,
+    "reason": "Each term decreases by 3 (p. 30 decreasing pattern example)."
+  },
+  {
+    "id": "c4_ch1_q199",
+    "qNum": 199,
+    "question": "Find the missing FIRST term of the decreasing pattern: ___, 63, 56, 49, 42.",
+    "options": [
+      "69",
+      "59",
+      "70",
+      "71"
+    ],
+    "answerIndex": 2,
+    "reason": "Rule is −7 going forward, so going backward: 63 + 7 = 70."
+  },
+  {
+    "id": "c4_ch1_q200",
+    "qNum": 200,
+    "question": "Find the missing middle term in: 95, 83, ___, 59, 47.",
+    "options": [
+      "70",
+      "73",
+      "69",
+      "71"
+    ],
+    "answerIndex": 3,
+    "reason": "Rule is −12; 83 − 12 = 71, and 71 − 12 = 59."
+  },
+  {
+    "id": "c4_ch1_q201",
+    "qNum": 201,
+    "question": "Starting at 40 and subtracting 5 each time (40, 35, 30, 25, ...), which term is equal to 10?",
+    "options": [
+      "7th term",
+      "6th term",
+      "5th term",
+      "8th term"
+    ],
+    "answerIndex": 0,
+    "reason": "40(1), 35(2), 30(3), 25(4), 20(5), 15(6), 10(7) → 7th term (p. 32 Try It!)."
+  },
+  {
+    "id": "c4_ch1_q202",
+    "qNum": 202,
+    "question": "Which number does NOT belong in the decreasing pattern 100, 92, 84, 75, 68, 60?",
+    "options": [
+      "92",
+      "75",
+      "84",
+      "68"
+    ],
+    "answerIndex": 1,
+    "reason": "Rule is −8: 100, 92, 84, 76, 68, 60 → 75 should be 76."
+  },
+  {
+    "id": "c4_ch1_q203",
+    "qNum": 203,
+    "question": "What is the 6th term of the pattern starting at 75 with rule 'subtract 8'?",
+    "options": [
+      "27",
+      "37",
+      "35",
+      "43"
+    ],
+    "answerIndex": 2,
+    "reason": "75(1), 67(2), 59(3), 51(4), 43(5), 35(6) → 35."
+  },
+  {
+    "id": "c4_ch1_q204",
+    "qNum": 204,
+    "question": "Which of the following is a DECREASING pattern with a constant difference of 6?",
+    "options": [
+      "30, 36, 42, 48, 54",
+      "60, 52, 44, 36, 28",
+      "54, 48, 40, 34, 28",
+      "54, 48, 42, 36, 30"
+    ],
+    "answerIndex": 3,
+    "reason": "54 − 6 = 48, 48 − 6 = 42, 42 − 6 = 36, 36 − 6 = 30."
+  },
+  {
+    "id": "c4_ch1_q205",
+    "qNum": 205,
+    "question": "On a standard 1–100 Hundred's Chart (10 numbers per row), moving straight DOWN one column (e.g., 7, 17, 27, 37, ...) follows which rule?",
+    "options": [
+      "Add 10",
+      "Add 1",
+      "Add 9",
+      "Add 11"
+    ],
+    "answerIndex": 0,
+    "reason": "Each row has 10 numbers, so moving directly down adds 10 (p. 31 red column)."
+  },
+  {
+    "id": "c4_ch1_q206",
+    "qNum": 206,
+    "question": "On a standard 1–100 Hundred's Chart, moving diagonally UP and LEFT (e.g., 95, 84, 73, 62, 51) follows which rule?",
+    "options": [
+      "Subtract 10",
+      "Subtract 11",
+      "Subtract 9",
+      "Subtract 12"
+    ],
+    "answerIndex": 1,
+    "reason": "Up 1 row (−10) and left 1 column (−1) = −11 (p. 31 yellow diagonal)."
+  },
+  {
+    "id": "c4_ch1_q207",
+    "qNum": 207,
+    "question": "On a standard 1–100 Hundred's Chart, moving diagonally DOWN and RIGHT from 12 gives the sequence:",
+    "options": [
+      "12, 22, 32, 42, 52",
+      "12, 21, 30, 39, 48",
+      "12, 23, 34, 45, 56",
+      "12, 13, 14, 15, 16"
+    ],
+    "answerIndex": 2,
+    "reason": "Down 1 row (+10) and right 1 column (+1) = +11 → 12, 23, 34, 45, 56."
+  },
+  {
+    "id": "c4_ch1_q208",
+    "qNum": 208,
+    "question": "On a standard 1–100 Hundred's Chart, moving diagonally DOWN and LEFT from 19 gives 19, 28, 37, 46, ___. What is the rule and next number?",
+    "options": [
+      "Add 11; next number is 57",
+      "Add 10; next number is 56",
+      "Subtract 9; next number is 37",
+      "Add 9; next number is 55"
+    ],
+    "answerIndex": 3,
+    "reason": "Down 1 row (+10) and left 1 column (−1) = +9; 46 + 9 = 55."
+  },
+  {
+    "id": "c4_ch1_q209",
+    "qNum": 209,
+    "question": "On a Hundred's Chart, continuing the yellow diagonal 95, 84, 73, 62, 51, what is the next number?",
+    "options": [
+      "40",
+      "39",
+      "42",
+      "41"
+    ],
+    "answerIndex": 0,
+    "reason": "Rule is −11; 51 − 11 = 40."
+  },
+  {
+    "id": "c4_ch1_q210",
+    "qNum": 210,
+    "question": "On a Hundred's Chart, which number lies directly ABOVE 64?",
+    "options": [
+      "53",
+      "54",
+      "74",
+      "63"
+    ],
+    "answerIndex": 1,
+    "reason": "Directly above means −10 → 64 − 10 = 54."
+  },
+  {
+    "id": "c4_ch1_q211",
+    "qNum": 211,
+    "question": "On a Hundred's Chart, starting at 23, if you move 3 rows DOWN and 2 columns RIGHT, which number do you land on?",
+    "options": [
+      "51",
+      "53",
+      "55",
+      "45"
+    ],
+    "answerIndex": 2,
+    "reason": "3 rows down (+30) + 2 columns right (+2) = 23 + 32 = 55."
+  },
+  {
+    "id": "c4_ch1_q212",
+    "qNum": 212,
+    "question": "Which of the following sequences CANNOT be a straight column on a standard 1–100 Hundred's Chart?",
+    "options": [
+      "10, 20, 30, 40, 50",
+      "9, 19, 29, 39, 49",
+      "4, 14, 24, 34, 44",
+      "4, 14, 24, 35, 44"
+    ],
+    "answerIndex": 3,
+    "reason": "All numbers in a single column must share the same ones digit; 35 breaks the column of 4s."
+  },
+  {
+    "id": "c4_ch1_q213",
+    "qNum": 213,
+    "question": "A plant's height is recorded in a table: Week 1 → 4 cm, Week 2 → 8 cm, Week 3 → 12 cm, Week 4 → 16 cm. What will its height be in Week 9?",
+    "options": [
+      "36 cm",
+      "40 cm",
+      "28 cm",
+      "32 cm"
+    ],
+    "answerIndex": 0,
+    "reason": "Rule: Height = 4 × Week → 4 × 9 = 36 cm (p. 33 Ex 3)."
+  },
+  {
+    "id": "c4_ch1_q214",
+    "qNum": 214,
+    "question": "A table shows boxes and blocks: 1 box → 20 blocks, 2 boxes → 40 blocks, 3 boxes → 60 blocks. How many boxes are needed for 180 blocks?",
+    "options": [
+      "10",
+      "9",
+      "8",
+      "12"
+    ],
+    "answerIndex": 1,
+    "reason": "Rule: Blocks = 20 × Boxes → Boxes = 180 ÷ 20 = 9 (p. 33 Ex 3)."
+  },
+  {
+    "id": "c4_ch1_q215",
+    "qNum": 215,
+    "question": "Sehrish reads 2 pages on Day 1, 4 pages on Day 2, 6 pages on Day 3, and continues adding 2 pages each day. How many pages will she read on Day 10?",
+    "options": [
+      "12",
+      "22",
+      "20",
+      "18"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages on Day n = 2 × n → Day 10 = 20 pages (p. 31 table)."
+  },
+  {
+    "id": "c4_ch1_q216",
+    "qNum": 216,
+    "question": "In the same reading table (Day 1: 2 pages, Day 2: 4 pages, Day 3: 6 pages, Day 4: 8 pages, Day 5: 10 pages), how many pages does Sehrish read IN TOTAL during the first 5 days?",
+    "options": [
+      "32",
+      "10",
+      "20",
+      "30"
+    ],
+    "answerIndex": 3,
+    "reason": "2 + 4 + 6 + 8 + 10 = 30 pages."
+  },
+  {
+    "id": "c4_ch1_q217",
+    "qNum": 217,
+    "question": "An input-output table shows: Input 1 → 7, Input 2 → 14, Input 3 → 21, Input 4 → 28. What is the output for Input 12?",
+    "options": [
+      "84",
+      "91",
+      "82",
+      "77"
+    ],
+    "answerIndex": 0,
+    "reason": "Rule: Output = Input × 7 → 12 × 7 = 84."
+  },
+  {
+    "id": "c4_ch1_q218",
+    "qNum": 218,
+    "question": "A table follows the rule 'Output = Input × 5 + 3'. If the Input is 8, what is the Output?",
+    "options": [
+      "55",
+      "43",
+      "38",
+      "40"
+    ],
+    "answerIndex": 1,
+    "reason": "8 × 5 + 3 = 40 + 3 = 43 (trap: 8 × (5+3) = 64)."
+  },
+  {
+    "id": "c4_ch1_q219",
+    "qNum": 219,
+    "question": "A table shows: (2 → 10), (4 → 20), (6 → 30), (8 → 40). Which rule describes this table?",
+    "options": [
+      "Add 10 to the input",
+      "Add 8 to the input",
+      "Multiply the input by 5",
+      "Multiply the input by 4"
+    ],
+    "answerIndex": 2,
+    "reason": "2×5=10, 4×5=20, 6×5=30, 8×5=40."
+  },
+  {
+    "id": "c4_ch1_q220",
+    "qNum": 220,
+    "question": "A table shows: (1 → 15), (2 → 30), (3 → 45), (□ → 105). What is the missing input □?",
+    "options": [
+      "9",
+      "6",
+      "8",
+      "7"
+    ],
+    "answerIndex": 3,
+    "reason": "Rule: Output = 15 × Input → 105 ÷ 15 = 7."
+  },
+  {
+    "id": "c4_ch1_q221",
+    "qNum": 221,
+    "question": "Which of the following statements about whole numbers is ALWAYS TRUE?",
+    "options": [
+      "Every whole number has a successor obtained by adding 1",
+      "The smallest whole number is 1",
+      "A 5-digit number can be greater than a 6-digit number",
+      "Every whole number has a predecessor in whole numbers"
+    ],
+    "answerIndex": 0,
+    "reason": "0 has no whole-number predecessor, and 0 (not 1) is the smallest whole number; every whole number n has successor n + 1."
+  },
+  {
+    "id": "c4_ch1_q222",
+    "qNum": 222,
+    "question": "Which term is NOT directly related to the operation of division?",
+    "options": [
+      "Dividend",
+      "Multiplicand",
+      "Quotient",
+      "Divisor"
+    ],
+    "answerIndex": 1,
+    "reason": "Multiplicand belongs to multiplication; dividend, divisor, and quotient belong to division."
+  },
+  {
+    "id": "c4_ch1_q223",
+    "qNum": 223,
+    "question": "Which of the following is the odd one out?",
+    "options": [
+      "Dividend",
+      "Remainder",
+      "Standard form",
+      "Divisor"
+    ],
+    "answerIndex": 2,
+    "reason": "Dividend, divisor, and remainder are parts of division; standard form is a way of writing numbers."
+  },
+  {
+    "id": "c4_ch1_q224",
+    "qNum": 224,
+    "question": "If a number is written in ascending order of its digits 1, 2, 3, 5, 7, 9, what is the place value of 5 in that number?",
+    "options": [
+      "50",
+      "50,000",
+      "5,000",
+      "500"
+    ],
+    "answerIndex": 3,
+    "reason": "Number is 123,579; digit 5 is in the hundreds place → 500."
+  },
+  {
+    "id": "c4_ch1_q225",
+    "qNum": 225,
+    "question": "Subtract the place value of 4 in 64,218 from the smallest 5-digit number.",
+    "options": [
+      "6,000",
+      "9,996",
+      "60,000",
+      "9,600"
+    ],
+    "answerIndex": 0,
+    "reason": "Place value of 4 is 4,000; 10,000 − 4,000 = 6,000."
+  },
+  {
+    "id": "c4_ch1_q226",
+    "qNum": 226,
+    "question": "Add the greatest 3-digit number to the product of 25 and 40.",
+    "options": [
+      "1,990",
+      "1,999",
+      "2,000",
+      "1,099"
+    ],
+    "answerIndex": 1,
+    "reason": "25 × 40 = 1,000; 1,000 + 999 = 1,999."
+  },
+  {
+    "id": "c4_ch1_q227",
+    "qNum": 227,
+    "question": "Divide the sum of 1,450 and 1,550 by the smallest 2-digit whole number.",
+    "options": [
+      "30",
+      "305",
+      "300",
+      "3,000"
+    ],
+    "answerIndex": 2,
+    "reason": "(1,450 + 1,550) ÷ 10 = 3,000 ÷ 10 = 300."
+  },
+  {
+    "id": "c4_ch1_q228",
+    "qNum": 228,
+    "question": "In the arithmetic sequence 15, 27, 39, 51, ..., what is the product of the 5th term and 10?",
+    "options": [
+      "510",
+      "640",
+      "620",
+      "630"
+    ],
+    "answerIndex": 3,
+    "reason": "Rule +12 → 5th term = 51 + 12 = 63; 63 × 10 = 630."
+  }
+]

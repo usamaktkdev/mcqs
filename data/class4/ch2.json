@@ -1,0 +1,2082 @@
+[
+  {
+    "id": "c4_ch2_q1",
+    "qNum": 1,
+    "question": "Maria works in a library. There are 24 mathematics books. She wants to put these books in 4 shelves so that each shelf has equal number of books. In how many ways she put the books?",
+    "options": [
+      "8 ways (using all 8 factors of 24: 1, 2, 3, 4, 6, 8, 12, 24)",
+      "12 ways",
+      "6 ways",
+      "4 ways"
+    ],
+    "answerIndex": 0,
+    "reason": "24 has 8 factors (1, 2, 3, 4, 6, 8, 12, 24), giving 8 equal-shelf arrangements; with 4 shelves fixed, each shelf holds 24 ÷ 4 = 6 books (wording ambiguous in book → verify)."
+  },
+  {
+    "id": "c4_ch2_q2",
+    "qNum": 2,
+    "question": "If Maria places 24 mathematics books equally on 4 shelves, how many books are on each shelf?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "answerIndex": 1,
+    "reason": "24 ÷ 4 = 6 books per shelf (4 and 6 are a factor pair of 24)."
+  },
+  {
+    "id": "c4_ch2_q3",
+    "qNum": 3,
+    "question": "A librarian has 30 science books to arrange equally on shelves with no books left over. In how many different ways (choices of number of shelves) can she arrange them?",
+    "options": [
+      "6",
+      "10",
+      "8",
+      "5"
+    ],
+    "answerIndex": 2,
+    "reason": "Factors of 30 are 1, 2, 3, 5, 6, 10, 15, 30 → 8 ways."
+  },
+  {
+    "id": "c4_ch2_q4",
+    "qNum": 4,
+    "question": "A teacher has 18 notebooks to place equally into stacks. Which of the following CANNOT be the number of equal stacks?",
+    "options": [
+      "3",
+      "9",
+      "6",
+      "4"
+    ],
+    "answerIndex": 3,
+    "reason": "4 is not a factor of 18 (18 ÷ 4 leaves remainder 2)."
+  },
+  {
+    "id": "c4_ch2_q5",
+    "qNum": 5,
+    "question": "Which set of divisibility tests is specifically taught in Class 4 Unit 2 (Factors and Multiples)?",
+    "options": [
+      "2, 3, 5, and 10",
+      "2, 4, 6, and 8",
+      "2, 3, 7, and 11",
+      "3, 6, 9, and 12"
+    ],
+    "answerIndex": 0,
+    "reason": "Unit 2 SLOs (p. 36) specify divisibility rules for 2, 3, 5, and 10 up to 5-digit numbers."
+  },
+  {
+    "id": "c4_ch2_q6",
+    "qNum": 6,
+    "question": "Mark the given numbers divisible by 2? (From the book's list: 16, 43, 134, 2,114, 9,226, 540 — which number in this list is NOT divisible by 2?)",
+    "options": [
+      "2,114",
+      "43",
+      "540",
+      "134"
+    ],
+    "answerIndex": 1,
+    "reason": "43 ends in 3 (odd), whereas 16, 134, 2,114, 9,226, and 540 end in even digits (0, 4, 6)."
+  },
+  {
+    "id": "c4_ch2_q7",
+    "qNum": 7,
+    "question": "How many numbers in the Exercise 1 Q1 list {16, 43, 134, 2,114, 9,226, 540} are divisible by 2?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "answerIndex": 2,
+    "reason": "5 numbers (16, 134, 2,114, 9,226, 540) end in 0, 2, 4, 6, or 8; only 43 is odd."
+  },
+  {
+    "id": "c4_ch2_q8",
+    "qNum": 8,
+    "question": "Which of the following 5-digit numbers is divisible by 2?",
+    "options": [
+      "80,245",
+      "47,891",
+      "68,423",
+      "47,896"
+    ],
+    "answerIndex": 3,
+    "reason": "47,896 ends in 6 (even); the others end in 1, 3, and 5."
+  },
+  {
+    "id": "c4_ch2_q9",
+    "qNum": 9,
+    "question": "All of the following numbers from the textbook box (5,422; 8,614; 366; 980; 188) are divisible by 2 EXCEPT which modified number?",
+    "options": [
+      "5,427",
+      "980",
+      "8,614",
+      "5,422"
+    ],
+    "answerIndex": 0,
+    "reason": "5,427 ends in 7 (odd), so it is not divisible by 2."
+  },
+  {
+    "id": "c4_ch2_q10",
+    "qNum": 10,
+    "question": "Amar has Rs. 5,040. Is this amount divisible by 3?",
+    "options": [
+      "No, because 5 + 4 = 9 is odd",
+      "Yes, because 5 + 0 + 4 + 0 = 9, which is divisible by 3",
+      "No, because it ends in 0",
+      "Yes, because its last digit is even"
+    ],
+    "answerIndex": 1,
+    "reason": "Digit sum of 5,040 is 9, and 9 ÷ 3 = 3 (5,040 ÷ 3 = 1680)."
+  },
+  {
+    "id": "c4_ch2_q11",
+    "qNum": 11,
+    "question": "Mark the given numbers divisible by 3? (From Exercise 1 Q2: 20, 27, 165, 6,720, 8,955, 52,110 — which one is NOT divisible by 3?)",
+    "options": [
+      "6,720",
+      "52,110",
+      "20",
+      "165"
+    ],
+    "answerIndex": 2,
+    "reason": "2 + 0 = 2 (not divisible by 3); digit sums of 27(9), 165(12), 6,720(15), 8,955(27), 52,110(9) are all multiples of 3."
+  },
+  {
+    "id": "c4_ch2_q12",
+    "qNum": 12,
+    "question": "Amar divides Rs. 5,040 equally among 3 people. How much does each person receive?",
+    "options": [
+      "Rs. 1,640",
+      "Rs. 1,690",
+      "Rs. 1,660",
+      "Rs. 1,680"
+    ],
+    "answerIndex": 3,
+    "reason": "5,040 ÷ 3 = Rs. 1,680."
+  },
+  {
+    "id": "c4_ch2_q13",
+    "qNum": 13,
+    "question": "How many numbers in {20, 27, 165, 6,720, 8,955, 52,110} are divisible by 3?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "answerIndex": 0,
+    "reason": "27, 165, 6,720, 8,955, and 52,110 are divisible by 3 (5 numbers); only 20 is not."
+  },
+  {
+    "id": "c4_ch2_q14",
+    "qNum": 14,
+    "question": "Bilal has Rs. 7,032. Is this amount divisible by 3, and what is the sum of its digits?",
+    "options": [
+      "No; digit sum is 13",
+      "Yes; digit sum is 12",
+      "Yes; digit sum is 15",
+      "No; digit sum is 11"
+    ],
+    "answerIndex": 1,
+    "reason": "7 + 0 + 3 + 2 = 12, which is divisible by 3."
+  },
+  {
+    "id": "c4_ch2_q15",
+    "qNum": 15,
+    "question": "Which of the following 5-digit numbers is divisible by 3?",
+    "options": [
+      "72,112",
+      "64,219",
+      "64,218",
+      "51,304"
+    ],
+    "answerIndex": 2,
+    "reason": "6+4+2+1+8 = 21 (divisible by 3); others sum to 22, 13, 13."
+  },
+  {
+    "id": "c4_ch2_q16",
+    "qNum": 16,
+    "question": "The total number of pages in a book are 230. Can we divide these pages into groups of 5?",
+    "options": [
+      "No, because 2 + 3 + 0 = 5 is odd",
+      "Yes, into 45 equal groups",
+      "No, because the ones digit is not 5",
+      "Yes, because the ones digit is 0 (230 ÷ 5 = 46 groups)"
+    ],
+    "answerIndex": 3,
+    "reason": "230 ends in 0, so it is divisible by 5 (230 ÷ 5 = 46)."
+  },
+  {
+    "id": "c4_ch2_q17",
+    "qNum": 17,
+    "question": "Write 5 numbers that are divisible by 2, 3, 5 and 10. (Which set below satisfies this challenge completely?)",
+    "options": [
+      "30, 60, 90, 120, 150",
+      "15, 30, 45, 60, 75",
+      "20, 40, 60, 80, 100",
+      "10, 20, 30, 40, 50"
+    ],
+    "answerIndex": 0,
+    "reason": "Every number divisible by 2, 3, 5, and 10 must be a multiple of 30 (ends in 0 and digit sum divisible by 3)."
+  },
+  {
+    "id": "c4_ch2_q18",
+    "qNum": 18,
+    "question": "Mark the given numbers divisible by 5? (From Exercise 1 Q3: 225, 529, 95, 4,549, 5,030 — which set lists ALL numbers divisible by 5?)",
+    "options": [
+      "225, 529, 95",
+      "225, 95, 5,030",
+      "529, 4,549, 5,030",
+      "225, 95, 4,549"
+    ],
+    "answerIndex": 1,
+    "reason": "Numbers ending in 0 or 5: 225, 95, and 5,030."
+  },
+  {
+    "id": "c4_ch2_q19",
+    "qNum": 19,
+    "question": "Encircle the number that are divisible by 10? (From Exercise 1 Q4: 30, 50, 7,895, 2,298, 56,560, 1,982, 42,420, 130 — how many of these 8 numbers are divisible by 10?)",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "3"
+    ],
+    "answerIndex": 2,
+    "reason": "5 numbers end in 0: 30, 50, 56,560, 42,420, and 130."
+  },
+  {
+    "id": "c4_ch2_q20",
+    "qNum": 20,
+    "question": "If a 230-page book is divided into equal groups of 5 pages, how many groups are formed?",
+    "options": [
+      "44",
+      "45",
+      "48",
+      "46"
+    ],
+    "answerIndex": 3,
+    "reason": "230 ÷ 5 = 46 groups."
+  },
+  {
+    "id": "c4_ch2_q21",
+    "qNum": 21,
+    "question": "Which of the following numbers is divisible by 2, 3, 5, AND 10?",
+    "options": [
+      "4,260",
+      "4,266",
+      "4,245",
+      "4,250"
+    ],
+    "answerIndex": 0,
+    "reason": "4,260 ends in 0 (divisible by 2, 5, 10) and 4+2+6+0 = 12 (divisible by 3)."
+  },
+  {
+    "id": "c4_ch2_q22",
+    "qNum": 22,
+    "question": "In the list {225, 529, 95, 4,549, 5,030}, which number is divisible by BOTH 5 and 10?",
+    "options": [
+      "4,549",
+      "5,030",
+      "225",
+      "95"
+    ],
+    "answerIndex": 1,
+    "reason": "Only 5,030 ends in 0, making it divisible by both 5 and 10."
+  },
+  {
+    "id": "c4_ch2_q23",
+    "qNum": 23,
+    "question": "In the list {30, 50, 7,895, 2,298, 56,560, 1,982, 42,420, 130}, which number is divisible by 5 but NOT by 10?",
+    "options": [
+      "42,420",
+      "130",
+      "7,895",
+      "56,560"
+    ],
+    "answerIndex": 2,
+    "reason": "7,895 ends in 5, so it is divisible by 5 but not by 10."
+  },
+  {
+    "id": "c4_ch2_q24",
+    "qNum": 24,
+    "question": "A notebook has 345 pages. Can it be divided into equal groups of 5 pages without any page left over?",
+    "options": [
+      "No, because it is odd",
+      "Yes, into 68 groups",
+      "No, 1 page remains",
+      "Yes, into 69 groups"
+    ],
+    "answerIndex": 3,
+    "reason": "345 ends in 5 → 345 ÷ 5 = 69 groups."
+  },
+  {
+    "id": "c4_ch2_q25",
+    "qNum": 25,
+    "question": "Which of the following numbers is NOT divisible by all four of 2, 3, 5, and 10?",
+    "options": [
+      "7,420",
+      "7,410",
+      "8,340",
+      "9,120"
+    ],
+    "answerIndex": 0,
+    "reason": "7+4+2+0 = 13 (not divisible by 3), whereas 7,410(12), 8,340(15), 9,120(12) are all divisible by 2, 3, 5, 10."
+  },
+  {
+    "id": "c4_ch2_q26",
+    "qNum": 26,
+    "question": "Which of the following 5-digit numbers is divisible by 5?",
+    "options": [
+      "50,552",
+      "61,085",
+      "55,551",
+      "61,058"
+    ],
+    "answerIndex": 1,
+    "reason": "61,085 ends in 5; the others end in 8, 2, and 1."
+  },
+  {
+    "id": "c4_ch2_q27",
+    "qNum": 27,
+    "question": "Which of the following numbers is divisible by 10?",
+    "options": [
+      "81,805",
+      "10,102",
+      "81,810",
+      "10,005"
+    ],
+    "answerIndex": 2,
+    "reason": "Only 81,810 has 0 in the ones place."
+  },
+  {
+    "id": "c4_ch2_q28",
+    "qNum": 28,
+    "question": "Fawad wants to put 6 sharpeners in rows so that each row has an equal number of sharpeners. In how many ways can he do this?",
+    "options": [
+      "2 ways",
+      "6 ways",
+      "3 ways",
+      "4 ways (1×6, 2×3, 3×2, 6×1)"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 40 diagram shows 4 ways: 2 rows of 3, 3 rows of 2, 6 rows of 1, and 1 row of 6 (factors of 6: 1, 2, 3, 6)."
+  },
+  {
+    "id": "c4_ch2_q29",
+    "qNum": 29,
+    "question": "10 is the multiple of which numbers/factors?",
+    "options": [
+      "1, 2, 5, and 10",
+      "10, 20, 30, and 40",
+      "1, 2, 4, and 10",
+      "2, 5, and 15"
+    ],
+    "answerIndex": 0,
+    "reason": "Factors of 10 are 1, 2, 5, 10, so 10 is a multiple of 1, 2, 5, and 10."
+  },
+  {
+    "id": "c4_ch2_q30",
+    "qNum": 30,
+    "question": "Find the factors of 32 (Exercise 2 Q5c).",
+    "options": [
+      "1, 2, 4, 8, 16",
+      "1, 2, 4, 8, 16, 32",
+      "2, 4, 8, 16, 32",
+      "1, 2, 4, 6, 8, 16, 32"
+    ],
+    "answerIndex": 1,
+    "reason": "Factors of 32 = 1, 2, 4, 8, 16, 32 (6 factors)."
+  },
+  {
+    "id": "c4_ch2_q31",
+    "qNum": 31,
+    "question": "In the array diagram on p. 40 (2×3=6, 3×2=6, 6×1=6, 1×6=6), the number 6 is the ____ of 1, 2, 3, and 6.",
+    "options": [
+      "Quotient",
+      "Prime factor",
+      "Multiple",
+      "Remainder"
+    ],
+    "answerIndex": 2,
+    "reason": "1, 2, 3, and 6 are factors of 6; 6 is their multiple."
+  },
+  {
+    "id": "c4_ch2_q32",
+    "qNum": 32,
+    "question": "Which of the following is NOT a number of which 10 is a multiple?",
+    "options": [
+      "2",
+      "5",
+      "1",
+      "20"
+    ],
+    "answerIndex": 3,
+    "reason": "20 is a multiple of 10, not a factor of 10 (10 is NOT a multiple of 20)."
+  },
+  {
+    "id": "c4_ch2_q33",
+    "qNum": 33,
+    "question": "What is the 8th multiple of 7 (from the multiples-of-7 flower, p. 41 / Exercise 2 Q6f)?",
+    "options": [
+      "56",
+      "54",
+      "63",
+      "49"
+    ],
+    "answerIndex": 0,
+    "reason": "7 × 8 = 56."
+  },
+  {
+    "id": "c4_ch2_q34",
+    "qNum": 34,
+    "question": "A student wants to arrange 12 pencils in equal rows. In how many different ways can he arrange them?",
+    "options": [
+      "8",
+      "6",
+      "5",
+      "4"
+    ],
+    "answerIndex": 1,
+    "reason": "Factors of 12 are 1, 2, 3, 4, 6, 12 → 6 ways."
+  },
+  {
+    "id": "c4_ch2_q35",
+    "qNum": 35,
+    "question": "24 is a multiple of which of the following numbers?",
+    "options": [
+      "72",
+      "48",
+      "8",
+      "5"
+    ],
+    "answerIndex": 2,
+    "reason": "8 × 3 = 24, so 24 is a multiple of 8 (48 and 72 are multiples of 24, not factors)."
+  },
+  {
+    "id": "c4_ch2_q36",
+    "qNum": 36,
+    "question": "How many factors does 40 have (Exercise 2 Q5i)?",
+    "options": [
+      "7",
+      "9",
+      "6",
+      "8"
+    ],
+    "answerIndex": 3,
+    "reason": "Factors of 40 = 1, 2, 4, 5, 8, 10, 20, 40 → 8 factors."
+  },
+  {
+    "id": "c4_ch2_q37",
+    "qNum": 37,
+    "question": "Which number from Exercise 2 Q5 {12, 15, 32, 27, 49} has an ODD number of factors?",
+    "options": [
+      "49",
+      "15",
+      "12",
+      "27"
+    ],
+    "answerIndex": 0,
+    "reason": "49 is a perfect square (7²): factors are 1, 7, 49 (3 factors, odd)."
+  },
+  {
+    "id": "c4_ch2_q38",
+    "qNum": 38,
+    "question": "What is the greatest and smallest composite number between 1 and 100?",
+    "options": [
+      "Greatest = 100, Smallest = 4",
+      "Greatest = 99, Smallest = 4",
+      "Greatest = 99, Smallest = 2",
+      "Greatest = 98, Smallest = 2"
+    ],
+    "answerIndex": 1,
+    "reason": "Strictly between 1 and 100 (2 to 99): smallest composite = 4, greatest composite = 99."
+  },
+  {
+    "id": "c4_ch2_q39",
+    "qNum": 39,
+    "question": "Write all composite numbers between 30 and 50. How many composite numbers lie strictly between 30 and 50?",
+    "options": [
+      "15",
+      "13",
+      "14",
+      "16"
+    ],
+    "answerIndex": 2,
+    "reason": "Numbers 31–49 = 19 numbers; primes are 31, 37, 41, 43, 47 (5 primes) → 19 − 5 = 14 composites."
+  },
+  {
+    "id": "c4_ch2_q40",
+    "qNum": 40,
+    "question": "Write the first 15 prime numbers. What is the 15th prime number?",
+    "options": [
+      "43",
+      "49",
+      "53",
+      "47"
+    ],
+    "answerIndex": 3,
+    "reason": "First 15 primes: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47 → 15th is 47."
+  },
+  {
+    "id": "c4_ch2_q41",
+    "qNum": 41,
+    "question": "Which of the following sets contains ONLY 5 prime numbers?",
+    "options": [
+      "2, 3, 5, 7, 11",
+      "2, 3, 5, 7, 9",
+      "3, 5, 7, 11, 15",
+      "1, 2, 3, 5, 7"
+    ],
+    "answerIndex": 0,
+    "reason": "1 is neither prime nor composite; 9 = 3×3 and 15 = 3×5 are composite."
+  },
+  {
+    "id": "c4_ch2_q42",
+    "qNum": 42,
+    "question": "From Exercise 2 Q2 {15, 31, 42, 67, 11, 52, 98, 89}, which list contains ALL the prime numbers?",
+    "options": [
+      "11, 15, 31, 67, 89",
+      "11, 31, 67, 89",
+      "31, 67, 89",
+      "11, 31, 52, 89"
+    ],
+    "answerIndex": 1,
+    "reason": "11, 31, 67, and 89 are prime; 15(3×5), 42(2×21), 52(2×26), 98(2×49) are composite."
+  },
+  {
+    "id": "c4_ch2_q43",
+    "qNum": 43,
+    "question": "On the 1–100 grid in Exercise 2 Q4, how many total composite numbers are there from 1 to 100 (inclusive)?",
+    "options": [
+      "76",
+      "75",
+      "74",
+      "73"
+    ],
+    "answerIndex": 2,
+    "reason": "From 1 to 100: 25 primes + 1 (neither) = 26 → 100 − 26 = 74 composite numbers."
+  },
+  {
+    "id": "c4_ch2_q44",
+    "qNum": 44,
+    "question": "What is the greatest 2-digit PRIME number?",
+    "options": [
+      "93",
+      "91",
+      "99",
+      "97"
+    ],
+    "answerIndex": 3,
+    "reason": "97 is prime; 99=9×11, 93=3×31, 91=7×13."
+  },
+  {
+    "id": "c4_ch2_q45",
+    "qNum": 45,
+    "question": "How many prime numbers are there between 20 and 50?",
+    "options": [
+      "7",
+      "6",
+      "8",
+      "9"
+    ],
+    "answerIndex": 0,
+    "reason": "Primes between 20 and 50: 23, 29, 31, 37, 41, 43, 47 → 7 primes."
+  },
+  {
+    "id": "c4_ch2_q46",
+    "qNum": 46,
+    "question": "What is the sum of the first 5 prime numbers?",
+    "options": [
+      "29",
+      "28",
+      "18",
+      "26"
+    ],
+    "answerIndex": 1,
+    "reason": "2 + 3 + 5 + 7 + 11 = 28 (trap: including 1 gives 18)."
+  },
+  {
+    "id": "c4_ch2_q47",
+    "qNum": 47,
+    "question": "Which of the following numbers looks prime at a glance but is actually COMPOSITE?",
+    "options": [
+      "79",
+      "89",
+      "91",
+      "83"
+    ],
+    "answerIndex": 2,
+    "reason": "91 = 7 × 13 (composite); 89, 83, and 79 are all prime."
+  },
+  {
+    "id": "c4_ch2_q48",
+    "qNum": 48,
+    "question": "Do you know what is prime factorization? (Which statement matches the textbook definition on p. 44?)",
+    "options": [
+      "Listing all multiples of a prime number",
+      "Writing a number as a sum of prime numbers",
+      "Writing a number as 1 multiplied by itself",
+      "The factorization in which all factors are prime"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 44 bubble: 'The factorization in which all factors are prime is called prime factorization.'"
+  },
+  {
+    "id": "c4_ch2_q49",
+    "qNum": 49,
+    "question": "Find the prime factors of 48 (Exercise 3 Q1i).",
+    "options": [
+      "2 × 2 × 2 × 2 × 3",
+      "6 × 8",
+      "1 × 2 × 2 × 2 × 2 × 3",
+      "2 × 2 × 3 × 4"
+    ],
+    "answerIndex": 0,
+    "reason": "48 = 16 × 3 = 2 × 2 × 2 × 2 × 3."
+  },
+  {
+    "id": "c4_ch2_q50",
+    "qNum": 50,
+    "question": "In the textbook's division-ladder worked example, what is the prime factorization of 30?",
+    "options": [
+      "5 × 6",
+      "2 × 3 × 5",
+      "1 × 2 × 3 × 5",
+      "3 × 10"
+    ],
+    "answerIndex": 1,
+    "reason": "30 ÷ 2 = 15, 15 ÷ 3 = 5, 5 ÷ 5 = 1 → 2 × 3 × 5."
+  },
+  {
+    "id": "c4_ch2_q51",
+    "qNum": 51,
+    "question": "In Exercise 3 Q1 {17, 21, 34, 18, 44, 33, 4, 14, 48, 39}, which number has ONLY itself as its prime factor?",
+    "options": [
+      "21",
+      "39",
+      "17",
+      "33"
+    ],
+    "answerIndex": 2,
+    "reason": "17 is prime, so its only prime factor is 17 (21=3×7, 39=3×13, 33=3×11)."
+  },
+  {
+    "id": "c4_ch2_q52",
+    "qNum": 52,
+    "question": "2 × 2 × 3 × 5 is the prime factorization of which number?",
+    "options": [
+      "120",
+      "45",
+      "30",
+      "60"
+    ],
+    "answerIndex": 3,
+    "reason": "2 × 2 × 3 × 5 = 60."
+  },
+  {
+    "id": "c4_ch2_q53",
+    "qNum": 53,
+    "question": "What is the prime factorization of 44 (Exercise 3 Q1e)?",
+    "options": [
+      "2 × 2 × 11",
+      "1 × 2 × 2 × 11",
+      "2 × 22",
+      "4 × 11"
+    ],
+    "answerIndex": 0,
+    "reason": "44 = 2 × 2 × 11 (4 and 22 are composite; 1 is not prime)."
+  },
+  {
+    "id": "c4_ch2_q54",
+    "qNum": 54,
+    "question": "Which of the following is NOT a valid prime factorization of 36?",
+    "options": [
+      "3 × 3 × 2 × 2",
+      "2 × 2 × 9",
+      "2² × 3²",
+      "2 × 2 × 3 × 3"
+    ],
+    "answerIndex": 1,
+    "reason": "9 is composite (3 × 3), so 2 × 2 × 9 is not a prime factorization."
+  },
+  {
+    "id": "c4_ch2_q55",
+    "qNum": 55,
+    "question": "Find the common factors of 30 and 45.",
+    "options": [
+      "1, 3, 5, 9, 15",
+      "1, 3, 5",
+      "1, 3, 5, 15",
+      "3, 5, 15"
+    ],
+    "answerIndex": 2,
+    "reason": "Factors of 30: 1, 2, 3, 5, 6, 10, 15, 30; 45: 1, 3, 5, 9, 15, 45 → common: 1, 3, 5, 15."
+  },
+  {
+    "id": "c4_ch2_q56",
+    "qNum": 56,
+    "question": "Find the common factors of 18 and 27.",
+    "options": [
+      "1, 2, 3, 9",
+      "1, 3, 6, 9",
+      "3, 9",
+      "1, 3, 9"
+    ],
+    "answerIndex": 3,
+    "reason": "Common factors of 18 and 27 are 1, 3, 9 (p. 45 label typo '12'/'16' flagged verify)."
+  },
+  {
+    "id": "c4_ch2_q57",
+    "qNum": 57,
+    "question": "How many common factors do 12 and 16 share (p. 45 worked example)?",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "answerIndex": 0,
+    "reason": "Common factors of 12 and 16 are 1, 2, 4 → 3 common factors."
+  },
+  {
+    "id": "c4_ch2_q58",
+    "qNum": 58,
+    "question": "Which of the following is the complete list of common factors of 20, 25, and 15 (Exercise 3 Q2f)?",
+    "options": [
+      "5",
+      "1, 5",
+      "1, 2, 5",
+      "1, 3, 5"
+    ],
+    "answerIndex": 1,
+    "reason": "Common factors of 20, 25, 15 are 1, 5."
+  },
+  {
+    "id": "c4_ch2_q59",
+    "qNum": 59,
+    "question": "Find the common factors of 24, 32, and 18 (Exercise 3 Q2c).",
+    "options": [
+      "1, 2, 4",
+      "1, 2, 3",
+      "1, 2",
+      "1, 2, 6"
+    ],
+    "answerIndex": 2,
+    "reason": "Common factors of 24, 32, 18 = 1, 2."
+  },
+  {
+    "id": "c4_ch2_q60",
+    "qNum": 60,
+    "question": "What are the common factors of 5, 30, and 12 (Exercise 3 Q2i)?",
+    "options": [
+      "1, 3",
+      "1, 2",
+      "1, 5",
+      "1"
+    ],
+    "answerIndex": 3,
+    "reason": "5 is prime and does not divide 12, so the ONLY common factor is 1."
+  },
+  {
+    "id": "c4_ch2_q61",
+    "qNum": 61,
+    "question": "What is the THIRD common factor (in ascending order) of 12, 24, and 36?",
+    "options": [
+      "3",
+      "2",
+      "6",
+      "4"
+    ],
+    "answerIndex": 0,
+    "reason": "Common factors of 12, 24, 36 are 1, 2, 3, 4, 6, 12; 3rd is 3."
+  },
+  {
+    "id": "c4_ch2_q62",
+    "qNum": 62,
+    "question": "Find first two common multiples of 9 and 15.",
+    "options": [
+      "27 and 45",
+      "45 and 90",
+      "15 and 30",
+      "45 and 135"
+    ],
+    "answerIndex": 1,
+    "reason": "LCM(9, 15) = 45; first two common multiples are 45 and 90."
+  },
+  {
+    "id": "c4_ch2_q63",
+    "qNum": 63,
+    "question": "Find the first common multiple of 8 and 24.",
+    "options": [
+      "8",
+      "192",
+      "24",
+      "48"
+    ],
+    "answerIndex": 2,
+    "reason": "Since 8 divides 24, the first common multiple of 8 and 24 is 24."
+  },
+  {
+    "id": "c4_ch2_q64",
+    "qNum": 64,
+    "question": "What is the FOURTH common multiple of 8 and 24?",
+    "options": [
+      "88",
+      "72",
+      "120",
+      "96"
+    ],
+    "answerIndex": 3,
+    "reason": "First common multiple = 24 → 4th common multiple = 4 × 24 = 96."
+  },
+  {
+    "id": "c4_ch2_q65",
+    "qNum": 65,
+    "question": "Find the first common multiple of 51, 17, and 34 (Exercise 3 Q3f).",
+    "options": [
+      "102",
+      "68",
+      "51",
+      "170"
+    ],
+    "answerIndex": 0,
+    "reason": "51 = 3×17, 34 = 2×17 → LCM = 2×3×17 = 102."
+  },
+  {
+    "id": "c4_ch2_q66",
+    "qNum": 66,
+    "question": "Find the first common multiple of 10, 15, and 12 (p. 46 worked example).",
+    "options": [
+      "90",
+      "60",
+      "120",
+      "30"
+    ],
+    "answerIndex": 1,
+    "reason": "Multiples of 15: 15, 30, 45, 60; 60 is divisible by 10 and 12 → 60."
+  },
+  {
+    "id": "c4_ch2_q67",
+    "qNum": 67,
+    "question": "Find the first common multiple of 12 and 22 (Exercise 3 Q3d).",
+    "options": [
+      "66",
+      "122",
+      "132",
+      "264"
+    ],
+    "answerIndex": 2,
+    "reason": "12 = 2²×3, 22 = 2×11 → LCM = 2²×3×11 = 132."
+  },
+  {
+    "id": "c4_ch2_q68",
+    "qNum": 68,
+    "question": "What is the THIRD common multiple of 6 and 8?",
+    "options": [
+      "96",
+      "48",
+      "64",
+      "72"
+    ],
+    "answerIndex": 3,
+    "reason": "First common multiple of 6 and 8 is 24 → 3rd is 3 × 24 = 72."
+  },
+  {
+    "id": "c4_ch2_q69",
+    "qNum": 69,
+    "question": "13 is a ___________ number.",
+    "options": [
+      "composite",
+      "common",
+      "multiple",
+      "prime"
+    ],
+    "answerIndex": 3,
+    "reason": "13 has only two factors (1 and 13), so it is a prime number."
+  },
+  {
+    "id": "c4_ch2_q70",
+    "qNum": 70,
+    "question": "If ________ of the all digits of a number is divisible by 3 then that number is divisible by 3.",
+    "options": [
+      "sum",
+      "difference",
+      "product",
+      "quotient"
+    ],
+    "answerIndex": 0,
+    "reason": "Divisibility rule for 3: the sum of all digits must be divisible by 3 (verbatim ETEA CT2 2025 #5!)."
+  },
+  {
+    "id": "c4_ch2_q71",
+    "qNum": 71,
+    "question": "The Prime factorization of 24 is:",
+    "options": [
+      "8 × 3",
+      "1 × 24",
+      "2 × 2 × 2 × 3",
+      "2 × 6 × 2"
+    ],
+    "answerIndex": 2,
+    "reason": "24 = 2 × 2 × 2 × 3 (all factors are prime; 8, 6, 24 are composite and 1 is not prime)."
+  },
+  {
+    "id": "c4_ch2_q72",
+    "qNum": 72,
+    "question": "The common factors of 2 and 4 is __________.",
+    "options": [
+      "1, 2",
+      "2, 4",
+      "4, 8",
+      "8, 12"
+    ],
+    "answerIndex": 0,
+    "reason": "Factors of 2 = {1, 2}; Factors of 4 = {1, 2, 4} → common factors = 1, 2."
+  },
+  {
+    "id": "c4_ch2_q73",
+    "qNum": 73,
+    "question": "The first common multiple of 5 and 10 is __________.",
+    "options": [
+      "5",
+      "10",
+      "20",
+      "50"
+    ],
+    "answerIndex": 1,
+    "reason": "Multiples of 5: 5, 10, ...; Multiples of 10: 10, 20, ... → first common multiple = 10."
+  },
+  {
+    "id": "c4_ch2_q74",
+    "qNum": 74,
+    "question": "Use the divisibility rule on the Review Exercise Q2 table (112, 986, 5,409, 5,600, 81,810, 5,912, 53,800, 2,134). Which number in the table is divisible by ALL FOUR of 2, 3, 5, and 10?",
+    "options": [
+      "81,810",
+      "5,600",
+      "5,409",
+      "53,800"
+    ],
+    "answerIndex": 0,
+    "reason": "81,810 ends in 0 (divisible by 2, 5, 10) and 8+1+8+1+0 = 18 (divisible by 3)."
+  },
+  {
+    "id": "c4_ch2_q75",
+    "qNum": 75,
+    "question": "Which of the following is NOT a prime number like 13?",
+    "options": [
+      "17",
+      "39",
+      "19",
+      "23"
+    ],
+    "answerIndex": 1,
+    "reason": "39 = 3 × 13 is composite; 17, 19, and 23 are prime."
+  },
+  {
+    "id": "c4_ch2_q76",
+    "qNum": 76,
+    "question": "True or False: If the PRODUCT of all digits of a number is divisible by 3, then the number must be divisible by 3.",
+    "options": [
+      "True for all 2-digit numbers",
+      "True for all whole numbers",
+      "False only for numbers ending in 0",
+      "False (counterexample: 31 has digit product 3, yet 31 is not divisible by 3)"
+    ],
+    "answerIndex": 3,
+    "reason": "The divisibility-by-3 test uses the SUM of digits, never the product (31: 3×1=3, but 31 ÷ 3 = 10 R 1)."
+  },
+  {
+    "id": "c4_ch2_q77",
+    "qNum": 77,
+    "question": "Why is '2 × 6 × 2' NOT accepted as the prime factorization of 24?",
+    "options": [
+      "Because 1 is missing",
+      "Because 6 is a composite number, not a prime number",
+      "Because 2 × 6 × 2 does not equal 24",
+      "Because 2 is repeated twice"
+    ],
+    "answerIndex": 1,
+    "reason": "Every factor in a prime factorization must be prime; 6 = 2 × 3 is composite."
+  },
+  {
+    "id": "c4_ch2_q78",
+    "qNum": 78,
+    "question": "Which of the following is the complete set of common factors of 16 and 24 (Review Q8b)?",
+    "options": [
+      "1, 2, 4, 6, 8",
+      "1, 2, 4",
+      "2, 4, 8",
+      "1, 2, 4, 8"
+    ],
+    "answerIndex": 3,
+    "reason": "Common factors of 16 and 24 = 1, 2, 4, 8."
+  },
+  {
+    "id": "c4_ch2_q79",
+    "qNum": 79,
+    "question": "What is the first common multiple of 12, 14, and 18 (Review Q9c)?",
+    "options": [
+      "168",
+      "252",
+      "504",
+      "126"
+    ],
+    "answerIndex": 1,
+    "reason": "12=2²×3, 14=2×7, 18=2×3² → LCM = 2²×3²×7 = 252."
+  },
+  {
+    "id": "c4_ch2_q80",
+    "qNum": 80,
+    "question": "What is the 12th composite number (Review Q3: 'Write the first 12 composite numbers')?",
+    "options": [
+      "18",
+      "20",
+      "22",
+      "21"
+    ],
+    "answerIndex": 3,
+    "reason": "First 12 composites: 4, 6, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21 → 12th is 21."
+  },
+  {
+    "id": "c4_ch2_q81",
+    "qNum": 81,
+    "question": "How many prime numbers are there between 21 and 60 (Review Q4)?",
+    "options": [
+      "9",
+      "8",
+      "11",
+      "10"
+    ],
+    "answerIndex": 0,
+    "reason": "Primes between 21 and 60: 23, 29, 31, 37, 41, 43, 47, 53, 59 → 9 primes."
+  },
+  {
+    "id": "c4_ch2_q82",
+    "qNum": 82,
+    "question": "29 is a ___________ number.",
+    "options": [
+      "composite",
+      "even",
+      "prime",
+      "multiple of 3"
+    ],
+    "answerIndex": 2,
+    "reason": "29 has only two factors: 1 and 29."
+  },
+  {
+    "id": "c4_ch2_q83",
+    "qNum": 83,
+    "question": "A 4-digit number 4,5□2 is divisible by 3. Which digit can replace □?",
+    "options": [
+      "1",
+      "5",
+      "2",
+      "3"
+    ],
+    "answerIndex": 0,
+    "reason": "4 + 5 + 1 + 2 = 12 (divisible by 3); with 2→13, 3→14, 5→16."
+  },
+  {
+    "id": "c4_ch2_q84",
+    "qNum": 84,
+    "question": "The prime factorization of 40 is (Review Q7e):",
+    "options": [
+      "4 × 10",
+      "1 × 2 × 2 × 2 × 5",
+      "2 × 2 × 2 × 5",
+      "2 × 4 × 5"
+    ],
+    "answerIndex": 2,
+    "reason": "40 = 2 × 2 × 2 × 5."
+  },
+  {
+    "id": "c4_ch2_q85",
+    "qNum": 85,
+    "question": "What are the common factors of 28, 56, and 14 (Review Q8c)?",
+    "options": [
+      "1, 2, 7, 14",
+      "1, 2, 4, 7, 14",
+      "1, 2, 7",
+      "2, 7, 14"
+    ],
+    "answerIndex": 0,
+    "reason": "14 divides 28 and 56, so common factors = all factors of 14 = 1, 2, 7, 14."
+  },
+  {
+    "id": "c4_ch2_q86",
+    "qNum": 86,
+    "question": "What is the first common multiple of 5, 15, and 20 (Review Q9e)?",
+    "options": [
+      "30",
+      "120",
+      "60",
+      "45"
+    ],
+    "answerIndex": 2,
+    "reason": "LCM(5, 15, 20) = 60."
+  },
+  {
+    "id": "c4_ch2_q87",
+    "qNum": 87,
+    "question": "In the Review Q2 table, which number is divisible ONLY by 3 (and NOT by 2, 5, or 10)?",
+    "options": [
+      "2,134",
+      "5,409",
+      "5,600",
+      "5,912"
+    ],
+    "answerIndex": 1,
+    "reason": "5,409 is odd (not ÷2, 5, 10) and 5+4+0+9 = 18 (divisible by 3)."
+  },
+  {
+    "id": "c4_ch2_q88",
+    "qNum": 88,
+    "question": "Which two numbers in Review Q5 {10, 25, 35, 46, 23, 16, 4, 47, 38, 20} have ONLY 2 factors each?",
+    "options": [
+      "25 and 47",
+      "23 and 35",
+      "23 and 47",
+      "4 and 47"
+    ],
+    "answerIndex": 2,
+    "reason": "Only 23 and 47 are prime (exact 2 factors each)."
+  },
+  {
+    "id": "c4_ch2_q89",
+    "qNum": 89,
+    "question": "Which of the following 5-digit numbers is divisible by 2?",
+    "options": [
+      "40,867",
+      "62,489",
+      "84,621",
+      "93,570"
+    ],
+    "answerIndex": 3,
+    "reason": "R1: Ones digit is 0 (even); others end in 1, 9, 7."
+  },
+  {
+    "id": "c4_ch2_q90",
+    "qNum": 90,
+    "question": "Which of the following numbers is NOT divisible by 2?",
+    "options": [
+      "24,685",
+      "35,794",
+      "13,572",
+      "91,350"
+    ],
+    "answerIndex": 0,
+    "reason": "24,685 ends in 5 (odd), even though all its earlier digits are even (classic ETEA trap)."
+  },
+  {
+    "id": "c4_ch2_q91",
+    "qNum": 91,
+    "question": "If the 5-digit number 71,35□ is divisible by 2, how many different digits (0–9) can replace □?",
+    "options": [
+      "10",
+      "5",
+      "6",
+      "4"
+    ],
+    "answerIndex": 1,
+    "reason": "The ones digit can be 0, 2, 4, 6, or 8 → 5 choices."
+  },
+  {
+    "id": "c4_ch2_q92",
+    "qNum": 92,
+    "question": "What is the SMALLEST digit that can replace □ in 48,29□ so that the number is divisible by 2?",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "4"
+    ],
+    "answerIndex": 2,
+    "reason": "0 is an even digit and the smallest valid ones digit for divisibility by 2."
+  },
+  {
+    "id": "c4_ch2_q93",
+    "qNum": 93,
+    "question": "If a whole number N is divisible by 2, which statement MUST be true?",
+    "options": [
+      "The sum of digits of N is even",
+      "N is also divisible by 4",
+      "Every digit of N is even",
+      "N + 1 is NOT divisible by 2"
+    ],
+    "answerIndex": 3,
+    "reason": "Consecutive integers alternate even/odd, so N + 1 is always odd (not divisible by 2)."
+  },
+  {
+    "id": "c4_ch2_q94",
+    "qNum": 94,
+    "question": "Which statement about divisibility by 2 is FALSE?",
+    "options": [
+      "A number ending in 0 is divisible by 10 but not by 2",
+      "Every even number is divisible by 2",
+      "The ones digit alone decides divisibility by 2",
+      "13,578 is divisible by 2"
+    ],
+    "answerIndex": 0,
+    "reason": "Every number ending in 0 is even and therefore divisible by 2."
+  },
+  {
+    "id": "c4_ch2_q95",
+    "qNum": 95,
+    "question": "Which of the following numbers is divisible by 3?",
+    "options": [
+      "63,112",
+      "74,214",
+      "85,004",
+      "74,215"
+    ],
+    "answerIndex": 1,
+    "reason": "7+4+2+1+4 = 18 (÷3); others sum to 19, 13, 17."
+  },
+  {
+    "id": "c4_ch2_q96",
+    "qNum": 96,
+    "question": "Which of the following numbers is NOT divisible by 3?",
+    "options": [
+      "90,108",
+      "12,345",
+      "36,914",
+      "36,912"
+    ],
+    "answerIndex": 2,
+    "reason": "3+6+9+1+4 = 23 (not ÷3), even though it starts with 3, 6, 9."
+  },
+  {
+    "id": "c4_ch2_q97",
+    "qNum": 97,
+    "question": "Find the SMALLEST digit □ so that the 5-digit number 25,□41 is divisible by 3.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "answerIndex": 3,
+    "reason": "2 + 5 + 0 + 4 + 1 = 12 (divisible by 3), so smallest digit is 0."
+  },
+  {
+    "id": "c4_ch2_q98",
+    "qNum": 98,
+    "question": "Find the GREATEST digit □ so that the number 4□,217 is divisible by 3.",
+    "options": [
+      "7",
+      "4",
+      "9",
+      "8"
+    ],
+    "answerIndex": 0,
+    "reason": "4 + 2 + 1 + 7 = 14; adding 7 gives 21 (divisible by 3); 8→22, 9→23."
+  },
+  {
+    "id": "c4_ch2_q99",
+    "qNum": 99,
+    "question": "If a number is divisible by 3, what happens if we rearrange its digits in any order?",
+    "options": [
+      "It becomes divisible by 6",
+      "The new number is STILL divisible by 3",
+      "The new number is never divisible by 3",
+      "It is divisible by 3 only if it ends in 3, 6, or 9"
+    ],
+    "answerIndex": 1,
+    "reason": "Rearranging digits does not change their sum, so divisibility by 3 is preserved."
+  },
+  {
+    "id": "c4_ch2_q100",
+    "qNum": 100,
+    "question": "If the sum of digits of a 4-digit number is 17, what is the LEAST number that must be added to the number to make it divisible by 3?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answerIndex": 2,
+    "reason": "Next multiple of 3 above 17 is 18 → 18 − 17 = 1."
+  },
+  {
+    "id": "c4_ch2_q101",
+    "qNum": 101,
+    "question": "Which of the following numbers is divisible by 5?",
+    "options": [
+      "50,052",
+      "15,551",
+      "55,554",
+      "41,205"
+    ],
+    "answerIndex": 3,
+    "reason": "Only 41,205 ends in 0 or 5 (trap: other options pack 5s in higher places)."
+  },
+  {
+    "id": "c4_ch2_q102",
+    "qNum": 102,
+    "question": "Which of the following numbers is divisible by 5 but NOT by 2?",
+    "options": [
+      "34,825",
+      "34,822",
+      "34,820",
+      "34,828"
+    ],
+    "answerIndex": 0,
+    "reason": "Ends in 5 → divisible by 5, odd → not divisible by 2."
+  },
+  {
+    "id": "c4_ch2_q103",
+    "qNum": 103,
+    "question": "How many 2-digit whole numbers (10 to 99) are divisible by 5?",
+    "options": [
+      "17",
+      "18",
+      "20",
+      "19"
+    ],
+    "answerIndex": 1,
+    "reason": "10, 15, 20, ..., 95 → (95 − 10)/5 + 1 = 18."
+  },
+  {
+    "id": "c4_ch2_q104",
+    "qNum": 104,
+    "question": "If a number is divisible by 5, what are the ONLY possible digits at its ones place?",
+    "options": [
+      "5 only",
+      "0, 2, or 5",
+      "0 or 5",
+      "2 or 5"
+    ],
+    "answerIndex": 2,
+    "reason": "R3 (p. 38): ones digit must be 0 or 5."
+  },
+  {
+    "id": "c4_ch2_q105",
+    "qNum": 105,
+    "question": "What is the SMALLEST digit □ so that 6,21□ is divisible by BOTH 3 and 5?",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "0"
+    ],
+    "answerIndex": 3,
+    "reason": "6 + 2 + 1 + 0 = 9 (÷3) and ends in 0 (÷5); with 5, sum is 14 (not ÷3)."
+  },
+  {
+    "id": "c4_ch2_q106",
+    "qNum": 106,
+    "question": "Find the missing digit □ so that 7,12□ is divisible by 3 and 5, but NOT by 2.",
+    "options": [
+      "5",
+      "8",
+      "2",
+      "0"
+    ],
+    "answerIndex": 0,
+    "reason": "Must end in 5 (÷5 and odd); check ÷3: 7+1+2+5 = 15 (÷3)."
+  },
+  {
+    "id": "c4_ch2_q107",
+    "qNum": 107,
+    "question": "A whole number is divisible by 10 if and only if its ones digit is:",
+    "options": [
+      "0 or 5",
+      "0",
+      "0, 2, 4, 6, or 8",
+      "1 or 0"
+    ],
+    "answerIndex": 1,
+    "reason": "R4 (p. 38): Only numbers ending in 0 are divisible by 10."
+  },
+  {
+    "id": "c4_ch2_q108",
+    "qNum": 108,
+    "question": "Which of the following is NOT divisible by 10?",
+    "options": [
+      "10,000",
+      "99,990",
+      "10,005",
+      "20,010"
+    ],
+    "answerIndex": 2,
+    "reason": "10,005 ends in 5, not 0."
+  },
+  {
+    "id": "c4_ch2_q109",
+    "qNum": 109,
+    "question": "If a number is divisible by 10, it MUST also be divisible by:",
+    "options": [
+      "Both 3 and 5",
+      "Both 2 and 3",
+      "4 and 5",
+      "Both 2 and 5"
+    ],
+    "answerIndex": 3,
+    "reason": "Since 10 = 2 × 5, every multiple of 10 is divisible by both 2 and 5."
+  },
+  {
+    "id": "c4_ch2_q110",
+    "qNum": 110,
+    "question": "What is the LEAST whole number to subtract from 43,786 to make it divisible by 10?",
+    "options": [
+      "6",
+      "16",
+      "4",
+      "10"
+    ],
+    "answerIndex": 0,
+    "reason": "Subtracting the ones digit 6 gives 43,780, which ends in 0."
+  },
+  {
+    "id": "c4_ch2_q111",
+    "qNum": 111,
+    "question": "What is the LEAST whole number to ADD to 43,786 to make it divisible by 10?",
+    "options": [
+      "6",
+      "4",
+      "14",
+      "0"
+    ],
+    "answerIndex": 1,
+    "reason": "43,786 + 4 = 43,790, which ends in 0."
+  },
+  {
+    "id": "c4_ch2_q112",
+    "qNum": 112,
+    "question": "Which statement is ALWAYS TRUE?",
+    "options": [
+      "Every number divisible by 5 is divisible by 10",
+      "A number ending in 0 is always divisible by 3",
+      "Every number divisible by 10 is divisible by 5, but not every number divisible by 5 is divisible by 10",
+      "Every even number is divisible by 10"
+    ],
+    "answerIndex": 2,
+    "reason": "e.g., 15 is divisible by 5 but not by 10; every multiple of 10 ends in 0 so it is divisible by 5."
+  },
+  {
+    "id": "c4_ch2_q113",
+    "qNum": 113,
+    "question": "According to the Key Fact on p. 38, if a number is divisible by both 2 and 5, then it is ALWAYS also divisible by:",
+    "options": [
+      "3",
+      "15",
+      "7",
+      "10"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Fact (p. 38): Divisible by 2 and 5 → divisible by 10 (verbatim ETEA CT Mardan 2025 #77!)."
+  },
+  {
+    "id": "c4_ch2_q114",
+    "qNum": 114,
+    "question": "Which pair of numbers is divisible by 2, 3, AND 5?",
+    "options": [
+      "420 and 690",
+      "410 and 690",
+      "425 and 690",
+      "420 and 680"
+    ],
+    "answerIndex": 0,
+    "reason": "Both 420 (sum 6, ends 0) and 690 (sum 15, ends 0) are divisible by 2, 3, and 5."
+  },
+  {
+    "id": "c4_ch2_q115",
+    "qNum": 115,
+    "question": "The number 54,630 is divisible by which set of numbers?",
+    "options": [
+      "2 and 5 only",
+      "2, 3, 5, and 10",
+      "2, 3, and 5 only",
+      "2, 5, and 10 only"
+    ],
+    "answerIndex": 1,
+    "reason": "Ends in 0 (÷2, 5, 10) and 5+4+6+3+0 = 18 (÷3)."
+  },
+  {
+    "id": "c4_ch2_q116",
+    "qNum": 116,
+    "question": "Find the SMALLEST 4-digit number divisible by 2, 3, 5, and 10.",
+    "options": [
+      "1,050",
+      "1,010",
+      "1020",
+      "1,000"
+    ],
+    "answerIndex": 2,
+    "reason": "1,020 ends in 0 and 1+0+2+0 = 3 (÷3); 1,000 and 1,010 are not ÷3."
+  },
+  {
+    "id": "c4_ch2_q117",
+    "qNum": 117,
+    "question": "If 3,□40 is divisible by 2, 3, 5, and 10, which digit can replace □?",
+    "options": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "answerIndex": 3,
+    "reason": "Ends in 0 (÷2, 5, 10); 3 + 2 + 4 + 0 = 9 (÷3)."
+  },
+  {
+    "id": "c4_ch2_q118",
+    "qNum": 118,
+    "question": "A number divisible by 2, 3, 5, and 10 must ALWAYS be a multiple of:",
+    "options": [
+      "30",
+      "15",
+      "12",
+      "20"
+    ],
+    "answerIndex": 0,
+    "reason": "LCM(2, 3, 5, 10) = 30."
+  },
+  {
+    "id": "c4_ch2_q119",
+    "qNum": 119,
+    "question": "Which number is a factor of EVERY whole number?",
+    "options": [
+      "2",
+      "1",
+      "10",
+      "0"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Fact (p. 40): 1 is a factor of every number."
+  },
+  {
+    "id": "c4_ch2_q120",
+    "qNum": 120,
+    "question": "What is the GREATEST factor of any positive whole number n?",
+    "options": [
+      "1",
+      "2n",
+      "The number n itself",
+      "n ÷ 2"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Fact (p. 40): Every number is a factor of itself, and no factor exceeds n."
+  },
+  {
+    "id": "c4_ch2_q121",
+    "qNum": 121,
+    "question": "A number which divides another number completely leaving NO remainder is called its:",
+    "options": [
+      "Remainder",
+      "Product",
+      "Multiple",
+      "Factor"
+    ],
+    "answerIndex": 3,
+    "reason": "Definition (p. 40): exact divisor with 0 remainder = factor."
+  },
+  {
+    "id": "c4_ch2_q122",
+    "qNum": 122,
+    "question": "Every non-zero whole number has at least how many factors?",
+    "options": [
+      "1",
+      "3",
+      "Infinite",
+      "2"
+    ],
+    "answerIndex": 0,
+    "reason": "The number 1 has only 1 factor (itself); all numbers > 1 have at least 2 (ETEA PST Mardan 2022 #13!)."
+  },
+  {
+    "id": "c4_ch2_q123",
+    "qNum": 123,
+    "question": "Which of the following statements about factors of 36 is FALSE?",
+    "options": [
+      "36 has exactly 9 factors",
+      "72 is a factor of 36",
+      "1 is a factor of 36",
+      "36 is a factor of 36"
+    ],
+    "answerIndex": 1,
+    "reason": "72 > 36 is a multiple of 36, never a factor; factors of 36 are 1,2,3,4,6,9,12,18,36 (9 factors)."
+  },
+  {
+    "id": "c4_ch2_q124",
+    "qNum": 124,
+    "question": "Which of the following statements is TRUE about the number of factors of any positive whole number?",
+    "options": [
+      "0 is a factor of every number",
+      "The number of factors is always infinite",
+      "The number of factors is always finite",
+      "Every number has an even number of factors"
+    ],
+    "answerIndex": 2,
+    "reason": "All factors of n lie between 1 and n, so there are finitely many; perfect squares have an odd count of factors."
+  },
+  {
+    "id": "c4_ch2_q125",
+    "qNum": 125,
+    "question": "What is the SMALLEST positive multiple of any positive whole number n?",
+    "options": [
+      "2n",
+      "n − 1",
+      "1",
+      "n itself"
+    ],
+    "answerIndex": 3,
+    "reason": "1 × n = n is the smallest positive multiple of n."
+  },
+  {
+    "id": "c4_ch2_q126",
+    "qNum": 126,
+    "question": "How many multiples does a non-zero whole number (such as 7) have?",
+    "options": [
+      "Infinitely many",
+      "Equal to the number itself",
+      "Exactly 10",
+      "Always finite"
+    ],
+    "answerIndex": 0,
+    "reason": "Multiples continue forever (7, 14, 21, 28, ...)."
+  },
+  {
+    "id": "c4_ch2_q127",
+    "qNum": 127,
+    "question": "Since 6 × 8 = 48, which statement is CORRECT?",
+    "options": [
+      "6 is a multiple of 48",
+      "6 and 8 are factors of 48, and 48 is a multiple of both 6 and 8",
+      "48 is a factor of 6 and 8",
+      "8 is a multiple of 48"
+    ],
+    "answerIndex": 1,
+    "reason": "Factor × Factor = Multiple (p. 40 diagram)."
+  },
+  {
+    "id": "c4_ch2_q128",
+    "qNum": 128,
+    "question": "Which number is BOTH a factor AND a multiple of 18?",
+    "options": [
+      "1",
+      "36",
+      "18",
+      "9"
+    ],
+    "answerIndex": 2,
+    "reason": "18 × 1 = 18: the only number that is both a factor and a multiple of n is n itself."
+  },
+  {
+    "id": "c4_ch2_q129",
+    "qNum": 129,
+    "question": "Which of the following is NOT a multiple of 8?",
+    "options": [
+      "72",
+      "80",
+      "56",
+      "68"
+    ],
+    "answerIndex": 3,
+    "reason": "8×7=56, 8×8=64, 8×9=72, 8×10=80; 68 ÷ 8 = 8 R 4."
+  },
+  {
+    "id": "c4_ch2_q130",
+    "qNum": 130,
+    "question": "How many multiples of 9 are strictly less than 100?",
+    "options": [
+      "11",
+      "9",
+      "12",
+      "10"
+    ],
+    "answerIndex": 0,
+    "reason": "9×1=9 up to 9×11=99 → 11 multiples."
+  },
+  {
+    "id": "c4_ch2_q131",
+    "qNum": 131,
+    "question": "The number 1 is classified as:",
+    "options": [
+      "The smallest composite number",
+      "Neither prime nor composite",
+      "The smallest prime number",
+      "Both prime and composite"
+    ],
+    "answerIndex": 1,
+    "reason": "1 has only ONE factor (1), so it satisfies neither 'exactly 2 factors' nor 'more than 2 factors' (ETEA PST 2022 #37!)."
+  },
+  {
+    "id": "c4_ch2_q132",
+    "qNum": 132,
+    "question": "Which number is the ONLY even prime number?",
+    "options": [
+      "0",
+      "There is no even prime number",
+      "2",
+      "4"
+    ],
+    "answerIndex": 2,
+    "reason": "2 has factors {1, 2}; every larger even number is divisible by 2 and has at least 3 factors."
+  },
+  {
+    "id": "c4_ch2_q133",
+    "qNum": 133,
+    "question": "What is the SMALLEST composite number?",
+    "options": [
+      "1",
+      "6",
+      "2",
+      "4"
+    ],
+    "answerIndex": 3,
+    "reason": "1 is neither, 2 and 3 are prime, and 4 (factors 1, 2, 4) is the smallest composite number."
+  },
+  {
+    "id": "c4_ch2_q134",
+    "qNum": 134,
+    "question": "What is the SMALLEST ODD composite number?",
+    "options": [
+      "9",
+      "3",
+      "15",
+      "1"
+    ],
+    "answerIndex": 0,
+    "reason": "Odd numbers: 1 (neither), 3, 5, 7 (prime), 9 (factors 1, 3, 9 → smallest odd composite)."
+  },
+  {
+    "id": "c4_ch2_q135",
+    "qNum": 135,
+    "question": "Which of the following is a group of ONLY composite numbers?",
+    "options": [
+      "4, 9, 11, 15",
+      "4, 9, 15, 21",
+      "1, 4, 6, 9",
+      "2, 4, 6, 8"
+    ],
+    "answerIndex": 1,
+    "reason": "4, 9, 15, 21 each have > 2 factors; 2 and 11 are prime, 1 is neither."
+  },
+  {
+    "id": "c4_ch2_q136",
+    "qNum": 136,
+    "question": "Which statement about prime numbers is FALSE?",
+    "options": [
+      "2 is the smallest prime number",
+      "There are 25 prime numbers between 1 and 100",
+      "Every odd number greater than 1 is prime",
+      "Every prime number has exactly 2 factors"
+    ],
+    "answerIndex": 2,
+    "reason": "9, 15, 21, 25, ... are odd composite numbers."
+  },
+  {
+    "id": "c4_ch2_q137",
+    "qNum": 137,
+    "question": "Which of the following is the correct prime factorization of 36?",
+    "options": [
+      "1 × 2 × 2 × 3 × 3",
+      "4 × 9",
+      "2 × 3 × 6",
+      "2 × 2 × 3 × 3"
+    ],
+    "answerIndex": 3,
+    "reason": "All factors must be prime (2 and 3); 4, 6, 9 are composite and 1 is not prime."
+  },
+  {
+    "id": "c4_ch2_q138",
+    "qNum": 138,
+    "question": "Why is the digit 1 NEVER included in the prime factorization of a number?",
+    "options": [
+      "Because 1 is not a prime number",
+      "Because 1 changes the product",
+      "Because 1 is a composite number",
+      "Because 1 is an even number"
+    ],
+    "answerIndex": 0,
+    "reason": "Prime factorization uses ONLY prime factors, and 1 is neither prime nor composite."
+  },
+  {
+    "id": "c4_ch2_q139",
+    "qNum": 139,
+    "question": "If the prime factorization of a number is 2 × 3 × 7, what is the number?",
+    "options": [
+      "21",
+      "42",
+      "12",
+      "48"
+    ],
+    "answerIndex": 1,
+    "reason": "2 × 3 × 7 = 42."
+  },
+  {
+    "id": "c4_ch2_q140",
+    "qNum": 140,
+    "question": "Which of the following is NOT a valid prime factorization of any number?",
+    "options": [
+      "2 × 2 × 7",
+      "2 × 3 × 5",
+      "2 × 3 × 4",
+      "3 × 5 × 7"
+    ],
+    "answerIndex": 2,
+    "reason": "4 is composite, so 2 × 3 × 4 is not a prime factorization."
+  },
+  {
+    "id": "c4_ch2_q141",
+    "qNum": 141,
+    "question": "How many DISTINCT (different) prime factors does 48 have?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "answerIndex": 3,
+    "reason": "48 = 2 × 2 × 2 × 2 × 3 → only 2 distinct prime factors (2 and 3)."
+  },
+  {
+    "id": "c4_ch2_q142",
+    "qNum": 142,
+    "question": "When using the division ladder to find the prime factorization of 42, which sequence of prime divisors is valid?",
+    "options": [
+      "2, then 3, then 7",
+      "1, then 2, then 3, then 7",
+      "6, then 7",
+      "2, then 21"
+    ],
+    "answerIndex": 0,
+    "reason": "42 ÷ 2 = 21, 21 ÷ 3 = 7, 7 ÷ 7 = 1; all divisors must be prime."
+  },
+  {
+    "id": "c4_ch2_q143",
+    "qNum": 143,
+    "question": "Which number is ALWAYS a common factor of any two or more whole numbers?",
+    "options": [
+      "2",
+      "1",
+      "The smaller number",
+      "0"
+    ],
+    "answerIndex": 1,
+    "reason": "Since 1 divides every whole number, 1 is always a common factor."
+  },
+  {
+    "id": "c4_ch2_q144",
+    "qNum": 144,
+    "question": "If two numbers have ONLY 1 as their common factor, what are they called?",
+    "options": [
+      "Even numbers",
+      "Composite numbers",
+      "Co-prime numbers",
+      "Common multiples"
+    ],
+    "answerIndex": 2,
+    "reason": "Standard definition (ETEA PST Peshawar 2022 #26): numbers whose only common factor is 1 are co-prime."
+  },
+  {
+    "id": "c4_ch2_q145",
+    "qNum": 145,
+    "question": "Which of the following pairs is a pair of CO-PRIME numbers (only 1 as common factor)?",
+    "options": [
+      "(14, 21)",
+      "(15, 25)",
+      "(18, 24)",
+      "(14, 25)"
+    ],
+    "answerIndex": 3,
+    "reason": "Common factors of 14 and 25 = {1}; others share 7, 6, and 5 respectively."
+  },
+  {
+    "id": "c4_ch2_q146",
+    "qNum": 146,
+    "question": "Since 12 divides 36 completely, the common factors of 12 and 36 are:",
+    "options": [
+      "All factors of 12 (1, 2, 3, 4, 6, 12)",
+      "1, 2, 3, 6 only",
+      "All factors of 36",
+      "Only 1 and 12"
+    ],
+    "answerIndex": 0,
+    "reason": "Shortcut: if a divides b, then common factors of a and b = all factors of a."
+  },
+  {
+    "id": "c4_ch2_q147",
+    "qNum": 147,
+    "question": "What is the GREATEST common factor of 20, 48, and 56?",
+    "options": [
+      "1",
+      "4",
+      "8",
+      "2"
+    ],
+    "answerIndex": 1,
+    "reason": "Common factors of 20, 48, 56 = 1, 2, 4 → greatest is 4."
+  },
+  {
+    "id": "c4_ch2_q148",
+    "qNum": 148,
+    "question": "What is the THIRD common factor of 6 and 8?",
+    "options": [
+      "4",
+      "24",
+      "Does not exist (6 and 8 have only two common factors: 1 and 2)",
+      "6"
+    ],
+    "answerIndex": 2,
+    "reason": "Common factors of 6 and 8 = 1, 2 (only 2 common factors; ETEA CT CBT 2025 #67!)."
+  },
+  {
+    "id": "c4_ch2_q149",
+    "qNum": 149,
+    "question": "The first common multiple of two distinct prime numbers (such as 5 and 7) is ALWAYS equal to:",
+    "options": [
+      "The larger prime",
+      "1",
+      "Their sum",
+      "Their product"
+    ],
+    "answerIndex": 3,
+    "reason": "Distinct primes share no factor > 1, so LCM(p, q) = p × q (ETEA CT DIK 2022 #2!)."
+  },
+  {
+    "id": "c4_ch2_q150",
+    "qNum": 150,
+    "question": "If the first common multiple of two numbers is 18, what is their FOURTH common multiple?",
+    "options": [
+      "72",
+      "36",
+      "90",
+      "54"
+    ],
+    "answerIndex": 0,
+    "reason": "k-th common multiple = k × (first common multiple) → 4 × 18 = 72."
+  },
+  {
+    "id": "c4_ch2_q151",
+    "qNum": 151,
+    "question": "If one number divides another number completely (e.g., 7 divides 28), what is their FIRST common multiple?",
+    "options": [
+      "The smaller number (7)",
+      "The larger number (28)",
+      "Their product (196)",
+      "1"
+    ],
+    "answerIndex": 1,
+    "reason": "Since 28 is a multiple of both 7 and 28, the first common multiple is 28."
+  },
+  {
+    "id": "c4_ch2_q152",
+    "qNum": 152,
+    "question": "Find the SECOND common multiple of 9, 12, and 15.",
+    "options": [
+      "180",
+      "270",
+      "360",
+      "540"
+    ],
+    "answerIndex": 2,
+    "reason": "First common multiple (LCM) = 180 → 2nd = 2 × 180 = 360."
+  },
+  {
+    "id": "c4_ch2_q153",
+    "qNum": 153,
+    "question": "Which of the following is NOT a common multiple of 6 and 9?",
+    "options": [
+      "36",
+      "18",
+      "54",
+      "45"
+    ],
+    "answerIndex": 3,
+    "reason": "Common multiples of 6 and 9 are multiples of 18 (18, 36, 54, ...); 45 is not divisible by 6."
+  },
+  {
+    "id": "c4_ch2_q154",
+    "qNum": 154,
+    "question": "Two bells ring every 12 minutes and 18 minutes. If they ring together at 9:00 AM, after how many minutes will they next ring together?",
+    "options": [
+      "36 minutes",
+      "6 minutes",
+      "24 minutes",
+      "72 minutes"
+    ],
+    "answerIndex": 0,
+    "reason": "Next simultaneous ring = first common multiple of 12 and 18 = 36 minutes."
+  },
+  {
+    "id": "c4_ch2_q155",
+    "qNum": 155,
+    "question": "A whole number is divisible by 6 if and only if it is divisible by:",
+    "options": [
+      "Both 3 and 5",
+      "Both 2 and 3",
+      "Both 2 and 4",
+      "Either 2 or 3"
+    ],
+    "answerIndex": 1,
+    "reason": "Standard rule: since 2 and 3 are co-prime and 2 × 3 = 6, divisibility by 6 requires BOTH 2 and 3."
+  },
+  {
+    "id": "c4_ch2_q156",
+    "qNum": 156,
+    "question": "Which of the following numbers is divisible by 6?",
+    "options": [
+      "4,328",
+      "4,322",
+      "4,326",
+      "4,323"
+    ],
+    "answerIndex": 2,
+    "reason": "4,326 is even AND 4+3+2+6 = 15 (÷3); 4,323 is odd; 4,322 & 4,328 fail ÷3."
+  },
+  {
+    "id": "c4_ch2_q157",
+    "qNum": 157,
+    "question": "Which of the following numbers is NOT divisible by 6?",
+    "options": [
+      "5,124",
+      "6,318",
+      "7,410",
+      "5,127"
+    ],
+    "answerIndex": 3,
+    "reason": "5,127 is divisible by 3 (sum 15) but is ODD (not divisible by 2), so not divisible by 6."
+  },
+  {
+    "id": "c4_ch2_q158",
+    "qNum": 158,
+    "question": "Find the SMALLEST digit □ so that 3,4□2 is divisible by 6.",
+    "options": [
+      "0",
+      "3",
+      "2",
+      "6"
+    ],
+    "answerIndex": 0,
+    "reason": "Already ends in 2 (even); 3 + 4 + 0 + 2 = 9 (÷3) → smallest digit is 0."
+  },
+  {
+    "id": "c4_ch2_q159",
+    "qNum": 159,
+    "question": "Find the ONLY digit □ so that 8,51□ is divisible by 6.",
+    "options": [
+      "6",
+      "4",
+      "8",
+      "2"
+    ],
+    "answerIndex": 1,
+    "reason": "Must be even (0,2,4,6,8); 8+5+1 = 14 → 14+4 = 18 (÷3), so □ = 4 (only even choice giving ÷3)."
+  },
+  {
+    "id": "c4_ch2_q160",
+    "qNum": 160,
+    "question": "If a number is divisible by 6 and 5, it must also be divisible by:",
+    "options": [
+      "Only 15",
+      "Only 10",
+      "2, 3, 5, and 10 (i.e., 30)",
+      "4 and 10"
+    ],
+    "answerIndex": 2,
+    "reason": "Divisible by 6 → divisible by 2 & 3; combined with 5 → divisible by 2, 3, 5, and 10 (LCM = 30)."
+  }
+]

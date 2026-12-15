@@ -1,0 +1,13 @@
+# Source PDFs (local only — not pushed to GitHub Pages)
+pdfs/
+*.pdf
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db

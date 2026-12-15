@@ -1,0 +1,2225 @@
+[
+  {
+    "id": "c4_ch4_q1",
+    "qNum": 1,
+    "question": "In our house there is a pool. It covers 1/100 of the house. What is another way of writing this common fraction?",
+    "options": [
+      "0.01",
+      "0.1",
+      "0.001",
+      "1.00"
+    ],
+    "answerIndex": 0,
+    "reason": "1/100 has 2 zeros in denominator → 0.01 (one hundredth)."
+  },
+  {
+    "id": "c4_ch4_q2",
+    "qNum": 2,
+    "question": "There is one out of 10 Math books in the library. How can we write it in fraction form?",
+    "options": [
+      "1/100",
+      "0.01",
+      "10/1",
+      "1/10"
+    ],
+    "answerIndex": 3,
+    "reason": "1 out of 10 parts = 1/10 (which equals 0.1 in decimal)."
+  },
+  {
+    "id": "c4_ch4_q3",
+    "qNum": 3,
+    "question": "The word 'decimal' comes from the Latin word 'decimus', which means:",
+    "options": [
+      "Thousandth part",
+      "Tenth part",
+      "Whole part",
+      "Hundredth part"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Fact (p. 72): 'decimus' means tenth part."
+  },
+  {
+    "id": "c4_ch4_q4",
+    "qNum": 4,
+    "question": "In the decimal number 0.1, the digit '0' on the left of the decimal point represents the:",
+    "options": [
+      "Whole number part",
+      "Hundredths part",
+      "Fractional part",
+      "Tenths part"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 72 diagram: 0 = whole number, '.' = decimal point, 1 = fractional part."
+  },
+  {
+    "id": "c4_ch4_q5",
+    "qNum": 5,
+    "question": "A flower bed covers 3/100 of a yard. How is this fraction written as a decimal?",
+    "options": [
+      "0.003",
+      "0.3",
+      "0.03",
+      "3.00"
+    ],
+    "answerIndex": 2,
+    "reason": "3/100 = 0.03 (2 decimal places)."
+  },
+  {
+    "id": "c4_ch4_q6",
+    "qNum": 6,
+    "question": "There are 4 out of 10 Science books on a shelf. How is this written in decimal form?",
+    "options": [
+      "4.0",
+      "0.4",
+      "0.04",
+      "0.004"
+    ],
+    "answerIndex": 1,
+    "reason": "4/10 = 0.4 (four tenths)."
+  },
+  {
+    "id": "c4_ch4_q7",
+    "qNum": 7,
+    "question": "In a 10-part shape where 3 out of 10 equal parts are coloured, how do we express the non-coloured parts in decimals?",
+    "options": [
+      "7.0",
+      "0.3",
+      "0.7",
+      "0.07"
+    ],
+    "answerIndex": 2,
+    "reason": "10 − 3 = 7 non-coloured parts out of 10 → 7/10 = 0.7."
+  },
+  {
+    "id": "c4_ch4_q8",
+    "qNum": 8,
+    "question": "Ahmer solves 89 MCQs out of 100, in a test. Write it in decimals.",
+    "options": [
+      "0.98",
+      "0.89",
+      "8.9",
+      "0.089"
+    ],
+    "answerIndex": 1,
+    "reason": "89/100 = 0.89 (2 decimal places)."
+  },
+  {
+    "id": "c4_ch4_q9",
+    "qNum": 9,
+    "question": "Write the hundredth part of one thousand in decimals. (Textbook intent: 100 parts out of 1,000)",
+    "options": [
+      "0.100 (or 0.1)",
+      "0.001",
+      "0.01",
+      "1.00"
+    ],
+    "answerIndex": 0,
+    "reason": "verify: Under Thousandths (p. 74), intended as 100/1,000 = 0.100 = 0.1 (literal '1/100 of 1,000' equals 10)."
+  },
+  {
+    "id": "c4_ch4_q10",
+    "qNum": 10,
+    "question": "If we divide a square shape into 100 equal parts and colour one part, how is it represented in decimals and read aloud?",
+    "options": [
+      "1.01 (one point zero one)",
+      "0.001 (zero point zero zero one)",
+      "0.1 (zero point one)",
+      "0.01 (zero point zero one)"
+    ],
+    "answerIndex": 3,
+    "reason": "1 out of 100 parts = 1/100 = 0.01, read as 'zero point zero one' (p. 73)."
+  },
+  {
+    "id": "c4_ch4_q11",
+    "qNum": 11,
+    "question": "If we divide a cube shape into 1,000 equal parts and colour one part, how is it represented in decimals?",
+    "options": [
+      "0.0001",
+      "0.1",
+      "0.001",
+      "0.01"
+    ],
+    "answerIndex": 2,
+    "reason": "1 out of 1,000 parts = 1/1,000 = 0.001 (ETEA PET 27-04-2025 #17!)."
+  },
+  {
+    "id": "c4_ch4_q12",
+    "qNum": 12,
+    "question": "How many thousandths make one tenth (0.1)?",
+    "options": [
+      "1 thousandth",
+      "100 thousandths",
+      "1,000 thousandths",
+      "10 thousandths"
+    ],
+    "answerIndex": 1,
+    "reason": "100/1,000 = 1/10 = 0.1."
+  },
+  {
+    "id": "c4_ch4_q13",
+    "qNum": 13,
+    "question": "In a 100-square grid, 77 equal parts are coloured. What decimal represents the UNCOLOURED parts?",
+    "options": [
+      "0.23",
+      "0.77",
+      "0.33",
+      "0.023"
+    ],
+    "answerIndex": 0,
+    "reason": "100 − 77 = 23 uncoloured parts → 23/100 = 0.23."
+  },
+  {
+    "id": "c4_ch4_q14",
+    "qNum": 14,
+    "question": "Bilal answered 93 out of 100 MCQs correctly. What decimal represents the MCQs he did NOT answer correctly?",
+    "options": [
+      "0.007",
+      "0.93",
+      "0.7",
+      "0.07"
+    ],
+    "answerIndex": 3,
+    "reason": "100 − 93 = 7 out of 100 → 7/100 = 0.07."
+  },
+  {
+    "id": "c4_ch4_q15",
+    "qNum": 15,
+    "question": "Which decimal represents 25 parts out of 1,000 equal parts of a cube?",
+    "options": [
+      "0.25",
+      "2.5",
+      "0.025",
+      "0.0025"
+    ],
+    "answerIndex": 2,
+    "reason": "25/1,000 = 0.025 (3 decimal places)."
+  },
+  {
+    "id": "c4_ch4_q16",
+    "qNum": 16,
+    "question": "Write 4 kg 987 g in decimals.",
+    "options": [
+      "49.87 kg",
+      "4.0987 kg",
+      "0.4987 kg",
+      "4.987 kg"
+    ],
+    "answerIndex": 3,
+    "reason": "1 kg = 1,000 g → 987 g = 987/1,000 kg = 0.987 kg → 4 + 0.987 = 4.987 kg."
+  },
+  {
+    "id": "c4_ch4_q17",
+    "qNum": 17,
+    "question": "Express 200.149 in expanded form.",
+    "options": [
+      "200 + 0.01 + 0.004 + 0.0009",
+      "200 + 1 + 0.4 + 0.09",
+      "200 + 0.1 + 0.04 + 0.009",
+      "20 + 0.1 + 0.04 + 0.009"
+    ],
+    "answerIndex": 2,
+    "reason": "2×100 + 0×10 + 0×1 + 1×0.1 + 4×0.01 + 9×0.001 = 200 + 0.1 + 0.04 + 0.009."
+  },
+  {
+    "id": "c4_ch4_q18",
+    "qNum": 18,
+    "question": "Write the place value of the coloured digit 8 in 45.987.",
+    "options": [
+      "80 (8 tens)",
+      "0.08 (8 hundredths)",
+      "0.8 (8 tenths)",
+      "0.008 (8 thousandths)"
+    ],
+    "answerIndex": 1,
+    "reason": "8 is in the 2nd decimal place (hundredths) → 8 × 0.01 = 0.08 (ETEA CT CBT 2025 #40!)."
+  },
+  {
+    "id": "c4_ch4_q19",
+    "qNum": 19,
+    "question": "In Hashim's daily distance of 1.75 km, what is the expanded form of 1.75?",
+    "options": [
+      "1 + 7/10 + 5/100",
+      "1 + 7/10 + 5/1000",
+      "10 + 7/10 + 5/100",
+      "1 + 7/100 + 5/10"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 75: 1 ones + 7 tenths + 5 hundredths = 1 + 0.7 + 0.05 = 1 + 7/10 + 5/100."
+  },
+  {
+    "id": "c4_ch4_q20",
+    "qNum": 20,
+    "question": "In the decimal number 21.304, what is the place value of the digit 4?",
+    "options": [
+      "0.4 (4 tenths)",
+      "0.04 (4 hundredths)",
+      "4 (4 ones)",
+      "0.004 (4 thousandths)"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 76: 4 is in the thousandths place → 4 × 0.001 = 0.004."
+  },
+  {
+    "id": "c4_ch4_q21",
+    "qNum": 21,
+    "question": "In Exercise 1 Q4c (99.999), what is the difference between the place value of 9 in the tenths place and 9 in the hundredths place?",
+    "options": [
+      "0.90",
+      "0.09",
+      "0.81",
+      "8.1"
+    ],
+    "answerIndex": 2,
+    "reason": "0.9 − 0.09 = 0.81."
+  },
+  {
+    "id": "c4_ch4_q22",
+    "qNum": 22,
+    "question": "Write 6 kg 45 g in kilograms using decimals.",
+    "options": [
+      "60.45 kg",
+      "6.045 kg",
+      "6.45 kg",
+      "6.450 kg"
+    ],
+    "answerIndex": 1,
+    "reason": "45 g = 45/1,000 kg = 0.045 kg → 6.045 kg (do not drop the tenths zero!)."
+  },
+  {
+    "id": "c4_ch4_q23",
+    "qNum": 23,
+    "question": "Which decimal number has the expanded form 30 + 5 + 0.0 + 0.08 + 0.002?",
+    "options": [
+      "35.082",
+      "35.82",
+      "305.082",
+      "35.802"
+    ],
+    "answerIndex": 0,
+    "reason": "35 + 0/10 + 8/100 + 2/1,000 = 35.082."
+  },
+  {
+    "id": "c4_ch4_q24",
+    "qNum": 24,
+    "question": "In 78.808, how many times greater is the place value of the tenths digit 8 than the thousandths digit 8?",
+    "options": [
+      "1,000 times",
+      "10 times",
+      "2 times",
+      "100 times"
+    ],
+    "answerIndex": 3,
+    "reason": "0.8 ÷ 0.008 = 100 times."
+  },
+  {
+    "id": "c4_ch4_q25",
+    "qNum": 25,
+    "question": "A circle is divided into 10 equal sectors (Ex 1 Q3a). To show the decimal 0.2, how many sectors should be left UNCOLOURED?",
+    "options": [
+      "8 sectors",
+      "2 sectors",
+      "7 sectors",
+      "5 sectors"
+    ],
+    "answerIndex": 0,
+    "reason": "0.2 = 2/10 coloured → 10 − 2 = 8 sectors uncoloured."
+  },
+  {
+    "id": "c4_ch4_q26",
+    "qNum": 26,
+    "question": "About 95 out of 100 patients were recovering from the corona virus in Pakistan. Write it in decimals?",
+    "options": [
+      "0.59",
+      "0.95",
+      "0.095",
+      "9.5"
+    ],
+    "answerIndex": 1,
+    "reason": "95/100 = 0.95 (count 2 digits from right to left)."
+  },
+  {
+    "id": "c4_ch4_q27",
+    "qNum": 27,
+    "question": "Asad's teacher divided the students in groups of 5. Out of these 5 students, 2 participated in a game. Represent this in decimals.",
+    "options": [
+      "0.4",
+      "0.25",
+      "0.2",
+      "0.5"
+    ],
+    "answerIndex": 0,
+    "reason": "2/5 = (2×2)/(5×2) = 4/10 = 0.4."
+  },
+  {
+    "id": "c4_ch4_q28",
+    "qNum": 28,
+    "question": "Represent 12/500 in decimals.",
+    "options": [
+      "0.204",
+      "0.24",
+      "0.0024",
+      "0.024"
+    ],
+    "answerIndex": 3,
+    "reason": "12/500 = (12×2)/(500×2) = 24/1,000 = 0.024 (ETEA PST Mardan 2025 #2!)."
+  },
+  {
+    "id": "c4_ch4_q29",
+    "qNum": 29,
+    "question": "Amar has Rs. 1,000 and buys a toy for Rs. 299. Write the amount LEFT with him as a decimal fraction of Rs. 1,000.",
+    "options": [
+      "0.709",
+      "0.71",
+      "0.701",
+      "0.299"
+    ],
+    "answerIndex": 2,
+    "reason": "Left = 1,000 − 299 = 701 → 701/1,000 = 0.701."
+  },
+  {
+    "id": "c4_ch4_q30",
+    "qNum": 30,
+    "question": "To convert 4/25 into a decimal using equivalent fractions, we multiply both numerator and denominator by:",
+    "options": [
+      "2 (to get 8/50)",
+      "4 (to get 16/100 = 0.16)",
+      "10 (to get 40/250)",
+      "5 (to get 20/125)"
+    ],
+    "answerIndex": 1,
+    "reason": "25 × 4 = 100 → (4×4)/(25×4) = 16/100 = 0.16."
+  },
+  {
+    "id": "c4_ch4_q31",
+    "qNum": 31,
+    "question": "Which of the following fractions from Exercise 2 Q1 equals 1.88?",
+    "options": [
+      "47/25",
+      "188/10",
+      "47/250",
+      "47/50"
+    ],
+    "answerIndex": 0,
+    "reason": "47/25 = (47×4)/(25×4) = 188/100 = 1.88 (ETEA TT Malakand 2025 #32!)."
+  },
+  {
+    "id": "c4_ch4_q32",
+    "qNum": 32,
+    "question": "In a school test, 7 out of 1,000 students scored full marks. Express this as a decimal.",
+    "options": [
+      "0.7",
+      "0.0007",
+      "0.07",
+      "0.007"
+    ],
+    "answerIndex": 3,
+    "reason": "7/1,000 has 3 zeros → pad 2 leading zeros → 0.007."
+  },
+  {
+    "id": "c4_ch4_q33",
+    "qNum": 33,
+    "question": "Convert 9/25 into a decimal.",
+    "options": [
+      "0.925",
+      "0.036",
+      "0.36",
+      "0.45"
+    ],
+    "answerIndex": 2,
+    "reason": "9/25 = (9×4)/(25×4) = 36/100 = 0.36."
+  },
+  {
+    "id": "c4_ch4_q34",
+    "qNum": 34,
+    "question": "Express 7/250 as a decimal.",
+    "options": [
+      "0.0028",
+      "0.028",
+      "0.28",
+      "0.07"
+    ],
+    "answerIndex": 1,
+    "reason": "7/250 = (7×4)/(250×4) = 28/1,000 = 0.028."
+  },
+  {
+    "id": "c4_ch4_q35",
+    "qNum": 35,
+    "question": "The highest temperature of Multan is 44.1 °C. What will be this temperature in fraction form?",
+    "options": [
+      "44 1/100",
+      "441/100",
+      "441/10 (or 44 1/10)",
+      "441/1000"
+    ],
+    "answerIndex": 2,
+    "reason": "1 decimal place → denominator 10 → 44.1 = 441/10 = 44 1/10."
+  },
+  {
+    "id": "c4_ch4_q36",
+    "qNum": 36,
+    "question": "Convert 7.74 into a common fraction in simplest form (p. 80 Try It!).",
+    "options": [
+      "387/100",
+      "774/10",
+      "77/10",
+      "387/50"
+    ],
+    "answerIndex": 3,
+    "reason": "7.74 = 774/100; divide by 2 → 387/50 (= 7 37/50)."
+  },
+  {
+    "id": "c4_ch4_q37",
+    "qNum": 37,
+    "question": "Convert 4.625 into a mixed number in simplest form.",
+    "options": [
+      "4 5/8",
+      "4 625/100",
+      "4 5/4",
+      "4 3/8"
+    ],
+    "answerIndex": 0,
+    "reason": "0.625 = 625/1000 = 5/8 → 4 5/8."
+  },
+  {
+    "id": "c4_ch4_q38",
+    "qNum": 38,
+    "question": "Which decimal equals 17/25 when converted to simplest fraction form (Ex 2 Q2e)?",
+    "options": [
+      "0.72",
+      "0.68",
+      "0.34",
+      "0.17"
+    ],
+    "answerIndex": 1,
+    "reason": "17/25 = 68/100 = 0.68."
+  },
+  {
+    "id": "c4_ch4_q39",
+    "qNum": 39,
+    "question": "Ali has 2.98 kilograms of sugar and 1.09 kilograms of rice. What is the total amount of sugar and rice that he has?",
+    "options": [
+      "4.17 kg",
+      "3.07 kg",
+      "4.07 kg",
+      "3.97 kg"
+    ],
+    "answerIndex": 2,
+    "reason": "2.98 + 1.09 = 4.07 kg (carry 1 from hundredths and 1 from tenths)."
+  },
+  {
+    "id": "c4_ch4_q40",
+    "qNum": 40,
+    "question": "If the sum of two decimals is 12.8 then find the first decimal fraction if the second decimal fraction is 7.9.",
+    "options": [
+      "20.7",
+      "4.9",
+      "5.9",
+      "4.1"
+    ],
+    "answerIndex": 1,
+    "reason": "12.8 − 7.9 = 4.9."
+  },
+  {
+    "id": "c4_ch4_q41",
+    "qNum": 41,
+    "question": "Solve: 78.9 − 7.84",
+    "options": [
+      "71.06",
+      "71.16",
+      "71.14",
+      "0.05"
+    ],
+    "answerIndex": 0,
+    "reason": "Pad 78.9 as 78.90 → 78.90 − 7.84 = 71.06."
+  },
+  {
+    "id": "c4_ch4_q42",
+    "qNum": 42,
+    "question": "Soil contains 0.45 units of minerals and 0.25 units of water. What is the total quantity of both, and which is NOT equivalent to it?",
+    "options": [
+      "0.60 units; 0.6 is NOT equivalent",
+      "0.75 units; 0.750 is NOT equivalent",
+      "0.70 units; 0.7 is NOT equivalent",
+      "0.70 units; 0.07 is NOT equivalent"
+    ],
+    "answerIndex": 3,
+    "reason": "0.45 + 0.25 = 0.70 = 0.7 (trailing zero does not change value; 0.07 is ten times smaller)."
+  },
+  {
+    "id": "c4_ch4_q43",
+    "qNum": 43,
+    "question": "The temperature of Karachi in January is 20.8 °C and in June it is 40.1 °C. Which month is colder and by how much?",
+    "options": [
+      "January, by 20.7 °C",
+      "January, by 20.3 °C",
+      "January, by 19.3 °C",
+      "June, by 19.3 °C"
+    ],
+    "answerIndex": 2,
+    "reason": "40.1 − 20.8 = 19.3 °C; January has the lower temperature."
+  },
+  {
+    "id": "c4_ch4_q44",
+    "qNum": 44,
+    "question": "The mass of apples is 38.9 kg and the mass of guavas is 42.6 kg (Ex 3 Q4). Find BOTH their difference and their total mass.",
+    "options": [
+      "Difference: 4.7 kg; Total: 81.5 kg",
+      "Difference: 3.7 kg; Total: 81.5 kg",
+      "Difference: 3.7 kg; Total: 80.5 kg",
+      "Difference: 4.3 kg; Total: 81.5 kg"
+    ],
+    "answerIndex": 1,
+    "reason": "42.6 − 38.9 = 3.7 kg; 38.9 + 42.6 = 81.5 kg."
+  },
+  {
+    "id": "c4_ch4_q45",
+    "qNum": 45,
+    "question": "Nadia bought 3.85 kg of flour and 2.47 kg of lentils. What is the total mass?",
+    "options": [
+      "6.32 kg",
+      "6.42 kg",
+      "5.32 kg",
+      "6.22 kg"
+    ],
+    "answerIndex": 0,
+    "reason": "3.85 + 2.47 = 6.32 kg."
+  },
+  {
+    "id": "c4_ch4_q46",
+    "qNum": 46,
+    "question": "Two ribbons measure 34.6 cm and 51.2 cm. What is the difference between their lengths?",
+    "options": [
+      "17.6 cm",
+      "16.4 cm",
+      "17.4 cm",
+      "16.6 cm"
+    ],
+    "answerIndex": 3,
+    "reason": "51.2 − 34.6 = 16.6 cm."
+  },
+  {
+    "id": "c4_ch4_q47",
+    "qNum": 47,
+    "question": "Zubair bought chocolates for Rs. 45.7 and candies for Rs. 10.2. If he gave a Rs. 100 note, how much change did he receive?",
+    "options": [
+      "Rs. 45.1",
+      "Rs. 44.9",
+      "Rs. 44.1",
+      "Rs. 55.9"
+    ],
+    "answerIndex": 2,
+    "reason": "Total spent = 45.7 + 10.2 = 55.9; Change = 100.0 − 55.9 = Rs. 44.1."
+  },
+  {
+    "id": "c4_ch4_q48",
+    "qNum": 48,
+    "question": "The length of a rice grain is 0.9 centimetres. What are the lengths of 10, 100 and 1,000 such grains of rice respectively?",
+    "options": [
+      "90 cm, 900 cm, 9,000 cm",
+      "9 cm, 99 cm, 999 cm",
+      "0.09 cm, 0.009 cm, 0.0009 cm",
+      "9 cm, 90 cm, 900 cm"
+    ],
+    "answerIndex": 3,
+    "reason": "0.9×10 = 9 cm; 0.9×100 = 90 cm; 0.9×1,000 = 900 cm (p. 84)."
+  },
+  {
+    "id": "c4_ch4_q49",
+    "qNum": 49,
+    "question": "The length of a rice grain is 0.9 cm. If Sameer has 10, 100 and 1,000 grains altogether, what is the COMBINED total length of all the grains?",
+    "options": [
+      "999 cm",
+      "900 cm",
+      "1,099 cm",
+      "990 cm"
+    ],
+    "answerIndex": 0,
+    "reason": "9 + 90 + 900 = 999 cm (exact ETEA PST Hazara 2025 #57 twist!)."
+  },
+  {
+    "id": "c4_ch4_q50",
+    "qNum": 50,
+    "question": "One bead is 0.7 cm long. What is the combined length of 10, 100, and 1,000 such beads?",
+    "options": [
+      "700 cm",
+      "777 cm",
+      "7,770 cm",
+      "770 cm"
+    ],
+    "answerIndex": 1,
+    "reason": "7 + 70 + 700 = 777 cm."
+  },
+  {
+    "id": "c4_ch4_q51",
+    "qNum": 51,
+    "question": "A bus covers 8.5km when it travels between two towns. It takes five rounds in a day. How many kilometers does it travel?",
+    "options": [
+      "425 km",
+      "40.5 km",
+      "42.5 km",
+      "41.5 km"
+    ],
+    "answerIndex": 2,
+    "reason": "8.5 × 5 = 42.5 km (1 decimal place)."
+  },
+  {
+    "id": "c4_ch4_q52",
+    "qNum": 52,
+    "question": "A tailor uses 2.5 m of cloth to make a shirt. How much cloth will he use to make 8 such shirts?",
+    "options": [
+      "2.0 m",
+      "20 m",
+      "200 m",
+      "16.5 m"
+    ],
+    "answerIndex": 1,
+    "reason": "2.5 × 8 = 20.0 = 20 m."
+  },
+  {
+    "id": "c4_ch4_q53",
+    "qNum": 53,
+    "question": "Ahmad runs 1.7 km daily. How many kilometres will he run in one week (7 days)?",
+    "options": [
+      "12.9 km",
+      "119 km",
+      "10.9 km",
+      "11.9 km"
+    ],
+    "answerIndex": 3,
+    "reason": "1 week = 7 days → 1.7 × 7 = 11.9 km."
+  },
+  {
+    "id": "c4_ch4_q54",
+    "qNum": 54,
+    "question": "Saba uses 9.8 ml of oil per cake (Ex 4 Q4). How much oil does she use for 10 cakes?",
+    "options": [
+      "0.98 ml",
+      "9.80 ml",
+      "98 ml",
+      "980 ml"
+    ],
+    "answerIndex": 2,
+    "reason": "9.8 × 10 = 98 ml (shift decimal 1 place right)."
+  },
+  {
+    "id": "c4_ch4_q55",
+    "qNum": 55,
+    "question": "A jogger runs 2.4 km every day. How far does he run in 9 days?",
+    "options": [
+      "21.6 km",
+      "20.6 km",
+      "216 km",
+      "18.6 km"
+    ],
+    "answerIndex": 0,
+    "reason": "2.4 × 9 = 21.6 km."
+  },
+  {
+    "id": "c4_ch4_q56",
+    "qNum": 56,
+    "question": "Calculate 9.8 × 9 (Ex 4 Q2f).",
+    "options": [
+      "882",
+      "89.2",
+      "87.2",
+      "88.2"
+    ],
+    "answerIndex": 3,
+    "reason": "98 × 9 = 882 → 1 decimal place → 88.2."
+  },
+  {
+    "id": "c4_ch4_q57",
+    "qNum": 57,
+    "question": "Komal divides 6.6 kg apples in 3 baskets. How many kilograms of apples are in each basket?",
+    "options": [
+      "2.2 kg",
+      "22 kg",
+      "0.22 kg",
+      "3.3 kg"
+    ],
+    "answerIndex": 0,
+    "reason": "6.6 ÷ 3 = 2.2 kg."
+  },
+  {
+    "id": "c4_ch4_q58",
+    "qNum": 58,
+    "question": "Which three 1-decimal-place numbers, when divided by 4, give 1.2, 0.2 and 0.4 respectively (p. 87 Try It!)?",
+    "options": [
+      "4.8, 8.0 and 1.6",
+      "4.8, 0.8 and 1.6",
+      "48, 8 and 16",
+      "0.3, 0.05 and 0.1"
+    ],
+    "answerIndex": 1,
+    "reason": "Multiply each quotient by 4: 1.2×4=4.8, 0.2×4=0.8, 0.4×4=1.6."
+  },
+  {
+    "id": "c4_ch4_q59",
+    "qNum": 59,
+    "question": "Maham divides a 9.5 m ribbon into 5 equal pieces. If instead she divides a 7.2 m rope into 4 equal pieces (Ex 4 Q6a), how much shorter is the rope piece than the ribbon piece?",
+    "options": [
+      "1.8 m",
+      "1.9 m",
+      "0.1 m",
+      "0.2 m"
+    ],
+    "answerIndex": 2,
+    "reason": "9.5÷5 = 1.9 m; 7.2÷4 = 1.8 m; difference = 1.9 − 1.8 = 0.1 m."
+  },
+  {
+    "id": "c4_ch4_q60",
+    "qNum": 60,
+    "question": "Ahmad solves 5 math questions in 8.5 minutes (Ex 4 Q7). At the same rate, how long will he take to solve 3 questions?",
+    "options": [
+      "1.7 minutes",
+      "5.4 minutes",
+      "4.5 minutes",
+      "5.1 minutes"
+    ],
+    "answerIndex": 3,
+    "reason": "1 question = 8.5 ÷ 5 = 1.7 min → 3 questions = 1.7 × 3 = 5.1 minutes."
+  },
+  {
+    "id": "c4_ch4_q61",
+    "qNum": 61,
+    "question": "Write 6,789 by rounding off to the nearest 10, 100 and 1,000 respectively.",
+    "options": [
+      "6,790; 6,800; 7,000",
+      "6,780; 6,700; 6,000",
+      "6,790; 6,800; 6,000",
+      "6,790; 6,700; 7,000"
+    ],
+    "answerIndex": 0,
+    "reason": "Ones=9≥5 → 6,790; Tens=8≥5 → 6,800; Hundreds=7≥5 → 7,000."
+  },
+  {
+    "id": "c4_ch4_q62",
+    "qNum": 62,
+    "question": "Round off 9,871 to the nearest 10, 100 and 1,000 respectively.",
+    "options": [
+      "9,880; 9,900; 10,000",
+      "9,870; 9,900; 9,000",
+      "9,870; 9,800; 9,000",
+      "9,870; 9,900; 10,000"
+    ],
+    "answerIndex": 3,
+    "reason": "Ones=1→9,870; Tens=7→9,900; Hundreds=8→9+1=10 thousand = 10,000."
+  },
+  {
+    "id": "c4_ch4_q63",
+    "qNum": 63,
+    "question": "When rounding 5,271 mango trees to the nearest 100, which digit do we inspect and what is the result?",
+    "options": [
+      "Hundreds digit (2 < 5) → 5,200",
+      "Tens digit (7 ≥ 5) → 5,300",
+      "Ones digit (1 < 5) → 5,270",
+      "Thousands digit (5 ≥ 5) → 6,000"
+    ],
+    "answerIndex": 1,
+    "reason": "To round to nearest 100, inspect the tens digit: 7 ≥ 5 → 5,300."
+  },
+  {
+    "id": "c4_ch4_q64",
+    "qNum": 64,
+    "question": "Which whole number from Exercise 5 Q1 gives the SAME result (3,500) when rounded to the nearest 10 AND to the nearest 100?",
+    "options": [
+      "3,498",
+      "3,549",
+      "3,489",
+      "3,450"
+    ],
+    "answerIndex": 0,
+    "reason": "3,498 → nearest 10 is 3,500 (carry-over from 9+1) and nearest 100 is 3,500."
+  },
+  {
+    "id": "c4_ch4_q65",
+    "qNum": 65,
+    "question": "Round off 4,545 to the nearest 10, 100 and 1,000 respectively (Ex 5 Q1h).",
+    "options": [
+      "4,540; 4,500; 4,000",
+      "4,550; 4,500; 4,000",
+      "4,550; 4,500; 5,000",
+      "4,550; 4,600; 5,000"
+    ],
+    "answerIndex": 2,
+    "reason": "Ones=5→4,550; Tens=4→4,500; Hundreds=5→5,000."
+  },
+  {
+    "id": "c4_ch4_q66",
+    "qNum": 66,
+    "question": "Round off 6.5 and 76.49 to the nearest whole number (Ex 5 Q2f, g).",
+    "options": [
+      "6 and 76",
+      "7 and 76",
+      "7 and 77",
+      "6 and 77"
+    ],
+    "answerIndex": 1,
+    "reason": "6.5 has tenths=5 → 7; 76.49 has tenths=4 < 5 → 76 (do NOT double-round from 9!)."
+  },
+  {
+    "id": "c4_ch4_q67",
+    "qNum": 67,
+    "question": "The children spend approximately 1.7 hours for the practical work of Science. Round off this time to the nearest whole number.",
+    "options": [
+      "1.5 hours",
+      "3 hours",
+      "2 hours",
+      "1 hour"
+    ],
+    "answerIndex": 2,
+    "reason": "Tenths digit is 7 ≥ 5 → 1.7 ≈ 2 hours."
+  },
+  {
+    "id": "c4_ch4_q68",
+    "qNum": 68,
+    "question": "Which set contains ONLY decimals that round off to 68 (p. 90 Try It!)?",
+    "options": [
+      "67.49, 68.01, 68.45",
+      "67.4, 68.1, 68.4",
+      "67.6, 68.5, 68.3",
+      "67.5, 68.2, 68.49"
+    ],
+    "answerIndex": 3,
+    "reason": "A decimal rounds to 68 iff 67.5 ≤ x < 68.5. Notice 68.5 rounds to 69 and 67.49 rounds to 67."
+  },
+  {
+    "id": "c4_ch4_q69",
+    "qNum": 69,
+    "question": "Which pair of 3-digit decimals (2 decimal places) has a product equal to 1 (p. 90 Try It!)?",
+    "options": [
+      "1.25 and 0.80",
+      "1.25 and 0.40",
+      "2.50 and 0.20",
+      "1.50 and 0.50"
+    ],
+    "answerIndex": 0,
+    "reason": "1.25 × 0.80 = 1.00 = 1 (also 2.50 × 0.40 = 1)."
+  },
+  {
+    "id": "c4_ch4_q70",
+    "qNum": 70,
+    "question": "The decimal is a fraction with the denominator as ________, 100 or 1,000.",
+    "options": [
+      "0",
+      "2",
+      "10",
+      "15"
+    ],
+    "answerIndex": 2,
+    "reason": "Review Q1a (p. 92) & Key Fact (p. 72): denominator 10, 100, or 1,000 → C (10)."
+  },
+  {
+    "id": "c4_ch4_q71",
+    "qNum": 71,
+    "question": "When we divide a shape into 10 equal parts, each part is called ________.",
+    "options": [
+      "hundredths",
+      "tenths",
+      "one",
+      "half"
+    ],
+    "answerIndex": 1,
+    "reason": "Review Q1b (p. 92): 1 out of 10 equal parts = tenths → B."
+  },
+  {
+    "id": "c4_ch4_q72",
+    "qNum": 72,
+    "question": "To add the decimals always _____ ones in ones, tenths in tenths and hundredths in hundredths.",
+    "options": [
+      "add",
+      "subtract",
+      "multiply",
+      "divide"
+    ],
+    "answerIndex": 0,
+    "reason": "Review Q1c (p. 92): align same place values and add → A."
+  },
+  {
+    "id": "c4_ch4_q73",
+    "qNum": 73,
+    "question": "When we multiply any decimal by 100, we move the decimal ________ place to the right.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "answerIndex": 1,
+    "reason": "Review Q1d (p. 92) & Key Fact (p. 84): × 100 shifts decimal 2 places right → B."
+  },
+  {
+    "id": "c4_ch4_q74",
+    "qNum": 74,
+    "question": "________ means to find such a number that is nearest to that number, but not exactly.",
+    "options": [
+      "Decimal",
+      "Fraction",
+      "Round off",
+      "Estimation"
+    ],
+    "answerIndex": 3,
+    "reason": "Review Q1e (p. 92) & Key Fact (p. 90) — verbatim ETEA PST Bannu Kohat 2022 #49! → D (Estimation)."
+  },
+  {
+    "id": "c4_ch4_q75",
+    "qNum": 75,
+    "question": "The mass of 4 boxes of pencils is 1.8 kilogram. What will be the mass of 1 box?",
+    "options": [
+      "0.4 kg",
+      "4.5 kg",
+      "0.42 kg",
+      "0.45 kg"
+    ],
+    "answerIndex": 3,
+    "reason": "verify: 1.80 ÷ 4 = 0.45 kg (produces 2 decimal places by annexing a trailing zero)."
+  },
+  {
+    "id": "c4_ch4_q76",
+    "qNum": 76,
+    "question": "Which of the following denominators does NOT directly define a decimal fraction?",
+    "options": [
+      "10",
+      "20",
+      "100",
+      "1,000"
+    ],
+    "answerIndex": 1,
+    "reason": "Decimal fractions have denominators 10, 100, 1,000 (powers of 10); 20 must first be converted to 100."
+  },
+  {
+    "id": "c4_ch4_q77",
+    "qNum": 77,
+    "question": "When we divide a shape into 1,000 equal parts, each part is called:",
+    "options": [
+      "Hundredths",
+      "Tenths",
+      "Thousands",
+      "Thousandths"
+    ],
+    "answerIndex": 3,
+    "reason": "1/1,000 = one thousandth (with '-ths', not 'thousands')."
+  },
+  {
+    "id": "c4_ch4_q78",
+    "qNum": 78,
+    "question": "In decimal subtraction (Key Fact, p. 83), we must always write the same place values in a column and subtract:",
+    "options": [
+      "Tenths from hundredths",
+      "The smaller decimal from the greater decimal",
+      "Ignoring the decimal points",
+      "The greater decimal from the smaller decimal"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Fact (p. 83): always subtract the smaller decimal fraction from the greater."
+  },
+  {
+    "id": "c4_ch4_q79",
+    "qNum": 79,
+    "question": "When multiplying a decimal by 100, we move the decimal point 2 places to the:",
+    "options": [
+      "Left",
+      "Down",
+      "Up",
+      "Right"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact ETEA CT Kohat 2025 #28 framing! Multiplying by 100 moves decimal 2 places to the right."
+  },
+  {
+    "id": "c4_ch4_q80",
+    "qNum": 80,
+    "question": "Which mathematical symbol is used in Unit 4 to show that a number has been rounded off (approximately equal to)?",
+    "options": [
+      "≠",
+      "≈",
+      "=",
+      "≡"
+    ],
+    "answerIndex": 1,
+    "reason": "pp. 88–90: 5,271 ≈ 5,270 and 1.7 ≈ 2 use the symbol ≈."
+  },
+  {
+    "id": "c4_ch4_q81",
+    "qNum": 81,
+    "question": "The capacity of a pack of juice is 3.4 litres (Review Q11a). What is the capacity of 7 such packs?",
+    "options": [
+      "23.8 litres",
+      "21.8 litres",
+      "24.8 litres",
+      "238 litres"
+    ],
+    "answerIndex": 0,
+    "reason": "3.4 × 7 = 23.8 litres."
+  },
+  {
+    "id": "c4_ch4_q82",
+    "qNum": 82,
+    "question": "A decimal number with 3 decimal places can always be written as a fraction with denominator:",
+    "options": [
+      "100",
+      "10",
+      "1,000",
+      "300"
+    ],
+    "answerIndex": 2,
+    "reason": "3 decimal places → thousandths → denominator 1,000."
+  },
+  {
+    "id": "c4_ch4_q83",
+    "qNum": 83,
+    "question": "When a square is divided into 100 equal parts, each part equals:",
+    "options": [
+      "0.01 (one hundredth)",
+      "0.001 (one thousandth)",
+      "0.1 (one tenth)",
+      "100 (one hundred)"
+    ],
+    "answerIndex": 0,
+    "reason": "1/100 = 0.01 = one hundredth."
+  },
+  {
+    "id": "c4_ch4_q84",
+    "qNum": 84,
+    "question": "What is the sum of 12.8 and 3.14 (Review Q4c)?",
+    "options": [
+      "15.22",
+      "44.2",
+      "15.94",
+      "15.84"
+    ],
+    "answerIndex": 2,
+    "reason": "Align decimal points: 12.80 + 3.14 = 15.94."
+  },
+  {
+    "id": "c4_ch4_q85",
+    "qNum": 85,
+    "question": "When we multiply a decimal by 1,000, we move the decimal point:",
+    "options": [
+      "3 places to the right",
+      "2 places to the right",
+      "3 places to the left",
+      "4 places to the right"
+    ],
+    "answerIndex": 0,
+    "reason": "1,000 has 3 zeros → move decimal 3 places to the right (p. 84)."
+  },
+  {
+    "id": "c4_ch4_q86",
+    "qNum": 86,
+    "question": "Which of the following is NOT in the Unit 4 Vocabulary list?",
+    "options": [
+      "round off",
+      "tenths",
+      "percentage",
+      "thousandths"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 91 Vocabulary: fractions, decimals, denominator, tenths, hundredths, whole numbers, round off, decimal places, thousandths."
+  },
+  {
+    "id": "c4_ch4_q87",
+    "qNum": 87,
+    "question": "Two wires measure 3.41 m and 7.56 m (Review Q10). What is the difference between their lengths?",
+    "options": [
+      "3.15 m",
+      "4.15 m",
+      "10.97 m",
+      "4.25 m"
+    ],
+    "answerIndex": 1,
+    "reason": "7.56 − 3.41 = 4.15 m."
+  },
+  {
+    "id": "c4_ch4_q88",
+    "qNum": 88,
+    "question": "The Latin word 'decimus' from which 'decimal' is derived means:",
+    "options": [
+      "One whole",
+      "Ten times",
+      "Tenth part",
+      "Hundredth part"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Fact (p. 72): 'decimus' means tenth part."
+  },
+  {
+    "id": "c4_ch4_q89",
+    "qNum": 89,
+    "question": "Which of the following statements about decimal numbers is INCORRECT?",
+    "options": [
+      "A decimal is an alternative way of writing a fraction",
+      "The decimal point separates the whole part from the fractional part",
+      "A decimal is a fraction with denominator 10, 100 or 1,000",
+      "The digits to the right of the decimal point form the whole number part"
+    ],
+    "answerIndex": 3,
+    "reason": "Digits to the LEFT of the decimal point form the whole number part; digits to the RIGHT form the fractional part."
+  },
+  {
+    "id": "c4_ch4_q90",
+    "qNum": 90,
+    "question": "How is 14.07 correctly read aloud?",
+    "options": [
+      "Fourteen point zero seven",
+      "One four point zero seven",
+      "Fourteen point zero seventy",
+      "Fourteen point seven"
+    ],
+    "answerIndex": 0,
+    "reason": "Read whole part normally, say 'point', then read each decimal digit individually."
+  },
+  {
+    "id": "c4_ch4_q91",
+    "qNum": 91,
+    "question": "In the decimal number 83.259, what is the fractional part?",
+    "options": [
+      "83",
+      "0.259 (259 thousandths)",
+      "83.2",
+      "259"
+    ],
+    "answerIndex": 1,
+    "reason": "Fractional part is the portion to the right of the decimal point: 0.259."
+  },
+  {
+    "id": "c4_ch4_q92",
+    "qNum": 92,
+    "question": "Which fraction is ALREADY in decimal-fraction form (denominator 10, 100, or 1,000)?",
+    "options": [
+      "37/200",
+      "37/500",
+      "37/1,000",
+      "37/250"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Fact (p. 72): denominator 10, 100, or 1,000."
+  },
+  {
+    "id": "c4_ch4_q93",
+    "qNum": 93,
+    "question": "If a decimal has NO whole number part and represents 9 hundredths, how is it written?",
+    "options": [
+      "9.00",
+      "0.009",
+      "0.9",
+      "0.09"
+    ],
+    "answerIndex": 3,
+    "reason": "Whole part = 0, tenths = 0, hundredths = 9 → 0.09."
+  },
+  {
+    "id": "c4_ch4_q94",
+    "qNum": 94,
+    "question": "What is the place value of 7 in 19.374?",
+    "options": [
+      "0.07 (7 hundredths)",
+      "0.007 (7 thousandths)",
+      "0.7 (7 tenths)",
+      "70"
+    ],
+    "answerIndex": 0,
+    "reason": "7 is in the second place after the decimal point (hundredths) → 7 × 0.01 = 0.07."
+  },
+  {
+    "id": "c4_ch4_q95",
+    "qNum": 95,
+    "question": "As you move ONE place to the right in a decimal place-value chart, the value of the place becomes:",
+    "options": [
+      "Half (÷ 2) of the previous place",
+      "One-tenth (÷ 10) of the previous place",
+      "Unchanged",
+      "Ten times (× 10) the previous place"
+    ],
+    "answerIndex": 1,
+    "reason": "Ones (1) → tenths (0.1) → hundredths (0.01) → thousandths (0.001): each step divides by 10."
+  },
+  {
+    "id": "c4_ch4_q96",
+    "qNum": 96,
+    "question": "In which of the following numbers does the digit 5 have the GREATEST place value?",
+    "options": [
+      "12.054",
+      "4.159",
+      "0.589",
+      "99.005"
+    ],
+    "answerIndex": 2,
+    "reason": "In 0.589, 5 is in tenths (0.5), which is greater than 0.05 and 0.005."
+  },
+  {
+    "id": "c4_ch4_q97",
+    "qNum": 97,
+    "question": "If 6 + 0.4 + □ + 0.008 = 6.498, what is the missing term □?",
+    "options": [
+      "0.009",
+      "9",
+      "0.9",
+      "0.09"
+    ],
+    "answerIndex": 3,
+    "reason": "9 is in the hundredths place → 9 × 0.01 = 0.09."
+  },
+  {
+    "id": "c4_ch4_q98",
+    "qNum": 98,
+    "question": "A number has 4 tens, 0 ones, 3 tenths, 0 hundredths, and 6 thousandths. What is the number?",
+    "options": [
+      "40.306",
+      "40.036",
+      "40.36",
+      "4.306"
+    ],
+    "answerIndex": 0,
+    "reason": "40 + 0 + 0.3 + 0.00 + 0.006 = 40.306."
+  },
+  {
+    "id": "c4_ch4_q99",
+    "qNum": 99,
+    "question": "What is the place value of 0 in the hundredths place of 21.304?",
+    "options": [
+      "100",
+      "0 (or 0.00)",
+      "0.01",
+      "0.1"
+    ],
+    "answerIndex": 1,
+    "reason": "0 × 0.01 = 0.00 = 0 (p. 76)."
+  },
+  {
+    "id": "c4_ch4_q100",
+    "qNum": 100,
+    "question": "Putting ____ at the extreme right of a decimal number does NOT change its value.",
+    "options": [
+      "A decimal point",
+      "One (1)",
+      "Zero (0)",
+      "Ten (10)"
+    ],
+    "answerIndex": 2,
+    "reason": "Standard rule (ETEA CT Kohat 2025 #26!): 0.6 = 0.60 = 0.600."
+  },
+  {
+    "id": "c4_ch4_q101",
+    "qNum": 101,
+    "question": "Which of the following decimals is NOT equivalent to 4.5?",
+    "options": [
+      "4.50",
+      "4.5000",
+      "4.500",
+      "4.05"
+    ],
+    "answerIndex": 3,
+    "reason": "Inserting a zero between '.' and '5' changes 5 tenths to 5 hundredths (4.05 ≠ 4.5)."
+  },
+  {
+    "id": "c4_ch4_q102",
+    "qNum": 102,
+    "question": "Which statement is TRUE?",
+    "options": [
+      "0.80 = 0.8",
+      "0.800 > 0.80",
+      "0.80 > 0.8",
+      "0.08 = 0.80"
+    ],
+    "answerIndex": 0,
+    "reason": "Trailing zeros at the right of a decimal do not alter value: 80/100 = 8/10 = 0.8."
+  },
+  {
+    "id": "c4_ch4_q103",
+    "qNum": 103,
+    "question": "How many hundredths are equal to 0.7?",
+    "options": [
+      "7 hundredths",
+      "70 hundredths",
+      "0.7 hundredths",
+      "700 hundredths"
+    ],
+    "answerIndex": 1,
+    "reason": "0.7 = 0.70 = 70/100 = 70 hundredths."
+  },
+  {
+    "id": "c4_ch4_q104",
+    "qNum": 104,
+    "question": "Which pair of decimals is equivalent?",
+    "options": [
+      "6.1 and 6.01",
+      "6.01 and 6.001",
+      "6.1 and 6.10",
+      "6.10 and 60.1"
+    ],
+    "answerIndex": 2,
+    "reason": "Only trailing zeros on the right preserve equality (Ex 2 Q2j: 6.10 = 6.1)."
+  },
+  {
+    "id": "c4_ch4_q105",
+    "qNum": 105,
+    "question": "In 0.405, removing WHICH zero changes the value of the number?",
+    "options": [
+      "Neither zero",
+      "A trailing zero added at the end (0.4050)",
+      "The leading zero before the decimal point (giving . 405)",
+      "The zero in the hundredths place (giving 0.45)"
+    ],
+    "answerIndex": 3,
+    "reason": "Removing the interior zero shifts 5 from thousandths to hundredths (0.45 ≠ 0.405)."
+  },
+  {
+    "id": "c4_ch4_q106",
+    "qNum": 106,
+    "question": "Convert 5/1,000 into a decimal (Ex 2 Q1b).",
+    "options": [
+      "0.005",
+      "0.5",
+      "0.0005",
+      "0.05"
+    ],
+    "answerIndex": 0,
+    "reason": "3 zeros in 1,000 → 3 decimal places → pad 2 leading zeros → 0.005."
+  },
+  {
+    "id": "c4_ch4_q107",
+    "qNum": 107,
+    "question": "Convert 606/1,000 into a decimal (Ex 2 Q1h).",
+    "options": [
+      "6.06",
+      "0.606",
+      "0.0606",
+      "60.6"
+    ],
+    "answerIndex": 1,
+    "reason": "Count 3 digits from right to left in 606 → 0.606."
+  },
+  {
+    "id": "c4_ch4_q108",
+    "qNum": 108,
+    "question": "Convert 80/1,000 into a decimal (Ex 2 Q1i).",
+    "options": [
+      "0.8",
+      "0.008",
+      "0.08",
+      "8.0"
+    ],
+    "answerIndex": 2,
+    "reason": "80/1,000 = 0.080 = 0.08."
+  },
+  {
+    "id": "c4_ch4_q109",
+    "qNum": 109,
+    "question": "If □/100 = 0.04, what is the missing numerator □?",
+    "options": [
+      "400",
+      "0.4",
+      "40",
+      "4"
+    ],
+    "answerIndex": 3,
+    "reason": "0.04 has 4 in hundredths → 4/100."
+  },
+  {
+    "id": "c4_ch4_q110",
+    "qNum": 110,
+    "question": "Which of the following conversions is INCORRECT?",
+    "options": [
+      "70/1,000 = 0.7",
+      "324/1,000 = 0.324",
+      "16/100 = 0.16",
+      "2/100 = 0.02"
+    ],
+    "answerIndex": 0,
+    "reason": "70/1,000 = 0.070 = 0.07, NOT 0.7 (Ex 1 Q1e trap!)."
+  },
+  {
+    "id": "c4_ch4_q111",
+    "qNum": 111,
+    "question": "According to Key Points, when converting a fraction with denominator 10, 100 or 1,000 to a decimal, we count digits in the numerator:",
+    "options": [
+      "After multiplying by 10",
+      "From right to left",
+      "From left to right",
+      "Starting from the middle"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Points (p. 78): Count zeros in denominator, count digits in numerator from right to left, then place decimal point."
+  },
+  {
+    "id": "c4_ch4_q112",
+    "qNum": 112,
+    "question": "Convert 15/200 into a decimal (Review Q2b).",
+    "options": [
+      "0.75",
+      "0.15",
+      "0.075",
+      "0.0075"
+    ],
+    "answerIndex": 2,
+    "reason": "Multiply by 5/5 → 75/1,000 = 0.075."
+  },
+  {
+    "id": "c4_ch4_q113",
+    "qNum": 113,
+    "question": "Convert 200/250 into a decimal (Review Q2e).",
+    "options": [
+      "0.25",
+      "0.08",
+      "0.85",
+      "0.8"
+    ],
+    "answerIndex": 3,
+    "reason": "Multiply by 4/4 → 800/1,000 = 0.8 (or 4/5 = 0.8)."
+  },
+  {
+    "id": "c4_ch4_q114",
+    "qNum": 114,
+    "question": "Convert 7/8 into a decimal (ETEA PET CBT 2025 #36 & #43).",
+    "options": [
+      "0.875",
+      "0.85",
+      "0.78",
+      "0.825"
+    ],
+    "answerIndex": 0,
+    "reason": "8 × 125 = 1,000 → (7×125)/1,000 = 875/1,000 = 0.875."
+  },
+  {
+    "id": "c4_ch4_q115",
+    "qNum": 115,
+    "question": "Convert 1/50 into a decimal (Ex 2 Q1j).",
+    "options": [
+      "0.5",
+      "0.02",
+      "0.2",
+      "0.002"
+    ],
+    "answerIndex": 1,
+    "reason": "1/50 = (1×2)/(50×2) = 2/100 = 0.02."
+  },
+  {
+    "id": "c4_ch4_q116",
+    "qNum": 116,
+    "question": "Which of the following fractions CANNOT be converted into a denominator of 10, 100, or 1,000 (does not terminate)?",
+    "options": [
+      "11/50",
+      "7/25",
+      "1/3",
+      "3/20"
+    ],
+    "answerIndex": 2,
+    "reason": "Denominator 3 has prime factor 3 (not 2 or 5), so 1/3 = 0.333... is non-terminating."
+  },
+  {
+    "id": "c4_ch4_q117",
+    "qNum": 117,
+    "question": "Convert 60/200 into a decimal (Ex 2 Q1g).",
+    "options": [
+      "0.03",
+      "0.6",
+      "3.0",
+      "0.3"
+    ],
+    "answerIndex": 3,
+    "reason": "60/200 = 30/100 = 0.3."
+  },
+  {
+    "id": "c4_ch4_q118",
+    "qNum": 118,
+    "question": "Convert 0.98 into a common fraction in simplest form (Ex 2 Q2h).",
+    "options": [
+      "49/50",
+      "98/10",
+      "49/100",
+      "9/8"
+    ],
+    "answerIndex": 0,
+    "reason": "0.98 = 98/100 = 49/50 (divide by 2)."
+  },
+  {
+    "id": "c4_ch4_q119",
+    "qNum": 119,
+    "question": "Convert 1.02 into an improper fraction in simplest form (Review Q3c).",
+    "options": [
+      "102/10",
+      "51/50",
+      "51/100",
+      "12/10"
+    ],
+    "answerIndex": 1,
+    "reason": "1.02 = 102/100 = 51/50."
+  },
+  {
+    "id": "c4_ch4_q120",
+    "qNum": 120,
+    "question": "Convert 5.5 into a mixed number in simplest form (Ex 2 Q2d).",
+    "options": [
+      "55/100",
+      "5 1/5",
+      "5 1/2",
+      "5 5/100"
+    ],
+    "answerIndex": 2,
+    "reason": "5.5 = 55/10 = 11/2 = 5 1/2."
+  },
+  {
+    "id": "c4_ch4_q121",
+    "qNum": 121,
+    "question": "Convert 2.04 into a mixed number in simplest form (Ex 2 Q2b).",
+    "options": [
+      "2 2/5",
+      "2 1/50",
+      "2 4/10",
+      "2 1/25"
+    ],
+    "answerIndex": 3,
+    "reason": "2.04 = 2 + 4/100 = 2 1/25."
+  },
+  {
+    "id": "c4_ch4_q122",
+    "qNum": 122,
+    "question": "Convert 15.8 into an improper fraction in simplest form (Review Q3e).",
+    "options": [
+      "79/5",
+      "79/50",
+      "158/100",
+      "79/10"
+    ],
+    "answerIndex": 0,
+    "reason": "15.8 = 158/10 = 79/5."
+  },
+  {
+    "id": "c4_ch4_q123",
+    "qNum": 123,
+    "question": "When converting 0.125 to a fraction in lowest terms, what is the denominator?",
+    "options": [
+      "4",
+      "8",
+      "100",
+      "1,000"
+    ],
+    "answerIndex": 1,
+    "reason": "0.125 = 125/1,000 = 1/8 (divide by HCF = 125)."
+  },
+  {
+    "id": "c4_ch4_q124",
+    "qNum": 124,
+    "question": "Evaluate: 5.69 + 2.98 (Ex 3 Q1d).",
+    "options": [
+      "7.67",
+      "8.57",
+      "8.67",
+      "8.77"
+    ],
+    "answerIndex": 2,
+    "reason": "5.69 + 2.98 = 8.67."
+  },
+  {
+    "id": "c4_ch4_q125",
+    "qNum": 125,
+    "question": "Evaluate: 7.34 − 2.86 (Ex 3 Q2b).",
+    "options": [
+      "5.48",
+      "4.58",
+      "4.42",
+      "4.48"
+    ],
+    "answerIndex": 3,
+    "reason": "7.34 − 2.86 = 4.48."
+  },
+  {
+    "id": "c4_ch4_q126",
+    "qNum": 126,
+    "question": "Evaluate: 9.80 − 1.09 (Ex 3 Q2e).",
+    "options": [
+      "8.71",
+      "8.89",
+      "8.61",
+      "8.79"
+    ],
+    "answerIndex": 0,
+    "reason": "9.80 − 1.09 = 8.71."
+  },
+  {
+    "id": "c4_ch4_q127",
+    "qNum": 127,
+    "question": "A student added 12.8 + 3.14 by aligning the right-most digits and got 4.42. What mistake did the student make?",
+    "options": [
+      "Forgot to carry 1",
+      "Did not align the decimal points (added tenths to hundredths)",
+      "Dropped a trailing zero",
+      "Subtracted instead of adding"
+    ],
+    "answerIndex": 1,
+    "reason": "Decimal points must be aligned vertically: 12.80 + 3.14 = 15.94."
+  },
+  {
+    "id": "c4_ch4_q128",
+    "qNum": 128,
+    "question": "Evaluate: 5.06 − 1.09 (Review Q5c).",
+    "options": [
+      "4.97",
+      "3.07",
+      "3.97",
+      "4.03"
+    ],
+    "answerIndex": 2,
+    "reason": "5.06 − 1.09 = 3.97."
+  },
+  {
+    "id": "c4_ch4_q129",
+    "qNum": 129,
+    "question": "Evaluate: 1.5 + {0.7 + (1.4 − 0.5)} (ETEA PST 2021 #48 & CT 2022 #57 pattern).",
+    "options": [
+      "1.3",
+      "2.9",
+      "2.5",
+      "3.1"
+    ],
+    "answerIndex": 3,
+    "reason": "1.4 − 0.5 = 0.9; 0.7 + 0.9 = 1.6; 1.5 + 1.6 = 3.1."
+  },
+  {
+    "id": "c4_ch4_q130",
+    "qNum": 130,
+    "question": "What must be added to 12.8 to get 25.8 (p. 83 Try It!)?",
+    "options": [
+      "13",
+      "12.0",
+      "13.8",
+      "38.6"
+    ],
+    "answerIndex": 0,
+    "reason": "25.8 − 12.8 = 13."
+  },
+  {
+    "id": "c4_ch4_q131",
+    "qNum": 131,
+    "question": "What must be added to 4.75 to get 10?",
+    "options": [
+      "5.35",
+      "5.25",
+      "5.75",
+      "6.25"
+    ],
+    "answerIndex": 1,
+    "reason": "10.00 − 4.75 = 5.25."
+  },
+  {
+    "id": "c4_ch4_q132",
+    "qNum": 132,
+    "question": "What must be subtracted from 9.5 to get 3.75?",
+    "options": [
+      "5.25",
+      "6.25",
+      "5.75",
+      "13.25"
+    ],
+    "answerIndex": 2,
+    "reason": "9.50 − 3.75 = 5.75."
+  },
+  {
+    "id": "c4_ch4_q133",
+    "qNum": 133,
+    "question": "If □ − 4.36 = 5.64, find the missing number □.",
+    "options": [
+      "9.00",
+      "1.28",
+      "9.90",
+      "10"
+    ],
+    "answerIndex": 3,
+    "reason": "Minuend = Difference + Subtrahend = 5.64 + 4.36 = 10."
+  },
+  {
+    "id": "c4_ch4_q134",
+    "qNum": 134,
+    "question": "The sum of two decimals is 15.4. If one decimal is 8.75, what is the other decimal?",
+    "options": [
+      "6.65",
+      "6.75",
+      "7.65",
+      "7.35"
+    ],
+    "answerIndex": 0,
+    "reason": "15.40 − 8.75 = 6.65."
+  },
+  {
+    "id": "c4_ch4_q135",
+    "qNum": 135,
+    "question": "Ahmad wants to buy a book costing Rs. 85.50. He has Rs. 47.25. How much more money does he need?",
+    "options": [
+      "Rs. 39.25",
+      "Rs. 38.25",
+      "Rs. 38.75",
+      "Rs. 37.25"
+    ],
+    "answerIndex": 1,
+    "reason": "85.50 − 47.25 = Rs. 38.25 (ETEA CT Kohat 2025 #29 pattern)."
+  },
+  {
+    "id": "c4_ch4_q136",
+    "qNum": 136,
+    "question": "Evaluate: 4.8 × 100 (Ex 4 Q1b).",
+    "options": [
+      "4,800",
+      "0.048",
+      "480",
+      "48"
+    ],
+    "answerIndex": 2,
+    "reason": "Move decimal 2 places right: 4.8 → 480."
+  },
+  {
+    "id": "c4_ch4_q137",
+    "qNum": 137,
+    "question": "Evaluate: 0.3 × 1,000 (Ex 4 Q1c).",
+    "options": [
+      "30",
+      "3,000",
+      "3",
+      "300"
+    ],
+    "answerIndex": 3,
+    "reason": "Move decimal 3 places right: 0.3 → 300."
+  },
+  {
+    "id": "c4_ch4_q138",
+    "qNum": 138,
+    "question": "Evaluate: 4.5 × 1,000 (Review Q6c).",
+    "options": [
+      "4,500",
+      "45",
+      "450",
+      "45,000"
+    ],
+    "answerIndex": 0,
+    "reason": "Move decimal 3 places right: 4.5 → 4,500."
+  },
+  {
+    "id": "c4_ch4_q139",
+    "qNum": 139,
+    "question": "If 3.6 × □ = 360, what is the missing multiplier □?",
+    "options": [
+      "1,000",
+      "100",
+      "0.01",
+      "10"
+    ],
+    "answerIndex": 1,
+    "reason": "Decimal moved 2 places right → multiplied by 100."
+  },
+  {
+    "id": "c4_ch4_q140",
+    "qNum": 140,
+    "question": "A tree is 6.4 metres high. What is its height in centimetres (1 m = 100 cm)?",
+    "options": [
+      "6,400 cm",
+      "64 cm",
+      "640 cm",
+      "0.064 cm"
+    ],
+    "answerIndex": 2,
+    "reason": "6.4 × 100 = 640 cm (ETEA TT Buner 2025 #51 pattern)."
+  },
+  {
+    "id": "c4_ch4_q141",
+    "qNum": 141,
+    "question": "Which of the following products is INCORRECT?",
+    "options": [
+      "9.1 × 100 = 910",
+      "4.3 × 1,000 = 4,300",
+      "5.9 × 10 = 59",
+      "8.9 × 100 = 8,900"
+    ],
+    "answerIndex": 3,
+    "reason": "8.9 × 100 = 890, NOT 8,900 (Review Q6b)."
+  },
+  {
+    "id": "c4_ch4_q142",
+    "qNum": 142,
+    "question": "When we divide a decimal number by 100, we move the decimal point:",
+    "options": [
+      "2 places to the left",
+      "2 places to the right",
+      "3 places to the left",
+      "1 place to the left"
+    ],
+    "answerIndex": 0,
+    "reason": "Dividing by 100 shifts the decimal point 2 places to the left."
+  },
+  {
+    "id": "c4_ch4_q143",
+    "qNum": 143,
+    "question": "The length of a bag is 38.5 cm. What is its length in metres (1 m = 100 cm)?",
+    "options": [
+      "3.85 m",
+      "0.385 m",
+      "385 m",
+      "0.0385 m"
+    ],
+    "answerIndex": 1,
+    "reason": "38.5 ÷ 100 = 0.385 m (ETEA PST Malakand 2025 #22 pattern)."
+  },
+  {
+    "id": "c4_ch4_q144",
+    "qNum": 144,
+    "question": "A bottle holds 450 millilitres. What is its capacity in litres (1 L = 1,000 mL)?",
+    "options": [
+      "45 L",
+      "4.5 L",
+      "0.45 L",
+      "0.045 L"
+    ],
+    "answerIndex": 2,
+    "reason": "450 ÷ 1,000 = 0.450 = 0.45 L (ETEA CT Malakand 2025 #57 pattern)."
+  },
+  {
+    "id": "c4_ch4_q145",
+    "qNum": 145,
+    "question": "Convert 0.8 mm into centimetres (1 cm = 10 mm).",
+    "options": [
+      "0.008 cm",
+      "8 cm",
+      "0.8 cm",
+      "0.08 cm"
+    ],
+    "answerIndex": 3,
+    "reason": "0.8 ÷ 10 = 0.08 cm (ETEA PST Mardan 2022 #61 pattern)."
+  },
+  {
+    "id": "c4_ch4_q146",
+    "qNum": 146,
+    "question": "Convert 50 mL into litres (1 L = 1,000 mL).",
+    "options": [
+      "0.05 L",
+      "5 L",
+      "0.5 L",
+      "0.005 L"
+    ],
+    "answerIndex": 0,
+    "reason": "50 ÷ 1,000 = 0.050 = 0.05 L (ETEA CT Hazara 2025 #8 pattern)."
+  },
+  {
+    "id": "c4_ch4_q147",
+    "qNum": 147,
+    "question": "If 74.2 ÷ □ = 0.742, what is the divisor □?",
+    "options": [
+      "1,000",
+      "100",
+      "10",
+      "0.01"
+    ],
+    "answerIndex": 1,
+    "reason": "Decimal moved 2 places left → divided by 100."
+  },
+  {
+    "id": "c4_ch4_q148",
+    "qNum": 148,
+    "question": "According to Key Fact, in multiplication of decimals, the number of decimal places in the product equals the:",
+    "options": [
+      "Product of decimal places of multiplicand and multiplier",
+      "Difference of decimal places of multiplicand and multiplier",
+      "Sum of decimal places of multiplicand and multiplier",
+      "Greater number of decimal places between the two"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Fact (p. 85): decimal places in product = sum of decimal places of multiplicand and multiplier."
+  },
+  {
+    "id": "c4_ch4_q149",
+    "qNum": 149,
+    "question": "Evaluate: 5.6 × 8 (Ex 4 Q2a).",
+    "options": [
+      "4.48",
+      "40.8",
+      "448",
+      "44.8"
+    ],
+    "answerIndex": 3,
+    "reason": "56 × 8 = 448; 1 + 0 = 1 decimal place → 44.8."
+  },
+  {
+    "id": "c4_ch4_q150",
+    "qNum": 150,
+    "question": "Evaluate: 8.2 × 7 (Review Q6d).",
+    "options": [
+      "57.4",
+      "574",
+      "5.74",
+      "56.4"
+    ],
+    "answerIndex": 0,
+    "reason": "82 × 7 = 574 → 1 decimal place → 57.4."
+  },
+  {
+    "id": "c4_ch4_q151",
+    "qNum": 151,
+    "question": "If 49 × 4 = 196, then without multiplying again, what is 4.9 × 4 (Ex 4 Q2c)?",
+    "options": [
+      "1.96",
+      "19.6",
+      "196",
+      "0.196"
+    ],
+    "answerIndex": 1,
+    "reason": "1 + 0 = 1 decimal place → 19.6."
+  },
+  {
+    "id": "c4_ch4_q152",
+    "qNum": 152,
+    "question": "How many decimal places are in the unsimplified product of a 2-decimal-place number and a 1-decimal-place number?",
+    "options": [
+      "2 decimal places",
+      "4 decimal places",
+      "3 decimal places",
+      "1 decimal place"
+    ],
+    "answerIndex": 2,
+    "reason": "2 + 1 = 3 decimal places (e.g., 1.23 × 0.4 = 0.492)."
+  },
+  {
+    "id": "c4_ch4_q153",
+    "qNum": 153,
+    "question": "A pack of juice holds 2.8 litres (Review Q11b). What is the capacity of 5 such packs?",
+    "options": [
+      "140 litres",
+      "1.4 litres",
+      "13.5 litres",
+      "14 litres"
+    ],
+    "answerIndex": 3,
+    "reason": "2.8 × 5 = 14.0 = 14 litres."
+  },
+  {
+    "id": "c4_ch4_q154",
+    "qNum": 154,
+    "question": "Evaluate: 8.4 ÷ 6 (Ex 4 Q3d).",
+    "options": [
+      "1.4",
+      "0.14",
+      "1.6",
+      "14"
+    ],
+    "answerIndex": 0,
+    "reason": "84 ÷ 6 = 14; align decimal point → 1.4."
+  },
+  {
+    "id": "c4_ch4_q155",
+    "qNum": 155,
+    "question": "Evaluate: 1.8 ÷ 9 (Ex 4 Q3b).",
+    "options": [
+      "0.9",
+      "0.2",
+      "0.02",
+      "2"
+    ],
+    "answerIndex": 1,
+    "reason": "1 < 9 so put 0 before '.', then 18 ÷ 9 = 2 → 0.2."
+  },
+  {
+    "id": "c4_ch4_q156",
+    "qNum": 156,
+    "question": "Evaluate: 6.8 ÷ 4 (Review Q7a).",
+    "options": [
+      "1.6",
+      "17",
+      "1.7",
+      "1.2"
+    ],
+    "answerIndex": 2,
+    "reason": "6.8 ÷ 4 = 1.7."
+  },
+  {
+    "id": "c4_ch4_q157",
+    "qNum": 157,
+    "question": "If □ ÷ 6 = 0.8, what is the missing dividend □ (Review Q7e reverse)?",
+    "options": [
+      "48",
+      "0.48",
+      "1.4",
+      "4.8"
+    ],
+    "answerIndex": 3,
+    "reason": "Inverse rule: Dividend = Divisor × Quotient = 6 × 0.8 = 4.8."
+  },
+  {
+    "id": "c4_ch4_q158",
+    "qNum": 158,
+    "question": "Evaluate: 3.75 ÷ 5 (ETEA PST CBT 2025 #13).",
+    "options": [
+      "0.75",
+      "0.075",
+      "0.65",
+      "7.5"
+    ],
+    "answerIndex": 0,
+    "reason": "375 ÷ 5 = 75; align decimal point → 0.75."
+  },
+  {
+    "id": "c4_ch4_q159",
+    "qNum": 159,
+    "question": "Which of the following divisions gives a quotient LESS than 1?",
+    "options": [
+      "8.8 ÷ 2",
+      "3.5 ÷ 7",
+      "5.1 ÷ 3",
+      "6.4 ÷ 4"
+    ],
+    "answerIndex": 1,
+    "reason": "3.5 ÷ 7 = 0.5 < 1 (whenever dividend < divisor, quotient < 1)."
+  },
+  {
+    "id": "c4_ch4_q160",
+    "qNum": 160,
+    "question": "Round off 5,555 to the nearest 10, 100 and 1,000 respectively (Ex 5 Q1e).",
+    "options": [
+      "5,550; 5,500; 5,000",
+      "5,560; 5,500; 6,000",
+      "5,560; 5,600; 6,000",
+      "5,560; 5,600; 5,000"
+    ],
+    "answerIndex": 2,
+    "reason": "Every inspected digit is 5 (≥ 5), so all three round UP: 5,560; 5,600; 6,000."
+  },
+  {
+    "id": "c4_ch4_q161",
+    "qNum": 161,
+    "question": "What is 42 rounded off to the nearest 100 (ETEA PET Malakand 2025 #2 trap)?",
+    "options": [
+      "40",
+      "100",
+      "50",
+      "0"
+    ],
+    "answerIndex": 3,
+    "reason": "42 = 042; tens digit is 4 (< 5) → rounds down to 0!"
+  },
+  {
+    "id": "c4_ch4_q162",
+    "qNum": 162,
+    "question": "To round a whole number to the nearest 1,000, which digit must we examine?",
+    "options": [
+      "Hundreds digit",
+      "Thousands digit",
+      "Tens digit",
+      "Ones digit"
+    ],
+    "answerIndex": 0,
+    "reason": "Rule box (p. 88): always look at the digit immediately to the RIGHT of the target place."
+  },
+  {
+    "id": "c4_ch4_q163",
+    "qNum": 163,
+    "question": "Round off 1,009 to the nearest 10, 100 and 1,000 respectively (Review Q8b).",
+    "options": [
+      "1,010; 1,100; 1,000",
+      "1,010; 1,000; 1,000",
+      "1,000; 1,000; 1,000",
+      "1,010; 1,000; 2,000"
+    ],
+    "answerIndex": 1,
+    "reason": "Ones=9→1,010; Tens=0→1,000; Hundreds=0→1,000."
+  },
+  {
+    "id": "c4_ch4_q164",
+    "qNum": 164,
+    "question": "Which of the following numbers does NOT round to 8,000 when rounded to the nearest 1,000?",
+    "options": [
+      "7,500",
+      "7,824",
+      "7,499",
+      "8,417"
+    ],
+    "answerIndex": 2,
+    "reason": "7,499 has hundreds digit 4 (< 5), so it rounds to 7,000 (not 8,000)."
+  },
+  {
+    "id": "c4_ch4_q165",
+    "qNum": 165,
+    "question": "What is the GREATEST whole number that rounds to 500 when rounded to the nearest 100?",
+    "options": [
+      "550",
+      "599",
+      "545",
+      "549"
+    ],
+    "answerIndex": 3,
+    "reason": "549 has tens digit 4 → 500; 550 has tens digit 5 → rounds up to 600."
+  },
+  {
+    "id": "c4_ch4_q166",
+    "qNum": 166,
+    "question": "Round off 13.45 to the nearest whole number (Review Q9c).",
+    "options": [
+      "13",
+      "12",
+      "14",
+      "13.5"
+    ],
+    "answerIndex": 0,
+    "reason": "Look ONLY at tenths digit (4 < 5) → 13 (never double-round 45 → 5 → 14!)."
+  },
+  {
+    "id": "c4_ch4_q167",
+    "qNum": 167,
+    "question": "Round off 0.98 to the nearest whole number (Review Q9d).",
+    "options": [
+      "0.9",
+      "1",
+      "0",
+      "10"
+    ],
+    "answerIndex": 1,
+    "reason": "Tenths digit is 9 ≥ 5 → 0 + 1 = 1."
+  },
+  {
+    "id": "c4_ch4_q168",
+    "qNum": 168,
+    "question": "Round off 87.87 to the nearest whole number (Ex 5 Q2i).",
+    "options": [
+      "87",
+      "90",
+      "88",
+      "87.9"
+    ],
+    "answerIndex": 2,
+    "reason": "Tenths digit is 8 ≥ 5 → 88."
+  },
+  {
+    "id": "c4_ch4_q169",
+    "qNum": 169,
+    "question": "Which of the following decimals does NOT round off to 9 when rounded to the nearest whole number?",
+    "options": [
+      "9.49",
+      "8.5",
+      "8.98",
+      "9.5"
+    ],
+    "answerIndex": 3,
+    "reason": "9.5 has tenths digit 5 (≥ 5), so it rounds UP to 10; 8.5 ≤ x < 9.5 rounds to 9."
+  },
+  {
+    "id": "c4_ch4_q170",
+    "qNum": 170,
+    "question": "What is the SMALLEST 1-decimal-place number that rounds off to 15?",
+    "options": [
+      "14.5",
+      "14.6",
+      "15.1",
+      "14.4"
+    ],
+    "answerIndex": 0,
+    "reason": "14.5 has tenths digit 5 → rounds up to 15; 14.4 rounds to 14."
+  },
+  {
+    "id": "c4_ch4_q171",
+    "qNum": 171,
+    "question": "If 24.□9 rounds off to 25 (nearest whole number), what is the SMALLEST possible digit for □?",
+    "options": [
+      "1",
+      "5",
+      "6",
+      "4"
+    ],
+    "answerIndex": 1,
+    "reason": "Only the tenths digit □ decides: □ ≥ 5 rounds up to 25 → smallest digit is 5."
+  }
+]
