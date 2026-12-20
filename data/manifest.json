@@ -205,6 +205,12 @@
               "title": "Unit 1: Plant Systems & Unit 2: Human Respiratory and Circulatory System",
               "file": "data/class7/science/ch1-2.json",
               "count": 360
+            },
+            {
+              "id": "c7_science_ch3_4",
+              "title": "Unit 3: Immunity and Diseases & Unit 4: Physical and Chemical Changes",
+              "file": "data/class7/science/ch3-4.json",
+              "count": 360
             }
           ]
         }

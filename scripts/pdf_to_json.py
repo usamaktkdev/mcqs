@@ -724,7 +724,8 @@ def find_answer_key_boundary(
                 if re.search(r"(?:^|\s)\(?[A-D]\)\s*\S", txt):
                     seen_option = True
             if seen_question and seen_option:
-                if _ANSWER_KEY_HEADING_RE.match(txt):
+                # Real section headings never start lowercase or end with '?' (avoids wrapped stems like 'correct answer?')
+                if not txt.endswith("?") and not txt[0].islower() and _ANSWER_KEY_HEADING_RE.match(txt):
                     return (p_idx, ln.top)
                 if _ANSWER_TABLE_HEADER_RE.search(txt):
                     return (p_idx, ln.top)
@@ -1025,6 +1026,14 @@ def extract_questions_from_lines(
 
             m = _QUESTION_START_RE.match(txt)
             is_q_start = bool(m and ln.x0 < ln.page_width * 0.28)
+            if is_q_start and m is not None:
+                # Guard against wrapped parenthetical citations like "(... Ex. A\nQ2)" inside a stem/option
+                if re.match(r"^Q\.?\s*\d+\)\s*$", txt, re.IGNORECASE):
+                    is_q_start = False
+                elif current_q_num is not None and txt[m.end() - 1 : m.end()] == ")":
+                    prev_txt = " ".join(w.text for w in current_words)
+                    if prev_txt.count("(") > prev_txt.count(")"):
+                        is_q_start = False
 
             if is_q_start:
                 if current_q_num is not None:

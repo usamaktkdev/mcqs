@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "c7_science_ch3_4_q1",
+    "qNum": 1,
+    "question": "Benish is allergic to dust and pollen. Her health issue is a/an",
+    "options": [
+      "infectious disease.",
+      "disease due to pathogen.",
+      "viral attack.",
+      "non infectious disease."
+    ],
+    "answerIndex": 3,
+    "reason": "Dust and pollen are foreign particles (not living pathogens), so an allergy is a non-infectious disease (pp. 30, 38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q2",
+    "qNum": 2,
+    "question": "Some harmful chemicals can make you sick, yet chemicals are NOT included in the list of pathogens. Why?",
+    "options": [
+      "Because chemicals only enter through the placenta",
+      "Because chemicals always boost adaptive immunity",
+      "Because chemicals are killed by antibiotics",
+      "Because pathogens are disease-causing germs/ microorganisms (viruses, bacteria, fungi, parasites), not non-living chemicals"
+    ],
+    "answerIndex": 3,
+    "reason": "Pathogens are specifically disease-causing microorganisms/germs; harmful chemicals are non-living toxins (pp. 30, 39)."
+  },
+  {
+    "id": "c7_science_ch3_4_q3",
+    "qNum": 3,
+    "question": "What are 'pathogens' as defined in the DO YOU KNOW? box on page 30?",
+    "options": [
+      "Disease-causing germs including viruses, bacteria, fungi, and parasites",
+      "Special proteins made by B cells",
+      "Dust and pollen particles in air",
+      "Oral vaccine drops"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p. 30): Pathogens are disease-causing germs including virus, bacteria, fungi, and parasites."
+  },
+  {
+    "id": "c7_science_ch3_4_q4",
+    "qNum": 4,
+    "question": "How is 'immunity' defined in Section 3.1?",
+    "options": [
+      "The ability of the body to resist harmful microorganisms",
+      "The breaking down of glucose in cells",
+      "The clotting of blood by platelets",
+      "The spread of germs by droplets"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 3.1 (p. 30): Immunity is the ability of the body to resist harmful microorganisms."
+  },
+  {
+    "id": "c7_science_ch3_4_q5",
+    "qNum": 5,
+    "question": "What are the three main types of immunity in humans?",
+    "options": [
+      "Physical, chemical, and thermal immunity",
+      "Primary, secondary, and tertiary immunity",
+      "Viral, bacterial, and fungal immunity",
+      "Innate, adaptive, and passive immunity"
+    ],
+    "answerIndex": 3,
+    "reason": "Three types of human immunity: innate, adaptive, and passive (pp. 29–30, 37)."
+  },
+  {
+    "id": "c7_science_ch3_4_q6",
+    "qNum": 6,
+    "question": "Which three types of threats does the human body's 'personal army' (immune system) protect against?",
+    "options": [
+      "Only viral infections in winter",
+      "Only mosquito bites and snake venom",
+      "Mechanical injuries (cuts/wounds), attack by pathogens, and entry of foreign particles like dust and pollen",
+      "Only lack of sleep and dehydration"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 3.1 (p. 30) lists mechanical injuries, attack by pathogens, and foreign particles (dust/pollen)."
+  },
+  {
+    "id": "c7_science_ch3_4_q7",
+    "qNum": 7,
+    "question": "In the DO YOU KNOW? box, which two infectious diseases are given as examples of viral and bacterial diseases respectively?",
+    "options": [
+      "Dengue (caused by fungi) and COVID-19 (caused by parasite)",
+      "Allergy (caused by virus) and Asthma (caused by bacteria)",
+      "Flu (caused by virus) and Typhoid (caused by bacteria)",
+      "Typhoid (caused by virus) and Flu (caused by bacteria)"
+    ],
+    "answerIndex": 2,
+    "reason": "DO YOU KNOW? (p. 30): Flu is caused by virus; Typhoid is caused by bacteria."
+  },
+  {
+    "id": "c7_science_ch3_4_q8",
+    "qNum": 8,
+    "question": "Which of the following health conditions is NOT an infectious disease?",
+    "options": [
+      "Allergy to pollen and dust",
+      "Hepatitis-B",
+      "Typhoid fever",
+      "COVID-19"
+    ],
+    "answerIndex": 0,
+    "reason": "Allergies to dust/pollen are non-infectious; Typhoid, COVID-19, and Hepatitis-B are caused by pathogens (pp. 30, 35–38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q9",
+    "qNum": 9,
+    "question": "Which of the following is NOT one of the four groups of pathogens pictured on page 30?",
+    "options": [
+      "Bacteria",
+      "Fungi",
+      "Parasites",
+      "Pollen grains"
+    ],
+    "answerIndex": 3,
+    "reason": "The four pathogen groups on p. 30 are Bacteria, Viruses, Fungi, and Parasites; pollen is a non-pathogenic foreign particle."
+  },
+  {
+    "id": "c7_science_ch3_4_q10",
+    "qNum": 10,
+    "question": "What is the name of the body's 'personal army' of roaming cells that wards off pathogen attacks every day?",
+    "options": [
+      "Digestive system",
+      "Skeletal system",
+      "Immune system",
+      "Circulatory system"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 3.1 (p. 30) calls this personal army of cells the immune system."
+  },
+  {
+    "id": "c7_science_ch3_4_q11",
+    "qNum": 11,
+    "question": "Which type of blood cells are pictured in Figure 3.1 as the roaming defenders of the immune system?",
+    "options": [
+      "Guard cells",
+      "White blood cells",
+      "Red blood cells",
+      "Platelets"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 3.1 (p. 30) shows different types of White Blood Cells."
+  },
+  {
+    "id": "c7_science_ch3_4_q12",
+    "qNum": 12,
+    "question": "Diseases caused by pathogens that can spread from one person to another are called:",
+    "options": [
+      "Infectious diseases",
+      "Genetic disorders",
+      "Mechanical injuries",
+      "Deficiency diseases"
+    ],
+    "answerIndex": 0,
+    "reason": "Infectious diseases are caused by pathogens and can spread from person to person (pp. 30, 35, 37)."
+  },
+  {
+    "id": "c7_science_ch3_4_q13",
+    "qNum": 13,
+    "question": "Which of the following diseases is NOT caused by a virus?",
+    "options": [
+      "COVID-19",
+      "Dengue fever",
+      "Hepatitis-B",
+      "Typhoid"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Point 8 (p. 37): Hepatitis A/B/C/D, COVID-19, and dengue are viral; Typhoid is caused by bacteria."
+  },
+  {
+    "id": "c7_science_ch3_4_q14",
+    "qNum": 14,
+    "question": "According to Key Point 8, which group of diseases are ALL caused by viruses?",
+    "options": [
+      "Dust allergy, flu, and typhoid",
+      "Typhoid, COVID-19, and dengue fever",
+      "Hepatitis A, B, C, D, COVID-19, and dengue fever",
+      "Typhoid, malaria, and ringworm"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point 8 (p. 37) explicitly groups Hepatitis A/B/C/D, COVID-19, and dengue fever as viral diseases."
+  },
+  {
+    "id": "c7_science_ch3_4_q15",
+    "qNum": 15,
+    "question": "Even though humans encounter millions of pathogens daily, we do not fall ill every other day primarily because of our:",
+    "options": [
+      "Digestive enzymes",
+      "Immune system",
+      "Red blood cells",
+      "Cuticle layer"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 3.1 (p. 30): We stay healthy despite daily pathogen exposure thanks to our immune system."
+  },
+  {
+    "id": "c7_science_ch3_4_q16",
+    "qNum": 16,
+    "question": "When the skin is damaged, bacteria enter in our body. Which line of defence is crossed by these bacteria?",
+    "options": [
+      "First line of defence",
+      "Second line of defence",
+      "Third line of defence",
+      "Fourth line of defence"
+    ],
+    "answerIndex": 0,
+    "reason": "Intact skin is part of the first line of defence that stops germs from entering the body (pp. 31, 38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q17",
+    "qNum": 17,
+    "question": "Which line(s) of defence act WITHOUT recognizing or differentiating the specific pathogen intruder?",
+    "options": [
+      "Only artificial passive immunity",
+      "Third line of defence only",
+      "Only B cells and antibodies",
+      "First line and second line of defence (innate immunity)"
+    ],
+    "answerIndex": 3,
+    "reason": "Innate (nonspecific) immunity — 1st and 2nd lines — acts without recognizing the specific intruder (pp. 31, 39)."
+  },
+  {
+    "id": "c7_science_ch3_4_q18",
+    "qNum": 18,
+    "question": "Innate immunity is also called 'nonspecific immunity' and consists of which two components?",
+    "options": [
+      "First line of defence and second line of defence",
+      "B cells and T cells",
+      "Natural passive and artificial passive immunity",
+      "Vaccines and memory cells"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 3.2 (p. 31) & Fig. 3.4 (p. 32): Innate immunity = 1st line + 2nd line of defence."
+  },
+  {
+    "id": "c7_science_ch3_4_q19",
+    "qNum": 19,
+    "question": "Innate immunity has two components: first line of defence and second line of defence. Which of the following is NOT part of the second line of defence?",
+    "options": [
+      "White blood cells (eater cells)",
+      "Mucus",
+      "Fever",
+      "Chemicals"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim ETEA PST Southern/Bannu 2025 #139/#78 match: Mucus belongs to the 1st line, NOT the 2nd line (p. 31)."
+  },
+  {
+    "id": "c7_science_ch3_4_q20",
+    "qNum": 20,
+    "question": "Which structures make up the FIRST line of defence that stops germs from entering the body?",
+    "options": [
+      "Skin and mucus membranes of the mouth, nose, and lungs",
+      "Vaccines and memory cells",
+      "T cells and B cells",
+      "Fever and antibodies"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 3.2 (p. 31): First line includes skin and mucus membranes of mouth, nose, lungs, etc."
+  },
+  {
+    "id": "c7_science_ch3_4_q21",
+    "qNum": 21,
+    "question": "Which three components make up the SECOND line of defence that kills germs after they enter the body?",
+    "options": [
+      "Skin, mucus membranes, and gloves",
+      "B cells, T cells, and antibodies",
+      "Placenta, breast milk, and antivenom",
+      "Some white blood cells (eater cells), chemicals, and fever"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 3.2 (p. 31) & Fig. 3.4 (p. 32): Second line = eater WBCs, chemicals, and fever."
+  },
+  {
+    "id": "c7_science_ch3_4_q22",
+    "qNum": 22,
+    "question": "According to the Teaching Point on page 32, which lines of defence does every human have from birth?",
+    "options": [
+      "Second and third lines only",
+      "None — all defences develop after age 5",
+      "First line and second line of defence",
+      "Third line of defence only"
+    ],
+    "answerIndex": 2,
+    "reason": "Teaching Point (p. 32): Everyone has first and second lines of defence by birth."
+  },
+  {
+    "id": "c7_science_ch3_4_q23",
+    "qNum": 23,
+    "question": "Figure 3.2 shows a second-line white blood cell engulfing pathogens. What are these cells called in Figure 3.4?",
+    "options": [
+      "Guard cells",
+      "Eater cells",
+      "Memory cells",
+      "Red blood cells"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 3.2 & Fig. 3.4 (pp. 31–32) refer to second-line phagocytic WBCs as 'Eater Cells' eating pathogens."
+  },
+  {
+    "id": "c7_science_ch3_4_q24",
+    "qNum": 24,
+    "question": "Once bacteria cross a cut in the skin and enter the tissues beneath, which line of defence immediately responds next without needing to identify the species?",
+    "options": [
+      "Second line of defence (eater WBCs, chemicals, and fever)",
+      "First line of defence (skin)",
+      "Artificial passive immunity",
+      "Only oral vaccines"
+    ],
+    "answerIndex": 0,
+    "reason": "After the 1st line is breached, the nonspecific 2nd line acts immediately to kill invading germs (p. 31)."
+  },
+  {
+    "id": "c7_science_ch3_4_q25",
+    "qNum": 25,
+    "question": "Why is innate immunity described as 'nonspecific'?",
+    "options": [
+      "It works only after vaccination",
+      "It only exists in adults",
+      "It targets only one specific virus",
+      "It defends against any intruder in the same general way without recognizing or differentiating the germ"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 3.2 (p. 31): Innate immunity acts without recognizing and differentiating the intruder."
+  },
+  {
+    "id": "c7_science_ch3_4_q26",
+    "qNum": 26,
+    "question": "In the Immunity flowchart, what is the specific role of the first line versus the second line of innate immunity?",
+    "options": [
+      "Both lines only work outside the body",
+      "First line makes antibodies; second line forms skin",
+      "First line stops entry; second line stops growth of pathogens (kills germs after entry)",
+      "First line causes fever; second line blocks dust"
+    ],
+    "answerIndex": 2,
+    "reason": "Flowchart p. 33: First line = stops entry; Second line = stops growth of pathogens."
+  },
+  {
+    "id": "c7_science_ch3_4_q27",
+    "qNum": 27,
+    "question": "In the PST CBT (2025) C21 match, which line of defence do nonspecific white blood cells (eater cells) belong to?",
+    "options": [
+      "First line of defence",
+      "Second line of defence",
+      "Third line of defence only",
+      "External physical barrier"
+    ],
+    "answerIndex": 1,
+    "reason": "Nonspecific eater WBCs belong to the second line of defence (p. 31)."
+  },
+  {
+    "id": "c7_science_ch3_4_q28",
+    "qNum": 28,
+    "question": "How does fever help protect the body as part of the second line of defence?",
+    "options": [
+      "Raised body temperature helps kill germs and slows their growth",
+      "Fever directly injects pre-made antibodies",
+      "Fever prevents air from entering the nose",
+      "Fever creates a new layer of skin"
+    ],
+    "answerIndex": 0,
+    "reason": "Fever is a second-line defence factor that helps kill germs and protect the body (p. 31)."
+  },
+  {
+    "id": "c7_science_ch3_4_q29",
+    "qNum": 29,
+    "question": "Which pair correctly matches a defence component to its line of defence?",
+    "options": [
+      "Fever — 1st line; Mucus membrane — 3rd line",
+      "Skin — 2nd line; Chemicals — 1st line",
+      "Eater cells — 1st line; Skin — 2nd line",
+      "Mucus membrane of nose — 1st line; Fever — 2nd line"
+    ],
+    "answerIndex": 3,
+    "reason": "Skin and mucus membranes = 1st line; eater WBCs, chemicals, and fever = 2nd line (p. 31)."
+  },
+  {
+    "id": "c7_science_ch3_4_q30",
+    "qNum": 30,
+    "question": "In Activity 3.1 (classroom role play, p. 33), what does the CLOSED classroom door represent, and what does OPENING the door represent?",
+    "options": [
+      "Closed door = fever; opened door = vaccine",
+      "Closed door = B cell; opened door = T cell",
+      "Closed door = intact skin; opened door = skin injury letting pathogens enter",
+      "Closed door = antibody; opened door = memory file"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 3.1 steps 2–3 (p. 33): Closed door = intact skin; opening door = injury allowing pathogen entry."
+  },
+  {
+    "id": "c7_science_ch3_4_q31",
+    "qNum": 31,
+    "question": "Maximum number of additional defence layers is required for",
+    "options": [
+      "medical staff.",
+      "teachers.",
+      "students.",
+      "lawyers."
+    ],
+    "answerIndex": 0,
+    "reason": "Medical staff are in constant close contact with infectious patients and therefore require maximum protective layers (p. 38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q32",
+    "qNum": 32,
+    "question": "According to the DO YOU KNOW? box, which items can be used to add extra layers supporting your FIRST line of defence?",
+    "options": [
+      "Face mask, gloves, and hand sanitizer",
+      "Salt solution and compost",
+      "Antibiotics and painkillers",
+      "Platelets and haemoglobin"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p. 31) explicitly names face mask, gloves, and sanitizer as additional layers supporting the 1st line."
+  },
+  {
+    "id": "c7_science_ch3_4_q33",
+    "qNum": 33,
+    "question": "What is the main goal of running a community disease-awareness campaign (Project work, p. 40 & SLO 9, p. 29)?",
+    "options": [
+      "To replace the body's skin with plastic",
+      "To stop all vaccination programs",
+      "To eliminate innate immunity",
+      "To safeguard communities against the spread of infectious diseases through shared preventive habits"
+    ],
+    "answerIndex": 3,
+    "reason": "SLO 9 (p. 29) & Project (p. 40): Community awareness helps people adopt preventive measures to stop disease spread."
+  },
+  {
+    "id": "c7_science_ch3_4_q34",
+    "qNum": 34,
+    "question": "Which line of the body's natural defence do face masks, gloves, and hand sanitizers directly support?",
+    "options": [
+      "Third line of defence (making T cells)",
+      "Passive maternal immunity",
+      "First line of defence (stopping pathogen entry)",
+      "Second line of defence (causing fever)"
+    ],
+    "answerIndex": 2,
+    "reason": "DO YOU KNOW? (p. 31): Masks, gloves, and sanitizers support your first line of defence."
+  },
+  {
+    "id": "c7_science_ch3_4_q35",
+    "qNum": 35,
+    "question": "Why do healthcare workers wear masks, gloves, gowns, and use sanitizers when treating infected patients?",
+    "options": [
+      "Because medical staff have no innate immunity",
+      "To add physical and chemical barriers that prevent pathogens from reaching their skin and mucus membranes",
+      "To trigger a high fever before entering the ward",
+      "To destroy their own memory cells"
+    ],
+    "answerIndex": 1,
+    "reason": "Additional layers block pathogens before they can breach the first line of defence (pp. 31, 37–38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q36",
+    "qNum": 36,
+    "question": "Besides masks, gloves, and sanitizers, which of the following is an effective additional layer of defence against insect-borne pathogens?",
+    "options": [
+      "Mosquito nets, repellents, and fully covered clothes",
+      "Leaving standing water uncovered",
+      "Sharing used syringes",
+      "Drinking unboiled pond water"
+    ],
+    "answerIndex": 0,
+    "reason": "Fully covered clothes, nets, and repellents add external protection against mosquito bites (pp. 31, 35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q37",
+    "qNum": 37,
+    "question": "Which community measure best safeguards a neighbourhood against faecal-oral diseases like Typhoid and Polio?",
+    "options": [
+      "Closing all ventilation windows",
+      "Reusing disposable syringes",
+      "Banning mosquito nets",
+      "Clean drinking water supply, proper sewage disposal, and handwashing with soap"
+    ],
+    "answerIndex": 3,
+    "reason": "Improved sanitation, clean water, and hygiene break the faecal-oral transmission cycle (pp. 36, 38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q38",
+    "qNum": 38,
+    "question": "Which community action directly prevents the spread of respiratory droplet diseases like COVID-19?",
+    "options": [
+      "Sharing water bottles",
+      "Draining flowerpots only",
+      "Avoiding crowded indoor gatherings, wearing face masks, and mass vaccination",
+      "Using unsterilized surgical instruments"
+    ],
+    "answerIndex": 2,
+    "reason": "Masks, distancing, avoiding crowded indoor spaces, and vaccination curb droplet spread (p. 35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q39",
+    "qNum": 39,
+    "question": "Between a hospital nurse in an isolation ward and a lawyer working in a private office, who needs more additional layers of defence and why?",
+    "options": [
+      "The lawyer, because paper carries viruses",
+      "The hospital nurse, due to direct daily exposure to high concentrations of pathogens and body fluids",
+      "Both need zero extra layers",
+      "Neither needs handwashing"
+    ],
+    "answerIndex": 1,
+    "reason": "Medical staff face the highest pathogen exposure and need maximum PPE layers (p. 38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q40",
+    "qNum": 40,
+    "question": "Washing hands frequently with soap supports which barrier mechanism?",
+    "options": [
+      "Removing pathogens from the skin before they can enter the mouth, nose, or cuts (1st line support)",
+      "Injecting passive immunity",
+      "Activating T cells inside the fingernails",
+      "Producing antibodies in the stomach"
+    ],
+    "answerIndex": 0,
+    "reason": "Handwashing removes germs from skin, reinforcing the 1st line of defence (pp. 31, 34–35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q41",
+    "qNum": 41,
+    "question": "According to 'Try it out', what four essential items should an educational disease infographic poster include?",
+    "options": [
+      "Only the melting and boiling points",
+      "Only the Latin name of the patient",
+      "Only the price of hospital beds",
+      "Cause, symptoms, transmission, and prevention"
+    ],
+    "answerIndex": 3,
+    "reason": "Try it out (p. 37) specifies: cause, symptoms, transmission, and prevention of the disease."
+  },
+  {
+    "id": "c7_science_ch3_4_q42",
+    "qNum": 42,
+    "question": "Wearing a face mask specifically protects which parts of your first line of defence?",
+    "options": [
+      "The fingernails only",
+      "The red blood cells directly",
+      "The mucus membranes of the nose and mouth",
+      "The spinal cord"
+    ],
+    "answerIndex": 2,
+    "reason": "Masks block respiratory droplets from reaching the nose and mouth mucus membranes (pp. 31, 35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q43",
+    "qNum": 43,
+    "question": "Wearing disposable medical gloves protects which part of the first line of defence during medical procedures?",
+    "options": [
+      "The trachea",
+      "The skin of the hands (especially against tiny cuts or body fluids)",
+      "The memory cells",
+      "The alveoli of the lungs"
+    ],
+    "answerIndex": 1,
+    "reason": "Gloves add an impermeable barrier over hand skin against pathogens and blood/body fluids (pp. 31, 36)."
+  },
+  {
+    "id": "c7_science_ch3_4_q44",
+    "qNum": 44,
+    "question": "In dental clinics and hospitals, why must surgical instruments be properly disinfected and syringes used only once?",
+    "options": [
+      "To block blood-borne transmission of viruses like Hepatitis-B",
+      "To increase fever in patients",
+      "To prevent allergic reactions to pollen",
+      "To lower the freezing point of blood"
+    ],
+    "answerIndex": 0,
+    "reason": "Single-use syringes and disinfected instruments prevent blood-borne Hepatitis-B spread (p. 36)."
+  },
+  {
+    "id": "c7_science_ch3_4_q45",
+    "qNum": 45,
+    "question": "The army of your body has special bullets which can identify the enemy and kill it. These bullets are small proteins called:",
+    "options": [
+      "Pathogens",
+      "Antibodies",
+      "Virus",
+      "Bacteria"
+    ],
+    "answerIndex": 1,
+    "reason": "Antibodies are special proteins flowing in blood made by B cells that recognize and neutralize germs (pp. 32, 38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q46",
+    "qNum": 46,
+    "question": "Third line of defence learns about the enemy and adapts accordingly. It is also called",
+    "options": [
+      "adaptive/ learned immunity.",
+      "innate immunity.",
+      "passive immunity.",
+      "natural passive immunity."
+    ],
+    "answerIndex": 0,
+    "reason": "Adaptive immunity (also called learned immunity) is the third line of defence (pp. 31, 38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q47",
+    "qNum": 47,
+    "question": "Which line of defence acts LAST in the immune response, and what are its main cellular components?",
+    "options": [
+      "Passive immunity: placenta and breast milk",
+      "Third line of defence (adaptive immunity): T cells and B cells",
+      "First line of defence: skin and mucus",
+      "Second line of defence: eater cells and fever"
+    ],
+    "answerIndex": 1,
+    "reason": "The third line of defence (B cells and T cells) acts after the 1st and 2nd lines are breached (pp. 31–32, 39)."
+  },
+  {
+    "id": "c7_science_ch3_4_q48",
+    "qNum": 48,
+    "question": "In the Activity 3.1 classroom role play, what do the small sticky notes that B cells attach onto pathogens represent?",
+    "options": [
+      "Fever",
+      "Intact skin",
+      "Antibodies",
+      "Red blood cells"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 3.1 step 7 (p. 33): B cells attach small sticky notes representing antibodies onto pathogens."
+  },
+  {
+    "id": "c7_science_ch3_4_q49",
+    "qNum": 49,
+    "question": "Which statement is TRUE regarding T cells and B cells of the immune system (Figure 3.3, p. 31)?",
+    "options": [
+      "Both T cells and B cells only attack outside the cells",
+      "Neither T cells nor B cells recognize specific germs",
+      "T cells attack invaders outside the cells, whereas B cells attack inside the cells",
+      "T cells attack invaders INSIDE the cells, whereas B cells attack invaders OUTSIDE the cells"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim ETEA CT2 2025 #56 match & Fig. 3.3 (p. 31): B cells attack outside cells; T cells attack inside cells."
+  },
+  {
+    "id": "c7_science_ch3_4_q50",
+    "qNum": 50,
+    "question": "What is the main role of T cells in the immune system?",
+    "options": [
+      "To form skin and mucus membranes",
+      "To produce antibodies flowing in blood",
+      "To directly kill virus-infected cells and activate all other cells of the immune system",
+      "To carry oxygen with haemoglobin"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim ETEA CT Peshawar 2025 #70 match (p. 32): T cells directly kill virus-infected cells and activate other immune cells."
+  },
+  {
+    "id": "c7_science_ch3_4_q51",
+    "qNum": 51,
+    "question": "Chemically, antibodies flowing in the blood that recognize and kill viruses and bacteria are a special type of:",
+    "options": [
+      "Fats",
+      "Proteins",
+      "Carbohydrates",
+      "Mineral salts"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim ETEA DM 2025 #70 & PST 2019 #225 match (p. 32): Antibodies are special proteins made by B cells."
+  },
+  {
+    "id": "c7_science_ch3_4_q52",
+    "qNum": 52,
+    "question": "What is the textbook term for 'the way the body defends itself against harmful or foreign substances'?",
+    "options": [
+      "Immune response",
+      "Combustion",
+      "Sublimation",
+      "Transpiration"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 3.3 (p. 32): The way the body defends itself against harmful or foreign substances is called immune response."
+  },
+  {
+    "id": "c7_science_ch3_4_q53",
+    "qNum": 53,
+    "question": "Which specialized white blood cells start manufacturing antibodies after activation?",
+    "options": [
+      "Platelets",
+      "T cells",
+      "Red blood cells",
+      "B cells"
+    ],
+    "answerIndex": 3,
+    "reason": "B cells, after activation, start making antibodies to neutralize extracellular viruses and bacteria (p. 32)."
+  },
+  {
+    "id": "c7_science_ch3_4_q54",
+    "qNum": 54,
+    "question": "In the CT CBT (2025) C2 match, the third line of defence consists of the:",
+    "options": [
+      "Skin and mucus membranes",
+      "Fever and stomach acid",
+      "Adaptive (learned) immune system — B cells and T cells",
+      "Maternal breast milk"
+    ],
+    "answerIndex": 2,
+    "reason": "Third line of defence = adaptive/learned immune system consisting of B and T cells (pp. 31–32)."
+  },
+  {
+    "id": "c7_science_ch3_4_q55",
+    "qNum": 55,
+    "question": "How does the third line of defence fundamentally differ from the first and second lines?",
+    "options": [
+      "It uses only physical skin barriers",
+      "It specifically identifies the germ and adapts to fight it, whereas 1st and 2nd lines are nonspecific",
+      "It never forms memory cells",
+      "It is present completely formed at birth"
+    ],
+    "answerIndex": 1,
+    "reason": "Adaptive immunity identifies the specific germ and makes tailored B/T cell responses (pp. 31–32)."
+  },
+  {
+    "id": "c7_science_ch3_4_q56",
+    "qNum": 56,
+    "question": "In Activity 3.1, B cells and T cells remove the pathogens' masks, recognize them, and save their picture in a 'Memory file'. Which real biological structure does the 'Memory file' represent?",
+    "options": [
+      "Memory cells formed by B and T cells",
+      "The placenta",
+      "The waxy cuticle",
+      "The nasal cavity"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 3.1 step 5 (p. 33) models how B and T cells create memory cells remembering past pathogens."
+  },
+  {
+    "id": "c7_science_ch3_4_q57",
+    "qNum": 57,
+    "question": "When our body develops antibodies against a specific disease, what is our resulting state toward that disease?",
+    "options": [
+      "We become allergic to dust",
+      "We lose our innate immunity",
+      "We immediately need antivenom",
+      "We become immune to that disease"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 3.3 (p. 32): When our body develops antibodies against a disease, we become immune to it."
+  },
+  {
+    "id": "c7_science_ch3_4_q58",
+    "qNum": 58,
+    "question": "Figure 3.5 shows Y-shaped protein molecules binding onto the surface of bacteria. What are these Y-shaped structures?",
+    "options": [
+      "Red blood cells",
+      "Bronchioles",
+      "Antibodies",
+      "T cells"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 3.5 (p. 32) depicts Y-shaped antibodies attaching to and attacking bacteria."
+  },
+  {
+    "id": "c7_science_ch3_4_q59",
+    "qNum": 59,
+    "question": "In the Immunity flowchart, which type of immunity is labeled as providing the 'most effective and long-term protection'?",
+    "options": [
+      "First line only",
+      "Adaptive immunity",
+      "Innate immunity",
+      "Passive immunity"
+    ],
+    "answerIndex": 1,
+    "reason": "Flowchart p. 33: Innate = general protection; Adaptive = most effective and long-term protection; Passive = temporary protection."
+  },
+  {
+    "id": "c7_science_ch3_4_q60",
+    "qNum": 60,
+    "question": "Which of these can provide you with long term immunity against infectious diseases?",
+    "options": [
+      "Antibiotics",
+      "Vitamins",
+      "Vaccines",
+      "Red blood cells"
+    ],
+    "answerIndex": 2,
+    "reason": "Vaccines train the adaptive immune system and create memory cells for long-term protection (pp. 32, 39)."
+  },
+  {
+    "id": "c7_science_ch3_4_q61",
+    "qNum": 61,
+    "question": "Why does the adaptive immune response increase over a person's lifetime?",
+    "options": [
+      "Because maternal breast milk is drunk throughout adulthood",
+      "Because antibiotics turn into T cells",
+      "Because skin grows thicker every year",
+      "Because it grows with repeated exposure to pathogens and vaccinations, building more memory cells"
+    ],
+    "answerIndex": 3,
+    "reason": "Teaching Point (p. 32) & KP4 (p. 37): Adaptive immunity increases with exposure to pathogens or vaccines."
+  },
+  {
+    "id": "c7_science_ch3_4_q62",
+    "qNum": 62,
+    "question": "According to Section 3.4, what are the TWO ways to start antibody formation by your own immune system?",
+    "options": [
+      "Either getting the infectious disease naturally OR receiving a vaccination",
+      "Either wearing a mask OR using sanitizer",
+      "Either taking antibiotics OR drinking water",
+      "Either snake antivenom OR mother's breast milk"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 3.4 (p. 32): Two ways to trigger active antibody formation — natural disease or vaccination."
+  },
+  {
+    "id": "c7_science_ch3_4_q63",
+    "qNum": 63,
+    "question": "The immune response is much faster during a second exposure to the same pathogen because:",
+    "options": [
+      "The pathogen automatically becomes harmless",
+      "Memory cells recognize the pathogen and respond immediately",
+      "The immune system manufactures antibiotics",
+      "Skin blocks the pathogen completely"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim ETEA CT Malakand 2025 #88/#91 match (p. 32): B and T memory cells activate immediately on re-exposure."
+  },
+  {
+    "id": "c7_science_ch3_4_q64",
+    "qNum": 64,
+    "question": "How does a vaccine train the immune system without causing the full dangerous disease?",
+    "options": [
+      "It introduces a safe part (or weakened/killed form) of the pathogen to trigger antibody and memory-cell formation",
+      "It replaces blood plasma with salt water",
+      "It permanently raises body temperature",
+      "It injects live poison to destroy WBCs"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 3.4 (p. 32): Part of the pathogen is introduced to train the immune system to recognize and fight it."
+  },
+  {
+    "id": "c7_science_ch3_4_q65",
+    "qNum": 65,
+    "question": "Which pair of vaccine examples is given on page 32 to illustrate oral drops versus injection?",
+    "options": [
+      "Snake antivenom (oral drops) and antibiotics (injection)",
+      "COVID-19 vaccine (oral drops) and Polio vaccine (injection)",
+      "Dengue vaccine (oral drops) and Typhoid vaccine (inhaler)",
+      "Polio vaccine (oral drops) and COVID-19 vaccine (injection)"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 3.4 (p. 32): Vaccine can be oral drops (e.g., Polio vaccine) or injection (e.g., COVID-19 vaccine)."
+  },
+  {
+    "id": "c7_science_ch3_4_q66",
+    "qNum": 66,
+    "question": "Which two types of white blood cells form memory cells that 'remember their enemies'?",
+    "options": [
+      "Red blood cells and platelets",
+      "Eater cells and mucus cells",
+      "B cells and T cells",
+      "Skin cells and nerve cells"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 3.4 (p. 32): Both B cells and T cells form memory cells."
+  },
+  {
+    "id": "c7_science_ch3_4_q67",
+    "qNum": 67,
+    "question": "In the Immunity flowchart, adaptive immunity is divided into 'Natural' and 'Artificial'. What is the example of each?",
+    "options": [
+      "Natural = skin; Artificial = face mask",
+      "Natural = infectious disease; Artificial = vaccine",
+      "Natural = fever; Artificial = sanitizer",
+      "Natural = mother's milk; Artificial = prepared antibodies"
+    ],
+    "answerIndex": 1,
+    "reason": "Flowchart p. 33: Adaptive immunity → Natural (infectious disease) and Artificial (vaccine)."
+  },
+  {
+    "id": "c7_science_ch3_4_q68",
+    "qNum": 68,
+    "question": "Why do antibiotics NOT provide long-term immunity against future infectious diseases?",
+    "options": [
+      "Antibiotics only kill bacteria temporarily without training memory cells to prevent future infections",
+      "Antibiotics only work on viruses",
+      "Antibiotics are only made of vitamins",
+      "Antibiotics destroy red blood cells"
+    ],
+    "answerIndex": 0,
+    "reason": "Vaccines create long-term memory cells; antibiotics treat active bacterial infections without creating immunity (pp. 32, 39)."
+  },
+  {
+    "id": "c7_science_ch3_4_q69",
+    "qNum": 69,
+    "question": "Why does a 12-year-old child generally have stronger adaptive immunity than a 1-week-old newborn?",
+    "options": [
+      "The newborn has no innate immunity",
+      "The 12-year-old still receives placental antibodies",
+      "The newborn has more B-cell memory",
+      "The 12-year-old has had years of pathogen exposures and vaccinations to build adaptive memory cells"
+    ],
+    "answerIndex": 3,
+    "reason": "Third line of defence grows with time due to vaccines and pathogen exposure (pp. 32, 38–39)."
+  },
+  {
+    "id": "c7_science_ch3_4_q70",
+    "qNum": 70,
+    "question": "If a child is vaccinated against Polio and later exposed to live Polio virus, what happens?",
+    "options": [
+      "The Polio virus destroys the child's skin",
+      "The child loses all innate immunity",
+      "Memory cells activate immediately, kill all Polio viruses before they grow, and the child stays healthy",
+      "The child must wait 60 days before any antibodies appear"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 3.4 (p. 32): Vaccinated memory cells quickly kill incoming Polio virus before it can grow and cause disease."
+  },
+  {
+    "id": "c7_science_ch3_4_q71",
+    "qNum": 71,
+    "question": "What must your immune system experience before it activates and starts forming specific antibodies?",
+    "options": [
+      "A blood transfusion from a healthy friend",
+      "Exposure to the pathogen (or part of it via a vaccine)",
+      "A drop in body temperature",
+      "Complete avoidance of all water"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 3.4 (p. 32): Your immune system requires exposure to a pathogen (or vaccine) to activate antibody formation."
+  },
+  {
+    "id": "c7_science_ch3_4_q72",
+    "qNum": 72,
+    "question": "Which statement about vaccines is FALSE?",
+    "options": [
+      "Vaccines provide only temporary passive antibodies without activating your own B/T cells",
+      "Vaccines can be given as oral drops or injections",
+      "Vaccines train the immune system to recognize pathogens",
+      "Vaccines stimulate memory cell formation"
+    ],
+    "answerIndex": 0,
+    "reason": "Vaccines trigger ACTIVE adaptive immunity (your own B/T cells & memory cells), not passive immunity (pp. 32–33, 39)."
+  },
+  {
+    "id": "c7_science_ch3_4_q73",
+    "qNum": 73,
+    "question": "Which form of adaptive immunity is acquired when a person recovers from an actual infection like chickenpox or flu?",
+    "options": [
+      "Natural passive immunity",
+      "Artificial passive immunity",
+      "Artificial adaptive immunity",
+      "Natural adaptive immunity"
+    ],
+    "answerIndex": 3,
+    "reason": "Flowchart p. 33: Recovering from an infectious disease produces natural adaptive immunity."
+  },
+  {
+    "id": "c7_science_ch3_4_q74",
+    "qNum": 74,
+    "question": "Which form of adaptive immunity is acquired through receiving the Polio drops or COVID-19 vaccine?",
+    "options": [
+      "Artificial passive immunity",
+      "Natural adaptive immunity",
+      "Artificial adaptive immunity",
+      "Natural passive immunity"
+    ],
+    "answerIndex": 2,
+    "reason": "Flowchart p. 33: Vaccination produces artificial adaptive (active) immunity."
+  },
+  {
+    "id": "c7_science_ch3_4_q75",
+    "qNum": 75,
+    "question": "In the vaccination antibody graph on page 40 (Primary response after day 0 first dose is low; Secondary response after day 60 second dose rises rapidly and very high), which response is capable of controlling the disease effectively?",
+    "options": [
+      "Primary response",
+      "Secondary response",
+      "Neither response",
+      "Day 0 baseline before vaccination"
+    ],
+    "answerIndex": 1,
+    "reason": "Structured Q2a (p. 40): The rapid, high antibody concentration of the secondary response controls disease effectively."
+  },
+  {
+    "id": "c7_science_ch3_4_q76",
+    "qNum": 76,
+    "question": "In the page 40 vaccination graph, which response is slow to develop antibodies and produces only a low peak?",
+    "options": [
+      "Primary response (after first exposure to vaccine)",
+      "Passive maternal response",
+      "Innate skin response",
+      "Secondary response (after second exposure)"
+    ],
+    "answerIndex": 0,
+    "reason": "Structured Q2b (p. 40): Primary response develops slowly and reaches only a low plasma antibody level."
+  },
+  {
+    "id": "c7_science_ch3_4_q77",
+    "qNum": 77,
+    "question": "Based on the page 40 graph, what is the main importance of a BOOSTER (second) dose of a vaccine?",
+    "options": [
+      "It replaces adaptive immunity with innate immunity",
+      "It cancels out the first dose completely",
+      "It lowers plasma antibody levels to zero",
+      "It triggers a much faster, much higher, and longer-lasting secondary antibody response via memory cells"
+    ],
+    "answerIndex": 3,
+    "reason": "Structured Q2c (p. 40): The booster dose stimulates memory cells to produce rapid, high, sustained antibody protection."
+  },
+  {
+    "id": "c7_science_ch3_4_q78",
+    "qNum": 78,
+    "question": "On the page 40 graph, what will happen if the real pathogen enters the body at DAY 90 (peak of the secondary response)?",
+    "options": [
+      "The body will have zero antibodies and suffer severe disease",
+      "The skin will peel off",
+      "High antibody levels and active memory cells will quickly destroy the pathogen, preventing illness",
+      "Antibodies will turn into bacteria"
+    ],
+    "answerIndex": 2,
+    "reason": "Structured Q2d (p. 40): At day 90 plasma antibodies are at peak concentration, neutralizing the pathogen immediately."
+  },
+  {
+    "id": "c7_science_ch3_4_q79",
+    "qNum": 79,
+    "question": "On the page 40 graph, what will happen if the pathogen enters the body at DAY 0 (before the first vaccine has generated antibodies)?",
+    "options": [
+      "The booster dose already protected the body",
+      "The body has no specific antibodies or memory cells yet, so the pathogen can multiply and cause disease",
+      "The pathogen will turn into a vaccine",
+      "Peak secondary antibodies will kill it immediately"
+    ],
+    "answerIndex": 1,
+    "reason": "Structured Q2e (p. 40): At day 0 antibody concentration is at its lowest baseline, leaving the person vulnerable."
+  },
+  {
+    "id": "c7_science_ch3_4_q80",
+    "qNum": 80,
+    "question": "On the page 40 vaccination graph, on which exact day is the SECOND exposure (booster dose) to the vaccine given?",
+    "options": [
+      "Day 60",
+      "Day 180",
+      "Day 0",
+      "Day 30"
+    ],
+    "answerIndex": 0,
+    "reason": "The vertical arrow 'Second exposure to vaccine' on the p. 40 graph is located at Time = 60 days."
+  },
+  {
+    "id": "c7_science_ch3_4_q81",
+    "qNum": 81,
+    "question": "What quantity is plotted on the vertical (y) axis of the vaccination response graph on page 40?",
+    "options": [
+      "Body temperature in °C",
+      "Heart rate in beats/min",
+      "Number of red blood cells",
+      "Plasma antibody concentration (Low to High)"
+    ],
+    "answerIndex": 3,
+    "reason": "The y-axis of the p. 40 graph is labeled 'Plasma antibody concentration'."
+  },
+  {
+    "id": "c7_science_ch3_4_q82",
+    "qNum": 82,
+    "question": "What quantity and unit are plotted on the horizontal (x) axis of the vaccination response graph on page 40?",
+    "options": [
+      "Age (years), from 0 to 60",
+      "Dose volume (mL)",
+      "Time (days), from 0 to 180 days",
+      "Time (minutes), from 0 to 50 min"
+    ],
+    "answerIndex": 2,
+    "reason": "The x-axis of the p. 40 graph is labeled 'Time (days)' scaled 0, 30, 60, 90, 120, 150, 180."
+  },
+  {
+    "id": "c7_science_ch3_4_q83",
+    "qNum": 83,
+    "question": "How does the duration of elevated antibodies after the secondary response compare to the primary response on page 40?",
+    "options": [
+      "Secondary antibodies disappear before day 70",
+      "Secondary antibodies remain elevated for much longer (past day 180), whereas primary antibodies fade back near low by day 60",
+      "Primary antibodies last 10 times longer than secondary antibodies",
+      "Both drop to zero within 2 days"
+    ],
+    "answerIndex": 1,
+    "reason": "The graph shows primary response falling near baseline by day 60, while secondary response stays high past day 180 (p. 40)."
+  },
+  {
+    "id": "c7_science_ch3_4_q84",
+    "qNum": 84,
+    "question": "Why is there a shorter delay and a steeper climb in antibody levels after day 60 compared to day 0?",
+    "options": [
+      "Memory B and T cells created during the primary response recognize the antigen instantly and multiply rapidly",
+      "The second vaccine contains pre-made horse antibodies",
+      "Fever boils the antibodies faster",
+      "Skin thickness doubles by day 60"
+    ],
+    "answerIndex": 0,
+    "reason": "Memory cells drive the rapid, steep secondary antibody surge (pp. 32, 40)."
+  },
+  {
+    "id": "c7_science_ch3_4_q85",
+    "qNum": 85,
+    "question": "Approximately how many days after the second vaccine exposure (day 60) does plasma antibody concentration reach its peak on the page 40 graph?",
+    "options": [
+      "Exactly 1 day later",
+      "It never peaks",
+      "About 120 days later (around day 180)",
+      "About 30 days later (around day 90)"
+    ],
+    "answerIndex": 3,
+    "reason": "On the p. 40 graph, the secondary curve peaks right around day 90 (30 days after the day-60 booster)."
+  },
+  {
+    "id": "c7_science_ch3_4_q86",
+    "qNum": 86,
+    "question": "If a person skips their scheduled second (booster) vaccine dose at day 60, what does the graph predict about their antibody level after day 60?",
+    "options": [
+      "It will destroy innate immunity",
+      "It will automatically jump to the secondary peak anyway",
+      "It will remain low near baseline instead of surging to high protective levels",
+      "It will turn into passive immunity"
+    ],
+    "answerIndex": 2,
+    "reason": "Without the booster exposure at day 60, the secondary surge does not occur (p. 40)."
+  },
+  {
+    "id": "c7_science_ch3_4_q87",
+    "qNum": 87,
+    "question": "Which statement accurately summarizes the difference between primary and secondary immune responses?",
+    "options": [
+      "Primary = fast, high peak; Secondary = slow, low peak",
+      "Primary = slow, low peak, short-lived; Secondary = fast, high peak, long-lasting",
+      "Both have identical speed and height",
+      "Primary occurs in passive immunity; secondary occurs in innate immunity"
+    ],
+    "answerIndex": 1,
+    "reason": "Primary vs. secondary curves on p. 40 directly illustrate speed, peak height, and duration differences."
+  },
+  {
+    "id": "c7_science_ch3_4_q88",
+    "qNum": 88,
+    "question": "In which part of the blood are the antibodies measured on the page 40 graph located?",
+    "options": [
+      "Blood plasma",
+      "Platelet fragments",
+      "Mucus membranes",
+      "Red blood cell cytoplasm"
+    ],
+    "answerIndex": 0,
+    "reason": "The y-axis specifically measures 'Plasma antibody concentration' (p. 40)."
+  },
+  {
+    "id": "c7_science_ch3_4_q89",
+    "qNum": 89,
+    "question": "How does the 'Memory file' in Activity 3.1 explain the secondary response peak on page 40?",
+    "options": [
+      "Because pathogens surrender without antibodies",
+      "Because the classroom door stays locked forever",
+      "Because second-line eater cells read the memory file",
+      "Because the pathogen's identity is already saved, B and T cells recognize it immediately and release huge amounts of antibodies"
+    ],
+    "answerIndex": 3,
+    "reason": "Saved memory cells bypass the slow initial recognition step, producing the strong secondary response (pp. 32–33, 40)."
+  },
+  {
+    "id": "c7_science_ch3_4_q90",
+    "qNum": 90,
+    "question": "A new born baby has less immunity as compared to other people. The baby has only:",
+    "options": [
+      "Innate immunity",
+      "Adaptive immunity",
+      "Passive immunity",
+      "Innate and natural passive immunity"
+    ],
+    "answerIndex": 3,
+    "reason": "Newborns are born with innate immunity (1st & 2nd lines) plus natural passive antibodies from the mother (pp. 32–34, 38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q91",
+    "qNum": 91,
+    "question": "Rabies is a very serious threat to health and life of a person. If a rabies infected dog bites a person, the only way to save him is by providing",
+    "options": [
+      "innate immunity.",
+      "adaptive immunity.",
+      "passive immunity.",
+      "learned immunity."
+    ],
+    "answerIndex": 2,
+    "reason": "Fast-acting deadly threats like rabies or snake venom require immediate pre-made antibodies (passive immunity) (pp. 33, 38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q92",
+    "qNum": 92,
+    "question": "In Exercise D Q1 (Active vs. Passive Immunization diagram, p. 39), which type is produced by a person's own immune system, which uses already prepared antibodies, and which protects for a long time?",
+    "options": [
+      "Active (prepared antibodies), Passive (own system), Passive (long time)",
+      "Passive (own system), Active (prepared antibodies), Passive (long period of time)",
+      "Active (own system), Passive (prepared antibodies), Active (long period of time)",
+      "Both use prepared antibodies and last equally long"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise D Q1a–c (p. 39): Active = own immune system & long-term; Passive = pre-made antibodies & short-term."
+  },
+  {
+    "id": "c7_science_ch3_4_q93",
+    "qNum": 93,
+    "question": "In Activity 3.2, three overlapping circles represent Innate, Adaptive, and Passive immunity, where region A is the overlap of Innate + Passive only. Which letter indicates the immunity state of a newborn child?",
+    "options": [
+      "B (Innate + Adaptive)",
+      "C (Adaptive + Passive)",
+      "D (All three)",
+      "A (Innate + Passive)"
+    ],
+    "answerIndex": 3,
+    "reason": "Newborns have innate immunity + maternal passive immunity (no adaptive immunity yet) = region A (pp. 34, 38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q94",
+    "qNum": 94,
+    "question": "In Activity 3.2, Ahmed is bitten by a poisonous snake. Why do doctors ask for details of the snake before injecting prepared antibodies?",
+    "options": [
+      "Because snake details change Ahmed's innate immunity",
+      "Because all venoms are cured by Polio drops",
+      "Because antibodies are specific — doctors must inject the exact antivenom antibodies matching that snake's venom",
+      "Because doctors want to know the snake's age"
+    ],
+    "answerIndex": 2,
+    "reason": "Prepared antivenom antibodies must specifically match the venom of that snake species (pp. 33–34)."
+  },
+  {
+    "id": "c7_science_ch3_4_q95",
+    "qNum": 95,
+    "question": "Passive immunity involves receiving pre-made antibodies providing immediate but short-lived protection. What is the source of natural passive immunity BEFORE birth?",
+    "options": [
+      "The baby's own adaptive immune system",
+      "Antibodies passed through the placenta",
+      "Mother's breast milk",
+      "Vaccinations"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim ETEA CT Mardan 2025 #101/#4 match & DO YOU KNOW? (p. 33): before birth, antibodies pass via the placenta."
+  },
+  {
+    "id": "c7_science_ch3_4_q96",
+    "qNum": 96,
+    "question": "How does an infant receive natural passive (maternal) immunity AFTER birth?",
+    "options": [
+      "Through antibodies found in mother's breast milk",
+      "Through the placenta",
+      "Through snake antivenom injections",
+      "Through inhaling dust and pollen"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p. 33): After birth, an infant receives antibodies in mother's breast milk (maternal passive immunity)."
+  },
+  {
+    "id": "c7_science_ch3_4_q97",
+    "qNum": 97,
+    "question": "How long does passive immunity typically last compared to adaptive immunity?",
+    "options": [
+      "Exactly 100 years",
+      "Longer than adaptive immunity",
+      "Permanent lifelong protection",
+      "Short-lived (temporary protection)"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 3.5 & Flowchart (p. 33): Passive immunity is short-lived / temporary protection."
+  },
+  {
+    "id": "c7_science_ch3_4_q98",
+    "qNum": 98,
+    "question": "Why are already-prepared antibodies injected immediately after a venomous snake bite instead of giving a vaccine?",
+    "options": [
+      "Prepared antibodies last forever",
+      "Vaccines cannot be injected",
+      "Snake venom acts too quickly for the body's own immune system to make antibodies in time",
+      "Snake venom only affects red blood cells"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 3.5 (p. 33): Fast-acting toxins threaten life too quickly, requiring immediate pre-made antibodies."
+  },
+  {
+    "id": "c7_science_ch3_4_q99",
+    "qNum": 99,
+    "question": "Why does a newborn baby have less overall immunity than an older vaccinated child?",
+    "options": [
+      "The newborn has no skin or white blood cells",
+      "The newborn lacks developed adaptive (3rd line) immunity and relies only on innate + temporary maternal passive immunity",
+      "The newborn cannot receive antibodies from breast milk",
+      "The newborn has no red blood cells"
+    ],
+    "answerIndex": 1,
+    "reason": "Adaptive immunity develops after birth with exposure and vaccines (pp. 32–33, 38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q100",
+    "qNum": 100,
+    "question": "Injecting already-prepared antibodies to neutralize snake venom or rabies virus is an example of:",
+    "options": [
+      "Artificial passive immunity",
+      "Natural adaptive immunity",
+      "Innate immunity",
+      "Natural passive immunity"
+    ],
+    "answerIndex": 0,
+    "reason": "Flowchart p. 33: Injected prepared antibodies = Artificial passive immunity."
+  },
+  {
+    "id": "c7_science_ch3_4_q101",
+    "qNum": 101,
+    "question": "Which statement accurately contrasts active immunization and passive immunization?",
+    "options": [
+      "Both provide only temporary protection",
+      "Active injects pre-made antibodies; passive uses a vaccine",
+      "Passive creates lifelong memory cells; active does not",
+      "Active uses a vaccine to make your own antibodies & memory cells (long-term); passive injects pre-made antibodies (immediate, short-term)"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise D Q1 (p. 39): Active builds own long-term antibodies; passive supplies immediate temporary pre-made antibodies."
+  },
+  {
+    "id": "c7_science_ch3_4_q102",
+    "qNum": 102,
+    "question": "In Activity 3.2, after Ahmed is treated with prepared antivenom antibodies, which immunity type was added to his existing innate/adaptive immunity?",
+    "options": [
+      "Maternal placental immunity",
+      "First-line skin immunity",
+      "Artificial passive immunity (moving him into overlap including Passive immunity)",
+      "No immunity was added"
+    ],
+    "answerIndex": 2,
+    "reason": "Injected prepared antibodies add artificial passive immunity (pp. 33– 34)."
+  },
+  {
+    "id": "c7_science_ch3_4_q103",
+    "qNum": 103,
+    "question": "Passive immunity transferred naturally from a mother to her baby via the placenta and breast milk is specifically called:",
+    "options": [
+      "Innate barrier immunity",
+      "Maternal passive immunity",
+      "Secondary booster immunity",
+      "Artificial active immunity"
+    ],
+    "answerIndex": 1,
+    "reason": "DO YOU KNOW? (p. 33) explicitly calls it 'maternal passive immunity'."
+  },
+  {
+    "id": "c7_science_ch3_4_q104",
+    "qNum": 104,
+    "question": "Which of the following is NOT a characteristic of passive immunity?",
+    "options": [
+      "Stimulates the recipient's own B cells to form lifelong memory cells",
+      "Is short-lived / temporary",
+      "Provides immediate protection",
+      "Uses pre-made antibodies from an outside source"
+    ],
+    "answerIndex": 0,
+    "reason": "Passive immunity transfers pre-made antibodies without training the recipient's own memory cells (pp. 33, 39)."
+  },
+  {
+    "id": "c7_science_ch3_4_q105",
+    "qNum": 105,
+    "question": "Why did people throughout the world become strongly focused on improving their immune systems starting from March 2020?",
+    "options": [
+      "Because of the invention of antibiotics",
+      "Because Typhoid became non-infectious",
+      "Because mosquitoes disappeared worldwide",
+      "Because of the global COVID-19 pandemic caused by the COVID-19 virus"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise B Q5 (p. 39): March 2020 marked the global onset of the COVID-19 pandemic."
+  },
+  {
+    "id": "c7_science_ch3_4_q106",
+    "qNum": 106,
+    "question": "Which dietary habit is recommended in Section 3.6 to boost your immunity?",
+    "options": [
+      "Avoid drinking water during exercise",
+      "Skip all vegetables and fruits",
+      "Eat lots of fruits and vegetables and drink plenty of water",
+      "Eat mostly fried foods and extra sugar"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 3.6 (p. 34): Eat lots of fruits and vegetables, drink plenty of water, and avoid fried foods/sugar."
+  },
+  {
+    "id": "c7_science_ch3_4_q107",
+    "qNum": 107,
+    "question": "Which four unhealthy items does Section 3.6 explicitly advise AVOIDING to keep your immune system strong?",
+    "options": [
+      "Masks, gloves, soap, and sanitizers",
+      "Fried foods, sugar, smoking, and drugs",
+      "Fruits, vegetables, water, and sleep",
+      "Exercise, handwashing, vaccines, and family"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 3.6 bullet 7 (p. 34): 'Avoid fried foods, sugar, smoking, drugs etc.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q108",
+    "qNum": 108,
+    "question": "How do sleep and physical activity contribute to strengthening the immune system?",
+    "options": [
+      "Getting a good night's sleep and exercising regularly to maintain healthy weight both boost immunity",
+      "Staying awake all night boosts antibody levels",
+      "Avoiding all physical exercise strengthens T cells",
+      "Sleep has no connection to immunity"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 3.6 (p. 34) lists regular exercise, maintaining healthy weight, and getting a good night's sleep."
+  },
+  {
+    "id": "c7_science_ch3_4_q109",
+    "qNum": 109,
+    "question": "Which mental/social habit is included among the 8 ways to boost immunity on page 34?",
+    "options": [
+      "Worry continuously about every germ",
+      "Avoid talking to family and friends",
+      "Isolate completely from all positive emotions",
+      "Stay hopeful, happy, and connected with family and friends"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 3.6 bullet 5 (p. 34): 'Stay hopeful, happy and connected with family and friends.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q110",
+    "qNum": 110,
+    "question": "Which medical step is listed as the final bullet of Section 3.6 for strengthening immunity?",
+    "options": [
+      "Avoid all medical checkups",
+      "Take daily antibiotics without prescription",
+      "Get recommended vaccination",
+      "Inject snake antivenom monthly"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 3.6 bullet 8 (p. 34): 'Get recommended vaccination.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q111",
+    "qNum": 111,
+    "question": "During a viral outbreak like COVID-19 (where antibiotics do not kill viruses), why do healthy lifestyle habits and vaccination matter so much?",
+    "options": [
+      "They turn viruses into harmless dust",
+      "They strengthen natural defences and build specific adaptive immunity to fight the virus effectively",
+      "They eliminate the need for handwashing",
+      "They stop breathing"
+    ],
+    "answerIndex": 1,
+    "reason": "Healthy habits boost overall immune readiness while vaccines create specific memory cells (pp. 32, 34–35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q112",
+    "qNum": 112,
+    "question": "Which of the following is NOT one of the strategies to boost immunity listed in Section 3.6?",
+    "options": [
+      "Eating fried foods and sugary snacks regularly",
+      "Drinking plenty of water",
+      "Exercising regularly",
+      "Washing hands more often and keeping clean"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 3.6 specifically advises AVOIDING fried foods and sugar (p. 34)."
+  },
+  {
+    "id": "c7_science_ch3_4_q113",
+    "qNum": 113,
+    "question": "How does personal hygiene ('wash your hands more often and keep yourself clean', p. 34) help your immune system?",
+    "options": [
+      "It prevents sleep",
+      "It increases sugar in the blood",
+      "It replaces T cells with soap",
+      "It reduces the number of pathogens entering the body so the immune system is not overwhelmed"
+    ],
+    "answerIndex": 3,
+    "reason": "Cleanliness lowers pathogen load at the first line of defence (pp. 31, 34)."
+  },
+  {
+    "id": "c7_science_ch3_4_q114",
+    "qNum": 114,
+    "question": "Key Point 7 summarizes that common strategies for strengthening your immune system are:",
+    "options": [
+      "Avoiding all vaccines",
+      "Eating only processed sugar",
+      "Healthy lifestyle choices",
+      "Never exercising"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point 7 (p. 37): Healthy lifestyle choices are common strategies for strengthening your immune system."
+  },
+  {
+    "id": "c7_science_ch3_4_q115",
+    "qNum": 115,
+    "question": "A teenager sleeps only 3 hours a night, smokes, eats fried fast food daily, and never exercises. How does this lifestyle affect their immunity?",
+    "options": [
+      "It creates passive maternal immunity",
+      "It weakens their immune system and increases susceptibility to infections",
+      "It has zero effect on health",
+      "It doubles their adaptive immunity"
+    ],
+    "answerIndex": 1,
+    "reason": "Lack of sleep, smoking, fried foods, and inactivity contradict the immunity-boosting guidelines (p. 34)."
+  },
+  {
+    "id": "c7_science_ch3_4_q116",
+    "qNum": 116,
+    "question": "Which pair contains ONLY immunity-boosting habits from page 34?",
+    "options": [
+      "Eating fruits/vegetables and getting a good night's sleep",
+      "Using drugs and avoiding handwashing",
+      "Smoking and avoiding water",
+      "Eating fried foods and skipping vaccines"
+    ],
+    "answerIndex": 0,
+    "reason": "Fruits/vegetables and good sleep are both explicit bullets in §3.6 (p. 34)."
+  },
+  {
+    "id": "c7_science_ch3_4_q117",
+    "qNum": 117,
+    "question": "Why is maintaining a healthy weight through regular exercise listed in Section 3.6?",
+    "options": [
+      "Exercise stops blood from circulating",
+      "Exercise removes plasma from blood",
+      "Exercise eliminates all bacteria in soil",
+      "Regular exercise and healthy weight support strong overall immune system function"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 3.6 bullet 3 (p. 34): 'Exercise regularly and maintain healthy weight.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q118",
+    "qNum": 118,
+    "question": "According to 'Try it out', how should students spread healthy immunity practices in their school and community?",
+    "options": [
+      "Replace posters with sugary snacks",
+      "Stop attending school",
+      "Make a poster on 'How to boost your immune system', display it in class, and share healthy practices with family and friends",
+      "Keep healthy practices completely secret"
+    ],
+    "answerIndex": 2,
+    "reason": "Try it out (p. 34) directs making and displaying an immune-booster poster and sharing it widely."
+  },
+  {
+    "id": "c7_science_ch3_4_q119",
+    "qNum": 119,
+    "question": "Which substance should be AVOIDED to protect your immune system according to page 34?",
+    "options": [
+      "Recommended vaccines",
+      "Smoking and drugs",
+      "Clean drinking water",
+      "Fresh vegetables"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 3.6 explicitly warns to avoid smoking and drugs (p. 34)."
+  },
+  {
+    "id": "c7_science_ch3_4_q120",
+    "qNum": 120,
+    "question": "Typhoid and polio spread by faecal oral route. If we want to prevent such diseases in our area we should",
+    "options": [
+      "control mosquitoes.",
+      "control air pollution.",
+      "improve hospitals.",
+      "improve sanitation and hygiene condition."
+    ],
+    "answerIndex": 3,
+    "reason": "Faecal-oral diseases spread via contaminated food/water; sanitation and hygiene break this route (pp. 36, 38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q121",
+    "qNum": 121,
+    "question": "Respiratory system related diseases mostly spread through",
+    "options": [
+      "water.",
+      "food.",
+      "blood.",
+      "droplets in air."
+    ],
+    "answerIndex": 3,
+    "reason": "Coughing, sneezing, and breathing release airborne droplets carrying respiratory pathogens (pp. 35, 38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q122",
+    "qNum": 122,
+    "question": "Which four person-to-person transmission routes of germs are listed at the top of Section 3.7?",
+    "options": [
+      "Air as droplets, faecal-oral spread (food & water), blood or other body fluids, and skin/mucous membrane (direct contact)",
+      "Melting, boiling, freezing, and sublimation",
+      "Sunlight, gravity, magnetism, and sound",
+      "Xylem, phloem, stomata, and cuticle"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 3.7 (p. 35) lists those exact four routes of direct pathogen transfer."
+  },
+  {
+    "id": "c7_science_ch3_4_q123",
+    "qNum": 123,
+    "question": "What does 'faecal-oral spread' mean in disease transmission?",
+    "options": [
+      "Inhaling breath droplets from coughing",
+      "Ingesting food or water contaminated with faeces (or urine) of an infected patient",
+      "Being bitten by an Aedes mosquito",
+      "Receiving an unscreened blood transfusion"
+    ],
+    "answerIndex": 1,
+    "reason": "Faecal-oral transmission occurs when contaminated food or water is ingested (pp. 35–36)."
+  },
+  {
+    "id": "c7_science_ch3_4_q124",
+    "qNum": 124,
+    "question": "Which disease is correctly matched with its primary mode of transmission from Section 3.7?",
+    "options": [
+      "COVID-19 — breath droplets; Dengue — Aedes mosquito; Hepatitis-B — blood/body fluids; Typhoid — faecal-oral",
+      "All four diseases spread only by mosquitoes",
+      "All four diseases spread only by blood transfusion",
+      "COVID-19 — mosquito; Dengue — droplets; Hepatitis-B — faecal-oral; Typhoid — blood"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 35–36 specify each disease's exact transmission pathway."
+  },
+  {
+    "id": "c7_science_ch3_4_q125",
+    "qNum": 125,
+    "question": "According to Key Point 10, what is true about ALL infectious diseases?",
+    "options": [
+      "No infectious disease can be prevented",
+      "Infectious diseases cannot spread from person to person",
+      "Only bacterial diseases can spread",
+      "All infectious diseases can spread, and their spread can be controlled by adopting specific measures"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Point 10 (p. 37): All infectious diseases can spread and can be controlled with specific measures."
+  },
+  {
+    "id": "c7_science_ch3_4_q126",
+    "qNum": 126,
+    "question": "According to Key Point 9, why is recognizing the symptoms of a disease important?",
+    "options": [
+      "Symptoms automatically cure the disease",
+      "Symptoms turn viruses into bacteria",
+      "Knowing the symptoms helps doctors test and diagnose the disease accurately",
+      "Symptoms prevent mosquitoes from biting"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point 9 (p. 37): Knowing symptoms enables proper diagnosis and timely treatment."
+  },
+  {
+    "id": "c7_science_ch3_4_q127",
+    "qNum": 127,
+    "question": "Controlling mosquitoes would NOT stop an outbreak of Typhoid or Polio. Why?",
+    "options": [
+      "Because Typhoid is non-infectious",
+      "Because Typhoid and Polio spread via the faecal-oral route (contaminated food/water), not via mosquito bites",
+      "Because Polio is caused by dust",
+      "Because mosquitoes only bite at night"
+    ],
+    "answerIndex": 1,
+    "reason": "Different transmission routes require matching prevention: sanitation/ hygiene for faecal-oral, mosquito control for Dengue (pp. 35–38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q128",
+    "qNum": 128,
+    "question": "Why does covering your mouth when coughing or sneezing reduce the spread of respiratory infections?",
+    "options": [
+      "It stops pathogen-laden droplets from entering the air and being inhaled by others",
+      "It purifies drinking water",
+      "It prevents blood-borne transmission",
+      "It kills Aedes mosquitoes"
+    ],
+    "answerIndex": 0,
+    "reason": "Respiratory germs travel in air droplets from coughing and sneezing (pp. 35, 38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q129",
+    "qNum": 129,
+    "question": "Which transmission route is responsible for spreading Hepatitis-B through reused razors, needles, or blood transfusions?",
+    "options": [
+      "Air as droplets",
+      "Faecal-oral route",
+      "Bite of Aedes mosquito",
+      "Blood and body fluids"
+    ],
+    "answerIndex": 3,
+    "reason": "Hepatitis-B spreads through blood and body fluids (p. 36)."
+  },
+  {
+    "id": "c7_science_ch3_4_q130",
+    "qNum": 130,
+    "question": "Which disease in Unit 3 spreads via a biological vector (an insect bite) rather than direct human-to-human droplets or food?",
+    "options": [
+      "Typhoid",
+      "Hepatitis-B",
+      "Dengue fever (bite of Aedes mosquito)",
+      "COVID-19"
+    ],
+    "answerIndex": 2,
+    "reason": "Dengue is transmitted by the bite of the Aedes mosquito (p. 35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q131",
+    "qNum": 131,
+    "question": "Which of the following is NOT listed on page 35 as a person-to-person spread route of germs?",
+    "options": [
+      "Skin or mucous membrane direct contact",
+      "Exposure to sunlight",
+      "Air as droplets",
+      "Faecal-oral spread"
+    ],
+    "answerIndex": 1,
+    "reason": "Sunlight is not a disease transmission route (p. 35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q132",
+    "qNum": 132,
+    "question": "Why is boiling or using bottled water an effective prevention for Typhoid, whereas it does not prevent Dengue?",
+    "options": [
+      "Typhoid bacteria enter through contaminated drinking water (faecal-oral), while Dengue enters through mosquito bites",
+      "Dengue virus survives boiling",
+      "Typhoid is caused by mosquitoes",
+      "Boiling water kills Aedes eggs in blood"
+    ],
+    "answerIndex": 0,
+    "reason": "Clean boiled/bottled water blocks faecal-oral Typhoid; mosquito control blocks Dengue (pp. 35–36)."
+  },
+  {
+    "id": "c7_science_ch3_4_q133",
+    "qNum": 133,
+    "question": "Which three of the four major diseases studied in Section 3.7 (COVID-19, Dengue, Hepatitis-B, Typhoid) have a VACCINATION listed under Prevention in the textbook?",
+    "options": [
+      "Only COVID-19",
+      "All four equally",
+      "Dengue, COVID-19, and Typhoid",
+      "COVID-19, Hepatitis-B, and Typhoid"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 35–36 list 'Vaccination' under Prevention for COVID-19, Hepatitis-B, and Typhoid (Activity 3.3 Q4 notes Dengue vaccine is still a focus of development)."
+  },
+  {
+    "id": "c7_science_ch3_4_q134",
+    "qNum": 134,
+    "question": "Which disease pair shares 'Wash hands properly with soap' as a key preventive measure on pages 35–36?",
+    "options": [
+      "None of the diseases",
+      "Dengue and Hepatitis-B only",
+      "COVID-19 and Typhoid",
+      "Only Dengue"
+    ],
+    "answerIndex": 2,
+    "reason": "Handwashing with soap is explicitly listed under Prevention for both COVID-19 (p. 35) and Typhoid (p. 36)."
+  },
+  {
+    "id": "c7_science_ch3_4_q135",
+    "qNum": 135,
+    "question": "What is the causative pathogen of COVID-19?",
+    "options": [
+      "Salmonella typhi bacteria",
+      "COVID-19 virus",
+      "Aedes parasite",
+      "Fungal spores"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 35: Cause = COVID-19 virus."
+  },
+  {
+    "id": "c7_science_ch3_4_q136",
+    "qNum": 136,
+    "question": "Which four modes of spread are listed for COVID-19 on page 35?",
+    "options": [
+      "Direct contact, breath droplets, coughing, and sneezing",
+      "Contaminated soil, dust, pollen, and sand",
+      "Standing water, unboiled milk, and raw meat",
+      "Mosquito bites, blood transfusion, razors, and needles"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 35 Spread through: Direct contact, Breath droplet, Coughing, Sneezing."
+  },
+  {
+    "id": "c7_science_ch3_4_q137",
+    "qNum": 137,
+    "question": "How is COVID-19 diagnosed according to the Diagnostic Test box on page 35?",
+    "options": [
+      "X-ray of the wrist",
+      "Blood culture test for bacteria",
+      "Skin rash biopsy",
+      "Test of sample from nose, throat, or saliva to check presence of COVID-19 virus"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 35 Diagnostic Test: Test of sample from nose, throat, or saliva to check presence of COVID-19 virus."
+  },
+  {
+    "id": "c7_science_ch3_4_q138",
+    "qNum": 138,
+    "question": "Which group lists ONLY the SEVERE symptoms of COVID-19 shown on page 35?",
+    "options": [
+      "Fever, cough, cold, body pains, and fatigue",
+      "Skin rash and pain behind eyes",
+      "Respiratory difficulty, pneumonia, and kidney failure",
+      "Low-grade fever and stomach pain"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 35 separates Slight symptoms (fever, cough, cold, body pains, fatigue) from Severe (respiratory difficulty, pneumonia, kidney failure)."
+  },
+  {
+    "id": "c7_science_ch3_4_q139",
+    "qNum": 139,
+    "question": "Which group lists the SLIGHT (mild) symptoms of COVID-19 on page 35?",
+    "options": [
+      "Pain behind eyes and skin rash",
+      "Fever, cough, cold, body pains, and fatigue",
+      "Bleeding gums and dizziness",
+      "Pneumonia and kidney failure"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 35 Slight symptoms: Fever, Cough, Cold, Body pains, Fatigue."
+  },
+  {
+    "id": "c7_science_ch3_4_q140",
+    "qNum": 140,
+    "question": "Which six preventive measures are listed for COVID-19 on page 35?",
+    "options": [
+      "Vaccination, social distancing, face mask, use of sanitizer, washing hands with soap often, and avoiding crowded indoor gatherings",
+      "Drinking boiled water and eating cooked food only",
+      "Draining standing water and using mosquito nets",
+      "Single-use syringes and blood screening"
+    ],
+    "answerIndex": 0,
+    "reason": "All six exact Prevention bullets appear in the COVID-19 panel on p. 35."
+  },
+  {
+    "id": "c7_science_ch3_4_q141",
+    "qNum": 141,
+    "question": "Which of the following is NOT listed as a severe symptom of COVID-19 on page 35?",
+    "options": [
+      "Respiratory difficulty",
+      "Pneumonia",
+      "Kidney failure",
+      "Skin rash"
+    ],
+    "answerIndex": 3,
+    "reason": "Skin rash is a symptom of Dengue fever, not COVID-19 (p. 35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q142",
+    "qNum": 142,
+    "question": "Which of the following is NOT a way COVID-19 spreads according to page 35?",
+    "options": [
+      "Breath droplets",
+      "Coughing and sneezing",
+      "Bite of Aedes mosquito",
+      "Direct contact"
+    ],
+    "answerIndex": 2,
+    "reason": "Aedes mosquito spreads Dengue, not COVID-19 (p. 35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q143",
+    "qNum": 143,
+    "question": "Why is avoiding crowded indoor gatherings specifically recommended for COVID-19 prevention?",
+    "options": [
+      "Indoor air destroys vaccines",
+      "Enclosed crowded spaces concentrate breath droplets from coughing and sneezing, increasing transmission",
+      "Indoor rooms have more Aedes mosquitoes",
+      "Crowds contaminate tap water"
+    ],
+    "answerIndex": 1,
+    "reason": "COVID-19 spreads via breath droplets, coughing, and sneezing, making crowded indoor areas high-risk (p. 35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q144",
+    "qNum": 144,
+    "question": "How is the COVID-19 vaccine administered according to Section 3.4?",
+    "options": [
+      "By injection",
+      "As oral drops",
+      "As a skin cream",
+      "By inhaling dust"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 3.4 (p. 32): Vaccine can be oral drops (e.g., Polio) or injection (e.g., COVID-19 vaccine)."
+  },
+  {
+    "id": "c7_science_ch3_4_q145",
+    "qNum": 145,
+    "question": "How does the diagnostic test for COVID-19 differ from the diagnostic test for Dengue fever on page 35?",
+    "options": [
+      "Both use a blood culture test for bacteria",
+      "Neither disease has a diagnostic test",
+      "COVID-19 tests blood; Dengue tests saliva",
+      "COVID-19 tests a nose, throat, or saliva sample; Dengue tests a blood sample"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 35: COVID-19 = nose/throat/saliva sample; Dengue = blood test for presence of virus."
+  },
+  {
+    "id": "c7_science_ch3_4_q146",
+    "qNum": 146,
+    "question": "Which vital organ outside the respiratory system is listed under SEVERE symptoms of COVID-19 on page 35?",
+    "options": [
+      "Skin",
+      "Liver",
+      "Kidney (kidney failure)",
+      "Stomach"
+    ],
+    "answerIndex": 2,
+    "reason": "Severe COVID-19 symptoms on p. 35: Respiratory difficulty, Pneumonia, Kidney failure."
+  },
+  {
+    "id": "c7_science_ch3_4_q147",
+    "qNum": 147,
+    "question": "Why do both soap-and-water handwashing and alcohol sanitizer help prevent COVID-19?",
+    "options": [
+      "They cure kidney failure directly",
+      "They remove or destroy COVID-19 virus picked up on hands via direct contact before it reaches the nose or mouth",
+      "They act as a blood test",
+      "They prevent mosquito bites"
+    ],
+    "answerIndex": 1,
+    "reason": "Handwashing and sanitizer break the direct-contact transmission route (p. 35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q148",
+    "qNum": 148,
+    "question": "Which organ system is most directly affected by COVID-19's severe symptoms of respiratory difficulty and pneumonia?",
+    "options": [
+      "Respiratory system",
+      "Digestive system",
+      "Muscular system",
+      "Skeletal system"
+    ],
+    "answerIndex": 0,
+    "reason": "Respiratory difficulty and pneumonia directly affect the lungs/ respiratory system (pp. 35, 38)."
+  },
+  {
+    "id": "c7_science_ch3_4_q149",
+    "qNum": 149,
+    "question": "Social distancing helps prevent COVID-19 primarily by:",
+    "options": [
+      "Draining stagnant water",
+      "Preventing faecal-oral contamination",
+      "Blocking blood transfusions",
+      "Keeping people far enough apart that breath droplets from coughing or sneezing do not reach others"
+    ],
+    "answerIndex": 3,
+    "reason": "Social distancing limits droplet transfer between people (p. 35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q150",
+    "qNum": 150,
+    "question": "In Activity 3.3, what is the most effective environmental way to reduce Dengue-spreading mosquitoes in your neighbourhood?",
+    "options": [
+      "Leave open water buckets outdoors",
+      "Wear only short-sleeved clothes",
+      "Drain all standing water sites (pots, tyres, puddles) because they are mosquito breeding areas",
+      "Avoid washing hands"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 35 & Activity 3.3 Q1 (p. 37): Draining standing water eliminates mosquito breeding sites."
+  },
+  {
+    "id": "c7_science_ch3_4_q151",
+    "qNum": 151,
+    "question": "In Activity 3.3 Q3, why is it important to keep Dengue patients away from mosquitoes (e.g., under mosquito nets) at all times?",
+    "options": [
+      "Because Dengue patients attract bacteria from soil",
+      "So mosquitoes do not bite the infected patient, pick up the Dengue virus, and spread it to healthy people",
+      "Because Dengue spreads through sneezing",
+      "Because mosquitoes cure Dengue"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 3.3 Q3 (p. 37): Preventing Aedes mosquitoes from biting an infected patient breaks the transmission cycle."
+  },
+  {
+    "id": "c7_science_ch3_4_q152",
+    "qNum": 152,
+    "question": "What causes Dengue fever, and which exact mosquito transmits it?",
+    "options": [
+      "Dengue virus, spread by the bite of the Aedes mosquito",
+      "Hepatitis virus, spread by contaminated water",
+      "Salmonella bacteria, spread by houseflies",
+      "Dengue fungus, spread by breath droplets"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 35: Cause = Dengue virus; Spread through = Bite of Aedes mosquito."
+  },
+  {
+    "id": "c7_science_ch3_4_q153",
+    "qNum": 153,
+    "question": "Which distinctive combination of symptoms is listed for Dengue fever on page 35?",
+    "options": [
+      "Cough, cold, and pneumonia",
+      "Low-grade fever and loss of hunger only",
+      "Sneezing and kidney failure",
+      "High-grade fever, severe headache, pain behind eyes, nausea, vomiting, skin rash, body pains, and weakness"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 35 lists all 8 exact Dengue symptoms including pain behind eyes and skin rash."
+  },
+  {
+    "id": "c7_science_ch3_4_q154",
+    "qNum": 154,
+    "question": "How is Dengue fever diagnosed according to the Diagnostic Test box on page 35?",
+    "options": [
+      "Blood culture test for bacteria",
+      "Urine test only",
+      "Blood test for presence of Dengue virus",
+      "Nose or throat swab"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 35 Diagnostic Test: Blood test for presence of virus."
+  },
+  {
+    "id": "c7_science_ch3_4_q155",
+    "qNum": 155,
+    "question": "Which set of personal and environmental measures prevents Dengue fever on page 35?",
+    "options": [
+      "Screening blood donors and using disposable razors",
+      "Mosquito repellents, mosquito nets, mosquito-killing sprays, fully covered clothes, and draining all standing water",
+      "Face masks, social distancing, and hand sanitizer",
+      "Boiling drinking water and washing vegetables"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 35 Prevention panel lists repellents, nets, sprays, covered clothes, and draining standing water."
+  },
+  {
+    "id": "c7_science_ch3_4_q156",
+    "qNum": 156,
+    "question": "Linking Unit 2 and Unit 3, Dengue fever virus reduces which blood component, risking bleeding?",
+    "options": [
+      "Platelets",
+      "Red blood cells only",
+      "Plasma volume",
+      "Mucus membranes"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA CT Mardan 2025 #100/#3 match: Dengue virus lowers platelet count."
+  },
+  {
+    "id": "c7_science_ch3_4_q157",
+    "qNum": 157,
+    "question": "In Activity 3.3 Q2, why should everyone in a community know the symptoms of Dengue fever (high fever, pain behind eyes, rash)?",
+    "options": [
+      "So they stop drinking clean water",
+      "So they avoid wearing covered clothes",
+      "So they can take antibiotics immediately",
+      "So infected people recognize it early, get a blood test/ medical care promptly, and isolate from mosquitoes"
+    ],
+    "answerIndex": 3,
+    "reason": "Early symptom awareness leads to prompt diagnosis, treatment, and stopping further mosquito spread (p. 37)."
+  },
+  {
+    "id": "c7_science_ch3_4_q158",
+    "qNum": 158,
+    "question": "In Activity 3.3 Q4–5, why should scientists focus on developing an effective Dengue vaccine, and what should follow once developed?",
+    "options": [
+      "Once developed, people should stop draining standing water",
+      "A vaccine would kill all mosquitoes in ponds directly",
+      "A vaccine would give long-term adaptive immunity; government, hospitals, and people should run widespread vaccination",
+      "A vaccine would replace drinking water"
+    ],
+    "answerIndex": 2,
+    "reason": "Vaccination builds long-term immunity; coordinated rollout by government, hospitals, and citizens protects the public (p. 37)."
+  },
+  {
+    "id": "c7_science_ch3_4_q159",
+    "qNum": 159,
+    "question": "Which eye-related symptom is a hallmark clue for Dengue fever on page 35?",
+    "options": [
+      "Colour blindness",
+      "Pain behind the eyes",
+      "Watery itchy eyes from pollen",
+      "Cataracts"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 35 explicitly lists 'Pain behind eyes' among Dengue symptoms."
+  },
+  {
+    "id": "c7_science_ch3_4_q160",
+    "qNum": 160,
+    "question": "Why does wearing fully covered clothes help protect against Dengue fever?",
+    "options": [
+      "It reduces exposed skin area where Aedes mosquitoes can bite",
+      "It lowers body fever",
+      "It kills virus in blood",
+      "It prevents coughing droplets"
+    ],
+    "answerIndex": 0,
+    "reason": "Fully covered clothes act as a physical barrier against Aedes mosquito bites (p. 35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q161",
+    "qNum": 161,
+    "question": "Which symptom is NOT listed under Dengue fever on page 35?",
+    "options": [
+      "Severe headache",
+      "High-grade fever",
+      "Skin rash",
+      "Pneumonia"
+    ],
+    "answerIndex": 3,
+    "reason": "Pneumonia is listed under severe COVID-19, not Dengue (p. 35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q162",
+    "qNum": 162,
+    "question": "Does Dengue fever spread directly from one person to another through coughing or handshakes?",
+    "options": [
+      "Yes, through breath droplets",
+      "Yes, through faecal-oral food contamination",
+      "No, it spreads through the bite of an infected Aedes mosquito",
+      "Yes, through pollen"
+    ],
+    "answerIndex": 2,
+    "reason": "Dengue is vector-borne via the bite of the Aedes mosquito (p. 35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q163",
+    "qNum": 163,
+    "question": "After heavy monsoon rains, why do Dengue cases often spike if puddles and open containers are not emptied?",
+    "options": [
+      "Rainwater destroys human antibodies",
+      "Standing water provides ideal breeding sites for Aedes mosquitoes to multiply",
+      "Monsoon wind spreads Dengue droplets",
+      "Rainwater carries Salmonella directly into skin"
+    ],
+    "answerIndex": 1,
+    "reason": "Standing water sites are breeding areas for Aedes mosquitoes (p. 35)."
+  },
+  {
+    "id": "c7_science_ch3_4_q164",
+    "qNum": 164,
+    "question": "How does the fever level of Dengue compare with that of Hepatitis-B in the textbook panels?",
+    "options": [
+      "Dengue causes high-grade fever, whereas Hepatitis-B causes low-grade fever",
+      "Both cause only kidney failure",
+      "Dengue causes low-grade fever, whereas Hepatitis-B causes high-grade fever",
+      "Neither causes fever"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 35: Dengue = High-grade fever; Page 36: Hepatitis-B = Low-grade fever."
+  },
+  {
+    "id": "c7_science_ch3_4_q165",
+    "qNum": 165,
+    "question": "What is the causative pathogen of Hepatitis-B?",
+    "options": [
+      "Salmonella typhi bacteria",
+      "Aedes mosquito",
+      "Fungal parasite",
+      "Hepatitis B virus"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 36: Cause = Hepatitis B virus."
+  },
+  {
+    "id": "c7_science_ch3_4_q166",
+    "qNum": 166,
+    "question": "Which three modes of spread are listed for Hepatitis-B on page 36?",
+    "options": [
+      "Faecal-oral contaminated food and water",
+      "Bite of Aedes mosquito",
+      "Blood & body fluids, multiple use of syringes/needles/ razors/dental/surgical instruments, and transfusion of blood",
+      "Air droplets, coughing, and sneezing"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 36 lists those exact three blood-borne/body-fluid spread routes for Hepatitis-B."
+  },
+  {
+    "id": "c7_science_ch3_4_q167",
+    "qNum": 167,
+    "question": "Which four preventive measures are listed for Hepatitis-B on page 36?",
+    "options": [
+      "Boiling water and eating freshly cooked food",
+      "Vaccination, single use of disposable syringes/needles, proper disinfection of dental & surgical instruments, and screening before blood donation",
+      "Mosquito nets, repellents, and draining standing water",
+      "Face masks and social distancing"
+    ],
+    "answerIndex": 1,
+    "reason": "All four Hepatitis-B prevention bullets appear on page 36."
+  },
+  {
+    "id": "c7_science_ch3_4_q168",
+    "qNum": 168,
+    "question": "What is the exact scientific name of the bacterium that causes Typhoid fever?",
+    "options": [
+      "Salmonella typhi",
+      "Enterobius vermicularis",
+      "Bordetella pertussis",
+      "Aedes aegypti"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 36 Typhoid panel: Cause = Salmonella typhi bacteria."
+  },
+  {
+    "id": "c7_science_ch3_4_q169",
+    "qNum": 169,
+    "question": "Which diagnostic test is listed on page 36 to detect Typhoid bacteria?",
+    "options": [
+      "Skin allergy patch test",
+      "Chest X-ray",
+      "Nose and throat swab",
+      "Blood culture test for presence of typhoid bacteria"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 36 Diagnostic Test for Typhoid: Blood culture test for presence of typhoid bacteria."
+  },
+  {
+    "id": "c7_science_ch3_4_q170",
+    "qNum": 170,
+    "question": "Which four preventive measures are listed for Typhoid fever on page 36?",
+    "options": [
+      "Social distancing and wearing face masks",
+      "Screening blood donations and single-use razors",
+      "Vaccination, wash hands properly after toilet & before handling food, eat freshly prepared properly cooked food, and drink boiled/bottled water",
+      "Mosquito sprays and draining puddles"
+    ],
+    "answerIndex": 2,
+    "reason": "All four Typhoid prevention bullets appear on page 36."
+  },
+  {
+    "id": "c7_science_ch3_4_q171",
+    "qNum": 171,
+    "question": "Which symptoms are listed for Hepatitis-B on page 36?",
+    "options": [
+      "High-grade fever, pain behind eyes, and skin rash",
+      "Low-grade fever, loss of hunger, nausea, vomiting, stomach pain, and weakness",
+      "Cough, cold, and pneumonia",
+      "Dizziness and bleeding gums"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 36 Hepatitis-B symptoms: Low-grade fever, Loss of hunger, Nausea, Vomiting, Stomach pain, Weakness."
+  },
+  {
+    "id": "c7_science_ch3_4_q172",
+    "qNum": 172,
+    "question": "Which symptoms are listed for Typhoid fever on page 36?",
+    "options": [
+      "High-grade fever, headache, stomach pain, weakness, dizziness, and loss of hunger",
+      "Cough, sneezing, and pneumonia",
+      "Pain behind eyes and kidney failure",
+      "Low-grade fever and skin rash"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 36 Typhoid symptoms: High-grade fever, Headache, Stomach pain, Weakness, Dizziness, Loss of hunger."
+  },
+  {
+    "id": "c7_science_ch3_4_q173",
+    "qNum": 173,
+    "question": "How is Hepatitis-B diagnosed according to the Diagnostic Test box on page 36?",
+    "options": [
+      "Saliva test",
+      "Throat swab",
+      "Blood culture test for bacteria",
+      "Blood test for presence of Hepatitis B virus"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 36 Diagnostic Test for Hepatitis-B: Blood test for presence of Hepatitis B virus."
+  },
+  {
+    "id": "c7_science_ch3_4_q174",
+    "qNum": 174,
+    "question": "Why is sharing a razor at a barbershop a serious risk for contracting Hepatitis-B?",
+    "options": [
+      "Razors carry Aedes mosquitoes",
+      "Razors spread faecal-oral bacteria",
+      "Tiny unseen traces of infected blood on a reused razor can transfer Hepatitis B virus directly into minor skin nicks",
+      "Razors release respiratory droplets"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 36 explicitly warns against multiple use of razors, syringes, needles, and dental/surgical instruments."
+  },
+  {
+    "id": "c7_science_ch3_4_q175",
+    "qNum": 175,
+    "question": "Why must donated blood ALWAYS be screened before transfusion?",
+    "options": [
+      "To remove oxygen from haemoglobin",
+      "To ensure blood-borne viruses like Hepatitis-B are not transferred to the recipient",
+      "To kill Salmonella bacteria in air",
+      "To measure the donor's body temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Screening before blood donation is a key Hepatitis-B prevention rule on p. 36."
+  },
+  {
+    "id": "c7_science_ch3_4_q176",
+    "qNum": 176,
+    "question": "How does Typhoid spread via the faecal-oral route as stated on page 36?",
+    "options": [
+      "Ingestion of food or drink contaminated with faeces or urine of a typhoid patient",
+      "Bite of an Aedes mosquito",
+      "Reuse of dental instruments",
+      "Coughing in a closed room"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 36: Ingestion of food/drink contaminated with faeces/urine of typhoid patient."
+  },
+  {
+    "id": "c7_science_ch3_4_q177",
+    "qNum": 177,
+    "question": "Which key difference separates Typhoid from Hepatitis-B, COVID-19, and Dengue?",
+    "options": [
+      "Typhoid is non-infectious",
+      "Typhoid has no vaccine",
+      "Typhoid spreads through blood transfusions only",
+      "Typhoid is caused by bacteria (Salmonella typhi), whereas the other three are caused by viruses"
+    ],
+    "answerIndex": 3,
+    "reason": "Typhoid is bacterial (Salmonella typhi); COVID-19, Dengue, and Hepatitis-B are viral (pp. 35–37)."
+  },
+  {
+    "id": "c7_science_ch3_4_q178",
+    "qNum": 178,
+    "question": "Which three symptoms appear in BOTH Hepatitis-B and Typhoid lists on page 36?",
+    "options": [
+      "Pain behind eyes, sneezing, and kidney failure",
+      "Cold, dizziness, and bleeding gums",
+      "Stomach pain, weakness, and loss of hunger",
+      "Skin rash, cough, and pneumonia"
+    ],
+    "answerIndex": 2,
+    "reason": "Both panels on p. 36 share stomach pain, weakness, and loss of hunger (plus fever — low-grade in Hep-B vs. high-grade in Typhoid)."
+  },
+  {
+    "id": "c7_science_ch3_4_q179",
+    "qNum": 179,
+    "question": "According to Key Point 8, which types of Hepatitis are mentioned as being caused by viruses?",
+    "options": [
+      "None — Hepatitis is bacterial",
+      "Hepatitis A, B, C, and D",
+      "Only Hepatitis B",
+      "Hepatitis A and Z"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 8 (p. 37): 'Hepatitis A, B, C and D, COVID-19 and dengue fever are caused by viruses.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q180",
+    "qNum": 180,
+    "question": "In addition to a blood culture test, which classic ETEA past-paper test (CT 2019 #170) is widely known for diagnosing Typhoid fever?",
+    "options": [
+      "Widal test",
+      "ECG test",
+      "Cobalt chloride test",
+      "Litmus test"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA CT 2019 #170 match: Widal test diagnoses Typhoid fever; textbook p. 36 specifies blood culture test."
+  },
+  {
+    "id": "c7_science_ch3_4_q181",
+    "qNum": 181,
+    "question": "Which of the following is an example of physical change?",
+    "options": [
+      "Mixing baking soda and vinegar causes bubbles.",
+      "Chopping of log",
+      "Burning a paper with a lighter",
+      "Baking a birthday cake for your mother."
+    ],
+    "answerIndex": 1,
+    "reason": "Chopping a log only changes its size/shape without forming a new substance (pp. 42–43, 51)."
+  },
+  {
+    "id": "c7_science_ch3_4_q182",
+    "qNum": 182,
+    "question": "Which change can be easily reversed?",
+    "options": [
+      "Chemical Change",
+      "Physical Change",
+      "Both physical and chemical changes.",
+      "Neither a physical nor chemical change"
+    ],
+    "answerIndex": 1,
+    "reason": "Physical changes do not alter chemical identity and can generally be easily reversed (pp. 43, 51)."
+  },
+  {
+    "id": "c7_science_ch3_4_q183",
+    "qNum": 183,
+    "question": "If the chemical properties of a substance remain unchanged and only the state changes it is called a",
+    "options": [
+      "chemical change.",
+      "physical change.",
+      "both physical and chemical changes.",
+      "neither physical nor chemical change."
+    ],
+    "answerIndex": 1,
+    "reason": "Changing state (solid/liquid/gas) while keeping chemical properties identical is a physical change (pp. 43, 52)."
+  },
+  {
+    "id": "c7_science_ch3_4_q184",
+    "qNum": 184,
+    "question": "Which of the following is an example of a physical change?",
+    "options": [
+      "Metal rusting",
+      "Silver tarnishing",
+      "Boiling of water",
+      "Burning of a paper"
+    ],
+    "answerIndex": 2,
+    "reason": "Boiling water only changes liquid water into water vapour without creating a new substance (pp. 43, 52)."
+  },
+  {
+    "id": "c7_science_ch3_4_q185",
+    "qNum": 185,
+    "question": "What best describes a physical change?",
+    "options": [
+      "Composition changes",
+      "Composition stays the same",
+      "State stays the same",
+      "Mass is lost"
+    ],
+    "answerIndex": 1,
+    "reason": "In every physical change, the form or state may change but the chemical composition stays the same (pp. 43, 52)."
+  },
+  {
+    "id": "c7_science_ch3_4_q186",
+    "qNum": 186,
+    "question": "How does a physical change differ from a chemical change?",
+    "options": [
+      "Physical change forms new gases; chemical change never changes composition",
+      "Physical change always releases fire; chemical change never involves energy",
+      "Physical change forms no new substance and is easily reversed; chemical change forms new substance(s) and cannot be reversed",
+      "Both always produce entirely new matter"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Points 2–3 (p. 51) & Ex. C Q1 (p. 52): Physical = no new substance, reversible; Chemical = new substance, irreversible."
+  },
+  {
+    "id": "c7_science_ch3_4_q187",
+    "qNum": 187,
+    "question": "In the Change flowchart (Exercise D Q3, p. 53), which label belongs directly above 'No new substance formed'?",
+    "options": [
+      "Combustion",
+      "Tarnishing",
+      "Chemical Change",
+      "Physical Change"
+    ],
+    "answerIndex": 3,
+    "reason": "Physical changes form no new substance; chemical changes form new substances (p. 53)."
+  },
+  {
+    "id": "c7_science_ch3_4_q188",
+    "qNum": 188,
+    "question": "Chemical change takes place only when matter changes to become an entirely different kind of matter. Which of the following is NOT a chemical change?",
+    "options": [
+      "Dry ice sublimation",
+      "Cooking of egg",
+      "Rusting of iron",
+      "Burning of wood"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim ETEA CT2 2025 #57 match & Fig. 4.3 (p. 43): Dry ice sublimation (solid CO₂ → gas CO₂) is a physical change."
+  },
+  {
+    "id": "c7_science_ch3_4_q189",
+    "qNum": 189,
+    "question": "Why are cutting, tearing, grinding, shredding, and mixing all classified as physical changes?",
+    "options": [
+      "They produce carbon dioxide and ash",
+      "They require oxygen gas to burn",
+      "They permanently alter atomic identity",
+      "They change the form or size of a material without changing its composition"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 4.1 (p. 43): Cutting, tearing, grinding, shredding, and mixing change form, not composition."
+  },
+  {
+    "id": "c7_science_ch3_4_q190",
+    "qNum": 190,
+    "question": "Which group from Figure 4.3 contains ONLY physical changes?",
+    "options": [
+      "Melting ice, banana rotting, and fireworks",
+      "Chopping wood, photosynthesis, and yogurt formation",
+      "Breaking glass, folding paper, cutting hair, and breaking an egg",
+      "Breaking glass, baking a cake, and rusting of iron"
+    ],
+    "answerIndex": 2,
+    "reason": "All four — breaking glass, folding paper, cutting hair, breaking an egg — are physical changes in Fig. 4.3 (p. 43)."
+  },
+  {
+    "id": "c7_science_ch3_4_q191",
+    "qNum": 191,
+    "question": "How can the physical change of ice melting into liquid water be reversed?",
+    "options": [
+      "It cannot be reversed",
+      "By putting the liquid water back into a freezer to refreeze into ice",
+      "By burning it with oxygen",
+      "By adding vinegar and baking soda"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 4.1 (p. 43): Melting ice into liquid water is reversed by putting it back in a freezer."
+  },
+  {
+    "id": "c7_science_ch3_4_q192",
+    "qNum": 192,
+    "question": "Dissolving salt or sugar in water, bending a wire, and freezing water are all classified as:",
+    "options": [
+      "Physical changes (composition stays the same)",
+      "Chemical changes (new compounds form)",
+      "Combustion reactions",
+      "Tarnishing reactions"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA PST 2022 #105 & #175 match: dissolving, freezing, and bending wire keep composition unchanged (pp. 43, 52)."
+  },
+  {
+    "id": "c7_science_ch3_4_q193",
+    "qNum": 193,
+    "question": "Why is 'breaking an egg' (Fig. 4.3) a physical change whereas 'cooking an egg' (Fig. 4.4) is a chemical change?",
+    "options": [
+      "Cooking can be reversed by freezing the egg",
+      "Both are chemical changes",
+      "Breaking produces smoke and ashes",
+      "Breaking only cracks the shell without forming new substances, while cooking chemically alters the egg proteins irreversibly"
+    ],
+    "answerIndex": 3,
+    "reason": "Breaking an egg changes form only (Fig. 4.3); cooking an egg creates new substances irreversibly (Fig. 4.4, p. 43)."
+  },
+  {
+    "id": "c7_science_ch3_4_q194",
+    "qNum": 194,
+    "question": "Expanding of a metal rail on heating is an example of which type of change (ETEA CT Hazara 2022 #91)?",
+    "options": [
+      "Irreversible combustion",
+      "Chemical change",
+      "Physical change",
+      "Biological change"
+    ],
+    "answerIndex": 2,
+    "reason": "Thermal expansion changes size/volume without changing the metal's chemical composition (pp. 43, 52)."
+  },
+  {
+    "id": "c7_science_ch3_4_q195",
+    "qNum": 195,
+    "question": "At the campsite in Figure 4.1, which activity is a physical change rather than a chemical change?",
+    "options": [
+      "Burning wood in the campfire",
+      "Chopping wood into smaller logs",
+      "Cooking food over the fire",
+      "Digesting food after eating"
+    ],
+    "answerIndex": 1,
+    "reason": "Chopping wood leaves each piece still wood (physical); burning, cooking, and digestion are chemical (pp. 42–43)."
+  },
+  {
+    "id": "c7_science_ch3_4_q196",
+    "qNum": 196,
+    "question": "Which of the following is an example of chemical change?",
+    "options": [
+      "Filling up a balloon with air.",
+      "Freezing of water.",
+      "Photosynthesis.",
+      "Boiling of water."
+    ],
+    "answerIndex": 2,
+    "reason": "Photosynthesis transforms CO₂ and water into new substances (glucose and oxygen) (pp. 43, 51)."
+  },
+  {
+    "id": "c7_science_ch3_4_q197",
+    "qNum": 197,
+    "question": "When a new substance is formed with properties different from the ones it was formed",
+    "options": [
+      "chemical change.",
+      "physical change.",
+      "freezing.",
+      "boiling."
+    ],
+    "answerIndex": 0,
+    "reason": "Formation of a new substance with different properties defines a chemical change (pp. 43, 51)."
+  },
+  {
+    "id": "c7_science_ch3_4_q198",
+    "qNum": 198,
+    "question": "Which of the following is an example of chemical change?",
+    "options": [
+      "Water freezes",
+      "Wood is cut",
+      "Bread is baked",
+      "Wire is bent"
+    ],
+    "answerIndex": 2,
+    "reason": "Baking bread transforms dough chemically and irreversibly into a new substance (pp. 43, 52)."
+  },
+  {
+    "id": "c7_science_ch3_4_q199",
+    "qNum": 199,
+    "question": "Milk turns sour, this is a",
+    "options": [
+      "physical change.",
+      "chemical change.",
+      "physical property.",
+      "chemical property."
+    ],
+    "answerIndex": 1,
+    "reason": "Milk turning sour produces new acidic substances and cannot be reversed — a chemical change (p. 52)."
+  },
+  {
+    "id": "c7_science_ch3_4_q200",
+    "qNum": 200,
+    "question": "Chemical change takes place only when matter changes to become an entirely different kind of matter. Which of the following is a chemical change?",
+    "options": [
+      "Baking a cake",
+      "Cutting hair",
+      "Dry ice sublimation",
+      "Breaking an egg"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim ETEA CT Hazara 2025 #28 match & Fig. 4.4 (p. 43): Baking a cake is a chemical change."
+  },
+  {
+    "id": "c7_science_ch3_4_q201",
+    "qNum": 201,
+    "question": "When wood is burned (Fig. 4.2 & §4.2, pp. 42–43), what two new substances does the textbook say it changes into?",
+    "options": [
+      "Liquid ice and water vapour",
+      "Shredded wood chips and sawdust",
+      "Iron oxide and silver sulphide",
+      "Black smoke (gas) and ashes"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 4.2 (p. 43): Burning wood changes it into two new substances — black smoke (gas) and ashes."
+  },
+  {
+    "id": "c7_science_ch3_4_q202",
+    "qNum": 202,
+    "question": "Which group from Figure 4.4 contains ONLY chemical changes?",
+    "options": [
+      "Fireworks, shredding paper, and boiling water",
+      "Cooking an egg, mixing candies, and cutting hair",
+      "Rusting of iron, banana rotting, formation of yogurt from milk, and fireworks",
+      "Rusting of iron, melting ice, and folding paper"
+    ],
+    "answerIndex": 2,
+    "reason": "All four — rusting, banana rotting, yogurt formation, and fireworks — are Fig. 4.4 chemical changes (p. 43)."
+  },
+  {
+    "id": "c7_science_ch3_4_q203",
+    "qNum": 203,
+    "question": "A freshly cut apple turns yellow-brown when left exposed to air (Fig. 4.11, p. 50). What type of change is this?",
+    "options": [
+      "Freezing",
+      "Chemical change",
+      "Physical change",
+      "Sublimation"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 4.11 (p. 50) & ETEA CT Hazara 2025 #25: Cut apple browning is an irreversible chemical change."
+  },
+  {
+    "id": "c7_science_ch3_4_q204",
+    "qNum": 204,
+    "question": "Section 4.2 accidentally prints 'making of food by plant in the process of respiration' as a chemical change. Which process actually makes food in plants?",
+    "options": [
+      "Photosynthesis (as correctly shown in Fig. 4.4 and Ex. A Q2)",
+      "Sublimation",
+      "Condensation",
+      "Galvanizing"
+    ],
+    "answerIndex": 0,
+    "reason": "Textbook p. 43 text says 'respiration' by typo, while Fig. 4.4 & Ex. A Q2 correctly show Photosynthesis."
+  },
+  {
+    "id": "c7_science_ch3_4_q205",
+    "qNum": 205,
+    "question": "Chemical changes are those changes in which (ETEA PST Malakand 2022 #152):",
+    "options": [
+      "Change is always reversible",
+      "Chemical properties remain unchanged",
+      "No new substance is formed",
+      "New substance is formed"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim ETEA PST Malakand 2022 #152 match (p. 51): New substance is formed."
+  },
+  {
+    "id": "c7_science_ch3_4_q206",
+    "qNum": 206,
+    "question": "Why is turning milk into yogurt (or sour milk) irreversible?",
+    "options": [
+      "Milk is mixed with candies",
+      "Milk merely freezes into solid ice",
+      "Bacteria chemically convert milk into new substances with different taste and properties",
+      "Water simply evaporates from milk"
+    ],
+    "answerIndex": 2,
+    "reason": "Yogurt formation and milk souring form new substances irreversibly (pp. 43, 52)."
+  },
+  {
+    "id": "c7_science_ch3_4_q207",
+    "qNum": 207,
+    "question": "Why is 'milk turns sour' classified as a chemical CHANGE rather than a chemical PROPERTY?",
+    "options": [
+      "Because no new substance forms",
+      "Because it is an actual process/event happening that produces a new substance, not merely a potential ability",
+      "Because it is easily reversed by chilling",
+      "Because milk is a solid"
+    ],
+    "answerIndex": 1,
+    "reason": "A chemical change is the actual reaction occurring; a chemical property is the ability to undergo that change (pp. 50, 52)."
+  },
+  {
+    "id": "c7_science_ch3_4_q208",
+    "qNum": 208,
+    "question": "On page 42, the textbook asks: 'Do you think the burning of wood can be reversed?' What is the correct answer?",
+    "options": [
+      "No, burning wood is an irreversible chemical change that forms smoke and ashes",
+      "Yes, by adding water to smoke",
+      "Yes, because no new substance is formed",
+      "Yes, by putting ashes in a freezer"
+    ],
+    "answerIndex": 0,
+    "reason": "Burning wood forms smoke and ashes and cannot be reversed back into wood (pp. 42–43)."
+  },
+  {
+    "id": "c7_science_ch3_4_q209",
+    "qNum": 209,
+    "question": "Why is the explosion of nitroglycerin classified as a chemical change?",
+    "options": [
+      "Because no energy is released",
+      "Because nitroglycerin only melts",
+      "Because it can be easily reversed",
+      "Because the gases produced are very different kinds of matter from the original nitroglycerin"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 50: Explosion of nitroglycerin is a chemical change because entirely different gases are produced."
+  },
+  {
+    "id": "c7_science_ch3_4_q210",
+    "qNum": 210,
+    "question": "Which of the following is NOT a chemical change?",
+    "options": [
+      "Fireworks exploding",
+      "Banana rotting",
+      "Shredding a sheet of paper",
+      "Rusting of an iron chain"
+    ],
+    "answerIndex": 2,
+    "reason": "Shredding paper changes only size/shape (physical); fireworks, rotting, and rusting are chemical (p. 43)."
+  },
+  {
+    "id": "c7_science_ch3_4_q211",
+    "qNum": 211,
+    "question": "In Activity 4.1, baking soda inside a balloon is dropped into a bottle half-full of vinegar, causing bubbling and inflating the balloon. What type of change occurred, and what gas is inside the balloon?",
+    "options": [
+      "Physical change; nitrogen gas",
+      "Chemical change; carbon dioxide (CO₂) gas",
+      "Chemical change; hydrogen sulphide gas",
+      "Physical change; oxygen gas"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 4.1 (p. 44): Vinegar + baking soda reacts chemically to produce CO₂ gas bubbles that inflate the balloon."
+  },
+  {
+    "id": "c7_science_ch3_4_q212",
+    "qNum": 212,
+    "question": "Who is honored as the 'Father of Chemistry' and recognized the discovery of the Law of Conservation of Mass?",
+    "options": [
+      "Antoine Lavoisier",
+      "Edwin Hubble",
+      "Isaac Newton",
+      "Robert Hooke"
+    ],
+    "answerIndex": 0,
+    "reason": "INTERESTING FACTS (p. 44): Antoine Lavoisier — Father of Chemistry — recognized the Law of Conservation of Mass."
+  },
+  {
+    "id": "c7_science_ch3_4_q213",
+    "qNum": 213,
+    "question": "What does the Law of Conservation of Mass state?",
+    "options": [
+      "In a chemical reaction, mass always disappears into nothing",
+      "In a chemical reaction, new atoms are created from empty space",
+      "Mass stays the same only in physical changes",
+      "In a chemical reaction, matter is neither destroyed nor created, but may be changed from one form to another"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim p. 44: 'In a chemical reaction, the matter is neither destroyed nor created but it may be changed from one form to another.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q214",
+    "qNum": 214,
+    "question": "Even though a new substance is ALWAYS formed in a chemical reaction, why does the total mass of matter remain the same?",
+    "options": [
+      "Because gases have zero mass",
+      "Because reactions only happen in closed freezers",
+      "Because the particles (atoms) are only rearranged, not created or destroyed",
+      "Because no chemical bonds ever break"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 44: Particles in matter are rearranged to form new substances, so total mass always stays the same."
+  },
+  {
+    "id": "c7_science_ch3_4_q215",
+    "qNum": 215,
+    "question": "In the reaction 4Fe + 3O₂ → 2Fe₂O₃ (ETEA CT Mardan 2022 #28), if the combined mass of reactants is 320 grams, what will be the mass of the product?",
+    "options": [
+      "Zero grams",
+      "320 grams (same as that of reactants)",
+      "Greater than 320 grams",
+      "Less than 320 grams"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim ETEA CT Mardan 2022 #28 match: by Law of Conservation of Mass, total product mass equals total reactant mass (320 g)."
+  },
+  {
+    "id": "c7_science_ch3_4_q216",
+    "qNum": 216,
+    "question": "In Activity 4.1, how do you KNOW a chemical change occurred when baking soda dropped into vinegar?",
+    "options": [
+      "Rapid bubbling (gas evolution) produced a new gas that inflated the balloon",
+      "The bottle turned into ice",
+      "The balloon shrank into a solid",
+      "No visible change occurred"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 4.1 question (p. 44): Gas bubbles inflating the balloon prove a new gaseous substance formed."
+  },
+  {
+    "id": "c7_science_ch3_4_q217",
+    "qNum": 217,
+    "question": "In Activity 4.1, if you weigh the sealed bottle + vinegar + balloon + baking soda BEFORE mixing and again AFTER the balloon inflates (without letting gas escape), how will the two masses compare?",
+    "options": [
+      "The mass after mixing will double",
+      "The gas has negative mass",
+      "The mass after mixing will be half",
+      "They will be exactly equal (mass is conserved)"
+    ],
+    "answerIndex": 3,
+    "reason": "Because the balloon traps the CO₂ gas, Law of Conservation of Mass guarantees identical total mass (p. 44)."
+  },
+  {
+    "id": "c7_science_ch3_4_q218",
+    "qNum": 218,
+    "question": "Which five materials are listed in 'Materials Needed' for Activity 4.1?",
+    "options": [
+      "Iron chain, paint, and salt",
+      "Three spoons, butter, boiling water, and glass",
+      "A bottle, vinegar, baking soda, a balloon, and a funnel",
+      "Cobalt chloride paper, leaf, and scotch tape"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 4.1 (p. 44) lists: bottle, vinegar, baking soda, balloon, funnel."
+  },
+  {
+    "id": "c7_science_ch3_4_q219",
+    "qNum": 219,
+    "question": "In Activity 4.1, what is the role of the funnel?",
+    "options": [
+      "To boil the vinegar",
+      "To place a small amount of baking soda neatly inside the balloon",
+      "To freeze the carbon dioxide",
+      "To weigh Antoine Lavoisier's apparatus"
+    ],
+    "answerIndex": 1,
+    "reason": "Step 1 of Activity 4.1 (p. 44): Place baking soda in the balloon using the funnel."
+  },
+  {
+    "id": "c7_science_ch3_4_q220",
+    "qNum": 220,
+    "question": "In Activity 4.1, why must you hold the top of the balloon firmly on the bottle neck when dropping the baking soda in?",
+    "options": [
+      "So the pressure of the newly produced gas does not blow the balloon off the bottle",
+      "To keep the vinegar frozen",
+      "To make it a physical change",
+      "To stop oxygen from escaping into the funnel"
+    ],
+    "answerIndex": 0,
+    "reason": "Step 4 (p. 44): Hold the top of the balloon so it does not come off as gas inflates it."
+  },
+  {
+    "id": "c7_science_ch3_4_q221",
+    "qNum": 221,
+    "question": "When 12 g of carbon burns completely with 32 g of oxygen in a closed vessel, what mass of carbon dioxide is formed according to Lavoisier's law?",
+    "options": [
+      "32 g",
+      "20 g",
+      "12 g",
+      "44 g"
+    ],
+    "answerIndex": 3,
+    "reason": "By conservation of mass: 12 g + 32 g = 44 g of CO₂ (p. 44)."
+  },
+  {
+    "id": "c7_science_ch3_4_q222",
+    "qNum": 222,
+    "question": "When a wooden log burns in an open campfire, the leftover ash weighs much less than the original log. Does this violate the Law of Conservation of Mass?",
+    "options": [
+      "Yes — burning destroys matter permanently",
+      "Yes — oxygen has negative mass",
+      "No — the missing mass escaped into the air as gases (CO₂, water vapour, and smoke)",
+      "No — ashes weigh more than logs"
+    ],
+    "answerIndex": 2,
+    "reason": "Matter is conserved; gaseous products simply dispersed into the open air (pp. 43–45)."
+  },
+  {
+    "id": "c7_science_ch3_4_q223",
+    "qNum": 223,
+    "question": "What happens to the total mass of reactants compared to total mass of products in EVERY chemical reaction?",
+    "options": [
+      "Products are always heavier than reactants",
+      "Total mass of reactants equals total mass of products",
+      "Mass disappears as light",
+      "Products are always lighter than reactants"
+    ],
+    "answerIndex": 1,
+    "reason": "Law of Conservation of Mass: total mass before and after a chemical reaction is always equal (p. 44)."
+  },
+  {
+    "id": "c7_science_ch3_4_q224",
+    "qNum": 224,
+    "question": "In a chemical reaction, what actually happens to the particles (atoms) of the original substances?",
+    "options": [
+      "They are rearranged to form new substances",
+      "They evaporate into outer space",
+      "They are destroyed and replaced by new atoms",
+      "They remain completely unmoved"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 44: Particles in matter are rearranged to form new substances while total mass stays constant."
+  },
+  {
+    "id": "c7_science_ch3_4_q225",
+    "qNum": 225,
+    "question": "Compare filling a balloon by blowing air into it (Ex. A Q2) versus inflating a balloon with vinegar + baking soda (Act. 4.1):",
+    "options": [
+      "Both are chemical changes",
+      "Both are physical changes",
+      "Blowing air is a chemical change; vinegar + baking soda is physical",
+      "Blowing air into a balloon is a physical change; vinegar + baking soda inflating a balloon is a chemical change"
+    ],
+    "answerIndex": 3,
+    "reason": "Blowing air only stretches the balloon with existing air (physical); vinegar + baking soda creates new CO₂ gas (chemical) (pp. 44, 51)."
+  },
+  {
+    "id": "c7_science_ch3_4_q226",
+    "qNum": 226,
+    "question": "The word equation 'Fuel + Oxygen → Carbon Dioxide + Water + Energy (heat and light)' represents which chemical process?",
+    "options": [
+      "Rusting",
+      "Sublimation",
+      "Combustion",
+      "Photosynthesis"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim ETEA PST Bannu 2025 #54 match & §4.2 (p. 45): Fuel + Oxygen → Carbon Dioxide + Water + Energy is combustion."
+  },
+  {
+    "id": "c7_science_ch3_4_q227",
+    "qNum": 227,
+    "question": "In Structured Q6, combustion occurs inside a car's internal combustion engine. What burns to release energy to move the car, and can it burn without air/oxygen?",
+    "options": [
+      "Metal iron burns; YES, it burns in a vacuum",
+      "Fuel (petrol/diesel) burns; NO, it cannot burn without oxygen",
+      "Water burns; YES, it burns without oxygen",
+      "Carbon dioxide burns; NO, it needs nitrogen"
+    ],
+    "answerIndex": 1,
+    "reason": "Combustion requires fuel + oxygen; without oxygen, fuel in a car engine cannot burn (pp. 45, 54)."
+  },
+  {
+    "id": "c7_science_ch3_4_q228",
+    "qNum": 228,
+    "question": "How is combustion scientifically defined on page 45?",
+    "options": [
+      "A chemical process where fuel (wood/petrol/oil) reacts with air (oxygen) to give heat and light energy",
+      "A physical process where ice melts into water",
+      "A biological process where leaves make glucose",
+      "A process where iron is coated with zinc"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 45 verbatim: 'a chemical process where fuel (wood/petrol/oil) reacts with air (oxygen) to give heat and light energy.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q229",
+    "qNum": 229,
+    "question": "According to the 'Harmful Effects of Burning Fuel' flowchart, which disease is caused by unburnt carbon particles released during burning?",
+    "options": [
+      "Dengue fever",
+      "Anaemia",
+      "Typhoid fever",
+      "Asthma and respiratory diseases"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim ETEA PST Malakand Phase 1 2025 #6 match & p. 45 flowchart: Unburnt carbon particles cause asthma & respiratory diseases."
+  },
+  {
+    "id": "c7_science_ch3_4_q230",
+    "qNum": 230,
+    "question": "In the page 45 combustion flowchart, which poisonous gas is released by INCOMPLETE combustion and can kill people?",
+    "options": [
+      "Water vapour (H₂O)",
+      "Carbon dioxide (CO₂)",
+      "Carbon monoxide (CO)",
+      "Oxygen (O₂)"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 45 flowchart: Incomplete Combustion → Releases Carbon monoxide → Poisonous gas that can kill people."
+  },
+  {
+    "id": "c7_science_ch3_4_q231",
+    "qNum": 231,
+    "question": "In the page 45 flowchart, which gas released by burning fuel causes GLOBAL WARMING, and which gas causes ACID RAIN?",
+    "options": [
+      "Sulphur dioxide causes global warming; Carbon monoxide causes acid rain",
+      "Carbon dioxide causes global warming; Sulphur dioxide causes acid rain",
+      "Oxygen causes global warming; Nitrogen causes acid rain",
+      "Water vapour causes acid rain; Carbon dioxide causes asthma"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 45 flowchart: CO₂ → Global Warming; SO₂ → Acid Rain."
+  },
+  {
+    "id": "c7_science_ch3_4_q232",
+    "qNum": 232,
+    "question": "Besides cars, what other machines are mentioned on page 45 as using combustion?",
+    "options": [
+      "Rocket engines and many other types of machinery",
+      "Only solar mirrors",
+      "Only hand pumps",
+      "Only electric batteries"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 45: Combustion is used in cars, rocket engines, and many other types of machinery."
+  },
+  {
+    "id": "c7_science_ch3_4_q233",
+    "qNum": 233,
+    "question": "Which pairing of combustion pollutant to environmental/health harm from page 45 is INCORRECT?",
+    "options": [
+      "Unburnt carbon particles — Asthma / respiratory diseases",
+      "Carbon dioxide — Global warming",
+      "Carbon monoxide — Poisonous gas that can kill people",
+      "Sulphur dioxide — Asthma only (no acid rain)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 45 specifically links Sulphur dioxide to Acid Rain (and unburnt carbon particles to asthma/respiratory diseases)."
+  },
+  {
+    "id": "c7_science_ch3_4_q234",
+    "qNum": 234,
+    "question": "Why is it deadly to leave a car engine or coal heater running inside a tightly closed unventilated garage or bedroom?",
+    "options": [
+      "Complete combustion produces pure oxygen",
+      "The fuel turns into harmless ice",
+      "Limited oxygen causes incomplete combustion, producing deadly poisonous carbon monoxide gas",
+      "Sulphur dioxide freezes the air"
+    ],
+    "answerIndex": 2,
+    "reason": "Low oxygen triggers incomplete combustion → carbon monoxide (CO), a poisonous gas that can kill people (p. 45)."
+  },
+  {
+    "id": "c7_science_ch3_4_q235",
+    "qNum": 235,
+    "question": "A chemical process that gives out heat (such as burning fuel) is called (ETEA CT Peshawar 2022 #3):",
+    "options": [
+      "Condensation",
+      "Combustion",
+      "Filtration",
+      "Sublimation"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim ETEA CT Peshawar 2022 #3 match: Combustion gives out heat and light energy (p. 45)."
+  },
+  {
+    "id": "c7_science_ch3_4_q236",
+    "qNum": 236,
+    "question": "When organic fuel molecules undergo complete combustion (ETEA PET Malakand 2025 #2), the main reaction products are:",
+    "options": [
+      "Carbon dioxide and water (plus heat and light energy)",
+      "Carbon monoxide and oxygen",
+      "Oxygen and water",
+      "Carbon dioxide and oxygen"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim ETEA PET Malakand 2025 #2 match: Fuel + O₂ → CO₂ + H₂O + Energy (p. 45)."
+  },
+  {
+    "id": "c7_science_ch3_4_q237",
+    "qNum": 237,
+    "question": "In ETEA CT Malakand (2025) #85/#88, a combustion reaction is classified as an example of a:",
+    "options": [
+      "Electrical process",
+      "Mechanical process",
+      "Agricultural process",
+      "Thermal process"
+    ],
+    "answerIndex": 3,
+    "reason": "Combustion is a thermal chemical process releasing heat and light energy (p. 45)."
+  },
+  {
+    "id": "c7_science_ch3_4_q238",
+    "qNum": 238,
+    "question": "Which gas from the air is essential for ALL three chemical changes highlighted in SLO 2: combustion, rusting, and tarnishing?",
+    "options": [
+      "Helium",
+      "Argon",
+      "Oxygen",
+      "Nitrogen"
+    ],
+    "answerIndex": 2,
+    "reason": "SLO 2 (p. 41): Recognize that oxygen is needed in combustion, rusting, and tarnishing."
+  },
+  {
+    "id": "c7_science_ch3_4_q239",
+    "qNum": 239,
+    "question": "What key message does the Teaching Point on page 45 instruct teachers to emphasize alongside combustion?",
+    "options": [
+      "The importance of avoiding oxygen",
+      "The importance of conserving energy",
+      "The importance of burning more coal",
+      "The importance of using leaded petrol"
+    ],
+    "answerIndex": 1,
+    "reason": "Teaching Point (p. 45): 'Make students aware of importance of conserving energy.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q240",
+    "qNum": 240,
+    "question": "Which action helps reduce the harmful environmental impact of burning fossil fuels (Activity 4.2, p. 45)?",
+    "options": [
+      "Conserving energy, maintaining engines for complete combustion, and using cleaner renewable energy",
+      "Running car engines in closed rooms",
+      "Burning extra plastics in open fires",
+      "Cutting down green trees"
+    ],
+    "answerIndex": 0,
+    "reason": "Conserving energy and cutting fossil-fuel emissions reduces CO₂, SO₂, CO, and soot pollution (p. 45)."
+  },
+  {
+    "id": "c7_science_ch3_4_q241",
+    "qNum": 241,
+    "question": "Rusting can be prevented by",
+    "options": [
+      "scratching.",
+      "painting.",
+      "washing.",
+      "cleaning."
+    ],
+    "answerIndex": 1,
+    "reason": "Painting coats iron and blocks exposure to air (oxygen) and moisture, preventing rusting (pp. 46, 52)."
+  },
+  {
+    "id": "c7_science_ch3_4_q242",
+    "qNum": 242,
+    "question": "How is rusting defined in Unit 4?",
+    "options": [
+      "A process of coating iron with paint",
+      "A physical change where iron melts into liquid",
+      "A chemical change in which iron combines with oxygen (in the presence of water/moisture) to form reddish-brown iron oxide",
+      "A reaction between silver and hydrogen sulphide"
+    ],
+    "answerIndex": 2,
+    "reason": "Iron + Oxygen (+ water/moisture) → Iron oxide (rust), a reddish-brown brittle substance (pp. 46, 50)."
+  },
+  {
+    "id": "c7_science_ch3_4_q243",
+    "qNum": 243,
+    "question": "Which three methods of preventing rusting are explicitly suggested on page 46?",
+    "options": [
+      "Scratching with sandpaper, soaking in saltwater, and leaving outdoors",
+      "Do not leave metal exposed in open air, galvanizing (coating with another non-rusting metal), and painting exposed parts",
+      "Boiling in water, freezing, and hammering",
+      "Adding vinegar, baking soda, and sugar"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 46 lists those exact three prevention suggestions."
+  },
+  {
+    "id": "c7_science_ch3_4_q244",
+    "qNum": 244,
+    "question": "What is the process of applying a protective coating of another metal that does not rust easily (such as zinc) onto iron called?",
+    "options": [
+      "Tarnishing",
+      "Combustion",
+      "Sublimation",
+      "Galvanizing"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 46 verbatim: 'Apply a coating of another metal that does not get rusted easily, this is also called galvanizing.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q245",
+    "qNum": 245,
+    "question": "Hard, silver-coloured iron combines with air (oxygen) and moisture to form a reddish-brown rough-edged material called:",
+    "options": [
+      "Iron chloride",
+      "Silver sulphide",
+      "Carbon monoxide",
+      "Iron oxide (rust)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 46 & ETEA PST CBT C11/C13 match: rust is reddish-brown iron oxide formed from iron + oxygen + moisture."
+  },
+  {
+    "id": "c7_science_ch3_4_q246",
+    "qNum": 246,
+    "question": "In response to the page 46 prompt ('Can you write a word equation for this process?'), what is the correct word equation for rusting?",
+    "options": [
+      "Iron + Hydrogen sulphide → Iron sulphide",
+      "Iron + Carbon dioxide → Iron carbonate",
+      "Iron + Oxygen (+ Water) → Iron oxide (Rust)",
+      "Iron oxide → Iron + Oxygen"
+    ],
+    "answerIndex": 2,
+    "reason": "Iron combines with oxygen in the presence of water to form rust (iron oxide) (pp. 46, 50)."
+  },
+  {
+    "id": "c7_science_ch3_4_q247",
+    "qNum": 247,
+    "question": "How do the appearance and texture of rusted iron differ from pure iron?",
+    "options": [
+      "Both are identical in colour and hardness",
+      "Pure iron is hard and silver-coloured, whereas rust (iron oxide) is reddish-brown with rough edges",
+      "Rust is a colourless gas",
+      "Pure iron is reddish-brown, whereas rust is shiny silver"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 46: Iron is hard and silver in colour; iron oxide is reddish-brown and has rough edges."
+  },
+  {
+    "id": "c7_science_ch3_4_q248",
+    "qNum": 248,
+    "question": "Why would SCRATCHING painted iron (Option A in Ex. A Q9) actually worsen rusting instead of preventing it?",
+    "options": [
+      "Scratching removes the protective paint layer and exposes bare iron directly to oxygen and moisture",
+      "Scratching removes oxygen from air",
+      "Scratching turns iron into gold",
+      "Scratching adds zinc galvanizing"
+    ],
+    "answerIndex": 0,
+    "reason": "Exposed bare iron reacts with air and moisture to form iron oxide (p. 46)."
+  },
+  {
+    "id": "c7_science_ch3_4_q249",
+    "qNum": 249,
+    "question": "In ETEA CT Kohat (2025) #119, the chemical process that leads to the formation of rust on iron surfaces is:",
+    "options": [
+      "Sublimation",
+      "Condensation",
+      "Distillation",
+      "Oxidation (ability to oxidize)"
+    ],
+    "answerIndex": 3,
+    "reason": "Iron combining with oxygen is oxidation (listed as 'ability to oxidize' on p. 47)."
+  },
+  {
+    "id": "c7_science_ch3_4_q250",
+    "qNum": 250,
+    "question": "Why are iron bridges, ships (Fig. 4.5), and garden gates regularly painted or galvanized?",
+    "options": [
+      "To make them flammable",
+      "To lower their melting point",
+      "To block air (oxygen) and water from touching the iron surface so it does not rust",
+      "To increase thermal conductivity"
+    ],
+    "answerIndex": 2,
+    "reason": "Blocking oxygen and water prevents rusting (pp. 46, 50)."
+  },
+  {
+    "id": "c7_science_ch3_4_q251",
+    "qNum": 251,
+    "question": "Besides painting and galvanizing, what other common household method prevents bicycle chains or iron tools from rusting?",
+    "options": [
+      "Scratching them daily",
+      "Oiling or greasing the metal surface to keep air and moisture away",
+      "Soaking them in salt water",
+      "Leaving them out in the rain"
+    ],
+    "answerIndex": 1,
+    "reason": "Oiling/greasing forms a waterproof, airtight barrier preventing rust (p. 46 'can you add them to the list?')."
+  },
+  {
+    "id": "c7_science_ch3_4_q252",
+    "qNum": 252,
+    "question": "In Figure 4.5, a shipwreck sitting in seawater is heavily rusted. Why do iron objects rust especially fast near oceans or in damp air?",
+    "options": [
+      "Because both oxygen and abundant moisture/water are continuously present on the exposed iron",
+      "Because seawater contains no oxygen",
+      "Because ships are made of gold",
+      "Because cold air stops rusting"
+    ],
+    "answerIndex": 0,
+    "reason": "Iron combines with oxygen in the presence of water to form rust (pp. 46, 50)."
+  },
+  {
+    "id": "c7_science_ch3_4_q253",
+    "qNum": 253,
+    "question": "Why is rusting classified as a chemical change rather than a physical change?",
+    "options": [
+      "Rust can be reversed simply by freezing",
+      "No oxygen is involved",
+      "Iron only changes shape without changing colour",
+      "Iron turns into a completely different substance (iron oxide) with new colour and properties, and cannot be easily reversed"
+    ],
+    "answerIndex": 3,
+    "reason": "Rusting creates a new compound (iron oxide) irreversibly (pp. 43, 46, 51)."
+  },
+  {
+    "id": "c7_science_ch3_4_q254",
+    "qNum": 254,
+    "question": "Which of the following is NOT needed for iron to rust?",
+    "options": [
+      "Water/moisture",
+      "Iron",
+      "Hydrogen sulphide gas",
+      "Oxygen"
+    ],
+    "answerIndex": 2,
+    "reason": "Hydrogen sulphide causes silver tarnishing, whereas iron rusting needs iron, oxygen, and moisture (pp. 46–47, 50)."
+  },
+  {
+    "id": "c7_science_ch3_4_q255",
+    "qNum": 255,
+    "question": "Relating material uses to chemical properties (SLO 4, p. 41): why is stainless steel or plastic often chosen over plain bare iron for kitchen sinks and water pipes?",
+    "options": [
+      "Plain iron is a liquid at room temperature",
+      "Plain iron has a high tendency to rust when exposed to water and air",
+      "Plain iron is flammable",
+      "Plastic conducts heat faster than iron"
+    ],
+    "answerIndex": 1,
+    "reason": "SLO 4 (p. 41): Tendency to rust is a chemical property guiding material selection."
+  },
+  {
+    "id": "c7_science_ch3_4_q256",
+    "qNum": 256,
+    "question": "A silver object gets a black coating over time when exposed to air. This is due to traces of which gas in the air?",
+    "options": [
+      "Hydrogen sulphide (H₂S)",
+      "Carbon monoxide",
+      "Helium",
+      "Water vapour"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim ETEA PST Southern/Bannu 2025 #138/#77 match & p. 47: traces of H₂S in air tarnish silver."
+  },
+  {
+    "id": "c7_science_ch3_4_q257",
+    "qNum": 257,
+    "question": "What is the chemical name and formula of the BLACK coating formed on tarnished silver objects?",
+    "options": [
+      "Carbon dioxide (CO₂)",
+      "Iron oxide (Fe₂O₃)",
+      "Silver chloride (AgCl)",
+      "Silver sulphide (Ag₂S)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 47 verbatim: H₂S reacts with silver (Ag) to form black silver sulphide (Ag₂S)."
+  },
+  {
+    "id": "c7_science_ch3_4_q258",
+    "qNum": 258,
+    "question": "Which is the exact word equation for the tarnishing of silver printed on page 47?",
+    "options": [
+      "Silver + Oxygen → Silver Oxide",
+      "Silver + Water → Silver Hydroxide + Hydrogen",
+      "Silver + Hydrogen Sulphide + Oxygen → Silver Sulphide + Water",
+      "Silver Sulphide + Water → Silver + Oxygen"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 47 verbatim: Silver + Hydrogen Sulphide + Oxygen → Silver Sulphide + Water."
+  },
+  {
+    "id": "c7_science_ch3_4_q259",
+    "qNum": 259,
+    "question": "What is the chemical symbol of silver shown on page 47?",
+    "options": [
+      "Fe",
+      "Ag",
+      "S",
+      "Au"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 47 prints silver (Ag) and silver sulphide (Ag₂S)."
+  },
+  {
+    "id": "c7_science_ch3_4_q260",
+    "qNum": 260,
+    "question": "What is the chemical formula of hydrogen sulphide printed on page 47?",
+    "options": [
+      "H₂S",
+      "H₂O",
+      "H₂SO₄",
+      "SO₂"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 47 prints hydrogen sulphide (H₂S)."
+  },
+  {
+    "id": "c7_science_ch3_4_q261",
+    "qNum": 261,
+    "question": "Is the tarnishing of silver a physical change or a chemical change?",
+    "options": [
+      "Physical change (composition stays identical)",
+      "State change (melting)",
+      "Simple mixing",
+      "Chemical change (new black substance silver sulphide is formed)"
+    ],
+    "answerIndex": 3,
+    "reason": "Silver reacts chemically with H₂S and O₂ to form new compounds (Ag₂S + water) (pp. 47, 52)."
+  },
+  {
+    "id": "c7_science_ch3_4_q262",
+    "qNum": 262,
+    "question": "How does the colour of rusted iron compare with the colour of tarnished silver?",
+    "options": [
+      "Both turn bright green",
+      "Both remain shiny white",
+      "Rusted iron is reddish-brown, whereas tarnished silver turns black",
+      "Rusted iron is black, whereas tarnished silver is reddish-brown"
+    ],
+    "answerIndex": 2,
+    "reason": "Iron oxide (rust) is reddish-brown (p. 46); silver sulphide (tarnish) is black (p. 47)."
+  },
+  {
+    "id": "c7_science_ch3_4_q263",
+    "qNum": 263,
+    "question": "Besides black silver sulphide, what is the SECOND product in the silver tarnishing word equation on page 47?",
+    "options": [
+      "Ash",
+      "Water",
+      "Carbon dioxide",
+      "Hydrogen gas"
+    ],
+    "answerIndex": 1,
+    "reason": "Word equation (p. 47): Silver + Hydrogen Sulphide + Oxygen → Silver Sulphide + Water."
+  },
+  {
+    "id": "c7_science_ch3_4_q264",
+    "qNum": 264,
+    "question": "Which three reactants appear on the left side of the silver tarnishing word equation on page 47?",
+    "options": [
+      "Silver, Hydrogen Sulphide, and Oxygen",
+      "Silver, Carbon Dioxide, and Water",
+      "Iron, Oxygen, and Water",
+      "Gold, Sulphur, and Nitrogen"
+    ],
+    "answerIndex": 0,
+    "reason": "Left side of equation (p. 47): Silver + Hydrogen Sulphide + Oxygen."
+  },
+  {
+    "id": "c7_science_ch3_4_q265",
+    "qNum": 265,
+    "question": "Figure 4.7 shows two silver spoons side by side — one shiny and one blackened. What happened to the blackened spoon?",
+    "options": [
+      "It was placed in a freezer",
+      "It was hammered into a sheet",
+      "It was painted with black ink",
+      "It was exposed to air containing traces of H₂S and O₂, forming a black silver sulphide coating"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 4.7 (p. 47) illustrates polished silver blackening due to silver sulphide formation."
+  },
+  {
+    "id": "c7_science_ch3_4_q266",
+    "qNum": 266,
+    "question": "In the chemical formula of silver sulphide (Ag₂S), how many silver atoms combine with one sulphur atom?",
+    "options": [
+      "1 silver atom with 1 sulphur atom",
+      "1 silver atom with 2 sulphur atoms",
+      "2 silver atoms with 1 sulphur atom",
+      "2 silver atoms with 2 sulphur atoms"
+    ],
+    "answerIndex": 2,
+    "reason": "The subscript in Ag₂S shows 2 Ag atoms per 1 S atom (p. 47)."
+  },
+  {
+    "id": "c7_science_ch3_4_q267",
+    "qNum": 267,
+    "question": "Does the tarnishing of silver require oxygen from the air according to SLO 2 and the page 47 equation?",
+    "options": [
+      "No — oxygen prevents tarnishing",
+      "Yes — oxygen is one of the reactants along with silver and hydrogen sulphide",
+      "Only when silver is melted",
+      "No — only water is needed"
+    ],
+    "answerIndex": 1,
+    "reason": "SLO 2 (p. 41) & p. 47 equation both explicitly include Oxygen."
+  },
+  {
+    "id": "c7_science_ch3_4_q268",
+    "qNum": 268,
+    "question": "Which comparison between rusting of iron and tarnishing of silver is TRUE?",
+    "options": [
+      "Both are chemical changes requiring oxygen, but iron forms reddish-brown iron oxide while silver forms black silver sulphide with H₂S",
+      "Both require hydrogen sulphide",
+      "Neither involves oxygen",
+      "Only rusting is a chemical change; tarnishing is physical"
+    ],
+    "answerIndex": 0,
+    "reason": "Both are oxidation/chemical changes involving O₂, producing different metal compounds (pp. 46–47)."
+  },
+  {
+    "id": "c7_science_ch3_4_q269",
+    "qNum": 269,
+    "question": "How can you slow down the tarnishing of polished silver spoons or jewellery at home?",
+    "options": [
+      "Heat them over a coal fire",
+      "Soak them in hydrogen sulphide gas",
+      "Leave them permanently open in humid polluted air",
+      "Store them in airtight containers away from air containing traces of H₂S and oxygen"
+    ],
+    "answerIndex": 3,
+    "reason": "Limiting exposure to air (O₂ and traces of H₂S) slows silver sulphide formation (p. 47)."
+  },
+  {
+    "id": "c7_science_ch3_4_q270",
+    "qNum": 270,
+    "question": "Which of the following is NOT involved in the tarnishing of silver?",
+    "options": [
+      "Silver",
+      "Hydrogen sulphide",
+      "Carbon dioxide",
+      "Oxygen"
+    ],
+    "answerIndex": 2,
+    "reason": "Silver + Hydrogen Sulphide + Oxygen → Silver Sulphide + Water; CO₂ is not involved (p. 47)."
+  },
+  {
+    "id": "c7_science_ch3_4_q271",
+    "qNum": 271,
+    "question": "Which condition must be true for a property to be classified as a CHEMICAL property?",
+    "options": [
+      "It depends only on the amount of substance",
+      "Determining/observing it changes the identity of the substance (it participates in a chemical change)",
+      "It describes only mass and volume",
+      "It can be observed without changing the identity of the substance"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim ETEA PST Bannu 2025 #55 match & p. 47/50: A chemical property cannot be determined without changing identity."
+  },
+  {
+    "id": "c7_science_ch3_4_q272",
+    "qNum": 272,
+    "question": "Which of the following is a PHYSICAL property of matter (ETEA PST Peshawar 2025 #101/#40)?",
+    "options": [
+      "Conductivity",
+      "Reactivity",
+      "Toxicity",
+      "Ability to oxidize"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim ETEA PST Peshawar 2025 #101 match & p. 47 flowchart: Conductivity is a structure-related physical property."
+  },
+  {
+    "id": "c7_science_ch3_4_q273",
+    "qNum": 273,
+    "question": "In the 'Properties of Matter' flowchart, which five examples are listed under CHEMICAL Properties?",
+    "options": [
+      "Mass, volume, weight, density, and colour",
+      "Luster, odour, malleability, ductility, and hardness",
+      "Melting point, boiling point, conductivity, and solubility",
+      "Reactivity, flammability, toxicity, ability to oxidize, and combustion"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 47 flowchart Chemical Properties box: reactivity, flammability, toxicity, ability to oxidize, combustion."
+  },
+  {
+    "id": "c7_science_ch3_4_q274",
+    "qNum": 274,
+    "question": "In the page 47 flowchart, Physical Properties are split by the question 'Does the property depend on the amount of the substance?' Which three properties are AMOUNT RELATED (Yes)?",
+    "options": [
+      "Melting point, boiling point, and hardness",
+      "Reactivity, toxicity, and flammability",
+      "Mass, volume, and weight",
+      "Density, colour, and luster"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 47 flowchart & KP7 (p. 51): Amount-related physical properties = mass, volume, weight."
+  },
+  {
+    "id": "c7_science_ch3_4_q275",
+    "qNum": 275,
+    "question": "Which group from the page 47 flowchart contains ONLY STRUCTURE-RELATED (amount-independent) physical properties?",
+    "options": [
+      "Combustion, rusting, and tarnishing",
+      "Density, colour, luster, odour, malleability, conductivity, hardness, ductility, boiling point, and melting point",
+      "Mass, volume, and weight",
+      "Reactivity, flammability, and toxicity"
+    ],
+    "answerIndex": 1,
+    "reason": "All ten properties are listed in the Structure Related box on p. 47."
+  },
+  {
+    "id": "c7_science_ch3_4_q276",
+    "qNum": 276,
+    "question": "How can you test whether a property is a physical property using the first decision box on page 47?",
+    "options": [
+      "Ask: 'Can the property be determined without changing the identity of the substance?' — if YES, it is physical",
+      "Ask: 'Does the substance explode?' — if YES, it is physical",
+      "Ask: 'Does it form a new gas?' — if YES, it is physical",
+      "Ask: 'Is it irreversible?' — if YES, it is physical"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 47 flowchart top decision: YES (without changing identity) → Physical Properties; NO → Chemical Properties."
+  },
+  {
+    "id": "c7_science_ch3_4_q277",
+    "qNum": 277,
+    "question": "The ability of a substance to go through a chemical change is called (ETEA DM 2021 #137):",
+    "options": [
+      "Evaporation",
+      "Condensation",
+      "Physical property",
+      "Reactivity"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim ETEA DM 2021 #137 match: Reactivity is a chemical property (pp. 47, 50)."
+  },
+  {
+    "id": "c7_science_ch3_4_q278",
+    "qNum": 278,
+    "question": "Why is DENSITY a structure-related physical property rather than an amount-related physical property?",
+    "options": [
+      "Density is a chemical property",
+      "Density changes whenever you cut a sample in half",
+      "Whether you have a small gold ring or a large gold bar, pure gold has the exact same density",
+      "Density requires burning the gold"
+    ],
+    "answerIndex": 2,
+    "reason": "Structure-related properties (like density, melting point, colour) do NOT depend on sample amount (p. 47)."
+  },
+  {
+    "id": "c7_science_ch3_4_q279",
+    "qNum": 279,
+    "question": "If you pour half the water out of a full beaker, which properties of the water in the beaker CHANGE (amount-related)?",
+    "options": [
+      "Boiling point and melting point",
+      "Mass, volume, and weight",
+      "Density and colour",
+      "Odour and conductivity"
+    ],
+    "answerIndex": 1,
+    "reason": "Mass, volume, and weight depend on the amount of substance present (p. 47)."
+  },
+  {
+    "id": "c7_science_ch3_4_q280",
+    "qNum": 280,
+    "question": "Which of the following is NOT a chemical property on the page 47 flowchart?",
+    "options": [
+      "Hardness",
+      "Toxicity",
+      "Ability to oxidize",
+      "Flammability"
+    ],
+    "answerIndex": 0,
+    "reason": "Hardness is a structure-related physical property (p. 47)."
+  },
+  {
+    "id": "c7_science_ch3_4_q281",
+    "qNum": 281,
+    "question": "Which of the following is NOT a physical property on the page 47 flowchart?",
+    "options": [
+      "Boiling point",
+      "Luster",
+      "Ductility",
+      "Combustion"
+    ],
+    "answerIndex": 3,
+    "reason": "Combustion is listed under Chemical Properties on p. 47."
+  },
+  {
+    "id": "c7_science_ch3_4_q282",
+    "qNum": 282,
+    "question": "Which of the following is NOT an amount-related physical property?",
+    "options": [
+      "Mass",
+      "Volume",
+      "Melting point",
+      "Weight"
+    ],
+    "answerIndex": 2,
+    "reason": "Melting point is structure-related; mass, volume, and weight are amount-related (p. 47)."
+  },
+  {
+    "id": "c7_science_ch3_4_q283",
+    "qNum": 283,
+    "question": "According to page 50 ('Chemical Properties'), how do scientists identify a chemical property of a substance?",
+    "options": [
+      "By observing its colour without reacting it",
+      "By looking for a chemical change in which the substance participates",
+      "By measuring its volume in a cylinder",
+      "By measuring its mass on a balance"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 50 verbatim: 'To identify a chemical property, we look for a chemical change.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q284",
+    "qNum": 284,
+    "question": "Which pair correctly matches a property with its exact category from page 47?",
+    "options": [
+      "Luster — structure-related physical; Toxicity — chemical",
+      "Reactivity — physical; Boiling point — chemical",
+      "Weight — chemical; Flammability — amount-related physical",
+      "Conductivity — chemical; Mass — structure-related physical"
+    ],
+    "answerIndex": 0,
+    "reason": "Luster is structure-related physical; toxicity is chemical (p. 47)."
+  },
+  {
+    "id": "c7_science_ch3_4_q285",
+    "qNum": 285,
+    "question": "Why is 'odour' (smell) classified as a physical property on page 47?",
+    "options": [
+      "Because odour depends on total weight",
+      "Because odour only exists after burning",
+      "Because odour is always toxic",
+      "Because smelling a substance does not change its chemical identity"
+    ],
+    "answerIndex": 3,
+    "reason": "Observing odour does not change the substance's identity, making it a structure-related physical property (p. 47)."
+  },
+  {
+    "id": "c7_science_ch3_4_q286",
+    "qNum": 286,
+    "question": "In Structured Q1, why is a cooking pan made of METAL while its handle is made of PLASTIC?",
+    "options": [
+      "Metal is flammable while plastic is rust-proof",
+      "Metal melts at room temperature",
+      "Metal has high thermal conductivity to transfer heat quickly to food; plastic is a poor conductor (insulator) so the handle stays cool and safe to hold",
+      "Plastic conducts heat faster than metal"
+    ],
+    "answerIndex": 2,
+    "reason": "SLO 6 & Struct. Q1 (pp. 41, 48, 53): Metal conducts heat well; plastic insulates the user's hand."
+  },
+  {
+    "id": "c7_science_ch3_4_q287",
+    "qNum": 287,
+    "question": "In Activity 4.3 (Thermal conduction, p. 48), equal scoops of butter are placed on metal, plastic, and wooden spoons immersed in boiling water. On which spoon does the butter melt FIRST, and why?",
+    "options": [
+      "All three melt at the exact same second",
+      "The metal spoon, because metal has much higher thermal conductivity than plastic or wood",
+      "The wooden spoon, because wood absorbs water fastest",
+      "The plastic spoon, because plastic is the best heat conductor"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 4.3 (p. 48): Metal conducts heat rapidly from boiling water up to the butter, melting it first."
+  },
+  {
+    "id": "c7_science_ch3_4_q288",
+    "qNum": 288,
+    "question": "How is 'thermal conductivity' defined on page 48?",
+    "options": [
+      "The ability of a substance to conduct heat",
+      "The ability of a metal to be hammered into sheets",
+      "The ability of a substance to catch fire easily",
+      "The temperature at which a solid melts"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 48 verbatim: 'Thermal Conductivity: It is the ability of a substance to conduct heat.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q289",
+    "qNum": 289,
+    "question": "According to Section 4.3, how are physical properties defined?",
+    "options": [
+      "Only properties that cause rusting",
+      "Only properties of gases",
+      "Only reactions that release smoke and ash",
+      "Characteristics of matter that can be observed or measured without changing identity"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 48: Physical properties refer to characteristics that can be observed or measured."
+  },
+  {
+    "id": "c7_science_ch3_4_q290",
+    "qNum": 290,
+    "question": "At room temperature, most substances exist in one of which three physical states (Fig. 4.8, p. 48)?",
+    "options": [
+      "Mass, volume, and weight",
+      "Metal, plastic, and wood",
+      "Solid, liquid, and gas",
+      "Rust, tarnish, and ash"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 4.8 (p. 48): Solid, Liquid, and Gas."
+  },
+  {
+    "id": "c7_science_ch3_4_q291",
+    "qNum": 291,
+    "question": "Ranking the three spoon materials in Activity 4.3 from BEST thermal conductor to POOREST thermal conductors:",
+    "options": [
+      "Wood > Plastic > Metal",
+      "Metal conducts heat well; plastic and wood are poor thermal conductors (insulators)",
+      "Plastic > Wood > Metal",
+      "All three are identical thermal conductors"
+    ],
+    "answerIndex": 1,
+    "reason": "Metals are good thermal conductors; plastic and wood are poor thermal conductors (p. 48)."
+  },
+  {
+    "id": "c7_science_ch3_4_q292",
+    "qNum": 292,
+    "question": "Why would a cooking pot made entirely of plastic (with no metal base) be unsuitable for cooking on a gas stove?",
+    "options": [
+      "Plastic is a poor conductor of heat and would melt or burn over the flame",
+      "Plastic rusts in water",
+      "Plastic has a higher melting point than iron",
+      "Plastic conducts heat too rapidly"
+    ],
+    "answerIndex": 0,
+    "reason": "Cooking vessels need high-melting-point thermal conductors like metal; plastic insulates and melts (pp. 48, 53)."
+  },
+  {
+    "id": "c7_science_ch3_4_q293",
+    "qNum": 293,
+    "question": "In Activity 4.3, why must all three spoons (metal, plastic, wood) be placed in glasses of boiling water at the same temperature with equal amounts of butter?",
+    "options": [
+      "To create a chemical reaction between butter and glass",
+      "Because butter only melts on wood",
+      "Because boiling water turns plastic into metal",
+      "To ensure a fair test where only the spoon material's thermal conductivity varies"
+    ],
+    "answerIndex": 3,
+    "reason": "Controlling water temperature and butter amount isolates thermal conductivity of the spoon material (p. 48)."
+  },
+  {
+    "id": "c7_science_ch3_4_q294",
+    "qNum": 294,
+    "question": "Why do wooden or plastic ladles feel cooler to touch than metal spoons left in a hot pot of soup?",
+    "options": [
+      "Wood and plastic create cold air",
+      "Metal spoons have lower boiling points",
+      "Wood and plastic have very low thermal conductivity, so they do not transfer heat quickly to your hand",
+      "Soup does not touch wooden spoons"
+    ],
+    "answerIndex": 2,
+    "reason": "Low thermal conductivity prevents rapid heat flow along wood/plastic handles (pp. 48, 53)."
+  },
+  {
+    "id": "c7_science_ch3_4_q295",
+    "qNum": 295,
+    "question": "In the Properties of Matter flowchart, thermal conductivity belongs to which exact category?",
+    "options": [
+      "Chemical property",
+      "Structure-related physical property",
+      "Irreversible chemical change",
+      "Amount-related physical property"
+    ],
+    "answerIndex": 1,
+    "reason": "Conductivity is listed under Structure-Related Physical Properties (p. 47)."
+  },
+  {
+    "id": "c7_science_ch3_4_q296",
+    "qNum": 296,
+    "question": "In Activity 4.3, the melting of solid butter into liquid butter on the hot metal spoon is an example of:",
+    "options": [
+      "Physical change (solid → liquid state change)",
+      "Rusting",
+      "Chemical change (combustion)",
+      "Tarnishing"
+    ],
+    "answerIndex": 0,
+    "reason": "Melting butter only changes state from solid to liquid without changing composition (pp. 48, 54)."
+  },
+  {
+    "id": "c7_science_ch3_4_q297",
+    "qNum": 297,
+    "question": "Which material property explains why radiators and heat sinks in cars and computers are made of metals like aluminium or copper?",
+    "options": [
+      "High flammability",
+      "High toxicity",
+      "Tendency to rust",
+      "High thermal conductivity (to conduct heat away quickly)"
+    ],
+    "answerIndex": 3,
+    "reason": "Metals rapidly conduct heat away due to high thermal conductivity (p. 48)."
+  },
+  {
+    "id": "c7_science_ch3_4_q298",
+    "qNum": 298,
+    "question": "Why are winter jackets made of wool/fabric trapping air rather than thin sheets of metal?",
+    "options": [
+      "Wool conducts body heat out rapidly",
+      "Metal is too malleable",
+      "Wool and trapped air have low thermal conductivity, keeping body heat from escaping",
+      "Metal has zero thermal conductivity"
+    ],
+    "answerIndex": 2,
+    "reason": "Poor thermal conductors (insulators) trap body heat; metals conduct heat away quickly (p. 48)."
+  },
+  {
+    "id": "c7_science_ch3_4_q299",
+    "qNum": 299,
+    "question": "Which of the following is an example of a substance that exists as a LIQUID at room temperature?",
+    "options": [
+      "Wooden guitar",
+      "Water (or cooking oil)",
+      "Iron nail",
+      "Oxygen gas"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 4.8 (p. 48) shows solids (clock, guitar, carrots), liquids (water/oil), and gases (air/smoke/steam)."
+  },
+  {
+    "id": "c7_science_ch3_4_q300",
+    "qNum": 300,
+    "question": "Which of the following materials is a GOOD conductor of heat?",
+    "options": [
+      "Metal (e.g., steel/copper/aluminium)",
+      "Wood",
+      "Plastic",
+      "Rubber"
+    ],
+    "answerIndex": 0,
+    "reason": "Metals conduct heat well; wood, plastic, and rubber are thermal insulators (pp. 48, 53)."
+  },
+  {
+    "id": "c7_science_ch3_4_q301",
+    "qNum": 301,
+    "question": "On page 49, the textbook asks: 'What do you think why copper is used for making wire and gold is used for making jewellery?' What is the best scientific answer?",
+    "options": [
+      "Copper is a liquid at room temperature",
+      "Gold is flammable and rusts quickly",
+      "Copper is the most malleable metal and gold cannot be shaped",
+      "Copper is highly ductile (easily drawn into long wires) and conducts electricity well; gold is the most malleable metal (easily hammered/shaped into delicate jewellery) and resists tarnishing"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 49 links copper to ductility (drawn into wire) and gold to malleability (most malleable metal for jewellery)."
+  },
+  {
+    "id": "c7_science_ch3_4_q302",
+    "qNum": 302,
+    "question": "The ability of a metal to be hammered into thin sheets is called malleability. Which metal is the MOST malleable metal?",
+    "options": [
+      "Zinc",
+      "Copper",
+      "Gold",
+      "Iron"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim ETEA PST Peshawar 2025 #102/#41 match & Fig. 4.9 (p. 49): 'Gold is the most malleable metal.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q303",
+    "qNum": 303,
+    "question": "How is 'ductility' defined on page 49?",
+    "options": [
+      "The ability to be hammered into a thin sheet",
+      "The ability to be shaped or drawn into a wire",
+      "The ability to conduct heat",
+      "The ability to catch fire easily"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 49 verbatim: 'Ductility: ability to be shaped or drawn into a wire.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q304",
+    "qNum": 304,
+    "question": "How is 'malleability' defined on page 49?",
+    "options": [
+      "The ability to be hammered into a sheet",
+      "The ability to dissolve in water",
+      "The ability to rust in air",
+      "The ability to be drawn into a wire"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 49 verbatim: 'Malleability: ability to be hammered in a sheet.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q305",
+    "qNum": 305,
+    "question": "In Figure 4.9, which metal is shown being transformed from raw metal into a coil of wire?",
+    "options": [
+      "Wood",
+      "Iron",
+      "Plastic",
+      "Copper"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 4.9 (p. 49) illustrates Copper Metal → Copper Wire."
+  },
+  {
+    "id": "c7_science_ch3_4_q306",
+    "qNum": 306,
+    "question": "In the page 47 flowchart, ductility and malleability are classified as:",
+    "options": [
+      "Amount-related physical properties",
+      "Chemical properties",
+      "Structure-related physical properties",
+      "Chemical changes"
+    ],
+    "answerIndex": 2,
+    "reason": "Both ductility and malleability are Structure-Related Physical Properties (p. 47)."
+  },
+  {
+    "id": "c7_science_ch3_4_q307",
+    "qNum": 307,
+    "question": "Why is aluminium foil rolled into ultra-thin sheets for wrapping food, whereas copper is drawn into long cables for house wiring?",
+    "options": [
+      "Copper cannot be bent",
+      "Aluminium is malleable (rolled into thin sheets), while copper is ductile (drawn into wires) and an excellent conductor",
+      "Aluminium is flammable",
+      "Aluminium is a gas while copper is a liquid"
+    ],
+    "answerIndex": 1,
+    "reason": "Malleability enables sheets/foils; ductility enables drawing into wires (p. 49)."
+  },
+  {
+    "id": "c7_science_ch3_4_q308",
+    "qNum": 308,
+    "question": "What is the exact difference between ductility and malleability?",
+    "options": [
+      "Ductility is being drawn into wires; malleability is being hammered into thin sheets",
+      "Both mean dissolving in a solvent",
+      "Ductility is being hammered into sheets; malleability is being drawn into wires",
+      "Ductility is a chemical property; malleability is physical"
+    ],
+    "answerIndex": 0,
+    "reason": "Ductility → wire; Malleability → thin sheet (p. 49)."
+  },
+  {
+    "id": "c7_science_ch3_4_q309",
+    "qNum": 309,
+    "question": "Hammering a nugget of gold into a flat thin sheet or drawing copper into a wire is a:",
+    "options": [
+      "Chemical change (new metal forms)",
+      "Combustion reaction",
+      "Oxidation",
+      "Physical change (only shape changes; it is still pure gold or copper)"
+    ],
+    "answerIndex": 3,
+    "reason": "Shaping metals changes form without altering chemical composition (pp. 43, 49, 52)."
+  },
+  {
+    "id": "c7_science_ch3_4_q310",
+    "qNum": 310,
+    "question": "If you strike a piece of glass or dry chalk with a hammer, it shatters into powder instead of flattening into a sheet. This shows glass and chalk are:",
+    "options": [
+      "Highly ductile",
+      "Highly flammable",
+      "Brittle (not malleable)",
+      "Highly malleable"
+    ],
+    "answerIndex": 2,
+    "reason": "Unlike malleable metals, brittle non-metals shatter when hammered (pp. 43, 49)."
+  },
+  {
+    "id": "c7_science_ch3_4_q311",
+    "qNum": 311,
+    "question": "Which property allows goldsmiths to beat tiny pieces of gold into ultra-thin decorative gold leaf?",
+    "options": [
+      "Toxicity",
+      "Malleability (gold is the most malleable metal)",
+      "Flammability",
+      "Solubility"
+    ],
+    "answerIndex": 1,
+    "reason": "Gold's unmatched malleability lets it be hammered into extremely thin sheets (p. 49)."
+  },
+  {
+    "id": "c7_science_ch3_4_q312",
+    "qNum": 312,
+    "question": "Which of the following is NOT a property of typical metals like copper and gold (ETEA PST Malakand 2025 #13)?",
+    "options": [
+      "Non-malleable and brittle",
+      "Malleable",
+      "Ductile",
+      "Lustrous / shiny"
+    ],
+    "answerIndex": 0,
+    "reason": "Metals are lustrous, malleable, and ductile — not brittle (pp. 47, 49)."
+  },
+  {
+    "id": "c7_science_ch3_4_q313",
+    "qNum": 313,
+    "question": "In Figure 4.9, hammering metal into thin sheets illustrates which property?",
+    "options": [
+      "Solubility",
+      "Boiling point",
+      "Ductility",
+      "Malleability"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 4.9 is titled 'Malleability' and shows metal hammered into thin sheets (p. 49)."
+  },
+  {
+    "id": "c7_science_ch3_4_q314",
+    "qNum": 314,
+    "question": "If an engineer needs a metal that can be stretched into kilometres of thin overhead power cables without snapping, which physical property is essential?",
+    "options": [
+      "Ability to oxidize",
+      "Flammability",
+      "Ductility",
+      "Toxicity"
+    ],
+    "answerIndex": 2,
+    "reason": "Ductility is the ability to be drawn into wires (p. 49)."
+  },
+  {
+    "id": "c7_science_ch3_4_q315",
+    "qNum": 315,
+    "question": "Which pair of properties are BOTH exhibited by gold and copper?",
+    "options": [
+      "Flammability and toxicity",
+      "Malleability and ductility",
+      "Rusting and tarnishing",
+      "Soluble in water and gaseous at room temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Both gold and copper are malleable and ductile metals (p. 49)."
+  },
+  {
+    "id": "c7_science_ch3_4_q316",
+    "qNum": 316,
+    "question": "Why is a salt solution sprayed on roads in areas where heavy snowing takes place?",
+    "options": [
+      "To lower the freezing point of water, making it difficult for water to freeze on the roads",
+      "To make the road surface flammable",
+      "To turn snow into dry ice",
+      "To increase the freezing point of water"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim ETEA PET Malakand Phase 1 2025 #25 match & INTERESTING FACTS (p. 49): salt lowers the freezing point of water."
+  },
+  {
+    "id": "c7_science_ch3_4_q317",
+    "qNum": 317,
+    "question": "How is 'melting point' defined on page 49?",
+    "options": [
+      "The ability to conduct heat",
+      "The temperature at which a liquid boils into vapours",
+      "The maximum amount of solute dissolved in a solvent",
+      "The temperature at which a solid changes into a liquid"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 49 verbatim: 'Melting point is the temperature at which solid changes into liquid.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q318",
+    "qNum": 318,
+    "question": "How is 'boiling point' defined on page 49?",
+    "options": [
+      "The temperature at which a solid melts",
+      "The temperature at which salt freezes",
+      "The temperature at which a liquid boils and converts into vapours",
+      "The ability to catch fire"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 49 verbatim: 'Boiling point is the temperature at which a liquid boils and converts into vapours.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q319",
+    "qNum": 319,
+    "question": "How is 'solubility' defined on page 49?",
+    "options": [
+      "The mass of a substance divided by its volume",
+      "The maximum amount of solute that can be dissolved in a certain quantity of solvent at a particular temperature",
+      "The ability of a metal to be hammered into sheets",
+      "The temperature at which a solid turns into a gas"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 49 verbatim: Solubility = max amount of solute that can be dissolved in a certain quantity of solvent at a particular temperature."
+  },
+  {
+    "id": "c7_science_ch3_4_q320",
+    "qNum": 320,
+    "question": "In the INTERESTING FACTS diagram, pure water freezes directly into ice at its normal freezing point, whereas salt water forms ______ before reaching a much lower freezing point.",
+    "options": [
+      "Slush",
+      "Smoke",
+      "Steam",
+      "Ash"
+    ],
+    "answerIndex": 0,
+    "reason": "The p. 49 particle diagram shows Salt water → Slush → (Lowered to Freezing Point) → Ice."
+  },
+  {
+    "id": "c7_science_ch3_4_q321",
+    "qNum": 321,
+    "question": "At normal atmospheric pressure, what are the standard melting (freezing) point and boiling point of pure water?",
+    "options": [
+      "100 °C (melting) and 0 °C (boiling)",
+      "32 °C (melting) and 212 °C (boiling)",
+      "−10 °C (melting) and 50 °C (boiling)",
+      "0 °C (melting/freezing) and 100 °C (boiling)"
+    ],
+    "answerIndex": 3,
+    "reason": "Pure water freezes/melts at 0 °C and boils at 100 °C (212 °F, ETEA PST Mardan 2025 #99)."
+  },
+  {
+    "id": "c7_science_ch3_4_q322",
+    "qNum": 322,
+    "question": "Why does the definition of solubility include the phrase 'at a particular temperature'?",
+    "options": [
+      "Because solutes only dissolve at 0 °C",
+      "Because solvents disappear when heated",
+      "Because the amount of solute that can dissolve in a solvent changes with temperature",
+      "Because temperature has no effect on dissolving"
+    ],
+    "answerIndex": 2,
+    "reason": "Solubility depends on temperature (and solute/solvent quantities — ETEA PST Mardan 2022 #125) (p. 49)."
+  },
+  {
+    "id": "c7_science_ch3_4_q323",
+    "qNum": 323,
+    "question": "Relating material uses to melting point (SLO 6, p. 41): why must a cooking pot have a HIGH melting point, whereas an electrical fuse wire needs a LOW melting point (ETEA PST Peshawar 2025 #113)?",
+    "options": [
+      "Fuse wires are made of wood",
+      "A pot must stay solid on a hot stove, while a fuse wire must melt quickly to break the circuit during excess current",
+      "Both need to melt at room temperature",
+      "A pot needs to melt to cook food"
+    ],
+    "answerIndex": 1,
+    "reason": "SLO 6 (p. 41) & ETEA PST Peshawar 2025 #113: Melting point determines safe thermal uses."
+  },
+  {
+    "id": "c7_science_ch3_4_q324",
+    "qNum": 324,
+    "question": "Melting point, boiling point, and solubility are all classified as:",
+    "options": [
+      "Physical properties (structure-related)",
+      "Amount-related physical properties",
+      "Chemical properties",
+      "Chemical changes"
+    ],
+    "answerIndex": 0,
+    "reason": "They do not change chemical identity and do not depend on sample amount (pp. 47, 49)."
+  },
+  {
+    "id": "c7_science_ch3_4_q325",
+    "qNum": 325,
+    "question": "Suppose pure water freezes at 0 °C. If road crews spray salt water onto a snowy road when the air temperature is −2 °C, what happens?",
+    "options": [
+      "The salt causes the snow to catch fire",
+      "The road immediately turns into solid iron",
+      "The salt raises the freezing point to +10 °C",
+      "The salt lowers the freezing point below 0 °C, preventing solid slippery ice from forming as easily"
+    ],
+    "answerIndex": 3,
+    "reason": "Salt depresses the freezing point of water, turning ice into slush and keeping roads safer (p. 49)."
+  },
+  {
+    "id": "c7_science_ch3_4_q326",
+    "qNum": 326,
+    "question": "In a salt-water solution sprayed on roads, which substance is the SOLUTE and which is the SOLVENT?",
+    "options": [
+      "Ice is the solute",
+      "Water is the solute; salt is the solvent",
+      "Salt is the solute; water is the solvent",
+      "Both are solvents"
+    ],
+    "answerIndex": 2,
+    "reason": "The dissolved solid (salt) is the solute; the dissolving liquid (water) is the solvent (p. 49)."
+  },
+  {
+    "id": "c7_science_ch3_4_q327",
+    "qNum": 327,
+    "question": "How does melting differ from boiling?",
+    "options": [
+      "Melting changes liquid to gas; boiling changes solid to liquid",
+      "Melting changes solid to liquid; boiling changes liquid to vapour (gas)",
+      "Melting is chemical; boiling is physical",
+      "Both change gas directly to solid"
+    ],
+    "answerIndex": 1,
+    "reason": "Melting = solid → liquid; Boiling = liquid → vapour (p. 49)."
+  },
+  {
+    "id": "c7_science_ch3_4_q328",
+    "qNum": 328,
+    "question": "If you have 100 mL of pure water in one beaker and 500 mL of pure water in another beaker at the same pressure, how do their boiling points compare?",
+    "options": [
+      "Both have the exact same boiling point (100 °C), because boiling point is structure-related, not amount-related",
+      "The 100 mL beaker boils at 20 °C",
+      "Neither boils",
+      "The 500 mL beaker boils at 500 °C"
+    ],
+    "answerIndex": 0,
+    "reason": "Boiling point is a structure-related physical property independent of sample amount (pp. 47, 49)."
+  },
+  {
+    "id": "c7_science_ch3_4_q329",
+    "qNum": 329,
+    "question": "When a solution already holds the maximum amount of solute that can dissolve at a given temperature, what is it called?",
+    "options": [
+      "Combustion mixture",
+      "Dilute solution",
+      "Pure solvent",
+      "Saturated solution"
+    ],
+    "answerIndex": 3,
+    "reason": "ETEA PET 2019 #90 match: a saturated solution cannot dissolve more solute at that temperature."
+  },
+  {
+    "id": "c7_science_ch3_4_q330",
+    "qNum": 330,
+    "question": "Which of the following is NOT one of the physical properties defined on pages 48–49?",
+    "options": [
+      "Thermal conductivity",
+      "Ductility and malleability",
+      "Flammability",
+      "Melting point, boiling point, and solubility"
+    ],
+    "answerIndex": 2,
+    "reason": "Flammability is a chemical property defined on page 50, not a physical property."
+  },
+  {
+    "id": "c7_science_ch3_4_q331",
+    "qNum": 331,
+    "question": "What is 'flammability', and which substances are given as examples of flammable matter on page 50?",
+    "options": [
+      "How fast a solid melts; examples: ice and butter",
+      "How easily a substance can burn/catch fire; examples: wood, gasoline, acetone, diethyl ether, perfumes, and sprays",
+      "How easily iron rusts; examples: water and salt",
+      "How easily a metal can be drawn into wires; examples: copper and gold"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 50 & KP9 (p. 51): Flammability = ability to catch fire/burn easily; examples include wood, gasoline, acetone, diethyl ether."
+  },
+  {
+    "id": "c7_science_ch3_4_q332",
+    "qNum": 332,
+    "question": "Why are chemicals like gasoline, acetone, and diethyl ether considered especially hazardous?",
+    "options": [
+      "Because they ignite (catch fire) even at moderate temperatures",
+      "Because they are non-flammable",
+      "Because they freeze at 100 °C",
+      "Because they prevent rusting"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 50 verbatim: 'chemicals like gasoline, acetone, diethyl ether, are hazardous as they ignite at moderate temperatures.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q333",
+    "qNum": 333,
+    "question": "Where does the textbook note you commonly see flammability hazard signs (Fig. 4.10: Highly Flammable, No Smoking, No Open Flames)?",
+    "options": [
+      "Only on drinking-water bottles",
+      "Only on wooden desks",
+      "Only on bags of ice",
+      "At petrol stations and on products like perfumes and sprays"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 50: Hazardous signs appear at petrol stations and on products like perfumes, sprays, etc."
+  },
+  {
+    "id": "c7_science_ch3_4_q334",
+    "qNum": 334,
+    "question": "Which six hazard symbols are displayed in Figure 4.12?",
+    "options": [
+      "Innate, Adaptive, Passive, Viral, Bacterial, and Fungal",
+      "Xylem, Phloem, Stomata, Cuticle, Cortex, and Pith",
+      "Explosive, Corrosive, Harmful, Highly flammable, Toxic, and Dangerous for the environment",
+      "Solid, Liquid, Gas, Melting, Boiling, and Freezing"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 4.12 (p. 50) shows all six exact hazard symbols."
+  },
+  {
+    "id": "c7_science_ch3_4_q335",
+    "qNum": 335,
+    "question": "In Figure 4.12, which hazard symbol is represented by a SKULL AND CROSSBONES?",
+    "options": [
+      "Highly flammable",
+      "Toxic",
+      "Explosive",
+      "Corrosive"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 4.12 (p. 50): Skull and crossbones = Toxic."
+  },
+  {
+    "id": "c7_science_ch3_4_q336",
+    "qNum": 336,
+    "question": "In Figure 4.12, which hazard symbol shows liquid dripping onto a hand and a surface, eating into them?",
+    "options": [
+      "Corrosive",
+      "Harmful",
+      "Explosive",
+      "Dangerous for the environment"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 4.12 (p. 50): Dripping test tubes damaging hand/surface = Corrosive."
+  },
+  {
+    "id": "c7_science_ch3_4_q337",
+    "qNum": 337,
+    "question": "Why are 'No Smoking' and 'No Open Flames' signs posted at petrol stations (Fig. 4.10, p. 50)?",
+    "options": [
+      "Flames turn petrol into water",
+      "Petrol is corrosive to shoes",
+      "Smoke makes petrol freeze",
+      "Petrol (gasoline) is highly flammable and its vapours can ignite easily at moderate temperatures, causing fire or explosion"
+    ],
+    "answerIndex": 3,
+    "reason": "Gasoline is highly flammable and ignites easily near sparks or open flames (p. 50)."
+  },
+  {
+    "id": "c7_science_ch3_4_q338",
+    "qNum": 338,
+    "question": "In Figure 4.12, which hazard symbol is represented by a FLAME?",
+    "options": [
+      "Harmful",
+      "Toxic",
+      "Highly flammable",
+      "Corrosive"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 4.12 (p. 50): Flame icon = Highly flammable."
+  },
+  {
+    "id": "c7_science_ch3_4_q339",
+    "qNum": 339,
+    "question": "In Figure 4.12, which hazard symbol shows a dead tree and a dead fish?",
+    "options": [
+      "Explosive",
+      "Dangerous for the environment",
+      "Corrosive",
+      "Highly flammable"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 4.12 (p. 50): Dead tree + dead fish = Dangerous for the environment."
+  },
+  {
+    "id": "c7_science_ch3_4_q340",
+    "qNum": 340,
+    "question": "In Figure 4.12, which hazard symbol is represented by a bold black 'X' (St. Andrew's cross)?",
+    "options": [
+      "Harmful",
+      "Explosive",
+      "Corrosive",
+      "Toxic"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 4.12 (p. 50): Black 'X' on orange/yellow square = Harmful."
+  },
+  {
+    "id": "c7_science_ch3_4_q341",
+    "qNum": 341,
+    "question": "In Figure 4.12, which hazard symbol shows a bursting/shattering bomb?",
+    "options": [
+      "Harmful",
+      "Highly flammable",
+      "Toxic",
+      "Explosive"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 4.12 (p. 50): Bursting bomb icon = Explosive."
+  },
+  {
+    "id": "c7_science_ch3_4_q342",
+    "qNum": 342,
+    "question": "When flammable matter burns, what gas does it combine with to change into different substances?",
+    "options": [
+      "Nitrogen",
+      "Carbon dioxide",
+      "Oxygen",
+      "Argon"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 50: 'When matter burns, it combines with oxygen and changes to different substances.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q343",
+    "qNum": 343,
+    "question": "Which three examples of chemical properties are explicitly named in the third paragraph of page 50?",
+    "options": [
+      "Malleability, ductility, and luster",
+      "Flammability, ability to rust, and reactivity of many types",
+      "Melting point, boiling point, and odour",
+      "Mass, volume, and weight"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 50 verbatim: 'A few examples of chemical properties are flammability, ability to rust, reactivity of many types.'"
+  },
+  {
+    "id": "c7_science_ch3_4_q344",
+    "qNum": 344,
+    "question": "Why should perfume bottles and aerosol sprays be stored away from stoves and direct open flames?",
+    "options": [
+      "They contain highly flammable solvents that can easily ignite",
+      "They are non-flammable",
+      "They rust when warmed",
+      "They turn into solid ice near heat"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 50 specifically cites perfumes and sprays as carrying flammability warning signs."
+  },
+  {
+    "id": "c7_science_ch3_4_q345",
+    "qNum": 345,
+    "question": "Materials like cadmium and mercury that are harmful/poisonous to human health (ETEA DM 2021 #145) are labeled with which Fig. 4.12 term?",
+    "options": [
+      "Malleable",
+      "Ductile",
+      "Lustrous",
+      "Toxic"
+    ],
+    "answerIndex": 3,
+    "reason": "ETEA DM 2021 #145 match & Fig. 4.12 (p. 50): Poisonous substances are Toxic."
+  },
+  {
+    "id": "c7_science_ch3_4_q346",
+    "qNum": 346,
+    "question": "Why is boiling an EGG a chemical change, whereas boiling WATER is a physical change (Exercise B Q1, p. 52)?",
+    "options": [
+      "Both are reversible physical changes",
+      "Both are irreversible chemical changes",
+      "Boiling an egg forms new irreversible solid protein substances, whereas boiling water only changes liquid water to water vapour (still H₂O, reversible)",
+      "Boiling water creates new gases while boiling an egg only changes shape"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise B Q1 (p. 52): Boiling egg alters chemical composition irreversibly; boiling water changes state only."
+  },
+  {
+    "id": "c7_science_ch3_4_q347",
+    "qNum": 347,
+    "question": "In Structured Q2 (making chapatti, p. 53): (a) forming dough balls, (b) rolling dough flat with a rolling pin, and (c) cooking chapatti on a hot tava/pan. Which stages are physical and which is chemical?",
+    "options": [
+      "All three stages are chemical changes",
+      "Stages (a) and (b) are physical changes (shape only); stage (c) cooking on a tava is a chemical change (new cooked substance, irreversible)",
+      "Stage (a) is chemical; stages (b) and (c) are physical",
+      "All three stages are physical changes"
+    ],
+    "answerIndex": 1,
+    "reason": "Structured Q2 (p. 53): Shaping/rolling dough = physical; cooking on tava/pan = chemical."
+  },
+  {
+    "id": "c7_science_ch3_4_q348",
+    "qNum": 348,
+    "question": "In Structured Q4, when a candle burns, BOTH physical and chemical changes take place. Which is which?",
+    "options": [
+      "Melting of solid wax into liquid wax is a physical change; burning of wax/wick with oxygen to give heat, light, CO₂, and water vapour is a chemical change",
+      "Melting wax is chemical; burning wick is physical",
+      "Both melting and burning are physical",
+      "Both melting and burning are chemical"
+    ],
+    "answerIndex": 0,
+    "reason": "Structured Q4a (p. 54): Wax melting = physical (reversible); wax/wick combustion = chemical (new gases + energy)."
+  },
+  {
+    "id": "c7_science_ch3_4_q349",
+    "qNum": 349,
+    "question": "In Structured Q5, proteins are broken down into amino acids during digestion. Is digestion a chemical change, and what is a major chemical change in plants?",
+    "options": [
+      "Yes — digestion is reversible; in plants, chopping a stem is chemical",
+      "No — proteins and amino acids are identical substances",
+      "No — digestion is a physical change; plants have no chemical changes",
+      "Yes — digestion forms new smaller molecules (amino acids) irreversibly; in plants, photosynthesis (and respiration) is a chemical change"
+    ],
+    "answerIndex": 3,
+    "reason": "Structured Q5 (p. 54): Digestion breaks proteins into new amino acid molecules (chemical); photosynthesis makes glucose + O₂ (chemical)."
+  },
+  {
+    "id": "c7_science_ch3_4_q350",
+    "qNum": 350,
+    "question": "In Structured Q7, melting of butter changes a substance from solid to liquid (physical change). Which group lists ONLY other solid-to-liquid melting examples?",
+    "options": [
+      "Tarnishing silver, souring milk, and cooking eggs",
+      "Burning of wood, rusting of iron, and baking bread",
+      "Melting of ice, melting of candle wax, and melting of chocolate",
+      "Boiling water, condensing steam, and dry ice sublimation"
+    ],
+    "answerIndex": 2,
+    "reason": "Melting ice, wax, and chocolate are all solid → liquid physical state changes (pp. 43, 54)."
+  },
+  {
+    "id": "c7_science_ch3_4_q351",
+    "qNum": 351,
+    "question": "Which other everyday event (like a burning candle in Struct. Q4b, p. 54) involves BOTH a physical change and a chemical change?",
+    "options": [
+      "Folding paper twice",
+      "Chewing food (physical grinding) followed by stomach/ intestinal digestion (chemical breakdown)",
+      "Cutting hair with scissors",
+      "Mixing two colours of candies"
+    ],
+    "answerIndex": 1,
+    "reason": "Chewing mechanically grinds food (physical), while enzymes chemically digest it into new molecules (chemical) (p. 54)."
+  },
+  {
+    "id": "c7_science_ch3_4_q352",
+    "qNum": 352,
+    "question": "In the Exercise D Q3 flowchart, which row correctly fills the right branch ('Chemical Change')?",
+    "options": [
+      "New substance formed — Examples: rusting of iron, burning wood, baking a cake",
+      "New substance formed — Examples: breaking glass, folding paper, mixing candies",
+      "No new substance formed — Examples: photosynthesis, cooking egg, fireworks",
+      "No new substance formed — Examples: melting ice, cutting hair, boiling water"
+    ],
+    "answerIndex": 0,
+    "reason": "Right branch of p. 53 flowchart: Chemical Change → New substance formed → rusting, burning, baking."
+  },
+  {
+    "id": "c7_science_ch3_4_q353",
+    "qNum": 353,
+    "question": "If you cool boiled water vapour back down, you get liquid water again; if you cool a hard-boiled egg back down, what happens?",
+    "options": [
+      "It undergoes sublimation",
+      "It turns back into a raw liquid egg",
+      "It turns into water vapour",
+      "It remains a cooked solid egg — it CANNOT turn back into a raw liquid egg, proving cooking is a chemical change"
+    ],
+    "answerIndex": 3,
+    "reason": "Irreversibility and new chemical properties confirm boiling an egg is a chemical change (p. 52)."
+  },
+  {
+    "id": "c7_science_ch3_4_q354",
+    "qNum": 354,
+    "question": "Why is rolling a dough ball flat into a round raw chapatti (step b, p. 53) classified as a physical change?",
+    "options": [
+      "New gases and ash are produced",
+      "Heat chemically alters the flour during rolling",
+      "Only the shape changes — the flat dough can easily be rolled back into a ball and is still raw dough",
+      "Oxygen burns the rolling pin"
+    ],
+    "answerIndex": 2,
+    "reason": "Rolling changes shape only and is easily reversible without forming a new substance (p. 53)."
+  },
+  {
+    "id": "c7_science_ch3_4_q355",
+    "qNum": 355,
+    "question": "When molten candle wax drips down the side of a candle and hardens back into solid wax, what type of change is that?",
+    "options": [
+      "Tarnishing",
+      "Physical change (reversible freezing/solidification of wax)",
+      "Galvanizing",
+      "Chemical change (combustion)"
+    ],
+    "answerIndex": 1,
+    "reason": "Solidifying melted wax back into solid wax is a reversible physical state change (p. 54)."
+  },
+  {
+    "id": "c7_science_ch3_4_q356",
+    "qNum": 356,
+    "question": "Why is plant photosynthesis (Structured Q5b, p. 54) clearly a chemical change?",
+    "options": [
+      "Carbon dioxide and water react chemically using sunlight to form entirely new substances: glucose and oxygen",
+      "No new substance is produced",
+      "Leaves simply mix water and air physically",
+      "Glucose can be filtered back into sunlight"
+    ],
+    "answerIndex": 0,
+    "reason": "Photosynthesis creates new chemical compounds (glucose + O₂) from CO₂ and water (pp. 43, 51, 54)."
+  },
+  {
+    "id": "c7_science_ch3_4_q357",
+    "qNum": 357,
+    "question": "If melted liquid butter is placed back in a refrigerator, it becomes solid butter again with the same taste and composition. This proves melting butter is a:",
+    "options": [
+      "Irreversible chemical change",
+      "Combustion reaction",
+      "Oxidation reaction",
+      "Reversible physical change"
+    ],
+    "answerIndex": 3,
+    "reason": "Melting and re-solidifying butter preserves its composition — a reversible physical change (p. 54)."
+  },
+  {
+    "id": "c7_science_ch3_4_q358",
+    "qNum": 358,
+    "question": "If you design the Project Work poster comparing Physical and Chemical changes, which summary rule is MOST accurate?",
+    "options": [
+      "Physical = always needs oxygen; Chemical = never needs oxygen",
+      "Physical = changes mass; Chemical = destroys mass",
+      "Physical = same substance, reversible (shape/state change); Chemical = new substance(s), irreversible (often with gas, colour change, heat, or light)",
+      "Physical = always irreversible; Chemical = always reversible"
+    ],
+    "answerIndex": 2,
+    "reason": "Core distinction across Unit 4 (pp. 42–54)."
+  },
+  {
+    "id": "c7_science_ch3_4_q359",
+    "qNum": 359,
+    "question": "Making a wooden table from a tree trunk and then accidentally burning the wooden table represent, in order:",
+    "options": [
+      "Two chemical changes",
+      "A physical change followed by a chemical change",
+      "A chemical change followed by a physical change",
+      "Two physical changes"
+    ],
+    "answerIndex": 1,
+    "reason": "Cutting/shaping wood into a table is physical; burning it into smoke and ash is chemical (pp. 42–43)."
+  },
+  {
+    "id": "c7_science_ch3_4_q360",
+    "qNum": 360,
+    "question": "Which three clues commonly signal that a CHEMICAL change has occurred in daily life?",
+    "options": [
+      "Formation of gas bubbles (vinegar + baking soda), permanent colour change (apple browning/rust/tarnish), or release of heat & light (combustion)",
+      "Only cutting, folding, or bending",
+      "Only melting or freezing",
+      "Only measuring mass on a balance"
+    ],
+    "answerIndex": 0,
+    "reason": "Gas evolution, permanent colour change, and heat/light release are textbook signs of chemical changes (pp. 43–50)."
+  }
+]
