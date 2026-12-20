@@ -1,0 +1,2849 @@
+[
+  {
+    "id": "c4_science_ch5_6_q1",
+    "qNum": 1,
+    "question": "Which of the following is NOT a form of energy?",
+    "options": [
+      "Light",
+      "Sound",
+      "Water",
+      "Heat"
+    ],
+    "answerIndex": 2,
+    "reason": "Water is matter (a source of hydro-energy when flowing), not a form of energy; light, sound, and heat are forms of energy (p. 64)."
+  },
+  {
+    "id": "c4_science_ch5_6_q2",
+    "qNum": 2,
+    "question": "What is the basic source of energy on Earth?",
+    "options": [
+      "The Sun",
+      "Flowing water",
+      "Coal",
+      "Natural gas"
+    ],
+    "answerIndex": 0,
+    "reason": "The Sun is the biggest and basic source of energy on Earth (pp. 56–57, 63)."
+  },
+  {
+    "id": "c4_science_ch5_6_q3",
+    "qNum": 3,
+    "question": "Which energy does the sail-boat use?",
+    "options": [
+      "Wind energy",
+      "Electrical energy",
+      "Heat energy",
+      "Sound energy"
+    ],
+    "answerIndex": 0,
+    "reason": "Moving air (wind) pushes the sails of a sail-boat (p. 57)."
+  },
+  {
+    "id": "c4_science_ch5_6_q4",
+    "qNum": 4,
+    "question": "Which energy runs a fan?",
+    "options": [
+      "Electrical energy",
+      "Sound energy",
+      "Light energy",
+      "Wind energy"
+    ],
+    "answerIndex": 0,
+    "reason": "A ceiling fan runs on electrical energy (p. 57)."
+  },
+  {
+    "id": "c4_science_ch5_6_q5",
+    "qNum": 5,
+    "question": "Why is petrol needed for vehicles?",
+    "options": [
+      "It reduces the mass of the vehicle",
+      "It cools down the tyres",
+      "It produces shadows on the road",
+      "It provides energy to move vehicles"
+    ],
+    "answerIndex": 3,
+    "reason": "Vehicles burn fuel like petrol to get the energy needed to move (pp. 56–57)."
+  },
+  {
+    "id": "c4_science_ch5_6_q6",
+    "qNum": 6,
+    "question": "Plants get energy for growth from ______, while humans get energy to do work from ______.",
+    "options": [
+      "sunlight; food",
+      "coal; wind",
+      "electricity; wood",
+      "sound; water"
+    ],
+    "answerIndex": 0,
+    "reason": "Plants use sunlight for growth, and humans obtain energy to work from food (p. 57)."
+  },
+  {
+    "id": "c4_science_ch5_6_q7",
+    "qNum": 7,
+    "question": "How can we obtain electrical energy from water according to Chapter 5?",
+    "options": [
+      "By mixing salt into still water",
+      "By using fast-flowing water in a dam to turn turbines",
+      "By filtering muddy water through cloth",
+      "By freezing water into ice cubes"
+    ],
+    "answerIndex": 1,
+    "reason": "Fast-flowing water from a dam runs a turbine and generator to produce electricity (pp. 57–58)."
+  },
+  {
+    "id": "c4_science_ch5_6_q8",
+    "qNum": 8,
+    "question": "All of the following are forms of energy EXCEPT:",
+    "options": [
+      "Wood",
+      "Sound",
+      "Heat",
+      "Light"
+    ],
+    "answerIndex": 0,
+    "reason": "Wood is a fuel/source of energy (matter), not a form of energy itself (pp. 57, 64)."
+  },
+  {
+    "id": "c4_science_ch5_6_q9",
+    "qNum": 9,
+    "question": "The ability to do work is called:",
+    "options": [
+      "Matter",
+      "Temperature",
+      "Reflection",
+      "Energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim definition: 'The ability to do work is called energy' (p. 57)."
+  },
+  {
+    "id": "c4_science_ch5_6_q10",
+    "qNum": 10,
+    "question": "On Earth, we see the energy of the Sun as ______ and feel it as ______.",
+    "options": [
+      "heat; sound",
+      "electricity; light",
+      "light; heat",
+      "sound; electricity"
+    ],
+    "answerIndex": 2,
+    "reason": "We see the Sun's energy as light and feel it as heat (p. 57)."
+  },
+  {
+    "id": "c4_science_ch5_6_q11",
+    "qNum": 11,
+    "question": "Which of the following groups consists ONLY of energy sources listed in Chapter 5?",
+    "options": [
+      "Water, echo, shadow, prism",
+      "Coal, oil, natural gas, wood",
+      "Glass, plastic, rubber, wood",
+      "Iron, copper, gold, silver"
+    ],
+    "answerIndex": 1,
+    "reason": "Ch. 5 p. 57 lists Sun, flowing water, air/wind, coal, oil, natural gas, and wood as energy sources."
+  },
+  {
+    "id": "c4_science_ch5_6_q12",
+    "qNum": 12,
+    "question": "Which statement best explains why we should NOT use energy unnecessarily?",
+    "options": [
+      "Natural energy reserves like coal, oil, and gas are limited",
+      "Energy increases infinitely every day",
+      "Using energy stops sunlight from reaching Earth",
+      "Energy cannot be transformed into other forms"
+    ],
+    "answerIndex": 0,
+    "reason": "Natural energy sources are limited and must be used wisely (pp. 56, 59, 63)."
+  },
+  {
+    "id": "c4_science_ch5_6_q13",
+    "qNum": 13,
+    "question": "A sailing boat moves across a lake without a motor because it uses the energy of:",
+    "options": [
+      "Electric cells",
+      "Reflected sound",
+      "Burning coal",
+      "Moving air (wind)"
+    ],
+    "answerIndex": 3,
+    "reason": "Wind (moving air) provides energy to propel a sail-boat (p. 57)."
+  },
+  {
+    "id": "c4_science_ch5_6_q14",
+    "qNum": 14,
+    "question": "Which pair correctly matches a device/object with its energy source?",
+    "options": [
+      "Plants — natural gas; Humans — electricity",
+      "Bus — wind; Ceiling fan — coal",
+      "Bus — petrol/fuel; Ceiling fan — electricity",
+      "Sail-boat — electricity; Plants — petrol"
+    ],
+    "answerIndex": 2,
+    "reason": "Vehicles run on fuel (petrol/diesel) and fans run on electrical energy (p. 57)."
+  },
+  {
+    "id": "c4_science_ch5_6_q15",
+    "qNum": 15,
+    "question": "Which of the following is NOT a form of energy? (Similar to ETEA PST Malakand 2022)",
+    "options": [
+      "Electrical energy",
+      "Electric lamp",
+      "Heat energy",
+      "Sound energy"
+    ],
+    "answerIndex": 1,
+    "reason": "An electric lamp is an object/device that converts electrical energy into light and heat, not a form of energy itself."
+  },
+  {
+    "id": "c4_science_ch5_6_q16",
+    "qNum": 16,
+    "question": "Energy in a school bell is observed mainly as ______, while in a room heater it is observed as ______.",
+    "options": [
+      "sound; heat",
+      "heat; light",
+      "electricity; magnetism",
+      "light; sound"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 57 notes energy is used as light in a bulb, heat in a heater, and sound in a school bell."
+  },
+  {
+    "id": "c4_science_ch5_6_q17",
+    "qNum": 17,
+    "question": "Which energy is changed into hydroelectricity?",
+    "options": [
+      "Light energy of the Sun",
+      "Energy of burning coal",
+      "Sound energy of waves",
+      "Energy of fast-flowing water"
+    ],
+    "answerIndex": 3,
+    "reason": "Hydroelectricity is produced from the energy of fast-flowing water (p. 58)."
+  },
+  {
+    "id": "c4_science_ch5_6_q18",
+    "qNum": 18,
+    "question": "Which sequence correctly shows the transformations of energy in a thermal power station?",
+    "options": [
+      "Flowing water → Tunnel → Turbine → Generator → Electricity",
+      "Fast wind → Blades → Generator → Steam → Electricity",
+      "Burning coal/oil/gas → Steam → Turbine → Generator → Electricity",
+      "Sunlight → Prism → Turbine → Generator → Electricity"
+    ],
+    "answerIndex": 2,
+    "reason": "In a thermal power station, burning coal/oil/gas turns water into steam, which runs a turbine and generator (pp. 58–59)."
+  },
+  {
+    "id": "c4_science_ch5_6_q19",
+    "qNum": 19,
+    "question": "In a hydroelectric power station, river water stored in a lake behind a dam flows fast through a tunnel to run a ______, which then runs a ______.",
+    "options": [
+      "switch; battery",
+      "turbine; generator",
+      "prism; mirror",
+      "generator; boiler"
+    ],
+    "answerIndex": 1,
+    "reason": "Fast-flowing water runs a turbine, and the turbine runs a generator to produce electricity (p. 58)."
+  },
+  {
+    "id": "c4_science_ch5_6_q20",
+    "qNum": 20,
+    "question": "What directly turns the turbine inside a thermal power station?",
+    "options": [
+      "Steam produced by boiling water",
+      "Electric cells",
+      "Fast-flowing river water",
+      "Fast wind"
+    ],
+    "answerIndex": 0,
+    "reason": "Burning coal, oil, or gas changes water into steam, and this steam runs the turbine (p. 58)."
+  },
+  {
+    "id": "c4_science_ch5_6_q21",
+    "qNum": 21,
+    "question": "Electricity produced from fast-flowing water is called:",
+    "options": [
+      "Thermal electricity",
+      "Solar electricity",
+      "Static electricity",
+      "Hydroelectricity"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim: 'Electricity is produced from the fast-flowing water. It is called as hydroelectricity' (p. 58)."
+  },
+  {
+    "id": "c4_science_ch5_6_q22",
+    "qNum": 22,
+    "question": "In a windmill, electricity is produced from the energy of:",
+    "options": [
+      "Stored river water",
+      "Hot steam",
+      "Fast wind",
+      "Burning coal"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim Do you know? (p. 59): 'In windmill, electricity is produced from the energy of fast wind.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q23",
+    "qNum": 23,
+    "question": "Which fuels are burned in a thermal power station to change water into steam?",
+    "options": [
+      "Glass, wood, or plastic",
+      "Coal, oil, or gas",
+      "Water, ice, or steam",
+      "Iron, copper, or zinc"
+    ],
+    "answerIndex": 1,
+    "reason": "In a thermal power station, we burn coal, oil, or gas to change water into steam (p. 58)."
+  },
+  {
+    "id": "c4_science_ch5_6_q24",
+    "qNum": 24,
+    "question": "When electricity passes through an electric heater and a loudspeaker, it is transformed respectively into:",
+    "options": [
+      "Heat energy and sound energy",
+      "Light energy and mechanical energy",
+      "Sound energy and heat energy",
+      "Chemical energy and light energy"
+    ],
+    "answerIndex": 0,
+    "reason": "An electric heater converts electrical energy into heat energy, while a loudspeaker converts it into sound energy (pp. 62–63)."
+  },
+  {
+    "id": "c4_science_ch5_6_q25",
+    "qNum": 25,
+    "question": "Which household appliance converts electrical energy into BOTH light energy and sound energy at the same time?",
+    "options": [
+      "Electric iron",
+      "Electric bell",
+      "Electric heater",
+      "Television"
+    ],
+    "answerIndex": 3,
+    "reason": "A television transforms electrical energy into both light energy (screen) and sound energy (speakers) (p. 63)."
+  },
+  {
+    "id": "c4_science_ch5_6_q26",
+    "qNum": 26,
+    "question": "Why is a dam built across a river for producing hydroelectricity?",
+    "options": [
+      "To reflect sunlight onto turbines",
+      "To boil river water into steam",
+      "To store river water in a lake at a height so it flows fast through a tunnel",
+      "To filter chlorine out of river water"
+    ],
+    "answerIndex": 2,
+    "reason": "Storing water at a height behind a dam makes it flow very fast through a tunnel to spin the turbine (p. 58)."
+  },
+  {
+    "id": "c4_science_ch5_6_q27",
+    "qNum": 27,
+    "question": "Which component is common to BOTH a hydroelectric station and a thermal power station?",
+    "options": [
+      "Dam and lake",
+      "Turbine and generator",
+      "Burning fuel and smoke chimney",
+      "Windmill blades"
+    ],
+    "answerIndex": 1,
+    "reason": "Both hydroelectric and thermal stations use a turbine to run a generator that produces electricity (p. 58)."
+  },
+  {
+    "id": "c4_science_ch5_6_q28",
+    "qNum": 28,
+    "question": "According to the chapter Key Points, the system of life is working due to:",
+    "options": [
+      "Transformations of one form of energy into another",
+      "Absence of friction on Earth",
+      "Stopping all vibrations in air",
+      "Destruction of energy in living bodies"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Point #2 (p. 63): 'The system of life is working due to transformations of one form of energy into another.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q29",
+    "qNum": 29,
+    "question": "Why can we NOT easily increase the amounts of coal, oil, and gas on Earth?",
+    "options": [
+      "Because they turn into water when burned",
+      "Because they evaporate in sunlight",
+      "Because they are made inside electric generators",
+      "Because they are formed naturally over millions of years"
+    ],
+    "answerIndex": 3,
+    "reason": "Coal, oil, and gas have limited reserves because they are made in millions of years (p. 59)."
+  },
+  {
+    "id": "c4_science_ch5_6_q30",
+    "qNum": 30,
+    "question": "Which two steps does Chapter 5 recommend so present and future generations avoid energy shortages?",
+    "options": [
+      "Stop using sunlight and wind energy",
+      "Burn more coal and oil every year",
+      "Use present energy sources carefully and explore new sources of energy",
+      "Build fewer dams and windmills"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 59 stresses creating awareness to use present sources carefully and exploring new sources of energy."
+  },
+  {
+    "id": "c4_science_ch5_6_q31",
+    "qNum": 31,
+    "question": "Which of the following is a LIMITED (non-renewable) energy reserve mentioned in Chapter 5?",
+    "options": [
+      "Fast wind",
+      "Coal, oil, and natural gas",
+      "Flowing river water",
+      "Sunlight"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 59 explicitly identifies coal, oil, and gas as limited reserves that cannot support a fast-growing population forever."
+  },
+  {
+    "id": "c4_science_ch5_6_q32",
+    "qNum": 32,
+    "question": "What makes it harder for limited fossil energy reserves to support humanity for a long time?",
+    "options": [
+      "The fast-growing human population and rising demand for facilities",
+      "Excessive rainfall",
+      "Decreasing sunlight from the Sun",
+      "Lack of air on Earth"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 59 states energy sources cannot long fulfil the energy needs of a fast-growing population without careful use."
+  },
+  {
+    "id": "c4_science_ch5_6_q33",
+    "qNum": 33,
+    "question": "If you take your hand nearer to the lighted lamp than to the wall, the shadow of your hand:",
+    "options": [
+      "will not form.",
+      "will be smaller.",
+      "will be bigger.",
+      "will be of the same size."
+    ],
+    "answerIndex": 2,
+    "reason": "Bringing the hand closer to the light source blocks a wider cone of light, making the shadow bigger (pp. 60, 64)."
+  },
+  {
+    "id": "c4_science_ch5_6_q34",
+    "qNum": 34,
+    "question": "In Activity 5.1, you put your hand between a lighted lamp and a wall, then bring your hand near the lamp. How is the size of the shadow affected?",
+    "options": [
+      "The shadow disappears completely",
+      "The shadow turns into a rainbow",
+      "The shadow becomes bigger",
+      "The shadow becomes smaller"
+    ],
+    "answerIndex": 2,
+    "reason": "Moving the hand closer to the lamp increases the size of its shadow on the wall (p. 60)."
+  },
+  {
+    "id": "c4_science_ch5_6_q35",
+    "qNum": 35,
+    "question": "To make the shadow of your hand on a wall SMALLER in Activity 5.1, where should you move your hand?",
+    "options": [
+      "Turn off the lamp",
+      "Closer to the wall (farther from the lamp)",
+      "Closer to the lighted lamp",
+      "Directly behind the lamp"
+    ],
+    "answerIndex": 1,
+    "reason": "Moving the object away from the lamp and closer to the wall makes the shadow smaller (p. 60)."
+  },
+  {
+    "id": "c4_science_ch5_6_q36",
+    "qNum": 36,
+    "question": "Which statement about shadow size is TRUE?",
+    "options": [
+      "Distance from the light source never changes shadow size",
+      "Closer to the light source produces no shadow",
+      "Shadows only form behind transparent glass",
+      "Closer to the light source produces a larger shadow on the screen"
+    ],
+    "answerIndex": 3,
+    "reason": "Shadow size increases as the opaque object moves nearer to the light source (pp. 60, 64)."
+  },
+  {
+    "id": "c4_science_ch5_6_q37",
+    "qNum": 37,
+    "question": "Which group contains ONLY natural sources of light listed in Chapter 5?",
+    "options": [
+      "Stars, oil lamp, and electric bulb",
+      "Lightning, torch, and candle",
+      "Sun, candle, and torch",
+      "Sun, stars, and lightning"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 59: 'The Sun, stars and lightning are the natural sources of light.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q38",
+    "qNum": 38,
+    "question": "Which of the following is NOT an artificial source of light?",
+    "options": [
+      "Electric bulb",
+      "Candle",
+      "Lightning",
+      "Oil lamp"
+    ],
+    "answerIndex": 2,
+    "reason": "Lightning is a natural source of light; candle, oil lamp, torch, and electric bulb are artificial (p. 59)."
+  },
+  {
+    "id": "c4_science_ch5_6_q39",
+    "qNum": 39,
+    "question": "When light leaves its source, how does it travel?",
+    "options": [
+      "Only downward in curved lines",
+      "In all directions in straight lines",
+      "In a zigzag path only",
+      "Only in circular loops"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim (p. 59): 'When light leaves its source, it travels in all directions in straight lines.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q40",
+    "qNum": 40,
+    "question": "In the Chapter 5 diagram, torch light passes through ______ without forming a dark shadow, but cannot pass through ______ so a shadow forms behind it.",
+    "options": [
+      "glass; a toy",
+      "wood; a brick",
+      "a mirror; air",
+      "a toy; glass"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 59 figures show 'Light can pass through glass' and 'Light cannot pass through toy' (forming a shadow)."
+  },
+  {
+    "id": "c4_science_ch5_6_q41",
+    "qNum": 41,
+    "question": "A shadow of an object is formed behind it when:",
+    "options": [
+      "Sound bounces off the object",
+      "Light passes completely through the object",
+      "The object produces its own light",
+      "Light cannot pass through the object"
+    ],
+    "answerIndex": 3,
+    "reason": "When light cannot pass through an opaque object, a shadow forms behind it (p. 59)."
+  },
+  {
+    "id": "c4_science_ch5_6_q42",
+    "qNum": 42,
+    "question": "In a dark room, a student places a book halfway between a torch and a wall. What is seen on the wall?",
+    "options": [
+      "Seven colours of a rainbow",
+      "A mirror image of the torch",
+      "A dark shadow shaped like the book",
+      "Nothing changes on the wall"
+    ],
+    "answerIndex": 2,
+    "reason": "An opaque object placed between a light source and a wall casts a shadow shaped like that object (p. 60)."
+  },
+  {
+    "id": "c4_science_ch5_6_q43",
+    "qNum": 43,
+    "question": "A child moves a cardboard cut-out closer to a wall and farther from a candle. The shadow on the wall becomes:",
+    "options": [
+      "Invisible",
+      "Smaller and sharper",
+      "Coloured like a rainbow",
+      "Much bigger"
+    ],
+    "answerIndex": 1,
+    "reason": "Moving the object away from the light source toward the wall makes the shadow smaller (pp. 60, 64)."
+  },
+  {
+    "id": "c4_science_ch5_6_q44",
+    "qNum": 44,
+    "question": "Which property of light is directly responsible for the formation of sharp shadows behind opaque objects?",
+    "options": [
+      "Light travels in straight lines",
+      "Light always flows from hot to cold",
+      "Light needs air to travel",
+      "Light is made of vibrations"
+    ],
+    "answerIndex": 0,
+    "reason": "Because light travels in straight lines, it cannot bend around opaque objects, creating a shadow behind them (p. 59)."
+  },
+  {
+    "id": "c4_science_ch5_6_q45",
+    "qNum": 45,
+    "question": "How many colours are present in sunlight?",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "7"
+    ],
+    "answerIndex": 3,
+    "reason": "Sunlight contains seven (7) colours: red, orange, yellow, green, blue, indigo, and violet (pp. 60, 64)."
+  },
+  {
+    "id": "c4_science_ch5_6_q46",
+    "qNum": 46,
+    "question": "Can you see your image in dark?",
+    "options": [
+      "Yes, if the mirror is thick enough",
+      "Only when you stand 17 metres away",
+      "No, because light is needed to reflect from the mirror into our eyes",
+      "Yes, because a mirror makes its own light"
+    ],
+    "answerIndex": 2,
+    "reason": "We see our image only when light strikes the shiny smooth mirror and bounces back into our eyes (p. 60)."
+  },
+  {
+    "id": "c4_science_ch5_6_q47",
+    "qNum": 47,
+    "question": "When can we see a rainbow, and how is it formed?",
+    "options": [
+      "During an eclipse, when stars shine through glass",
+      "After rain, when sunlight passes through suspended water droplets that divide it into seven colours like a prism",
+      "At midnight, when moonlight reflects off dry dust",
+      "Before rain, when clouds block all sunlight"
+    ],
+    "answerIndex": 1,
+    "reason": "After rain, suspended water droplets in the air divide sunlight into seven colours like a prism (pp. 60, 65)."
+  },
+  {
+    "id": "c4_science_ch5_6_q48",
+    "qNum": 48,
+    "question": "Sidra has a reflector in her torch. There is no reflector in the torch of Ali. Which torch will throw more light on a wall at 5-meter distance?",
+    "options": [
+      "Sidra's torch, because its reflector bounces and directs light forward",
+      "Ali's torch, because it has no obstruction",
+      "Both torches will throw the exact same amount of light",
+      "Neither torch can throw light 5 metres"
+    ],
+    "answerIndex": 0,
+    "reason": "A shiny reflector bounces back light rays and directs a stronger beam onto the wall (pp. 60, 65)."
+  },
+  {
+    "id": "c4_science_ch5_6_q49",
+    "qNum": 49,
+    "question": "The bouncing back of light when it strikes a shiny and smooth surface like a mirror is called:",
+    "options": [
+      "Vibration of light",
+      "Shadow formation",
+      "Dispersion of light",
+      "Reflection of light"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim (p. 60): bouncing back of light from a shiny smooth mirror into our eye is reflection of light."
+  },
+  {
+    "id": "c4_science_ch5_6_q50",
+    "qNum": 50,
+    "question": "Which of the following is NOT one of the seven colours of sunlight/rainbow listed in Chapter 5?",
+    "options": [
+      "Orange",
+      "Indigo",
+      "Pink",
+      "Violet"
+    ],
+    "answerIndex": 2,
+    "reason": "The seven colours are red, orange, yellow, green, blue, indigo, and violet — pink is not one of them (p. 60)."
+  },
+  {
+    "id": "c4_science_ch5_6_q51",
+    "qNum": 51,
+    "question": "In nature, what acts like tiny prisms after rain to split sunlight into a rainbow?",
+    "options": [
+      "Dust particles on the ground",
+      "Water droplets suspended in the air",
+      "Sound waves from thunder",
+      "Smoke from chimneys"
+    ],
+    "answerIndex": 1,
+    "reason": "Suspended water droplets in the air after rain divide sunlight into seven colours like a prism (p. 60)."
+  },
+  {
+    "id": "c4_science_ch5_6_q52",
+    "qNum": 52,
+    "question": "What is the role of the shiny reflector behind the bulb inside a torch?",
+    "options": [
+      "To reflect light forward into a brighter beam",
+      "To cool the battery",
+      "To produce sound",
+      "To split light into seven rainbow colours"
+    ],
+    "answerIndex": 0,
+    "reason": "The reflector uses reflection of light to send more light forward onto a distant surface (pp. 60, 65)."
+  },
+  {
+    "id": "c4_science_ch5_6_q53",
+    "qNum": 53,
+    "question": "A three-dimensional transparent object that divides light into different colours is called a:",
+    "options": [
+      "Turbine",
+      "Mirror",
+      "Thermometer",
+      "Prism"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim (p. 60): 'Prism is a three-dimensional transparent object, which divides light into different colours.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q54",
+    "qNum": 54,
+    "question": "Which list gives all seven colours of sunlight in the exact order printed in Chapter 5?",
+    "options": [
+      "Red, yellow, orange, green, violet, blue, indigo",
+      "Red, pink, yellow, green, blue, brown, violet",
+      "Red, orange, yellow, green, blue, indigo, violet",
+      "White, red, orange, yellow, green, blue, black"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 60 prints: red, orange, yellow, green, blue, indigo, violet."
+  },
+  {
+    "id": "c4_science_ch5_6_q55",
+    "qNum": 55,
+    "question": "Which surface reflects light best to form a clear image?",
+    "options": [
+      "A dark black cloth",
+      "A shiny and smooth surface (like a mirror)",
+      "A pile of dry soil",
+      "A rough, dull wooden board"
+    ],
+    "answerIndex": 1,
+    "reason": "Light bounces back cleanly from a shiny and smooth surface to form our image (p. 60)."
+  },
+  {
+    "id": "c4_science_ch5_6_q56",
+    "qNum": 56,
+    "question": "In Activity 5.2, why is a narrow hole made in a cardboard sheet placed in front of sunlight?",
+    "options": [
+      "To obtain a narrow ray of sunlight to pass through the prism",
+      "To measure the temperature of sunlight",
+      "To block all colours except red",
+      "To reflect sound waves"
+    ],
+    "answerIndex": 0,
+    "reason": "Steps 1–2 of Activity 5.2 (p. 60): make a narrow hole in cardboard to get a narrow ray of light for the prism."
+  },
+  {
+    "id": "c4_science_ch5_6_q57",
+    "qNum": 57,
+    "question": "Splitting white sunlight into its seven constituent colours by a prism or raindrops is scientifically called:",
+    "options": [
+      "Reflection of light",
+      "Conduction of light",
+      "Evaporation of light",
+      "Dispersion of light"
+    ],
+    "answerIndex": 3,
+    "reason": "Standard science (tested in ETEA PST DIK 2022 #24 & CT Malakand 2025 #52): splitting sunlight into 7 colours is dispersion."
+  },
+  {
+    "id": "c4_science_ch5_6_q58",
+    "qNum": 58,
+    "question": "If you stand in front of a mirror in a completely pitch-dark room, what will you see?",
+    "options": [
+      "A seven-colour rainbow",
+      "A shadow bigger than your body",
+      "No image, because there is no light to reflect off the mirror",
+      "A bright image of your face"
+    ],
+    "answerIndex": 2,
+    "reason": "Without light striking the mirror and reflecting into the eye, no image can be seen (p. 60)."
+  },
+  {
+    "id": "c4_science_ch5_6_q59",
+    "qNum": 59,
+    "question": "White sunlight passing through a glass prism splits into a band of ______ colours.",
+    "options": [
+      "Nine",
+      "Seven",
+      "Three",
+      "Five"
+    ],
+    "answerIndex": 1,
+    "reason": "Sunlight splits into 7 colours (red, orange, yellow, green, blue, indigo, violet) (pp. 60, 64)."
+  },
+  {
+    "id": "c4_science_ch5_6_q60",
+    "qNum": 60,
+    "question": "Under which weather condition are you most likely to see a rainbow in the sky?",
+    "options": [
+      "When the Sun shines right after rain while water droplets remain in the air",
+      "On a completely dry, cloudless noon",
+      "During a dark, moonless night",
+      "Inside a windowless dark room"
+    ],
+    "answerIndex": 0,
+    "reason": "Both sunlight and suspended water droplets after rain are needed to form a rainbow (pp. 60, 65)."
+  },
+  {
+    "id": "c4_science_ch5_6_q61",
+    "qNum": 61,
+    "question": "Two identical torches have the same bulb and battery, but Torch X has a shiny curved reflector while Torch Y does not. Which torch illuminates a distant wall more brightly?",
+    "options": [
+      "Both equally",
+      "Neither illuminates the wall",
+      "Torch Y, because light escapes sideways",
+      "Torch X, due to reflection of light"
+    ],
+    "answerIndex": 3,
+    "reason": "A shiny reflector bounces stray light forward, increasing brightness on the wall (p. 65)."
+  },
+  {
+    "id": "c4_science_ch5_6_q62",
+    "qNum": 62,
+    "question": "In Activity 5.3, when you strike a school bell strongly and touch it with your finger, what is produced from the vibrations of the bell?",
+    "options": [
+      "Shadow",
+      "Light",
+      "Sound",
+      "Electricity"
+    ],
+    "answerIndex": 2,
+    "reason": "Sound is produced by vibrations in an object such as a struck school bell (p. 61)."
+  },
+  {
+    "id": "c4_science_ch5_6_q63",
+    "qNum": 63,
+    "question": "Can light and heat travel through space, and why can sound NOT travel through space?",
+    "options": [
+      "No, neither light nor sound can travel through space",
+      "Yes, light and heat can travel through space; sound cannot because space has no air/medium",
+      "Sound can travel through space, but light cannot",
+      "Only heat can travel through space; light and sound cannot"
+    ],
+    "answerIndex": 1,
+    "reason": "Light and heat from the Sun reach Earth through space, but sound needs a medium and cannot travel in space (pp. 61, 65)."
+  },
+  {
+    "id": "c4_science_ch5_6_q64",
+    "qNum": 64,
+    "question": "How do we sense the buzzing of a mosquito?",
+    "options": [
+      "Its rapidly vibrating wings produce sound that travels through air to our ears",
+      "It produces heat that warms our skin",
+      "It generates electricity in the air",
+      "Its wings reflect sunlight into our eyes"
+    ],
+    "answerIndex": 0,
+    "reason": "Vibrations of a mosquito's wings produce sound waves that travel through air particles to our ears (pp. 61, 65)."
+  },
+  {
+    "id": "c4_science_ch5_6_q65",
+    "qNum": 65,
+    "question": "When you touch a ringing school bell gently with your finger, what do you feel?",
+    "options": [
+      "Reflection",
+      "Electric shock",
+      "Extreme cold",
+      "Vibrations"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 5.3 (p. 61): touching a ringing bell lets you feel its vibrations."
+  },
+  {
+    "id": "c4_science_ch5_6_q66",
+    "qNum": 66,
+    "question": "Why can we NOT hear the massive explosions occurring on the Sun?",
+    "options": [
+      "Because the Sun is too bright",
+      "Because the Sun does not vibrate",
+      "Because sound cannot travel through empty space (vacuum)",
+      "Because Earth's air blocks all sounds"
+    ],
+    "answerIndex": 2,
+    "reason": "Interesting Information (p. 61): 'Sound cannot travel in space. This is the reason that we cannot hear the sound of explosions in the Sun.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q67",
+    "qNum": 67,
+    "question": "Into which two main forms is electrical energy transformed in a television?",
+    "options": [
+      "Gravity and friction",
+      "Light and sound",
+      "Chemical and nuclear",
+      "Heat and wind"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise Q2.iv (p. 65): a television transforms electrical energy into light (picture) and sound (audio)."
+  },
+  {
+    "id": "c4_science_ch5_6_q68",
+    "qNum": 68,
+    "question": "Sound is a form of energy that is produced by ______ in an object.",
+    "options": [
+      "vibrations",
+      "reflection",
+      "shadows",
+      "expansion"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim (p. 61): 'Sound is the form of energy that is produced by vibrations in an object.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q69",
+    "qNum": 69,
+    "question": "When humans speak, which part in the throat vibrates to produce sound?",
+    "options": [
+      "Lungs",
+      "Teeth",
+      "Food pipe",
+      "Vocal cords"
+    ],
+    "answerIndex": 3,
+    "reason": "Do you know? (p. 61): 'When we speak, the vocal cords present in our throat vibrate and produce sound.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q70",
+    "qNum": 70,
+    "question": "Most everyday sounds reach our ears by travelling through particles of:",
+    "options": [
+      "Glass prism",
+      "Plastic",
+      "Air",
+      "Vacuum"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 61: 'These vibrations reach our ears through the particles of the air.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q71",
+    "qNum": 71,
+    "question": "In the Chapter 5 project 'Let us make a telephone', what length of string or thin wire is specified to connect the two paper cups?",
+    "options": [
+      "70 metres",
+      "7 metres",
+      "17 metres",
+      "1 metre"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 66 Project materials: two paper cups, two small pieces of twig, string or thin wire (7 metres), pencil or nail."
+  },
+  {
+    "id": "c4_science_ch5_6_q72",
+    "qNum": 72,
+    "question": "What is the speed of sound in a vacuum (empty space)? (ETEA PET CBT 2025)",
+    "options": [
+      "Zero (sound cannot travel in vacuum)",
+      "330 m/s",
+      "1500 m/s",
+      "300,000 km/s"
+    ],
+    "answerIndex": 0,
+    "reason": "Sound requires a material medium; in empty space/vacuum its speed is zero (p. 61 & ETEA PET CBT 2025)."
+  },
+  {
+    "id": "c4_science_ch5_6_q73",
+    "qNum": 73,
+    "question": "If you hold a ringing school bell tightly with both hands so its vibrations stop, what happens to the sound?",
+    "options": [
+      "The sound turns into an echo",
+      "The sound travels into space",
+      "The sound becomes louder",
+      "The sound stops immediately"
+    ],
+    "answerIndex": 3,
+    "reason": "Since sound is produced by vibrations, stopping the vibrations stops the sound (p. 61)."
+  },
+  {
+    "id": "c4_science_ch5_6_q74",
+    "qNum": 74,
+    "question": "Astronauts floating outside a spacecraft in space cannot talk to each other directly without radios because:",
+    "options": [
+      "Gravity stops sound waves",
+      "Vocal cords cannot vibrate in space",
+      "There is no air or medium in space for sound to travel",
+      "Sunlight absorbs sound waves"
+    ],
+    "answerIndex": 2,
+    "reason": "Sound needs a medium to travel and cannot pass through empty space (pp. 61, 65)."
+  },
+  {
+    "id": "c4_science_ch5_6_q75",
+    "qNum": 75,
+    "question": "Which pair of devices both produce sound energy from electrical energy?",
+    "options": [
+      "Room heater and electric iron",
+      "Television and loudspeaker",
+      "Torch and candle",
+      "Thermometer and prism"
+    ],
+    "answerIndex": 1,
+    "reason": "Loudspeakers convert electrical energy into sound, and televisions convert it into light and sound (pp. 63, 65)."
+  },
+  {
+    "id": "c4_science_ch5_6_q76",
+    "qNum": 76,
+    "question": "We hear echo when sound:",
+    "options": [
+      "reaches us direct from the source.",
+      "comes after bouncing back from a wall at a certain distance.",
+      "comes from a loud speaker.",
+      "is very loud."
+    ],
+    "answerIndex": 1,
+    "reason": "An echo is heard when sound bounces back (reflects) from a surface at a certain distance (pp. 61, 64)."
+  },
+  {
+    "id": "c4_science_ch5_6_q77",
+    "qNum": 77,
+    "question": "When sound bounces back from an object at a certain distance and we hear it again, the phenomenon is called:",
+    "options": [
+      "Dispersion",
+      "Vibration",
+      "Shadow",
+      "Echo"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim (p. 61): 'When sound bounces back from an object at a certain distance and we hear it again, it is called echo.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q78",
+    "qNum": 78,
+    "question": "To hear a clear echo, the reflecting surface should be at least ______ away from the source of sound. (High-Yield ETEA 2022 & 2025!)",
+    "options": [
+      "17 metres",
+      "7 metres",
+      "10 metres",
+      "17 kilometres"
+    ],
+    "answerIndex": 0,
+    "reason": "Do you know? (p. 61): minimum distance for a clear echo is 17 metres (tested verbatim in ETEA CT 2022 & 2025)."
+  },
+  {
+    "id": "c4_science_ch5_6_q79",
+    "qNum": 79,
+    "question": "Which type of object reflects sound better?",
+    "options": [
+      "A loose cotton curtain",
+      "A hard and smooth object",
+      "A pile of wool",
+      "A soft and spongy object"
+    ],
+    "answerIndex": 1,
+    "reason": "Do you know? (p. 61): 'A hard and smooth object reflects sound better.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q80",
+    "qNum": 80,
+    "question": "Which animal uses echo of sound emitted from its mouth to find its way and catch prey in darkness?",
+    "options": [
+      "Bat",
+      "Mosquito",
+      "Owl",
+      "Frog"
+    ],
+    "answerIndex": 0,
+    "reason": "Interesting Information (p. 61): 'Bat uses echo to catch its prey in darkness. It emits sound from its mouth.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q81",
+    "qNum": 81,
+    "question": "Which statement about echo is INCORRECT?",
+    "options": [
+      "Sound reflects just like light",
+      "Hard smooth surfaces reflect sound better",
+      "Bats use echo to locate prey in the dark",
+      "A clear echo is heard when a wall is only 5 metres away"
+    ],
+    "answerIndex": 3,
+    "reason": "At 5 metres, the distance is less than the minimum 17 metres needed for a clear echo (p. 61)."
+  },
+  {
+    "id": "c4_science_ch5_6_q82",
+    "qNum": 82,
+    "question": "A student shouts inside an empty hall with hard walls 20 metres away. Why is a clear echo heard?",
+    "options": [
+      "The walls vibrate on their own",
+      "Light reflects the sound",
+      "The hard walls reflect the sound and are more than 17 metres away",
+      "The hall has no air inside"
+    ],
+    "answerIndex": 2,
+    "reason": "A hard surface at ≥ 17 metres reflects sound clearly back to the listener (p. 61)."
+  },
+  {
+    "id": "c4_science_ch5_6_q83",
+    "qNum": 83,
+    "question": "Why is an echo heard clearly in front of a distant mountain cliff but NOT in a small bedroom filled with curtains and carpets?",
+    "options": [
+      "Curtains reflect sound too strongly",
+      "The cliff is hard and ≥ 17 m away, whereas bedroom walls are too close and soft fabrics absorb sound",
+      "Sound cannot travel in bedrooms",
+      "Mountains produce their own vocal cords"
+    ],
+    "answerIndex": 1,
+    "reason": "Clear echoes need a hard smooth reflector at least 17 metres away (p. 61)."
+  },
+  {
+    "id": "c4_science_ch5_6_q84",
+    "qNum": 84,
+    "question": "Why do we wait for hot tea to turn less hot, whereas we readily drink a cold drink to avoid it becoming warm?",
+    "options": [
+      "Because heat flows from hot tea to cooler room air, and from warmer room air into the cold drink",
+      "Because coldness flows out of the cold drink into the air",
+      "Because heat always travels from cold objects to hot objects",
+      "Because air stops heat transfer completely"
+    ],
+    "answerIndex": 0,
+    "reason": "Heat always flows from a hot object to a cold object: out of hot tea (cooling it) and into a cold drink (warming it) (p. 62)."
+  },
+  {
+    "id": "c4_science_ch5_6_q85",
+    "qNum": 85,
+    "question": "Why does the hot tea become cold after some time?",
+    "options": [
+      "The cup absorbs light energy",
+      "Tea destroys heat energy",
+      "Cold air turns into ice inside the cup",
+      "Heat travels from the hot tea to the cooler surrounding air"
+    ],
+    "answerIndex": 3,
+    "reason": "Heat flows from the hotter tea to the cooler surroundings until temperatures balance (p. 62)."
+  },
+  {
+    "id": "c4_science_ch5_6_q86",
+    "qNum": 86,
+    "question": "If we bring a thermometer near a lighted bulb, will the thermometer show a change in temperature? If yes, will the temperature rise or fall?",
+    "options": [
+      "Only if the bulb is switched OFF",
+      "Yes, the temperature will fall because light cools mercury",
+      "Yes, the temperature will rise because the lighted bulb gives off heat",
+      "No, there will be no change in temperature"
+    ],
+    "answerIndex": 2,
+    "reason": "A lighted bulb produces heat along with light, warming the thermometer bulb so the reading rises (p. 65)."
+  },
+  {
+    "id": "c4_science_ch5_6_q87",
+    "qNum": 87,
+    "question": "When a hot object is brought in contact with a cold object, which change occurs?",
+    "options": [
+      "Heat flows from the cold object to the hot object",
+      "Heat flows from the hot object to the cold object",
+      "Both objects become hotter",
+      "Neither object changes temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Heat is a form of energy that always travels from a hot object to a cold object (pp. 56, 62, 64)."
+  },
+  {
+    "id": "c4_science_ch5_6_q88",
+    "qNum": 88,
+    "question": "Which statement correctly compares the temperature of a hot cup of tea and a cold glass of water?",
+    "options": [
+      "The temperature of the hot tea is greater than that of the cold water",
+      "Both have the exact same temperature",
+      "Temperature only applies to solids",
+      "The cold water has a higher temperature"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Point (p. 64): 'The temperature of hot objects is greater than the temperature of cold objects.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q89",
+    "qNum": 89,
+    "question": "You hold a glass of cold water (5°C) with your hand (37°C) in a room at 30°C. In which direction does heat flow?",
+    "options": [
+      "No heat flows at all",
+      "From the cold water (5°C) into your hand (37°C)",
+      "From the room (30°C) into your hand (37°C)",
+      "From both your hand (37°C) and the room (30°C) into the cold water (5°C)"
+    ],
+    "answerIndex": 3,
+    "reason": "Heat always flows from higher temperature to lower temperature: 37°C → 5°C and 30°C → 5°C (and 37°C → 30°C) (p. 65)."
+  },
+  {
+    "id": "c4_science_ch5_6_q90",
+    "qNum": 90,
+    "question": "The measure of hotness or coldness of an object is called its:",
+    "options": [
+      "Mass",
+      "Volume",
+      "Temperature",
+      "Echo"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 62: 'We use the term \"temperature\" to measure the hotness or coldness of an object.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q91",
+    "qNum": 91,
+    "question": "The instrument used to measure temperature is called a ______, and its labelled parts in Chapter 5 include:",
+    "options": [
+      "generator; turbine, scale, and wire",
+      "thermometer; glass tube, scale, mercury, and bulb",
+      "barometer; bulb, water, and coil",
+      "prism; glass tube, mirror, and switch"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 62 text and diagram label: Glass Tube, Scale, Mercury, and Bulb."
+  },
+  {
+    "id": "c4_science_ch5_6_q92",
+    "qNum": 92,
+    "question": "An ice cube is placed on a metal plate at room temperature. Why does the ice cube melt?",
+    "options": [
+      "Heat flows from the warmer plate and air into the colder ice cube",
+      "Gravity melts the ice",
+      "Coldness flows out of the plate into the air",
+      "The ice cube generates its own heat"
+    ],
+    "answerIndex": 0,
+    "reason": "Heat always travels from warmer objects to colder objects (p. 62)."
+  },
+  {
+    "id": "c4_science_ch5_6_q93",
+    "qNum": 93,
+    "question": "A metal spoon is placed in a bowl of hot soup. After a minute, the spoon feels hot because:",
+    "options": [
+      "Cold travelled from the soup to the spoon",
+      "The spoon produced electrical energy",
+      "Light heated the spoon",
+      "Heat travelled from the hot soup to the cooler spoon"
+    ],
+    "answerIndex": 3,
+    "reason": "Heat always travels from a hot object (soup) to a cold object (spoon) (p. 62)."
+  },
+  {
+    "id": "c4_science_ch5_6_q94",
+    "qNum": 94,
+    "question": "If an object at 45°C touches an object at 20°C, heat will travel:",
+    "options": [
+      "Equally in both directions from the start",
+      "Neither way unless light is present",
+      "From the 45°C object to the 20°C object",
+      "From the 20°C object to the 45°C object"
+    ],
+    "answerIndex": 2,
+    "reason": "Heat always moves from the hotter object (45°C) to the colder object (20°C) (pp. 62, 65)."
+  },
+  {
+    "id": "c4_science_ch5_6_q95",
+    "qNum": 95,
+    "question": "When the bulb of a thermometer touches a hot object, the mercury or alcohol inside:",
+    "options": [
+      "Evaporates out of the bulb",
+      "Expands and rises in the glass tube",
+      "Contracts and falls in the glass tube",
+      "Freezes into a solid"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 62: on touching a hot object, mercury or alcohol expands and rises in the glass tube."
+  },
+  {
+    "id": "c4_science_ch5_6_q96",
+    "qNum": 96,
+    "question": "When the bulb of a thermometer touches a cold object, the mercury or alcohol inside:",
+    "options": [
+      "Contracts and falls down in the glass tube",
+      "Expands and rises in the glass tube",
+      "Stays completely fixed",
+      "Changes colour to green"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 62: on touching a cold object, mercury or alcohol contracts and falls down in the glass tube."
+  },
+  {
+    "id": "c4_science_ch5_6_q97",
+    "qNum": 97,
+    "question": "Doctors usually measure body temperature in ______ (written as ______), while weather is usually described in ______ (written as ______).",
+    "options": [
+      "Metre (m); Kilogram (kg)",
+      "Joule (J); Volt (V)",
+      "Degree Centigrade (°C); Fahrenheit (°F)",
+      "Fahrenheit (°F); Degree Centigrade (°C)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 62: Doctors usually use Fahrenheit (°F); weather conditions are usually described in degree centigrade (°C)."
+  },
+  {
+    "id": "c4_science_ch5_6_q98",
+    "qNum": 98,
+    "question": "Which two liquids are mentioned in Chapter 5 as being used inside the bulb of a thermometer? (ETEA CT CBT 2025)",
+    "options": [
+      "Chlorine or water",
+      "Water or oil",
+      "Mercury or alcohol",
+      "Petrol or milk"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 62 explicitly names 'mercury or alcohol' inside the thermometer bulb."
+  },
+  {
+    "id": "c4_science_ch5_6_q99",
+    "qNum": 99,
+    "question": "Which symbol represents the Fahrenheit scale of temperature?",
+    "options": [
+      "°C",
+      "°F",
+      "°K",
+      "F°C"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 62: Fahrenheit is represented as °F and Degree Centigrade is written as °C."
+  },
+  {
+    "id": "c4_science_ch5_6_q100",
+    "qNum": 100,
+    "question": "Electrical energy can be transformed into:",
+    "options": [
+      "heat.",
+      "light.",
+      "sound.",
+      "all of these."
+    ],
+    "answerIndex": 3,
+    "reason": "Electrical energy transforms into heat (heater), light (bulb), and sound (loudspeaker) — all of these (pp. 62–63, 65)."
+  },
+  {
+    "id": "c4_science_ch5_6_q101",
+    "qNum": 101,
+    "question": "In Activity 5.4, when you turn the switch 'OFF', why does not the bulb remain lighted?",
+    "options": [
+      "Because light cannot travel when a switch is OFF",
+      "Because the bulb loses its glass cover",
+      "Because the cell turns into plastic",
+      "Because turning the switch OFF breaks the path of electric current"
+    ],
+    "answerIndex": 3,
+    "reason": "A simple electric circuit requires a complete path; turning the switch OFF breaks the path so current stops (p. 63)."
+  },
+  {
+    "id": "c4_science_ch5_6_q102",
+    "qNum": 102,
+    "question": "A simple electric circuit has a broken wire. You have a cotton bud, plastic ball pen, ice-cream stick, nail, key, and wooden pencil. Which objects should you join with the wire ends so the bulb lights up?",
+    "options": [
+      "Cotton bud or ice-cream stick",
+      "Plastic ball pen or cotton bud",
+      "Nail or key",
+      "Ice-cream stick or plastic ball pen"
+    ],
+    "answerIndex": 2,
+    "reason": "The metal nail and metal key are conductors that complete the electric circuit (p. 66; wooden pencil body is an insulator)."
+  },
+  {
+    "id": "c4_science_ch5_6_q103",
+    "qNum": 103,
+    "question": "When the switch in a simple electric circuit is turned 'ON', the path of electric current is ______ and the bulb ______.",
+    "options": [
+      "complete; lights up",
+      "broken; lights up",
+      "complete; explodes",
+      "broken; turns off"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 63: 'When the switch is turned ON, the path of electric current is complete and the bulb is lighted.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q104",
+    "qNum": 104,
+    "question": "Which device correctly matches its electrical energy transformation as shown on page 63?",
+    "options": [
+      "Heater → heat; Bulb → light; Loudspeaker → sound",
+      "Heater → wind; Bulb → echo; Loudspeaker → shadow",
+      "Heater → sound; Bulb → heat only; Loudspeaker → light",
+      "Heater → light; Bulb → sound; Loudspeaker → heat"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 63 captions: heater → heat, electric bulb → light, loudspeaker → sound."
+  },
+  {
+    "id": "c4_science_ch5_6_q105",
+    "qNum": 105,
+    "question": "In Exercise Q4, why will joining a plastic ball pen or ice-cream stick across the broken wire NOT light the bulb?",
+    "options": [
+      "Because they are too short",
+      "Because they reflect light away",
+      "Because they have low temperature",
+      "Because plastic and wood are insulators that do not allow current to pass"
+    ],
+    "answerIndex": 3,
+    "reason": "Plastic, wood, and cotton are insulators and cannot complete the electrical path (p. 66)."
+  },
+  {
+    "id": "c4_science_ch5_6_q106",
+    "qNum": 106,
+    "question": "The path of electric current is called an:",
+    "options": [
+      "Electric echo",
+      "Electric prism",
+      "Electric circuit",
+      "Electric shadow"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim (pp. 63–64): 'The path of current is called an electric circuit.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q107",
+    "qNum": 107,
+    "question": "Electricity supplied to our homes through wires is produced by ______, while toys, torches, clocks, and remote controls use ______.",
+    "options": [
+      "bells; speakers",
+      "generators; cells and batteries",
+      "mirrors; prisms",
+      "thermometers; switches"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 62: generators produce home electricity; cells and batteries power toys, torches, clocks, and remote controls."
+  },
+  {
+    "id": "c4_science_ch5_6_q108",
+    "qNum": 108,
+    "question": "Which four components are labelled in the simple electric circuit diagram on page 63?",
+    "options": [
+      "Bulb, Electric Wire, Cell, and Switch",
+      "Bulb, Prism, Mirror, and Turbine",
+      "Thermometer, Wire, Dam, and Cell",
+      "Generator, Steam, Switch, and Speaker"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 63 diagram labels: Bulb, Electric Wire, Cell, and Switch (ON/OFF)."
+  },
+  {
+    "id": "c4_science_ch5_6_q109",
+    "qNum": 109,
+    "question": "Why are metal wires used to join the bulb, cell, and switch in Activity 5.4?",
+    "options": [
+      "Metals produce steam when heated",
+      "Metals create echoes",
+      "Metals stop current from flowing",
+      "Metals conduct electricity so current can flow along the circuit"
+    ],
+    "answerIndex": 3,
+    "reason": "Step 2 of Activity 5.4 (p. 63): use metal wires because metals allow electric current to flow."
+  },
+  {
+    "id": "c4_science_ch5_6_q110",
+    "qNum": 110,
+    "question": "What is the function of a switch in a simple electric circuit?",
+    "options": [
+      "To split light into seven colours",
+      "To generate electrical energy",
+      "To complete (ON) or break (OFF) the path of electric current",
+      "To measure the temperature of the wire"
+    ],
+    "answerIndex": 2,
+    "reason": "A switch turns the circuit ON (complete path) or OFF (broken path) (p. 63)."
+  },
+  {
+    "id": "c4_science_ch5_6_q111",
+    "qNum": 111,
+    "question": "In a simple circuit with a fresh cell and a working bulb, the switch is ON, yet the bulb does not glow. What is the most likely cause?",
+    "options": [
+      "The room is too bright",
+      "A loose or broken wire makes the electrical path incomplete",
+      "The switch is too smooth",
+      "The cell has too much energy"
+    ],
+    "answerIndex": 1,
+    "reason": "A simple electric circuit requires a complete, unbroken pathway for current to light the bulb (pp. 56, 63)."
+  },
+  {
+    "id": "c4_science_ch5_6_q112",
+    "qNum": 112,
+    "question": "In a loudspeaker, electrical energy is mainly transformed into:",
+    "options": [
+      "Sound energy",
+      "Light energy",
+      "Wind energy",
+      "Heat energy"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 63: 'In loud speaker, the electrical energy changes into sound.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q113",
+    "qNum": 113,
+    "question": "Which item from the following list would successfully bridge a gap in an electric circuit so the bulb lights up?",
+    "options": [
+      "A plastic ruler",
+      "A dry cotton bud",
+      "A wooden ice-cream stick",
+      "A steel key"
+    ],
+    "answerIndex": 3,
+    "reason": "A steel key is a metal conductor, unlike cotton, wood, or plastic (p. 66)."
+  },
+  {
+    "id": "c4_science_ch5_6_q114",
+    "qNum": 114,
+    "question": "When electric current passes through an incandescent electric bulb, it transforms electrical energy into: (ETEA PET 2022 #11)",
+    "options": [
+      "Sound energy only",
+      "Wind energy only",
+      "Both light energy and heat energy",
+      "Magnetic energy only"
+    ],
+    "answerIndex": 2,
+    "reason": "A lighted bulb produces light (p. 63) and also releases heat that raises a nearby thermometer's reading (p. 65 Q3.i)."
+  },
+  {
+    "id": "c4_science_ch5_6_q115",
+    "qNum": 115,
+    "question": "What is force?",
+    "options": [
+      "Push",
+      "Pull",
+      "Lift",
+      "Push and pull"
+    ],
+    "answerIndex": 3,
+    "reason": "Force is defined as the act or process of pushing or pulling a body (pp. 68, 77–78)."
+  },
+  {
+    "id": "c4_science_ch5_6_q116",
+    "qNum": 116,
+    "question": "Can you tell how to produce motion in the bodies at rest, such as a toy car?",
+    "options": [
+      "By ringing a bell near it",
+      "By applying a force (pushing or pulling it)",
+      "By shining light on it",
+      "By measuring its temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Pushing or pulling (applying force) produces motion in a body at rest (p. 68)."
+  },
+  {
+    "id": "c4_science_ch5_6_q117",
+    "qNum": 117,
+    "question": "Which force (push or pull) is applied to stretch rubber bands and squeeze toothpaste out of a tube?",
+    "options": [
+      "Push for rubber bands; pull for toothpaste",
+      "Pull for both",
+      "Gravity only for both",
+      "Pull for rubber bands; push for toothpaste"
+    ],
+    "answerIndex": 3,
+    "reason": "Stretching a rubber band requires a pull; squeezing a toothpaste tube or plastic bottle requires a push (p. 69)."
+  },
+  {
+    "id": "c4_science_ch5_6_q118",
+    "qNum": 118,
+    "question": "Which everyday action is an example of applying a force?",
+    "options": [
+      "Only pressing an empty can",
+      "None of these involves force",
+      "All of these: opening a door, hitting a cricket ball, and pressing an empty can",
+      "Only hitting a cricket ball"
+    ],
+    "answerIndex": 2,
+    "reason": "Opening a door (push/pull), hitting a ball (changing direction), and compressing a can (changing shape) all use force (p. 68)."
+  },
+  {
+    "id": "c4_science_ch5_6_q119",
+    "qNum": 119,
+    "question": "Pressing an empty tin can or squeezing a plastic bottle demonstrates that force can:",
+    "options": [
+      "Increase the mass of the can",
+      "Change the shape of a body",
+      "Produce light energy",
+      "Create gravity"
+    ],
+    "answerIndex": 1,
+    "reason": "Force acting on a body can change its shape, such as compressing an empty can (pp. 68–69)."
+  },
+  {
+    "id": "c4_science_ch5_6_q120",
+    "qNum": 120,
+    "question": "The act of pushing or pulling a body is called:",
+    "options": [
+      "Force",
+      "Motion",
+      "Energy",
+      "Temperature"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim (p. 68): 'The act of pushing or pulling a body is called force.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q121",
+    "qNum": 121,
+    "question": "According to 'Do you know?', when you pick up an object you are ______ it, and when you throw an object you are ______ it.",
+    "options": [
+      "lifting; stopping",
+      "compressing; stretching",
+      "pushing; pulling",
+      "pulling; pushing"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim Do you know? (p. 68): 'When you pick up an object, you are pulling it. When you throw an object, you are pushing it.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q122",
+    "qNum": 122,
+    "question": "When a cricketer hits a moving ball with a bat, the force mainly changes the ball's:",
+    "options": [
+      "Colour",
+      "Temperature",
+      "Direction of motion (and speed)",
+      "Mass"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 68: 'For example, applying force to a ball with a bat changes its direction of motion.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q123",
+    "qNum": 123,
+    "question": "Which of the following is NOT an effect of force listed in Chapter 6?",
+    "options": [
+      "Moving a stationary body or stopping a moving body",
+      "Changing the colour of an object",
+      "Increasing or decreasing the speed of a body",
+      "Changing the shape or direction of a body"
+    ],
+    "answerIndex": 1,
+    "reason": "Force moves/stops bodies, changes speed, changes direction, and changes shape — not colour (p. 68)."
+  },
+  {
+    "id": "c4_science_ch5_6_q124",
+    "qNum": 124,
+    "question": "To open a door, we either ______ it towards us or ______ it away from us.",
+    "options": [
+      "pull; push",
+      "drop; lift",
+      "compress; stretch",
+      "push; pull"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 68: 'For example, to open a door, we either pull it towards us or push it away.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q125",
+    "qNum": 125,
+    "question": "Which two things are needed to fully describe a force? (ETEA PST Peshawar 2025 #66)",
+    "options": [
+      "Mass and time",
+      "Weight and colour",
+      "Temperature and volume",
+      "Strength (magnitude) and direction"
+    ],
+    "answerIndex": 3,
+    "reason": "Force is a vector quantity described by both its strength (magnitude) and its direction."
+  },
+  {
+    "id": "c4_science_ch5_6_q126",
+    "qNum": 126,
+    "question": "A goalkeeper catches a fast-moving football and brings it to rest. Here, force is used to:",
+    "options": [
+      "Change the shape of the goal",
+      "Create gravity",
+      "Stop a moving body",
+      "Start motion from rest"
+    ],
+    "answerIndex": 2,
+    "reason": "Force is used to move a stationary body or stop a moving body (p. 68)."
+  },
+  {
+    "id": "c4_science_ch5_6_q127",
+    "qNum": 127,
+    "question": "Which item from Activity 6.1 changes its shape mainly when you PULL on it?",
+    "options": [
+      "Empty tin can",
+      "Rubber band",
+      "Plastic water bottle",
+      "Toothpaste tube"
+    ],
+    "answerIndex": 1,
+    "reason": "Pulling stretches a rubber band, whereas squeezing (pushing) compresses bottles, cans, and toothpaste tubes (pp. 68–69)."
+  },
+  {
+    "id": "c4_science_ch5_6_q128",
+    "qNum": 128,
+    "question": "When a child kicks a football away, the child is applying a ______ force; when lifting a schoolbag off the floor, the child is applying a ______ force.",
+    "options": [
+      "push; pull",
+      "light; sound",
+      "pull; push",
+      "friction; thermal"
+    ],
+    "answerIndex": 0,
+    "reason": "Kicking/throwing pushes an object away; picking up pulls it towards you (p. 68)."
+  },
+  {
+    "id": "c4_science_ch5_6_q129",
+    "qNum": 129,
+    "question": "When a body changes its position, it is called:",
+    "options": [
+      "friction",
+      "force",
+      "motion",
+      "gravity"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim (pp. 70, 77–78): 'The process in which a body changes its position is called motion.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q130",
+    "qNum": 130,
+    "question": "Why are different bodies sometimes found in a state of rest and sometimes in a state of motion?",
+    "options": [
+      "Because light pushes stationary objects",
+      "Because temperature decides whether objects move",
+      "Because bodies remain at rest until a force acts on them to produce motion, and moving bodies stop when opposing forces act",
+      "Because gravity disappears when objects move"
+    ],
+    "answerIndex": 2,
+    "reason": "Applying force starts motion in resting bodies (e.g., children pushing a see-saw) and stops moving bodies (pp. 68, 70)."
+  },
+  {
+    "id": "c4_science_ch5_6_q131",
+    "qNum": 131,
+    "question": "How does the girl sitting on a swing move?",
+    "options": [
+      "In a straight vertical drop",
+      "Back and forth",
+      "Up and down only",
+      "In a complete circle"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 70 explicitly states: 'the swing moves back and forth.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q132",
+    "qNum": 132,
+    "question": "In Activity 6.2, which set correctly matches objects moving (1) up and down, (2) back and forth, and (3) in a circle?",
+    "options": [
+      "(1) Yo-yo / see-saw, (2) Rocking chair / pendulum, (3) Ceiling fan / merry-go-round",
+      "(1) Ceiling fan, (2) Merry-go-round, (3) See-saw",
+      "(1) Swing, (2) Ceiling fan, (3) Yo-yo",
+      "(1) Pendulum, (2) Yo-yo, (3) Rocking chair"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 70 text & illustration: up-and-down (see-saw, yo-yo), back-and-forth (swing, rocking chair, cradle, pendulum), circular (merry-go-round, fan)."
+  },
+  {
+    "id": "c4_science_ch5_6_q133",
+    "qNum": 133,
+    "question": "Why does an object thrown upwards always return to Earth, and what is the importance of a gear in a bicycle?",
+    "options": [
+      "Due to wind; gears light the headlamp",
+      "Due to magnetism; gears hold the tyres",
+      "Due to friction; gears stop the bicycle",
+      "Due to Earth's gravity; gears help increase or decrease speed"
+    ],
+    "answerIndex": 3,
+    "reason": "Earth's gravity pulls thrown objects back down (p. 71); gears increase or decrease speed in bicycles (p. 76)."
+  },
+  {
+    "id": "c4_science_ch5_6_q134",
+    "qNum": 134,
+    "question": "In a playground, the see-saw moves ______, the merry-go-round moves ______, and the swing moves ______.",
+    "options": [
+      "in a straight line; up and down; in a circle",
+      "in a circle; back and forth; up and down",
+      "up and down; in a circle; back and forth",
+      "back and forth; up and down; in a circle"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 70 verbatim: see-saw = up and down; merry-go-round = in a circle; swing = back and forth."
+  },
+  {
+    "id": "c4_science_ch5_6_q135",
+    "qNum": 135,
+    "question": "In the household picture on page 70 (Activity 6.2), the blades of the ceiling fan show which type of movement?",
+    "options": [
+      "Moving back and forth",
+      "Moving in a circle (circular motion)",
+      "Moving up and down",
+      "State of rest"
+    ],
+    "answerIndex": 1,
+    "reason": "A rotating ceiling fan moves in a circle, just like a merry-go\u0002 round (p. 70)."
+  },
+  {
+    "id": "c4_science_ch5_6_q136",
+    "qNum": 136,
+    "question": "An object that does NOT change its position with respect to its surroundings is said to be in a state of:",
+    "options": [
+      "Rest (stationary)",
+      "Gravity",
+      "Friction",
+      "Motion"
+    ],
+    "answerIndex": 0,
+    "reason": "Objects not changing position are stationary / in a state of rest (pp. 68, 70)."
+  },
+  {
+    "id": "c4_science_ch5_6_q137",
+    "qNum": 137,
+    "question": "What happens to a body during motion?",
+    "options": [
+      "It always moves in a circle",
+      "Its mass disappears",
+      "It stops experiencing gravity",
+      "It changes its position"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 70: 'The body changes its position during movement.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q138",
+    "qNum": 138,
+    "question": "Which of the following objects from page 70 does NOT move back and forth?",
+    "options": [
+      "Swing",
+      "Clock pendulum",
+      "Merry-go-round",
+      "Rocking chair"
+    ],
+    "answerIndex": 2,
+    "reason": "A merry-go-round moves in a circle, whereas a swing, clock pendulum, cradle, and rocking chair move back and forth (p. 70)."
+  },
+  {
+    "id": "c4_science_ch5_6_q139",
+    "qNum": 139,
+    "question": "Before children sit on a see-saw in a park, the see-saw is in a state of ______, and when they apply force it moves ______.",
+    "options": [
+      "rest; in a circle",
+      "rest; up and down",
+      "gravity; back and forth",
+      "motion; in a circle"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 70: a see-saw starts in a state of rest; children apply force and it moves up and down."
+  },
+  {
+    "id": "c4_science_ch5_6_q140",
+    "qNum": 140,
+    "question": "Which pair of objects BOTH move in a circle?",
+    "options": [
+      "Merry-go-round and ceiling fan",
+      "Rocking chair and cradle",
+      "See-saw and swing",
+      "Yo-yo and clock pendulum"
+    ],
+    "answerIndex": 0,
+    "reason": "Both a merry-go-round and a ceiling fan move in a circle (p. 70)."
+  },
+  {
+    "id": "c4_science_ch5_6_q141",
+    "qNum": 141,
+    "question": "In the page 70 illustration, a boy playing with a yo-yo demonstrates ______ motion, while a grandfather clock's pendulum demonstrates ______ motion.",
+    "options": [
+      "circular; up and down",
+      "back and forth; circular",
+      "stationary; circular",
+      "up and down; back and forth"
+    ],
+    "answerIndex": 3,
+    "reason": "A yo-yo moves up and down on its string; a clock pendulum swings back and forth (p. 70)."
+  },
+  {
+    "id": "c4_science_ch5_6_q142",
+    "qNum": 142,
+    "question": "Which statement correctly links rest, motion, and force?",
+    "options": [
+      "Force can never stop a moving body",
+      "Motion occurs without any change in position",
+      "A resting body begins to move only when a force is applied to it",
+      "A resting body changes position on its own without any force"
+    ],
+    "answerIndex": 2,
+    "reason": "Force is needed to change a body from rest to motion or vice versa (pp. 68, 70)."
+  },
+  {
+    "id": "c4_science_ch5_6_q143",
+    "qNum": 143,
+    "question": "A baby's rocking cradle moves in the same way as a:",
+    "options": [
+      "Falling leaf (straight down)",
+      "Playground swing (back and forth)",
+      "Merry-go-round (in a circle)",
+      "Ceiling fan (in a circle)"
+    ],
+    "answerIndex": 1,
+    "reason": "Both a rocking cradle and a swing move back and forth (p. 70)."
+  },
+  {
+    "id": "c4_science_ch5_6_q144",
+    "qNum": 144,
+    "question": "Which of the following is an example of up-and-down motion?",
+    "options": [
+      "A see-saw in a park",
+      "A spinning ceiling fan",
+      "A swinging pendulum",
+      "A rotating merry-go-round"
+    ],
+    "answerIndex": 0,
+    "reason": "A see-saw moves up and down (p. 70)."
+  },
+  {
+    "id": "c4_science_ch5_6_q145",
+    "qNum": 145,
+    "question": "A car travelling from one city to another is in a state of ______ because its ______ is continuously changing.",
+    "options": [
+      "gravity; shape",
+      "force; temperature",
+      "rest; friction",
+      "motion; position"
+    ],
+    "answerIndex": 3,
+    "reason": "Changing position defines motion (pp. 70, 78)."
+  },
+  {
+    "id": "c4_science_ch5_6_q146",
+    "qNum": 146,
+    "question": "All bodies are attracted towards the Earth due to:",
+    "options": [
+      "force",
+      "friction",
+      "gravity",
+      "motion"
+    ],
+    "answerIndex": 2,
+    "reason": "Earth pulls all bodies towards itself with the specific force called gravity (pp. 71, 77–78)."
+  },
+  {
+    "id": "c4_science_ch5_6_q147",
+    "qNum": 147,
+    "question": "Why do leaves of a tree fall to the ground, fountain water fall to the ground, and a ball thrown upward return to the ground?",
+    "options": [
+      "Because of friction in the air",
+      "Because of the gravity of the Earth pulling them downward",
+      "Because of wind energy",
+      "Because of light reflection"
+    ],
+    "answerIndex": 1,
+    "reason": "The Earth pulls all bodies towards itself with gravity (p. 71)."
+  },
+  {
+    "id": "c4_science_ch5_6_q148",
+    "qNum": 148,
+    "question": "In Activity 6.3, a pencil is tied to a thread and hung. Is gravity acting on the pencil before the thread breaks, and why does it fall when the thread breaks?",
+    "options": [
+      "Yes, gravity is acting on it all along; when the thread breaks, nothing supports it so gravity pulls it to the ground",
+      "No, threads block gravity completely",
+      "It falls because air pushes it down",
+      "No, gravity starts acting only after the thread breaks"
+    ],
+    "answerIndex": 0,
+    "reason": "Gravity continuously pulls the pencil towards Earth; the thread holds it up until broken (p. 71)."
+  },
+  {
+    "id": "c4_science_ch5_6_q149",
+    "qNum": 149,
+    "question": "When a footballer kicks a ball straight upward into the air, what happens after it reaches a certain height?",
+    "options": [
+      "Friction pulls it upward",
+      "It stays floating in the air forever",
+      "It flies straight to the Sun",
+      "It returns to the ground due to Earth's gravity"
+    ],
+    "answerIndex": 3,
+    "reason": "Whatever is thrown upward returns to the ground because of Earth's gravity (p. 71)."
+  },
+  {
+    "id": "c4_science_ch5_6_q150",
+    "qNum": 150,
+    "question": "What does Activity 6.3 (breaking the thread holding a hanging pencil) directly demonstrate?",
+    "options": [
+      "Friction increases with height",
+      "Levers lift heavy books",
+      "Earth's gravity pulls objects towards the ground",
+      "Sound cannot travel in air"
+    ],
+    "answerIndex": 2,
+    "reason": "Breaking the thread lets Earth's gravity pull the pencil to the ground (p. 71)."
+  },
+  {
+    "id": "c4_science_ch5_6_q151",
+    "qNum": 151,
+    "question": "The specific force by which the Earth pulls bodies towards itself is called:",
+    "options": [
+      "Motion",
+      "Gravity",
+      "Echo",
+      "Friction"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim (pp. 71, 77): 'The Earth pulls bodies towards itself with a specific force. This force is called gravity.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q152",
+    "qNum": 152,
+    "question": "Which statement about Earth's gravity is TRUE?",
+    "options": [
+      "It acts on ALL objects on or near Earth, whether resting, hanging, or moving",
+      "It acts only when objects are touching the ground",
+      "It acts only on heavy objects like rocks, not leaves",
+      "It pushes objects away from Earth"
+    ],
+    "answerIndex": 0,
+    "reason": "Gravity pulls all bodies — leaves, water, balls, pencils — towards Earth (pp. 71, 78)."
+  },
+  {
+    "id": "c4_science_ch5_6_q153",
+    "qNum": 153,
+    "question": "Which of the following is NOT caused by Earth's gravity?",
+    "options": [
+      "Leaves falling from a tree",
+      "Fountain water falling back into the pool",
+      "A thrown ball returning to the ground",
+      "Igniting a matchstick by rubbing it on a matchbox"
+    ],
+    "answerIndex": 3,
+    "reason": "Igniting a matchstick is caused by friction (p. 72), whereas the other three are gravity examples (p. 71)."
+  },
+  {
+    "id": "c4_science_ch5_6_q154",
+    "qNum": 154,
+    "question": "In which direction does Earth's gravity pull a pencil dropped from your hand?",
+    "options": [
+      "Sideways along the floor",
+      "In a circular path",
+      "Downward towards the Earth",
+      "Upward towards the sky"
+    ],
+    "answerIndex": 2,
+    "reason": "Earth's gravity pulls objects downward towards the Earth (p. 71)."
+  },
+  {
+    "id": "c4_science_ch5_6_q155",
+    "qNum": 155,
+    "question": "Far out in deep space, very far from massive bodies like the Earth, Moon, or Sun, gravity is approximately: (ETEA PST Mardan 2025 #25)",
+    "options": [
+      "Negative",
+      "Zero",
+      "Double Earth's gravity",
+      "Ten times Earth's gravity"
+    ],
+    "answerIndex": 1,
+    "reason": "Far from massive objects in space, gravitational pull approaches zero (ETEA PST Mardan 2025 #25)."
+  },
+  {
+    "id": "c4_science_ch5_6_q156",
+    "qNum": 156,
+    "question": "Compare gravity and friction: gravity pulls objects ______, while friction acts ______.",
+    "options": [
+      "towards the Earth; against the direction of motion",
+      "upward; in the direction of motion",
+      "only on metals; only on liquids",
+      "sideways; towards the Earth"
+    ],
+    "answerIndex": 0,
+    "reason": "Gravity pulls towards Earth (p. 71); friction opposes movement between surfaces in contact (p. 72)."
+  },
+  {
+    "id": "c4_science_ch5_6_q157",
+    "qNum": 157,
+    "question": "Raindrops falling from clouds to the ground and ripe apples dropping from a branch are both due to:",
+    "options": [
+      "Reflection",
+      "Vibration",
+      "Friction",
+      "Gravity"
+    ],
+    "answerIndex": 3,
+    "reason": "Earth's gravity pulls all unsupported objects downward to the ground (p. 71)."
+  },
+  {
+    "id": "c4_science_ch5_6_q158",
+    "qNum": 158,
+    "question": "A lamp hangs from a ceiling chain. Why does it NOT fall to the floor?",
+    "options": [
+      "Friction stops gravity",
+      "Gravity does not act indoors",
+      "The chain holds it up against Earth's downward pull of gravity",
+      "Air pressure lifts the lamp"
+    ],
+    "answerIndex": 2,
+    "reason": "Gravity still pulls on the hanging lamp, just like the pencil in Activity 6.3, but the chain supports it (p. 71)."
+  },
+  {
+    "id": "c4_science_ch5_6_q159",
+    "qNum": 159,
+    "question": "If Earth suddenly had NO gravity, what would happen to a ball thrown upward?",
+    "options": [
+      "It would fall faster to the ground",
+      "It would keep moving upward into space instead of returning to the ground",
+      "It would turn into a liquid",
+      "It would stop due to magnetism"
+    ],
+    "answerIndex": 1,
+    "reason": "Earth's gravity is what pulls thrown objects back to the ground (p. 71)."
+  },
+  {
+    "id": "c4_science_ch5_6_q160",
+    "qNum": 160,
+    "question": "If we apply the same force on a toy car, it will travel longer on:",
+    "options": [
+      "rocky soil",
+      "marble floor",
+      "floor of bricks",
+      "ground"
+    ],
+    "answerIndex": 1,
+    "reason": "A marble floor is the smoothest surface, offering the least friction so the toy car travels farthest (p. 78)."
+  },
+  {
+    "id": "c4_science_ch5_6_q161",
+    "qNum": 161,
+    "question": "When you kick a football, it stops after covering a certain distance. What force stops it?",
+    "options": [
+      "Pulley force",
+      "Gravity",
+      "Light",
+      "Friction"
+    ],
+    "answerIndex": 3,
+    "reason": "Friction between the football and the ground acts against its motion and stops it (p. 72)."
+  },
+  {
+    "id": "c4_science_ch5_6_q162",
+    "qNum": 162,
+    "question": "In Activity 6.4, it is easy to write with a pen on paper while it is difficult to write on a plastic sheet. What is the reason?",
+    "options": [
+      "Plastic sheet has more friction than paper",
+      "Paper has more gravity than plastic",
+      "Paper is rougher and has more friction than a smooth plastic sheet",
+      "Ink evaporates faster on plastic"
+    ],
+    "answerIndex": 2,
+    "reason": "Friction between the pen and paper lets us write easily; smooth plastic has too little friction (p. 73)."
+  },
+  {
+    "id": "c4_science_ch5_6_q163",
+    "qNum": 163,
+    "question": "Define friction and state in which direction it acts.",
+    "options": [
+      "The force that stops or tends to stop moving objects; it always acts against the direction of movement",
+      "The force that speeds up objects; it acts in the direction of movement",
+      "The energy of vibrating air; it acts in all directions",
+      "The force that pulls objects to Earth; it always acts downward"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 72: Friction stops or tends to stop moving objects and always acts against the direction of movement."
+  },
+  {
+    "id": "c4_science_ch5_6_q164",
+    "qNum": 164,
+    "question": "What would happen if there were NO friction on Earth?",
+    "options": [
+      "We could not walk, write, light a matchstick, or stop moving vehicles easily",
+      "Gravity would stop working",
+      "Vehicles would stop much faster",
+      "Shoes and tyres would wear out faster"
+    ],
+    "answerIndex": 0,
+    "reason": "Without friction, walking, braking vehicles, lighting matches, and writing would be impossible (pp. 72–73)."
+  },
+  {
+    "id": "c4_science_ch5_6_q165",
+    "qNum": 165,
+    "question": "How can we reduce unwanted friction between moving parts of a machine?",
+    "options": [
+      "By pouring sand between the parts",
+      "By making the surfaces rougher",
+      "By increasing the weight on the parts",
+      "By using oil/grease (lubricants), smoothing surfaces, or using wheels/ball bearings"
+    ],
+    "answerIndex": 3,
+    "reason": "Lubrication (oil/grease), polishing surfaces, and rolling elements (wheels/bearings) reduce friction."
+  },
+  {
+    "id": "c4_science_ch5_6_q166",
+    "qNum": 166,
+    "question": "On which surface from Exercise Q1.iv will a pushed toy car experience the GREATEST friction and stop earliest?",
+    "options": [
+      "Smooth glass",
+      "Polished ice",
+      "Rocky soil",
+      "Marble floor"
+    ],
+    "answerIndex": 2,
+    "reason": "Rocky soil is the roughest surface, creating the highest friction opposing the car's motion (p. 78)."
+  },
+  {
+    "id": "c4_science_ch5_6_q167",
+    "qNum": 167,
+    "question": "Why can we NOT walk on ice easily?",
+    "options": [
+      "Because ice is too hot",
+      "Because ice is very smooth and offers very little friction, causing our feet to slip",
+      "Because ice has too much friction",
+      "Because there is no gravity on ice"
+    ],
+    "answerIndex": 1,
+    "reason": "Walking requires friction between our shoes and the ground; ice has very little friction (pp. 72, 78)."
+  },
+  {
+    "id": "c4_science_ch5_6_q168",
+    "qNum": 168,
+    "question": "Friction occurs when:",
+    "options": [
+      "A body moves (or tries to move) in contact with another body",
+      "An object floats alone in empty space",
+      "Light reflects off a mirror",
+      "Sound echoes off a wall"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 72: 'Friction occurs when a body moves in contact with another body.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q169",
+    "qNum": 169,
+    "question": "A box is pushed toward the EAST across a floor. In which direction does friction act on the box?",
+    "options": [
+      "Straight UPWARD",
+      "Toward the NORTH",
+      "Toward the EAST (same as motion)",
+      "Toward the WEST (opposite to motion)"
+    ],
+    "answerIndex": 3,
+    "reason": "Friction always acts against (opposite to) the direction of movement (p. 72)."
+  },
+  {
+    "id": "c4_science_ch5_6_q170",
+    "qNum": 170,
+    "question": "Which statement comparing rough and smooth surfaces is TRUE?",
+    "options": [
+      "Neither produces any friction",
+      "Smooth surfaces produce more friction than rough surfaces",
+      "Rough surfaces produce more friction than smooth surfaces",
+      "Both produce identical friction"
+    ],
+    "answerIndex": 2,
+    "reason": "Rough surfaces (paper, rocky soil) create more friction than smooth surfaces (plastic, marble, ice) (pp. 73, 78)."
+  },
+  {
+    "id": "c4_science_ch5_6_q171",
+    "qNum": 171,
+    "question": "In Activity 6.4, a student stretches a paper sheet on one hardboard and a plastic sheet on another. Which surface lets the pen write cleanly?",
+    "options": [
+      "The plastic sheet, because it is smoother",
+      "The paper sheet, because it has sufficient friction",
+      "Neither surface",
+      "Both equally well"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 73: 'It is easy to write on paper while it is difficult to write on plastic sheet.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q172",
+    "qNum": 172,
+    "question": "Which force slows down and eventually stops a rolling ball on a level floor?",
+    "options": [
+      "Friction",
+      "Electrical force",
+      "Light energy",
+      "Gravity"
+    ],
+    "answerIndex": 0,
+    "reason": "Friction is the force that stops or tends to stop moving objects (p. 72)."
+  },
+  {
+    "id": "c4_science_ch5_6_q173",
+    "qNum": 173,
+    "question": "A cyclist stops pedalling on a flat road and the bicycle gradually slows to a halt. Which force caused it to stop?",
+    "options": [
+      "Gear teeth speeding it up",
+      "Gravity pulling sideways",
+      "Wind pushing from behind",
+      "Friction between the tyres/road and air"
+    ],
+    "answerIndex": 3,
+    "reason": "Friction acts against the bicycle's movement and slows it to a stop (p. 72)."
+  },
+  {
+    "id": "c4_science_ch5_6_q174",
+    "qNum": 174,
+    "question": "Why is it harder to write with chalk on a smooth glass window than on a rough blackboard?",
+    "options": [
+      "Glass has more friction than a blackboard",
+      "Gravity stops chalk on glass",
+      "Glass is too smooth and has too little friction to rub off chalk",
+      "Light reflects off the chalk"
+    ],
+    "answerIndex": 2,
+    "reason": "Just like writing on plastic vs. paper (Activity 6.4), writing needs friction (p. 73)."
+  },
+  {
+    "id": "c4_science_ch5_6_q175",
+    "qNum": 175,
+    "question": "A marble rolled with equal force across grass, carpet, sand, and a polished tile floor will roll farthest on:",
+    "options": [
+      "Grass",
+      "Polished tile floor",
+      "Carpet",
+      "Sand"
+    ],
+    "answerIndex": 1,
+    "reason": "The smoothest surface (polished tile) has the least friction, so the marble travels farthest (p. 78)."
+  },
+  {
+    "id": "c4_science_ch5_6_q176",
+    "qNum": 176,
+    "question": "Why do people often slip on a wet tiled floor?",
+    "options": [
+      "Water makes the floor smoother and reduces friction under their shoes",
+      "Water pushes feet upward",
+      "Water increases friction too much",
+      "Water increases Earth's gravity"
+    ],
+    "answerIndex": 0,
+    "reason": "Less friction makes walking difficult and causes slipping (pp. 72, 78)."
+  },
+  {
+    "id": "c4_science_ch5_6_q177",
+    "qNum": 177,
+    "question": "In Exercise Q3.i, three shoes are shown: an ice skate, a studded football boot, and a heavy\u0002 treaded hiking boot. Which shoe suits (1) rocky soil, (2) playground, and (3) icy surface?",
+    "options": [
+      "(1) Ice skate, (2) Heavy-treaded boot, (3) Studded boot",
+      "(1) Studded boot, (2) Ice skate, (3) Heavy-treaded boot",
+      "All three are only for marble floors",
+      "(1) Heavy-treaded boot, (2) Studded football boot, (3) Ice skate"
+    ],
+    "answerIndex": 3,
+    "reason": "Heavy treads grip rocky soil, studs/cleats grip grass playgrounds, and ice skates glide on icy surfaces (p. 79 )."
+  },
+  {
+    "id": "c4_science_ch5_6_q178",
+    "qNum": 178,
+    "question": "When writing on a notebook with a pencil, what is the role of friction, and why must we sharpen the pencil after use?",
+    "options": [
+      "Friction melts the wood, and light sharpens it",
+      "There is no friction when writing with a pencil",
+      "Friction lets the pencil leave marks on paper, and friction wears down the graphite tip so it becomes blunt",
+      "Friction stops us from writing, and gravity breaks the tip"
+    ],
+    "answerIndex": 2,
+    "reason": "Friction between pencil lead and paper allows writing but also wears down the tip, requiring sharpening (p. 80)."
+  },
+  {
+    "id": "c4_science_ch5_6_q179",
+    "qNum": 179,
+    "question": "Why do football boots have studs (cleats) on their soles for playing on a grass playground?",
+    "options": [
+      "To reflect light",
+      "To increase friction and grip so players do not slip while running",
+      "To reduce friction so players slide",
+      "To make the shoes heavier for gravity"
+    ],
+    "answerIndex": 1,
+    "reason": "Studs dig into the playground turf to increase friction and prevent slipping (p. 79)."
+  },
+  {
+    "id": "c4_science_ch5_6_q180",
+    "qNum": 180,
+    "question": "While writing letters on a notebook with a pencil, which force do you apply?",
+    "options": [
+      "Both push and pull forces",
+      "Only gravity",
+      "Only wind force",
+      "No force is needed"
+    ],
+    "answerIndex": 0,
+    "reason": "Forming strokes and letters with a pencil involves both pushing and pulling the pencil tip across paper (p. 80)."
+  },
+  {
+    "id": "c4_science_ch5_6_q181",
+    "qNum": 181,
+    "question": "Which of the following is an ADVANTAGE (useful application) of friction listed in Chapter 6?",
+    "options": [
+      "Bursting of car tyres",
+      "Wear and tear of moving machine parts",
+      "Wearing out of shoe soles",
+      "Igniting a matchstick, walking on ground, and slowing/stopping vehicles"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 72 & 77 list lighting a matchstick, nail in wood, walking, and stopping vehicles as advantages of friction."
+  },
+  {
+    "id": "c4_science_ch5_6_q182",
+    "qNum": 182,
+    "question": "According to 'Do you know?', we cannot ______ on Earth without friction; if there is less friction, it becomes difficult.",
+    "options": [
+      "breathe",
+      "see",
+      "walk",
+      "hear"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim Do you know? (p. 72): 'We cannot walk on Earth without friction. If there is less friction, it becomes difficult to walk.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q183",
+    "qNum": 183,
+    "question": "Which of the following is a DISADVANTAGE (harmful effect) of friction?",
+    "options": [
+      "Holding a nail tightly in wood",
+      "Wearing out of shoes, tyres, and moving parts of machines",
+      "Igniting a matchstick",
+      "Helping cars brake safely"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 73: friction wears out shoes, wears/bursts car tyres, and causes wear and tear of machine parts."
+  },
+  {
+    "id": "c4_science_ch5_6_q184",
+    "qNum": 184,
+    "question": "According to 'Do you know?', why must the worn tyre of a vehicle be replaced?",
+    "options": [
+      "Otherwise the risk of accidents increases (tyre loses grip and may even burst)",
+      "Because worn tyres stop gravity",
+      "Because new tyres need no energy",
+      "Because worn tyres produce too much friction"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 73: worn tyres can burst and must be replaced otherwise the risk of accidents increases."
+  },
+  {
+    "id": "c4_science_ch5_6_q185",
+    "qNum": 185,
+    "question": "All of the following are useful applications of friction shown on page 72 EXCEPT:",
+    "options": [
+      "Vehicles slowing down and stopping on a road",
+      "Igniting a matchstick",
+      "Nail held in a block of wood",
+      "Wear and tear of machine gears"
+    ],
+    "answerIndex": 3,
+    "reason": "Wear and tear of machine parts is a disadvantage (p. 73), whereas the other three are page 72 advantages."
+  },
+  {
+    "id": "c4_science_ch5_6_q186",
+    "qNum": 186,
+    "question": "Why do hiking boots for rocky mountain soil have deep rough treads on their soles?",
+    "options": [
+      "To eliminate all friction",
+      "To make them float in water",
+      "To increase friction and protect feet on uneven rocky ground",
+      "To reflect sunlight"
+    ],
+    "answerIndex": 2,
+    "reason": "Deep treads increase friction for secure footing on rocky soil (p. 79)."
+  },
+  {
+    "id": "c4_science_ch5_6_q187",
+    "qNum": 187,
+    "question": "Why does a rubber eraser become smaller over time as you rub out pencil marks?",
+    "options": [
+      "Heat turns the eraser into water",
+      "Friction between the eraser and paper wears away the eraser material",
+      "The pencil absorbs the eraser",
+      "Gravity dissolves the eraser"
+    ],
+    "answerIndex": 1,
+    "reason": "Just like shoes, tyres, and pencil tips, friction wears down surfaces rubbed together (pp. 73, 80)."
+  },
+  {
+    "id": "c4_science_ch5_6_q188",
+    "qNum": 188,
+    "question": "The use of machines in our lives is increasing day by day. What is the reason for this?",
+    "options": [
+      "Because machines make our work easier by changing the amount and direction of force",
+      "Because machines never wear out",
+      "Because machines work without any energy",
+      "Because machines eliminate gravity"
+    ],
+    "answerIndex": 0,
+    "reason": "Machines make our work easier by changing the amount and direction of force (p. 73)."
+  },
+  {
+    "id": "c4_science_ch5_6_q189",
+    "qNum": 189,
+    "question": "Everything that makes our work easier is called a:",
+    "options": [
+      "Force",
+      "Shadow",
+      "Medium",
+      "Machine"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim (p. 73): 'Everything that makes our work easier is called a machine.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q190",
+    "qNum": 190,
+    "question": "Which group lists ALL FOUR simple machines taught in Chapter 6?",
+    "options": [
+      "Dam, turbine, generator, and switch",
+      "Gravity, friction, push, and pull",
+      "Lever, pulley, gear, and ramp (inclined plane)",
+      "Thermometer, prism, mirror, and bulb"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 73 & 77: Lever, pulley, gear, and ramp (inclined plane) are simple machines."
+  },
+  {
+    "id": "c4_science_ch5_6_q191",
+    "qNum": 191,
+    "question": "According to 'Do you know?', modern machines such as cars or watches are made up of:",
+    "options": [
+      "Only water",
+      "Simple machines",
+      "Only levers",
+      "Only magnets"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim Do you know? (p. 74): 'Modern machines, such as cars or watches, are made up of simple machines.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q192",
+    "qNum": 192,
+    "question": "What must be provided constantly to every machine to keep it working?",
+    "options": [
+      "Energy",
+      "Water",
+      "Friction",
+      "Darkness"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim Do you know? (p. 74): 'Each machine has to be provided energy constantly to keep it working.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q193",
+    "qNum": 193,
+    "question": "Simple machines help make our work easier by:",
+    "options": [
+      "Destroying gravity",
+      "Increasing friction",
+      "Creating energy out of nothing",
+      "Changing the amount of force required, the distance, or the direction of force"
+    ],
+    "answerIndex": 3,
+    "reason": "SLOs (p. 67) & text (p. 73): simple machines reduce force required, change distance, or change direction of force."
+  },
+  {
+    "id": "c4_science_ch5_6_q194",
+    "qNum": 194,
+    "question": "Which of the following is NOT a simple machine?",
+    "options": [
+      "Inclined plane",
+      "Lever",
+      "Car engine (compound/modern machine made of many simple machines)",
+      "Pulley"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 74 classifies cars and watches as modern machines made UP OF simple machines."
+  },
+  {
+    "id": "c4_science_ch5_6_q195",
+    "qNum": 195,
+    "question": "Why do workers use simple machines like ramps, pulleys, and levers on construction sites?",
+    "options": [
+      "To increase the weight of bricks",
+      "To lift or move heavy loads with less effort or a more convenient force direction",
+      "To stop machines from using energy",
+      "To increase friction on ramps"
+    ],
+    "answerIndex": 1,
+    "reason": "Simple machines make moving heavy objects easier by changing the amount or direction of force (p. 73)."
+  },
+  {
+    "id": "c4_science_ch5_6_q196",
+    "qNum": 196,
+    "question": "In Activity 6.5 (ruler, pencil, book), if we change the position of the pencil (fulcrum), what is the effect on the effort needed to lift the book (load)?",
+    "options": [
+      "Moving the fulcrum closer to the book requires LESS effort; moving it farther away requires MORE effort",
+      "Moving the fulcrum closer to the book makes it impossible to lift",
+      "Moving the fulcrum changes the mass of the book",
+      "Moving the fulcrum never changes the effort needed"
+    ],
+    "answerIndex": 0,
+    "reason": "A fulcrum placed nearer the load gives greater mechanical advantage, so less effort lifts the book (p. 75)."
+  },
+  {
+    "id": "c4_science_ch5_6_q197",
+    "qNum": 197,
+    "question": "In Activity 6.5, a ruler is placed over a pencil to lift a heavy book. Which object acts as the FULCRUM and which acts as the LOAD?",
+    "options": [
+      "Hand = fulcrum; Ruler = load",
+      "Book = fulcrum; Pencil = load",
+      "Ruler = fulcrum; Pencil = load",
+      "Pencil = fulcrum; Book = load"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 75: 'In this activity, pencil will act as fulcrum while the book will be a weight (load).'"
+  },
+  {
+    "id": "c4_science_ch5_6_q198",
+    "qNum": 198,
+    "question": "A simple machine like a rigid rod that turns around a fixed point to push or lift heavy objects is called a:",
+    "options": [
+      "Pulley",
+      "Gear",
+      "Lever",
+      "Ramp"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 74: 'A lever is a simple machine that can be used to push or lift heavy objects... turns around a certain point called fulcrum.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q199",
+    "qNum": 199,
+    "question": "The fixed turning point around which a lever rotates is called the:",
+    "options": [
+      "Load",
+      "Fulcrum",
+      "Groove",
+      "Effort"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim (p. 74): 'The lever is like a simple rod that turns around a certain point called fulcrum.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q200",
+    "qNum": 200,
+    "question": "Which group consists ONLY of levers illustrated on page 74?",
+    "options": [
+      "See-saw, scissors, and a rod lifting a heavy rock",
+      "Thermometer, prism, and mirror",
+      "Flagpole pulley, well pulley, and wheelchair ramp",
+      "Bicycle gear, grinder, and sugarcane machine"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 74 shows a see-saw, scissors, and a man using a rod over a stone (fulcrum) to lift a rock."
+  },
+  {
+    "id": "c4_science_ch5_6_q201",
+    "qNum": 201,
+    "question": "A worker uses a long iron bar over a small stone to lift a heavy boulder. Here the small stone acts as the ______, the boulder is the ______, and the worker's push is the ______.",
+    "options": [
+      "load; fulcrum; effort",
+      "effort; load; fulcrum",
+      "gear; pulley; ramp",
+      "fulcrum; load; effort"
+    ],
+    "answerIndex": 3,
+    "reason": "The turning point (stone) = fulcrum, weight lifted (boulder) = load, applied force = effort (pp. 74–75)."
+  },
+  {
+    "id": "c4_science_ch5_6_q202",
+    "qNum": 202,
+    "question": "In a pair of scissors, where is the fulcrum located?",
+    "options": [
+      "At the finger handles",
+      "Outside the scissors",
+      "At the middle screw/pivot where the two blades join and turn",
+      "At the sharp cutting tips"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 74 diagram labels the central pivot screw of the scissors as 'Fulcrum'."
+  },
+  {
+    "id": "c4_science_ch5_6_q203",
+    "qNum": 203,
+    "question": "Which machine consists of grooved wheel?",
+    "options": [
+      "Lever",
+      "Pulley",
+      "Inclined plane",
+      "Gear"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim (pp. 75, 78): 'A pulley is a simple machine, consists of a grooved wheel and a rope.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q204",
+    "qNum": 204,
+    "question": "A pulley consists of which two main parts?",
+    "options": [
+      "Two toothed wheels",
+      "A grooved wheel and a rope",
+      "A flat board with one end higher",
+      "A straight rod and a fulcrum"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 75: 'A pulley is a simple machine, consists of a grooved wheel and a rope.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q205",
+    "qNum": 205,
+    "question": "How does a pulley make lifting a heavy bucket from a well or raising a flag easier?",
+    "options": [
+      "It turns the bucket into a gas",
+      "It eliminates all gravity",
+      "It increases the weight of the bucket",
+      "It changes the direction of force so you pull downwards to lift the load upwards"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 75: 'Changing the direction of force makes it easier to work with the pulley... put the effort downwards.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q206",
+    "qNum": 206,
+    "question": "Which two everyday tasks are given on page 75 as examples of using a pulley?",
+    "options": [
+      "Rolling a wheelchair up a stage",
+      "Cutting paper and riding a see-saw",
+      "Drawing water from a well and raising a flag",
+      "Crushing sugarcane and grinding wheat"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 75 text & pictures show raising the Pakistan flag and drawing water from a well with a pulley."
+  },
+  {
+    "id": "c4_science_ch5_6_q207",
+    "qNum": 207,
+    "question": "When a girl pulls the rope of a flagpole pulley DOWNWARDS, the flag moves:",
+    "options": [
+      "Downwards",
+      "Upwards",
+      "Sideways",
+      "Stays motionless"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 75: 'when you pull the rope down, it lifts the flag upwards.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q208",
+    "qNum": 208,
+    "question": "In the Chapter 6 Project 'Making a Pulley for Hoisting a Flag', which tool is included in the materials list to ensure the bamboo mast stands strictly vertical? (ETEA CT Mardan 2022 #86)",
+    "options": [
+      "Plumb line",
+      "Prism",
+      "Gear wheel",
+      "Thermometer"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 80 lists bamboo, iron hanger, wooden reel, rope, flag, plumb line, and bricks; a plumb line checks vertical alignment."
+  },
+  {
+    "id": "c4_science_ch5_6_q209",
+    "qNum": 209,
+    "question": "A simple machine consisting of toothed wheels of different sizes that fit together and move together is called a: (ETEA CT Malakand 2022 #74 verbatim!)",
+    "options": [
+      "Inclined plane",
+      "Pulley",
+      "Lever",
+      "Gear"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim (p. 76): 'Gear is a simple machine which consists of toothed wheels of different sizes.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q210",
+    "qNum": 210,
+    "question": "What can we do with the help of gears in a machine?",
+    "options": [
+      "Measure body temperature",
+      "Split sunlight into seven colours",
+      "Increase or decrease the speed",
+      "Eliminate gravity"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim (p. 76): 'With the help of gears, we can increase or decrease the speed.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q211",
+    "qNum": 211,
+    "question": "Which three everyday machines are listed on page 76 as using gears of various sizes?",
+    "options": [
+      "Scissors, ramps, and wheelbarrows",
+      "Bicycles, grinders, and sugarcane juice machines",
+      "Torches, heaters, and bells",
+      "Flagpoles, wells, and see-saws"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 76: 'In everyday life, gears of various sizes are used in bicycles, grinders and sugarcane juice machines.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q212",
+    "qNum": 212,
+    "question": "How does a gear wheel differ from a pulley wheel?",
+    "options": [
+      "A gear has teeth around its edge that interlock with another gear, whereas a pulley has a smooth groove for a rope",
+      "There is no difference between them",
+      "A gear uses a rope, whereas a pulley has teeth",
+      "A gear has one end higher than the other"
+    ],
+    "answerIndex": 0,
+    "reason": "Pulley = grooved wheel + rope (p. 75); Gear = toothed wheels fitting into each other (p. 76)."
+  },
+  {
+    "id": "c4_science_ch5_6_q213",
+    "qNum": 213,
+    "question": "Which simple machines are used in a bicycle?",
+    "options": [
+      "Only an inclined plane",
+      "Only a thermometer",
+      "No simple machines are used in a bicycle",
+      "Gears and levers (along with wheel-and-axle)"
+    ],
+    "answerIndex": 3,
+    "reason": "A bicycle uses gears (sprockets/chain), levers (brake handles and pedals), and wheels-and-axles (p. 76)."
+  },
+  {
+    "id": "c4_science_ch5_6_q214",
+    "qNum": 214,
+    "question": "A patient is sitting in a wheelchair in front of stage stairs. Which simple machine will be helpful to take him onto the stage, and why?",
+    "options": [
+      "A gear, because it cuts stairs",
+      "A thermometer, because it measures height",
+      "An inclined plane (ramp), because it lets us roll the wheelchair smoothly upward using less force",
+      "A lever (see-saw), because it lifts people vertically"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise Q3.ii (p. 79): an inclined plane (ramp) makes moving a wheelchair up stairs safe and easier with less force."
+  },
+  {
+    "id": "c4_science_ch5_6_q215",
+    "qNum": 215,
+    "question": "In a bicycle, the toothed sprocket wheels connected by the chain are examples of ______, while the brake handles are examples of ______.",
+    "options": [
+      "inclined planes; magnets",
+      "gears; levers",
+      "ramps; pulleys",
+      "pulleys; ramps"
+    ],
+    "answerIndex": 1,
+    "reason": "Toothed sprockets are gears (p. 76); brake handles pivot around a fulcrum as levers (p. 74)."
+  },
+  {
+    "id": "c4_science_ch5_6_q216",
+    "qNum": 216,
+    "question": "A simple machine with one end relatively higher than the other is called an: (ETEA CT2 2025 #34 verbatim!)",
+    "options": [
+      "Inclined plane (ramp)",
+      "Pulley",
+      "Gear",
+      "Lever"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim (p. 76): 'Inclined plane is a simple machine with one end relatively higher than the other.'"
+  },
+  {
+    "id": "c4_science_ch5_6_q217",
+    "qNum": 217,
+    "question": "Why is an inclined plane (ramp) used to push a loaded wheelbarrow up to a higher level?",
+    "options": [
+      "It increases friction so the wheel cannot turn",
+      "It turns the load into a lever",
+      "It makes the wheelbarrow heavier",
+      "It requires less force and energy to move objects easily from bottom to top (or top to bottom)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 76: an inclined plane requires less force and energy to move objects easily up or down."
+  },
+  {
+    "id": "c4_science_ch5_6_q218",
+    "qNum": 218,
+    "question": "Why is a bicycle classified as a compound/modern machine rather than a single simple machine?",
+    "options": [
+      "Because it uses only a ramp",
+      "Because it has no moving parts",
+      "Because it combines multiple simple machines such as gears, levers, and wheels",
+      "Because it runs without any energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Like cars and watches (p. 74), a bicycle combines several simple machines (p. 76)."
+  },
+  {
+    "id": "c4_science_ch5_6_q219",
+    "qNum": 219,
+    "question": "Which everyday structure works on the principle of an inclined plane (ramp)?",
+    "options": [
+      "A pair of scissors",
+      "A sloped entrance ramp for wheelchairs or loading trucks",
+      "A flagpole wheel",
+      "A ceiling fan"
+    ],
+    "answerIndex": 1,
+    "reason": "Sloped wheelchair and loading ramps have one end higher than the other (inclined planes) (pp. 76, 79)."
+  }
+]

@@ -79,6 +79,12 @@
               "title": "Chapter 3: Human Health & Chapter 4: Matter and Its Characteristics",
               "file": "data/class4/science/ch3-4.json",
               "count": 227
+            },
+            {
+              "id": "c4_science_ch5_6",
+              "title": "Chapter 5: Forms of Energy and Energy Transfer & Chapter 6: Force and Motion",
+              "file": "data/class4/science/ch5-6.json",
+              "count": 219
             }
           ]
         }
