@@ -1,0 +1,4552 @@
+[
+  {
+    "id": "c6_science_ch3_4_q1",
+    "qNum": 1,
+    "question": "A balanced diet is a diet:",
+    "options": [
+      "With protein, carbohydrates and fats",
+      "With all seven nutrients",
+      "With all seven nutrients in appropriate portion",
+      "With equal amount of seven nutrients"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Exercise A Q8 (p. 34): a balanced diet contains all seven nutrients in appropriate portions."
+  },
+  {
+    "id": "c6_science_ch3_4_q2",
+    "qNum": 2,
+    "question": "According to the opening of Unit 3, what is the best way to stay healthy?",
+    "options": [
+      "Avoiding all carbohydrates and fats",
+      "Eating only one favourite food daily",
+      "Skipping meals to save energy",
+      "Eating a balanced diet containing all essential nutrients"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 24 states eating a balanced diet with all essential nutrients is the best way to stay healthy."
+  },
+  {
+    "id": "c6_science_ch3_4_q3",
+    "qNum": 3,
+    "question": "What is the exact difference between food and a nutrient?",
+    "options": [
+      "Food is always liquid, while nutrients are always solid",
+      "Nutrients are only vitamins, while food is only meat",
+      "Food and nutrients are completely identical terms",
+      "Food is what we eat, while nutrients are chemical substances in food needed for growth and metabolism"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 25 defines nutrients as chemical substances in food required for normal growth and metabolism."
+  },
+  {
+    "id": "c6_science_ch3_4_q4",
+    "qNum": 4,
+    "question": "Which set correctly lists the four textbook reasons why a balanced diet is important?",
+    "options": [
+      "Physical/mental health, proper body growth, immunity against diseases, and energy",
+      "Only taste, colour, smell, and texture of food",
+      "Only bone length, hair colour, nail hardness, and sweating",
+      "Only weight gain, tall height, fast running, and sleep"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 24 lists 4 points: physical & mental health, proper growth, immunity to fight diseases, and energy."
+  },
+  {
+    "id": "c6_science_ch3_4_q5",
+    "qNum": 5,
+    "question": "Why is a diet containing equal amounts of all seven nutrients NOT considered a balanced diet?",
+    "options": [
+      "Only macronutrients need to be eaten",
+      "Seven nutrients cannot be eaten in the same week",
+      "Water is not counted among the seven nutrients",
+      "Different nutrients are required in different appropriate portions rather than equal quantities"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 30 & p. 34 Q8: carbohydrates are needed in large amounts (45–55%), while vitamins/minerals are needed in traces."
+  },
+  {
+    "id": "c6_science_ch3_4_q6",
+    "qNum": 6,
+    "question": "A student eats only plain white rice at every meal for a month. Why does this fail to keep them healthy?",
+    "options": [
+      "Rice contains too much vitamin C",
+      "Rice contains no carbohydrates at all",
+      "No single food supplies all seven essential nutrients needed for body functions",
+      "White rice is classified as a mineral"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point 2 (p. 34): varieties of foods contain different nutrients; one food cannot supply all seven."
+  },
+  {
+    "id": "c6_science_ch3_4_q7",
+    "qNum": 7,
+    "question": "Chemical substances present in food that are required for normal growth and metabolism are called:",
+    "options": [
+      "Nutrients",
+      "Toxins",
+      "Enamel",
+      "Antibiotics"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim definition on p. 25."
+  },
+  {
+    "id": "c6_science_ch3_4_q8",
+    "qNum": 8,
+    "question": "How does a balanced diet protect the body against infectious diseases?",
+    "options": [
+      "It builds immunity to fight and resist diseases",
+      "It replaces oxygen in the lungs",
+      "It stops blood from circulating",
+      "It eliminates all bacteria from the large intestine"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 24: a balanced diet builds immunity to fight/resist diseases."
+  },
+  {
+    "id": "c6_science_ch3_4_q9",
+    "qNum": 9,
+    "question": "How many essential types of nutrients are listed in Unit 3 Key Points?",
+    "options": [
+      "Four",
+      "Five",
+      "Ten",
+      "Seven"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 34 Key Point 1 lists 7: proteins, carbohydrates, fats & oils, fiber, vitamins, minerals, water."
+  },
+  {
+    "id": "c6_science_ch3_4_q10",
+    "qNum": 10,
+    "question": "According to Unit 3 Key Point 6, the amount of nutrients a person needs depends on:",
+    "options": [
+      "Blood group, eye colour, and language",
+      "Time of sunrise and weather only",
+      "Age, gender, and activities",
+      "Hair colour, height, and shoe size"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 34 Key Point 6: nutrient amount depends on age, gender, and activities."
+  },
+  {
+    "id": "c6_science_ch3_4_q11",
+    "qNum": 11,
+    "question": "What happens when an essential nutrient is missing from a person's diet for a long time?",
+    "options": [
+      "Nothing happens if the person sleeps well",
+      "The body converts water into that nutrient",
+      "It leads to a nutritional deficiency disease",
+      "The person gains extra immunity"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 34 Key Point 4: missing nutrient leads to a nutritional deficiency disease."
+  },
+  {
+    "id": "c6_science_ch3_4_q12",
+    "qNum": 12,
+    "question": "Which of the following is NOT one of the seven essential nutrients listed in Unit 3?",
+    "options": [
+      "Plasticizer",
+      "Fiber",
+      "Minerals",
+      "Water"
+    ],
+    "answerIndex": 0,
+    "reason": "The 7 nutrients are carbohydrates, proteins, fats & oils, vitamins, minerals, fiber, and water."
+  },
+  {
+    "id": "c6_science_ch3_4_q13",
+    "qNum": 13,
+    "question": "A manual labourer and a retired elderly person have different daily calorie and nutrient needs mainly because of differences in:",
+    "options": [
+      "Number of milk teeth",
+      "Blood colour",
+      "Eye colour and height",
+      "Age and daily physical activities"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Point 6 (p. 34): nutrient needs depend on age, gender, and activities."
+  },
+  {
+    "id": "c6_science_ch3_4_q14",
+    "qNum": 14,
+    "question": "In the pair 'Milk → Calcium and Protein', milk is the ____ while calcium and protein are the ____.",
+    "options": [
+      "enzyme; hormones",
+      "nutrient; foods",
+      "food; nutrients",
+      "mineral; vitamins"
+    ],
+    "answerIndex": 2,
+    "reason": "Food is the edible item; nutrients are the chemical substances inside it (p. 25)."
+  },
+  {
+    "id": "c6_science_ch3_4_q15",
+    "qNum": 15,
+    "question": "Which statement is NOT listed among the four benefits of a balanced diet on p. 24?",
+    "options": [
+      "It leads to good physical and mental health",
+      "It helps grow the body properly",
+      "It provides energy",
+      "It eliminates the need to drink water"
+    ],
+    "answerIndex": 3,
+    "reason": "Water is itself an essential nutrient; balanced diet does not eliminate water intake (pp. 24, 29)."
+  },
+  {
+    "id": "c6_science_ch3_4_q16",
+    "qNum": 16,
+    "question": "Which group of foods is shown on p. 24 as providing essential nutrients for a balanced diet?",
+    "options": [
+      "Fruits, vegetables, grains, meat, and dairy",
+      "Only salt and cooking oil",
+      "Only fried snacks and pastries",
+      "Only carbonated sodas and candies"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 24 lists fruits, vegetables, grains, meat, and dairy."
+  },
+  {
+    "id": "c6_science_ch3_4_q17",
+    "qNum": 17,
+    "question": "Fuel of the body is:",
+    "options": [
+      "Vitamin",
+      "Carbohydrates",
+      "Fiber",
+      "Fats"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise A Q4 (p. 34): Carbohydrates are called the fuel of the body (p. 25)."
+  },
+  {
+    "id": "c6_science_ch3_4_q18",
+    "qNum": 18,
+    "question": "Energy is stored in the food in the form of:",
+    "options": [
+      "Mineral",
+      "Calorie",
+      "Diet",
+      "Nutrients"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise A Q5 (p. 34)."
+  },
+  {
+    "id": "c6_science_ch3_4_q19",
+    "qNum": 19,
+    "question": "Carbohydrates are our main source of energy and consist of:",
+    "options": [
+      "Water and salt",
+      "Bile and mucus",
+      "Starch and sugar",
+      "Calcium and iron"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 25 explicitly states carbohydrates consist of starch and sugar."
+  },
+  {
+    "id": "c6_science_ch3_4_q20",
+    "qNum": 20,
+    "question": "Which unit is used on food labels and calorie-counter apps to express the energy content of food?",
+    "options": [
+      "Calorie",
+      "Pascal",
+      "Decibel",
+      "Volt"
+    ],
+    "answerIndex": 0,
+    "reason": "pp. 28, 34 link calories to food energy and tracking."
+  },
+  {
+    "id": "c6_science_ch3_4_q21",
+    "qNum": 21,
+    "question": "The brain is the only ____ -dependent organ in the human body.",
+    "options": [
+      "Fiber",
+      "Calcium",
+      "Vitamin D",
+      "Carbohydrate"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim from p. 25 DO YOU KNOW? and tested in ETEA PET Malakand Ph. 2 (2025) #51."
+  },
+  {
+    "id": "c6_science_ch3_4_q22",
+    "qNum": 22,
+    "question": "Carbohydrate is called the fuel of the body. Which is the only carbohydrate-dependent organ in the human body?",
+    "options": [
+      "Gall bladder",
+      "Skin",
+      "Brain",
+      "Kidney"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim ETEA DM Malakand Ph. 2 (2025) #23 from p. 25 DO YOU KNOW?."
+  },
+  {
+    "id": "c6_science_ch3_4_q23",
+    "qNum": 23,
+    "question": "Which group of foods is listed in Figure 3.3 as rich sources of carbohydrates?",
+    "options": [
+      "Only fish oil and egg shells",
+      "Olive oil, butter, and ghee only",
+      "Salt, water, and baking soda",
+      "Rice, bread, grains, and fruits"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 25 lists rice, bread, grains, and fruits as carbohydrate sources."
+  },
+  {
+    "id": "c6_science_ch3_4_q24",
+    "qNum": 24,
+    "question": "According to p. 25, a deficiency of carbohydrates in the diet can lead to:",
+    "options": [
+      "Headache, fatigue, weakness, and stopped body growth",
+      "Bleeding gums and rickets",
+      "Goitre and night blindness",
+      "Osteoporosis and brittle enamel"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 25 lists headache, fatigue, weakness, and stopping of body growth for carbohydrate deficiency."
+  },
+  {
+    "id": "c6_science_ch3_4_q25",
+    "qNum": 25,
+    "question": "Carbohydrate is a rich source of:",
+    "options": [
+      "Tooth enamel",
+      "Haemoglobin",
+      "Blood clotting factor",
+      "Energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim ETEA PET (27-03-2022) #87; p. 25 states carbohydrates are the main source of energy."
+  },
+  {
+    "id": "c6_science_ch3_4_q26",
+    "qNum": 26,
+    "question": "Just as petrol acts as fuel for a car, ____ act as the main fuel for the human body.",
+    "options": [
+      "Water",
+      "Minerals",
+      "Carbohydrates",
+      "Vitamins"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 25 & Exercise Q4: carbohydrates are the fuel of the body."
+  },
+  {
+    "id": "c6_science_ch3_4_q27",
+    "qNum": 27,
+    "question": "A marathon runner eats bread and fruit before a race mainly to obtain quick:",
+    "options": [
+      "Calories (energy) from carbohydrates",
+      "Calcium for blood clotting",
+      "Iron for red pigment",
+      "Fiber for constipation"
+    ],
+    "answerIndex": 0,
+    "reason": "Bread and fruits provide carbohydrates (starch and sugar), the body's main fuel (p. 25)."
+  },
+  {
+    "id": "c6_science_ch3_4_q28",
+    "qNum": 28,
+    "question": "A student skips breakfast and feels a headache, fatigue, and weakness by mid-morning. Which nutrient shortage best explains these symptoms according to p. 25?",
+    "options": [
+      "Carbohydrates",
+      "Calcium",
+      "Vitamin K",
+      "Vitamin D"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 25 explicitly links carbohydrate deficiency to headache, fatigue, and weakness."
+  },
+  {
+    "id": "c6_science_ch3_4_q29",
+    "qNum": 29,
+    "question": "Which two forms of carbohydrates are named in the textbook description on p. 25?",
+    "options": [
+      "Iron and sodium",
+      "Oil and wax",
+      "Pepsin and bile",
+      "Starch and sugar"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 25: carbohydrates consist of starch and sugar."
+  },
+  {
+    "id": "c6_science_ch3_4_q30",
+    "qNum": 30,
+    "question": "Which of the following is NOT a symptom of carbohydrate deficiency listed on p. 25?",
+    "options": [
+      "Headache",
+      "Fatigue",
+      "Bleeding gums",
+      "Weakness"
+    ],
+    "answerIndex": 2,
+    "reason": "Bleeding gums is a symptom of Scurvy (Vitamin C deficiency, p. 27), not carbohydrate deficiency."
+  },
+  {
+    "id": "c6_science_ch3_4_q31",
+    "qNum": 31,
+    "question": "Which of the nutrient is helpful for making new cells in the body?",
+    "options": [
+      "Protein",
+      "Carbohydrates",
+      "Fats",
+      "Fiber"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Exercise A Q3 (p. 34): Protein makes new body cells and muscles (p. 26)."
+  },
+  {
+    "id": "c6_science_ch3_4_q32",
+    "qNum": 32,
+    "question": "Meat and fish are good source of:",
+    "options": [
+      "Protein",
+      "Carbohydrates",
+      "Fats",
+      "Fiber"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Exercise A Q6 (p. 34): meat and fish are rich protein sources (p. 26)."
+  },
+  {
+    "id": "c6_science_ch3_4_q33",
+    "qNum": 33,
+    "question": "Which type of food is called body building food?",
+    "options": [
+      "Carbohydrate",
+      "Protein",
+      "Fats",
+      "Minerals"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise A Q9 (p. 35): Protein is called body-building food."
+  },
+  {
+    "id": "c6_science_ch3_4_q34",
+    "qNum": 34,
+    "question": "Which food group provides good quality proteins containing all essential nutrients for body building?",
+    "options": [
+      "Only table salt and water",
+      "Animal foods such as meat, fish, poultry, eggs, and dairy",
+      "Only vegetable cooking oil",
+      "Only refined sugar and soft drinks"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 26 DO YOU KNOW? & Stop and Check: animal foods have more protein and all essential nutrients."
+  },
+  {
+    "id": "c6_science_ch3_4_q35",
+    "qNum": 35,
+    "question": "Why do we need proteins in our diet?",
+    "options": [
+      "To absorb sunlight in the skin",
+      "To build and repair body cells, muscles, tissues, hormones, and enzymes",
+      "To keep the lining of the mouth wet",
+      "To act as the sole source of dietary fiber"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 26: proteins make body cells, muscles, tissues, hormones, and enzymes."
+  },
+  {
+    "id": "c6_science_ch3_4_q36",
+    "qNum": 36,
+    "question": "From the Unit 3 D.1 Protein Content Table (Egg 6 g, Peas 4 g, Spinach 3 g, Walnuts 4 g, Yogurt 11 g, Pumpkin Seeds 9 g), which food contains the highest protein per listed serving?",
+    "options": [
+      "Yogurt (1 cup = 11 g)",
+      "Pumpkin Seeds (1 oz = 9 g)",
+      "Egg (1 egg = 6 g)",
+      "Walnuts (1 oz = 4 g)"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 35 D.1(a): Yogurt (1 cup) has 11 g protein, the highest in the table."
+  },
+  {
+    "id": "c6_science_ch3_4_q37",
+    "qNum": 37,
+    "question": "Besides making body cells and muscles, proteins are also used by the body to make:",
+    "options": [
+      "Starch granules in roots",
+      "Sunlight energy",
+      "Cellulose cell walls",
+      "Body tissues, hormones, and enzymes"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 26 explicitly lists body tissues, hormones, and enzymes."
+  },
+  {
+    "id": "c6_science_ch3_4_q38",
+    "qNum": 38,
+    "question": "Which pair consists strictly of PLANT sources of protein listed on p. 26?",
+    "options": [
+      "Meat and butter",
+      "Fish and chicken",
+      "Lentils and beans",
+      "Egg and milk"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 26 lists lentils, beans, nuts, seeds, whole grains, and vegetables as plant protein sources."
+  },
+  {
+    "id": "c6_science_ch3_4_q39",
+    "qNum": 39,
+    "question": "When a body has insufficient carbohydrates and fats, proteins can also act as a:",
+    "options": [
+      "Replacement for water",
+      "Fuel source when needed",
+      "Source of dietary fiber",
+      "Source of calcium enamel"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 26 states proteins also serve as a fuel source when needed."
+  },
+  {
+    "id": "c6_science_ch3_4_q40",
+    "qNum": 40,
+    "question": "Kwashiorkor and marasmus are deficiency diseases caused by a lack of:",
+    "options": [
+      "Protein",
+      "Iron",
+      "Fiber",
+      "Vitamin A"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim ETEA PST Southern Districts / Bannu (2025) #26 and p. 26."
+  },
+  {
+    "id": "c6_science_ch3_4_q41",
+    "qNum": 41,
+    "question": "What happens to a growing child who does not get enough protein in their diet?",
+    "options": [
+      "Increased haemoglobin levels",
+      "Improved night vision and stronger teeth",
+      "Only faster wound healing",
+      "Slow growth, swelling, fatty liver, skin damage, hair discolouration, and more infections"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 26 lists all of these exact consequences of protein deficiency."
+  },
+  {
+    "id": "c6_science_ch3_4_q42",
+    "qNum": 42,
+    "question": "According to the D.1 table (Spinach: ½ cup = 3 g protein), how much protein is in 1 full cup of spinach?",
+    "options": [
+      "3 g",
+      "9 g",
+      "6 g",
+      "1.5 g"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 35 D.1(b): 1 cup = 2 × ½ cup = 2 × 3 g = 6 g."
+  },
+  {
+    "id": "c6_science_ch3_4_q43",
+    "qNum": 43,
+    "question": "How do animal proteins compare with plant proteins according to p. 26?",
+    "options": [
+      "Animal proteins contain no essential nutrients",
+      "Animal foods contain more protein and all essential nutrients; plant proteins are more effective when eaten together",
+      "Plant foods contain zero protein",
+      "Plant foods contain more protein than all animal foods"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 26 DO YOU KNOW? compares animal vs. plant proteins directly."
+  },
+  {
+    "id": "c6_science_ch3_4_q44",
+    "qNum": 44,
+    "question": "Kwashiorkor is a severe childhood malnutrition disorder caused by:",
+    "options": [
+      "Protein deficiency",
+      "Calcium excess",
+      "Vitamin C excess",
+      "Water excess"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim ETEA PST CBT (06-12-2025) C24 and p. 26."
+  },
+  {
+    "id": "c6_science_ch3_4_q45",
+    "qNum": 45,
+    "question": "After a sports injury that tears muscle fibres, which nutrient is most essential for building new muscle cells to repair the damage?",
+    "options": [
+      "Fiber",
+      "Vitamin D",
+      "Sugar",
+      "Protein"
+    ],
+    "answerIndex": 3,
+    "reason": "Proteins build and repair body cells and muscles (pp. 26, 36)."
+  },
+  {
+    "id": "c6_science_ch3_4_q46",
+    "qNum": 46,
+    "question": "Which of the following is NOT listed as a protein-rich food in Figure 3.4?",
+    "options": [
+      "Lentils",
+      "Eggs",
+      "Refined table sugar",
+      "Chicken"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 3.4 shows chicken, lentils, fish, meat, egg, nuts, and beans; sugar is a carbohydrate."
+  },
+  {
+    "id": "c6_science_ch3_4_q47",
+    "qNum": 47,
+    "question": "Which pairing of nutrient and nickname is completely accurate?",
+    "options": [
+      "Water = fuel of the body; Fiber = protein",
+      "Carbohydrates = fuel of the body; Proteins = body-building food",
+      "Carbohydrates = body-building food; Proteins = trace mineral",
+      "Fats = micronutrient; Vitamins = body-building food"
+    ],
+    "answerIndex": 1,
+    "reason": "pp. 25–26 & Ex. Q4, Q9."
+  },
+  {
+    "id": "c6_science_ch3_4_q48",
+    "qNum": 48,
+    "question": "A vegetarian family wants to get effective plant proteins. What advice from p. 26 should they follow?",
+    "options": [
+      "Combine different plant protein sources (such as beans, lentils, grains, seeds, and nuts) together",
+      "Eat only one vegetable all week",
+      "Avoid all beans and lentils",
+      "Replace plant foods with plain oil"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 26: plant proteins are more effective when used together."
+  },
+  {
+    "id": "c6_science_ch3_4_q49",
+    "qNum": 49,
+    "question": "Which of the following is NOT a consequence of protein deficiency listed on p. 26?",
+    "options": [
+      "Discolouration of hair",
+      "Swelling and slow growth",
+      "Fatty liver",
+      "Scurvy with bleeding gums"
+    ],
+    "answerIndex": 3,
+    "reason": "Scurvy is caused by Vitamin C deficiency (p. 27), not protein deficiency."
+  },
+  {
+    "id": "c6_science_ch3_4_q50",
+    "qNum": 50,
+    "question": "Using the D.1 table (1 egg = 6 g; 1 oz walnuts = 4 g), how much protein is in 5 eggs and ½ oz of walnuts respectively?",
+    "options": [
+      "11 g and 2 g",
+      "25 g and 4 g",
+      "30 g and 2 g",
+      "30 g and 8 g"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 35 D.1(c–d): 5 × 6 g = 30 g; ½ × 4 g = 2 g."
+  },
+  {
+    "id": "c6_science_ch3_4_q51",
+    "qNum": 51,
+    "question": "Using the D.1 table (Yogurt 1 cup = 11 g; Pumpkin seeds 1 oz = 9 g), what is the total protein in a snack of 1 cup yogurt plus 1 oz pumpkin seeds?",
+    "options": [
+      "15 g",
+      "20 g",
+      "18 g",
+      "11 g"
+    ],
+    "answerIndex": 1,
+    "reason": "11 g + 9 g = 20 g from the p. 35 protein content table."
+  },
+  {
+    "id": "c6_science_ch3_4_q52",
+    "qNum": 52,
+    "question": "In Activity 3.1 (fat detection test), which two liquids are added in sequence to the crushed food sample in a test tube?",
+    "options": [
+      "Ethanol first, then water",
+      "Milk first, then lemon juice",
+      "Saliva first, then iodine",
+      "Vinegar first, then oil"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 28 Activity 3.1: crush food → add ethanol above food level → shake well → add water."
+  },
+  {
+    "id": "c6_science_ch3_4_q53",
+    "qNum": 53,
+    "question": "What observation in Activity 3.1 confirms that fats are present in the tested food sample?",
+    "options": [
+      "The test tube freezes solid",
+      "The liquid turns bright green",
+      "Gas bubbles violently explode out",
+      "A cloudy mixture appears after adding water"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 28 Activity 3.1: appearance of a cloudy mixture indicates fats are present."
+  },
+  {
+    "id": "c6_science_ch3_4_q54",
+    "qNum": 54,
+    "question": "Which group of foods is listed on p. 26 as rich sources of fats and oils?",
+    "options": [
+      "Watermelon and cucumber only",
+      "Table salt and drinking water",
+      "Seeds, nuts, eggs, dairy products, and olive oil",
+      "Only plain white rice and apple skin"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 26 Fig. 3.5 lists seeds, nuts, eggs, dairy products, and olive oil."
+  },
+  {
+    "id": "c6_science_ch3_4_q55",
+    "qNum": 55,
+    "question": "Which statement accurately describes the roles of fats and oils in the human body?",
+    "options": [
+      "They are only needed by elderly adults and never by young children",
+      "They are energy-rich, stored in the body, keep the body warm, and healthy fats improve brain function",
+      "They replace haemoglobin in red blood cells",
+      "They cannot be stored in the human body"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 26 lists all these roles, plus importance for growth of young children."
+  },
+  {
+    "id": "c6_science_ch3_4_q56",
+    "qNum": 56,
+    "question": "According to p. 26, a deficiency of fats in the diet can cause:",
+    "options": [
+      "Infections, and skin and hair problems",
+      "Night blindness only",
+      "Rickets and bent leg bones",
+      "Scurvy and bleeding gums"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 26: fat deficiency causes infections, skin and hair problems."
+  },
+  {
+    "id": "c6_science_ch3_4_q57",
+    "qNum": 57,
+    "question": "Why are fats especially noted on p. 26 as important for young children?",
+    "options": [
+      "They prevent milk teeth from ever falling out",
+      "They turn into vitamin C inside the mouth",
+      "They remove all water from the large intestine",
+      "They are energy-rich foods important for the growth of young children"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 26 explicitly states fats are important for the growth of young children."
+  },
+  {
+    "id": "c6_science_ch3_4_q58",
+    "qNum": 58,
+    "question": "A student crushes a peanut, shakes it with ethanol, and pours in water. A thick cloudy mixture forms. What does this prove?",
+    "options": [
+      "Peanuts lack any nutrients",
+      "Ethanol turned the peanut into protein",
+      "Peanuts contain fats/oils",
+      "Peanuts contain only water"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 3.1 (p. 28): a cloudy mixture confirms fat presence."
+  },
+  {
+    "id": "c6_science_ch3_4_q59",
+    "qNum": 59,
+    "question": "How do stored fats help a person living in a cold mountainous area of Khyber Pakhtunkhwa?",
+    "options": [
+      "Stored fats directly pump blood",
+      "Stored fats keep the body warm",
+      "Stored fats lower body temperature",
+      "Stored fats absorb sunlight to make glucose"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 26: fats are stored in the body and keep the body warm."
+  },
+  {
+    "id": "c6_science_ch3_4_q60",
+    "qNum": 60,
+    "question": "Which organ's function is specifically noted on p. 26 as being improved by healthy fats?",
+    "options": [
+      "Brain",
+      "Gall bladder",
+      "Rectum",
+      "Tooth enamel"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 26: healthy fats improve brain function."
+  },
+  {
+    "id": "c6_science_ch3_4_q61",
+    "qNum": 61,
+    "question": "If a food sample tested by Activity 3.1 stays completely clear after adding ethanol and water, what can be concluded?",
+    "options": [
+      "The sample contains high cholesterol",
+      "The water was too warm",
+      "The sample is 100% olive oil",
+      "Fats are absent or negligible in that sample"
+    ],
+    "answerIndex": 3,
+    "reason": "Absence of a cloudy emulsion indicates no detectable fat in the Activity 3.1 test (p. 28)."
+  },
+  {
+    "id": "c6_science_ch3_4_q62",
+    "qNum": 62,
+    "question": "Which of the following is NOT a function of fats and oils mentioned on p. 26?",
+    "options": [
+      "Improving brain function (healthy fats)",
+      "Keeping the body warm",
+      "Building tooth enamel directly",
+      "Storing energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Tooth enamel is built by calcium (p. 27), not fats."
+  },
+  {
+    "id": "c6_science_ch3_4_q63",
+    "qNum": 63,
+    "question": "Nasir developed asthma in childhood. His mother had a misconception that dairy products and carrots increase asthma attacks, so these should not be included in his diet. After few years he was unable to see in the dim light and had repeated fractures. It is due to",
+    "options": [
+      "deficiency of fibres.",
+      "deficiency of vitamin A and calcium.",
+      "deficiency of carbohydrates.",
+      "deficiency of proteins."
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise A Q2 (p. 34): carrots supply Vitamin A (night vision) and dairy supplies Calcium (bones)."
+  },
+  {
+    "id": "c6_science_ch3_4_q64",
+    "qNum": 64,
+    "question": "Vitamin C deficiency may lead to:",
+    "options": [
+      "Berry berry",
+      "Scurvy",
+      "Night blindness",
+      "Anaemia"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise A Q7 (p. 34): Vitamin C deficiency leads to Scurvy (p. 27)."
+  },
+  {
+    "id": "c6_science_ch3_4_q65",
+    "qNum": 65,
+    "question": "Which of the following disease causes the bleeding of gums?",
+    "options": [
+      "Anaemia",
+      "Scurvy",
+      "Rickets",
+      "Bruising"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise A Q10 (p. 35): Scurvy causes bleeding gums and slow wound healing (p. 27)."
+  },
+  {
+    "id": "c6_science_ch3_4_q66",
+    "qNum": 66,
+    "question": "Name two diseases caused by the deficiency of Vitamin A and Calcium respectively:",
+    "options": [
+      "Scurvy and Anaemia",
+      "Kwashiorkor and Marasmus",
+      "Night blindness (loss of vision) and Osteoporosis",
+      "Constipation and Diarrhoea"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 27 table: Vitamin A deficiency → loss of vision/night blindness; Calcium deficiency → osteoporosis/poor skeletal growth."
+  },
+  {
+    "id": "c6_science_ch3_4_q67",
+    "qNum": 67,
+    "question": "In Nasir's case (Exercise Q2), avoiding carrots specifically led to inability to see in dim light because carrots are a rich source of:",
+    "options": [
+      "Iron",
+      "Vitamin A",
+      "Protein",
+      "Vitamin D"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 27: Vitamin A improves night vision and eyesight; deficiency causes poor vision in dim light."
+  },
+  {
+    "id": "c6_science_ch3_4_q68",
+    "qNum": 68,
+    "question": "Deficiency of which vitamin causes bleeding gums and makes wounds take a longer time to heal?",
+    "options": [
+      "Vitamin C",
+      "Vitamin K",
+      "Vitamin A",
+      "Vitamin D"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim ETEA CT Malakand Ph. 1 (2025) #86 and p. 27 table."
+  },
+  {
+    "id": "c6_science_ch3_4_q69",
+    "qNum": 69,
+    "question": "Which foods listed on p. 27 should a person with Scurvy eat to recover?",
+    "options": [
+      "Only butter and fish oil",
+      "Only plain white rice",
+      "Only cooking oil and sugar",
+      "Citrus fruits and vegetables such as orange, mango, lemon, cabbage, and potato"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 27 lists citrus fruits and vegetables (orange, mango, lemon, cabbage, potato) as Vitamin C sources."
+  },
+  {
+    "id": "c6_science_ch3_4_q70",
+    "qNum": 70,
+    "question": "Besides improving night vision and eyesight, what other function of Vitamin A is listed on p. 27?",
+    "options": [
+      "Forms haemoglobin in RBCs",
+      "Keeps the mouth lining wet",
+      "Enhances immunity to infection",
+      "Clots blood after injury"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 27 table: Vitamin A improves night vision/eyesight and enhances immunity to infection."
+  },
+  {
+    "id": "c6_science_ch3_4_q71",
+    "qNum": 71,
+    "question": "Which vitamin makes bones and teeth strong and helps in the absorption of calcium?",
+    "options": [
+      "Vitamin K",
+      "Vitamin D",
+      "Vitamin A",
+      "Vitamin C"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 27 table: Vitamin D makes bones & teeth strong and helps absorb calcium."
+  },
+  {
+    "id": "c6_science_ch3_4_q72",
+    "qNum": 72,
+    "question": "A child's leg bones become weak and bent due to lack of sunlight and dairy products. Which disease is this?",
+    "options": [
+      "Rickets (Vitamin D deficiency)",
+      "Scurvy (Vitamin C deficiency)",
+      "Anaemia (Iron deficiency)",
+      "Kwashiorkor (Protein deficiency)"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 27 table: Vitamin D deficiency causes Rickets (bones become weak and bent)."
+  },
+  {
+    "id": "c6_science_ch3_4_q73",
+    "qNum": 73,
+    "question": "Which natural environmental source helps the human body obtain Vitamin D alongside dairy, eggs, liver, and fish oil?",
+    "options": [
+      "Rainwater",
+      "Sound waves",
+      "Wind",
+      "Sunlight"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 27 table explicitly includes sunlight as a Vitamin D source."
+  },
+  {
+    "id": "c6_science_ch3_4_q74",
+    "qNum": 74,
+    "question": "Which vitamin is often added to fruit juices for extra nutrition and skin/immune support?",
+    "options": [
+      "Iron",
+      "Vitamin K",
+      "Vitamin C",
+      "Calcium"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim ETEA CT CBT Mardan & Hazara (11-08-2025) C5; citrus juices are rich in Vitamin C (p. 27)."
+  },
+  {
+    "id": "c6_science_ch3_4_q75",
+    "qNum": 75,
+    "question": "Which set of foods listed on p. 27 provides Vitamin A?",
+    "options": [
+      "Table salt and pure water",
+      "Vegetables, fruits, egg yolk, and butter",
+      "Only white bread and sugar",
+      "Only vinegar and soda"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 27 table: Vitamin A sources = vegetables, fruits, egg yolk, butter."
+  },
+  {
+    "id": "c6_science_ch3_4_q76",
+    "qNum": 76,
+    "question": "Which vitamin is specifically described on p. 27 as good for skin and helping damaged skin heal quickly?",
+    "options": [
+      "Vitamin C",
+      "Vitamin A",
+      "Iron",
+      "Vitamin D"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 27 table: Vitamin C is good for skin and helps heal quickly if damaged."
+  },
+  {
+    "id": "c6_science_ch3_4_q77",
+    "qNum": 77,
+    "question": "Which vitamin–deficiency pair is INCORRECT?",
+    "options": [
+      "Vitamin D — Rickets",
+      "Vitamin A — Night blindness",
+      "Vitamin C — Scurvy",
+      "Vitamin D — Scurvy"
+    ],
+    "answerIndex": 3,
+    "reason": "Vitamin D deficiency causes Rickets; Scurvy is caused by Vitamin C deficiency (p. 27)."
+  },
+  {
+    "id": "c6_science_ch3_4_q78",
+    "qNum": 78,
+    "question": "A person living indoors all winter avoids fish oil, eggs, and dairy. Even if they take calcium tablets, why might their bones still stay weak?",
+    "options": [
+      "Without Vitamin A, calcium turns into fat",
+      "Without fiber, calcium evaporates",
+      "Without Vitamin D, the body cannot properly absorb calcium",
+      "Without starch, bones dissolve"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 27: Vitamin D helps in the absorption of calcium."
+  },
+  {
+    "id": "c6_science_ch3_4_q79",
+    "qNum": 79,
+    "question": "Which surprising non-citrus vegetable is explicitly listed as a Vitamin C source on p. 27?",
+    "options": [
+      "Fish oil",
+      "Potato (and cabbage)",
+      "Egg yolk",
+      "Butter"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 27 lists citrus fruits & vegetables: orange, mango, lemon, cabbage, potato."
+  },
+  {
+    "id": "c6_science_ch3_4_q80",
+    "qNum": 80,
+    "question": "Which four functions are performed by the mineral Calcium according to p. 27?",
+    "options": [
+      "Makes bones, makes tooth enamel, helps blood clotting, and controls muscle contraction",
+      "Produces saliva, makes cellulose, digests fat, and cures rickets",
+      "Carries oxygen, prevents scurvy, digests starch, and stores bile",
+      "Makes haemoglobin, cures night blindness, warms body, and prevents constipation"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 27 table lists all four exact Calcium functions."
+  },
+  {
+    "id": "c6_science_ch3_4_q81",
+    "qNum": 81,
+    "question": "A deficiency of Calcium leads to:",
+    "options": [
+      "Anaemia and pale complexion",
+      "Scurvy and bleeding gums",
+      "Night blindness",
+      "Poor skeletal growth, osteoporosis, and weak bones and teeth"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 27 table: Calcium deficiency → poor skeletal growth, osteoporosis, weak bones & teeth."
+  },
+  {
+    "id": "c6_science_ch3_4_q82",
+    "qNum": 82,
+    "question": "Which foods are listed on p. 27 as rich sources of Calcium?",
+    "options": [
+      "Only refined sugar and rice",
+      "Only olive oil and watermelon",
+      "Dairy products, green vegetables (spinach), and eggs",
+      "Only citrus lemons and oranges"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 27 table: Calcium sources = dairy products, green vegetables (spinach), eggs."
+  },
+  {
+    "id": "c6_science_ch3_4_q83",
+    "qNum": 83,
+    "question": "What is the primary role of the mineral Iron in the human body?",
+    "options": [
+      "Digestion of starch in the mouth",
+      "Formation of haemoglobin to transport oxygen in the blood",
+      "Formation of tooth enamel",
+      "Clotting of blood at wounds"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 27 table: Iron forms haemoglobin and transports oxygen in blood."
+  },
+  {
+    "id": "c6_science_ch3_4_q84",
+    "qNum": 84,
+    "question": "A student feels constant weakness, fatigue, and has a pale complexion. According to p. 27, which mineral deficiency and disease are indicated?",
+    "options": [
+      "Iron deficiency causing Anaemia",
+      "Calcium deficiency causing Rickets",
+      "Vitamin A deficiency causing Scurvy",
+      "Fiber deficiency causing Kwashiorkor"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 27 table: Iron deficiency causes Anaemia, weakness, fatigue, and pale complexion."
+  },
+  {
+    "id": "c6_science_ch3_4_q85",
+    "qNum": 85,
+    "question": "Haemoglobin (Hb) is a ____ found in ____ that carries oxygen and gives blood its red colour.",
+    "options": [
+      "fat; bone marrow",
+      "vitamin; stomach acid",
+      "carbohydrate; white blood cells",
+      "protein; red blood cells"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 27 DO YOU KNOW?: Haemoglobin is a protein in red blood cells that carries oxygen and gives blood its red colour."
+  },
+  {
+    "id": "c6_science_ch3_4_q86",
+    "qNum": 86,
+    "question": "Which group of foods is listed on p. 27 as rich sources of Iron?",
+    "options": [
+      "Only white sugar and sodas",
+      "Only butter, milk, and sunlight",
+      "Liver, meat, fish, eggs, nuts, whole cereals, and green vegetables",
+      "Only cucumber and watermelon"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 27 table lists liver, meat, fish, eggs, nuts, whole cereals, and green vegetables."
+  },
+  {
+    "id": "c6_science_ch3_4_q87",
+    "qNum": 87,
+    "question": "According to p. 27 DO YOU KNOW?, haemoglobin (Hb) levels in humans:",
+    "options": [
+      "Are identical in every human on Earth",
+      "Vary from person to person",
+      "Are always zero in children",
+      "Depend only on eye colour"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 27 explicitly notes Hb levels vary from person to person."
+  },
+  {
+    "id": "c6_science_ch3_4_q88",
+    "qNum": 88,
+    "question": "Which mineral helps in blood clotting and muscle contraction, while which mineral helps transport oxygen?",
+    "options": [
+      "Calcium; Iron",
+      "Sodium; Potassium",
+      "Vitamin C; Vitamin D",
+      "Iron; Calcium"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 27: Calcium aids blood clotting & muscle contraction; Iron forms haemoglobin for oxygen transport."
+  },
+  {
+    "id": "c6_science_ch3_4_q89",
+    "qNum": 89,
+    "question": "Which of the following is NOT a function of Calcium listed on p. 27?",
+    "options": [
+      "Controlling muscle contraction",
+      "Making enamel of teeth",
+      "Clotting of blood",
+      "Transporting oxygen via haemoglobin"
+    ],
+    "answerIndex": 3,
+    "reason": "Oxygen transport via haemoglobin is the role of Iron (p. 27)."
+  },
+  {
+    "id": "c6_science_ch3_4_q90",
+    "qNum": 90,
+    "question": "Which food appears as a source of BOTH Calcium and Iron in the p. 27 table?",
+    "options": [
+      "Sunlight and butter",
+      "Lemon and mango",
+      "Green vegetables and eggs",
+      "Olive oil and sugar"
+    ],
+    "answerIndex": 2,
+    "reason": "Both green vegetables and eggs appear in both the Calcium and Iron rows on p. 27."
+  },
+  {
+    "id": "c6_science_ch3_4_q91",
+    "qNum": 91,
+    "question": "Why does a person with Anaemia experience fatigue and weakness?",
+    "options": [
+      "Too much vitamin C thins the bones",
+      "Less iron means less haemoglobin, so less oxygen is transported in the blood",
+      "Excess fiber stops stomach acid",
+      "Too much calcium blocks muscle movement"
+    ],
+    "answerIndex": 1,
+    "reason": "Iron forms haemoglobin that carries oxygen; low iron causes anaemia, weakness, and fatigue (p. 27)."
+  },
+  {
+    "id": "c6_science_ch3_4_q92",
+    "qNum": 92,
+    "question": "Which list gives four good sources of dietary fiber?",
+    "options": [
+      "Fruits, vegetables, whole grains, and beans/lentils",
+      "Table salt, soda, sugar, and water",
+      "Butter, olive oil, ghee, and cream",
+      "Meat, fish, chicken, and egg yolk"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 28 & p. 30: fiber comes mostly from fruits, vegetables, whole grains, and beans/lentils."
+  },
+  {
+    "id": "c6_science_ch3_4_q93",
+    "qNum": 93,
+    "question": "In Activity 3.2 (role play on preparing an ideal meal), who advises the King or Queen alongside the chefs?",
+    "options": [
+      "Only a carpenter and plumber",
+      "Only a magician",
+      "No advisors are involved",
+      "5–6 advisors including a fitness instructor, mother, and doctor"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 29 Activity 3.2 specifies 5–6 advisors (fitness instructor, mother, doctor) + chefs."
+  },
+  {
+    "id": "c6_science_ch3_4_q94",
+    "qNum": 94,
+    "question": "What is the main role of dietary fiber in the human body according to p. 28?",
+    "options": [
+      "Forms tooth enamel",
+      "Produces haemoglobin",
+      "Keeps the intestine healthy and working properly",
+      "Provides the main fuel for the brain"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 28: fiber keeps the intestine healthy and working properly."
+  },
+  {
+    "id": "c6_science_ch3_4_q95",
+    "qNum": 95,
+    "question": "In Activity 3.2, why would the doctor and fitness instructor advise including fruits, vegetables, and water in the King's meal?",
+    "options": [
+      "To prevent digestion",
+      "To supply fiber, vitamins, minerals, and hydration for a truly balanced diet",
+      "To eliminate all proteins from the palace",
+      "To make the meal consist solely of fats"
+    ],
+    "answerIndex": 1,
+    "reason": "An ideal meal balances all seven nutrients (pp. 24, 29)."
+  },
+  {
+    "id": "c6_science_ch3_4_q96",
+    "qNum": 96,
+    "question": "According to p. 28, a deficiency of fiber in the diet can cause which four problems?",
+    "options": [
+      "Constipation, bloating, diabetes, and high cholesterol level",
+      "Rickets, scurvy, anaemia, and goitre",
+      "Night blindness, fractures, kwashiorkor, and marasmus",
+      "Asthma, fever, toothache, and earache"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 28 explicitly lists constipation, bloating, diabetes, and high cholesterol level."
+  },
+  {
+    "id": "c6_science_ch3_4_q97",
+    "qNum": 97,
+    "question": "Which calorie-counter app is named in the DO YOU KNOW? box on p. 28 alongside keeping a food diary?",
+    "options": [
+      "MyMap",
+      "MyCalc",
+      "MyClock",
+      "MyPlate"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 28 DO YOU KNOW?: keeping a food diary is important; MyPlate calorie counter app tracks calories."
+  },
+  {
+    "id": "c6_science_ch3_4_q98",
+    "qNum": 98,
+    "question": "Which set correctly lists the functions of water in the human body described on p. 29?",
+    "options": [
+      "Causes constipation and bloating",
+      "Builds tooth enamel and makes red blood pigment",
+      "Main component of blood, keeps mouth lining wet, transports nutrients, and removes toxic material",
+      "Stores energy like fats and digests proteins"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 29 lists all four functions of water."
+  },
+  {
+    "id": "c6_science_ch3_4_q99",
+    "qNum": 99,
+    "question": "Which two water-rich foods are specifically named on p. 29?",
+    "options": [
+      "Walnuts and pumpkin seeds",
+      "Cucumber and watermelon",
+      "Dry bread and butter",
+      "Eggs and lentils"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 29 specifically names cucumber and watermelon as water-rich foods."
+  },
+  {
+    "id": "c6_science_ch3_4_q100",
+    "qNum": 100,
+    "question": "How does human survival without food compare to survival without water?",
+    "options": [
+      "We can live without food for many days, but we cannot live without water",
+      "Neither food nor water is needed for a month",
+      "Water is only needed during winter",
+      "We can live longer without water than without food"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 29: humans can live without food for many days, but cannot live without water."
+  },
+  {
+    "id": "c6_science_ch3_4_q101",
+    "qNum": 101,
+    "question": "A person suffers from chronic constipation and bloating. Increasing which nutrient from fruits and vegetables will directly help?",
+    "options": [
+      "Sugar",
+      "Butter",
+      "Salt",
+      "Fiber"
+    ],
+    "answerIndex": 3,
+    "reason": "Fiber prevents constipation and bloating and keeps the intestine working properly (p. 28)."
+  },
+  {
+    "id": "c6_science_ch3_4_q102",
+    "qNum": 102,
+    "question": "If a chef in Activity 3.2 wants to add hydrating foods to a summer royal menu, which textbook pair fits best?",
+    "options": [
+      "Fried chips and soda",
+      "Dry crackers and salt",
+      "Cucumber and watermelon",
+      "Only butter and oil"
+    ],
+    "answerIndex": 2,
+    "reason": "Cucumber and watermelon are the textbook's water-rich foods (p. 29)."
+  },
+  {
+    "id": "c6_science_ch3_4_q103",
+    "qNum": 103,
+    "question": "Which essential nutrient is the main component of human blood?",
+    "options": [
+      "Starch",
+      "Water",
+      "Vitamin D",
+      "Fiber"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 29: water is the main component of blood."
+  },
+  {
+    "id": "c6_science_ch3_4_q104",
+    "qNum": 104,
+    "question": "Which condition is NOT listed on p. 28 as a consequence of fiber deficiency?",
+    "options": [
+      "Night blindness",
+      "High cholesterol level",
+      "Constipation",
+      "Bloating"
+    ],
+    "answerIndex": 0,
+    "reason": "Night blindness is caused by Vitamin A deficiency (p. 27), not fiber deficiency."
+  },
+  {
+    "id": "c6_science_ch3_4_q105",
+    "qNum": 105,
+    "question": "How do macronutrients differ from micronutrients according to p. 30?",
+    "options": [
+      "Macronutrients are vitamins and minerals; micronutrients are water and fiber",
+      "Micronutrients are needed in kilograms daily; macronutrients in traces",
+      "There is no difference in required quantity",
+      "Macronutrients (carbs, fats, proteins) are needed in large amounts; micronutrients (vitamins, minerals) are needed in small/trace amounts"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 30 DO YOU KNOW?: macronutrients = largest amounts (carbs, fats, proteins); micronutrients = small amounts (vitamins, minerals)."
+  },
+  {
+    "id": "c6_science_ch3_4_q106",
+    "qNum": 106,
+    "question": "Which three nutrients are classified as macronutrients on p. 30?",
+    "options": [
+      "Calcium, iron, and sodium",
+      "Vitamin A, C, and D",
+      "Carbohydrates, fats, and proteins",
+      "Vitamins, minerals, and water"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 30 DO YOU KNOW?: carbohydrates, fat, and protein are macronutrients."
+  },
+  {
+    "id": "c6_science_ch3_4_q107",
+    "qNum": 107,
+    "question": "According to the chemical composition table on p. 30, which element is present in Proteins in addition to Carbon, Hydrogen, and Oxygen?",
+    "options": [
+      "Calcium",
+      "Nitrogen",
+      "Iron",
+      "Sodium"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 30 table: Proteins = C, H, O, Nitrogen."
+  },
+  {
+    "id": "c6_science_ch3_4_q108",
+    "qNum": 108,
+    "question": "According to the p. 30 table, what is the recommended daily percentage and gram amount for Carbohydrates?",
+    "options": [
+      "45–55% (130 g)",
+      "20–35% (46–56 g)",
+      "20–35% (12 g)",
+      "Traces only"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 30 table: Carbohydrates = 45–55% (130 g)."
+  },
+  {
+    "id": "c6_science_ch3_4_q109",
+    "qNum": 109,
+    "question": "According to the p. 30 table, what is the recommended daily percentage and gram amount for Proteins?",
+    "options": [
+      "20–35% (12 g)",
+      "Traces only",
+      "45–55% (130 g)",
+      "20–35% (46–56 g)"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 30 table: Proteins = 20–35% (46–56 g)."
+  },
+  {
+    "id": "c6_science_ch3_4_q110",
+    "qNum": 110,
+    "question": "According to the p. 30 table, what daily value is printed for Fats?",
+    "options": [
+      "Traces only",
+      "45–55% (130 g)",
+      "20–35% (12 g)",
+      "20–35% (46–56 g)"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 30 table prints 20–35% (12 g) for Fats."
+  },
+  {
+    "id": "c6_science_ch3_4_q111",
+    "qNum": 111,
+    "question": "In what daily quantities are Vitamins and Minerals required according to the p. 30 table?",
+    "options": [
+      "130 g each",
+      "Traces",
+      "46–56 g each",
+      "45–55% of diet"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 30 table lists 'Traces' for both Vitamins and Minerals."
+  },
+  {
+    "id": "c6_science_ch3_4_q112",
+    "qNum": 112,
+    "question": "How is the chemical composition of Minerals described in the p. 30 table?",
+    "options": [
+      "Single element or compound (e.g., Sodium, Calcium, Potassium, Iron)",
+      "Only Nitrogen and Oxygen",
+      "Starch and sugar chains",
+      "Only Carbon and Hydrogen"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 30 table: Minerals = single element or compound (e.g., Sodium, Calcium, Potassium, Iron)."
+  },
+  {
+    "id": "c6_science_ch3_4_q113",
+    "qNum": 113,
+    "question": "Even though micronutrients are needed in small amounts, why are they essential according to p. 30?",
+    "options": [
+      "They are the only source of nitrogen",
+      "They provide 55% of daily calories",
+      "They replace water in blood",
+      "They are vital to healthy development, disease prevention, and well-being"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 30 DO YOU KNOW?: micronutrients are vital to healthy development, disease prevention, and well-being."
+  },
+  {
+    "id": "c6_science_ch3_4_q114",
+    "qNum": 114,
+    "question": "Which of the following is NOT a macronutrient?",
+    "options": [
+      "Carbohydrates",
+      "Proteins",
+      "Vitamin C",
+      "Fats"
+    ],
+    "answerIndex": 2,
+    "reason": "Vitamins (such as Vitamin C) and minerals are micronutrients (p. 30)."
+  },
+  {
+    "id": "c6_science_ch3_4_q115",
+    "qNum": 115,
+    "question": "Which two macronutrients share the exact same three chemical elements (C, H, O) in the p. 30 table?",
+    "options": [
+      "Proteins and Carbohydrates",
+      "Carbohydrates and Fats",
+      "Minerals and Fats",
+      "Proteins and Minerals"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 30 table: Carbohydrates (C, H, O) and Fats (C, H, O); Proteins also contain Nitrogen."
+  },
+  {
+    "id": "c6_science_ch3_4_q116",
+    "qNum": 116,
+    "question": "Which four example minerals are named in the chemical composition column of the p. 30 table?",
+    "options": [
+      "Sodium, Calcium, Potassium, and Iron",
+      "Starch, Sugar, Oil, and Fiber",
+      "Carbon, Hydrogen, Oxygen, and Nitrogen",
+      "Vitamin A, C, D, and K"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 30 table names Sodium, Calcium, Potassium, and Iron."
+  },
+  {
+    "id": "c6_science_ch3_4_q117",
+    "qNum": 117,
+    "question": "Which chemical elements are printed for Vitamins in the p. 30 table?",
+    "options": [
+      "Sodium and Iron only",
+      "Nitrogen only",
+      "Calcium and Potassium only",
+      "C, H, O"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 30 table prints C, H, O for Vitamins."
+  },
+  {
+    "id": "c6_science_ch3_4_q118",
+    "qNum": 118,
+    "question": "In Activity 3.3 ('Letter of the Week'), which three healthy foods are given as examples for the letter 'M'?",
+    "options": [
+      "Macaroni, milkshake, and muffin",
+      "Mint, mustard, and molasses",
+      "Mushroom, milk, and mango",
+      "Meatloaf, mayonnaise, and marshmallow"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 31 Activity 3.3 gives the example 'M': mushroom, milk, mango."
+  },
+  {
+    "id": "c6_science_ch3_4_q119",
+    "qNum": 119,
+    "question": "Which five food groups make up 'My Healthy Plate' in Activity 3.4?",
+    "options": [
+      "Water, Tea, Coffee, Juice, and Soda",
+      "Fruits, Vegetables, Grains, Protein, and Dairy",
+      "Sweets, Oils, Sodas, Chips, and Cakes",
+      "Salt, Sugar, Pepper, Vinegar, and Oil"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 32 Activity 3.4 lists Fruits, Vegetables, Grains, Protein, and Dairy."
+  },
+  {
+    "id": "c6_science_ch3_4_q120",
+    "qNum": 120,
+    "question": "Which set of habits best follows the 7 guidelines on p. 31 for having a balanced diet?",
+    "options": [
+      "Eat colourful fruits/vegetables, include proteins and milk, drink plenty of water, avoid fast food & excess fat, and never cut out a food group",
+      "Cut out carbohydrates completely and eat only meat",
+      "Replace water with fast food and sugary drinks",
+      "Eat only dairy products every day"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 31 lists all 7 balanced-diet guidelines."
+  },
+  {
+    "id": "c6_science_ch3_4_q121",
+    "qNum": 121,
+    "question": "What is the educational purpose of Activity 3.3 ('Letter of the Week') on p. 31?",
+    "options": [
+      "Limiting meals to only one nutrient per week",
+      "Testing foods for fats with ethanol",
+      "Eliminating all foods starting with the letter M",
+      "Encouraging students to explore a wider variety of healthy foods from different food groups"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 3.3 encourages variety in healthy eating (p. 31)."
+  },
+  {
+    "id": "c6_science_ch3_4_q122",
+    "qNum": 122,
+    "question": "In Activity 3.4, students plan their Healthy Plate across which three daily meals?",
+    "options": [
+      "Only Dessert",
+      "Only Midnight snacks",
+      "Breakfast, Lunchbox, and Dinner",
+      "Only Sunday feasts"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 32 Activity 3.4 has columns for Breakfast, Lunchbox, and Dinner."
+  },
+  {
+    "id": "c6_science_ch3_4_q123",
+    "qNum": 123,
+    "question": "Why does p. 31 specifically recommend including milk in a balanced diet?",
+    "options": [
+      "Milk is the only source of dietary fiber",
+      "Milk is a good source of Calcium and Vitamin D",
+      "Milk contains no water",
+      "Milk replaces all vegetables"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 31 explicitly states milk is a good source of calcium and vitamin D."
+  },
+  {
+    "id": "c6_science_ch3_4_q124",
+    "qNum": 124,
+    "question": "In the Food Pyramid (Figure 3.9, p. 31), how many servings of Water are shown at the base?",
+    "options": [
+      "8 servings",
+      "3 servings",
+      "6 servings",
+      "2 servings"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 3.9 (p. 31): Water = 8 servings."
+  },
+  {
+    "id": "c6_science_ch3_4_q125",
+    "qNum": 125,
+    "question": "In the Food Pyramid (Figure 3.9, p. 31), how many servings of Rice & Pasta are recommended?",
+    "options": [
+      "8 servings",
+      "2 servings",
+      "3 servings",
+      "6 servings"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 3.9 (p. 31): Rice & Pasta = 6 servings."
+  },
+  {
+    "id": "c6_science_ch3_4_q126",
+    "qNum": 126,
+    "question": "In the Food Pyramid (Figure 3.9, p. 31), which two food groups each have 3 recommended servings?",
+    "options": [
+      "Fruit Group and Meat Group",
+      "Water and Fats/Sweets",
+      "Vegetable Group (3) and Milk, Yogurt & Cheese Group (3)",
+      "Rice/Pasta and Fortified Cereal"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 3.9 (p. 31): Vegetable Group = 3 servings; Milk/Yogurt/Cheese = 3 servings."
+  },
+  {
+    "id": "c6_science_ch3_4_q127",
+    "qNum": 127,
+    "question": "In the Food Pyramid (Figure 3.9, p. 31), how should Fats, Oils, and Sweets at the top be used?",
+    "options": [
+      "6 servings daily",
+      "Use sparingly",
+      "3 servings daily",
+      "8 servings daily"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 3.9 (p. 31): Fats, Oils & Sweets → use sparingly."
+  },
+  {
+    "id": "c6_science_ch3_4_q128",
+    "qNum": 128,
+    "question": "Which three supplements appear on the top flag of the Food Pyramid (Figure 3.9, p. 31)?",
+    "options": [
+      "Calcium, Vitamin D, and Vitamin B-12",
+      "Protein, Water, and Sodium",
+      "Iron, Vitamin A, and Fiber",
+      "Starch, Sugar, and Oil"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 3.9 top flag (p. 31): Calcium, Vitamin D, Vitamin B-12 Supplements."
+  },
+  {
+    "id": "c6_science_ch3_4_q129",
+    "qNum": 129,
+    "question": "Following Activity 3.3 for the letter 'A', which choice best represents a colourful healthy fruit recommended on p. 31?",
+    "options": [
+      "Artificial soda",
+      "Added refined oil",
+      "All-sugar candy",
+      "Apple"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 31 names apple, orange, and pear as colourful fruits."
+  },
+  {
+    "id": "c6_science_ch3_4_q130",
+    "qNum": 130,
+    "question": "Which item is NOT one of the five food groups in My Healthy Plate?",
+    "options": [
+      "Dairy",
+      "Vegetables",
+      "Fast Food",
+      "Grains"
+    ],
+    "answerIndex": 2,
+    "reason": "The 5 groups are Fruits, Vegetables, Grains, Protein, and Dairy (p. 32)."
+  },
+  {
+    "id": "c6_science_ch3_4_q131",
+    "qNum": 131,
+    "question": "Which practice directly VIOLATES the balanced diet tips on p. 31?",
+    "options": [
+      "Avoiding too much fat",
+      "Cutting out an entire food group from your diet",
+      "Drinking plenty of water",
+      "Eating beans and peas for protein"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 31 explicitly warns: 'Do not cut out any food group.'"
+  },
+  {
+    "id": "c6_science_ch3_4_q132",
+    "qNum": 132,
+    "question": "In Figure 3.9, how many servings are shown for the Fruit Group and the Meat/Poultry/Fish/Dry Beans/Nuts Group respectively?",
+    "options": [
+      "2 servings and 2 servings",
+      "6 servings and 8 servings",
+      "3 servings and 6 servings",
+      "8 servings and 2 servings"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 3.9 (p. 31): Fruit Group = 2 servings; Meat/Poultry/Fish/Dry Beans/Nuts = 2 servings (Fortified Cereal & Bread = 2)."
+  },
+  {
+    "id": "c6_science_ch3_4_q133",
+    "qNum": 133,
+    "question": "Hamna likes to eat junk food and refuses to eat fruits and vegetables. She will become",
+    "options": [
+      "fit and active.",
+      "healthy and smart.",
+      "lazy and fat.",
+      "efficient and energetic."
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Exercise A Q1 (p. 34): junk food without fruits/vegetables makes a person lazy and fat."
+  },
+  {
+    "id": "c6_science_ch3_4_q134",
+    "qNum": 134,
+    "question": "According to the TRY IT OUT box on p. 33, not getting enough sleep is linked to an increase in body ____, and children aged 6–13 years typically need about ____ of sleep daily.",
+    "options": [
+      "fiber; 16–18 hours",
+      "calcium; 2–3 hours",
+      "iron; 4–5 hours",
+      "fats; 9–11 hours"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 33 Try It Out links insufficient sleep to fats; standard recommendation for ages 6–13 is 9–11 hours."
+  },
+  {
+    "id": "c6_science_ch3_4_q135",
+    "qNum": 135,
+    "question": "How are diet and fitness related according to Section 3.4?",
+    "options": [
+      "Exercise alone replaces the need for all food",
+      "A balanced diet paired with regular exercise maintains healthy weight and builds both physical and mental fitness",
+      "Diet affects only height, while fitness affects only hair",
+      "Good health means only not having a fever"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 33: health is being physically and mentally fit; balanced diet + regular exercise work together."
+  },
+  {
+    "id": "c6_science_ch3_4_q136",
+    "qNum": 136,
+    "question": "Why does refusing fruits and vegetables while eating junk food harm Hamna's health?",
+    "options": [
+      "She misses vital vitamins, minerals, and fiber while consuming excess unhealthy fats and sugars",
+      "Junk food provides too much dietary fiber",
+      "Fruits and vegetables cause obesity",
+      "Fruits and vegetables contain no water"
+    ],
+    "answerIndex": 0,
+    "reason": "Fruits and vegetables supply vitamins, minerals, and fiber; junk food is high in excess fat/calories (pp. 27– 28, 31, 34)."
+  },
+  {
+    "id": "c6_science_ch3_4_q137",
+    "qNum": 137,
+    "question": "Which lifestyle habit listed on p. 33 improves sleeping habits alongside mood and energy levels?",
+    "options": [
+      "Cutting out vegetables",
+      "Eating fast food before bed",
+      "Skipping water all day",
+      "Regular exercise"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 33: regular exercise improves mood, sleeping habits, energy levels, muscle strength, and brain function."
+  },
+  {
+    "id": "c6_science_ch3_4_q138",
+    "qNum": 138,
+    "question": "According to Section 3.4, being 'healthy' means:",
+    "options": [
+      "Simply having no broken bones",
+      "Never doing any physical exercise",
+      "Being physically and mentally fit, not merely the absence of disease",
+      "Eating only high-fat foods"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 33 explicitly defines health as being physically and mentally fit, not only absence of disease."
+  },
+  {
+    "id": "c6_science_ch3_4_q139",
+    "qNum": 139,
+    "question": "According to the DO YOU KNOW? box on p. 33, what fraction of people on the planet are malnourished?",
+    "options": [
+      "Three-quarters",
+      "One-third",
+      "One-hundredth",
+      "One-tenth"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 33 DO YOU KNOW?: one third of people on the planet are malnourished."
+  },
+  {
+    "id": "c6_science_ch3_4_q140",
+    "qNum": 140,
+    "question": "According to the DO YOU KNOW? box on p. 33, how many people worldwide are overweight/obese and how many are going hungry?",
+    "options": [
+      "2 billion overweight/obese and 821 million going hungry",
+      "5 billion overweight and zero hungry",
+      "821 million overweight and 2 billion going hungry",
+      "20 million overweight and 8 million going hungry"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 33 DO YOU KNOW?: 2 billion overweight/obese and 821 million going hungry."
+  },
+  {
+    "id": "c6_science_ch3_4_q141",
+    "qNum": 141,
+    "question": "Which set lists benefits of regular exercise mentioned on p. 33?",
+    "options": [
+      "Causes fatigue, weakens muscles, and raises disease threat",
+      "Replaces all seven nutrients in the diet",
+      "Stops blood circulation",
+      "Improves mood, sleeping habits, energy levels, muscle strength, brain function, lowers disease threat, and maintains healthy weight"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 33 lists all seven benefits of regular exercise."
+  },
+  {
+    "id": "c6_science_ch3_4_q142",
+    "qNum": 142,
+    "question": "Unlike Hamna, Bilal eats colourful fruits, vegetables, milk, and whole grains and plays sports daily. He is most likely to stay:",
+    "options": [
+      "Deficient in Vitamin C",
+      "Unable to sleep",
+      "Fit, active, and energetic",
+      "Lazy and fat"
+    ],
+    "answerIndex": 2,
+    "reason": "Contrast with Exercise Q1 (p. 34) and Section 3.4 (p. 33)."
+  },
+  {
+    "id": "c6_science_ch3_4_q143",
+    "qNum": 143,
+    "question": "A 10-year-old child sleeps only 5 hours every night. According to p. 33, what health risk is this linked to?",
+    "options": [
+      "Higher Vitamin D synthesis",
+      "Excess fat accumulation / unhealthy weight gain",
+      "Increased tooth enamel",
+      "Improved brain function"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 33 Try It Out: not getting enough sleep is linked to fats."
+  },
+  {
+    "id": "c6_science_ch3_4_q144",
+    "qNum": 144,
+    "question": "Which of the following is NOT listed as a benefit of regular exercise on p. 33?",
+    "options": [
+      "Increases the risk of chronic diseases",
+      "Improves brain function",
+      "Maintains healthy weight",
+      "Improves mood and sleeping habits"
+    ],
+    "answerIndex": 0,
+    "reason": "Regular exercise LOWERS disease threat (p. 33)."
+  },
+  {
+    "id": "c6_science_ch3_4_q145",
+    "qNum": 145,
+    "question": "Why are BOTH overweight/obese people (2 billion) and hungry people (821 million) counted together under 'malnourished' on p. 33?",
+    "options": [
+      "Only obese people are malnourished",
+      "Malnutrition means drinking too much water",
+      "Only hungry people are malnourished",
+      "Malnutrition includes both undernutrition (too few nutrients) and overnutrition (excess unhealthy calories/fats)"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 33 groups both 2 billion overweight/obese and 821 million hungry under the one-third malnourished."
+  },
+  {
+    "id": "c6_science_ch3_4_q146",
+    "qNum": 146,
+    "question": "Which type of food should we eat less according to Unit 3?",
+    "options": [
+      "Whole grain cereals and lentils",
+      "Colourful fruits and vegetables",
+      "Fast food, junk food, and foods high in fats, oils, and sweets",
+      "Drinking water"
+    ],
+    "answerIndex": 2,
+    "reason": "pp. 31, 35 Ex. B4: avoid fast food and too much fat/sweets (use sparingly)."
+  },
+  {
+    "id": "c6_science_ch3_4_q147",
+    "qNum": 147,
+    "question": "Is an apple a healthy snack, and why?",
+    "options": [
+      "No, because apples are junk food",
+      "Yes, because it is a colourful fruit providing vitamins, minerals, fiber, water, and natural carbohydrates without unhealthy fats",
+      "No, because apples contain too much cholesterol",
+      "Yes, because apples consist purely of animal protein"
+    ],
+    "answerIndex": 1,
+    "reason": "pp. 25, 27–28, 31, 35 Ex. B5: apple is a healthy colourful fruit snack."
+  },
+  {
+    "id": "c6_science_ch3_4_q148",
+    "qNum": 148,
+    "question": "Which summary correctly states what various nutrients do in our body?",
+    "options": [
+      "Carbs give energy, proteins build/repair body, fats store energy/warm body, vitamins & minerals protect/regulate, fiber aids intestine, water transports nutrients & removes toxins",
+      "Only water gives energy while carbs build bones",
+      "Vitamins and fiber are identical to meat",
+      "All seven nutrients only store fat"
+    ],
+    "answerIndex": 0,
+    "reason": "Synthesizes pp. 25–29 & Ex. C4 (p. 35)."
+  },
+  {
+    "id": "c6_science_ch3_4_q149",
+    "qNum": 149,
+    "question": "In Exercise D.3, which food-to-primary-nutrient match is correct for the six pictured foods (spinach, fish, meat, milk, carrots, butter)?",
+    "options": [
+      "Fish → Vitamin C; Butter → Iron",
+      "Butter → Fiber; Carrots → Protein; Meat → Water only",
+      "Milk → Starch only; Spinach → Oil only",
+      "Carrots → Vitamin A; Milk → Calcium/Vitamin D; Fish & Meat → Protein; Spinach → Iron/Calcium/Fiber; Butter → Fats"
+    ],
+    "answerIndex": 3,
+    "reason": "Directly matches the 6 pictured foods in D.3 (p. 36) to Unit 3 nutrient tables (pp. 25–28)."
+  },
+  {
+    "id": "c6_science_ch3_4_q150",
+    "qNum": 150,
+    "question": "In Exercise D.4, which nutrient matches 'Keep body healthy and fight disease'?",
+    "options": [
+      "Fats",
+      "Carbohydrates",
+      "Vitamins",
+      "Water"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 36 D.4 exact match: Vitamins ↔ Keep body healthy and fight disease."
+  },
+  {
+    "id": "c6_science_ch3_4_q151",
+    "qNum": 151,
+    "question": "When designing a balanced school lunch menu for Exercise E, which meal best represents all five Healthy Plate groups?",
+    "options": [
+      "Three packs of potato chips and candy",
+      "Whole-wheat chapati (grains), grilled chicken/lentils (protein), spinach salad (vegetables), apple/orange (fruit), and yogurt/milk (dairy) with water",
+      "Only plain white rice with salt",
+      "French fries, burger bun, and cola only"
+    ],
+    "answerIndex": 1,
+    "reason": "Includes all 5 My Healthy Plate groups (p. 32) plus water (p. 31)."
+  },
+  {
+    "id": "c6_science_ch3_4_q152",
+    "qNum": 152,
+    "question": "Why are fats, oils, and sweets placed at the smallest tip of the Food Pyramid?",
+    "options": [
+      "They should be eaten least / used sparingly",
+      "They contain the most dietary fiber",
+      "They are the most essential daily foods",
+      "They should be eaten 8 times a day"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 3.9 (p. 31) & Ex. B4 (p. 35): fats, oils, and sweets should be used sparingly."
+  },
+  {
+    "id": "c6_science_ch3_4_q153",
+    "qNum": 153,
+    "question": "Which nutrient in a fresh apple with its peel helps keep the intestine healthy and prevents constipation?",
+    "options": [
+      "Animal protein",
+      "Butter fat",
+      "Haemoglobin",
+      "Fiber"
+    ],
+    "answerIndex": 3,
+    "reason": "Fruits are a major source of fiber (p. 28)."
+  },
+  {
+    "id": "c6_science_ch3_4_q154",
+    "qNum": 154,
+    "question": "In Exercise D.4, which nutrient matches 'Keeps body clean and helps in digestion'?",
+    "options": [
+      "Proteins",
+      "Carbohydrates",
+      "Water",
+      "Fats"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 36 D.4 exact match: Water ↔ Keeps body clean and helps in digestion."
+  },
+  {
+    "id": "c6_science_ch3_4_q155",
+    "qNum": 155,
+    "question": "From a 20-food menu table (Exercise D.2, p. 36), what makes a selected dinner 'balanced'?",
+    "options": [
+      "It skips vegetables completely",
+      "It includes foods supplying carbohydrates, proteins, healthy fats, vitamins, minerals, fiber, and water in appropriate portions",
+      "It contains five different fried snacks",
+      "It contains only protein foods"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. D.2 (p. 36) applies the balanced-diet definition (pp. 24, 31)."
+  },
+  {
+    "id": "c6_science_ch3_4_q156",
+    "qNum": 156,
+    "question": "In Exercise D.4, which three matches are all correct?",
+    "options": [
+      "Proteins → Build and repair the body; Fats → Store energy in body; Carbohydrates → Energy giving food",
+      "Proteins → Store energy; Fats → Fight disease; Water → Build muscles",
+      "Carbohydrates → Build body; Vitamins → Store energy; Fats → Clean body",
+      "Water → Energy giving food; Proteins → Clean body; Vitamins → Store energy"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 36 D.4 exact matches for Proteins, Fats, and Carbohydrates."
+  },
+  {
+    "id": "c6_science_ch3_4_q157",
+    "qNum": 157,
+    "question": "Which beverage should replace sugary sodas in a healthy school lunch menu (Project E, p. 36)?",
+    "options": [
+      "Sweetened syrup",
+      "Carbonated cola",
+      "Energy drinks",
+      "Plain drinking water or milk"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 31 recommends drinking plenty of water and milk while avoiding fast/sugary foods."
+  },
+  {
+    "id": "c6_science_ch3_4_q158",
+    "qNum": 158,
+    "question": "Eating fast food and sugary snacks daily instead of balanced meals increases the risk of:",
+    "options": [
+      "Improving night vision",
+      "Developing stronger muscles and higher stamina",
+      "Becoming overweight/obese and lazy",
+      "Curing scurvy and rickets"
+    ],
+    "answerIndex": 2,
+    "reason": "pp. 31, 33–34 Ex. Q1."
+  },
+  {
+    "id": "c6_science_ch3_4_q159",
+    "qNum": 159,
+    "question": "Between a packet of deep-fried chips and a fresh apple, why is the apple the healthier recess snack?",
+    "options": [
+      "The chips contain more Vitamin C",
+      "The apple supplies vitamins, fiber, and water without excess unhealthy fats and salt",
+      "The apple has more frying oil",
+      "Both have identical nutritional value"
+    ],
+    "answerIndex": 1,
+    "reason": "pp. 27–28, 31, 35 Ex. B5."
+  },
+  {
+    "id": "c6_science_ch3_4_q160",
+    "qNum": 160,
+    "question": "Which nutrient–function pair is INCORRECT?",
+    "options": [
+      "Fats — Main component of blood",
+      "Vitamins — Keep body healthy and fight disease",
+      "Carbohydrates — Energy-giving food",
+      "Proteins — Build and repair the body"
+    ],
+    "answerIndex": 0,
+    "reason": "Water (not fats) is the main component of blood (p. 29)."
+  },
+  {
+    "id": "c6_science_ch3_4_q161",
+    "qNum": 161,
+    "question": "A lunchbox contains rice, fried potatoes, and sweet biscuits. Which major nutrient categories are MOST lacking?",
+    "options": [
+      "Cooking oils",
+      "Carbohydrates and sugars",
+      "Starch and calories",
+      "Proteins, vitamins, minerals, and fiber"
+    ],
+    "answerIndex": 3,
+    "reason": "Rice, potatoes, and biscuits are mostly carbohydrates/fats, lacking protein, vitamins, minerals, and fiber."
+  },
+  {
+    "id": "c6_science_ch3_4_q162",
+    "qNum": 162,
+    "question": "Which nutrient is matched to 'Store energy in body' in Exercise D.4?",
+    "options": [
+      "Vitamins",
+      "Water",
+      "Fats",
+      "Minerals"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 36 D.4 exact match: Fats ↔ Store energy in body."
+  },
+  {
+    "id": "c6_science_ch3_4_q163",
+    "qNum": 163,
+    "question": "If a school cafeteria plans lunches for 12-year-old athletes versus 6-year-old first graders, what Key Point 6 principle applies?",
+    "options": [
+      "Athletes should eat zero carbohydrates",
+      "Nutrient and portion amounts should be adjusted for age and activity level",
+      "First graders should skip dairy",
+      "Both groups must receive identical tiny portions"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 6 (p. 34): nutrient needs depend on age, gender, and activities."
+  },
+  {
+    "id": "c6_science_ch3_4_q164",
+    "qNum": 164,
+    "question": "The danger of overnutrition relates mostly to excess intake of:",
+    "options": [
+      "Carbohydrates and fats",
+      "Oxygen and nitrogen",
+      "Water and fiber",
+      "Vitamin A and Iron"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim ETEA CT Malakand Ph. 1 (2025) #78; excess carbs/fats cause obesity (pp. 25–26, 33)."
+  },
+  {
+    "id": "c6_science_ch3_4_q165",
+    "qNum": 165,
+    "question": "When a person is undernourished, what does the body use first for energy?",
+    "options": [
+      "Bone enamel",
+      "Hair protein",
+      "Red blood cell iron",
+      "Glycogen or sugar reserves"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim ETEA CT Hazara (2025) #88; carbohydrates/sugars are the primary fuel (p. 25)."
+  },
+  {
+    "id": "c6_science_ch3_4_q166",
+    "qNum": 166,
+    "question": "In ETEA DM Malakand Ph. 2 (2025) #76, the energy obtained by consuming 1 gram of carbohydrate is keyed as:",
+    "options": [
+      "0.4 KJ",
+      "400 KJ",
+      "4 KJ",
+      "90 KJ"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim ETEA DM Malakand Ph. 2 (2025) #76."
+  },
+  {
+    "id": "c6_science_ch3_4_q167",
+    "qNum": 167,
+    "question": "Approximately how many calories are present in 100 g of rice (ETEA PET 27-03-2022 #24)?",
+    "options": [
+      "12 calories",
+      "360 calories",
+      "36 calories",
+      "3,600 calories"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim ETEA PET (27-03-2022) #24: 100 g of rice ≈ 360 calories."
+  },
+  {
+    "id": "c6_science_ch3_4_q168",
+    "qNum": 168,
+    "question": "Which trio correctly pairs each macronutrient with its primary textbook role?",
+    "options": [
+      "Carbohydrates → fuel; Proteins → body-building; Fats → stored energy & warmth",
+      "Carbohydrates → warmth; Proteins → fuel only; Fats → tooth enamel",
+      "Carbohydrates → blood clotting; Proteins → night vision; Fats → haemoglobin",
+      "Carbohydrates → immunity; Proteins → hydration; Fats → fiber"
+    ],
+    "answerIndex": 0,
+    "reason": "Consolidates pp. 25–26 core roles."
+  },
+  {
+    "id": "c6_science_ch3_4_q169",
+    "qNum": 169,
+    "question": "Match the deficiency disease to its exact missing nutrient: Night blindness, Scurvy, Rickets, Anaemia.",
+    "options": [
+      "Iron, Vitamin D, Vitamin C, Vitamin A",
+      "Calcium, Protein, Fiber, Water",
+      "Vitamin D, Vitamin A, Iron, Vitamin C",
+      "Vitamin A, Vitamin C, Vitamin D, Iron"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact four-disease mapping from p. 27 table."
+  },
+  {
+    "id": "c6_science_ch3_4_q170",
+    "qNum": 170,
+    "question": "Which pair of diseases are BOTH linked to bone weakness, one from a vitamin deficiency and one from a mineral deficiency?",
+    "options": [
+      "Constipation (Fiber) and Marasmus (Protein) C) Rickets (Vitamin",
+      "Scurvy (Vitamin",
+      "and Anaemia (Iron) D) Kwashiorkor (Protein) and Night blindness (Vitamin A)",
+      "and Osteoporosis (Calcium)"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 27: Vitamin D deficiency → Rickets; Calcium deficiency → Osteoporosis."
+  },
+  {
+    "id": "c6_science_ch3_4_q171",
+    "qNum": 171,
+    "question": "Why is a diet consisting of 50% carbohydrates, 25% proteins, 25% fats, plus trace vitamins/minerals, fiber, and water considered well-proportioned?",
+    "options": [
+      "It gives equal grams to every nutrient",
+      "It falls directly inside the textbook daily ranges on p. 30 (Carbs 45–55%, Proteins 20–35%, Fats 20–35%, traces of micronutrients)",
+      "It removes all macronutrients",
+      "It exceeds 200% daily calories"
+    ],
+    "answerIndex": 1,
+    "reason": "Matches p. 30 composition table percentages."
+  },
+  {
+    "id": "c6_science_ch3_4_q172",
+    "qNum": 172,
+    "question": "Which essential nutrient provides NO calories yet is essential as the main component of blood and for removing toxic material?",
+    "options": [
+      "Water",
+      "Fats",
+      "Proteins",
+      "Carbohydrates"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 29: water is the main component of blood and removes toxic material."
+  },
+  {
+    "id": "c6_science_ch3_4_q173",
+    "qNum": 173,
+    "question": "Which statement about Haemoglobin is TRUE according to Unit 3?",
+    "options": [
+      "It is a fat detected by ethanol",
+      "It is a carbohydrate stored in the liver",
+      "It is a vitamin made by sunlight",
+      "It is an iron-containing protein in red blood cells that carries oxygen and gives blood its red colour"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 27 table & DO YOU KNOW? box."
+  },
+  {
+    "id": "c6_science_ch3_4_q174",
+    "qNum": 174,
+    "question": "Which pair correctly matches a Unit 3 tool/test to its purpose?",
+    "options": [
+      "Ethanol + water test → detect water; MyPlate app → measure height",
+      "Methylene blue → detect protein; MyPlate app → detect iron",
+      "Ethanol + water test → detect fats; MyPlate app → track calories",
+      "Iodine → detect calcium; Food diary → measure bone density"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 28 Activity 3.1 (ethanol + water fat test) and DO YOU KNOW? (MyPlate calorie counter)."
+  },
+  {
+    "id": "c6_science_ch3_4_q175",
+    "qNum": 175,
+    "question": "Which combination of factors best achieves total health as defined in Unit 3?",
+    "options": [
+      "Skipping entire food groups + 4 hours of sleep",
+      "Balanced diet in appropriate portions + regular exercise + adequate sleep + plenty of water",
+      "Taking only vitamin pills without eating food",
+      "High-fat fast food + zero exercise"
+    ],
+    "answerIndex": 1,
+    "reason": "Synthesizes pp. 24, 29, 31, 33–34."
+  },
+  {
+    "id": "c6_science_ch3_4_q176",
+    "qNum": 176,
+    "question": "You take a piece of bread and break it into smaller pieces. It is an example of:",
+    "options": [
+      "Physical digestion",
+      "Chemical digestion",
+      "Enzyme action",
+      "Absorption"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Exercise A Q1 (p. 42): breaking bread into smaller pieces is physical digestion."
+  },
+  {
+    "id": "c6_science_ch3_4_q177",
+    "qNum": 177,
+    "question": "When you eat an apple, why can your body NOT absorb the apple's nutrients directly without digestion?",
+    "options": [
+      "Apples contain no nutrients at all",
+      "Blood rejects all plant foods",
+      "Stomach acid turns apples into solid metal",
+      "Large food molecules (carbohydrates, proteins, fats) are too big to pass through cell membranes"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 38: large molecules cannot enter cells through the cell membrane until digested into small molecules."
+  },
+  {
+    "id": "c6_science_ch3_4_q178",
+    "qNum": 178,
+    "question": "What is digestion, and why is it necessary?",
+    "options": [
+      "Pumping blood from the liver to the lungs",
+      "Storing solid waste in the oesophagus",
+      "Breakdown of large food molecules into small molecules so they can enter cells and be absorbed into blood",
+      "Building large starch molecules from glucose in the stomach"
+    ],
+    "answerIndex": 2,
+    "reason": "pp. 38, 42–43 Ex. B1: digestion breaks food into smaller molecules for absorption into blood and cells."
+  },
+  {
+    "id": "c6_science_ch3_4_q179",
+    "qNum": 179,
+    "question": "What is the main benefit of breaking food into smaller pieces during physical digestion?",
+    "options": [
+      "It increases surface area so digestive enzymes can act faster and more effectively, and makes swallowing easier",
+      "It stops stomach muscles from contracting",
+      "It eliminates the need for chemical digestion",
+      "It turns proteins directly into water"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 38 & Ex. B3 (p. 43): smaller pieces expose greater surface area for chemical enzyme action."
+  },
+  {
+    "id": "c6_science_ch3_4_q180",
+    "qNum": 180,
+    "question": "Which statement accurately contrasts the two types of digestion?",
+    "options": [
+      "Physical (mechanical) digestion cuts/chews/mashes food into smaller pieces; chemical digestion uses enzymes to break large molecules into small molecules",
+      "Physical digestion uses enzymes; chemical digestion uses teeth",
+      "Physical digestion happens only in the large intestine; chemical digestion happens only in the anus",
+      "Both types occur exclusively outside the body"
+    ],
+    "answerIndex": 0,
+    "reason": "pp. 38, 42 Key Points 2–4 & Ex. C1 (p. 43)."
+  },
+  {
+    "id": "c6_science_ch3_4_q181",
+    "qNum": 181,
+    "question": "Physical digestion is also called ____ digestion in Unit 4 Key Points.",
+    "options": [
+      "Magnetic",
+      "Thermal",
+      "Electrical",
+      "Mechanical"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 38 & p. 42 Key Point 2: physical (mechanical) digestion."
+  },
+  {
+    "id": "c6_science_ch3_4_q182",
+    "qNum": 182,
+    "question": "Does an eaten apple look the same in the stomach as it did in the mouth?",
+    "options": [
+      "Yes; only water changes shape",
+      "Yes; it remains completely intact until the anus",
+      "No; teeth chew it in the mouth and stomach muscles plus gastric juice turn it into a soupy mixture",
+      "No; it freezes into ice in the oesophagus"
+    ],
+    "answerIndex": 2,
+    "reason": "pp. 38–39: teeth chew food and stomach converts it into a soupy mixture."
+  },
+  {
+    "id": "c6_science_ch3_4_q183",
+    "qNum": 183,
+    "question": "Which three types of large food molecules are explicitly named on p. 38 as too big to enter cells directly?",
+    "options": [
+      "Water, oxygen, and sodium",
+      "Carbohydrates, proteins, and fats",
+      "Glucose, vitamins, and water",
+      "Iron, calcium, and salt"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 38 names carbohydrates, proteins, and fats as large molecules."
+  },
+  {
+    "id": "c6_science_ch3_4_q184",
+    "qNum": 184,
+    "question": "Which three body structures perform physical (mechanical) digestion as listed on p. 38?",
+    "options": [
+      "Teeth (cut/chew), tongue (rolls/mixes), and stomach muscles (mash food)",
+      "Large intestine, rectum, and anus",
+      "Lungs, heart, and kidneys",
+      "Liver, pancreas, and gall bladder"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 38 lists teeth, tongue, and stomach muscles for physical digestion."
+  },
+  {
+    "id": "c6_science_ch3_4_q185",
+    "qNum": 185,
+    "question": "Chewing meat with teeth and mashing food in the stomach are both examples of:",
+    "options": [
+      "Egestion",
+      "Chemical digestion",
+      "Assimilation",
+      "Physical (mechanical) digestion"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 38 & p. 42 Key Point 3: cutting, grinding, and mashing are mechanical digestion."
+  },
+  {
+    "id": "c6_science_ch3_4_q186",
+    "qNum": 186,
+    "question": "Why must large food molecules pass through the cell membrane only after digestion?",
+    "options": [
+      "Cell membranes only allow solid chunks",
+      "Digestion makes molecules larger",
+      "The cell membrane allows small digested molecules to enter, blocking oversized intact food molecules",
+      "Cell membranes are absent in humans"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 38: large molecules are too big to enter cells through the cell membrane."
+  },
+  {
+    "id": "c6_science_ch3_4_q187",
+    "qNum": 187,
+    "question": "Grinding roasted almonds into fine crumbs with molar teeth is an example of:",
+    "options": [
+      "Absorption",
+      "Physical digestion",
+      "Egestion",
+      "Chemical digestion"
+    ],
+    "answerIndex": 1,
+    "reason": "Grinding into smaller pieces without changing molecular bonds is physical digestion (pp. 38, 42)."
+  },
+  {
+    "id": "c6_science_ch3_4_q188",
+    "qNum": 188,
+    "question": "Which of the following is NOT a large molecule requiring breakdown before cell entry?",
+    "options": [
+      "Glucose (already a small molecule)",
+      "Fat",
+      "Starch (large carbohydrate)",
+      "Protein"
+    ],
+    "answerIndex": 0,
+    "reason": "pp. 38, 43–44 D.1: glucose is already small enough to cross into blood."
+  },
+  {
+    "id": "c6_science_ch3_4_q189",
+    "qNum": 189,
+    "question": "Without digestion, even a person eating a balanced diet would starve at the cellular level because:",
+    "options": [
+      "The mouth could not open",
+      "Water could not be swallowed",
+      "Bones would turn into starch",
+      "Cells could not absorb large undigested nutrient molecules across their membranes"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 38: cells can only absorb small digested molecules."
+  },
+  {
+    "id": "c6_science_ch3_4_q190",
+    "qNum": 190,
+    "question": "Why do doctors advise chewing food thoroughly rather than swallowing large chunks?",
+    "options": [
+      "Chewing removes all vitamins",
+      "Chewing prevents saliva production",
+      "Thorough chewing breaks food into smaller pieces so enzymes digest it faster and more completely",
+      "Swallowing chunks stops blood flow"
+    ],
+    "answerIndex": 2,
+    "reason": "Physical breakdown speeds up subsequent chemical digestion (p. 38, Ex. B3)."
+  },
+  {
+    "id": "c6_science_ch3_4_q191",
+    "qNum": 191,
+    "question": "Does physical digestion change the chemical identity of a starch molecule into glucose?",
+    "options": [
+      "No; neither physical nor chemical digestion changes molecules",
+      "No; physical digestion only breaks food into smaller pieces, whereas chemical digestion breaks large molecules into small molecules",
+      "Yes; teeth chemically convert starch to protein",
+      "Yes; tongue turns fat into water"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 38 distinguishes physical breakdown of pieces from chemical breakdown of molecules."
+  },
+  {
+    "id": "c6_science_ch3_4_q192",
+    "qNum": 192,
+    "question": "Why is food broken down before it can nourish individual cells of the body?",
+    "options": [
+      "Intact food molecules are too large to pass through cell membranes",
+      "Cells only absorb solid chunks of food",
+      "Blood cannot carry small molecules",
+      "Cell membranes dissolve large molecules on contact"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 38: large food molecules are too big to enter cells through the cell membrane."
+  },
+  {
+    "id": "c6_science_ch3_4_q193",
+    "qNum": 193,
+    "question": "Which action is strictly physical digestion and involves NO enzymes?",
+    "options": [
+      "Gastric enzymes digesting proteins",
+      "Pancreatic enzymes digesting fats",
+      "Salivary enzymes breaking starch into sugar",
+      "Tongue rolling and mixing food with saliva"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 38–39: tongue rolling and mixing is physical digestion."
+  },
+  {
+    "id": "c6_science_ch3_4_q194",
+    "qNum": 194,
+    "question": "Large molecules of food are broken into small molecules of food with the help of:",
+    "options": [
+      "Teeth",
+      "Tongue",
+      "Muscles",
+      "Enzymes"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact printed Exercise A Q5 (p. 42): Enzymes break large molecules into small molecules."
+  },
+  {
+    "id": "c6_science_ch3_4_q195",
+    "qNum": 195,
+    "question": "What are digestive enzymes, and which is a correct textbook example of their action?",
+    "options": [
+      "Hard bone structures that crush food; e.g., molar teeth",
+      "Special protein molecules that break large food molecules into small ones; e.g., salivary enzymes breaking starch into sugar",
+      "Smooth muscles that push food; e.g., oesophagus",
+      "Storage sacs for waste; e.g., rectum"
+    ],
+    "answerIndex": 1,
+    "reason": "pp. 38–40, 42 Key Point 5 & Ex. B4 (p. 43)."
+  },
+  {
+    "id": "c6_science_ch3_4_q196",
+    "qNum": 196,
+    "question": "In Exercise D.1, the large food molecule before digestion is ____, the digested small molecules are ____, and the conversion is performed by ____.",
+    "options": [
+      "Protein; Water; Muscles",
+      "Fat; Cellulose; Mucus",
+      "Starch; Glucose; Enzymes",
+      "Glucose; Starch; Teeth"
+    ],
+    "answerIndex": 2,
+    "reason": "pp. 43–44 D.1(a–b): Starch → Enzyme → Glucose."
+  },
+  {
+    "id": "c6_science_ch3_4_q197",
+    "qNum": 197,
+    "question": "Enzymes are special types of:",
+    "options": [
+      "Sugars",
+      "Fats",
+      "Minerals",
+      "Proteins"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim ETEA PST Lower Dir/Swat (12-06-2022) #82; Unit 3 p. 26 & Unit 4 p. 42."
+  },
+  {
+    "id": "c6_science_ch3_4_q198",
+    "qNum": 198,
+    "question": "Figure 4.1 illustrates chemical digestion using which sequence?",
+    "options": [
+      "Apple → Teeth → Large molecules of fat → Bones",
+      "Water → Bile → Large molecules of protein → Faeces",
+      "Bread → Large molecule of carbohydrate → Action of Enzyme → Small molecules of carbohydrate",
+      "Milk → Mucus → Starch → Fibre"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 4.1 (p. 38) exact diagram sequence."
+  },
+  {
+    "id": "c6_science_ch3_4_q199",
+    "qNum": 199,
+    "question": "In Exercise D.1(c), why can glucose pass through the wall of the small intestine into the blood while starch cannot?",
+    "options": [
+      "Glucose is a solid metal",
+      "Glucose molecules are small enough to cross the intestinal wall, whereas starch molecules are too large",
+      "Intestine walls only let large molecules pass",
+      "Starch is repelled by water"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 44 D.1(c): glucose is small enough to cross into blood; starch is too large."
+  },
+  {
+    "id": "c6_science_ch3_4_q200",
+    "qNum": 200,
+    "question": "In Unit 4 Key Point 5, enzymes are defined as:",
+    "options": [
+      "Special molecules that help break down large food molecules into small molecules",
+      "Stored fats around the liver",
+      "Tiny hairs lining the oesophagus",
+      "Acid-proof linings of the mouth"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 42 Key Point 5: enzymes are special molecules breaking large molecules into small ones."
+  },
+  {
+    "id": "c6_science_ch3_4_q201",
+    "qNum": 201,
+    "question": "Which three organs/glands secrete digestive enzymes in the human digestive system?",
+    "options": [
+      "Liver, gall bladder, and rectum",
+      "Teeth, tongue, and anus",
+      "Oesophagus, large intestine, and appendix",
+      "Salivary glands (mouth), stomach glands, and pancreas/intestinal glands"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 39: saliva (mouth), gastric juice (stomach), pancreatic & intestinal juices (small intestine)."
+  },
+  {
+    "id": "c6_science_ch3_4_q202",
+    "qNum": 202,
+    "question": "If a person's digestive enzymes stopped working completely, which process would fail immediately?",
+    "options": [
+      "Chewing with teeth",
+      "Swallowing water",
+      "Chemical digestion",
+      "Ingestion"
+    ],
+    "answerIndex": 2,
+    "reason": "Chemical digestion depends on digestive enzymes (pp. 38, 41–42)."
+  },
+  {
+    "id": "c6_science_ch3_4_q203",
+    "qNum": 203,
+    "question": "Which organ–enzyme target pair is correctly matched from Unit 4?",
+    "options": [
+      "Rectum → Fats; Anus → Glucose",
+      "Mouth (saliva) → Starch; Stomach (gastric juice) → Proteins",
+      "Mouth (saliva) → Fats; Stomach → Cellulose",
+      "Oesophagus → Starch; Large intestine → Proteins"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 39: saliva digests starch; stomach gastric juice (acid + enzyme) digests proteins."
+  },
+  {
+    "id": "c6_science_ch3_4_q204",
+    "qNum": 204,
+    "question": "A patient is given a glucose drip or drinks a glucose solution when weak. Why does glucose give quick energy without needing digestion?",
+    "options": [
+      "Glucose is already a small molecule that can be absorbed directly into the blood",
+      "Glucose is digested by teeth",
+      "Glucose turns into bile in the liver",
+      "Glucose is absorbed in the rectum"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 44 D.1(c): glucose is already small enough to cross into the blood directly."
+  },
+  {
+    "id": "c6_science_ch3_4_q205",
+    "qNum": 205,
+    "question": "Which of the following is NOT involved in chemical digestion?",
+    "options": [
+      "Gastric enzymes acting on proteins",
+      "Pancreatic enzymes acting in the small intestine",
+      "Salivary enzymes acting on starch",
+      "Tearing food with teeth"
+    ],
+    "answerIndex": 3,
+    "reason": "Tearing with teeth is physical (mechanical) digestion (pp. 38–39)."
+  },
+  {
+    "id": "c6_science_ch3_4_q206",
+    "qNum": 206,
+    "question": "In Figure 4.1, what type of food is used to demonstrate how an enzyme converts a large carbohydrate molecule into small carbohydrate molecules?",
+    "options": [
+      "Water",
+      "Butter",
+      "Bread",
+      "Salt"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 4.1 (p. 38) shows bread → large carbohydrate molecule → enzyme → small carbohydrate molecules."
+  },
+  {
+    "id": "c6_science_ch3_4_q207",
+    "qNum": 207,
+    "question": "In Exercise D.1, what visual feature distinguishes starch from glucose in the diagram?",
+    "options": [
+      "Glucose is larger than starch",
+      "Starch is shown as a large chain of linked units, whereas glucose is shown as separate small single units",
+      "Both are drawn as identical large chains",
+      "Starch is drawn inside the blood vessel"
+    ],
+    "answerIndex": 1,
+    "reason": "pp. 43–44 D.1 diagram shows starch as a long linked chain and glucose as small separated units."
+  },
+  {
+    "id": "c6_science_ch3_4_q208",
+    "qNum": 208,
+    "question": "Which nutrient class do digestive enzymes themselves belong to?",
+    "options": [
+      "Proteins",
+      "Fats",
+      "Minerals",
+      "Carbohydrates"
+    ],
+    "answerIndex": 0,
+    "reason": "Unit 3 p. 26 & ETEA PST Lower Dir/Swat (12-06-2022) #82: enzymes are special proteins."
+  },
+  {
+    "id": "c6_science_ch3_4_q209",
+    "qNum": 209,
+    "question": "In the 'Try it out' activity, when you chew a piece of dry bread for one minute without swallowing, what happens to its taste and texture?",
+    "options": [
+      "Its taste and texture do not change at all",
+      "It tastes bitter and turns rock-hard",
+      "It tastes salty and disappears completely",
+      "It tastes sweet and turns soft"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 40 Try it out: chewing dry bread for 1 minute makes it taste sweet and soft because saliva converts starch into sugar."
+  },
+  {
+    "id": "c6_science_ch3_4_q210",
+    "qNum": 210,
+    "question": "Why does dry bread begin to taste sweet after chewing it for a minute in the mouth?",
+    "options": [
+      "Teeth add sugar from tooth enamel",
+      "The tongue secretes honey",
+      "Enzymes in saliva chemically break down starch in bread into sugar",
+      "Air in the mouth turns bread sweet"
+    ],
+    "answerIndex": 2,
+    "reason": "pp. 39–40: salivary enzymes digest starch into sweet-tasting sugar."
+  },
+  {
+    "id": "c6_science_ch3_4_q211",
+    "qNum": 211,
+    "question": "In the mouth, what are the exact roles of the teeth and the tongue?",
+    "options": [
+      "Teeth produce bile; tongue secretes pancreatic juice",
+      "Teeth tear and crush food; tongue rolls and mixes food with saliva",
+      "Teeth digest proteins; tongue stores faeces",
+      "Teeth secrete acid; tongue absorbs water"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 39: teeth tear & crush; tongue rolls & mixes."
+  },
+  {
+    "id": "c6_science_ch3_4_q212",
+    "qNum": 212,
+    "question": "Chemical digestion of which nutrient begins right inside the mouth?",
+    "options": [
+      "Starch (carbohydrates)",
+      "Cellulose",
+      "Fats",
+      "Minerals"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 39: enzymes of saliva perform chemical digestion of starch."
+  },
+  {
+    "id": "c6_science_ch3_4_q213",
+    "qNum": 213,
+    "question": "According to INTERESTING FACTS, how many milk teeth does a child have?",
+    "options": [
+      "12",
+      "28",
+      "32",
+      "20"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 40 INTERESTING FACTS: a child has 20 milk teeth."
+  },
+  {
+    "id": "c6_science_ch3_4_q214",
+    "qNum": 214,
+    "question": "Between which ages do a child's milk teeth fall out according to p. 40?",
+    "options": [
+      "Between age 18 and 25",
+      "Between age 30 and 40",
+      "Between age 6 and 12",
+      "Between age 1 and 3"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 40 INTERESTING FACTS: milk teeth fall between age 6 and 12."
+  },
+  {
+    "id": "c6_science_ch3_4_q215",
+    "qNum": 215,
+    "question": "How many permanent teeth does a human adult have according to p. 40?",
+    "options": [
+      "40",
+      "32",
+      "20",
+      "24"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 40 INTERESTING FACTS: replaced by 32 adult permanent teeth."
+  },
+  {
+    "id": "c6_science_ch3_4_q216",
+    "qNum": 216,
+    "question": "If a student chews a starchy boiled potato for one minute, why would it also develop a slightly sweet taste?",
+    "options": [
+      "Salivary enzymes in the mouth break down its starch into sugar",
+      "Potatoes contain bile",
+      "Stomach acid rises into the mouth",
+      "Teeth turn water into sugar"
+    ],
+    "answerIndex": 0,
+    "reason": "Same salivary starch-to-sugar enzymatic action as bread (pp. 39–40)."
+  },
+  {
+    "id": "c6_science_ch3_4_q217",
+    "qNum": 217,
+    "question": "Where does the human digestive system (alimentary canal) begin?",
+    "options": [
+      "Stomach",
+      "Small intestine",
+      "Oesophagus",
+      "Mouth"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 42 Key Point 6: digestion starts at the mouth and ends at the anus."
+  },
+  {
+    "id": "c6_science_ch3_4_q218",
+    "qNum": 218,
+    "question": "How many MORE permanent adult teeth does a human have compared to a child's milk teeth?",
+    "options": [
+      "6 more (26 − 20)",
+      "8 more (28 − 20)",
+      "12 more (32 − 20)",
+      "20 more (40 − 20)"
+    ],
+    "answerIndex": 2,
+    "reason": "32 permanent teeth − 20 milk teeth = 12 more teeth (p. 40)."
+  },
+  {
+    "id": "c6_science_ch3_4_q219",
+    "qNum": 219,
+    "question": "Which two processes both occur inside the mouth?",
+    "options": [
+      "Absorption via villi and egestion",
+      "Physical digestion (teeth/tongue) and chemical digestion (saliva on starch)",
+      "Bile storage and water absorption",
+      "Protein digestion by acid and Vitamin K production"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 39 & Exercise Q3 (p. 42): mouth does both physical and chemical digestion."
+  },
+  {
+    "id": "c6_science_ch3_4_q220",
+    "qNum": 220,
+    "question": "A 9-year-old student loses a loose front tooth. According to p. 40, this is normal because:",
+    "options": [
+      "The 20 milk teeth naturally fall out between ages 6 and 12 to be replaced by 32 permanent teeth",
+      "Children have 32 milk teeth",
+      "Teeth only fall out after age 20",
+      "Permanent teeth fall out every year"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 40 INTERESTING FACTS: 20 milk teeth fall between ages 6 and 12 → 32 adult teeth."
+  },
+  {
+    "id": "c6_science_ch3_4_q221",
+    "qNum": 221,
+    "question": "Which two mechanical actions are performed by the teeth inside the mouth according to p. 39?",
+    "options": [
+      "Egesting and filtering",
+      "Absorbing and assimilating",
+      "Secreting acid and storing bile",
+      "Tearing and crushing"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 39 explicitly states teeth perform tearing and crushing."
+  },
+  {
+    "id": "c6_science_ch3_4_q222",
+    "qNum": 222,
+    "question": "Which fluid in the mouth moistens dry food and supplies enzymes for starch digestion?",
+    "options": [
+      "Bile",
+      "Gastric juice",
+      "Saliva",
+      "Pancreatic juice"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 39: saliva contains enzymes for chemical digestion of starch."
+  },
+  {
+    "id": "c6_science_ch3_4_q223",
+    "qNum": 223,
+    "question": "The food you eat takes almost 24 hours to move from mouth to anus. This movement is due to the contractions of:",
+    "options": [
+      "Cardiac muscles",
+      "Smooth muscles",
+      "Skeletal muscles",
+      "Voluntary muscles"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise A Q4 (p. 42): Smooth muscles move food along the alimentary canal."
+  },
+  {
+    "id": "c6_science_ch3_4_q224",
+    "qNum": 224,
+    "question": "What is the role of smooth muscles in the digestive system?",
+    "options": [
+      "They contract to push food through the oesophagus and alimentary canal and mash/churn food in the stomach",
+      "They absorb water in the large intestine",
+      "They secrete digestive enzymes for starch",
+      "They store bile from the liver"
+    ],
+    "answerIndex": 0,
+    "reason": "pp. 39, 42–43 Ex. B2: smooth muscles push food through oesophagus/canal and mash food in stomach."
+  },
+  {
+    "id": "c6_science_ch3_4_q225",
+    "qNum": 225,
+    "question": "Approximately how long does eaten food take to travel from the mouth to the anus according to Exercise Q4?",
+    "options": [
+      "Almost 10 minutes",
+      "Almost 24 hours",
+      "Almost 2 hours",
+      "Almost 7 days"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise A Q4 (p. 42): food takes almost 24 hours to move from mouth to anus."
+  },
+  {
+    "id": "c6_science_ch3_4_q226",
+    "qNum": 226,
+    "question": "What is the everyday name for the oesophagus given on p. 39?",
+    "options": [
+      "Bile duct",
+      "Blood vessel",
+      "Food pipe",
+      "Wind pipe"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 39 explicitly calls the oesophagus the 'food pipe'."
+  },
+  {
+    "id": "c6_science_ch3_4_q227",
+    "qNum": 227,
+    "question": "How does the oesophagus move swallowed food down to the stomach?",
+    "options": [
+      "Skeletal bones push it",
+      "Smooth muscles in its walls contract and push food toward the stomach",
+      "Teeth inside the oesophagus chew it downward",
+      "Bile floats it downward"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 39: smooth muscles in oesophagus walls contract and push food to stomach."
+  },
+  {
+    "id": "c6_science_ch3_4_q228",
+    "qNum": 228,
+    "question": "Which organ connects the mouth/pharynx directly to the stomach?",
+    "options": [
+      "Oesophagus",
+      "Large intestine",
+      "Pancreas",
+      "Rectum"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 39 Fig. 4.2: oesophagus carries food from mouth to stomach."
+  },
+  {
+    "id": "c6_science_ch3_4_q229",
+    "qNum": 229,
+    "question": "Why can an astronaut in zero gravity (or a person lying down) still swallow food into the stomach?",
+    "options": [
+      "Cardiac muscles pull food down",
+      "Stomach acid sucks food down",
+      "Gravity is the only force moving food",
+      "Smooth muscles in the oesophagus actively contract to push food along regardless of gravity"
+    ],
+    "answerIndex": 3,
+    "reason": "Smooth muscle contractions push food through the oesophagus (pp. 39, 42)."
+  },
+  {
+    "id": "c6_science_ch3_4_q230",
+    "qNum": 230,
+    "question": "Why are cardiac muscles and skeletal muscles incorrect answers for moving food along the alimentary canal?",
+    "options": [
+      "Smooth muscles are only in the arms",
+      "Cardiac muscles are in the stomach",
+      "Cardiac muscles are in the heart and skeletal muscles move bones voluntarily, whereas smooth muscles line the digestive tract",
+      "Skeletal muscles line the small intestine"
+    ],
+    "answerIndex": 2,
+    "reason": "Smooth muscles line the oesophagus and stomach (pp. 39, 42 Q4)."
+  },
+  {
+    "id": "c6_science_ch3_4_q231",
+    "qNum": 231,
+    "question": "Does the oesophagus secrete gastric juice or bile?",
+    "options": [
+      "Yes; it secretes bile",
+      "No; it only pushes food toward the stomach using smooth muscle contractions",
+      "Yes; it secretes gastric juice",
+      "Yes; it absorbs all nutrients"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 39: oesophagus only pushes food to the stomach."
+  },
+  {
+    "id": "c6_science_ch3_4_q232",
+    "qNum": 232,
+    "question": "Immediately after leaving the oesophagus, food enters which organ?",
+    "options": [
+      "Stomach",
+      "Large intestine",
+      "Liver",
+      "Small intestine"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 39 Fig. 4.2: oesophagus pushes food directly into the stomach."
+  },
+  {
+    "id": "c6_science_ch3_4_q233",
+    "qNum": 233,
+    "question": "What type of muscle tissue makes up the walls of the oesophagus and stomach?",
+    "options": [
+      "Voluntary arm muscle",
+      "Cardiac muscle",
+      "Skeletal muscle",
+      "Smooth muscle"
+    ],
+    "answerIndex": 3,
+    "reason": "pp. 39, 42 Q4: smooth muscles line the oesophagus and stomach walls."
+  },
+  {
+    "id": "c6_science_ch3_4_q234",
+    "qNum": 234,
+    "question": "Why is the contraction of smooth muscles in the oesophagus considered involuntary?",
+    "options": [
+      "It only works when we flex our biceps",
+      "It stops whenever we fall asleep",
+      "It moves swallowed food automatically without conscious control",
+      "It requires biting with teeth"
+    ],
+    "answerIndex": 2,
+    "reason": "Smooth muscles contract automatically to push food along the ~24-hour tract (pp. 39, 42 Q4)."
+  },
+  {
+    "id": "c6_science_ch3_4_q235",
+    "qNum": 235,
+    "question": "If a person eats lunch at 1:00 PM today, approximately when will the undigested remains finish travelling from mouth to anus according to Exercise Q4?",
+    "options": [
+      "Around 3:00 PM the same day",
+      "Around 1:00 PM the next day (~24 hours)",
+      "Around one week later",
+      "Around 1:15 PM the same day"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise Q4 (p. 42): food takes almost 24 hours to move from mouth to anus."
+  },
+  {
+    "id": "c6_science_ch3_4_q236",
+    "qNum": 236,
+    "question": "Two parts of digestive system are involved in both physical and chemical digestion. They are:",
+    "options": [
+      "Mouth and oesophagus",
+      "Mouth and stomach",
+      "Stomach and small intestine",
+      "Small and large intestine"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise A Q3 (p. 42): Mouth and stomach perform both physical and chemical digestion."
+  },
+  {
+    "id": "c6_science_ch3_4_q237",
+    "qNum": 237,
+    "question": "The food we eat may be solid or liquid, but stomach converts it to:",
+    "options": [
+      "Soupy gel",
+      "Soupy mixture",
+      "Solid balls",
+      "Watery solution"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise A Q9 (p. 43): stomach converts food to a soupy mixture (p. 39)."
+  },
+  {
+    "id": "c6_science_ch3_4_q238",
+    "qNum": 238,
+    "question": "Stomach produces enzyme and acid for digestion of:",
+    "options": [
+      "Carbohydrates",
+      "Proteins",
+      "Fats",
+      "Oil"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise A Q10 (p. 43): stomach gastric juice digests proteins (p. 39)."
+  },
+  {
+    "id": "c6_science_ch3_4_q239",
+    "qNum": 239,
+    "question": "How does the stomach perform physical digestion alongside chemical digestion?",
+    "options": [
+      "Bile freezes the food",
+      "Teeth inside the stomach chew the food",
+      "Villi scrape the food",
+      "Smooth muscles in the stomach walls mash and churn the food"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 39: stomach smooth muscles mash food physically while gastric juice digests it chemically."
+  },
+  {
+    "id": "c6_science_ch3_4_q240",
+    "qNum": 240,
+    "question": "After several hours in the stomach, the soupy mixture is pushed directly into which organ?",
+    "options": [
+      "Small intestine",
+      "Large intestine",
+      "Oesophagus",
+      "Liver"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 39: after several hours, the soupy mixture is pushed into the small intestine."
+  },
+  {
+    "id": "c6_science_ch3_4_q241",
+    "qNum": 241,
+    "question": "What is the digestive fluid secreted by glands in the stomach wall called?",
+    "options": [
+      "Saliva",
+      "Pancreatic juice",
+      "Bile",
+      "Gastric juice"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 39: stomach glands secrete gastric juice containing enzymes and acid."
+  },
+  {
+    "id": "c6_science_ch3_4_q242",
+    "qNum": 242,
+    "question": "According to INTERESTING FACTS, human stomach acid is strong enough to dissolve:",
+    "options": [
+      "A ceramic plate",
+      "A diamond",
+      "An iron nail",
+      "A glass bottle"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 40 INTERESTING FACTS: stomach acid can dissolve an iron nail."
+  },
+  {
+    "id": "c6_science_ch3_4_q243",
+    "qNum": 243,
+    "question": "What protects the stomach wall from being digested by its own strong acid?",
+    "options": [
+      "A layer of tooth enamel",
+      "A thick layer of mucus",
+      "A coating of bile",
+      "A shell of cellulose"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 40 INTERESTING FACTS: a thick layer of mucus protects the stomach from its own acid."
+  },
+  {
+    "id": "c6_science_ch3_4_q244",
+    "qNum": 244,
+    "question": "Why is 'Small and large intestine' NOT the correct answer to Exercise Q3?",
+    "options": [
+      "The small intestine completes chemical digestion/absorption and the large intestine performs NO digestion at all",
+      "Both organs have teeth",
+      "Both organs store bile",
+      "Neither organ is part of the alimentary canal"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 39: only mouth and stomach do BOTH physical and chemical digestion; large intestine does no digestion."
+  },
+  {
+    "id": "c6_science_ch3_4_q245",
+    "qNum": 245,
+    "question": "Roughly how long does food remain in the stomach while being mashed and mixed with gastric juice into a soupy mixture?",
+    "options": [
+      "3 days",
+      "5 seconds",
+      "1 minute",
+      "Several hours"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 39 explicitly states 'after several hours' food becomes a soupy mixture."
+  },
+  {
+    "id": "c6_science_ch3_4_q246",
+    "qNum": 246,
+    "question": "If a person eats a boiled egg (rich in protein), where does the chemical digestion of its protein begin?",
+    "options": [
+      "Mouth",
+      "Oesophagus",
+      "Stomach",
+      "Large intestine"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 39 & Exercise Q10: stomach produces enzyme and acid for protein digestion (mouth digests starch)."
+  },
+  {
+    "id": "c6_science_ch3_4_q247",
+    "qNum": 247,
+    "question": "Which two active components are present in gastric juice secreted by stomach glands?",
+    "options": [
+      "Villi and mucus",
+      "Enzymes and acid",
+      "Saliva and glucose",
+      "Bile and starch"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 39 & Exercise Q10: gastric juice contains enzymes and acid."
+  },
+  {
+    "id": "c6_science_ch3_4_q248",
+    "qNum": 248,
+    "question": "What would likely happen if the protective thick layer of mucus inside the stomach were damaged?",
+    "options": [
+      "Stomach acid would irritate or damage the stomach's own wall",
+      "Milk teeth would regrow",
+      "Starch digestion in the mouth would stop",
+      "Bile would leak into the lungs"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 40: thick mucus layer protects the stomach from its own strong acid."
+  },
+  {
+    "id": "c6_science_ch3_4_q249",
+    "qNum": 249,
+    "question": "Which structures in the stomach produce gastric juice?",
+    "options": [
+      "Salivary glands",
+      "Villi",
+      "Gall bladder ducts",
+      "Stomach glands"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 39: gastric juice is produced by stomach glands."
+  },
+  {
+    "id": "c6_science_ch3_4_q250",
+    "qNum": 250,
+    "question": "Which statement about human stomach acid is TRUE according to p. 40?",
+    "options": [
+      "It digests only starch and never proteins",
+      "It is secreted by the gall bladder",
+      "It is strong enough to dissolve an iron nail, yet a thick mucus layer protects the stomach",
+      "It is weaker than plain drinking water"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 40 INTERESTING FACTS: stomach acid can dissolve an iron nail; thick mucus protects the stomach."
+  },
+  {
+    "id": "c6_science_ch3_4_q251",
+    "qNum": 251,
+    "question": "Compare the state of food entering the stomach versus leaving the stomach:",
+    "options": [
+      "Food leaves the stomach completely unchanged",
+      "Food enters as chewed solid or liquid and leaves several hours later as a soupy mixture",
+      "Food enters as a soupy mixture and leaves as solid faeces",
+      "Food enters as glucose and leaves as starch"
+    ],
+    "answerIndex": 1,
+    "reason": "pp. 39, 43 Exercise Q9."
+  },
+  {
+    "id": "c6_science_ch3_4_q252",
+    "qNum": 252,
+    "question": "Bile helps in fat digestion. It is secreted by:",
+    "options": [
+      "Stomach",
+      "Pancreas",
+      "Liver",
+      "Gall bladder"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Exercise A Q2 (p. 42) & ETEA CT Mardan (08-07-2025) #6: Liver secretes bile."
+  },
+  {
+    "id": "c6_science_ch3_4_q253",
+    "qNum": 253,
+    "question": "Bile is stored in:",
+    "options": [
+      "Liver",
+      "Gall bladder",
+      "Pancreas",
+      "Small Intestine"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise A Q8 (p. 43) & ETEA PET (27-04-2025) #81: Gall bladder stores bile."
+  },
+  {
+    "id": "c6_science_ch3_4_q254",
+    "qNum": 254,
+    "question": "The secretion of the ____ is called bile.",
+    "options": [
+      "Liver",
+      "Salivary gland",
+      "Stomach",
+      "Pancreas"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim ETEA CT Hazara (17-04-2022) #89 and p. 39."
+  },
+  {
+    "id": "c6_science_ch3_4_q255",
+    "qNum": 255,
+    "question": "Bile is produced by the liver. Which organ stores bile until it is needed for digestion?",
+    "options": [
+      "Pancreas",
+      "Gall bladder",
+      "Rectum",
+      "Oesophagus"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim ETEA PET (27-04-2025) #81 and p. 39."
+  },
+  {
+    "id": "c6_science_ch3_4_q256",
+    "qNum": 256,
+    "question": "Which three organs are the associated organs of the human digestive system (food does not pass through them, but they supply juices/enzymes)?",
+    "options": [
+      "Liver, gall bladder, and pancreas",
+      "Small intestine, large intestine, and rectum",
+      "Heart, lungs, and kidneys",
+      "Mouth, oesophagus, and stomach"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 39: liver, gall bladder, and pancreas are the associated digestive organs."
+  },
+  {
+    "id": "c6_science_ch3_4_q257",
+    "qNum": 257,
+    "question": "The liver is included in which human organ system?",
+    "options": [
+      "Nervous system",
+      "Respiratory system",
+      "Skeletal system",
+      "Digestive system"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim ETEA PET Ex-FATA (27-03-2021) #56 and p. 39."
+  },
+  {
+    "id": "c6_science_ch3_4_q258",
+    "qNum": 258,
+    "question": "Which digestive fluid lacks digestive enzymes?",
+    "options": [
+      "Saliva",
+      "Gastric juice",
+      "Bile",
+      "Pancreatic juice"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim ETEA CT (24-11-2019) #179: bile aids fat digestion without containing enzymes."
+  },
+  {
+    "id": "c6_science_ch3_4_q259",
+    "qNum": 259,
+    "question": "The pancreas secretes pancreatic juice containing digestive enzymes that flow into the small intestine to help break down:",
+    "options": [
+      "Only tooth enamel",
+      "Food types including proteins and sugars (carbohydrates)",
+      "Only cellulose fibres",
+      "Only water and minerals"
+    ],
+    "answerIndex": 1,
+    "reason": "Matches p. 39 & ETEA CT Malakand+Dir (04-06-2022) #22."
+  },
+  {
+    "id": "c6_science_ch3_4_q260",
+    "qNum": 260,
+    "question": "Bile secreted by the liver specifically helps in the digestion of which nutrient?",
+    "options": [
+      "Fats",
+      "Minerals",
+      "Starch",
+      "Water"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 39 & Exercise Q2: bile helps in fat digestion."
+  },
+  {
+    "id": "c6_science_ch3_4_q261",
+    "qNum": 261,
+    "question": "Which pairing of organ and exact role with bile is CORRECT?",
+    "options": [
+      "Gall bladder produces bile; Liver stores bile",
+      "Pancreas produces bile; Stomach stores bile",
+      "Small intestine produces bile; Rectum stores bile",
+      "Liver produces bile; Gall bladder stores bile"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 39 & Exercise Q2, Q8: classic ETEA trap."
+  },
+  {
+    "id": "c6_science_ch3_4_q262",
+    "qNum": 262,
+    "question": "Into which part of the alimentary canal do both bile and pancreatic enzymes flow?",
+    "options": [
+      "Oesophagus",
+      "Large intestine",
+      "Small intestine",
+      "Mouth"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 39: pancreatic enzymes and bile enter the small intestine [see verify note on p. 44 D.2 layout]."
+  },
+  {
+    "id": "c6_science_ch3_4_q263",
+    "qNum": 263,
+    "question": "If a person eats a very oily meal (rich in fats), which two associated organs work together to supply and release bile for fat digestion?",
+    "options": [
+      "Stomach and large intestine",
+      "Liver and gall bladder",
+      "Mouth and oesophagus",
+      "Rectum and anus"
+    ],
+    "answerIndex": 1,
+    "reason": "Liver produces bile and gall bladder stores/releases it for fat digestion (p. 39)."
+  },
+  {
+    "id": "c6_science_ch3_4_q264",
+    "qNum": 264,
+    "question": "Which associated organ produces digestive enzymes rather than bile?",
+    "options": [
+      "Pancreas",
+      "Liver",
+      "Gall bladder",
+      "Rectum"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 39: pancreas produces digestive enzymes; liver produces bile; gall bladder stores bile."
+  },
+  {
+    "id": "c6_science_ch3_4_q265",
+    "qNum": 265,
+    "question": "If the duct from the liver and gall bladder to the small intestine were blocked, digestion of which nutrient would be most directly affected?",
+    "options": [
+      "Vitamin C",
+      "Minerals",
+      "Water",
+      "Fats"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 39 & Exercise Q2: bile secreted by liver and stored in gall bladder helps in fat digestion."
+  },
+  {
+    "id": "c6_science_ch3_4_q266",
+    "qNum": 266,
+    "question": "Which of the following fluids DOES contain digestive enzymes?",
+    "options": [
+      "Plain water",
+      "Bile",
+      "Pancreatic juice",
+      "Mucus"
+    ],
+    "answerIndex": 2,
+    "reason": "Pancreas produces digestive enzymes (p. 39); bile lacks enzymes (ETEA CT 2019 #179)."
+  },
+  {
+    "id": "c6_science_ch3_4_q267",
+    "qNum": 267,
+    "question": "The small food molecules produced after digestion of food are taken to other parts of the body by:",
+    "options": [
+      "Muscles",
+      "Saliva",
+      "Blood",
+      "Intestine"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Exercise A Q7 (p. 43): Blood transports absorbed small food molecules."
+  },
+  {
+    "id": "c6_science_ch3_4_q268",
+    "qNum": 268,
+    "question": "How do villi help in the absorption of digested food?",
+    "options": [
+      "Villi are tiny finger-like projections on the small intestine wall that greatly increase surface area for absorbing nutrients into the blood",
+      "Villi secrete stomach acid",
+      "Villi store solid faeces",
+      "Villi chew food into smaller pieces"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 40 DO YOU KNOW? & Ex. B5 (p. 43)."
+  },
+  {
+    "id": "c6_science_ch3_4_q269",
+    "qNum": 269,
+    "question": "Digested food is mainly absorbed into the blood from which organ?",
+    "options": [
+      "Large intestine",
+      "Oesophagus",
+      "Stomach",
+      "Small intestine"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim ETEA CT Bannu & Kohat (21-05-2022) #94 & PST Bannu-Kohat (22-05-2022) #16."
+  },
+  {
+    "id": "c6_science_ch3_4_q270",
+    "qNum": 270,
+    "question": "What are the tiny finger-like projections lining the inner wall of the small intestine called?",
+    "options": [
+      "Enzymes",
+      "Glands",
+      "Villi",
+      "Faeces"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 40 DO YOU KNOW?: villi are tiny finger-like projections increasing surface area."
+  },
+  {
+    "id": "c6_science_ch3_4_q271",
+    "qNum": 271,
+    "question": "In which organ of the digestive system is chemical digestion of all food types COMPLETED?",
+    "options": [
+      "Stomach",
+      "Small intestine",
+      "Large intestine",
+      "Mouth"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 39: chemical digestion completes in the small intestine."
+  },
+  {
+    "id": "c6_science_ch3_4_q272",
+    "qNum": 272,
+    "question": "Enzymes from which two sources complete chemical digestion inside the small intestine?",
+    "options": [
+      "Pancreas and intestinal glands",
+      "Oesophagus and anus",
+      "Liver and large intestine",
+      "Salivary glands and rectum"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 39: enzymes from pancreas and intestinal glands digest all food types in small intestine."
+  },
+  {
+    "id": "c6_science_ch3_4_q273",
+    "qNum": 273,
+    "question": "Digested food is absorbed into the blood through tiny blood capillaries located in the walls of the:",
+    "options": [
+      "Oesophagus",
+      "Gall bladder",
+      "Anus",
+      "Small intestine (villi)"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim ETEA PST Bannu-Kohat (22-05-2022) #16 & pp. 39–40."
+  },
+  {
+    "id": "c6_science_ch3_4_q274",
+    "qNum": 274,
+    "question": "Once absorbed through the villi, how do glucose and amino acids reach distant muscle and brain cells?",
+    "options": [
+      "They move through the windpipe",
+      "They stay permanently inside the villi",
+      "They are transported throughout the body by the blood",
+      "They travel back up the oesophagus"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 42 Key Point 7 & Exercise Q7: blood transports absorbed food molecules to other body parts."
+  },
+  {
+    "id": "c6_science_ch3_4_q275",
+    "qNum": 275,
+    "question": "If the inner wall of the small intestine were completely smooth instead of lined with villi, what would happen?",
+    "options": [
+      "Water absorption in the mouth would double",
+      "Surface area would be much smaller, so nutrient absorption into the blood would be far less efficient",
+      "More bile would be produced",
+      "Starch would stop being chewed in the mouth"
+    ],
+    "answerIndex": 1,
+    "reason": "Villi exist specifically to increase surface area for absorption (p. 40)."
+  },
+  {
+    "id": "c6_science_ch3_4_q276",
+    "qNum": 276,
+    "question": "Which two major processes happen in the small intestine?",
+    "options": [
+      "Completion of chemical digestion and absorption of nutrients into the blood",
+      "Ingestion and chewing",
+      "Bile production and faeces storage",
+      "Tooth replacement and mucus peeling"
+    ],
+    "answerIndex": 0,
+    "reason": "pp. 39–40: small intestine completes chemical digestion and absorbs nutrients via villi."
+  },
+  {
+    "id": "c6_science_ch3_4_q277",
+    "qNum": 277,
+    "question": "Material that remains undigested after leaving the small intestine passes directly into which organ?",
+    "options": [
+      "Pancreas",
+      "Oesophagus",
+      "Stomach",
+      "Large intestine"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 39 Fig. 4.2: undigested material moves from small intestine to large intestine."
+  },
+  {
+    "id": "c6_science_ch3_4_q278",
+    "qNum": 278,
+    "question": "Inside which organ do digested nutrients cross from the digestive tract into the bloodstream?",
+    "options": [
+      "Rectum",
+      "Oesophagus",
+      "Small intestine (through villi)",
+      "Mouth"
+    ],
+    "answerIndex": 2,
+    "reason": "pp. 39–40: nutrients are absorbed into blood through walls of villi in the small intestine."
+  },
+  {
+    "id": "c6_science_ch3_4_q279",
+    "qNum": 279,
+    "question": "What shape are villi on the inner wall of the small intestine?",
+    "options": [
+      "Flat smooth glass plates",
+      "Tiny finger-like projections",
+      "Hard bony ridges",
+      "Hollow air sacs"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 40 DO YOU KNOW?: villi are tiny finger-like projections that increase surface area."
+  },
+  {
+    "id": "c6_science_ch3_4_q280",
+    "qNum": 280,
+    "question": "Which two sets of enzymes act inside the small intestine to complete chemical digestion of all food types?",
+    "options": [
+      "Enzymes from the pancreas and enzymes from intestinal glands",
+      "Bile and rectal fluid",
+      "Water and mineral salts",
+      "Saliva and stomach mucus"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 39: enzymes from pancreas and intestinal glands digest all food types in the small intestine."
+  },
+  {
+    "id": "c6_science_ch3_4_q281",
+    "qNum": 281,
+    "question": "What is the main function of the large intestine according to p. 39?",
+    "options": [
+      "Produces bile",
+      "Completes protein digestion",
+      "Secretes gastric acid",
+      "Absorbs water from undigested food material"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 39: large intestine absorbs water from undigested material (and minerals, p. 44 D.2)."
+  },
+  {
+    "id": "c6_science_ch3_4_q282",
+    "qNum": 282,
+    "question": "How much chemical digestion of food takes place inside the large intestine?",
+    "options": [
+      "All protein digestion takes place there",
+      "Half of starch digestion takes place there",
+      "No digestion takes place in the large intestine",
+      "All fat digestion takes place there"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 39 explicitly states: NO digestion takes place in the large intestine."
+  },
+  {
+    "id": "c6_science_ch3_4_q283",
+    "qNum": 283,
+    "question": "Friendly bacteria live in our large intestine. Which vitamin do they make for us?",
+    "options": [
+      "Vitamin C",
+      "Vitamin K",
+      "Vitamin D",
+      "Vitamin A"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim ETEA PST Southern Districts / Bannu (2025) #25 and p. 40 INTERESTING FACTS."
+  },
+  {
+    "id": "c6_science_ch3_4_q284",
+    "qNum": 284,
+    "question": "According to INTERESTING FACTS, approximately what percentage of human faeces consists of bacteria?",
+    "options": [
+      "About 30%",
+      "0%",
+      "About 1%",
+      "About 95%"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 40 INTERESTING FACTS: about 30% of faeces consists of bacteria."
+  },
+  {
+    "id": "c6_science_ch3_4_q285",
+    "qNum": 285,
+    "question": "Which organ stores solid waste (faeces) until it leaves the body, and through which opening does it leave?",
+    "options": [
+      "Anus stores faeces; leaves through the rectum",
+      "Gall bladder stores faeces; leaves through the stomach",
+      "Pancreas stores faeces; leaves through the oesophagus",
+      "Rectum stores faeces; leaves through the anus"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 39: rectum stores faeces until it leaves the body through the anus."
+  },
+  {
+    "id": "c6_science_ch3_4_q286",
+    "qNum": 286,
+    "question": "Compare absorption in the small intestine versus the large intestine:",
+    "options": [
+      "Both organs perform identical chemical digestion",
+      "Neither organ absorbs anything",
+      "Small intestine absorbs digested nutrients via villi; large intestine absorbs water (and minerals) from undigested material",
+      "Small intestine absorbs only water; large intestine absorbs only glucose"
+    ],
+    "answerIndex": 2,
+    "reason": "pp. 39–40, 44 D.2."
+  },
+  {
+    "id": "c6_science_ch3_4_q287",
+    "qNum": 287,
+    "question": "Why are the bacteria living in the human large intestine called 'friendly bacteria' on p. 40?",
+    "options": [
+      "They digest tooth enamel",
+      "They benefit the human body by making Vitamin K for us",
+      "They cause severe diarrhoea",
+      "They dissolve the stomach wall"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 40: friendly bacteria in the large intestine make Vitamin K for us."
+  },
+  {
+    "id": "c6_science_ch3_4_q288",
+    "qNum": 288,
+    "question": "Where does the human alimentary canal end?",
+    "options": [
+      "Anus",
+      "Small intestine",
+      "Stomach",
+      "Pancreas"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 42 Key Point 6: starts at mouth and ends at anus."
+  },
+  {
+    "id": "c6_science_ch3_4_q289",
+    "qNum": 289,
+    "question": "If the large intestine fails to absorb enough water from undigested material, the faeces become:",
+    "options": [
+      "Converted into bile",
+      "Sent back to the liver",
+      "Hard and dry",
+      "Watery and loose (as in diarrhoea)"
+    ],
+    "answerIndex": 3,
+    "reason": "Less water absorbed → watery loose stools; too much water absorbed / too little water intake → hard dry faeces (pp. 39, 41)."
+  },
+  {
+    "id": "c6_science_ch3_4_q290",
+    "qNum": 290,
+    "question": "Which statement about the large intestine is FALSE?",
+    "options": [
+      "Friendly bacteria living there produce Vitamin K",
+      "It absorbs water from undigested food",
+      "It secretes pancreatic enzymes to digest proteins",
+      "No digestion takes place inside it"
+    ],
+    "answerIndex": 2,
+    "reason": "No digestion occurs in the large intestine; pancreatic enzymes act in the small intestine (p. 39)."
+  },
+  {
+    "id": "c6_science_ch3_4_q291",
+    "qNum": 291,
+    "question": "What is the solid waste stored in the rectum before leaving the body called?",
+    "options": [
+      "Chyme",
+      "Faeces",
+      "Bile",
+      "Saliva"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 39: rectum stores solid waste (faeces) until it leaves through the anus."
+  },
+  {
+    "id": "c6_science_ch3_4_q292",
+    "qNum": 292,
+    "question": "If a sample of human faeces weighs 100 g, roughly how many grams consist of bacteria according to p. 40?",
+    "options": [
+      "About 30 g (30%)",
+      "About 80 g (80%)",
+      "0 g",
+      "About 5 g (5%)"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 40 INTERESTING FACTS: about 30% of faeces consists of bacteria."
+  },
+  {
+    "id": "c6_science_ch3_4_q293",
+    "qNum": 293,
+    "question": "According to Concept Map D.2, what two things are absorbed by the large intestine from undigested food?",
+    "options": [
+      "Glucose and fats",
+      "Starch and proteins",
+      "Bile and gastric acid",
+      "Water and minerals"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 44 Concept Map D.2 explicitly states the large intestine absorbs water and minerals."
+  },
+  {
+    "id": "c6_science_ch3_4_q294",
+    "qNum": 294,
+    "question": "The undigested food is removed from the body by the process of:",
+    "options": [
+      "Ingestion",
+      "Digestion",
+      "Absorption",
+      "Egestion"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact printed Exercise A Q6 (p. 43): Egestion removes undigested food from the body (p. 41)."
+  },
+  {
+    "id": "c6_science_ch3_4_q295",
+    "qNum": 295,
+    "question": "Which step of digestion is the opposite end of Egestion, meaning 'taking in food'?",
+    "options": [
+      "Absorption",
+      "Ingestion",
+      "Secretion",
+      "Assimilation"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 41 DO YOU KNOW?: Step 1 = Ingestion (taking in food); Step 6 = Egestion (removing undigested food)."
+  },
+  {
+    "id": "c6_science_ch3_4_q296",
+    "qNum": 296,
+    "question": "What is the exact sequence of the six main steps of digestion listed on p. 41?",
+    "options": [
+      "Assimilation → Ingestion → Chemical digestion → Physical digestion → Egestion → Absorption",
+      "Egestion → Absorption → Ingestion → Chemical digestion → Physical digestion → Assimilation",
+      "Ingestion → Physical digestion → Chemical digestion → Absorption → Assimilation → Egestion",
+      "Ingestion → Absorption → Physical digestion → Egestion → Assimilation → Chemical digestion"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact 6-step order from p. 41 DO YOU KNOW?."
+  },
+  {
+    "id": "c6_science_ch3_4_q297",
+    "qNum": 297,
+    "question": "In the six steps of digestion, what happens during Step 4 (Absorption)?",
+    "options": [
+      "Food is chewed by teeth",
+      "Undigested waste leaves via the anus",
+      "Food enters the mouth",
+      "Small digested molecules pass into the blood"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 41: Step 4 Absorption = small molecules pass into blood."
+  },
+  {
+    "id": "c6_science_ch3_4_q298",
+    "qNum": 298,
+    "question": "In the six steps of digestion, what happens during Step 5 (Assimilation)?",
+    "options": [
+      "Enzymes break starch into sugar",
+      "Solid waste is stored in the rectum",
+      "Absorbed small molecules are taken into body cells and used",
+      "Food is crushed into smaller pieces"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 41: Step 5 Assimilation = taken into cells and used."
+  },
+  {
+    "id": "c6_science_ch3_4_q299",
+    "qNum": 299,
+    "question": "In the six steps of digestion, Step 2 (Physical digestion) and Step 3 (Chemical digestion) are defined respectively as:",
+    "options": [
+      "Swallowing food; pumping blood",
+      "Crushing large pieces to small pieces; enzymes breaking large molecules to small molecules",
+      "Taking food into cells; removing waste",
+      "Absorbing water; storing bile"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact definitions of Steps 2 and 3 on p. 41."
+  },
+  {
+    "id": "c6_science_ch3_4_q300",
+    "qNum": 300,
+    "question": "A student confuses Ingestion with Egestion. Which rule clears up the confusion?",
+    "options": [
+      "Ingestion = IN (taking food in at the mouth); Egestion = EXIT (removing undigested food at the anus)",
+      "Ingestion = removing waste; Egestion = chewing food",
+      "Both happen inside the liver",
+      "Both refer to absorbing water"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 41: Step 1 Ingestion vs. Step 6 Egestion."
+  },
+  {
+    "id": "c6_science_ch3_4_q301",
+    "qNum": 301,
+    "question": "When a muscle cell takes up glucose from the blood and uses it to release energy, which of the six steps of digestion is occurring?",
+    "options": [
+      "Physical digestion",
+      "Egestion",
+      "Ingestion",
+      "Assimilation"
+    ],
+    "answerIndex": 3,
+    "reason": "Step 5 Assimilation = absorbed molecules taken into cells and used (p. 41)."
+  },
+  {
+    "id": "c6_science_ch3_4_q302",
+    "qNum": 302,
+    "question": "Which step occurs immediately BEFORE Absorption and which occurs immediately AFTER Absorption?",
+    "options": [
+      "Physical digestion before; Ingestion after",
+      "Ingestion before; Egestion after",
+      "Chemical digestion before; Assimilation after",
+      "Egestion before; Physical digestion after"
+    ],
+    "answerIndex": 2,
+    "reason": "Order (p. 41): 3. Chemical digestion → 4. Absorption → 5. Assimilation."
+  },
+  {
+    "id": "c6_science_ch3_4_q303",
+    "qNum": 303,
+    "question": "In Unit 4 SLO 4, what synonym is paired with 'egested' for removing undigested food?",
+    "options": [
+      "Ingested",
+      "Defecated",
+      "Assimilated",
+      "Masticated"
+    ],
+    "answerIndex": 1,
+    "reason": "SLO 4 (p. 37): 'undigested products get egested/defecated'."
+  },
+  {
+    "id": "c6_science_ch3_4_q304",
+    "qNum": 304,
+    "question": "Which step number and name pair from p. 41 DO YOU KNOW? is CORRECT?",
+    "options": [
+      "Step 1 = Ingestion; Step 4 = Absorption; Step 6 = Egestion",
+      "Step 2 = Assimilation; Step 3 = Egestion; Step 5 = Ingestion",
+      "Step 1 = Absorption; Step 2 = Egestion; Step 6 = Physical digestion",
+      "Step 1 = Egestion; Step 4 = Ingestion; Step 6 = Assimilation"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 41 exact numbered list: 1 Ingestion, 2 Physical, 3 Chemical, 4 Absorption, 5 Assimilation, 6 Egestion."
+  },
+  {
+    "id": "c6_science_ch3_4_q305",
+    "qNum": 305,
+    "question": "Taking a bite of roti and putting it into your mouth is Step 1 of digestion, called:",
+    "options": [
+      "Absorption",
+      "Egestion",
+      "Assimilation",
+      "Ingestion"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 41: Step 1 Ingestion = taking in food."
+  },
+  {
+    "id": "c6_science_ch3_4_q306",
+    "qNum": 306,
+    "question": "Which two steps of digestion happen primarily in the small intestine and body cells respectively?",
+    "options": [
+      "Ingestion and Egestion",
+      "Physical digestion and Egestion",
+      "Absorption (small intestine → blood) and Assimilation (blood → body cells)",
+      "Egestion and Ingestion"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 41: Step 4 Absorption into blood (small intestine); Step 5 Assimilation into cells."
+  },
+  {
+    "id": "c6_science_ch3_4_q307",
+    "qNum": 307,
+    "question": "Which three common digestive disorders are described in Section 4.3 and Key Point 8?",
+    "options": [
+      "Asthma, malaria, and tuberculosis",
+      "Vomiting, diarrhoea, and constipation",
+      "Kwashiorkor, marasmus, and night blindness",
+      "Scurvy, rickets, and anaemia"
+    ],
+    "answerIndex": 1,
+    "reason": "pp. 41–42 list vomiting, diarrhoea, and constipation."
+  },
+  {
+    "id": "c6_science_ch3_4_q308",
+    "qNum": 308,
+    "question": "What is Vomiting, and which four causes are listed for it on p. 41?",
+    "options": [
+      "Throwing up stomach contents; caused by food poisoning, infections, headache, and motion sickness",
+      "Bleeding gums; caused by Vitamin C lack",
+      "Hard dry faeces; caused by less fiber",
+      "Watery stools ≥3 times a day; caused by less water"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 41: Vomiting = throwing up stomach contents; causes = food poisoning, infections, headache, motion sickness."
+  },
+  {
+    "id": "c6_science_ch3_4_q309",
+    "qNum": 309,
+    "question": "How is Diarrhoea specifically defined on p. 41?",
+    "options": [
+      "Passing hard faeces once a week",
+      "Throwing up food once after a bus ride",
+      "Feeling hungry before lunch",
+      "Watery, loose motions three or more times a day"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 41 verbatim: watery, loose motions three or more times a day."
+  },
+  {
+    "id": "c6_science_ch3_4_q310",
+    "qNum": 310,
+    "question": "Which three causes of Diarrhoea are listed on p. 41?",
+    "options": [
+      "Sunlight, calcium, and exercise",
+      "Too much water and apples",
+      "Infections, medicines, and stress",
+      "Motion sickness, headache, and excess fiber"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 41 lists infections, medicines, and stress as causes of diarrhoea."
+  },
+  {
+    "id": "c6_science_ch3_4_q311",
+    "qNum": 311,
+    "question": "What is Constipation, and which four causes are listed for it on p. 41?",
+    "options": [
+      "Weak bent bones; caused by lack of sunlight",
+      "Faeces become hard, dry, and difficult to pass; caused by medicines, less water intake, less exercise, and less fibre in diet",
+      "Watery loose motions; caused by stress",
+      "Throwing up stomach contents; caused by motion sickness"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 41 lists all four exact causes of constipation."
+  },
+  {
+    "id": "c6_science_ch3_4_q312",
+    "qNum": 312,
+    "question": "Which single factor is listed on p. 41 as a possible cause of BOTH Diarrhoea and Constipation?",
+    "options": [
+      "Medicines",
+      "Motion sickness",
+      "Headache",
+      "Less fibre"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 41 lists 'medicines' under both Diarrhoea and Constipation."
+  },
+  {
+    "id": "c6_science_ch3_4_q313",
+    "qNum": 313,
+    "question": "Which single factor is listed on p. 41 as a possible cause of BOTH Vomiting and Diarrhoea?",
+    "options": [
+      "Less fibre",
+      "Motion sickness",
+      "Less exercise",
+      "Infections"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 41 lists 'infections' under both Vomiting and Diarrhoea."
+  },
+  {
+    "id": "c6_science_ch3_4_q314",
+    "qNum": 314,
+    "question": "A student sits indoors all day, drinks very little water, and avoids fruits and vegetables. Which digestive disorder is most likely to develop?",
+    "options": [
+      "Scurvy",
+      "Motion-sickness vomiting",
+      "Constipation",
+      "Rickets"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 41: less exercise, less water intake, and less fibre are direct causes of constipation."
+  },
+  {
+    "id": "c6_science_ch3_4_q315",
+    "qNum": 315,
+    "question": "During a winding mountain bus ride to Swat, a child feels sick and throws up stomach contents. Which textbook cause of vomiting applies?",
+    "options": [
+      "Less fibre in diet",
+      "Motion sickness",
+      "Less exercise",
+      "Lack of Vitamin D"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 41 lists motion sickness as a cause of vomiting."
+  },
+  {
+    "id": "c6_science_ch3_4_q316",
+    "qNum": 316,
+    "question": "Which three lifestyle changes directly help prevent Constipation according to p. 41?",
+    "options": [
+      "Drink plenty of water, eat more fibre-rich foods, and do regular exercise",
+      "Eat only junk food and skip breakfast",
+      "Avoid all starch and water",
+      "Drink less water, avoid vegetables, and stop exercising"
+    ],
+    "answerIndex": 0,
+    "reason": "Directly reverses the lifestyle causes of constipation on p. 41."
+  },
+  {
+    "id": "c6_science_ch3_4_q317",
+    "qNum": 317,
+    "question": "Which of the following is NOT listed on p. 41 as a cause of Vomiting?",
+    "options": [
+      "Motion sickness",
+      "Food poisoning",
+      "Headache",
+      "Less fibre in diet"
+    ],
+    "answerIndex": 3,
+    "reason": "Less fibre causes constipation (p. 41), not vomiting."
+  },
+  {
+    "id": "c6_science_ch3_4_q318",
+    "qNum": 318,
+    "question": "A person has watery, loose motions five times in a single day after eating contaminated street food. Which disorder is this?",
+    "options": [
+      "Constipation",
+      "Anaemia",
+      "Diarrhoea",
+      "Osteoporosis"
+    ],
+    "answerIndex": 2,
+    "reason": "Watery, loose motions ≥3 times a day = Diarrhoea (p. 41)."
+  },
+  {
+    "id": "c6_science_ch3_4_q319",
+    "qNum": 319,
+    "question": "An anxious student facing a stressful exam develops watery loose stools four times in one day. Which textbook cause of diarrhoea from p. 41 fits this case?",
+    "options": [
+      "Less exercise",
+      "Stress",
+      "Motion sickness",
+      "Less fibre in diet"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 41 lists infections, medicines, and stress as causes of diarrhoea."
+  },
+  {
+    "id": "c6_science_ch3_4_q320",
+    "qNum": 320,
+    "question": "A person eats spoiled restaurant food and throws up their stomach contents. Which textbook cause of vomiting from p. 41 applies?",
+    "options": [
+      "Food poisoning",
+      "Less exercise",
+      "Less water intake",
+      "Less fibre"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 41 lists food poisoning, infections, headache, and motion sickness for vomiting."
+  },
+  {
+    "id": "c6_science_ch3_4_q321",
+    "qNum": 321,
+    "question": "How do the stools in Diarrhoea differ from the stools in Constipation?",
+    "options": [
+      "Diarrhoea has hard, dry faeces; Constipation has watery loose motions",
+      "Both have identical stool consistency",
+      "Neither disorder involves faeces",
+      "Diarrhoea has watery, loose motions ≥3 times/day; Constipation has hard, dry faeces difficult to pass"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 41 direct contrast of Diarrhoea and Constipation."
+  },
+  {
+    "id": "c6_science_ch3_4_q322",
+    "qNum": 322,
+    "question": "In Activity 4.1 (physical digestion model with a banana), what do the knife, spoon, milk, and fork represent?",
+    "options": [
+      "Knife = anus; spoon = gall bladder; milk = blood; fork = pancreas",
+      "All four represent chemical enzymes only",
+      "Knife = teeth cutting; spoon = teeth grinding/stomach mashing; milk = saliva/gastric fluid; fork = tongue/stomach mixing",
+      "Knife = liver; spoon = rectum; milk = bile; fork = villi"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 38 Activity 4.1 models physical digestion step-by-step."
+  },
+  {
+    "id": "c6_science_ch3_4_q323",
+    "qNum": 323,
+    "question": "What do students build in Activity 4.2?",
+    "options": [
+      "A food pyramid poster",
+      "A model of the alimentary canal using recycled materials",
+      "A solar oven using cardboard",
+      "A fat emulsion test using ethanol"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 40 Activity 4.2: model of the alimentary canal using recycled materials."
+  },
+  {
+    "id": "c6_science_ch3_4_q324",
+    "qNum": 324,
+    "question": "In Activity 4.3 ('Pass the parcel' role play), how many students form a group and which 7 organs are represented?",
+    "options": [
+      "Groups of 7–8 (1 human + 7 organs: mouth, pharynx, oesophagus, stomach, small intestine, large intestine, rectum)",
+      "Groups of 3 (only mouth, stomach, liver)",
+      "Groups of 2 (only teeth and tongue)",
+      "Groups of 15 (bones and lungs)"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 41 Activity 4.3 specifies groups of 7 to 8 with those exact 7 organs."
+  },
+  {
+    "id": "c6_science_ch3_4_q325",
+    "qNum": 325,
+    "question": "Which sequence shows the exact order in which food travels through the main organs of the human digestive system?",
+    "options": [
+      "Mouth → Liver → Pancreas → Gall bladder → Stomach → Anus",
+      "Mouth → Small intestine → Stomach → Oesophagus → Rectum → Anus",
+      "Mouth → Stomach → Oesophagus → Large intestine → Small intestine → Anus",
+      "Mouth → Oesophagus → Stomach → Small intestine → Large intestine → Rectum → Anus"
+    ],
+    "answerIndex": 3,
+    "reason": "pp. 39, 43–44 Fig. 4.2, Ex. C2, and Concept Map D.2."
+  },
+  {
+    "id": "c6_science_ch3_4_q326",
+    "qNum": 326,
+    "question": "In Exercise D.2, digested food from the small intestine is absorbed through ____ into the ____, while the large intestine absorbs ____.",
+    "options": [
+      "Oesophagus; Bile; Proteins",
+      "Teeth; Saliva; Starch",
+      "Villi; Blood; Water and minerals",
+      "Anus; Rectum; Gastric juice"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 44 Concept Map D.2 exact fill-ins."
+  },
+  {
+    "id": "c6_science_ch3_4_q327",
+    "qNum": 327,
+    "question": "In Exercise E Project, which organs must be included on a complete chart of the human digestive system?",
+    "options": [
+      "Only the mouth and teeth",
+      "Both the alimentary canal (mouth, oesophagus, stomach, small intestine, large intestine, rectum, anus) and associated organs (liver, gall bladder, pancreas)",
+      "Only the heart and lungs",
+      "Only the bones and skin"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 39 Fig. 4.2 & p. 44 Project E."
+  },
+  {
+    "id": "c6_science_ch3_4_q328",
+    "qNum": 328,
+    "question": "In Activity 4.1, why is milk added to the crushed banana before beating it with a fork?",
+    "options": [
+      "To represent liquid secretions (saliva/gastric juice) that soften and help turn mashed food into a soupy mixture",
+      "To freeze the banana",
+      "To act as solid bone",
+      "To detect fats like ethanol"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 38 Activity 4.1 models how fluids soften mashed food into a mixture."
+  },
+  {
+    "id": "c6_science_ch3_4_q329",
+    "qNum": 329,
+    "question": "If a student builds the Activity 4.2 alimentary canal model, which organ should be placed directly between the oesophagus and the small intestine?",
+    "options": [
+      "Large intestine",
+      "Rectum",
+      "Mouth",
+      "Stomach"
+    ],
+    "answerIndex": 3,
+    "reason": "Sequence: mouth → oesophagus → stomach → small intestine (p. 39)."
+  },
+  {
+    "id": "c6_science_ch3_4_q330",
+    "qNum": 330,
+    "question": "Which organ appears between the mouth and the oesophagus in Activity 4.3?",
+    "options": [
+      "Pancreas",
+      "Gall bladder",
+      "Pharynx",
+      "Rectum"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 41 Activity 4.3 explicitly lists: mouth, pharynx, oesophagus, stomach, small intestine, large intestine, rectum."
+  },
+  {
+    "id": "c6_science_ch3_4_q331",
+    "qNum": 331,
+    "question": "In a labelled diagram of the human digestive system (Exercise C2), through which organs does food NEVER physically pass?",
+    "options": [
+      "Mouth, pharynx, and rectum",
+      "Liver, gall bladder, and pancreas",
+      "Small intestine and large intestine",
+      "Oesophagus, stomach, and small intestine"
+    ],
+    "answerIndex": 1,
+    "reason": "Liver, gall bladder, and pancreas are associated organs outside the food tube (p. 39)."
+  },
+  {
+    "id": "c6_science_ch3_4_q332",
+    "qNum": 332,
+    "question": "In Concept Map D.2, which digestive juice completes chemical digestion in the small intestine alongside intestinal juice?",
+    "options": [
+      "Pancreatic juice",
+      "Blood plasma",
+      "Saliva only",
+      "Mucus only"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 39 confirms pancreatic and intestinal enzymes complete digestion in the small intestine."
+  },
+  {
+    "id": "c6_science_ch3_4_q333",
+    "qNum": 333,
+    "question": "On a digestive system chart (Project E, p. 44), where should the small pear-shaped gall bladder be drawn?",
+    "options": [
+      "Inside the mouth",
+      "At the end of the rectum",
+      "Inside the oesophagus",
+      "Attached under/next to the liver"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 39 Fig. 4.2 shows the gall bladder nestled beneath the liver."
+  },
+  {
+    "id": "c6_science_ch3_4_q334",
+    "qNum": 334,
+    "question": "Which aspect of real human digestion is NOT represented by cutting and mashing a banana with a knife, spoon, and fork in Activity 4.1?",
+    "options": [
+      "Grinding/mashing food",
+      "Mixing food with fluid",
+      "Chemical breakdown of large molecules by enzymes",
+      "Cutting food into pieces"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 4.1 models physical digestion only (p. 38)."
+  },
+  {
+    "id": "c6_science_ch3_4_q335",
+    "qNum": 335,
+    "question": "In an Activity 4.2 recycled model, why should the small intestine tube be shown as long and coiled?",
+    "options": [
+      "Because it holds the teeth",
+      "To provide ample length and time for completing chemical digestion and absorbing nutrients via villi",
+      "Because food skips the small intestine",
+      "Because the small intestine stores faeces for days"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 4.2 (p. 39) & p. 40: coiled small intestine completes digestion and absorbs nutrients."
+  },
+  {
+    "id": "c6_science_ch3_4_q336",
+    "qNum": 336,
+    "question": "In Activity 4.3 ('Pass the parcel'), when the food parcel reaches the student playing 'Small Intestine', what should they announce?",
+    "options": [
+      "'I complete chemical digestion and absorb small nutrient molecules into the blood through my villi!'",
+      "'I chew food with 32 teeth!'",
+      "'I perform no digestion and only absorb water!'",
+      "'I store faeces until egestion!'"
+    ],
+    "answerIndex": 0,
+    "reason": "Matches small intestine function (pp. 39–40)."
+  },
+  {
+    "id": "c6_science_ch3_4_q337",
+    "qNum": 337,
+    "question": "Which organ is NOT part of the alimentary canal (food tube)?",
+    "options": [
+      "Stomach",
+      "Rectum",
+      "Oesophagus",
+      "Liver"
+    ],
+    "answerIndex": 3,
+    "reason": "The liver is an associated organ, not part of the alimentary canal tube (p. 39)."
+  },
+  {
+    "id": "c6_science_ch3_4_q338",
+    "qNum": 338,
+    "question": "In Concept Map D.2, which two entries belong directly under 'Mouth'?",
+    "options": [
+      "Absorption via villi; Egestion through anus",
+      "Absorption of water; Storage of faeces",
+      "Physical digestion by teeth & tongue; Chemical digestion by saliva",
+      "Secretion of bile; Secretion of gastric juice"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 44 Concept Map D.2 under Mouth."
+  },
+  {
+    "id": "c6_science_ch3_4_q339",
+    "qNum": 339,
+    "question": "On a digestive system chart (Project E), which organ should be labelled as the final storage pouch right before the anus?",
+    "options": [
+      "Gall bladder",
+      "Rectum",
+      "Stomach",
+      "Pharynx"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 39: rectum stores faeces before leaving through the anus."
+  },
+  {
+    "id": "c6_science_ch3_4_q340",
+    "qNum": 340,
+    "question": "Match the primary nutrient digested chemically in each location: Mouth, Stomach, Small intestine (with bile).",
+    "options": [
+      "Mouth → Starch; Stomach → Proteins; Small intestine (with bile) → Fats (plus all food types)",
+      "Mouth → Proteins; Stomach → Water; Rectum → Fats",
+      "Oesophagus → Starch; Liver → Proteins; Anus → Fats",
+      "Mouth → Fats; Stomach → Starch; Large intestine → Proteins"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact chemical digestion map across pp. 39–43."
+  },
+  {
+    "id": "c6_science_ch3_4_q341",
+    "qNum": 341,
+    "question": "Which ETEA statement pair about bile is 100% accurate?",
+    "options": [
+      "Bile is secreted by the small intestine and absorbs water",
+      "Bile is secreted by the gall bladder, stored in the liver, and digests starch",
+      "Bile is secreted by the pancreas, stored in the stomach, and contains acid",
+      "Bile is secreted by the liver, stored in the gall bladder, helps fat digestion, and contains no enzymes"
+    ],
+    "answerIndex": 3,
+    "reason": "Combines ETEA CT Mardan 2025 #6, PET 2025 #81, CT Hazara 2022 #89, and CT 2019 #179."
+  },
+  {
+    "id": "c6_science_ch3_4_q342",
+    "qNum": 342,
+    "question": "Which statement accurately compares the small intestine and large intestine?",
+    "options": [
+      "Small intestine absorbs only water; large intestine completes chemical digestion",
+      "Both organs have villi that secrete bile",
+      "Small intestine completes chemical digestion and absorbs nutrients via villi; large intestine performs NO digestion and absorbs water",
+      "Neither organ connects to the stomach or rectum"
+    ],
+    "answerIndex": 2,
+    "reason": "pp. 39–40 core comparison."
+  },
+  {
+    "id": "c6_science_ch3_4_q343",
+    "qNum": 343,
+    "question": "Which set of textbook numbers from Unit 4 INTERESTING FACTS is completely accurate?",
+    "options": [
+      "10 milk teeth, fall age 15–20, 28 adult teeth, 5% of faeces is bacteria",
+      "20 milk teeth, fall age 6–12, 32 adult teeth, ~30% of faeces is bacteria",
+      "24 milk teeth, fall age 6–12, 40 adult teeth, 50% of faeces is bacteria",
+      "32 milk teeth, fall age 2–4, 20 adult teeth, 90% of faeces is bacteria"
+    ],
+    "answerIndex": 1,
+    "reason": "All four figures verbatim from p. 40 INTERESTING FACTS."
+  },
+  {
+    "id": "c6_science_ch3_4_q344",
+    "qNum": 344,
+    "question": "Which two statements are BOTH true about the human stomach?",
+    "options": [
+      "It does both physical and chemical digestion, and converts food into a soupy mixture",
+      "It produces bile and lacks mucus",
+      "It absorbs 100% of water and stores faeces",
+      "It has skeletal muscles and digests only starch"
+    ],
+    "answerIndex": 0,
+    "reason": "pp. 39–40 & Exercise Q3, Q9."
+  },
+  {
+    "id": "c6_science_ch3_4_q345",
+    "qNum": 345,
+    "question": "Which vitamin is made by friendly bacteria in the large intestine (Unit 4, p. 40), and which step removes the remaining undigested waste?",
+    "options": [
+      "Vitamin C; Ingestion",
+      "Vitamin D; Assimilation",
+      "Vitamin A; Absorption",
+      "Vitamin K; Egestion"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 40 (ETEA PST 2025 #25) & p. 41 (Exercise Q6)."
+  },
+  {
+    "id": "c6_science_ch3_4_q346",
+    "qNum": 346,
+    "question": "Which pair of actions correctly separates Physical Digestion from Chemical Digestion?",
+    "options": [
+      "Gastric juice digesting protein = Physical; Stomach mashing food = Chemical",
+      "Pancreatic enzymes acting on food = Physical; Tongue rolling food = Chemical",
+      "Teeth crushing bread = Physical; Salivary enzymes turning starch into sugar = Chemical",
+      "Saliva digesting starch = Physical; Teeth cutting banana = Chemical"
+    ],
+    "answerIndex": 2,
+    "reason": "pp. 38–40 & Exercise Q1, Q5."
+  },
+  {
+    "id": "c6_science_ch3_4_q347",
+    "qNum": 347,
+    "question": "Match the symptom to the digestive disorder: (i) Throwing up stomach contents; (ii) Watery loose motions ≥3 times/day; (iii) Hard dry faeces difficult to pass.",
+    "options": [
+      "(i) Vomiting, (ii) Constipation, (iii) Diarrhoea",
+      "(i) Vomiting, (ii) Diarrhoea, (iii) Constipation",
+      "(i) Constipation, (ii) Vomiting, (iii) Diarrhoea",
+      "(i) Diarrhoea, (ii) Constipation, (iii) Vomiting"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact definitions from Section 4.3 (p. 41)."
+  },
+  {
+    "id": "c6_science_ch3_4_q348",
+    "qNum": 348,
+    "question": "Trace the fate of a starch molecule in bread from the mouth to a muscle cell:",
+    "options": [
+      "Chewed in mouth + saliva starts starch digestion → completed to glucose in small intestine → absorbed via villi into blood → assimilated into muscle cell",
+      "Absorbed intact in mouth → stored in gall bladder → egested",
+      "Digested by bile in oesophagus → absorbed in rectum",
+      "Broken by teeth into glucose → absorbed in stomach"
+    ],
+    "answerIndex": 0,
+    "reason": "Integrates pp. 38–44 D.1 & 6 steps of digestion."
+  },
+  {
+    "id": "c6_science_ch3_4_q349",
+    "qNum": 349,
+    "question": "Which organ–function pairing is INCORRECT?",
+    "options": [
+      "Small intestine — absorbs digested food via villi",
+      "Rectum — stores solid faeces until egestion",
+      "Stomach — secretes gastric juice (acid + enzyme) for proteins",
+      "Large intestine — completes chemical digestion of proteins"
+    ],
+    "answerIndex": 3,
+    "reason": "Large intestine performs NO digestion (p. 39); chemical digestion completes in the small intestine."
+  },
+  {
+    "id": "c6_science_ch3_4_q350",
+    "qNum": 350,
+    "question": "Which sequence correctly pairs each digestive milestone with its exact organ?",
+    "options": [
+      "All digestion starts and ends in the oesophagus",
+      "Starch starts → Stomach; Protein starts → Mouth; Water absorbed → Oesophagus; Digestion completes → Rectum",
+      "Starch digestion starts → Mouth; Protein digestion starts → Stomach; Digestion completes & nutrients absorbed → Small intestine; Water absorbed → Large intestine",
+      "Bile made → Gall bladder; Bile stored → Liver; Villi → Large intestine; Acid → Mouth"
+    ],
+    "answerIndex": 2,
+    "reason": "Complete organ-by-organ synthesis of Unit 4 (pp. 39– 44)."
+  }
+]

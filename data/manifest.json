@@ -157,6 +157,12 @@
               "title": "Unit 1: Cellular Organization & Unit 2: Reproduction in Plants",
               "file": "data/class6/science/ch1-2.json",
               "count": 370
+            },
+            {
+              "id": "c6_science_ch3_4",
+              "title": "Unit 3: Balanced Diet & Unit 4: Human Digestive System",
+              "file": "data/class6/science/ch3-4.json",
+              "count": 350
             }
           ]
         }
