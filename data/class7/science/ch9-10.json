@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "c7_science_ch9_10_q1",
+    "qNum": 1,
+    "question": "Evaluate the statement: 'In waves, matter is also transported along with energy from one place to another.'",
+    "options": [
+      "True, for water waves only",
+      "False, waves transfer matter without transferring energy",
+      "True, particles travel all the way with the wave",
+      "False, waves transfer energy without transferring matter"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. B (1) is False: a wave transfers energy from one place to another without transferring matter (pp. 110, 123, 125)."
+  },
+  {
+    "id": "c7_science_ch9_10_q2",
+    "qNum": 2,
+    "question": "A disturbance or vibration in a medium that transfers energy from one place to another without transferring matter is called a:",
+    "options": [
+      "Current",
+      "Wave",
+      "Force",
+      "Solution"
+    ],
+    "answerIndex": 1,
+    "reason": "§9.1 (p. 110) defines a wave as a disturbance/vibration transferring energy without transferring matter."
+  },
+  {
+    "id": "c7_science_ch9_10_q3",
+    "qNum": 3,
+    "question": "The to-and-fro motion of a body about its mean position is called:",
+    "options": [
+      "Linear motion",
+      "Vibratory motion",
+      "Circular motion",
+      "Random motion"
+    ],
+    "answerIndex": 1,
+    "reason": "INFORMATION box (p. 110): vibratory motion is the to-and-fro motion of a body about its mean position."
+  },
+  {
+    "id": "c7_science_ch9_10_q4",
+    "qNum": 4,
+    "question": "When a pebble is dropped in a pond and a light cork floats on the water surface, the cork:",
+    "options": [
+      "Sinks immediately to the bottom",
+      "Remains completely motionless",
+      "Travels across the pond to the bank with the wave",
+      "Vibrates up and down about its mean position without moving forward with the wave"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 9.2 (p. 110): the cork only bobs up and down, proving particles of the medium do not travel with the wave."
+  },
+  {
+    "id": "c7_science_ch9_10_q5",
+    "qNum": 5,
+    "question": "The up-and-down vibratory motion of the floating cork when a water wave passes beneath it proves that waves:",
+    "options": [
+      "Destroy the medium",
+      "Carry matter forward",
+      "Cannot travel in water",
+      "Carry and transfer energy"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 110 explains that making the cork vibrate shows waves give energy to the cork (waves carry energy)."
+  },
+  {
+    "id": "c7_science_ch9_10_q6",
+    "qNum": 6,
+    "question": "Which of the following examples from Fig. 9.1 is caused by LIGHT waves?",
+    "options": [
+      "Ripples on a pond",
+      "Vibrations on a guitar string",
+      "Colours seen in a soap bubble",
+      "Motion of a coiled spring"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 9.1 (p. 110) captions 'Colours in The Bubble is due to Light Waves'."
+  },
+  {
+    "id": "c7_science_ch9_10_q7",
+    "qNum": 7,
+    "question": "During the passage of a wave along a stretched rope, painted spots on the rope:",
+    "options": [
+      "Vanish as the wave passes",
+      "Vibrate up and down about their fixed mean positions",
+      "Move faster than light",
+      "Move permanently from the hand to the wall"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. B (1) (p. 112 Fig. 9.5): rope particles vibrate about mean positions; only energy moves toward the wall."
+  },
+  {
+    "id": "c7_science_ch9_10_q8",
+    "qNum": 8,
+    "question": "What is needed to generate a wave in a medium such as water, air, a string, or a spring?",
+    "options": [
+      "A disturbance or vibration in the medium",
+      "Painting the medium",
+      "Freezing the medium",
+      "Removing all particles"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 110: disturbing a medium causes its particles to vibrate and produces waves."
+  },
+  {
+    "id": "c7_science_ch9_10_q9",
+    "qNum": 9,
+    "question": "In Fig. 9.1, grains or particles bouncing on stretched cloth over a speaker demonstrate:",
+    "options": [
+      "Light waves",
+      "Magnetic attraction",
+      "Thermal expansion",
+      "Sound waves transferring energy to disturb particles"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 9.1 (p. 110): 'Sound Waves by speaker disturbing particles on stretched cloth'."
+  },
+  {
+    "id": "c7_science_ch9_10_q10",
+    "qNum": 10,
+    "question": "The central resting position around which a vibrating particle moves back and forth (or up and down) is called its:",
+    "options": [
+      "Origin of light",
+      "Compression",
+      "Mean position",
+      "Crest"
+    ],
+    "answerIndex": 2,
+    "reason": "INFORMATION box (p. 110) labels the equilibrium centre as the 'mean position'."
+  },
+  {
+    "id": "c7_science_ch9_10_q11",
+    "qNum": 11,
+    "question": "Which of the following is NOT transferred from source to receiver by a travelling wave?",
+    "options": [
+      "Information/vibration pattern",
+      "Particles of the medium (matter)",
+      "Energy",
+      "Disturbance"
+    ],
+    "answerIndex": 1,
+    "reason": "Waves transfer energy/disturbance, never the bulk matter of the medium (pp. 110, 123)."
+  },
+  {
+    "id": "c7_science_ch9_10_q12",
+    "qNum": 12,
+    "question": "When a pebble hits standing pond water, water waves travel:",
+    "options": [
+      "Outward in circles away from the point of disturbance",
+      "Only to the left",
+      "Straight downward only",
+      "Backward toward the sky"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 9.2 (p. 110): water ripples spread away from the point of disturbance."
+  },
+  {
+    "id": "c7_science_ch9_10_q13",
+    "qNum": 13,
+    "question": "Which of the following are all wave examples pictured in Fig. 9.1?",
+    "options": [
+      "Conduction, convection, radiation",
+      "Solute, solvent, alloy",
+      "Gravity, friction, tension, normal force",
+      "Water waves, string waves, spring waves, sound waves, light waves"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 9.1 (p. 110) illustrates water, string, spring, speaker/ guitar sound, and soap-bubble light waves."
+  },
+  {
+    "id": "c7_science_ch9_10_q14",
+    "qNum": 14,
+    "question": "A duck floating on a calm lake bobs up and down as gentle ripples pass under it without drifting to the shore. This best illustrates:",
+    "options": [
+      "Echo reflection",
+      "Thermal conduction",
+      "Wave energy transfer without matter transport",
+      "Electrostatic attraction"
+    ],
+    "answerIndex": 2,
+    "reason": "Same principle as the floating cork in Fig. 9.2 (p. 110)."
+  },
+  {
+    "id": "c7_science_ch9_10_q15",
+    "qNum": 15,
+    "question": "Which motion best describes a pendulum swinging left and right or a guitar string vibrating?",
+    "options": [
+      "Straight-line motion",
+      "Vibratory motion",
+      "Non-periodic fall",
+      "Uniform rotation"
+    ],
+    "answerIndex": 1,
+    "reason": "To-and-fro motion about a mean position is vibratory motion (p. 110)."
+  },
+  {
+    "id": "c7_science_ch9_10_q16",
+    "qNum": 16,
+    "question": "Sound waves cannot pass through:",
+    "options": [
+      "Solids",
+      "Liquids",
+      "Gases",
+      "Vacuum"
+    ],
+    "answerIndex": 3,
+    "reason": "Sound is a mechanical wave requiring a material medium; its speed in vacuum is zero (pp. 111, 124 Ex. A Q6)."
+  },
+  {
+    "id": "c7_science_ch9_10_q17",
+    "qNum": 17,
+    "question": "What is the fundamental difference between mechanical waves and electromagnetic waves?",
+    "options": [
+      "Mechanical waves require a material medium to travel, while electromagnetic waves can travel through vacuum as well as a medium",
+      "Mechanical waves are always transverse",
+      "Mechanical waves travel faster than light",
+      "Electromagnetic waves cannot carry energy"
+    ],
+    "answerIndex": 0,
+    "reason": "§9.2 (p. 111 Fig. 9.3) & Ex. C Q1 (p. 125): mechanical waves require matter; EM waves travel through vacuum and media."
+  },
+  {
+    "id": "c7_science_ch9_10_q18",
+    "qNum": 18,
+    "question": "Huge continuous explosions occur on the Sun, producing sound, light, and heat. Why do we receive light and heat on Earth but NEVER hear the sound?",
+    "options": [
+      "The Sun's sound is too soft",
+      "Earth's atmosphere reflects all sunlight",
+      "There is a vacuum between the Sun and Earth; light/heat (EM waves) cross vacuum, but sound (mechanical) cannot",
+      "Sound travels faster than light"
+    ],
+    "answerIndex": 2,
+    "reason": "DO YOU KNOW? (p. 111) & Ex. C Q3 (p. 125): vacuum separates Sun and Earth, blocking mechanical sound waves."
+  },
+  {
+    "id": "c7_science_ch9_10_q19",
+    "qNum": 19,
+    "question": "Electromagnetic waves are ALWAYS which type of wave, and what vibrates in them?",
+    "options": [
+      "Longitudinal; water molecules vibrate",
+      "Transverse; electric and magnetic fields vibrate perpendicular to wave travel",
+      "Mechanical; solid atoms vibrate",
+      "Longitudinal; air particles vibrate"
+    ],
+    "answerIndex": 1,
+    "reason": "DO YOU KNOW? (p. 115): electric and magnetic fields vibrate perpendicular to travel, so EM waves are transverse (CT Bannu 2025 #49)."
+  },
+  {
+    "id": "c7_science_ch9_10_q20",
+    "qNum": 20,
+    "question": "Waves that can only travel through a medium are mechanical waves. Which of the following is NOT a mechanical wave?",
+    "options": [
+      "Infra-red wave",
+      "Water wave",
+      "Sound wave",
+      "Seismic wave"
+    ],
+    "answerIndex": 0,
+    "reason": "Infra-red is an electromagnetic wave; sound, seismic, and water waves are mechanical (p. 111; CT Kohat 2025 #102)."
+  },
+  {
+    "id": "c7_science_ch9_10_q21",
+    "qNum": 21,
+    "question": "All electromagnetic waves travel through a vacuum at the speed of light, which is:",
+    "options": [
+      "340 m/s",
+      "332 m/s",
+      "40,000 km/h",
+      "300,000 km/s (3 × 10⁸ m/s)"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 111 & p. 123: all EM waves travel in vacuum at 300,000 km/s (3 × 10⁸ m/s)."
+  },
+  {
+    "id": "c7_science_ch9_10_q22",
+    "qNum": 22,
+    "question": "In the Venn diagram comparing Mechanical and Electromagnetic waves (Fig. 9.3, p. 111), which TWO properties are shared in the middle overlap?",
+    "options": [
+      "Transverse only & travel at 300,000 km/s",
+      "Longitudinal only & travel only in solids",
+      "Transfer energy from one place to another & do NOT transfer matter",
+      "Require medium & speed = 0 in vacuum"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 9.3 (p. 111) center overlap: both transfer energy and do not transfer matter."
+  },
+  {
+    "id": "c7_science_ch9_10_q23",
+    "qNum": 23,
+    "question": "Which group consists ENTIRELY of electromagnetic waves listed in the Unit 9 classification chart?",
+    "options": [
+      "Microwaves, water waves, P-waves, S-waves",
+      "Light, microwaves, infrared, X-rays, ultraviolet rays, radio waves",
+      "Sound waves, water waves, seismic waves, X-rays",
+      "Light, sound, radio waves, string waves"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 122 INFORMATION chart lists all 6 EM waves: light, microwaves, infrared, X-rays, UV rays, and radio waves (DM 2021 #128)."
+  },
+  {
+    "id": "c7_science_ch9_10_q24",
+    "qNum": 24,
+    "question": "What is the speed of sound waves and all other mechanical waves in a vacuum?",
+    "options": [
+      "Zero",
+      "332 m/s",
+      "340 m/s",
+      "300,000 km/s"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. A Q6 (p. 111 Fig. 9.3): mechanical wave speed in vacuum is zero (PET CBT 2025 C8)."
+  },
+  {
+    "id": "c7_science_ch9_10_q25",
+    "qNum": 25,
+    "question": "When an electromagnetic wave enters a material medium (like glass or water) from a vacuum, its speed:",
+    "options": [
+      "Increases above 300,000 km/s",
+      "Drops below the speed of sound",
+      "Becomes zero",
+      "Decreases, but still remains much greater than mechanical waves"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. C Q1 (p. 111 Fig. 9.3): EM speed decreases in material media but remains greater than mechanical waves."
+  },
+  {
+    "id": "c7_science_ch9_10_q26",
+    "qNum": 26,
+    "question": "Two astronauts floating in outer space (vacuum) cannot hear each other shout directly because:",
+    "options": [
+      "Gravity blocks sound",
+      "Their vocal cords stop vibrating",
+      "Space is a vacuum with no medium for mechanical sound waves",
+      "Sound turns into light in space"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of p. 111 DO YOU KNOW?: mechanical sound waves need a medium; astronauts use radio (EM) waves."
+  },
+  {
+    "id": "c7_science_ch9_10_q27",
+    "qNum": 27,
+    "question": "Which category of waves can exist as BOTH longitudinal waves AND transverse waves?",
+    "options": [
+      "Electromagnetic waves",
+      "Mechanical waves",
+      "Radio waves only",
+      "X-rays only"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 9.3 (p. 111): mechanical waves can be longitudinal or transverse; EM waves are transverse only."
+  },
+  {
+    "id": "c7_science_ch9_10_q28",
+    "qNum": 28,
+    "question": "Seismic waves (earthquake waves) are classified as:",
+    "options": [
+      "Mechanical waves",
+      "Light waves",
+      "Radio waves",
+      "Electromagnetic waves"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 111 explicitly lists seismic waves (waves due to earthquake) as mechanical waves."
+  },
+  {
+    "id": "c7_science_ch9_10_q29",
+    "qNum": 29,
+    "question": "According to Fig. 9.3, the speed of a mechanical wave in different material media:",
+    "options": [
+      "Never changes",
+      "Is always 300,000 km/s",
+      "Is always zero in solids",
+      "Differs in different media depending upon their densities"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 9.3 (p. 111): speed of mechanical waves differs in different media depending on densities."
+  },
+  {
+    "id": "c7_science_ch9_10_q30",
+    "qNum": 30,
+    "question": "Which pair correctly matches a mechanical wave and an electromagnetic wave?",
+    "options": [
+      "Light wave (mechanical) and Sound wave (electromagnetic)",
+      "X-rays (mechanical) and Microwaves (electromagnetic)",
+      "Water wave (mechanical) and Light wave (electromagnetic)",
+      "Sound wave (mechanical) and Seismic wave (electromagnetic)"
+    ],
+    "answerIndex": 2,
+    "reason": "SLO 4 (p. 109) & p. 111: water & sound = mechanical; light = electromagnetic."
+  },
+  {
+    "id": "c7_science_ch9_10_q31",
+    "qNum": 31,
+    "question": "One crest and one trough together form one complete transverse wave (cycle). In Fig. 9.6, which shows 3 crests and 3 troughs, how many complete waves are drawn?",
+    "options": [
+      "6 waves",
+      "3 waves",
+      "2 waves",
+      "1.5 waves"
+    ],
+    "answerIndex": 1,
+    "reason": "STOP AND CHECK (p. 112): Fig. 9.6 displays 3 crests and 3 troughs = 3 complete transverse waves."
+  },
+  {
+    "id": "c7_science_ch9_10_q32",
+    "qNum": 32,
+    "question": "State one similarity and one difference between transverse waves and longitudinal waves.",
+    "options": [
+      "Both transfer energy without transferring matter; particles vibrate perpendicular in transverse and parallel in longitudinal",
+      "Neither requires a medium; both have crests",
+      "Both transfer matter; only transverse carry energy",
+      "Both travel in vacuum; only longitudinal have frequency"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. C Q2 (p. 125): similarity = transfer energy without matter; difference = perpendicular vs. parallel particle vibration."
+  },
+  {
+    "id": "c7_science_ch9_10_q33",
+    "qNum": 33,
+    "question": "Waves in which particles of the medium vibrate PERPENDICULAR (at 90°) to the direction of wave travel are called:",
+    "options": [
+      "Longitudinal waves",
+      "Compressional waves",
+      "Sound waves",
+      "Transverse waves"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 112 & Fig. 9.5c: particles vibrate at 90° (perpendicular) to wave travel in transverse waves."
+  },
+  {
+    "id": "c7_science_ch9_10_q34",
+    "qNum": 34,
+    "question": "The portion of a transverse wave where particles of the medium are ABOVE the mean (undisturbed) position is called the:",
+    "options": [
+      "Compression",
+      "Rarefaction",
+      "Crest",
+      "Trough"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 112: Crest is the portion above the mean position (PST Peshawar 2022 #81 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q35",
+    "qNum": 35,
+    "question": "The portion of a transverse wave BELOW the mean position is called the:",
+    "options": [
+      "Amplitude",
+      "Trough",
+      "Crest",
+      "Compression"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 112: Trough is the portion of a transverse wave below the mean position."
+  },
+  {
+    "id": "c7_science_ch9_10_q36",
+    "qNum": 36,
+    "question": "Earthquakes generate both transverse and longitudinal waves. What is the name for TRANSVERSE earthquake waves?",
+    "options": [
+      "S-waves (secondary)",
+      "P-waves (primary)",
+      "Tsunami waves",
+      "Sound waves"
+    ],
+    "answerIndex": 0,
+    "reason": "pp. 112, 114: Secondary waves (S-waves) are transverse earthquake waves (CT Bannu 2025 #41 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q37",
+    "qNum": 37,
+    "question": "Which list contains ONLY transverse waves?",
+    "options": [
+      "Tsunami waves, sound waves, S-waves, water waves",
+      "Sound waves, compressions, rarefactions, P-waves",
+      "Sound waves, P-waves, string waves, light waves",
+      "String waves, water surface waves, S-waves of earthquake, light waves"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 112 & p. 115: string waves, water surface waves, S-waves, and light (EM) waves are all transverse."
+  },
+  {
+    "id": "c7_science_ch9_10_q38",
+    "qNum": 38,
+    "question": "In Fig. 9.5c, what angle is formed between the direction of particle vibration and the direction of wave travel in a transverse string wave?",
+    "options": [
+      "180°",
+      "0°",
+      "90°",
+      "45°"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. C Q2 (p. 112 Fig. 9.5c): particles vibrate at 90° (perpendicular) to wave travel."
+  },
+  {
+    "id": "c7_science_ch9_10_q39",
+    "qNum": 39,
+    "question": "If a transverse wave diagram shows 5 crests and 5 troughs, how many complete waves (cycles) are present?",
+    "options": [
+      "2.5 waves",
+      "5 waves",
+      "10 waves",
+      "15 waves"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of p. 112 STOP AND CHECK: 1 crest + 1 trough = 1 wave, so 5 crests + 5 troughs = 5 waves."
+  },
+  {
+    "id": "c7_science_ch9_10_q40",
+    "qNum": 40,
+    "question": "How must you disturb a stretched slinky spring to produce a TRANSVERSE wave?",
+    "options": [
+      "Move one end up and down (perpendicular to its length)",
+      "Heat one end with a candle",
+      "Keep both ends completely still",
+      "Push and pull it back and forth along its length"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 112: 'slinky spring disturbed perpendicular to its length produces transverse waves'."
+  },
+  {
+    "id": "c7_science_ch9_10_q41",
+    "qNum": 41,
+    "question": "In Fig. 9.5, a person wiggles the free end of a rope tied to a wall. As the wave moves from left to right, the rope particles move:",
+    "options": [
+      "Backward only",
+      "Left to right toward the wall",
+      "In circles toward the hand",
+      "Up and down"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 9.5 (p. 112): wave travels left-to-right while rope particles vibrate up and down."
+  },
+  {
+    "id": "c7_science_ch9_10_q42",
+    "qNum": 42,
+    "question": "Transverse waves travel in the form of alternating:",
+    "options": [
+      "Compressions and rarefactions",
+      "Protons and neutrons",
+      "Crests and troughs",
+      "Solutes and solvents"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 112: transverse waves travel as alternating crests and troughs."
+  },
+  {
+    "id": "c7_science_ch9_10_q43",
+    "qNum": 43,
+    "question": "According to the Unit 9 wave chart, water waves are classified as:",
+    "options": [
+      "Mechanical longitudinal waves",
+      "Mechanical transverse waves",
+      "Electromagnetic longitudinal waves",
+      "Electromagnetic transverse waves"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 122 chart places Water waves under Mechanical Waves → Transverse Waves."
+  },
+  {
+    "id": "c7_science_ch9_10_q44",
+    "qNum": 44,
+    "question": "Which of the following is NOT a transverse wave?",
+    "options": [
+      "Sound wave in air",
+      "S-wave of an earthquake",
+      "Water surface wave",
+      "Light wave"
+    ],
+    "answerIndex": 0,
+    "reason": "Sound wave in air is longitudinal, not transverse (pp. 114, 118)."
+  },
+  {
+    "id": "c7_science_ch9_10_q45",
+    "qNum": 45,
+    "question": "Half of one complete transverse wave consists of:",
+    "options": [
+      "Two crests and two troughs",
+      "Two wavelengths",
+      "One compression and one rarefaction",
+      "Either one crest OR one trough"
+    ],
+    "answerIndex": 3,
+    "reason": "Since 1 crest + 1 trough = 1 full wave, one crest alone (or one trough alone) is half a wave (p. 112)."
+  },
+  {
+    "id": "c7_science_ch9_10_q46",
+    "qNum": 46,
+    "question": "Which of the followings is a longitudinal wave?",
+    "options": [
+      "X-rays",
+      "Waves on stretched rope",
+      "P-seismic waves",
+      "S-seismic waves"
+    ],
+    "answerIndex": 2,
+    "reason": "Primary (P) seismic waves are longitudinal; X-rays, rope waves, and S-waves are transverse (pp. 114, 124 Ex. A Q3)."
+  },
+  {
+    "id": "c7_science_ch9_10_q47",
+    "qNum": 47,
+    "question": "Which of following is a longitudinal wave?",
+    "options": [
+      "Sound wave",
+      "Water waves on surface of ocean",
+      "Light",
+      "String wave"
+    ],
+    "answerIndex": 0,
+    "reason": "Sound waves are longitudinal waves (pp. 114, 118, 124 Ex. A Q9; DM 2019 #162)."
+  },
+  {
+    "id": "c7_science_ch9_10_q48",
+    "qNum": 48,
+    "question": "Evaluate the statement: 'Sound is a form of energy that travels through a medium as a transverse wave.'",
+    "options": [
+      "False, sound travels through a medium as a longitudinal wave",
+      "True, sound has crests and troughs",
+      "True, sound travels through vacuum",
+      "False, sound is not a form of energy"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. B (2) is False: sound travels as a longitudinal wave (compressions and rarefactions) (pp. 118, 125)."
+  },
+  {
+    "id": "c7_science_ch9_10_q49",
+    "qNum": 49,
+    "question": "How do seismologists estimate the distance from a detector (seismograph) to an earthquake?",
+    "options": [
+      "By counting water waves",
+      "By listening to thunder",
+      "By measuring air temperature",
+      "From the difference in arrival times of faster P-waves and slower S-waves"
+    ],
+    "answerIndex": 3,
+    "reason": "POINTS TO PONDER (p. 114): P-waves travel faster and arrive first; time difference with S-waves gives distance (DM Malakand 2025 #22 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q50",
+    "qNum": 50,
+    "question": "In a longitudinal wave, the region where particles are close together is called ______, and where they are spread out is called ______:",
+    "options": [
+      "Amplitude; wavelength",
+      "Crest; trough",
+      "Compression; rarefaction",
+      "Rarefaction; compression"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 114 & Ex. C Q4 (p. 125): close particles = compression; spread-out particles = rarefaction."
+  },
+  {
+    "id": "c7_science_ch9_10_q51",
+    "qNum": 51,
+    "question": "A wave in which particles of the medium vibrate PARALLEL (back and forth) to the direction of wave travel is called a:",
+    "options": [
+      "Transverse wave",
+      "Longitudinal wave",
+      "Electromagnetic wave",
+      "Light wave"
+    ],
+    "answerIndex": 1,
+    "reason": "pp. 113–114: parallel particle vibration defines longitudinal waves (PET 27-03-2022 #57 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q52",
+    "qNum": 52,
+    "question": "According to the INFORMATION box on p. 114, a COMPRESSION in a longitudinal wave is a region of:",
+    "options": [
+      "Low volume, high density, high pressure",
+      "High volume, high density, low pressure",
+      "Zero pressure and zero density",
+      "Large volume, low density, low pressure"
+    ],
+    "answerIndex": 0,
+    "reason": "INFORMATION box (p. 114): Compression = low volume, high density, high pressure."
+  },
+  {
+    "id": "c7_science_ch9_10_q53",
+    "qNum": 53,
+    "question": "According to the INFORMATION box on p. 114, a RAREFACTION in a longitudinal wave is a region of:",
+    "options": [
+      "Large volume, high density, high pressure",
+      "Low volume, high density, high pressure",
+      "Low volume, low density, high pressure",
+      "Large volume, low density, low pressure"
+    ],
+    "answerIndex": 3,
+    "reason": "INFORMATION box (p. 114): Rarefaction = large volume, low density, low pressure."
+  },
+  {
+    "id": "c7_science_ch9_10_q54",
+    "qNum": 54,
+    "question": "Why are longitudinal earthquake waves called 'Primary' (P-waves) while transverse earthquake waves are called 'Secondary' (S-waves)?",
+    "options": [
+      "P-waves are louder",
+      "S-waves occur only in oceans",
+      "P-waves travel faster through Earth and reach seismographs first, while S-waves travel slower and arrive second",
+      "P-waves travel through vacuum"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. A Q3 (p. 114 POINTS TO PONDER): P-waves are faster → arrive first; S-waves are slower → arrive second."
+  },
+  {
+    "id": "c7_science_ch9_10_q55",
+    "qNum": 55,
+    "question": "Which group listed on p. 114 consists ENTIRELY of longitudinal waves?",
+    "options": [
+      "Water surface ripples, radio waves, sound waves",
+      "Sound waves, P-waves of earthquake, tsunami waves, slinky pushed along its length",
+      "S-waves, microwaves, string waves",
+      "Light waves, string waves, S-waves, X-rays"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. A Q9 (p. 114): sound, P-waves, tsunami waves, and slinky pushed along its length are longitudinal."
+  },
+  {
+    "id": "c7_science_ch9_10_q56",
+    "qNum": 56,
+    "question": "In Fig. 9.7, pushing and pulling a loose slinky spring back and forth along its length creates:",
+    "options": [
+      "Compressions and rarefactions of loops moving along the spring",
+      "Zero energy transfer",
+      "Crests and troughs moving sideways",
+      "An electromagnetic wave"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. B (2) (p. 113 Fig. 9.7): back-and-forth motion along length produces longitudinal compressions and rarefactions."
+  },
+  {
+    "id": "c7_science_ch9_10_q57",
+    "qNum": 57,
+    "question": "One complete longitudinal wave consists of:",
+    "options": [
+      "One crest and one trough",
+      "Two compressions only",
+      "Four rarefactions",
+      "One compression and one rarefaction"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 115 STOP AND CHECK: 'One rarefaction and one compression form one longitudinal wave.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q58",
+    "qNum": 58,
+    "question": "According to p. 114, variation in density of the medium in a longitudinal wave is directly caused by:",
+    "options": [
+      "Change in mass of the spring",
+      "Magnetic attraction",
+      "Variation of pressure on its particles",
+      "Change in light colour"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 114 INFORMATION: 'Variation in density of medium is due to variation of pressure on its particles in longitudinal waves.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q59",
+    "qNum": 59,
+    "question": "The scientific instrument used to detect earthquake P-waves and S-waves is called a:",
+    "options": [
+      "Hearing aid",
+      "Seismograph",
+      "Thermometer",
+      "Speedometer"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 114 POINTS TO PONDER identifies 'seismographs (earthquake detectors)'."
+  },
+  {
+    "id": "c7_science_ch9_10_q60",
+    "qNum": 60,
+    "question": "In Fig. 9.8, a slinky shows 2 compressions and 2 rarefactions. How many complete longitudinal waves are shown?",
+    "options": [
+      "2 waves",
+      "1 wave",
+      "4 waves",
+      "0.5 waves"
+    ],
+    "answerIndex": 0,
+    "reason": "2 compressions + 2 rarefactions = 2 complete longitudinal waves (pp. 114–115)."
+  },
+  {
+    "id": "c7_science_ch9_10_q61",
+    "qNum": 61,
+    "question": "In the water-pool wave graph of Ex. E Q1, the wave peaks reach +5 cm above the mean line and troughs reach −5 cm below it. What is the amplitude of the wave?",
+    "options": [
+      "10 cm",
+      "4 cm",
+      "2 cm",
+      "5 cm"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. E Q1(b) (p. 126): maximum displacement from mean position (0 cm) to crest (+5 cm) is 5 cm."
+  },
+  {
+    "id": "c7_science_ch9_10_q62",
+    "qNum": 62,
+    "question": "In Ex. E Q1(g), if there are 3.5 waves in a total distance of 7 metres, what is the wavelength of these waves?",
+    "options": [
+      "24.5 m",
+      "0.5 m",
+      "2 m",
+      "3.5 m"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. E Q1(g) (p. 127): Wavelength = Total distance ÷ Number of waves = 7 m ÷ 3.5 = 2 m."
+  },
+  {
+    "id": "c7_science_ch9_10_q63",
+    "qNum": 63,
+    "question": "Wavelength of a transverse wave is defined as the distance between:",
+    "options": [
+      "A crest and the very next trough",
+      "Two consecutive crests or two consecutive troughs",
+      "The mean line and a crest",
+      "The source and the listener"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 115 & Ex. D Q1 (p. 125): distance between two consecutive crests or troughs (CT 24-11-2019 #175 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q64",
+    "qNum": 64,
+    "question": "In SI units, what is the unit of wavelength?",
+    "options": [
+      "Metre (m)",
+      "Ampere (A)",
+      "Newton (N)",
+      "Kilogram (kg)"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 115: SI unit of wavelength is metre (m) (CT Mardan 08-07-2025 #2 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q65",
+    "qNum": 65,
+    "question": "The maximum displacement of a vibrating particle of the medium from its mean position when a wave passes through it is called:",
+    "options": [
+      "Wavelength",
+      "Time period",
+      "Frequency",
+      "Amplitude"
+    ],
+    "answerIndex": 3,
+    "reason": "pp. 116–117: maximum displacement from mean position = Amplitude (DM Malakand 2025 #24 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q66",
+    "qNum": 66,
+    "question": "Which property of a wave directly measures the amount of energy carried by a vibrating wave of fixed frequency?",
+    "options": [
+      "Time period",
+      "Mean position",
+      "Amplitude (greater amplitude → greater energy)",
+      "Direction only"
+    ],
+    "answerIndex": 2,
+    "reason": "pp. 116–117: 'Amplitude of the wave measures the energy carried by a wave. Greater the amplitude, greater will be energy carried.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q67",
+    "qNum": 67,
+    "question": "According to the DO YOU KNOW? box on p. 117, what is the direct relationship between the frequency and amplitude of a wave?",
+    "options": [
+      "Amplitude equals 1 / frequency",
+      "There is no direct relation between frequency and amplitude of a wave",
+      "Frequency equals amplitude²",
+      "Higher frequency always doubles amplitude"
+    ],
+    "answerIndex": 1,
+    "reason": "DO YOU KNOW? (p. 117): 'There is no as such direct relation between frequency and amplitude of the wave.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q68",
+    "qNum": 68,
+    "question": "If 5 complete waves fit into a total distance of 20 metres, what is the wavelength of each wave?",
+    "options": [
+      "4 m",
+      "100 m",
+      "2 m",
+      "15 m"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. E Q1(g): Wavelength = 20 m ÷ 5 = 4 m (pp. 115, 127)."
+  },
+  {
+    "id": "c7_science_ch9_10_q69",
+    "qNum": 69,
+    "question": "The vertical distance from the top of a crest to the bottom of a trough is 12 cm. What is the wave's amplitude?",
+    "options": [
+      "12 cm",
+      "24 cm",
+      "3 cm",
+      "6 cm"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. D Q1 (p. 115 Fig. 9.9): crest-to-trough height = 2 × amplitude, so amplitude = 12 ÷ 2 = 6 cm."
+  },
+  {
+    "id": "c7_science_ch9_10_q70",
+    "qNum": 70,
+    "question": "Although the SI unit of wavelength is metre (m), p. 115 notes that for different waves wavelengths can range from:",
+    "options": [
+      "Grams to kilograms",
+      "Hertz to newtons",
+      "Millimetres (mm) to kilometres (km)",
+      "Seconds to hours"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 115 states wavelengths may range from millimetres (mm) to kilometres (km)."
+  },
+  {
+    "id": "c7_science_ch9_10_q71",
+    "qNum": 71,
+    "question": "According to p. 117 & Fig. 9.10, in a given medium, waves with HIGHER frequency have:",
+    "options": [
+      "Infinite wavelength",
+      "Shorter wavelength",
+      "Longer wavelength",
+      "Zero wavelength"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 117: 'If waves have high frequency in a medium... waves will have shorter wavelength.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q72",
+    "qNum": 72,
+    "question": "In Fig. 9.11(a), the red wave has taller peaks than the blue wave. Therefore, the red wave carries:",
+    "options": [
+      "Greater energy than the blue wave",
+      "Less energy than the blue wave",
+      "The exact same energy",
+      "Zero energy"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 117: 'In figure 9.11(a), red waves have greater amplitude and greater energy as compared to blue waves.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q73",
+    "qNum": 73,
+    "question": "According to §9.5(B), between two waves of equal amplitude, a HIGHER frequency wave carries:",
+    "options": [
+      "Zero energy",
+      "Half as much energy",
+      "Less energy",
+      "More energy (more waves passing per second)"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 117: 'Higher frequency wave means it has greater number of waves passing a point in one second. Therefore, it carries more energy.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q74",
+    "qNum": 74,
+    "question": "On the wave graph of Ex. E Q1, what are the particle displacements at t = 4 s and t = 11 s?",
+    "options": [
+      "4 cm and 11 cm",
+      "+5 cm and 0 cm",
+      "0 cm (mean position) and −5 cm (trough bottom)",
+      "−5 cm and +5 cm"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. E Q1(c) (p. 126): at t = 4 s the curve crosses the axis (0 cm); at t = 11 s it is at the bottom of the 3rd trough (−5 cm)."
+  },
+  {
+    "id": "c7_science_ch9_10_q75",
+    "qNum": 75,
+    "question": "In a longitudinal wave, one wavelength is the distance between:",
+    "options": [
+      "A crest and a trough",
+      "Two consecutive compressions (or two consecutive rarefactions)",
+      "A compression and the adjacent rarefaction",
+      "Two amplitudes"
+    ],
+    "answerIndex": 1,
+    "reason": "One compression + one rarefaction = 1 wavelength = distance between consecutive compressions (pp. 114– 115)."
+  },
+  {
+    "id": "c7_science_ch9_10_q76",
+    "qNum": 76,
+    "question": "hertz (Hz) is the unit of:",
+    "options": [
+      "Mass",
+      "Energy",
+      "Loudness",
+      "Frequency"
+    ],
+    "answerIndex": 3,
+    "reason": "The SI unit of frequency is hertz (Hz), equal to waves per second (pp. 116, 124 Ex. A Q1)."
+  },
+  {
+    "id": "c7_science_ch9_10_q77",
+    "qNum": 77,
+    "question": "If a wave has three crests and three troughs then what is its frequency?",
+    "options": [
+      "3 Hz",
+      "1 Hz",
+      "5 Hz",
+      "6 Hz"
+    ],
+    "answerIndex": 0,
+    "reason": "3 crests + 3 troughs = 3 complete waves; assuming 1 second, f = 3/1 = 3 Hz (p. 124 Ex. A Q5; see note)."
+  },
+  {
+    "id": "c7_science_ch9_10_q78",
+    "qNum": 78,
+    "question": "Product of frequency and time period of a wave is:",
+    "options": [
+      "1",
+      "1/T",
+      "1/f",
+      "0"
+    ],
+    "answerIndex": 0,
+    "reason": "f × T = (n/t) × (t/n) = 1 (pp. 116, 124 Ex. A Q10; PST Southern/Bannu 2025 #131 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q79",
+    "qNum": 79,
+    "question": "If 100 waves (or cycles) of water pass through a point in a river in 20 seconds, what are their frequency and time period?",
+    "options": [
+      "f = 2000 Hz, T = 5 s",
+      "f = 5 Hz, T = 0.2 s",
+      "f = 0.2 Hz, T = 5 s",
+      "f = 20 Hz, T = 0.05 s"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. C Q5 (p. 125): f = n/t = 100/20 = 5 Hz; T = t/n = 20/100 = 0.2 s."
+  },
+  {
+    "id": "c7_science_ch9_10_q80",
+    "qNum": 80,
+    "question": "In a continuously vibrating string, if the time period for one wave/crest cycle passing a point is 1.5 seconds, what is the frequency?",
+    "options": [
+      "0.67 Hz (2/3 Hz)",
+      "0.5 Hz",
+      "1.5 Hz",
+      "3.0 Hz"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. C Q6 (p. 125): f = 1 / T = 1 / 1.5 s ≈ 0.67 Hz."
+  },
+  {
+    "id": "c7_science_ch9_10_q81",
+    "qNum": 81,
+    "question": "In the water-pool wave graph of Ex. E Q1, one complete wave runs from t = 0 s to t = 4 s. What are its time period (T) and frequency (f)?",
+    "options": [
+      "T = 2 s, f = 0.5 Hz",
+      "T = 12 s, f = 3 Hz",
+      "T = 0.25 s, f = 4 Hz",
+      "T = 4 s, f = 0.25 Hz"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. E Q1(e,f) (pp. 126–127): T = 4 s; f = 1/4 = 0.25 Hz."
+  },
+  {
+    "id": "c7_science_ch9_10_q82",
+    "qNum": 82,
+    "question": "What is the mathematical relationship between frequency (f) and time period (T) of a wave?",
+    "options": [
+      "T = f × 2",
+      "T = 2 / f",
+      "f = 1 / T",
+      "f = T × 0.5"
+    ],
+    "answerIndex": 2,
+    "reason": "§9.5(A) (p. 116): f = 1/T and T = 1/f (PET Malakand Phase 2 2025 #10 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q83",
+    "qNum": 83,
+    "question": "The number of waves (cycles) passing through a point in one second is called:",
+    "options": [
+      "Wavelength",
+      "Frequency",
+      "Time period",
+      "Amplitude"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 116: frequency f = number of waves per second (CT 20-06-2021 #153)."
+  },
+  {
+    "id": "c7_science_ch9_10_q84",
+    "qNum": 84,
+    "question": "The time taken by one wave to pass through a point in the medium is called its ______ and its SI unit is ______:",
+    "options": [
+      "Time period (T); second (s)",
+      "Frequency; hertz (Hz)",
+      "Wavelength; metre (m)",
+      "Amplitude; newton (N)"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 116 defines Time Period (T) with SI unit second (s)."
+  },
+  {
+    "id": "c7_science_ch9_10_q85",
+    "qNum": 85,
+    "question": "One hertz (1 Hz) is equivalent to:",
+    "options": [
+      "1 second per wave",
+      "1 joule per second",
+      "1 metre per second",
+      "1 wave (cycle) per second"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. A Q1 (p. 116): unit of frequency is hertz (Hz) or number of waves per second."
+  },
+  {
+    "id": "c7_science_ch9_10_q86",
+    "qNum": 86,
+    "question": "If 12 crests and 12 troughs pass a fixed point in 3 seconds, what is the frequency of the wave?",
+    "options": [
+      "36 Hz",
+      "3 Hz",
+      "4 Hz",
+      "12 Hz"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. A Q5: 12 complete waves ÷ 3 s = 4 Hz (p. 116)."
+  },
+  {
+    "id": "c7_science_ch9_10_q87",
+    "qNum": 87,
+    "question": "If the frequency of a wave is DOUBLED, what happens to its time period?",
+    "options": [
+      "It doubles",
+      "It becomes half",
+      "It stays the same",
+      "It becomes four times"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. A Q10 (p. 116): T = 1/f, so doubling f cuts T in half."
+  },
+  {
+    "id": "c7_science_ch9_10_q88",
+    "qNum": 88,
+    "question": "A pendulum completes 60 vibrations in 15 seconds. Its frequency and time period are:",
+    "options": [
+      "f = 4 Hz, T = 0.25 s",
+      "f = 15 Hz, T = 60 s",
+      "f = 900 Hz, T = 1 s",
+      "f = 0.25 Hz, T = 4 s"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. C Q5: f = 60/15 = 4 Hz; T = 1/4 = 0.25 s (p. 116)."
+  },
+  {
+    "id": "c7_science_ch9_10_q89",
+    "qNum": 89,
+    "question": "A sound wave has a frequency of 50 Hz. What is its time period?",
+    "options": [
+      "50 s",
+      "0.2 s",
+      "2 s",
+      "0.02 s"
+    ],
+    "answerIndex": 3,
+    "reason": "T = 1/f = 1/50 = 0.02 s (p. 116)."
+  },
+  {
+    "id": "c7_science_ch9_10_q90",
+    "qNum": 90,
+    "question": "A wave has a time period of 0.1 s. What is its frequency?",
+    "options": [
+      "0.1 Hz",
+      "1 Hz",
+      "10 Hz",
+      "100 Hz"
+    ],
+    "answerIndex": 2,
+    "reason": "f = 1/T = 1/0.1 = 10 Hz (p. 116)."
+  },
+  {
+    "id": "c7_science_ch9_10_q91",
+    "qNum": 91,
+    "question": "How is sound produced by any object (such as a drum, guitar, or table)?",
+    "options": [
+      "By shining light on it",
+      "By vibrating the object, which disturbs nearby particles of the medium",
+      "By placing it in a vacuum",
+      "By heating the object"
+    ],
+    "answerIndex": 1,
+    "reason": "§9.6 (pp. 117–118) & Ex. C Q7 (p. 125): sound is produced by vibrating bodies."
+  },
+  {
+    "id": "c7_science_ch9_10_q92",
+    "qNum": 92,
+    "question": "When we place our hand gently on our throat while speaking, we feel vibrations produced by our:",
+    "options": [
+      "Vocal cords",
+      "Teeth",
+      "Eardrums",
+      "Lungs only"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p. 118): vocal cords in the throat vibrate to produce our voice."
+  },
+  {
+    "id": "c7_science_ch9_10_q93",
+    "qNum": 93,
+    "question": "According to the DO YOU KNOW? box on p. 118, what is compulsory for the PRODUCTION of sound, and what is required for its PROPAGATION?",
+    "options": [
+      "Vacuum for production; light for propagation",
+      "Heat for production; electricity for propagation",
+      "Echo for production; vacuum for propagation",
+      "Vibrating body for production; material medium for propagation"
+    ],
+    "answerIndex": 3,
+    "reason": "DO YOU KNOW? (p. 118): 'Vibrating body is compulsory for production of sound waves while medium must be required for propagation of sound.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q94",
+    "qNum": 94,
+    "question": "When a drum skin moves to the RIGHT, it compresses nearby air particles, creating a region of:",
+    "options": [
+      "Vacuum",
+      "Zero density",
+      "High pressure (compression)",
+      "Low pressure (rarefaction)"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 118 & Fig. 9.14: rightward movement of the drum skin exerts pressure and creates a high-pressure compression."
+  },
+  {
+    "id": "c7_science_ch9_10_q95",
+    "qNum": 95,
+    "question": "When the drum skin rebounds to the LEFT, pressure on the adjacent air particles decreases and they spread out, forming a:",
+    "options": [
+      "Trough",
+      "Rarefaction",
+      "Compression",
+      "Crest"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 118 & Fig. 9.14: leftward movement lowers air pressure, creating a rarefaction."
+  },
+  {
+    "id": "c7_science_ch9_10_q96",
+    "qNum": 96,
+    "question": "Placing small pieces of paper on a table and hitting the table surface makes the paper pieces jump. This demonstrates that:",
+    "options": [
+      "Sound is produced by a vibrating surface",
+      "Paper is magnetic",
+      "Tables conduct light",
+      "Air is weightless"
+    ],
+    "answerIndex": 0,
+    "reason": "Teaching Point (p. 117): jumping paper pieces show the table surface vibrates when producing sound."
+  },
+  {
+    "id": "c7_science_ch9_10_q97",
+    "qNum": 97,
+    "question": "As sound travels from a beaten drum to a listener's ear, the air particles:",
+    "options": [
+      "Vibrate up and down perpendicular to wave travel",
+      "Turn into solid crystals",
+      "Travel all the way from the drum into the ear",
+      "Vibrate back and forth parallel to wave travel, colliding and passing energy to neighbouring particles"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 118: air particles collide, transfer energy, and return to their previous positions — vibrating parallel to wave travel."
+  },
+  {
+    "id": "c7_science_ch9_10_q98",
+    "qNum": 98,
+    "question": "If you touch a ringing school bell or a plucked guitar string firmly with your hand, the sound stops immediately because:",
+    "options": [
+      "Gravity stopped acting",
+      "Your hand absorbs all air",
+      "You stopped the vibrations of the bell or string",
+      "Sound turned into heat"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. C Q7 (pp. 117–118): stopping the vibration stops sound production."
+  },
+  {
+    "id": "c7_science_ch9_10_q99",
+    "qNum": 99,
+    "question": "If an electric bell rings inside a sealed glass jar and all air is pumped out to create a vacuum, you see the hammer hitting the bell but hear nothing because:",
+    "options": [
+      "The hammer stopped vibrating",
+      "Sound cannot propagate without a material medium",
+      "Glass blocks all sound completely",
+      "Light stops sound"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of p. 118 DO YOU KNOW?: vibrating body is present, but no medium exists for propagation."
+  },
+  {
+    "id": "c7_science_ch9_10_q100",
+    "qNum": 100,
+    "question": "In a guitar (Fig. 9.12) and a drum (Fig. 9.13), which parts vibrate to produce sound respectively?",
+    "options": [
+      "Stretched strings and stretched drum skin",
+      "Air outside the room",
+      "Metal stands",
+      "Wooden box and drumsticks only"
+    ],
+    "answerIndex": 0,
+    "reason": "Figs. 9.12–9.13 (p. 117): vibrating string of guitar and vibrating skin of drum."
+  },
+  {
+    "id": "c7_science_ch9_10_q101",
+    "qNum": 101,
+    "question": "Through which states of matter can sound waves travel?",
+    "options": [
+      "Liquids only",
+      "Gases only",
+      "Vacuum and gases only",
+      "Solids, liquids, and gases"
+    ],
+    "answerIndex": 3,
+    "reason": "Sound is a mechanical wave that travels through solids, liquids, and gases (pp. 111, 124–125)."
+  },
+  {
+    "id": "c7_science_ch9_10_q102",
+    "qNum": 102,
+    "question": "In which medium does sound travel the FASTEST?",
+    "options": [
+      "Air (gas)",
+      "Water (liquid)",
+      "Steel / Iron (solid)",
+      "Vacuum"
+    ],
+    "answerIndex": 2,
+    "reason": "Sound travels fastest in dense solids (steel/iron), medium in liquids, slowest in gases, and 0 in vacuum (pp. 111, 125; CT Mardan 2022 #33)."
+  },
+  {
+    "id": "c7_science_ch9_10_q103",
+    "qNum": 103,
+    "question": "Sound is a form of:",
+    "options": [
+      "Solvent",
+      "Energy",
+      "Non-contact force",
+      "Matter"
+    ],
+    "answerIndex": 1,
+    "reason": "Sound waves transfer sound energy from vibrating bodies to our ears (pp. 118, 125)."
+  },
+  {
+    "id": "c7_science_ch9_10_q104",
+    "qNum": 104,
+    "question": "When a vibrating tuning fork is dipped into a beaker of water, water splashes outward. This shows:",
+    "options": [
+      "The prongs of the sound-producing tuning fork are vibrating rapidly",
+      "Sound is a transverse wave",
+      "Water is boiling",
+      "Water conducts electricity"
+    ],
+    "answerIndex": 0,
+    "reason": "Splashing demonstrates physical vibration of the sound-producing body (p. 117–118)."
+  },
+  {
+    "id": "c7_science_ch9_10_q105",
+    "qNum": 105,
+    "question": "Which statement about sound waves is INCORRECT?",
+    "options": [
+      "They are produced by vibrating bodies",
+      "They are longitudinal mechanical waves",
+      "They consist of compressions and rarefactions",
+      "They travel at 300,000 km/s in vacuum"
+    ],
+    "answerIndex": 3,
+    "reason": "Sound cannot travel in vacuum at all; 300,000 km/s is the speed of light/EM waves (pp. 111, 118)."
+  },
+  {
+    "id": "c7_science_ch9_10_q106",
+    "qNum": 106,
+    "question": "Which has highest pitch of sound?",
+    "options": [
+      "Lion roar",
+      "Whistling sound",
+      "Train horn",
+      "Traffic noise"
+    ],
+    "answerIndex": 1,
+    "reason": "Whistling sound is shrill (high frequency/high pitch), while lion roar, train horn, and traffic noise are grave/low pitch (pp. 119, 124 Ex. A Q4)."
+  },
+  {
+    "id": "c7_science_ch9_10_q107",
+    "qNum": 107,
+    "question": "Which of the following animal has the lowest pitch of sound?",
+    "options": [
+      "Sparrow",
+      "Dog",
+      "Cat",
+      "Mosquito"
+    ],
+    "answerIndex": 1,
+    "reason": "Dog's barking is listed as a grave (low-pitch) sound on p. 119; sparrow and mosquito have high-pitched sounds (p. 124 Ex. A Q7)."
+  },
+  {
+    "id": "c7_science_ch9_10_q108",
+    "qNum": 108,
+    "question": "Evaluate the statement: 'High pitch sound means grave sound.'",
+    "options": [
+      "True, high frequency sounds are grave",
+      "True, for musical instruments only",
+      "False, high pitch sound means shrill sound; low pitch means grave sound",
+      "False, pitch is the same as loudness"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. B (3) is False: high pitch = shrill sound; low pitch = grave sound (pp. 119, 125)."
+  },
+  {
+    "id": "c7_science_ch9_10_q109",
+    "qNum": 109,
+    "question": "What is pitch of sound, and how is it related to the frequency of the sound wave?",
+    "options": [
+      "Speed of sound; independent of frequency",
+      "Echo of sound; proportional to amplitude",
+      "Loudness of sound; inversely proportional to frequency",
+      "Shrillness or graveness of sound; directly proportional to frequency (Pitch ∝ Frequency)"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 119 & Ex. C Q8 (p. 125): Pitch tells how shrill or grave a sound is, and Pitch ∝ Frequency."
+  },
+  {
+    "id": "c7_science_ch9_10_q110",
+    "qNum": 110,
+    "question": "On a xylophone, which bar produces a HIGHER pitch sound when struck?",
+    "options": [
+      "Neither bar vibrates",
+      "The longer bar",
+      "The smaller (shorter) length bar",
+      "Both bars produce identical pitch"
+    ],
+    "answerIndex": 2,
+    "reason": "POINTS TO PONDER (p. 120) & Fig. 9.16 (p. 119): shorter length vibrates faster → higher frequency → higher pitch."
+  },
+  {
+    "id": "c7_science_ch9_10_q111",
+    "qNum": 111,
+    "question": "In Ex. E Q2, one ruler overhangs a table by 30 cm and another by 20 cm. When plucked with the same force, which ruler produces a HIGHER pitch sound?",
+    "options": [
+      "The 30 cm ruler",
+      "The 20 cm ruler",
+      "Both produce identical pitch",
+      "Neither produces sound"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. E Q2(b) (p. 127): the shorter 20 cm overhanging ruler vibrates faster, producing higher frequency/higher pitch."
+  },
+  {
+    "id": "c7_science_ch9_10_q112",
+    "qNum": 112,
+    "question": "Which group of sounds consists ENTIRELY of SHRILL (high-pitch) sounds listed on p. 119?",
+    "options": [
+      "Children's and girls' voices, whistling sound, chirping of birds",
+      "Lion's roar, chirping of birds, train horn",
+      "Big drum, dog's barking, whistling sound",
+      "Male voice, lion's roar, dog's barking, sound of big drum"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 119 lists children/girls' voices, whistling, and bird chirping as shrill (high-pitch) sounds."
+  },
+  {
+    "id": "c7_science_ch9_10_q113",
+    "qNum": 113,
+    "question": "Which group consists ENTIRELY of GRAVE (low-pitch) sounds listed on p. 119?",
+    "options": [
+      "Small rubber band, short xylophone bar, whistle",
+      "Whistling, chirping of birds, mosquito buzz",
+      "Girls' voices, sparrow chirp, whistle",
+      "Male voice, lion's roar, dog's barking, sound of big drum"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 119 lists male voice, lion's roar, dog's barking, and big drum as grave (low-pitch) sounds."
+  },
+  {
+    "id": "c7_science_ch9_10_q114",
+    "qNum": 114,
+    "question": "In the rubber-band box experiment (Fig. 9.16, p. 119), placing the two pens CLOSER together makes the vibrating band shorter. When plucked, the band vibrates and ______ produces a sound: ______",
+    "options": [
+      "Slower; grave (low pitch)",
+      "Slower; shrill (high pitch)",
+      "Faster; shrill (high pitch)",
+      "Faster; grave (low pitch)"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 119 Experiment: smaller vibrating length → vibrates fast → high pitch (shrill) sound."
+  },
+  {
+    "id": "c7_science_ch9_10_q115",
+    "qNum": 115,
+    "question": "Why is a child's voice usually shriller (higher pitched) than an adult male's voice?",
+    "options": [
+      "A child's voice travels faster in air",
+      "A child's vocal cords vibrate at a higher frequency",
+      "A child's voice has longer wavelength",
+      "A child's voice has greater amplitude"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. A Q4 (pp. 118–119): higher frequency of vibration produces a shriller, higher-pitched voice."
+  },
+  {
+    "id": "c7_science_ch9_10_q116",
+    "qNum": 116,
+    "question": "Among a lion, a dog, a sparrow, and a mosquito, which produces the HIGHEST pitch (highest frequency) buzzing sound?",
+    "options": [
+      "Mosquito",
+      "All equal",
+      "Lion",
+      "Dog"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. A Q7 (p. 124): a mosquito's rapidly beating wings produce a very high-frequency, high-pitched buzz."
+  },
+  {
+    "id": "c7_science_ch9_10_q117",
+    "qNum": 117,
+    "question": "In Fig. 9.16, when the gap between the two pens under the rubber band is INCREASED, the vibrating length becomes larger and the sound becomes:",
+    "options": [
+      "Shriller (higher pitch)",
+      "Ultrasonic",
+      "Silent",
+      "Graver (lower pitch)"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. B (3) & p. 119: larger vibrating length vibrates slowly → grave / low-pitch sound."
+  },
+  {
+    "id": "c7_science_ch9_10_q118",
+    "qNum": 118,
+    "question": "In Project F, rubber bands are stretched between nails at varying distances on card stock to play notes from low to high pitch. Which band produces the HIGHEST pitch note?",
+    "options": [
+      "The thickest loose band",
+      "All bands produce the same note",
+      "The shortest (tightest) band",
+      "The longest band"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. E Q2 & Project F (p. 128): shorter vibrating length gives higher frequency and higher pitch."
+  },
+  {
+    "id": "c7_science_ch9_10_q119",
+    "qNum": 119,
+    "question": "How does the human ear distinguish between a shrill sound and a grave sound?",
+    "options": [
+      "The ear measures colour of sound",
+      "Sounds of different frequencies cause the ear to vibrate at different frequencies",
+      "Shrill sounds travel only in solids",
+      "Grave sounds have no frequency"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 119: 'Sounds of different frequencies make the ear to vibrate at different frequencies, that's why we can differentiate between them.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q120",
+    "qNum": 120,
+    "question": "In Fig. 9.15, waveform (a) shows more waves in the same length than waveform (b). Therefore, waveform (a) represents:",
+    "options": [
+      "Higher pitch (shrill sound)",
+      "Lower pitch (grave sound)",
+      "Zero frequency",
+      "Only louder sound"
+    ],
+    "answerIndex": 0,
+    "reason": "pp. 118–119: Fig. 9.15(a) has greater frequency → higher pitch than Fig. 9.15(b)."
+  },
+  {
+    "id": "c7_science_ch9_10_q121",
+    "qNum": 121,
+    "question": "Evaluate the statement: 'If you are standing near a loudspeaker, then you hear sound waves of large amplitude.'",
+    "options": [
+      "True, because frequency increases near a speaker",
+      "False, loudspeakers have zero amplitude",
+      "False, amplitude increases with distance",
+      "True, sound amplitude and loudness are greater near the source"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. B (4) is True: standing near a loudspeaker gives larger amplitude and louder sound (pp. 121, 125)."
+  },
+  {
+    "id": "c7_science_ch9_10_q122",
+    "qNum": 122,
+    "question": "Which FOUR factors affect the loudness of sound according to Unit 9?",
+    "options": [
+      "Mass, gravity, friction, tension",
+      "Frequency, wavelength, time period, speed",
+      "Amplitude of wave, surface area of sound source, distance from source, and sensitivity of ear",
+      "Temperature, pressure, solubility, concentration"
+    ],
+    "answerIndex": 2,
+    "reason": "pp. 120–121 & Ex. C Q9 (p. 125): (1) amplitude, (2) surface area, (3) distance from source, (4) sensitivity of ear."
+  },
+  {
+    "id": "c7_science_ch9_10_q123",
+    "qNum": 123,
+    "question": "One mobile phone vibrates in your hand and an identical mobile phone vibrates on a wooden table. Which produces a LOUDER sound and why?",
+    "options": [
+      "The one in your hand, because skin is soft",
+      "The one on the table, because the large table surface also vibrates (larger vibrating surface area)",
+      "Both sound equally loud",
+      "Neither produces sound"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. C Q10 (p. 125) & Factor 2 (p. 121): the table provides a much larger vibrating surface area → louder sound."
+  },
+  {
+    "id": "c7_science_ch9_10_q124",
+    "qNum": 124,
+    "question": "In Ex. E Q2, between a 30 cm overhanging ruler and a 20 cm overhanging ruler plucked with the same force, which produces a LOUDER sound?",
+    "options": [
+      "The 30 cm ruler, because it has a larger vibrating surface area and larger amplitude",
+      "Both are equally loud",
+      "Neither vibrates",
+      "The 20 cm ruler"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. E Q2(a) (p. 127): longer 30 cm overhang has larger vibrating surface area/amplitude → louder sound."
+  },
+  {
+    "id": "c7_science_ch9_10_q125",
+    "qNum": 125,
+    "question": "The property of sound that helps us distinguish between a soft sound and a louder sound (the sensation produced by sound on our ears) is called:",
+    "options": [
+      "Wavelength",
+      "Pitch",
+      "Echo",
+      "Loudness"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 120 defines loudness as the sensation on our ears distinguishing soft from loud sounds."
+  },
+  {
+    "id": "c7_science_ch9_10_q126",
+    "qNum": 126,
+    "question": "Loudness of sound is directly proportional to the:",
+    "options": [
+      "Frequency of the wave",
+      "Time period of the wave",
+      "Amplitude of the wave (Loudness ∝ Amplitude)",
+      "Wavelength of light"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 120: 'Loudness of sound ∝ Amplitude of wave.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q127",
+    "qNum": 127,
+    "question": "When a large drum (dhol) and a small drum (dholak) are struck with the SAME force, the large drum produces a louder sound because it has:",
+    "options": [
+      "Smaller amplitude",
+      "A larger vibrating surface area",
+      "Less air around it",
+      "Higher pitch"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 9.18 (p. 121): larger vibrating surface area (dhol) produces louder sound than smaller surface area (dholak)."
+  },
+  {
+    "id": "c7_science_ch9_10_q128",
+    "qNum": 128,
+    "question": "During morning school assembly, students standing near the loudspeaker hear a sound while students at the back of the line hear a sound: ______ ______",
+    "options": [
+      "Louder; soft",
+      "Identical; identical",
+      "Soft; louder",
+      "High-pitched; silent"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 121 Factor 3: loudness decreases as distance from the sound source increases."
+  },
+  {
+    "id": "c7_science_ch9_10_q129",
+    "qNum": 129,
+    "question": "Why can many elderly people not hear very soft voices clearly?",
+    "options": [
+      "Because soft voices travel in vacuum",
+      "Because older ears hear only light",
+      "Because frequency becomes zero",
+      "Because loudness also depends on the sensitivity/ condition of the listener's ear"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 121 Factor 4 & Fig. 9.19: loudness depends on the condition/sensitivity of the ear."
+  },
+  {
+    "id": "c7_science_ch9_10_q130",
+    "qNum": 130,
+    "question": "As you walk farther away from a ringing bell, the amplitude of the sound waves reaching your ear and the sound becomes ______: ______",
+    "options": [
+      "Stays constant; louder",
+      "Doubles; shriller",
+      "Decreases; softer",
+      "Increases; louder"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. B (4) (p. 121): greater distance → smaller amplitude → softer sound."
+  },
+  {
+    "id": "c7_science_ch9_10_q131",
+    "qNum": 131,
+    "question": "If you beat the SAME drum harder (with greater force), its surface vibrates with greater energy and larger ______, producing a sound: ______",
+    "options": [
+      "Time period; quieter",
+      "Amplitude; louder",
+      "Frequency; shriller",
+      "Wavelength; softer"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. C Q9 (p. 120 Example): beating with greater force adds more energy → larger amplitude → louder sound."
+  },
+  {
+    "id": "c7_science_ch9_10_q132",
+    "qNum": 132,
+    "question": "Which of the following does NOT affect the loudness of a sound?",
+    "options": [
+      "Colour of the drum",
+      "Amplitude of the wave",
+      "Surface area of the vibrating body",
+      "Distance from the source"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. C Q10 (pp. 120–121): colour has no effect on loudness."
+  },
+  {
+    "id": "c7_science_ch9_10_q133",
+    "qNum": 133,
+    "question": "In the INFORMATION box on p. 120, a bird singing loudly is shown next to a tall wave. To produce that louder sound, the bird must expend:",
+    "options": [
+      "Zero energy",
+      "Only higher frequency",
+      "Less energy",
+      "A lot of energy (to create larger amplitude)"
+    ],
+    "answerIndex": 3,
+    "reason": "INFORMATION box (p. 120): 'It expends a lot of energy in order to make a louder sound.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q134",
+    "qNum": 134,
+    "question": "Can two sounds of the EXACT SAME pitch (same frequency) have different loudness?",
+    "options": [
+      "Only for light waves",
+      "No, same pitch always means same loudness",
+      "Yes, if they have different amplitudes",
+      "Only in vacuum"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 120: 'Two sounds of same pitch (same frequency) may have different loudness' depending on amplitude."
+  },
+  {
+    "id": "c7_science_ch9_10_q135",
+    "qNum": 135,
+    "question": "Which combination produces the LOUDEST sound for a listener?",
+    "options": [
+      "Small amplitude, small drum, far away",
+      "Large amplitude, large vibrating surface area, close to the source",
+      "Small amplitude, large distance, impaired ear",
+      "High frequency with tiny amplitude far away"
+    ],
+    "answerIndex": 1,
+    "reason": "All three physical loudness factors maximized together produce the loudest sound (pp. 120–121)."
+  },
+  {
+    "id": "c7_science_ch9_10_q136",
+    "qNum": 136,
+    "question": "If frequency of sound is doubled but amplitude of this sound wave is kept constant, then",
+    "options": [
+      "loudness and pitch both increase.",
+      "loudness and pitch both decrease.",
+      "loudness increases and pitch remains same.",
+      "loudness remains same and pitch increases."
+    ],
+    "answerIndex": 3,
+    "reason": "Frequency controls pitch (increases) while amplitude controls loudness (unchanged) (pp. 117, 124 Ex. A Q8)."
+  },
+  {
+    "id": "c7_science_ch9_10_q137",
+    "qNum": 137,
+    "question": "What is a hearing aid, and where is it worn?",
+    "options": [
+      "A small electronic device worn in or behind the ear that makes sounds louder for a person with hearing loss",
+      "A device that lowers sound pitch",
+      "A mechanical drum worn on the wrist",
+      "A thermometer placed in the ear"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p. 121): small electronic device worn in/ behind the ear to amplify sounds in quiet and noisy situations."
+  },
+  {
+    "id": "c7_science_ch9_10_q138",
+    "qNum": 138,
+    "question": "How does the waveform of YOU SHOUTING at a football match differ from the waveform of YOU TALKING softly to a friend (same voice pitch)?",
+    "options": [
+      "Shouting has shorter peaks (smaller amplitude)",
+      "Shouting has zero amplitude",
+      "Shouting has taller peaks (greater amplitude) with the same number of waves",
+      "Talking has taller peaks than shouting"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. E Q3(i) (p. 128): shouting is louder → greater amplitude (taller waves), while same voice keeps frequency similar."
+  },
+  {
+    "id": "c7_science_ch9_10_q139",
+    "qNum": 139,
+    "question": "Comparing waveforms of a WHISTLE and a MALE VOICE of the SAME loudness (Ex. E Q3ii, p. 128), both have equal height (amplitude), but the whistle waveform has:",
+    "options": [
+      "Taller peaks only",
+      "More closely packed waves (higher frequency / higher pitch)",
+      "Flat horizontal line",
+      "Fewer waves (lower frequency)"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. E Q3(ii) (p. 128): same loudness = same amplitude; whistle has higher pitch = higher frequency (more waves)."
+  },
+  {
+    "id": "c7_science_ch9_10_q140",
+    "qNum": 140,
+    "question": "If you increase ONLY the frequency of a sound wave without changing its amplitude, its loudness will:",
+    "options": [
+      "Remain unaffected (stay the same)",
+      "Become half",
+      "Double",
+      "Drop to zero"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p. 117): loudness depends on amplitude, not frequency, so changing frequency has no effect on loudness."
+  },
+  {
+    "id": "c7_science_ch9_10_q141",
+    "qNum": 141,
+    "question": "In Fig. 9.17, two waves have the same wavelength/frequency, but Wave 1 has twice the height of Wave 2. Wave 1 represents a:",
+    "options": [
+      "Shriller sound of same loudness",
+      "Softer sound of lower pitch",
+      "Silent wave",
+      "Louder sound of the same pitch"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 9.17 (p. 120): greater height = greater amplitude = louder sound; equal spacing = same pitch."
+  },
+  {
+    "id": "c7_science_ch9_10_q142",
+    "qNum": 142,
+    "question": "In the water-pool graph of Ex. E Q1, counting 4 crests and 3 troughs gives a total of how many complete waves?",
+    "options": [
+      "4 waves",
+      "7 waves",
+      "3.5 waves",
+      "3 waves"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. E Q1(a,d) (p. 126): 3 full waves (3 crests + 3 troughs) + 1 extra crest (0.5 wave) = 3.5 waves."
+  },
+  {
+    "id": "c7_science_ch9_10_q143",
+    "qNum": 143,
+    "question": "If the AMPLITUDE of a sound wave is doubled while its FREQUENCY is kept constant, then:",
+    "options": [
+      "Both loudness and pitch double",
+      "Loudness increases and pitch remains the same",
+      "Pitch increases and loudness stays the same",
+      "Both loudness and pitch decrease"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. A Q8 (pp. 117, 120, 124): doubling amplitude increases loudness; constant frequency keeps pitch unchanged."
+  },
+  {
+    "id": "c7_science_ch9_10_q144",
+    "qNum": 144,
+    "question": "A wave's frequency is halved AND its amplitude is doubled. The resulting sound will be:",
+    "options": [
+      "Lower pitched (graver) and louder",
+      "Higher pitched and softer",
+      "Higher pitched and louder",
+      "Lower pitched and softer"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. A Q8: lower frequency → lower pitch; larger amplitude → louder sound."
+  },
+  {
+    "id": "c7_science_ch9_10_q145",
+    "qNum": 145,
+    "question": "Wave X has 6 tall peaks in 1 second; Wave Y has 2 short peaks in 1 second. Compared to Wave Y, Wave X is:",
+    "options": [
+      "Louder and lower pitched",
+      "Softer and higher pitched",
+      "Softer and lower pitched",
+      "Louder and higher pitched"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. E Q3: taller = louder (greater amplitude); more peaks/s = higher pitch (greater frequency)."
+  },
+  {
+    "id": "c7_science_ch9_10_q146",
+    "qNum": 146,
+    "question": "A hearing aid helps a person with hearing loss communicate better in both quiet and noisy situations by:",
+    "options": [
+      "Stopping eardrum vibration",
+      "Turning sound into light",
+      "Amplifying (increasing the loudness of) incoming sounds",
+      "Creating vacuum inside the ear"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of p. 121 DO YOU KNOW?: hearing aids make sounds louder for people with hearing loss."
+  },
+  {
+    "id": "c7_science_ch9_10_q147",
+    "qNum": 147,
+    "question": "Wave P has small height and 10 waves per second; Wave Q has large height and 3 waves per second. Which sound is SHRILLER, and which is LOUDER?",
+    "options": [
+      "Q is shriller; P is louder",
+      "P is shriller; Q is louder",
+      "P is both shriller and louder",
+      "Q is both shriller and louder"
+    ],
+    "answerIndex": 1,
+    "reason": "P has higher frequency (10 Hz > 3 Hz → shriller); Q has larger amplitude (taller → louder) (pp. 119–120)."
+  },
+  {
+    "id": "c7_science_ch9_10_q148",
+    "qNum": 148,
+    "question": "On a displacement-time waveform diagram, which measurement tells you PITCH and which tells you LOUDNESS?",
+    "options": [
+      "Wave count per second (frequency) = pitch; wave height (amplitude) = loudness",
+      "Line colour = pitch; thickness = loudness",
+      "Both depend only on wavelength",
+      "Wave height = pitch; wave count per second = loudness"
+    ],
+    "answerIndex": 0,
+    "reason": "Frequency (waves/s) governs pitch; amplitude (height from mean line) governs loudness (pp. 117–120)."
+  },
+  {
+    "id": "c7_science_ch9_10_q149",
+    "qNum": 149,
+    "question": "A soft bird chirp has a waveform with:",
+    "options": [
+      "Low amplitude and low frequency",
+      "High amplitude and low frequency",
+      "High amplitude and high frequency",
+      "Low amplitude and high frequency"
+    ],
+    "answerIndex": 3,
+    "reason": "Soft = low amplitude; shrill bird chirp = high frequency (pp. 119–120)."
+  },
+  {
+    "id": "c7_science_ch9_10_q150",
+    "qNum": 150,
+    "question": "A loud lion's roar has a waveform with:",
+    "options": [
+      "Low amplitude and high frequency",
+      "High amplitude and high frequency",
+      "High amplitude and low frequency",
+      "Zero amplitude and high frequency"
+    ],
+    "answerIndex": 2,
+    "reason": "Loud = high amplitude; grave lion's roar = low frequency (pp. 119–120)."
+  },
+  {
+    "id": "c7_science_ch9_10_q151",
+    "qNum": 151,
+    "question": "To hear echo, minimum distance between sound source and obstacle should be:",
+    "options": [
+      "71 m",
+      "17 m",
+      "17 cm",
+      "0.17 m"
+    ],
+    "answerIndex": 1,
+    "reason": "At 340 m/s and 0.1 s persistence, total path = 34 m → minimum one-way distance = 17 m (pp. 122–123, 124 Ex. A Q2; CT2 2025 #43)."
+  },
+  {
+    "id": "c7_science_ch9_10_q152",
+    "qNum": 152,
+    "question": "Which TWO conditions are necessary to hear a distinct echo in air at room temperature?",
+    "options": [
+      "A hard reflecting surface at least 17 m away so the reflected sound arrives at least 0.1 s after the original sound",
+      "A reflecting wall 1.7 m away",
+      "A soft curtain less than 2 m away",
+      "A vacuum chamber at 0°C"
+    ],
+    "answerIndex": 0,
+    "reason": "pp. 122–123 & Ex. C Q11 (p. 125): hard surface + minimum 17 m distance (≥ 0.1 s time gap)."
+  },
+  {
+    "id": "c7_science_ch9_10_q153",
+    "qNum": 153,
+    "question": "The repetition of sound caused by the reflection of sound waves from a hard surface back to the speaker is called:",
+    "options": [
+      "Pitch",
+      "Refraction",
+      "Amplitude",
+      "Echo"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 122 & p. 123 Key Points: echo is repetition of sound due to reflection from a hard surface."
+  },
+  {
+    "id": "c7_science_ch9_10_q154",
+    "qNum": 154,
+    "question": "For how long does the feeling (sensation) of an original sound remain in the human brain?",
+    "options": [
+      "10 seconds",
+      "0.1 second (one-tenth of a second)",
+      "0.5 seconds",
+      "1 second"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 122: feeling of original sound persists in our brain for 0.1 s (CT Bannu 10-05-2025 #51 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q155",
+    "qNum": 155,
+    "question": "Using speed of sound at room temperature v = 340 m/s and brain persistence t = 0.1 s, what is the TOTAL round-trip distance (source → obstacle → source) covered by the echo?",
+    "options": [
+      "340 m",
+      "34 m",
+      "17 m",
+      "68 m"
+    ],
+    "answerIndex": 1,
+    "reason": "INFORMATION box (p. 123): S = vt = 340 × 0.1 = 34 m total (so one-way distance = 34 ÷ 2 = 17 m)."
+  },
+  {
+    "id": "c7_science_ch9_10_q156",
+    "qNum": 156,
+    "question": "Why do we NOT hear a distinct echo if a reflected sound returns to our ear in 0.05 seconds (less than 0.1 s)?",
+    "options": [
+      "Our brain cannot separate the original and reflected sounds and hears them as one sound",
+      "Sound disappears before reaching the wall",
+      "The wall absorbs all sound",
+      "Speed of sound drops to zero"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 122: if reflected sound arrives before 0.1 s ends, the brain merges original and reflected sounds into one."
+  },
+  {
+    "id": "c7_science_ch9_10_q157",
+    "qNum": 157,
+    "question": "In which places mentioned on p. 122 can you easily hear your own echo?",
+    "options": [
+      "Outer space",
+      "Inside a pillow",
+      "A small carpeted bedroom",
+      "A big empty hall, a hilly area, or an empty well"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 122 lists a big empty hall, a hilly area, and an empty well."
+  },
+  {
+    "id": "c7_science_ch9_10_q158",
+    "qNum": 158,
+    "question": "A boy shouts facing a mountain cliff and hears his echo after 2.0 seconds (speed of sound = 340 m/s). How far away is the cliff?",
+    "options": [
+      "85 m",
+      "170 m",
+      "340 m",
+      "680 m"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. A Q2: Total distance = 340 × 2 = 680 m; one-way distance to cliff = 680 ÷ 2 = 340 m (p. 123)."
+  },
+  {
+    "id": "c7_science_ch9_10_q159",
+    "qNum": 159,
+    "question": "Why does an empty unfurnished hall produce a strong echo, whereas the same hall filled with curtains, carpets, and people does not?",
+    "options": [
+      "People increase the speed of sound to 300,000 km/s",
+      "Hard bare walls reflect sound strongly; soft materials absorb sound",
+      "Carpets create a vacuum",
+      "Curtains lower frequency to 0 Hz"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. C Q11 (p. 122): echo requires reflection from hard surfaces; soft fabrics absorb sound."
+  },
+  {
+    "id": "c7_science_ch9_10_q160",
+    "qNum": 160,
+    "question": "A girl stands 10 m away from a brick wall and claps (v = 340 m/s). Will she hear a clear echo?",
+    "options": [
+      "No, because 10 m is less than the 17 m minimum distance (return time ≈ 0.06 s < 0.1 s)",
+      "Yes, after 1 second",
+      "Only if she claps softly",
+      "Yes, because 10 m > 5 m"
+    ],
+    "answerIndex": 0,
+    "reason": "Round trip = 20 m; t = 20/340 ≈ 0.059 s < 0.1 s, so no distinct echo (pp. 122–123)."
+  },
+  {
+    "id": "c7_science_ch9_10_q161",
+    "qNum": 161,
+    "question": "A hiker hears an echo from a canyon wall 3 seconds after shouting (v = 340 m/s). How far is the canyon wall?",
+    "options": [
+      "170 m",
+      "340 m",
+      "1020 m",
+      "510 m"
+    ],
+    "answerIndex": 3,
+    "reason": "One-way distance = (340 × 3) ÷ 2 = 1020 ÷ 2 = 510 m (p. 123)."
+  },
+  {
+    "id": "c7_science_ch9_10_q162",
+    "qNum": 162,
+    "question": "What value does Unit 9 use for the speed of sound in air at room temperature?",
+    "options": [
+      "300 m/s",
+      "332 m/s",
+      "340 m/s",
+      "1500 m/s"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 123 INFORMATION uses v = 340 m/s at room temperature (and 332 m/s at 0°C)."
+  },
+  {
+    "id": "c7_science_ch9_10_q163",
+    "qNum": 163,
+    "question": "At 0°C where the speed of sound in air is 332 m/s, what is the minimum distance to hear an echo (t = 0.1 s)?",
+    "options": [
+      "17.0 m",
+      "16.6 m",
+      "3.32 m",
+      "33.2 m"
+    ],
+    "answerIndex": 1,
+    "reason": "S = (332 × 0.1) ÷ 2 = 33.2 ÷ 2 = 16.6 m (p. 123)."
+  },
+  {
+    "id": "c7_science_ch9_10_q164",
+    "qNum": 164,
+    "question": "Echo is a practical demonstration of which wave behaviour?",
+    "options": [
+      "Reflection of sound waves",
+      "Absorption",
+      "Refraction",
+      "Dispersion"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 9.20 (p. 122) is titled 'Reflection of Sound Waves'."
+  },
+  {
+    "id": "c7_science_ch9_10_q165",
+    "qNum": 165,
+    "question": "If a reflecting cliff is 85 m away and the speed of sound is 340 m/s, after how many seconds will you hear the echo?",
+    "options": [
+      "0.25 s",
+      "1.0 s",
+      "2.0 s",
+      "0.5 s"
+    ],
+    "answerIndex": 3,
+    "reason": "Round-trip distance = 2 × 85 = 170 m; t = 170 ÷ 340 = 0.5 s (p. 123)."
+  },
+  {
+    "id": "c7_science_ch9_10_q166",
+    "qNum": 166,
+    "question": "Evaluate the statement: 'Red light has greater speed in air than speed of sound in steel.'",
+    "options": [
+      "False, red light cannot travel in air",
+      "True, only at 0°C",
+      "True, light (~300,000 km/s) is vastly faster than sound in steel (~5 km/s)",
+      "False, sound in steel is faster than light"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. B (5) is True: EM light (~300,000 km/s) is tens of thousands of times faster than sound even in steel (pp. 111, 125)."
+  },
+  {
+    "id": "c7_science_ch9_10_q167",
+    "qNum": 167,
+    "question": "In a cricket stadium, a batsman hits a four. Spectators in the stands see the bat hit the ball slightly BEFORE they hear the hitting sound because:",
+    "options": [
+      "Sound travels only upward",
+      "Light travels much faster than sound, so light reaches spectators' eyes before sound reaches their ears",
+      "Sound is produced later than the hit",
+      "The stadium causes an echo"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. C Q12 (p. 125): light (300,000 km/s) reaches the eyes almost instantaneously, while sound (~340 m/s) lags behind."
+  },
+  {
+    "id": "c7_science_ch9_10_q168",
+    "qNum": 168,
+    "question": "During a thunderstorm, lightning and thunder are produced at the exact same time, yet we see the flash of lightning before hearing thunder because:",
+    "options": [
+      "Light travels much faster than sound",
+      "Lightning happens closer to the ground",
+      "Thunder is an electromagnetic wave",
+      "Sound travels only in vacuum"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 123 §9.7(2): light reaches us earlier than thunder because light is much faster than sound."
+  },
+  {
+    "id": "c7_science_ch9_10_q169",
+    "qNum": 169,
+    "question": "According to the INFORMATION box on p. 123, the speed of light is and the ______ speed of sound in air at 0°C is ______:",
+    "options": [
+      "340 km/s; 300 m/s",
+      "30,000 km/s; 3320 m/s",
+      "332 km/s; 300,000 m/s",
+      "300,000 km/s; 332 m/s"
+    ],
+    "answerIndex": 3,
+    "reason": "INFORMATION box (p. 123): speed of light = 300,000 km/s; speed of sound at 0°C = 332 m/s (PST 2022 #209)."
+  },
+  {
+    "id": "c7_science_ch9_10_q170",
+    "qNum": 170,
+    "question": "The speed of light, 300,000 km/s, written in SI units (m/s) is:",
+    "options": [
+      "3 × 10¹⁰ m/s",
+      "3 × 10⁵ m/s",
+      "3 × 10⁸ m/s",
+      "3 × 10⁶ m/s"
+    ],
+    "answerIndex": 2,
+    "reason": "300,000 km/s × 1000 m/km = 300,000,000 m/s = 3 × 10⁸ m/s (pp. 111, 123; CT 2019 #182)."
+  },
+  {
+    "id": "c7_science_ch9_10_q171",
+    "qNum": 171,
+    "question": "Comparing p. 123's two speed-of-sound figures (332 m/s at 0°C and 340 m/s at room temperature), as air temperature rises, the speed of sound in air:",
+    "options": [
+      "Decreases",
+      "Increases",
+      "Becomes zero",
+      "Equals the speed of light"
+    ],
+    "answerIndex": 1,
+    "reason": "340 m/s at room temperature > 332 m/s at 0°C (p. 123)."
+  },
+  {
+    "id": "c7_science_ch9_10_q172",
+    "qNum": 172,
+    "question": "Which wave travels FASTEST among the following?",
+    "options": [
+      "Light in air (~300,000 km/s)",
+      "Sound in water (~1500 m/s)",
+      "Sound in steel (~5130 m/s)",
+      "Sound in air (340 m/s)"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. B (5) (pp. 111, 125): light vastly exceeds sound speed in any medium."
+  },
+  {
+    "id": "c7_science_ch9_10_q173",
+    "qNum": 173,
+    "question": "A spectator sits 170 m away from the cricket pitch (speed of sound = 340 m/s). Roughly how long after seeing the batsman hit the ball will the spectator hear the sound?",
+    "options": [
+      "5.0 s",
+      "0.25 s",
+      "2.0 s",
+      "0.5 s"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. C Q12: t = S / v = 170 m ÷ 340 m/s = 0.5 s (pp. 123, 125)."
+  },
+  {
+    "id": "c7_science_ch9_10_q174",
+    "qNum": 174,
+    "question": "You see a flash of lightning and hear the thunder 5 seconds later (speed of sound = 340 m/s). Approximately how far away did the lightning strike?",
+    "options": [
+      "340 m",
+      "680 m",
+      "1700 m (1.7 km)",
+      "3400 m"
+    ],
+    "answerIndex": 2,
+    "reason": "S = v × t = 340 m/s × 5 s = 1700 m = 1.7 km (p. 123)."
+  },
+  {
+    "id": "c7_science_ch9_10_q175",
+    "qNum": 175,
+    "question": "If thunder is heard 3 seconds after a lightning flash at room temperature (340 m/s), the storm is roughly:",
+    "options": [
+      "510 m away",
+      "1020 m away",
+      "300,000 km away",
+      "113 m away"
+    ],
+    "answerIndex": 1,
+    "reason": "S = 340 × 3 = 1020 m (≈ 1 km) (p. 123)."
+  },
+  {
+    "id": "c7_science_ch9_10_q176",
+    "qNum": 176,
+    "question": "During a storm, if you hear thunder at the EXACT SAME instant you see a lightning flash, it means:",
+    "options": [
+      "The lightning struck very close to you",
+      "Your eyes are slower than your ears",
+      "Sound travelled faster than light",
+      "There is a vacuum between you and the cloud"
+    ],
+    "answerIndex": 0,
+    "reason": "Zero noticeable delay means the distance is very small so sound had almost no distance to travel (p. 123)."
+  },
+  {
+    "id": "c7_science_ch9_10_q177",
+    "qNum": 177,
+    "question": "In a thunderstorm, lightning reaches our eyes as a(n) wave, while thunder ______ reaches our ears as a(n) wave: ______",
+    "options": [
+      "Mechanical; electromagnetic",
+      "Longitudinal; transverse",
+      "Mechanical; mechanical",
+      "Electromagnetic transverse; mechanical longitudinal"
+    ],
+    "answerIndex": 3,
+    "reason": "Light = electromagnetic transverse wave; thunder (sound) = mechanical longitudinal wave (pp. 111, 118, 123)."
+  },
+  {
+    "id": "c7_science_ch9_10_q178",
+    "qNum": 178,
+    "question": "At a track race, timekeepers start their stopwatches when they see the smoke/flash from the starter's pistol rather than when they hear the bang because:",
+    "options": [
+      "Smoke travels faster than light",
+      "Pistols do not vibrate",
+      "Light reaches the timekeepers almost instantly while sound takes noticeable time",
+      "The bang is too soft"
+    ],
+    "answerIndex": 2,
+    "reason": "Same speed-of-light vs. speed-of-sound principle as lightning/thunder and cricket bat hit (pp. 123, 125)."
+  },
+  {
+    "id": "c7_science_ch9_10_q179",
+    "qNum": 179,
+    "question": "Approximately how many times faster is light (300,000,000 m/s) than sound in air at 0°C (~332 m/s)?",
+    "options": [
+      "About 2 times",
+      "About 900,000 times (nearly a million times)",
+      "About 10 times",
+      "About 100 times"
+    ],
+    "answerIndex": 1,
+    "reason": "300,000,000 ÷ 332 ≈ 903,614 ≈ 900,000 times faster (p. 123)."
+  },
+  {
+    "id": "c7_science_ch9_10_q180",
+    "qNum": 180,
+    "question": "Which statement about lightning and thunder is FALSE?",
+    "options": [
+      "Thunder is produced several seconds after lightning",
+      "Both are produced at the same time",
+      "Light travels at 300,000 km/s",
+      "Sound travels at 332 m/s at 0°C"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 123 explicitly states both light and sound are produced at the same time; the delay is due to travel speed."
+  },
+  {
+    "id": "c7_science_ch9_10_q181",
+    "qNum": 181,
+    "question": "Thermal energy of a substance is scientifically defined as:",
+    "options": [
+      "Only the potential energy of particles",
+      "The mass multiplied by temperature",
+      "Only the kinetic energy of particles",
+      "The total kinetic energy and potential energy of all particles in a substance"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 130, p. 142 Key Points & Ex. C Q1: Thermal energy = total KE + PE of all particles (DM Malakand 2025 #23 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q182",
+    "qNum": 182,
+    "question": "When a pot of static water is heated on a stove, water currents start moving and steam flows out. This proves that heating:",
+    "options": [
+      "Turns water into a solid",
+      "Decreases particle kinetic energy",
+      "Increases the speed and kinetic energy of particles, raising temperature",
+      "Stops molecular motion"
+    ],
+    "answerIndex": 2,
+    "reason": "INTERESTING FACT (p. 130): adding heat makes particles move faster, increasing KE and temperature."
+  },
+  {
+    "id": "c7_science_ch9_10_q183",
+    "qNum": 183,
+    "question": "According to Kinetic Molecular Theory, how do particles in SOLIDS move?",
+    "options": [
+      "They flow freely from place to place",
+      "They only vibrate about their mean positions and do not leave their positions",
+      "They remain completely frozen with zero motion",
+      "They fly in straight lines"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 130: in solids, particles vibrate about their mean position without leaving their positions."
+  },
+  {
+    "id": "c7_science_ch9_10_q184",
+    "qNum": 184,
+    "question": "Which two states of matter are collectively called FLUIDS because their particles can flow?",
+    "options": [
+      "Liquids and gases",
+      "Solids and gases",
+      "Metals and non-metals",
+      "Solids and liquids"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 130: 'While in fluids i.e., liquids and gases, particles flow.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q185",
+    "qNum": 185,
+    "question": "Comparing the three states of matter according to p. 130, which state has the GREATEST particle kinetic energy and which has the SMALLEST?",
+    "options": [
+      "All three have equal kinetic energy",
+      "Solids greatest; gases smallest",
+      "Liquids greatest; gases smallest",
+      "Gases greatest; solids smallest"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 130: particles in gases have greater KE than liquids and solids; particles in solids have smallest KE."
+  },
+  {
+    "id": "c7_science_ch9_10_q186",
+    "qNum": 186,
+    "question": "In matter, particles possess kinetic energy due to their and potential energy ______ due to ______:",
+    "options": [
+      "Attraction; motion",
+      "Size; colour",
+      "Motion; attraction between them",
+      "Mass; volume"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 130: particles have KE due to motion and PE due to attraction between them."
+  },
+  {
+    "id": "c7_science_ch9_10_q187",
+    "qNum": 187,
+    "question": "What are the SI units of thermal energy, heat, and temperature respectively?",
+    "options": [
+      "Watt (W), newton (N), °F",
+      "Joule (J), joule (J), kelvin (K)",
+      "Joule (J), kelvin (K), joule (J)",
+      "Kelvin (K), joule (J), °C"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. C Q1 (pp. 130, 134, 143): thermal energy & heat are in joules (J); temperature is in kelvin (K)."
+  },
+  {
+    "id": "c7_science_ch9_10_q188",
+    "qNum": 188,
+    "question": "When a hot liquid loses heat to the surroundings, what happens to the kinetic energy of its particles?",
+    "options": [
+      "It decreases and particles move slower",
+      "It turns into light",
+      "It increases",
+      "It stays constant"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of p. 130 INTERESTING FACT: losing heat lowers particle speed, KE, and temperature (p. 133)."
+  },
+  {
+    "id": "c7_science_ch9_10_q189",
+    "qNum": 189,
+    "question": "According to §10.1, matter consists of tiny particles called ______, which combine to form ______:",
+    "options": [
+      "Molecules; atoms",
+      "Electrons; cells",
+      "Waves; rays",
+      "Atoms; molecules"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 130: 'Matter consists of tiny particles called atoms and atoms combine to form molecules.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q190",
+    "qNum": 190,
+    "question": "Between liquids and gases (both fluids), particles are MORE free to move in:",
+    "options": [
+      "Solids",
+      "Ice",
+      "Gases",
+      "Liquids"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 130: 'Particles in gases are more free to move than liquids.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q191",
+    "qNum": 191,
+    "question": "In Fig. 10.6 showing cold, warm, and hot water molecules, the molecules move FASTEST in:",
+    "options": [
+      "All move at the exact same speed",
+      "Hot water",
+      "Cold water",
+      "Warm water"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 10.6 (p. 133): hotter water means greater kinetic energy and faster molecular motion."
+  },
+  {
+    "id": "c7_science_ch9_10_q192",
+    "qNum": 192,
+    "question": "Which sequence orders the states of matter from LOWEST to HIGHEST particle kinetic energy?",
+    "options": [
+      "Solid → Liquid → Gas",
+      "Gas → Liquid → Solid",
+      "Liquid → Solid → Gas",
+      "Solid → Gas → Liquid"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 130: Solid (smallest KE) < Liquid < Gas (greatest KE)."
+  },
+  {
+    "id": "c7_science_ch9_10_q193",
+    "qNum": 193,
+    "question": "Why is a large bathtub of warm water able to hold more thermal energy than a tiny cup of boiling water?",
+    "options": [
+      "Boiling water has zero potential energy",
+      "The bathtub is made of metal",
+      "Warm water has higher temperature than boiling water",
+      "Thermal energy is the TOTAL energy of all particles, and the bathtub has far more particles"
+    ],
+    "answerIndex": 3,
+    "reason": "Thermal energy is the total KE + PE of ALL particles (pp. 130, 134)."
+  },
+  {
+    "id": "c7_science_ch9_10_q194",
+    "qNum": 194,
+    "question": "Which statement is NOT part of the Kinetic Molecular Theory on p. 130?",
+    "options": [
+      "Gas particles have greater KE than solid particles",
+      "Matter is made of tiny atoms and molecules",
+      "Particles in solids stop vibrating completely at room temperature",
+      "Particles in solids vibrate about their mean positions"
+    ],
+    "answerIndex": 2,
+    "reason": "Solid particles continuously vibrate about their mean positions at room temperature (pp. 130, 132)."
+  },
+  {
+    "id": "c7_science_ch9_10_q195",
+    "qNum": 195,
+    "question": "When the temperature of a body increases, it has heat; when its temperature ______ falls, it has heat: ______",
+    "options": [
+      "Lost; absorbed",
+      "Absorbed; lost",
+      "Created; destroyed",
+      "Reflected; frozen"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 133 §10.4: rising temperature means absorbing heat; falling temperature means losing heat."
+  },
+  {
+    "id": "c7_science_ch9_10_q196",
+    "qNum": 196,
+    "question": "A full glass of hot water has a temperature of 40°C. If we pour half of the water into a pot, what will be the temperature of the remaining half glass of water?",
+    "options": [
+      "40°C",
+      "80°C",
+      "0°C",
+      "20°C"
+    ],
+    "answerIndex": 0,
+    "reason": "STOP AND CHECK (p. 131): temperature is the AVERAGE KE per particle, so removing half the water leaves temperature at 40°C."
+  },
+  {
+    "id": "c7_science_ch9_10_q197",
+    "qNum": 197,
+    "question": "Scientifically, the temperature of a body is defined as a measure of the:",
+    "options": [
+      "Volume of the container",
+      "Total potential energy of all particles",
+      "Total mass of the body",
+      "Average kinetic energy of its particles"
+    ],
+    "answerIndex": 3,
+    "reason": "§10.2 (p. 130) & p. 142 Key Points: temperature = measure of average kinetic energy of particles."
+  },
+  {
+    "id": "c7_science_ch9_10_q198",
+    "qNum": 198,
+    "question": "What is the SI (System International) unit of temperature?",
+    "options": [
+      "Degree Celsius (°C)",
+      "Degree Fahrenheit (°F)",
+      "Kelvin (K)",
+      "Joule (J)"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 130: 'The SI unit of temperature is kelvin (K).'"
+  },
+  {
+    "id": "c7_science_ch9_10_q199",
+    "qNum": 199,
+    "question": "Which instrument is used to measure the temperature of a body?",
+    "options": [
+      "Speedometer",
+      "Thermometer",
+      "Seismograph",
+      "Barometer"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 130: 'Temperature is measured using thermometer.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q200",
+    "qNum": 200,
+    "question": "According to p. 131, which temperature unit is mostly used for SCIENTIFIC calculations, which for CLINICAL (medical) purposes, and which for DAILY WEATHER?",
+    "options": [
+      "Kelvin (K) scientific; °F clinical; °C daily weather",
+      "K scientific; °C clinical; °F weather",
+      "°C scientific; K clinical; °F weather",
+      "°F scientific; °C clinical; K weather"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 131: Kelvin = scientific calculations; °F = clinical purposes; °C = normal daily life / weather."
+  },
+  {
+    "id": "c7_science_ch9_10_q201",
+    "qNum": 201,
+    "question": "Why is the Kelvin scale mostly preferred in scientific calculations?",
+    "options": [
+      "It has 180 divisions",
+      "It is used only for weather",
+      "Water freezes at 0 K",
+      "It has ONLY positive values (no negative temperatures), unlike Celsius and Fahrenheit"
+    ],
+    "answerIndex": 3,
+    "reason": "DO YOU KNOW? (p. 132): Kelvin has only positive values, while °C and °F have both positive and negative values."
+  },
+  {
+    "id": "c7_science_ch9_10_q202",
+    "qNum": 202,
+    "question": "Two identical cups of tea, both at 70°C, are poured together into one large mug. Assuming no heat is lost, the temperature of the combined tea is:",
+    "options": [
+      "35°C",
+      "100°C",
+      "70°C",
+      "140°C"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of p. 131 STOP AND CHECK: combining equal-temperature liquids keeps the average KE (temperature) at 70°C."
+  },
+  {
+    "id": "c7_science_ch9_10_q203",
+    "qNum": 203,
+    "question": "In §10.2, a doctor reads a feverish body temperature of 100°F. Which scale did the clinical thermometer use?",
+    "options": [
+      "Atto",
+      "Fahrenheit",
+      "Kelvin",
+      "Celsius"
+    ],
+    "answerIndex": 1,
+    "reason": "pp. 130–131: clinical thermometers commonly report body temperature in degrees Fahrenheit (°F)."
+  },
+  {
+    "id": "c7_science_ch9_10_q204",
+    "qNum": 204,
+    "question": "In everyday terms, temperature is the measure of:",
+    "options": [
+      "How hot or cold a body is",
+      "How heavy or light a body is",
+      "How fast a body travels",
+      "How loud a sound is"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 130: 'Temperature is the measure of how hot or cold a body is.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q205",
+    "qNum": 205,
+    "question": "Besides the SI unit kelvin (K), what are the two other famous units of temperature?",
+    "options": [
+      "Newton and pascal",
+      "Hertz and metre",
+      "Joule and watt",
+      "Degree centigrade (°C) and degree Fahrenheit (°F)"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 131: 'other famous units are degree centigrade (°C) and degree fahrenheit (°F).'"
+  },
+  {
+    "id": "c7_science_ch9_10_q206",
+    "qNum": 206,
+    "question": "In winter, Islamabad's temperature can fall below 0°C. On which scale can temperatures NEVER be negative?",
+    "options": [
+      "Centigrade",
+      "Celsius",
+      "Kelvin",
+      "Fahrenheit"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 132 DO YOU KNOW?: Kelvin starts at 0 K (absolute zero) and has only positive values."
+  },
+  {
+    "id": "c7_science_ch9_10_q207",
+    "qNum": 207,
+    "question": "Which temperature unit is written WITHOUT a degree (°) symbol?",
+    "options": [
+      "Celsius (°C)",
+      "Kelvin (K)",
+      "Fahrenheit (°F)",
+      "Centigrade (°C)"
+    ],
+    "answerIndex": 1,
+    "reason": "Standard SI notation (pp. 130–132): kelvin is written simply as K (e.g., 273 K, 310 K), not °K."
+  },
+  {
+    "id": "c7_science_ch9_10_q208",
+    "qNum": 208,
+    "question": "Fig. 10.5 shows several types of thermometers including liquid-in-glass, digital, and infrared forehead thermometers. All of them measure:",
+    "options": [
+      "Temperature",
+      "Air pressure",
+      "Sound frequency",
+      "Total heat in joules"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 10.5 (p. 133): all thermometers measure temperature."
+  },
+  {
+    "id": "c7_science_ch9_10_q209",
+    "qNum": 209,
+    "question": "If Object A has higher average particle kinetic energy than Object B, then Object A has a:",
+    "options": [
+      "Higher density",
+      "Lower temperature",
+      "Smaller mass",
+      "Higher temperature"
+    ],
+    "answerIndex": 3,
+    "reason": "Higher average KE of particles directly means higher temperature (p. 130)."
+  },
+  {
+    "id": "c7_science_ch9_10_q210",
+    "qNum": 210,
+    "question": "'Degree centigrade' is another name for which temperature scale?",
+    "options": [
+      "Kelvin scale",
+      "Fahrenheit scale",
+      "Celsius scale",
+      "Absolute scale"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 131–132 uses 'Celsius scale / centigrade scale' interchangeably."
+  },
+  {
+    "id": "c7_science_ch9_10_q211",
+    "qNum": 211,
+    "question": "Which temperature of the followings is representing melting point of ice?",
+    "options": [
+      "0 K",
+      "32°C",
+      "273 K",
+      "0°F"
+    ],
+    "answerIndex": 2,
+    "reason": "Ice melts (water freezes) at 0°C = 273 K = 32°F (pp. 131, 133, 142 Ex. A Q4)."
+  },
+  {
+    "id": "c7_science_ch9_10_q212",
+    "qNum": 212,
+    "question": "On the custom 'atto' scale (°A) in Ex. E Q1, ice melts at 25°A and water boils at 125°A. How many equal divisions does it have, and how does 1°A compare to 1 K?",
+    "options": [
+      "100 divisions; 1°A equals 1 K",
+      "25 divisions; 1°A > 1 K",
+      "150 divisions; 1°A > 1 K",
+      "125 divisions; 1°A < 1 K"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. E Q1 (p. 144): 125 − 25 = 100 divisions, same as Kelvin (373 − 273 = 100), so 1°A = 1 K."
+  },
+  {
+    "id": "c7_science_ch9_10_q213",
+    "qNum": 213,
+    "question": "What is 'absolute zero' on the Kelvin and Celsius scales, and why can it NOT be reached?",
+    "options": [
+      "0°C (−273 K); water freezes",
+      "32°F (0°C); ice melts",
+      "100 K (−100°C); gases liquefy",
+      "0 K (−273°C); temperature where all molecules stop moving, unreachable because molecules are always moving"
+    ],
+    "answerIndex": 3,
+    "reason": "DO YOU KNOW? (p. 132): absolute zero = 0 K (−273°C); impossible to reach because molecules are always moving."
+  },
+  {
+    "id": "c7_science_ch9_10_q214",
+    "qNum": 214,
+    "question": "To form a temperature scale, which two fixed reference points are marked as the lower and upper reference points?",
+    "options": [
+      "Absolute zero and Sun's temperature",
+      "Melting point of iron and boiling point of oil",
+      "Freezing point of water (melting point of ice) and boiling point of water",
+      "Room temperature and body temperature"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 131 & Fig. 10.2: Lower reference = freezing point of water (melting point of ice); Upper reference = boiling point of water."
+  },
+  {
+    "id": "c7_science_ch9_10_q215",
+    "qNum": 215,
+    "question": "On the Fahrenheit scale, what are the freezing point and boiling point of water?",
+    "options": [
+      "32°F and 180°F",
+      "32°F and 212°F",
+      "0°F and 100°F",
+      "273°F and 373°F"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 131: water freezes at 32°F and boils at 212°F (PST Mardan 2025 #99 & Ex-FATA 2019 #237 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q216",
+    "qNum": 216,
+    "question": "How many equal divisions lie between the freezing point and boiling point of water on the Kelvin, Celsius, and Fahrenheit scales respectively?",
+    "options": [
+      "100, 100, and 180",
+      "180, 100, and 100",
+      "273, 100, and 212",
+      "100, 180, and 373"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 131: Kelvin = 100 (373−273), Celsius = 100 (100−0), Fahrenheit = 180 (212−32)."
+  },
+  {
+    "id": "c7_science_ch9_10_q217",
+    "qNum": 217,
+    "question": "Comparing the size of one degree/division across the three scales, which statement is TRUE?",
+    "options": [
+      "A change of 1 K is smaller than 1°C",
+      "All three scales have identical division sizes",
+      "A change of 1°F is GREATER than 1°C",
+      "A change of 1 K is the same as 1°C, while a change of 1°F is LESS than 1°C or 1 K"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 131: Δ1 K = Δ1°C (both 100 div); Δ1°F < Δ1°C or Δ1 K (180 smaller divisions)."
+  },
+  {
+    "id": "c7_science_ch9_10_q218",
+    "qNum": 218,
+    "question": "On the Kelvin scale, water freezes at and boils at ______: ______",
+    "options": [
+      "−273 K and 0 K",
+      "0 K and 100 K",
+      "273 K and 373 K",
+      "32 K and 212 K"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 131: Kelvin freezing point = 273 K; boiling point = 373 K."
+  },
+  {
+    "id": "c7_science_ch9_10_q219",
+    "qNum": 219,
+    "question": "Which set correctly represents the BOILING point of water on all three scales?",
+    "options": [
+      "100 K, 100°C, 100°F",
+      "373 K, 100°C, 212°F",
+      "273 K, 0°C, 32°F",
+      "310 K, 37°C, 98.6°F"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. A Q4 (p. 133 Fig. 10.4): water boils at 373 K = 100°C = 212°F."
+  },
+  {
+    "id": "c7_science_ch9_10_q220",
+    "qNum": 220,
+    "question": "According to Fig. 10.2, how is the number of divisions on a temperature scale calculated?",
+    "options": [
+      "Upper reference point − Lower reference point",
+      "Upper reference point ÷ Lower reference point",
+      "Upper reference point × Lower reference point",
+      "Upper reference point + Lower reference point"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. E Q1 (p. 131 Fig. 10.2): Number of divisions = Upper Reference Point − Lower Reference Point."
+  },
+  {
+    "id": "c7_science_ch9_10_q221",
+    "qNum": 221,
+    "question": "In Fig. 10.4, absolute zero (0 K, −273°C) is marked on the Fahrenheit scale as:",
+    "options": [
+      "−212°F",
+      "0°F",
+      "−32°F",
+      "−459°F"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 10.4 (p. 133) prints −459°F for absolute zero on the Fahrenheit scale (see note)."
+  },
+  {
+    "id": "c7_science_ch9_10_q222",
+    "qNum": 222,
+    "question": "Which temperature scale is described on p. 131 as 'the most commonly used temperature scale'?",
+    "options": [
+      "Kelvin scale",
+      "Fahrenheit scale",
+      "Celsius scale",
+      "Atto scale"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 131: 'Celsius Scale: It is the most commonly used temperature scale.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q223",
+    "qNum": 223,
+    "question": "Normal human body temperature on the Kelvin, Celsius, and Fahrenheit scales is:",
+    "options": [
+      "373 K, 100°C, 212°F",
+      "310 K, 37°C, 98.6°F",
+      "300 K, 27°C, 80.6°F",
+      "273 K, 0°C, 32°F"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 132 Worked Example & Fig. 10.4: 37°C = 310 K = 98.6°F."
+  },
+  {
+    "id": "c7_science_ch9_10_q224",
+    "qNum": 224,
+    "question": "If the temperature of water increases by 15°C, what is the corresponding increase on the Kelvin scale?",
+    "options": [
+      "15 K",
+      "150 K",
+      "288 K",
+      "27 K"
+    ],
+    "answerIndex": 0,
+    "reason": "Because 1 K change equals 1°C change (both have 100 divisions), a rise of 15°C = rise of 15 K (p. 131)."
+  },
+  {
+    "id": "c7_science_ch9_10_q225",
+    "qNum": 225,
+    "question": "Which of the following is the COLDEST temperature?",
+    "options": [
+      "0°C",
+      "32°F",
+      "273 K",
+      "0 K"
+    ],
+    "answerIndex": 3,
+    "reason": "0°C, 32°F, and 273 K are all equal (freezing point of water); 0 K (−273°C) is absolute zero (p. 133 Fig. 10.4)."
+  },
+  {
+    "id": "c7_science_ch9_10_q226",
+    "qNum": 226,
+    "question": "If your class room temperature is 27°C, what is its value in kelvin scale?",
+    "options": [
+      "27 K",
+      "373 K",
+      "300 K",
+      "246 K"
+    ],
+    "answerIndex": 2,
+    "reason": "T(K) = T(°C) + 273 = 27 + 273 = 300 K (pp. 132, 142 Ex. A Q2)."
+  },
+  {
+    "id": "c7_science_ch9_10_q227",
+    "qNum": 227,
+    "question": "The temperature of a hot iron rod is 1000°C. What is this temperature on the Kelvin and Fahrenheit scales?",
+    "options": [
+      "1273 K and 1032°F",
+      "1273 K and 1832°F",
+      "727 K and 1800°F",
+      "1000 K and 1032°F"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. C Q2 (p. 143): T(K) = 1000 + 273 = 1273 K; T(°F) = 1.8(1000) + 32 = 1832°F."
+  },
+  {
+    "id": "c7_science_ch9_10_q228",
+    "qNum": 228,
+    "question": "The temperature of a healthy person is 37°C. Using Unit 10's formulas, what is this temperature in Kelvin and Fahrenheit?",
+    "options": [
+      "300 K and 96.8°F",
+      "236 K and 66.6°F",
+      "310 K and 98.6°F",
+      "337 K and 98.6°F"
+    ],
+    "answerIndex": 2,
+    "reason": "Worked Example (p. 132): 37 + 273 = 310 K; 1.8(37) + 32 = 66.6 + 32 = 98.6°F."
+  },
+  {
+    "id": "c7_science_ch9_10_q229",
+    "qNum": 229,
+    "question": "Which formula converts a temperature from Celsius to Fahrenheit?",
+    "options": [
+      "T(°F) = T(°C)/1.8 + 273",
+      "T(°F) = 1.8 ÷ T(°C) + 32",
+      "T(°F) = 2.8 T(°C) + 98",
+      "T(°F) = 1.8 T(°C) + 32"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 132: T(°F) = 1.8 T(°C) + 32 (DM Mardan 08-07-2025 #36 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q230",
+    "qNum": 230,
+    "question": "Which formula converts a temperature from Celsius to Kelvin?",
+    "options": [
+      "T(K) = T(°C) × 273",
+      "T(K) = T(°C) − 273",
+      "T(K) = T(°C) + 273",
+      "T(K) = 1.8 T(°C) + 273"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 132: T(K) = T(°C) + 273."
+  },
+  {
+    "id": "c7_science_ch9_10_q231",
+    "qNum": 231,
+    "question": "To convert a temperature from Kelvin back to Celsius, you calculate:",
+    "options": [
+      "T(°C) = T(K) + 273",
+      "T(°C) = T(K) − 273",
+      "T(°C) = 1.8 T(K) − 32",
+      "T(°C) = T(K) ÷ 273"
+    ],
+    "answerIndex": 1,
+    "reason": "Rearranging T(K) = T(°C) + 273 gives T(°C) = T(K) − 273 (p. 132)."
+  },
+  {
+    "id": "c7_science_ch9_10_q232",
+    "qNum": 232,
+    "question": "A lab thermometer reads 320 K. What is this temperature in degrees Celsius?",
+    "options": [
+      "47°C",
+      "593°C",
+      "32°C",
+      "27°C"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. A Q2: T(°C) = 320 − 273 = 47°C (pp. 130, 132)."
+  },
+  {
+    "id": "c7_science_ch9_10_q233",
+    "qNum": 233,
+    "question": "Convert 50°C into degrees Fahrenheit.",
+    "options": [
+      "150°F",
+      "82°F",
+      "90°F",
+      "122°F"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. C Q2: T(°F) = 1.8(50) + 32 = 90 + 32 = 122°F (p. 132)."
+  },
+  {
+    "id": "c7_science_ch9_10_q234",
+    "qNum": 234,
+    "question": "Convert 20°C into degrees Fahrenheit.",
+    "options": [
+      "36°F",
+      "52°F",
+      "68°F",
+      "72°F"
+    ],
+    "answerIndex": 2,
+    "reason": "T(°F) = 1.8(20) + 32 = 36 + 32 = 68°F (p. 132)."
+  },
+  {
+    "id": "c7_science_ch9_10_q235",
+    "qNum": 235,
+    "question": "Convert 40°C into both Kelvin and Fahrenheit.",
+    "options": [
+      "233 K and 104°F",
+      "313 K and 104°F",
+      "340 K and 112°F",
+      "313 K and 72°F"
+    ],
+    "answerIndex": 1,
+    "reason": "40 + 273 = 313 K; 1.8(40) + 32 = 72 + 32 = 104°F (p. 132)."
+  },
+  {
+    "id": "c7_science_ch9_10_q236",
+    "qNum": 236,
+    "question": "Convert 25°C into Kelvin.",
+    "options": [
+      "298 K",
+      "273 K",
+      "248 K",
+      "300 K"
+    ],
+    "answerIndex": 0,
+    "reason": "T(K) = 25 + 273 = 298 K (p. 132)."
+  },
+  {
+    "id": "c7_science_ch9_10_q237",
+    "qNum": 237,
+    "question": "Convert 50°F into degrees Celsius.",
+    "options": [
+      "18°C",
+      "20°C",
+      "32°C",
+      "10°C"
+    ],
+    "answerIndex": 3,
+    "reason": "T(°C) = (50 − 32) ÷ 1.8 = 18 ÷ 1.8 = 10°C (p. 132)."
+  },
+  {
+    "id": "c7_science_ch9_10_q238",
+    "qNum": 238,
+    "question": "At what temperature do the Celsius and Fahrenheit scales give the EXACT same numerical reading?",
+    "options": [
+      "32°",
+      "−273°",
+      "−40°",
+      "0°"
+    ],
+    "answerIndex": 2,
+    "reason": "Check: 1.8(−40) + 32 = −72 + 32 = −40°F (standard check of p. 132 formula)."
+  },
+  {
+    "id": "c7_science_ch9_10_q239",
+    "qNum": 239,
+    "question": "Convert −10°C into Kelvin.",
+    "options": [
+      "10 K",
+      "263 K",
+      "283 K",
+      "−283 K"
+    ],
+    "answerIndex": 1,
+    "reason": "T(K) = −10 + 273 = 263 K (p. 132)."
+  },
+  {
+    "id": "c7_science_ch9_10_q240",
+    "qNum": 240,
+    "question": "Convert 10°C into degrees Fahrenheit.",
+    "options": [
+      "50°F",
+      "18°F",
+      "42°F",
+      "58°F"
+    ],
+    "answerIndex": 0,
+    "reason": "T(°F) = 1.8(10) + 32 = 18 + 32 = 50°F (p. 132)."
+  },
+  {
+    "id": "c7_science_ch9_10_q241",
+    "qNum": 241,
+    "question": "\"J\" is the symbol for unit joule, it is the unit of:",
+    "options": [
+      "Temperature",
+      "Heat",
+      "Power",
+      "Voltage"
+    ],
+    "answerIndex": 1,
+    "reason": "Joule (J) is the SI unit of energy and heat (pp. 134, 142 Ex. A Q1; PET 27-04-2025 #56)."
+  },
+  {
+    "id": "c7_science_ch9_10_q242",
+    "qNum": 242,
+    "question": "Evaluate the statement: 'Heat and temperature are two same things.'",
+    "options": [
+      "False, heat is measured in metres",
+      "True, both are measured in kelvin",
+      "False, heat is energy flowing from hot to cold (in joules), while temperature is average KE of particles (in kelvin)",
+      "True, both depend on mass"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. B (1) is False: heat (energy in transit, J) and temperature (average KE, K) are distinct (pp. 130, 133– 134, 143)."
+  },
+  {
+    "id": "c7_science_ch9_10_q243",
+    "qNum": 243,
+    "question": "A full glass of hot water at 40°C has 200 J of heat. If half of the water is poured into another glass, what is the new amount of heat in the remaining half glass?",
+    "options": [
+      "200 J",
+      "100 J",
+      "400 J",
+      "40 J"
+    ],
+    "answerIndex": 1,
+    "reason": "STOP AND CHECK (p. 134): heat depends on the amount of matter, so half the water holds half the heat = 100 J."
+  },
+  {
+    "id": "c7_science_ch9_10_q244",
+    "qNum": 244,
+    "question": "Which statement accurately contrasts HEAT and TEMPERATURE?",
+    "options": [
+      "Heat depends on amount of matter (mass); temperature does NOT depend on amount of matter",
+      "Heat is measured in kelvin; temperature in joules",
+      "Heat flows from cold to hot; temperature flows from hot to cold",
+      "Temperature depends on mass; heat does not"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. D Q1 (p. 144) & pp. 131, 134: half cup has same temperature but half the heat."
+  },
+  {
+    "id": "c7_science_ch9_10_q245",
+    "qNum": 245,
+    "question": "Heat is a form of thermal energy that ALWAYS flows spontaneously from a:",
+    "options": [
+      "Solid to a gas only",
+      "Colder body to a hotter body",
+      "Smaller body to a larger body",
+      "Hotter body to a colder body"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 133 §10.4 & p. 142 Key Points: heat always flows from a hotter body to a colder body."
+  },
+  {
+    "id": "c7_science_ch9_10_q246",
+    "qNum": 246,
+    "question": "When two bodies at different temperatures are brought into contact, heat flows until both reach the same temperature. This state is called:",
+    "options": [
+      "Thermal expansion",
+      "Absolute zero",
+      "Thermal equilibrium",
+      "Crystallization"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 134 & p. 142 Key Points: attaining the same temperature so net heat flow stops is thermal equilibrium."
+  },
+  {
+    "id": "c7_science_ch9_10_q247",
+    "qNum": 247,
+    "question": "The SI unit of energy/heat, joule (J), is named after which English physicist and mathematician?",
+    "options": [
+      "John Dalton",
+      "James Prescott Joule",
+      "Anders Celsius",
+      "Sir Isaac Newton"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 134: 'SI unit of energy is joule (J), named after the scientist James Prescott Joule who was an English physicist and mathematician.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q248",
+    "qNum": 248,
+    "question": "According to p. 133, heat flows FASTER between two objects when they have a:",
+    "options": [
+      "Greater temperature difference",
+      "Zero mass",
+      "Smaller temperature difference",
+      "Same temperature"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 133: 'Heat will flow faster between objects which have greater temperature difference.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q249",
+    "qNum": 249,
+    "question": "Which pair correctly matches each physical quantity with its SI unit?",
+    "options": [
+      "Heat → kelvin (K); Temperature → joule (J)",
+      "Heat → newton (N); Temperature → hertz (Hz)",
+      "Heat → °C; Temperature → °F",
+      "Heat → joule (J); Temperature → kelvin (K)"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. A Q1 (pp. 130, 134): SI unit of heat = joule (J); SI unit of temperature = kelvin (K)."
+  },
+  {
+    "id": "c7_science_ch9_10_q250",
+    "qNum": 250,
+    "question": "In Fig. 10.7, cold milk is poured into hot coffee. Which statement is TRUE?",
+    "options": [
+      "Both stay at their original temperatures",
+      "Heat flows from cold milk to hot coffee",
+      "Hot coffee loses heat (temp drops) and cold milk absorbs heat (temp rises) until thermal equilibrium",
+      "Cold milk loses heat and cools down"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. B (1) & Fig. 10.7 (p. 134): coffee loses heat and milk gains heat until both reach the same mixing temperature."
+  },
+  {
+    "id": "c7_science_ch9_10_q251",
+    "qNum": 251,
+    "question": "Compared to a full cup of hot tea at 80°C, a half cup of tea at the SAME temperature (80°C) has:",
+    "options": [
+      "Zero heat",
+      "The same temperature and HALF the amount of heat",
+      "Half the temperature and same heat",
+      "Double the heat"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. D Q1 (p. 134): 'A half cup of hot tea has half the amount of heat in it than a full cup of tea at same temperature.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q252",
+    "qNum": 252,
+    "question": "On the temperature-time graph of mixing cold milk into hot coffee (Fig. 10.7, p. 134), thermal equilibrium is represented where:",
+    "options": [
+      "The cooling coffee curve and warming milk curve meet and level off at a common mixing temperature",
+      "The two curves move farther apart",
+      "The temperature drops to 0 K",
+      "Time becomes zero"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 10.7 (p. 134) shows both curves converging to a flat 'mixing temperature' line."
+  },
+  {
+    "id": "c7_science_ch9_10_q253",
+    "qNum": 253,
+    "question": "When a clinical thermometer is placed in a patient's mouth, mercury stops rising once:",
+    "options": [
+      "All mercury evaporates",
+      "Air pressure drops to zero",
+      "The patient cools to 0°C",
+      "The thermometer reaches thermal equilibrium with the patient's body"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 136: 'Mercury rises in the capillary tube and stops after reaching thermal equilibrium with body of the person.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q254",
+    "qNum": 254,
+    "question": "If a 50°C iron block touches a 50°C copper block, net heat flow between them will be:",
+    "options": [
+      "Infinite",
+      "From iron to copper",
+      "Zero (they are already in thermal equilibrium)",
+      "From copper to iron"
+    ],
+    "answerIndex": 2,
+    "reason": "Heat flows only when there is a temperature difference (pp. 134, 142)."
+  },
+  {
+    "id": "c7_science_ch9_10_q255",
+    "qNum": 255,
+    "question": "Between two identical iron balls, Ball X at 90°C and Ball Y at 30°C, which holds a greater amount of heat?",
+    "options": [
+      "Ball Y",
+      "Ball X",
+      "Both hold equal heat",
+      "Neither holds heat"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 133: 'A body at higher temperature will have greater amount of heat in it' (for equal mass/material)."
+  },
+  {
+    "id": "c7_science_ch9_10_q256",
+    "qNum": 256,
+    "question": "Evaluate the statement: 'On heating, solids expand more than liquids.'",
+    "options": [
+      "False, gases expand more than liquids, and liquids expand more than solids",
+      "True, liquids never expand",
+      "False, solids never expand on heating",
+      "True, solids expand the most"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. B (3) is False: p. 135 states gases expand more than liquids, and liquids expand more than solids."
+  },
+  {
+    "id": "c7_science_ch9_10_q257",
+    "qNum": 257,
+    "question": "Why do most materials become LESS dense as their temperature is increased?",
+    "options": [
+      "Gravity weakens",
+      "Their mass disappears",
+      "Their particles shrink",
+      "They expand (volume increases) while their mass remains the same, so density decreases"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. C Q6 (p. 144) & p. 135: heating increases volume (expansion) without changing mass → lower density."
+  },
+  {
+    "id": "c7_science_ch9_10_q258",
+    "qNum": 258,
+    "question": "In the metal ball-and-ring apparatus (Ex. E Q2, pp. 144–145), a metal sphere passes easily through a ring before heating, but CANNOT pass through after heating because:",
+    "options": [
+      "The ring shrinks",
+      "The sphere becomes magnetic",
+      "Heating causes the metal sphere to expand in size",
+      "The string shortens"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. E Q2 (pp. 144–145): thermal expansion increases the sphere's diameter so it no longer fits through the ring."
+  },
+  {
+    "id": "c7_science_ch9_10_q259",
+    "qNum": 259,
+    "question": "When a balloon is fixed on the mouth of a glass bottle containing a little water and placed on a hot plate (Ex. E Q5, p. 146), the balloon inflates because:",
+    "options": [
+      "Outside air enters through the rubber",
+      "Air (and water vapour) inside the bottle heats up, expands strongly, and pushes into the balloon",
+      "Gravity pulls the balloon upward",
+      "The glass shrinks"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. E Q5 (p. 146): heating increases KE of gas molecules inside the bottle, causing thermal expansion that inflates the balloon."
+  },
+  {
+    "id": "c7_science_ch9_10_q260",
+    "qNum": 260,
+    "question": "When a substance is heated and its length, area, volume, shape, or density changes, this phenomenon is called:",
+    "options": [
+      "Thermal expansion",
+      "Radiation",
+      "Thermal equilibrium",
+      "Conduction"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 135 & p. 142 Key Points define thermal expansion verbatim."
+  },
+  {
+    "id": "c7_science_ch9_10_q261",
+    "qNum": 261,
+    "question": "Why does a solid expand when heated (Fig. 10.8, p. 135)?",
+    "options": [
+      "New atoms are created inside the solid",
+      "Atoms themselves grow twice as heavy",
+      "Atoms stop vibrating",
+      "Particles gain vibrational KE, vibrate with greater amplitude, and the gap between neighbouring atoms increases"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 135 & Fig. 10.8: greater vibrational KE & amplitude increase spacing between atoms → solid expands."
+  },
+  {
+    "id": "c7_science_ch9_10_q262",
+    "qNum": 262,
+    "question": "When a hot solid or liquid is placed in cool air, it loses heat, its particles' vibrational KE and amplitude decrease, and particles come closer together. This is called:",
+    "options": [
+      "Evaporation",
+      "Radiation",
+      "Contraction",
+      "Expansion"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 135: cooling decreases vibrational KE and amplitude → particles move closer → contraction."
+  },
+  {
+    "id": "c7_science_ch9_10_q263",
+    "qNum": 263,
+    "question": "Which sequence correctly orders thermal expansion from GREATEST to LEAST for the same temperature rise?",
+    "options": [
+      "Solids > Gases > Liquids",
+      "Gases > Liquids > Solids",
+      "Solids > Liquids > Gases",
+      "Liquids > Gases > Solids"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 135: 'Usually, gases expand more than liquids and liquids expand more than solids.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q264",
+    "qNum": 264,
+    "question": "The expansion of a metal bar on heating (and contraction on cooling) is an example of a:",
+    "options": [
+      "Physical change",
+      "Chemical change",
+      "Nuclear reaction",
+      "Permanent biological change"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. B (3) (p. 135; CT Hazara 2022 #91): no new substance is formed; it is a reversible physical change."
+  },
+  {
+    "id": "c7_science_ch9_10_q265",
+    "qNum": 265,
+    "question": "When a warm gas or liquid is COOLED, it contracts (volume decreases) and therefore becomes:",
+    "options": [
+      "Weightless",
+      "Hotter",
+      "Less dense",
+      "More dense"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. C Q6 (pp. 135, 139): cooling causes contraction → smaller volume for same mass → denser."
+  },
+  {
+    "id": "c7_science_ch9_10_q266",
+    "qNum": 266,
+    "question": "In Ex. E Q2, how can you make the heated metal sphere pass through the ring again?",
+    "options": [
+      "Pull harder on the string",
+      "Heat the sphere even more",
+      "Cool the metal sphere (or heat the ring) so the sphere contracts back to its original size",
+      "Paint the sphere white"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. E Q2 (pp. 135, 145): cooling causes contraction back to original diameter."
+  },
+  {
+    "id": "c7_science_ch9_10_q267",
+    "qNum": 267,
+    "question": "If the heated bottle with the inflated balloon (Ex. E Q5) is moved from the hot plate into an ice bath, the balloon will:",
+    "options": [
+      "Burst immediately",
+      "Deflate as the air inside cools and contracts",
+      "Turn into ice",
+      "Grow even larger"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. E Q5 (pp. 135, 146): cooling contracts the trapped gas, deflating the balloon."
+  },
+  {
+    "id": "c7_science_ch9_10_q268",
+    "qNum": 268,
+    "question": "In Fig. 10.9, why do fluids expand more easily than solids when heated?",
+    "options": [
+      "Fluid particles are already farther apart and push each other apart more freely as KE increases",
+      "Solids have no particles",
+      "Fluids are always metals",
+      "Fluids have zero mass"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 135: fluid particles are at larger distances than in solids, so greater KE pushes them apart readily."
+  },
+  {
+    "id": "c7_science_ch9_10_q269",
+    "qNum": 269,
+    "question": "When a metal rod expands on heating, what actually increases?",
+    "options": [
+      "The mass of each atom",
+      "The size of each individual atom",
+      "The number of atoms in the rod",
+      "The empty space (gap) between neighbouring atoms"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 10.8 (p. 135): 'Expanded space between atoms' — atoms themselves do not swell."
+  },
+  {
+    "id": "c7_science_ch9_10_q270",
+    "qNum": 270,
+    "question": "Which states of matter expand on heating and contract on cooling?",
+    "options": [
+      "Solids only",
+      "Liquids only",
+      "All three states: solids, liquids, and gases",
+      "Gases only"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 135: 'All three states of matter (solid, liquid and gas) expand on heating and contract on cooling.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q271",
+    "qNum": 271,
+    "question": "Mercury thermometer is used to measure temperature of a body. Which process is used in it?",
+    "options": [
+      "Convection",
+      "Radiation",
+      "Thermal expansion",
+      "Insulation"
+    ],
+    "answerIndex": 2,
+    "reason": "Mercury absorbs heat and rises up the capillary tube by thermal expansion (pp. 136, 142 Ex. A Q5)."
+  },
+  {
+    "id": "c7_science_ch9_10_q272",
+    "qNum": 272,
+    "question": "If you place a dented ping-pong ball in hot water, its dented part pops back into its proper round shape because:",
+    "options": [
+      "The air trapped inside the ball heats up, expands, and pushes the dent outward",
+      "Cold air enters the ball",
+      "Water leaks inside the ball",
+      "The plastic melts completely"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. C Q4 (p. 143): thermal expansion of the air inside the ball pushes the dented shell back out."
+  },
+  {
+    "id": "c7_science_ch9_10_q273",
+    "qNum": 273,
+    "question": "Why are long bridges divided into sections with metallic EXPANSION JOINTS between them (Fig. 10.14, p. 137)?",
+    "options": [
+      "To make bridges look decorative",
+      "To stop cars from speeding",
+      "To conduct electricity",
+      "So the bridge can expand in summer and contract in winter without cracking or damage"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 137 Fig. 10.14 & Ex. C Q8 (p. 144): expansion joints allow safe thermal expansion and contraction without damage."
+  },
+  {
+    "id": "c7_science_ch9_10_q274",
+    "qNum": 274,
+    "question": "In the STOP AND CHECK diagram on p. 137, a tight straight BLUE wire and a sagging loose RED wire are tied between two poles. Which wire may break during winter?",
+    "options": [
+      "Neither wire changes length",
+      "The tight straight blue wire (because it contracts further in winter cold)",
+      "Both break only in summer",
+      "The sagging red wire"
+    ],
+    "answerIndex": 1,
+    "reason": "STOP AND CHECK (p. 137): in winter, wires contract; the already tight blue wire snaps under contraction tension."
+  },
+  {
+    "id": "c7_science_ch9_10_q275",
+    "qNum": 275,
+    "question": "How does holding the stuck metal lid of a glass jar under hot water for a few seconds make it easy to open?",
+    "options": [
+      "Glass expands more than metal",
+      "The metal lid expands more than the glass jar and loosens",
+      "Hot water melts the glass",
+      "Hot water freezes the lid"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 136 Fig. 10.11: metal lid expands faster/more than glass under hot water and loosens easily."
+  },
+  {
+    "id": "c7_science_ch9_10_q276",
+    "qNum": 276,
+    "question": "Why are small gaps left between steel rails in railway tracks?",
+    "options": [
+      "So rails can expand in summer heat without buckling (bending)",
+      "To make a clicking sound",
+      "To save steel",
+      "To let rain drain"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 136 Figs. 10.12–10.13: gaps prevent railway tracks from buckling due to summer thermal expansion."
+  },
+  {
+    "id": "c7_science_ch9_10_q277",
+    "qNum": 277,
+    "question": "In a clinical mercury thermometer (Fig. 10.10, p. 136), heat from a feverish mouth enters the metallic bulb, causing mercury to rise in the:",
+    "options": [
+      "Plastic handle",
+      "Vacuum seal",
+      "Wide glass flask",
+      "Capillary tube"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 136: 'Mercury rises in the capillary tube and stops after reaching thermal equilibrium.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q278",
+    "qNum": 278,
+    "question": "When a heated liquid thermometer is placed in ice water, the liquid column drops because the liquid undergoes:",
+    "options": [
+      "Boiling",
+      "Thermal expansion",
+      "Thermal contraction",
+      "Radiation"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. A Q5 (pp. 135–136): cooling causes thermal contraction of the liquid."
+  },
+  {
+    "id": "c7_science_ch9_10_q279",
+    "qNum": 279,
+    "question": "Why does air pressure inside a bicycle or car tyre increase on a very hot summer afternoon?",
+    "options": [
+      "More air enters through the rubber",
+      "Air inside the tyre heats up and tries to expand",
+      "The rubber shrinks",
+      "Gravity increases"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. C Q4 (pp. 135, 143): heating causes thermal expansion of trapped air."
+  },
+  {
+    "id": "c7_science_ch9_10_q280",
+    "qNum": 280,
+    "question": "Cracks on concrete roads and pavements over seasons occur mainly due to:",
+    "options": [
+      "All of the above",
+      "Thermal expansion in summer",
+      "Thermal contraction in winter",
+      "Changes in temperature"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. C Q8 (pp. 136–137; PST Peshawar 2022 #93): temperature changes cause repeated expansion and contraction."
+  },
+  {
+    "id": "c7_science_ch9_10_q281",
+    "qNum": 281,
+    "question": "What happens to railway tracks (shown in Fig. 10.13, p. 136) if NO expansion gaps are left between the steel rails in hot summer weather?",
+    "options": [
+      "Nothing happens",
+      "They shrink and pull apart",
+      "They turn into liquid",
+      "They buckle (bend violently out of shape)"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 10.13 (p. 136): 'Buckled Track due to thermal expansion'."
+  },
+  {
+    "id": "c7_science_ch9_10_q282",
+    "qNum": 282,
+    "question": "Why do electrical engineers deliberately leave overhead power cables slightly SAGGING (loose) between poles when installing them in summer?",
+    "options": [
+      "To use more copper wire",
+      "So birds can sit on them",
+      "So they do not snap when they contract in winter cold",
+      "To reduce voltage"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 137 STOP AND CHECK: loose/sagging wires accommodate winter contraction without snapping."
+  },
+  {
+    "id": "c7_science_ch9_10_q283",
+    "qNum": 283,
+    "question": "On the clinical thermometer pictured in Fig. 10.10, the arrow marks normal human body temperature at:",
+    "options": [
+      "104°F",
+      "98.6°F",
+      "108°F",
+      "94°F"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 10.10 (p. 136) highlights 98.6°F (37°C)."
+  },
+  {
+    "id": "c7_science_ch9_10_q284",
+    "qNum": 284,
+    "question": "Which of the following is NOT an application or effect of thermal expansion and contraction?",
+    "options": [
+      "Echo bouncing off a cliff",
+      "Expansion joints in bridges",
+      "Mercury rising in a thermometer",
+      "Gaps in railway tracks"
+    ],
+    "answerIndex": 0,
+    "reason": "Echo is sound reflection (Unit 9), not thermal expansion (pp. 136–137)."
+  },
+  {
+    "id": "c7_science_ch9_10_q285",
+    "qNum": 285,
+    "question": "Unit 10 states 'All substances expand on heating and contract on cooling (with some exceptions).' Which familiar substance famously expands when cooled from 4°C to 0°C?",
+    "options": [
+      "Iron",
+      "Mercury",
+      "Copper",
+      "Water"
+    ],
+    "answerIndex": 3,
+    "reason": "Water shows anomalous/peculiar expansion between 4°C and 0°C (p. 136 note; CT D.I. Khan 2022 #73)."
+  },
+  {
+    "id": "c7_science_ch9_10_q286",
+    "qNum": 286,
+    "question": "Which of the following is the best conductor?",
+    "options": [
+      "Wood",
+      "Water",
+      "Metal",
+      "Plastic"
+    ],
+    "answerIndex": 2,
+    "reason": "Metals have free electrons and are the best thermal conductors (pp. 138, 142 Ex. A Q3)."
+  },
+  {
+    "id": "c7_science_ch9_10_q287",
+    "qNum": 287,
+    "question": "Conduction of heat best takes place in",
+    "options": [
+      "solids.",
+      "fluids.",
+      "gases.",
+      "vacuum."
+    ],
+    "answerIndex": 0,
+    "reason": "In solids, particles are tightly packed and collide readily, so conduction is best in solids (pp. 138, 143 Ex. A Q7)."
+  },
+  {
+    "id": "c7_science_ch9_10_q288",
+    "qNum": 288,
+    "question": "Evaluate the statement: 'At the hot end of a metal rod, its particles vibrate faster than at its colder end.'",
+    "options": [
+      "False, particles at the cold end vibrate faster",
+      "False, particles in a metal rod do not vibrate",
+      "True, heated particles vibrate more energetically and collide with neighbours",
+      "True, only in plastic rods"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. B (4) is True: particles at the hot end vibrate more energetically and transfer energy via collisions (pp. 138, 143)."
+  },
+  {
+    "id": "c7_science_ch9_10_q289",
+    "qNum": 289,
+    "question": "Why are METALS such good conductors of heat compared to non-metals?",
+    "options": [
+      "Metals trap large pockets of air",
+      "Metals have lower density than gases",
+      "Metals have no atoms",
+      "Metals contain FREE ELECTRONS that move fast and transfer heat energy quickly throughout the metal"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 138 & Ex. D Q3 (p. 144): free electrons in metals move rapidly and transfer energy quickly."
+  },
+  {
+    "id": "c7_science_ch9_10_q290",
+    "qNum": 290,
+    "question": "In Ex. E Q3(b), how is heat transferred from the hot stove burner into the metal base of a cooking pot?",
+    "options": [
+      "Evaporation",
+      "Convection",
+      "Conduction (direct contact and particle vibration/ free electrons)",
+      "Insulation"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. E Q3(b) (p. 145): direct contact between stove and metal pot transfers heat by conduction."
+  },
+  {
+    "id": "c7_science_ch9_10_q291",
+    "qNum": 291,
+    "question": "All of the following are methods of heat transfer EXCEPT:",
+    "options": [
+      "Conduction",
+      "Condensation",
+      "Convection",
+      "Radiation"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 137 & p. 142 Key Points: the 3 heat transfer methods are conduction, convection, and radiation (CT Bannu/Kohat 2022 #110 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q292",
+    "qNum": 292,
+    "question": "The method of heat transfer from a hot body to a cold body (or hot part to cold part) by the VIBRATIONS and collisions of particles without particles leaving their places is:",
+    "options": [
+      "Conduction",
+      "Radiation",
+      "Expansion",
+      "Convection"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 138 §10.8 defines conduction via particle vibrations and collisions."
+  },
+  {
+    "id": "c7_science_ch9_10_q293",
+    "qNum": 293,
+    "question": "Why are solids generally better conductors of heat than liquids and gases (Ex. D Q2, p. 144)?",
+    "options": [
+      "Liquids cannot absorb heat",
+      "Solid particles flow rapidly around the room",
+      "Gases have too many free electrons",
+      "Solid particles are very close together, enabling frequent energy-transferring collisions"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 138 & Ex. D Q2 (p. 144): close particle packing in solids allows rapid vibration transfer."
+  },
+  {
+    "id": "c7_science_ch9_10_q294",
+    "qNum": 294,
+    "question": "If you hold one end of a metal spoon over a candle flame, the handle becomes too hot to hold after a few seconds due to:",
+    "options": [
+      "Convection",
+      "Insulation",
+      "Conduction",
+      "Reflection"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. A Q3 (p. 138 opening example): heat travels along the metal spoon by conduction."
+  },
+  {
+    "id": "c7_science_ch9_10_q295",
+    "qNum": 295,
+    "question": "Can heat transfer by CONDUCTION occur across a complete vacuum?",
+    "options": [
+      "Yes, if the temperature is above 100°C",
+      "No, because conduction requires particles to vibrate and collide",
+      "Yes, through free electrons in empty space",
+      "Yes, at the speed of light"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. A Q7 (pp. 138, 140): conduction requires a material medium with particles."
+  },
+  {
+    "id": "c7_science_ch9_10_q296",
+    "qNum": 296,
+    "question": "In Fig. 10.16, one end of a metal rod is heated by a burner. Heat flows along the rod from:",
+    "options": [
+      "High temperature end to low temperature end",
+      "Cold particles to hot particles",
+      "Low temperature end to high temperature end",
+      "Middle to both ends equally"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. B (4) (p. 138 Fig. 10.16): flow of heat is always from high temperature to low temperature."
+  },
+  {
+    "id": "c7_science_ch9_10_q297",
+    "qNum": 297,
+    "question": "Why are cooking pots and pans made of metals like steel or aluminium (Fig. 10.17, p. 138)?",
+    "options": [
+      "Metals are insulators",
+      "Metals do not expand on heating",
+      "Metals trap air inside",
+      "Metals conduct heat fast so food cooks quickly and evenly"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. D Q3 (p. 138): cooking utensils are made of metals because they conduct heat fast."
+  },
+  {
+    "id": "c7_science_ch9_10_q298",
+    "qNum": 298,
+    "question": "In terms of thermal conduction, the three states of matter rank from BEST to WORST conductor as:",
+    "options": [
+      "Liquids > Solids > Gases",
+      "Gases > Solids > Liquids",
+      "Solids > Liquids > Gases",
+      "Gases > Liquids > Solids"
+    ],
+    "answerIndex": 2,
+    "reason": "pp. 138–139: solids are better conductors than liquids, and liquids are better than gases."
+  },
+  {
+    "id": "c7_science_ch9_10_q299",
+    "qNum": 299,
+    "question": "During conduction along a solid rod, do the metal atoms travel from the hot end to the cold end?",
+    "options": [
+      "No, atoms disappear",
+      "No, atoms vibrate in place and pass energy to neighbouring atoms",
+      "Yes, atoms flow like water",
+      "Yes, only in copper"
+    ],
+    "answerIndex": 1,
+    "reason": "In conduction, particles vibrate about fixed positions without migrating (p. 138)."
+  },
+  {
+    "id": "c7_science_ch9_10_q300",
+    "qNum": 300,
+    "question": "What is the fundamental requirement for heat transfer by ANY method (conduction, convection, or radiation) to occur between two objects?",
+    "options": [
+      "A temperature difference",
+      "A difference in mass",
+      "Physical contact only",
+      "Sunlight"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 137 & p. 142 Key Points: heat transfers due to a temperature difference."
+  },
+  {
+    "id": "c7_science_ch9_10_q301",
+    "qNum": 301,
+    "question": "Which of the followings is the worst conductor?",
+    "options": [
+      "Metal",
+      "Wood",
+      "Wool",
+      "Air"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 139 explicitly states 'Air which is mixture of gases is one of the best insulators' (worst conductor) (p. 143 Ex. A Q6)."
+  },
+  {
+    "id": "c7_science_ch9_10_q302",
+    "qNum": 302,
+    "question": "Materials that trap air like fur, wool and saw dust are heat:",
+    "options": [
+      "Insulators",
+      "Conductors",
+      "Reflectors",
+      "Convectional devices"
+    ],
+    "answerIndex": 0,
+    "reason": "Non-metals that trap air (fur, wool, sawdust) are poor conductors / heat insulators (pp. 138–139, 143 Ex. A Q8)."
+  },
+  {
+    "id": "c7_science_ch9_10_q303",
+    "qNum": 303,
+    "question": "Why is the base of a cooking utensil made of steel (metal) while its handle is made of plastic or wood?",
+    "options": [
+      "Steel is cheaper than plastic",
+      "Steel is a good conductor to cook food quickly, while plastic/wood is an insulator so we can hold the handle safely",
+      "Plastic conducts heat better than steel",
+      "Steel melts before plastic"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 138 & Ex. C Q3 (p. 143): metal base conducts heat to food; plastic/wood handle insulates the hand."
+  },
+  {
+    "id": "c7_science_ch9_10_q304",
+    "qNum": 304,
+    "question": "In Ex. E Q3(d), a boiling pot's handle is made of plastic (an insulator). Will it remain cool to hold compared to a metal handle?",
+    "options": [
+      "Yes, because plastic has bound electrons and conducts heat very poorly",
+      "No, plastic conducts via convection",
+      "Yes, because plastic creates cold air",
+      "No, plastic heats up faster than steel"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. E Q3(d) (p. 145) & p. 138: plastic is a thermal insulator, preventing rapid heat conduction to the hand."
+  },
+  {
+    "id": "c7_science_ch9_10_q305",
+    "qNum": 305,
+    "question": "Why are non-metals (wood, plastic, wool, fur) poor conductors (insulators) of heat?",
+    "options": [
+      "They are heavier than metals",
+      "They have too many free electrons",
+      "They have no molecules",
+      "Their electrons are BOUND (not free to move through the material)"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 138: 'In non-metals, electrons are bound (they are not free to move in material).'"
+  },
+  {
+    "id": "c7_science_ch9_10_q306",
+    "qNum": 306,
+    "question": "Why do woollen sweaters keep our bodies warm in winter?",
+    "options": [
+      "Wool generates its own heat",
+      "Wool conducts cold air inward",
+      "Wool traps air inside its fibres, and air is an excellent insulator that prevents body heat from escaping",
+      "Wool absorbs sunlight only"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 139: wool sweaters trap air inside; air being a good insulator stops body heat from conducting away."
+  },
+  {
+    "id": "c7_science_ch9_10_q307",
+    "qNum": 307,
+    "question": "Why do birds fluff out (puff up) their feathers in cold winter weather (Fig. 10.18, p. 139)?",
+    "options": [
+      "To increase heat conduction",
+      "To trap a thicker layer of insulating air in their feathers/wings to stay warm",
+      "To fly faster",
+      "To look larger to predators only"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 139 & Fig. 10.18: 'Birds fluff out, to trap air in wings to remains warm in winters.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q308",
+    "qNum": 308,
+    "question": "Which of the following is described on p. 139 as 'one of the best insulators' of heat?",
+    "options": [
+      "Air",
+      "Aluminium",
+      "Copper",
+      "Steel"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. A Q6 (p. 139): air (a mixture of gases) is one of the best thermal insulators."
+  },
+  {
+    "id": "c7_science_ch9_10_q309",
+    "qNum": 309,
+    "question": "In Project F, wrapping ice in sawdust, foam, or wool inside a box keeps ice from melting for a long time because these materials:",
+    "options": [
+      "Generate coldness",
+      "Conduct heat rapidly into the ice",
+      "Reflect sound waves",
+      "Trap air and act as thermal insulators, slowing heat entry from outside"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. A Q8 & Project F (pp. 143, 146): air-trapping insulators block heat from reaching the ice."
+  },
+  {
+    "id": "c7_science_ch9_10_q310",
+    "qNum": 310,
+    "question": "Which group consists ENTIRELY of thermal insulators (poor conductors)?",
+    "options": [
+      "Steel, aluminium, glass, plastic",
+      "Silver, wool, fur, copper",
+      "Wood, plastic, wool, fur, air",
+      "Copper, iron, wood, air"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. C Q3 (pp. 138–139): wood, plastic, wool, fur, and air are all insulators."
+  },
+  {
+    "id": "c7_science_ch9_10_q311",
+    "qNum": 311,
+    "question": "Wearing two thin shirts in winter often keeps you warmer than wearing one thick shirt of the same material because:",
+    "options": [
+      "Air creates heat",
+      "An extra layer of insulating air is trapped between the two shirts",
+      "Two shirts weigh twice as much",
+      "Thin cloth conducts heat faster"
+    ],
+    "answerIndex": 1,
+    "reason": "Trapped air between layers provides additional thermal insulation (p. 139)."
+  },
+  {
+    "id": "c7_science_ch9_10_q312",
+    "qNum": 312,
+    "question": "Another scientific name for poor conductors of heat is:",
+    "options": [
+      "Insulators",
+      "Radiators",
+      "Convectors",
+      "Reflectors"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 138: 'they are poor conductors of heat (also are called insulators).'"
+  },
+  {
+    "id": "c7_science_ch9_10_q313",
+    "qNum": 313,
+    "question": "On a cold winter morning, a metal doorknob feels much colder to your bare hand than a wooden door at the exact same room temperature because:",
+    "options": [
+      "Wood generates heat",
+      "Metal has no electrons",
+      "Metal is at a lower temperature than wood",
+      "Metal is a good conductor and quickly conducts heat away from your warm hand"
+    ],
+    "answerIndex": 3,
+    "reason": "Good conductors draw heat rapidly from your skin, feeling colder than insulators at the same temperature (p. 138)."
+  },
+  {
+    "id": "c7_science_ch9_10_q314",
+    "qNum": 314,
+    "question": "Which material would be a POOR choice for making the handle of a frying pan?",
+    "options": [
+      "Bakelite (heat-resistant plastic)",
+      "Wood",
+      "Copper",
+      "Hard plastic"
+    ],
+    "answerIndex": 2,
+    "reason": "Copper is a metal (good conductor) and would quickly burn the user's hand (p. 138)."
+  },
+  {
+    "id": "c7_science_ch9_10_q315",
+    "qNum": 315,
+    "question": "Polar bears and mountain sheep survive freezing winters because their thick fur:",
+    "options": [
+      "Conducts heat outward rapidly",
+      "Traps insulating air close to their bodies to minimize heat loss",
+      "Produces thermal radiation",
+      "Attracts solar wind"
+    ],
+    "answerIndex": 1,
+    "reason": "Fur traps air (an excellent insulator) to reduce heat loss (pp. 138–139, 143)."
+  },
+  {
+    "id": "c7_science_ch9_10_q316",
+    "qNum": 316,
+    "question": "The heat transfer that occurs due to a density difference in fluids is",
+    "options": [
+      "conduction.",
+      "radiation.",
+      "convection.",
+      "insulation."
+    ],
+    "answerIndex": 2,
+    "reason": "Convection occurs in fluids as warm (less dense) fluid rises and cold (denser) fluid sinks (pp. 139, 143 Ex. A Q9)."
+  },
+  {
+    "id": "c7_science_ch9_10_q317",
+    "qNum": 317,
+    "question": "What is the scientific term for the upward-moving currents of hot air caused by convection on a sunny day?",
+    "options": [
+      "Conduction currents",
+      "Pressure gradient",
+      "Humidity",
+      "Thermals"
+    ],
+    "answerIndex": 3,
+    "reason": "INTERESTING FACT (p. 139): upward-moving air due to convection is called a thermal (DM Hazara 2025 #9 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q318",
+    "qNum": 318,
+    "question": "How can gliders (and soaring birds like eagles, hawks, and vultures) fly very high for a long time without engines or fluttering their wings?",
+    "options": [
+      "By magnetic repulsion from Earth",
+      "By thermal conduction from clouds",
+      "By riding upward-moving hot air currents called thermals",
+      "By vacuum suction"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 139 INTERESTING FACT & Ex. C Q5 (p. 144): thermals lift gliders, eagles, hawks, and vultures (PST Malakand 2025 #37 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q319",
+    "qNum": 319,
+    "question": "Why are exhaust fans always installed near the CEILING of a room or kitchen?",
+    "options": [
+      "Warm air is less dense and rises to the ceiling, where the exhaust fan easily removes it while cool air enters below",
+      "Electricity only reaches the ceiling",
+      "Cold air rises to the ceiling",
+      "Warm air sinks to the floor"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. C Q7 (p. 144): by convection, hot stale air rises to the top of the room and is expelled by the ceiling exhaust fan."
+  },
+  {
+    "id": "c7_science_ch9_10_q320",
+    "qNum": 320,
+    "question": "During the DAY near coastal areas, land heats up faster than the sea, warm air rises over land, and cool air blows from sea to land. This convection wind is called a:",
+    "options": [
+      "Sea breeze",
+      "Monsoon vacuum",
+      "Land breeze",
+      "Thermal climber"
+    ],
+    "answerIndex": 0,
+    "reason": "INFORMATION box (p. 140): during the day, cool air flows from sea to warmer land = Sea Breeze."
+  },
+  {
+    "id": "c7_science_ch9_10_q321",
+    "qNum": 321,
+    "question": "The transfer of heat by the ACTUAL MOVEMENT of molecules from a hot place to a cold place is called:",
+    "options": [
+      "Conduction",
+      "Radiation",
+      "Reflection",
+      "Convection"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 139 §10.9 defines convection as heat transfer by actual movement of molecules."
+  },
+  {
+    "id": "c7_science_ch9_10_q322",
+    "qNum": 322,
+    "question": "In which states of matter can CONVECTION take place?",
+    "options": [
+      "Vacuum only",
+      "Solids and vacuum",
+      "Fluids (liquids and gases) only",
+      "Solids only"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 139: 'Convection can take place in fluids (liquids and gases) only' (PST Hazara 2022 #177 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch9_10_q323",
+    "qNum": 323,
+    "question": "When cold water is heated at the bottom of a pot (Fig. 10.19, p. 139), the heated bottom water expands, becomes ______, and ______, while cooler denser water sinks:",
+    "options": [
+      "Heavier; stays at the bottom",
+      "Less dense; rises",
+      "More dense; sinks",
+      "Solid; freezes"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 139 Fig. 10.19: heated water becomes less dense and rises; cooler denser water sinks, creating convectional currents."
+  },
+  {
+    "id": "c7_science_ch9_10_q324",
+    "qNum": 324,
+    "question": "Why can convection NOT occur in solids?",
+    "options": [
+      "Particles in solids are fixed in place and cannot flow/move from one region to another",
+      "Solids have no heat",
+      "Solids are too light",
+      "Solids have zero density"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. A Q9 (pp. 130, 139): convection requires bulk movement of molecules, impossible in rigid solids."
+  },
+  {
+    "id": "c7_science_ch9_10_q325",
+    "qNum": 325,
+    "question": "Which three birds are specifically named on p. 139 as the 'best thermal climbers'?",
+    "options": [
+      "Ostriches, kiwis, and penguins",
+      "Parrots, crows, and owls",
+      "Sparrows, pigeons, and ducks",
+      "Eagles, hawks, and vultures"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. C Q5 (p. 139 INTERESTING FACT): 'Eagles, hawks and vultures are called best thermal climbers.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q326",
+    "qNum": 326,
+    "question": "For the same convection reason that exhaust fans are mounted high, room air conditioners are also installed near the ceiling because:",
+    "options": [
+      "Air conditioners work by conduction only",
+      "Cold air rises to the ceiling",
+      "Cold dense air sinks downward to cool the whole room, pushing warm air up",
+      "Warm air stays on the floor"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. C Q7 (p. 139): cool air is denser and sinks, setting up a cooling convection current."
+  },
+  {
+    "id": "c7_science_ch9_10_q327",
+    "qNum": 327,
+    "question": "At NIGHT near the coast, land cools faster than the sea, so the sea stays warmer and cool air blows from land toward the sea. This is called a:",
+    "options": [
+      "Sea breeze",
+      "Land breeze",
+      "Thermal",
+      "Cyclone"
+    ],
+    "answerIndex": 1,
+    "reason": "INFORMATION box (p. 140): at night, land is cooler and sea is warmer → cool land breeze blows from land to sea."
+  },
+  {
+    "id": "c7_science_ch9_10_q328",
+    "qNum": 328,
+    "question": "Hot air balloons rising high into the sky are listed on p. 139 as a classic example of:",
+    "options": [
+      "Convection",
+      "Radiation",
+      "Insulation",
+      "Conduction"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 139 §10.9 lists water currents in boiling water and hot air balloons as examples of convection."
+  },
+  {
+    "id": "c7_science_ch9_10_q329",
+    "qNum": 329,
+    "question": "In Ex. E Q3, arrows labelled 'A' rising upward from boiling water into the air above the pot represent heat transfer by:",
+    "options": [
+      "Insulation",
+      "Conduction",
+      "Reflection",
+      "Convection"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. E Q3(a,c) (p. 145): rising hot vapour/warm air above the boiling pot transfers heat to air by convection."
+  },
+  {
+    "id": "c7_science_ch9_10_q330",
+    "qNum": 330,
+    "question": "The circulating upward and downward flow established in a heated fluid (Fig. 10.19, p. 139) is called:",
+    "options": [
+      "Electric current",
+      "Magnetic flux",
+      "Convectional currents",
+      "Sound waves"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 139 labels the circulating flow of warm rising and cool sinking water as 'convectional currents'."
+  },
+  {
+    "id": "c7_science_ch9_10_q331",
+    "qNum": 331,
+    "question": "Huge amount of heat is being generated on sun. This heat reaches from sun to earth by",
+    "options": [
+      "radiation only.",
+      "convection only.",
+      "convection and radiation.",
+      "conduction, convection and radiation."
+    ],
+    "answerIndex": 0,
+    "reason": "Space between Sun and Earth is a vacuum; neither conduction nor convection works in vacuum, so heat arrives by radiation only (pp. 140, 143 Ex. A Q10)."
+  },
+  {
+    "id": "c7_science_ch9_10_q332",
+    "qNum": 332,
+    "question": "Evaluate the statement: 'Only Radiations can pass through vacuum.'",
+    "options": [
+      "False, radiation requires air",
+      "True, conduction and convection require a material medium, while radiation travels as EM waves through vacuum",
+      "False, convection also passes through vacuum",
+      "False, conduction passes through vacuum"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. B (2) is True: only thermal radiation (EM waves) can cross empty space/vacuum (pp. 140, 143)."
+  },
+  {
+    "id": "c7_science_ch9_10_q333",
+    "qNum": 333,
+    "question": "In the boiling-pot diagram of Ex. E Q3, labels A (rising currents above pot), B (pot handle), and C (sideways/below flame heat) represent respectively:",
+    "options": [
+      "Conduction, Radiation, Convection",
+      "Radiation, Convection, Conduction",
+      "Insulation, Conduction, Convection",
+      "Convection, Conduction, Radiation"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. E Q3(a) (p. 145): A = Convection (rising warm air/ water), B = Conduction (metal to handle), C = Radiation (flame heat)."
+  },
+  {
+    "id": "c7_science_ch9_10_q334",
+    "qNum": 334,
+    "question": "The transfer of heat from a hot place to a cold place WITH or WITHOUT a material medium in between, in the form of electromagnetic waves, is called:",
+    "options": [
+      "Convection",
+      "Contraction",
+      "Radiation",
+      "Conduction"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 140 §10.10 defines radiation verbatim as heat transfer via electromagnetic waves with or without a medium."
+  },
+  {
+    "id": "c7_science_ch9_10_q335",
+    "qNum": 335,
+    "question": "All electromagnetic waves carry energy, but according to p. 140, which EM waves carry the MOST amount of heat energy?",
+    "options": [
+      "X-rays",
+      "Infra-red (I.R.) rays",
+      "Radio waves",
+      "Gamma rays"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 140: 'All electromagnetic waves... carry energy but infra-red (I.R.) carry the most amount of heat energy.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q336",
+    "qNum": 336,
+    "question": "When we sit BESIDE an electric room heater, why does its warmth reach us mainly by RADIATION rather than conduction or convection?",
+    "options": [
+      "Air is a poor conductor (no conduction) and heated air rises straight up (no sideways convection)",
+      "Heaters work only in vacuum",
+      "Radiation moves slower than conduction",
+      "Air conducts heat sideways too fast"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 140: air is a very poor conductor and hot air rises upward, so sideways warmth reaches us by radiation."
+  },
+  {
+    "id": "c7_science_ch9_10_q337",
+    "qNum": 337,
+    "question": "Which heat transfer method is specifically noted on p. 140 for warming a greenhouse even during winter?",
+    "options": [
+      "Convection",
+      "Insulation",
+      "Conduction",
+      "Radiation"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 140: 'Radiation method is used to warm the green house even in winters.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q338",
+    "qNum": 338,
+    "question": "A room heated by a gas heater receives heat throughout the room primarily via which combination of methods?",
+    "options": [
+      "Conduction and vacuum",
+      "Conduction only",
+      "Both convection (rising warm air circulating) and radiation (direct IR waves)",
+      "Insulation only"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. A Q10 (pp. 139–140; PST Ex-FATA 2021 #252): heaters warm rooms by both convection and radiation."
+  },
+  {
+    "id": "c7_science_ch9_10_q339",
+    "qNum": 339,
+    "question": "Which heat transfer method transfers thermal energy WITHOUT involving any movement or vibration of matter particles?",
+    "options": [
+      "Conduction",
+      "Radiation",
+      "Convection",
+      "All three"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. B (2) (p. 140): 'In radiation, energy is transferred without involving matter.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q340",
+    "qNum": 340,
+    "question": "Since thermal radiation travels in the form of electromagnetic waves, its speed in vacuum is:",
+    "options": [
+      "300,000 km/s (speed of light)",
+      "332 m/s",
+      "Zero",
+      "340 m/s"
+    ],
+    "answerIndex": 0,
+    "reason": "EM waves (including IR thermal radiation) travel at the speed of light, 300,000 km/s (pp. 111, 140)."
+  },
+  {
+    "id": "c7_science_ch9_10_q341",
+    "qNum": 341,
+    "question": "Which full list of electromagnetic waves is given on p. 140 under §10.10 Radiation?",
+    "options": [
+      "Kelvin, Celsius, and Fahrenheit",
+      "Sound, water, P-waves, S-waves",
+      "Conduction, convection, and insulation",
+      "Radio waves, I.R., visible light, ultra violet, X-rays, and gamma rays"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 140 lists radio waves, I.R., visible light, ultra violet, X-rays, and gamma rays."
+  },
+  {
+    "id": "c7_science_ch9_10_q342",
+    "qNum": 342,
+    "question": "In Fig. 10.15, 'The sun heats the ground' is labelled as ______, and 'The warm air rises' is labelled as ______:",
+    "options": [
+      "Convection; Radiation",
+      "Conduction; Radiation",
+      "Radiation; Convection",
+      "Insulation; Conduction"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 10.15 (p. 137) labels Sun heating ground = Radiation, warm air rising = Convection."
+  },
+  {
+    "id": "c7_science_ch9_10_q343",
+    "qNum": 343,
+    "question": "When campers sit around a campfire on a chilly night, their hands held to the side of the fire feel warm primarily because of:",
+    "options": [
+      "Convection moving sideways",
+      "Infrared thermal radiation",
+      "Thermal contraction",
+      "Conduction through air"
+    ],
+    "answerIndex": 1,
+    "reason": "Just like sitting beside an electric heater (p. 140), sideways warmth from a fire is radiation."
+  },
+  {
+    "id": "c7_science_ch9_10_q344",
+    "qNum": 344,
+    "question": "Which comparison of the three heat transfer modes is CORRECT?",
+    "options": [
+      "Conduction: solids; Convection: fluids; Radiation: with or without medium",
+      "All three require a vacuum",
+      "Conduction: vacuum; Convection: solids; Radiation: liquids only",
+      "Conduction: fluids only; Convection: vacuum; Radiation: solids only"
+    ],
+    "answerIndex": 0,
+    "reason": "pp. 138–140: conduction = solids best; convection = fluids only; radiation = with or without medium."
+  },
+  {
+    "id": "c7_science_ch9_10_q345",
+    "qNum": 345,
+    "question": "Which statement about RADIATION is FALSE?",
+    "options": [
+      "It travels as electromagnetic waves",
+      "It can pass through a vacuum",
+      "Infrared waves carry the most heat energy",
+      "It requires air molecules to carry heat from the Sun"
+    ],
+    "answerIndex": 3,
+    "reason": "Radiation does NOT require air or any material medium (p. 140)."
+  },
+  {
+    "id": "c7_science_ch9_10_q346",
+    "qNum": 346,
+    "question": "Evaluate the statement: 'In double glazed windows, heat can flow from room to outside but heat cannot enter from outside to room.'",
+    "options": [
+      "True, argon blocks only outdoor heat",
+      "False, double-glazed windows increase heat flow",
+      "False, double-glazed windows reduce heat transmission in BOTH directions (keeping rooms cooler in summer and warmer in winter)",
+      "True, glass acts as a one-way valve"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. B (5) is False: double glazing reduces heat flow in both directions (pp. 141, 143)."
+  },
+  {
+    "id": "c7_science_ch9_10_q347",
+    "qNum": 347,
+    "question": "How does installing a FALSE CEILING below the roof keep a room cooler than outside during summer?",
+    "options": [
+      "It increases conduction through the roof",
+      "Air is trapped between the false ceiling and the roof; since air is a good insulator, it reduces downward heat flow from the hot roof",
+      "It reflects sound",
+      "It circulates ice water"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 140 & Ex. C Q9 (p. 144): trapped air between false ceiling and roof insulates the room from roof heat."
+  },
+  {
+    "id": "c7_science_ch9_10_q348",
+    "qNum": 348,
+    "question": "In Ex. E Q4, how can you thermally insulate a building's ROOFTOP and its INSIDE respectively?",
+    "options": [
+      "Rooftop: reflectors, shining silvered surfaces, or whitewashing; Inside: false ceiling, wall insulating panels, and double-glazed windows",
+      "Paint roof black; remove windows",
+      "Rooftop: metal rods; Inside: thin glass",
+      "Rooftop: dark tar; Inside: open doors"
+    ],
+    "answerIndex": 0,
+    "reason": "pp. 140–141 & Ex. E Q4 (pp. 145–146): rooftop reflection/ whitewash + interior false ceiling, wall panels, double glazing."
+  },
+  {
+    "id": "c7_science_ch9_10_q349",
+    "qNum": 349,
+    "question": "According to §10.11, heat enters a building from all sides, but the MOST amount of heat enters through the:",
+    "options": [
+      "Doors only",
+      "Bathroom pipes",
+      "Floor",
+      "Roof"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 140: 'Heat enters the buildings from all sides but most amount of heat enters through roof.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q350",
+    "qNum": 350,
+    "question": "What is sealed between the two glass panes of a DOUBLE-GLAZED WINDOW to provide thermal and noise insulation?",
+    "options": [
+      "Water",
+      "Liquid mercury",
+      "Air or argon gas",
+      "Solid copper"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 141 & Fig. 10.20: 'These window panes have air or argon gas between glass sheets that provides good insulation.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q351",
+    "qNum": 351,
+    "question": "Why do people whitewash rooftops or lay shining silvered surfaces on roofs at the start of summer?",
+    "options": [
+      "To absorb maximum heat",
+      "Because white and silver surfaces are good reflectors that reflect most solar radiation heat away",
+      "To increase roof weight",
+      "To speed up conduction"
+    ],
+    "answerIndex": 1,
+    "reason": "pp. 140–141 & Fig. 10.20 ('Silver and White Colours - Good Reflector'): reflects most radiant heat energy."
+  },
+  {
+    "id": "c7_science_ch9_10_q352",
+    "qNum": 352,
+    "question": "How does increasing the THICKNESS of a building's walls improve thermal insulation (Method 3, p. 141)?",
+    "options": [
+      "Heat takes much longer to conduct through thicker walls",
+      "Thicker walls create convection",
+      "Thicker walls absorb argon gas",
+      "Thicker walls reflect radiation better"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 141 Method 3: 'Thickness of the walls may be increased so heat will take longer to conduct through it.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q353",
+    "qNum": 353,
+    "question": "What is Method 4 of building thermal insulation shown on p. 141 (Fig. 10.20)?",
+    "options": [
+      "Painting interior walls black",
+      "Covering walls with aluminium sheets inside only",
+      "Replacing brick walls with iron",
+      "Attaching wall insulating panels (such as wood paneling) to front walls like a false ceiling"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 141 Method 4 & Fig. 10.20: 'wall insulating panel are attached with the front walls' / 'Wood Paneling of Walls'."
+  },
+  {
+    "id": "c7_science_ch9_10_q354",
+    "qNum": 354,
+    "question": "How do double-glazed windows help during COLD WINTERS in northern KPK?",
+    "options": [
+      "They conduct heat rapidly outward",
+      "They generate electricity",
+      "They trap air/argon between panes, slowing heat escape from the warm room to the cold outside",
+      "They melt snow on the roof"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. B (5) (p. 141): air/argon insulation slows heat loss outward in winter as well as heat gain inward in summer."
+  },
+  {
+    "id": "c7_science_ch9_10_q355",
+    "qNum": 355,
+    "question": "According to Fig. 10.20, besides reducing heat transmission, double-glazed windows also provide:",
+    "options": [
+      "Higher room humidity",
+      "Noise reduction",
+      "Faster convection",
+      "Increased electrical conductivity"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. C Q9 (p. 141 Fig. 10.20): double-glazed diagram is explicitly labelled 'Heat/Noise Reduction'."
+  },
+  {
+    "id": "c7_science_ch9_10_q356",
+    "qNum": 356,
+    "question": "How many main practical methods of building thermal insulation are listed in §10.11?",
+    "options": [
+      "5",
+      "8",
+      "2",
+      "3"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. E Q4 (pp. 140–141): 5 numbered methods (false ceiling, reflectors/whitewash, thicker walls, wall panels, double glazing)."
+  },
+  {
+    "id": "c7_science_ch9_10_q357",
+    "qNum": 357,
+    "question": "According to §10.11, which heat transfer processes transfer heat into buildings?",
+    "options": [
+      "Conduction only",
+      "Radiation only",
+      "Convection only",
+      "All three: conduction, convection, and radiation"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 140: 'All three processes conduction, convection and radiation transfer heat into buildings.'"
+  },
+  {
+    "id": "c7_science_ch9_10_q358",
+    "qNum": 358,
+    "question": "In the Double Glazed Window diagram (Fig. 10.20, p. 141), what holds the two glass panes apart with a sealed gap for argon gas?",
+    "options": [
+      "A mercury bulb",
+      "A wooden ruler",
+      "A spacer",
+      "A metal fan"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 10.20 (p. 141) labels the three parts: Panes, Argon Gas, and Spacer."
+  },
+  {
+    "id": "c7_science_ch9_10_q359",
+    "qNum": 359,
+    "question": "To design an effective ice cooler (Project F, p. 146) that keeps ice from melting for a long time, which combination of features is BEST?",
+    "options": [
+      "Open glass jar with holes",
+      "Thick foam/air-trapping insulating walls with a shiny silvered/white outer surface and tight lid",
+      "Dark black metal box with thin walls",
+      "Thin copper box left in sunlight"
+    ],
+    "answerIndex": 1,
+    "reason": "Project F (p. 146) applies §10.11 insulation principles: reflective exterior (blocks radiation) + thick air-trapping walls (blocks conduction) + tight lid (blocks convection)."
+  },
+  {
+    "id": "c7_science_ch9_10_q360",
+    "qNum": 360,
+    "question": "Which of the following would INCREASE (not reduce) heat entering a house during summer?",
+    "options": [
+      "Painting the roof dark black with no insulation",
+      "Whitewashing the rooftop",
+      "Installing a false ceiling",
+      "Installing double-glazed windows"
+    ],
+    "answerIndex": 0,
+    "reason": "Dark black surfaces absorb solar radiation strongly instead of reflecting it (pp. 140–141)."
+  }
+]

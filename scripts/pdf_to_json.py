@@ -792,11 +792,19 @@ def split_glued_option_tokens(words: List[WordBox]) -> List[WordBox]:
     return out
 
 
-def match_option_marker(token: str, allow_dot: bool = False) -> Optional[str]:
-    m = _OPT_TOKEN_PRIMARY_RE.match(token)
-    if m and not m.group(3):
-        return m.group(2)
-    if allow_dot:
+def match_option_marker(token: str, mode: str = "paren_right") -> Optional[str]:
+    if mode == "paren_right":
+        m = re.match(r"^([A-D])\)$", token)
+        return m.group(1) if m else None
+    if mode == "paren_both":
+        m = re.match(r"^\(([A-D])\)$", token)
+        return m.group(1) if m else None
+    if mode == "primary":
+        m = _OPT_TOKEN_PRIMARY_RE.match(token)
+        if m and not m.group(3):
+            return m.group(2)
+        return None
+    if mode == "dot":
         m2 = _OPT_TOKEN_DOT_RE.match(token)
         if m2 and not m2.group(2):
             return m2.group(1)[0]
@@ -806,25 +814,32 @@ def match_option_marker(token: str, allow_dot: bool = False) -> Optional[str]:
 def find_option_markers(words: List[WordBox]) -> List[Tuple[int, str, WordBox]]:
     """
     Locate the 4 option markers A, B, C, D within a question's WordBox list.
-    Tries A)/(A) style first; falls back to A. style only if needed.
+    Tries strict A) style first (prevents SI units like 'Ampere (A)' or 'Coulomb (C)'
+    from hijacking markers), then strict (A), then mixed A)/(A), then A. style.
     """
-    for allow_dot in (False, True):
+    for mode in ("paren_right", "paren_both", "primary", "dot"):
         candidates: Dict[str, List[Tuple[int, WordBox]]] = {k: [] for k in LETTERS}
         for idx, w in enumerate(words):
-            letter = match_option_marker(w.text, allow_dot=allow_dot)
+            letter = match_option_marker(w.text, mode=mode)
             if letter:
                 candidates[letter].append((idx, w))
 
-        # Prefer the LAST valid sequence of A..D (in case a stem ever mentions "(A)")
+        # Prefer the LAST valid sequence of A..D (in case a stem ever mentions "A)")
         if all(candidates[k] for k in LETTERS):
             chosen: List[Tuple[int, str, WordBox]] = []
             # Pick the last A that still has B, C, D appearing at or after A's y-position (minus small tolerance)
+            # and never strictly to the left of A on the same visual line.
             best_a = None
             for a_idx, a_w in reversed(candidates["A"]):
                 others_ok = True
                 for k in ("B", "C", "D"):
                     if not any(
-                        (ow.page > a_w.page) or (ow.page == a_w.page and ow.top >= a_w.top - 6.0)
+                        (ow.page > a_w.page)
+                        or (
+                            ow.page == a_w.page
+                            and ow.top >= a_w.top - 6.0
+                            and not (abs(ow.top - a_w.top) <= 6.0 and ow.x0 < a_w.x0 - 4.0)
+                        )
                         for _, ow in candidates[k]
                     ):
                         others_ok = False
@@ -842,14 +857,19 @@ def find_option_markers(words: List[WordBox]) -> List[Tuple[int, str, WordBox]]:
                 valid = [
                     (idx, ow)
                     for idx, ow in candidates[k]
-                    if (ow.page > a_w.page) or (ow.page == a_w.page and ow.top >= a_w.top - 6.0)
+                    if (ow.page > a_w.page)
+                    or (
+                        ow.page == a_w.page
+                        and ow.top >= a_w.top - 6.0
+                        and not (abs(ow.top - a_w.top) <= 6.0 and ow.x0 < a_w.x0 - 4.0)
+                    )
                 ]
                 pick = valid[0] if valid else candidates[k][-1]
                 chosen.append((pick[0], k, pick[1]))
             return chosen
 
-        # If not all 4 found with primary, remember partial matches only on second pass
-        if allow_dot:
+        # If not all 4 found with earlier passes, return partial matches only on final pass
+        if mode == "dot":
             partial: List[Tuple[int, str, WordBox]] = []
             for k in LETTERS:
                 if candidates[k]:
@@ -1063,7 +1083,7 @@ def extract_questions_from_lines(
                 _SECTION_DIVIDER_BANNER_RE.match(txt) or _PRE_QUESTION_META_LINE_RE.match(txt)
             ):
                 has_opts = any(
-                    match_option_marker(w.text, allow_dot=False) is not None
+                    match_option_marker(w.text, mode="primary") is not None
                     for w in split_glued_option_tokens(current_words)
                 )
                 is_post_opt_boundary = current_q_num is None or has_opts
@@ -1974,25 +1994,33 @@ def convert_pdf(
             elif not answers[q_num].reason and entry.reason:
                 answers[q_num].reason = entry.reason
 
-        # Final plain-text line fallback only if both table and coordinate column extraction missed rows
-        key_text_lines: List[str] = []
-        last_line_page = end_boundary[0] + 1 if end_boundary else len(lines_per_page)
-        for p_idx in range(start_page, min(last_line_page, len(lines_per_page))):
-            for ln in lines_per_page[p_idx]:
-                if p_idx == start_page and ln.top < start_y - 2.0:
-                    continue
-                if end_boundary and p_idx == end_boundary[0] and ln.top >= end_boundary[1] - 2.0:
-                    break
-                if is_running_footer_or_header(ln, repeated_sigs):
-                    continue
-                key_text_lines.append(ln.text)
+        # Final plain-text line fallback only if table + coordinate column extraction missed any extracted Q#
+        extracted_q_nums = {q.q_num for q in questions}
+        needs_line_fallback = (not extracted_q_nums) or any(
+            (q_num not in answers) or (not answers[q_num].reason) for q_num in extracted_q_nums
+        )
+        if needs_line_fallback:
+            key_text_lines: List[str] = []
+            last_line_page = end_boundary[0] + 1 if end_boundary else len(lines_per_page)
+            for p_idx in range(start_page, min(last_line_page, len(lines_per_page))):
+                for ln in lines_per_page[p_idx]:
+                    if p_idx == start_page and ln.top < start_y - 2.0:
+                        continue
+                    if end_boundary and p_idx == end_boundary[0] and ln.top >= end_boundary[1] - 2.0:
+                        break
+                    if is_running_footer_or_header(ln, repeated_sigs):
+                        continue
+                    key_text_lines.append(ln.text)
 
-        line_answers = parse_answer_key_lines(key_text_lines)
-        for q_num, entry in line_answers.items():
-            if q_num not in answers:
-                answers[q_num] = entry
-            elif not answers[q_num].reason and entry.reason:
-                answers[q_num].reason = entry.reason
+            line_answers = parse_answer_key_lines(key_text_lines)
+            structured_hit = bool(answers)
+            for q_num, entry in line_answers.items():
+                if structured_hit and extracted_q_nums and q_num not in extracted_q_nums:
+                    continue
+                if q_num not in answers:
+                    answers[q_num] = entry
+                elif not answers[q_num].reason and entry.reason:
+                    answers[q_num].reason = entry.reason
 
     return questions, answers
 
