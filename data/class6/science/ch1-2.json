@@ -1,0 +1,4812 @@
+[
+  {
+    "id": "c6_science_ch1_2_q1",
+    "qNum": 1,
+    "question": "Can you identify something which is common in all of the following pictures (lizard, mushrooms, insect, green crops, flower — Figure 1.1)?",
+    "options": [
+      "All of them are unicellular organisms",
+      "All of them perform photosynthesis",
+      "All of them are living things made up of cells",
+      "All of them are non-living objects"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 2: All pictures in Figure 1.1 show living things that share life characteristics and are made of cells."
+  },
+  {
+    "id": "c6_science_ch1_2_q2",
+    "qNum": 2,
+    "question": "Your body is made up of trillions of tiny living units. Do you know what they are called?",
+    "options": [
+      "Organs",
+      "Atoms",
+      "Cells",
+      "Tissues"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 2: Cells are the tiny living units that act as the building blocks of our bodies."
+  },
+  {
+    "id": "c6_science_ch1_2_q3",
+    "qNum": 3,
+    "question": "Which of the following is NOT listed among the properties of living things on page 2?",
+    "options": [
+      "They respire to release energy from food",
+      "They produce wastes and excrete them",
+      "They are made of dead rocks",
+      "They reproduce for the continuity of life"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 2 lists 7+ characteristics of living things; being made of dead rocks is false."
+  },
+  {
+    "id": "c6_science_ch1_2_q4",
+    "qNum": 4,
+    "question": "Which process allows living things to release energy from food according to Unit 1?",
+    "options": [
+      "Sensitivity",
+      "Respiration",
+      "Reproduction",
+      "Excretion"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 2: Living things 'respire to release energy from food'."
+  },
+  {
+    "id": "c6_science_ch1_2_q5",
+    "qNum": 5,
+    "question": "Why can you NOT see a single body cell simply with your naked eyes?",
+    "options": [
+      "Cells disappear in daylight",
+      "Cells are completely invisible even under microscopes",
+      "A cell is too small in size and requires a microscope to observe",
+      "Cells only exist in plants"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 2: 'A cell is so small in size that you cannot look at it simply with your naked eyes. You need microscope to observe a cell.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q6",
+    "qNum": 6,
+    "question": "For what main purpose do living organisms reproduce according to page 2?",
+    "options": [
+      "To stop growing",
+      "To remove wastes",
+      "For the continuity of life",
+      "To absorb sunlight"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 2: 'They reproduce for the continuity of life.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q7",
+    "qNum": 7,
+    "question": "Which pair of organisms are BOTH unicellular according to Unit 1?",
+    "options": [
+      "Mushroom and lizard",
+      "Bacteria and amoeba",
+      "Onion and human",
+      "Plants and animals"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 2: 'Organisms like bacteria and amoeba are unicellular.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q8",
+    "qNum": 8,
+    "question": "Organisms made up of many cells, such as animals and plants, are called:",
+    "options": [
+      "Multicellular organisms",
+      "Microscopic particles",
+      "Unicellular organisms",
+      "Acellular organisms"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 2: Animals and plants are made up of many cells and are called multicellular organisms."
+  },
+  {
+    "id": "c6_science_ch1_2_q9",
+    "qNum": 9,
+    "question": "What happens to cells in the human body every given minute according to page 2?",
+    "options": [
+      "All cells stop working permanently",
+      "No new cells are ever formed after birth",
+      "All cells merge into one single cell",
+      "Many cells are formed, some die, and many continue to do their jobs"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 2: 'In every given minute many of these units are formed, some die and many continue to do their jobs.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q10",
+    "qNum": 10,
+    "question": "A plant bending towards sunlight or an insect moving away from danger demonstrates which property of living things?",
+    "options": [
+      "Respiration",
+      "Reproduction",
+      "Sensitivity and response to changes in surroundings",
+      "Excretion of waste"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 2: Living things are sensitive to changes in their surroundings and respond to these changes."
+  },
+  {
+    "id": "c6_science_ch1_2_q11",
+    "qNum": 11,
+    "question": "The basic structural and functional unit of all living things is the:",
+    "options": [
+      "Organ system",
+      "Cell",
+      "Tissue",
+      "Organ"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 1 (p. 9): 'Cell is the structural and functional unit of living things.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q12",
+    "qNum": 12,
+    "question": "Which of the following is an example of a UNICELLULAR organism?",
+    "options": [
+      "Amoeba",
+      "Rose plant",
+      "Human being",
+      "Earthworm"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 2: Amoeba (and bacteria) are unicellular; the others are multicellular."
+  },
+  {
+    "id": "c6_science_ch1_2_q13",
+    "qNum": 13,
+    "question": "Removing waste products produced inside the body of a living organism is called:",
+    "options": [
+      "Nutrition",
+      "Growth",
+      "Respiration",
+      "Excretion"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 2: Living things 'produce wastes and excrete them'."
+  },
+  {
+    "id": "c6_science_ch1_2_q14",
+    "qNum": 14,
+    "question": "Which of the following is a multicellular organism?",
+    "options": [
+      "Paramecium",
+      "Bacterium",
+      "Mango tree",
+      "Amoeba"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 2: Plants (like a mango tree) and animals are multicellular; bacteria and amoeba are unicellular."
+  },
+  {
+    "id": "c6_science_ch1_2_q15",
+    "qNum": 15,
+    "question": "Which of the following is a characteristic shared by ALL living things?",
+    "options": [
+      "Having a cellulose cell wall",
+      "Growth with the passage of time",
+      "Having 206 bones",
+      "Having green chlorophyll"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 2: All living things grow with time; cellulose/chlorophyll are plant-only and 206 bones are human-only."
+  },
+  {
+    "id": "c6_science_ch1_2_q16",
+    "qNum": 16,
+    "question": "Who first discovered and named the 'cell' in 1665?",
+    "options": [
+      "Robert Hooke",
+      "Isaac Newton",
+      "Louis Pasteur",
+      "Robert Brown"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 2 (Do You Know?): The cell was first discovered and named by Robert Hooke in 1665."
+  },
+  {
+    "id": "c6_science_ch1_2_q17",
+    "qNum": 17,
+    "question": "What specimen did Robert Hooke observe under a microscope when he discovered cells in 1665?",
+    "options": [
+      "An onion peel",
+      "A drop of pond water",
+      "Human cheek cells",
+      "A thin slice of cork"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 2 (Do You Know?): Robert Hooke observed a thin slice of cork and noticed small boxes surrounded by walls (ETEA DM Malakand Ph. 2 2025 #21)."
+  },
+  {
+    "id": "c6_science_ch1_2_q18",
+    "qNum": 18,
+    "question": "Which basic scientific instrument magnifies the apparent size of very small objects so they can be seen?",
+    "options": [
+      "Telescope",
+      "Thermometer",
+      "Microscope",
+      "Periscope"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 2 (Interesting Facts): A microscope is used to see small things by magnifying their apparent size."
+  },
+  {
+    "id": "c6_science_ch1_2_q19",
+    "qNum": 19,
+    "question": "Approximately how many cells make up the human body according to Unit 1?",
+    "options": [
+      "75 billion cells",
+      "75 trillion cells",
+      "75 thousand cells",
+      "75 million cells"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 4 (Do You Know?): 'Your body has about 75 trillion cells.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q20",
+    "qNum": 20,
+    "question": "Which of the following is the largest single cell in the world according to Unit 1?",
+    "options": [
+      "Ostrich egg",
+      "White blood cell",
+      "Human nerve cell",
+      "Onion cell"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 4 (Do You Know?): 'Ostrich egg is the largest cell in the world.' (ETEA PST Lower Dir 2022 #57)."
+  },
+  {
+    "id": "c6_science_ch1_2_q21",
+    "qNum": 21,
+    "question": "Approximately how many human body cells would fit on a single full stop (.) according to page 4?",
+    "options": [
+      "About 20 cells",
+      "About 2,000 cells",
+      "About 2 cells",
+      "About 200 cells"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 4 (Do You Know?): 'It would take about 200 of your cells to fit on a full stop.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q22",
+    "qNum": 22,
+    "question": "Which type of human cells can live throughout a person's entire life?",
+    "options": [
+      "All white blood cells",
+      "Cheek surface cells",
+      "Some nerve cells",
+      "Intestine lining cells"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 4 (Do You Know?): 'Some of your nerve cells can live throughout your life.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q23",
+    "qNum": 23,
+    "question": "For how many days do some white blood cells and intestine cells live according to page 4?",
+    "options": [
+      "Throughout life",
+      "Only for 3 days",
+      "For 30 days",
+      "For 3 years"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 4 (Do You Know?): 'Some white blood cells and intestine cells live only for 3 days.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q24",
+    "qNum": 24,
+    "question": "In which year did Robert Hooke discover and name cells?",
+    "options": [
+      "1665",
+      "1827",
+      "1957",
+      "1565"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 2: Robert Hooke discovered and named the cell in 1665."
+  },
+  {
+    "id": "c6_science_ch1_2_q25",
+    "qNum": 25,
+    "question": "Cells were discovered only AFTER the invention of which instrument?",
+    "options": [
+      "Barometer",
+      "Stethoscope",
+      "Compass",
+      "Microscope"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 2: 'Cells were discovered after the invention of microscope.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q26",
+    "qNum": 26,
+    "question": "Which cell in the human body has the shortest lifespan among those listed on page 4?",
+    "options": [
+      "Bone cells",
+      "Nerve cells (lifelong)",
+      "White blood cells / intestine cells (3 days)",
+      "Ostrich egg"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 4 (Do You Know?): Some white blood cells and intestine cells live only for 3 days."
+  },
+  {
+    "id": "c6_science_ch1_2_q27",
+    "qNum": 27,
+    "question": "In Activity 1.1 (Onion membrane slide preparation), which stain is added to help observe the onion cells under a microscope?",
+    "options": [
+      "Iodine-free vinegar",
+      "Methylene blue solution",
+      "Plain cooking oil",
+      "Lemon juice"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 3 (Activity 1.1): 'Add a drop of Methylene blue solution to it. Methylene blue is a stain that helps to observe cells.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q28",
+    "qNum": 28,
+    "question": "In Activity 1.2 (Cheek cell slide preparation), what type of cells are observed from the inner lining of the mouth?",
+    "options": [
+      "Squamous epithelial cells",
+      "Red blood cells",
+      "Nerve cells",
+      "Rectangular plant epidermal cells"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 3 (Activity 1.2): 'The cells seen are squamous epithelial cells from the outer epithelial layer of the mouth.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q29",
+    "qNum": 29,
+    "question": "Which shape describes onion peel cells seen under a microscope in Activity 1.1?",
+    "options": [
+      "Disc-shaped cells without nuclei",
+      "Irregularly scattered round cells without walls",
+      "Star-shaped cells with long axons",
+      "Large, rectangular interlocking cells with distinct cell walls"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 3 Checklist of observations: 'Large, rectangular interlocking cells; clearly visible distinct cell walls.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q30",
+    "qNum": 30,
+    "question": "In Activity 1.2 (Cheek cell slide), what are the small blue dots visible alongside the cheek cells?",
+    "options": [
+      "Chloroplasts",
+      "Cell walls",
+      "Bacteria from our teeth and mouth",
+      "Air bubbles only"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 3 (Activity 1.2): 'The small blue dots are bacteria from our teeth and mouth.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q31",
+    "qNum": 31,
+    "question": "Which safety hazard is stated for methylene blue dye in Activity 1.2?",
+    "options": [
+      "It freezes glass slides",
+      "It is toxic when ingested and causes irritation on contact with skin and eyes",
+      "It is completely edible and harmless",
+      "It explodes when exposed to light"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 3: 'This dye is toxic when ingested and it causes irritation when in contact with the skin and eyes.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q32",
+    "qNum": 32,
+    "question": "Which specific part of a cheek cell is stained darkly by methylene blue in Activity 1.2?",
+    "options": [
+      "Nucleus of the cell",
+      "Central vacuole",
+      "Cell wall",
+      "Chloroplast"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 3: 'Methylene blue stains nucleus of the cell.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q33",
+    "qNum": 33,
+    "question": "How is excess methylene blue solution removed from the cheek cell slide in Activity 1.2?",
+    "options": [
+      "By heating the slide over a flame",
+      "By shaking the microscope",
+      "By blowing air with the mouth",
+      "By allowing a paper towel to touch one side of the coverslip"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 3: 'Remove any excess solution by allowing a paper towel to touch one side of the coverslip.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q34",
+    "qNum": 34,
+    "question": "Which of the following is NOT listed on the Activity 1.1 Checklist of observations for onion peel cells?",
+    "options": [
+      "Large vacuoles at the center",
+      "Small granules within the cytoplasm",
+      "Green chloroplasts",
+      "Dark stained nucleus"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 3: Onion peel is an underground bulb layer and lacks green chloroplasts; the other three are on the checklist."
+  },
+  {
+    "id": "c6_science_ch1_2_q35",
+    "qNum": 35,
+    "question": "For how long should the cotton swab be smeared on the centre of the microscope slide in Activity 1.2?",
+    "options": [
+      "10 minutes",
+      "2 to 3 seconds",
+      "2 to 3 minutes",
+      "30 seconds"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 3 (Activity 1.2): 'Smear the cotton swab on the centre of the microscope slide for 2 to 3 seconds.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q36",
+    "qNum": 36,
+    "question": "Which tool is used to straighten the thin onion membrane on the glass slide in Activity 1.1?",
+    "options": [
+      "A needle",
+      "A cotton swab",
+      "A hammer",
+      "A magnifying glass"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 3 (Activity 1.1): 'Put a piece of this tissue on glass slide. Straighten it with the help of needle.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q37",
+    "qNum": 37,
+    "question": "In Activity 1.1, why is a coverslip placed gently over the stained onion membrane?",
+    "options": [
+      "To dissolve the cell wall",
+      "To dry out the onion peel",
+      "To crush the nucleus",
+      "To flatten and protect the specimen and keep the stain in place for clear microscope viewing"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 3: Covering the wet mount with a coverslip prepares a flat, clear slide for observation under a microscope."
+  },
+  {
+    "id": "c6_science_ch1_2_q38",
+    "qNum": 38,
+    "question": "Which material is used to gently scrape the inside of the mouth in Activity 1.2?",
+    "options": [
+      "A glass coverslip",
+      "A sharp steel needle",
+      "A sterile, individually packed cotton swab",
+      "A wooden skewer"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 3 (Activity 1.2): Use a sterile, individually packed cotton swab to gently scrape inside the mouth."
+  },
+  {
+    "id": "c6_science_ch1_2_q39",
+    "qNum": 39,
+    "question": "Which of the following organelle is responsible for carrying the genetic information inside the nucleus?",
+    "options": [
+      "Chromosome",
+      "Cell membrane",
+      "Ribosome",
+      "Vacuole"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise A Q4 (p. 10): Chromosomes are thread-like structures inside the nucleus carrying genetic information (p. 4)."
+  },
+  {
+    "id": "c6_science_ch1_2_q40",
+    "qNum": 40,
+    "question": "Which structure controls the functioning of a cell?",
+    "options": [
+      "Cytoplasm",
+      "Cell membrane",
+      "Nucleus",
+      "Vacuole"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise A Q9 (p. 11): Nucleus acts as the control center of the cell (p. 4; ETEA DM 2021 #77)."
+  },
+  {
+    "id": "c6_science_ch1_2_q41",
+    "qNum": 41,
+    "question": "What would happen if a cell membrane is damaged?",
+    "options": [
+      "The cell loses control over what moves in and out, contents leak out, and the cell dies",
+      "Nothing happens because the membrane has no role",
+      "The cell immediately grows a cellulose wall",
+      "The cell begins photosynthesis"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 4 (Stop and Check): The cell membrane holds cell parts together and controls entry/exit of materials; damage is fatal to the cell."
+  },
+  {
+    "id": "c6_science_ch1_2_q42",
+    "qNum": 42,
+    "question": "Evaluate the textbook statement: 'The control unit of a cell is cytoplasm.'",
+    "options": [
+      "True — cytoplasm controls all genetic traits",
+      "False — the control center of a cell is the nucleus",
+      "True — cytoplasm is inside the chromosomes",
+      "False — the control center is the vacuole"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise B4 (p. 11) & p. 4: Nucleus is the control center; cytoplasm is the watery gel where essential functions occur."
+  },
+  {
+    "id": "c6_science_ch1_2_q43",
+    "qNum": 43,
+    "question": "How does a cell get water and nutrients?",
+    "options": [
+      "By breaking its cell wall completely",
+      "Through the gates/pores of the cell membrane, which controls what moves into and out of the cell",
+      "Only through ribosomes",
+      "Through the chromosomes directly"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 4 & Exercise C2 (p. 11): The cell membrane is a boundary with gates that allows water and nutrients to enter the cell."
+  },
+  {
+    "id": "c6_science_ch1_2_q44",
+    "qNum": 44,
+    "question": "Which cell structure is described as 'the boundary with gates to control what moves in and out of the cell'?",
+    "options": [
+      "Cell membrane",
+      "Nucleus",
+      "Cell wall",
+      "Cytoplasm"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 4: Cell membrane is the thin protective boundary with gates controlling movement in and out."
+  },
+  {
+    "id": "c6_science_ch1_2_q45",
+    "qNum": 45,
+    "question": "What are the thread-like structures inside the nucleus that contain all information of the cell?",
+    "options": [
+      "Ribosomes",
+      "Mitochondria",
+      "Vacuoles",
+      "Chromosomes"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 4: Nucleus 'contains all information of the cell in its thread like structures called chromosomes.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q46",
+    "qNum": 46,
+    "question": "Just as the brain controls the human body, which cell structure controls all activities of a cell?",
+    "options": [
+      "Vacuole",
+      "Cell wall",
+      "Nucleus",
+      "Cytoplasm"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 4, 8 & ETEA PST Lower Dir (2022) #79: Nucleus is the control center of the cell."
+  },
+  {
+    "id": "c6_science_ch1_2_q47",
+    "qNum": 47,
+    "question": "Which watery gel fills the space between the cell membrane and the nucleus?",
+    "options": [
+      "Haemoglobin",
+      "Cytoplasm",
+      "Chlorophyll",
+      "Cellulose"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 4: 'Cytoplasm is a watery gel which fills the space between the cell membrane and the nucleus.' (ETEA PST Bannu-Kohat 2022 #86)."
+  },
+  {
+    "id": "c6_science_ch1_2_q48",
+    "qNum": 48,
+    "question": "Which part of the cell holds all the internal parts of the cell together?",
+    "options": [
+      "Cell membrane",
+      "Ribosome",
+      "Chloroplast",
+      "Chromosome"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 4: 'Cell membrane is a thin, protective layer around a cell. It holds all parts of the cell together.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q49",
+    "qNum": 49,
+    "question": "Where are all essential chemical functions of the cell performed?",
+    "options": [
+      "Outside the cell membrane",
+      "Inside air bubbles",
+      "In the dead cell wall",
+      "In the cytoplasm"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 4: 'All essential functions of the cell are performed in the cytoplasm.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q50",
+    "qNum": 50,
+    "question": "What are the many small structures suspended inside the cytoplasm that perform different jobs for the cell called?",
+    "options": [
+      "Filaments",
+      "Organ systems",
+      "Organelles",
+      "Tissues"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 4: 'Cytoplasm contains many small structures called organelles. Cell organelles perform different jobs for the cell.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q51",
+    "qNum": 51,
+    "question": "A cell's selective gatekeeper that allows useful nutrients in and prevents unwanted materials from freely entering is the:",
+    "options": [
+      "Nucleus",
+      "Cell membrane",
+      "Mitochondrion",
+      "Ribosome"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 4: The cell membrane controls what enters and leaves the cell."
+  },
+  {
+    "id": "c6_science_ch1_2_q52",
+    "qNum": 52,
+    "question": "Where in the cell are chromosomes located?",
+    "options": [
+      "Inside the nucleus",
+      "Inside the central vacuole",
+      "Outside the cell membrane",
+      "Embedded in the cell wall"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 4 & Q4 (p. 10): Chromosomes are thread-like structures found inside the nucleus."
+  },
+  {
+    "id": "c6_science_ch1_2_q53",
+    "qNum": 53,
+    "question": "If the nucleus of a cell were removed, what would the cell lose?",
+    "options": [
+      "Its ability to stay inside a slide",
+      "Its green chlorophyll",
+      "Its outer cellulose wall",
+      "Its control center and genetic instructions for directing cell activities"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 4: The nucleus controls all cell functions and holds genetic information in chromosomes."
+  },
+  {
+    "id": "c6_science_ch1_2_q54",
+    "qNum": 54,
+    "question": "Which statement is INCORRECT about cytoplasm?",
+    "options": [
+      "It is a watery gel",
+      "It lies between the cell membrane and the nucleus",
+      "It is the genetic control center of the cell",
+      "It contains cell organelles"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 4: The nucleus—not cytoplasm—is the control center of the cell."
+  },
+  {
+    "id": "c6_science_ch1_2_q55",
+    "qNum": 55,
+    "question": "Which three basic parts are shared by BOTH animal and plant cells?",
+    "options": [
+      "Cellulose, chlorophyll, and large central vacuole",
+      "Cell membrane, cytoplasm, and nucleus",
+      "Cell wall, cytoplasm, and chloroplast",
+      "Cell wall, chloroplast, and nucleus"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 4: 'Both have a cell membrane, cytoplasm and a nucleus.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q56",
+    "qNum": 56,
+    "question": "Which statement accurately describes the cell membrane?",
+    "options": [
+      "It is a thin, protective layer with gates controlling what moves in and out",
+      "It is a thread-like genetic structure",
+      "It is a hard, dead cellulose layer",
+      "It is a green pigment for photosynthesis"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 4: Cell membrane is a thin protective boundary with gates controlling movement in and out."
+  },
+  {
+    "id": "c6_science_ch1_2_q57",
+    "qNum": 57,
+    "question": "Which structure separates the inside of a cell from its external surroundings while allowing controlled transport?",
+    "options": [
+      "Nucleus",
+      "Mitochondrion",
+      "Ribosome",
+      "Cell membrane"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 4: The cell membrane forms the outer boundary with gates controlling movement in and out."
+  },
+  {
+    "id": "c6_science_ch1_2_q58",
+    "qNum": 58,
+    "question": "Evaluate the textbook statement: 'Mitochondria is the power house of cell and provides energy to the cell.'",
+    "options": [
+      "False — mitochondria only exist in plant cells",
+      "False — mitochondria store water",
+      "True",
+      "False — ribosomes are the powerhouse"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise B2 (p. 11) & p. 4: True — mitochondria break down food to release energy and are the powerhouse of the cell."
+  },
+  {
+    "id": "c6_science_ch1_2_q59",
+    "qNum": 59,
+    "question": "Why do plant cells need BOTH chloroplast and mitochondria?",
+    "options": [
+      "Plant cells do not have mitochondria",
+      "Chloroplasts make food (glucose) using sunlight, while mitochondria break down that food to release usable energy",
+      "Chloroplasts release energy and mitochondria make cellulose",
+      "Mitochondria trap sunlight and chloroplasts store water"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 4–5 & Exercise C5 (p. 11): Chloroplasts synthesize food; mitochondria break down food to release energy."
+  },
+  {
+    "id": "c6_science_ch1_2_q60",
+    "qNum": 60,
+    "question": "Which cell organelle breaks down food to release energy and is called the 'powerhouse of the cell'?",
+    "options": [
+      "Mitochondria",
+      "Ribosome",
+      "Vacuole",
+      "Chloroplast"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 4: 'Mitochondria break down the food to release energy and are therefore called the power house of the cell.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q61",
+    "qNum": 61,
+    "question": "Are mitochondria present in animal cells only, plant cells only, or BOTH?",
+    "options": [
+      "Plant cells only",
+      "Neither animal nor plant cells",
+      "Animal cells only",
+      "Both animal and plant cells"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 4 & 9: Mitochondria and ribosomes are common to BOTH animal and plant cells."
+  },
+  {
+    "id": "c6_science_ch1_2_q62",
+    "qNum": 62,
+    "question": "Which very small organelles present in both animal and plant cells are called the 'factories of protein'?",
+    "options": [
+      "Vacuoles",
+      "Mitochondria",
+      "Ribosomes",
+      "Chloroplasts"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 4: 'Ribosomes are very small organelles which are the factories of protein.' (ETEA PET 27-04-2025 #45 verbatim!)."
+  },
+  {
+    "id": "c6_science_ch1_2_q63",
+    "qNum": 63,
+    "question": "What is the singular form of the word 'mitochondria' given on page 4?",
+    "options": [
+      "Mitochondrium",
+      "Mitochondrion",
+      "Mitochondra",
+      "Mitochondri"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 4: 'mitochondria (singular: mitochondrion)'."
+  },
+  {
+    "id": "c6_science_ch1_2_q64",
+    "qNum": 64,
+    "question": "Which organelle–nickname pair is CORRECT?",
+    "options": [
+      "Mitochondria — Powerhouse of the cell; Ribosomes — Factories of protein",
+      "Nucleus — Water tank; Vacuole — Protein factory",
+      "Cell wall — Powerhouse; Chloroplast — Control center",
+      "Mitochondria — Factories of protein; Ribosomes — Powerhouse of the cell"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 4: Mitochondria = powerhouse; Ribosomes = factories of protein."
+  },
+  {
+    "id": "c6_science_ch1_2_q65",
+    "qNum": 65,
+    "question": "If a cell needs a large supply of energy (like a muscle cell), which organelle will it contain in large numbers?",
+    "options": [
+      "Large central vacuoles",
+      "Chloroplasts",
+      "Cell walls",
+      "Mitochondria"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 4 & 6: Muscle cells have many mitochondria to supply energy for contraction and relaxation."
+  },
+  {
+    "id": "c6_science_ch1_2_q66",
+    "qNum": 66,
+    "question": "A green leaf cell can make its own glucose, yet it still cannot survive without mitochondria because:",
+    "options": [
+      "Mitochondria contain chlorophyll",
+      "Mitochondria form the cell wall",
+      "Mitochondria are needed to break down food and release energy for cell activities",
+      "Chloroplasts destroy all energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 4–5: Making food (chloroplast) and releasing energy from food (mitochondria) are two separate essential jobs."
+  },
+  {
+    "id": "c6_science_ch1_2_q67",
+    "qNum": 67,
+    "question": "Which of the following organelles is responsible for protein synthesis inside a cell?",
+    "options": [
+      "Vacuole",
+      "Ribosome",
+      "Chloroplast",
+      "Cell wall"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 4: Ribosomes are the factories of protein (protein synthesis)."
+  },
+  {
+    "id": "c6_science_ch1_2_q68",
+    "qNum": 68,
+    "question": "A cell with damaged ribosomes would first fail to:",
+    "options": [
+      "Make (synthesize) proteins",
+      "Store salts in a central vacuole",
+      "Trap sunlight energy",
+      "Maintain a cellulose wall"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 4: Ribosomes are the factories of protein."
+  },
+  {
+    "id": "c6_science_ch1_2_q69",
+    "qNum": 69,
+    "question": "During respiration inside a cell, which organelle breaks down food to release energy?",
+    "options": [
+      "Ribosomes",
+      "Vacuole",
+      "Cell membrane",
+      "Mitochondria"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 2 & 4: Mitochondria break down food to release energy."
+  },
+  {
+    "id": "c6_science_ch1_2_q70",
+    "qNum": 70,
+    "question": "Which one of the following is absent in an animal cell?",
+    "options": [
+      "Protein",
+      "Water",
+      "Salts",
+      "Cellulose"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise A Q1 (p. 10) & ETEA CT (20-06-2021) #151 verbatim: Cellulose makes up the plant cell wall and is absent in animal cells."
+  },
+  {
+    "id": "c6_science_ch1_2_q71",
+    "qNum": 71,
+    "question": "What is the main difference between a plant and an animal cell?",
+    "options": [
+      "Plant cell has a nucleus, it is absent in animal cell",
+      "Plant cell has a cell wall which is absent in the animal cell",
+      "Animal cell is larger than the plant cell",
+      "Plant cell has no chlorophyll"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise A Q2 (p. 10): Plant cells possess a cell wall whereas animal cells lack a cell wall (p. 5)."
+  },
+  {
+    "id": "c6_science_ch1_2_q72",
+    "qNum": 72,
+    "question": "All plant cells do not contain chloroplast. A plant cell without chloroplast is",
+    "options": [
+      "green stem cell.",
+      "leaf cell.",
+      "root hair cell.",
+      "bud cell."
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise A Q3 (p. 10): Root hair cells grow underground without sunlight and do not contain chloroplasts."
+  },
+  {
+    "id": "c6_science_ch1_2_q73",
+    "qNum": 73,
+    "question": "Which one of the following traps sunlight energy for the process of Photosynthesis?",
+    "options": [
+      "Cytoplasm",
+      "Vacuole",
+      "Cellulose",
+      "Chlorophyll"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise A Q5 (p. 10): Chlorophyll (inside chloroplasts) is the green pigment that traps sunlight for photosynthesis (p. 5)."
+  },
+  {
+    "id": "c6_science_ch1_2_q74",
+    "qNum": 74,
+    "question": "When making a model of a PLANT cell in Activity 1.3, which three unique structures must you include that would be omitted (or drawn differently) in an animal cell model?",
+    "options": [
+      "Haemoglobin, nerve endings, and bone",
+      "Nucleus, cell membrane, and cytoplasm",
+      "Cell wall, chloroplasts, and a single large central vacuole",
+      "Mitochondria, ribosomes, and chromosomes"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 5 & 9: Plant cells uniquely have a cell wall, chloroplasts, and a large central vacuole."
+  },
+  {
+    "id": "c6_science_ch1_2_q75",
+    "qNum": 75,
+    "question": "What would happen to a plant cell if it had no cell wall?",
+    "options": [
+      "It would immediately turn into a nerve cell",
+      "It would lose its fixed shape and outer mechanical support/protection",
+      "It would stop having a nucleus",
+      "It would produce haemoglobin"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 5 & Exercise C1 (p. 11): The hard cellulose cell wall gives the plant cell its fixed shape and protection."
+  },
+  {
+    "id": "c6_science_ch1_2_q76",
+    "qNum": 76,
+    "question": "Which set of structures belongs ONLY in a correctly labelled drawing of an ANIMAL cell (Figure 1.2, p. 4)?",
+    "options": [
+      "Cell membrane, nucleus, cytoplasm, mitochondria, ribosomes, and small vacuoles",
+      "Cellulose wall, chlorophyll, and cell membrane",
+      "Cell wall, ribosomes, and chloroplasts",
+      "Cell wall, chloroplasts, nucleus, and large central vacuole"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 1.2 (p. 4): An animal cell has cell membrane, nucleus, cytoplasm, mitochondria, ribosomes, and small vacuoles—no cell wall or chloroplasts."
+  },
+  {
+    "id": "c6_science_ch1_2_q77",
+    "qNum": 77,
+    "question": "In the Venn diagram comparing a Plant Cell and an Animal Cell, which structures go in the OVERLAPPING centre region?",
+    "options": [
+      "Chlorophyll and root hairs",
+      "Cell wall and chloroplasts",
+      "Large central vacuole and cellulose",
+      "Cell membrane, nucleus, cytoplasm, mitochondria, ribosomes"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 4–5 & 12: Both plant and animal cells share cell membrane, nucleus, cytoplasm, mitochondria, and ribosomes."
+  },
+  {
+    "id": "c6_science_ch1_2_q78",
+    "qNum": 78,
+    "question": "What is the hard, dead outer layer located outside the cell membrane of a plant cell called?",
+    "options": [
+      "Cytoplasm",
+      "Vacuole",
+      "Cell wall",
+      "Chloroplast"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 5: 'Cell wall is present outside the cell membrane of a plant cell. It is a hard and dead layer made up of cellulose.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q79",
+    "qNum": 79,
+    "question": "Plant cell wall is made up of which large molecule (carbohydrate) that humans cannot digest?",
+    "options": [
+      "Chlorophyll",
+      "Cellulose",
+      "Protein",
+      "Haemoglobin"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 5 & ETEA CT (20-06-2021) #144: Cell wall is made of cellulose (a carbohydrate/natural fiber)."
+  },
+  {
+    "id": "c6_science_ch1_2_q80",
+    "qNum": 80,
+    "question": "How does the vacuole of a plant cell differ from the vacuoles of an animal cell?",
+    "options": [
+      "Plant cells have one large central vacuole; animal cells have small vacuoles dispersed in the cytoplasm",
+      "Neither plant nor animal cells have vacuoles",
+      "Animal cells have one large central vacuole; plant cells have none",
+      "Both have identical large central vacuoles"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 5 & ETEA CT Kohat (17-05-2025) #10 verbatim: Plant cells have a large central vacuole; animal cells have small scattered vacuoles."
+  },
+  {
+    "id": "c6_science_ch1_2_q81",
+    "qNum": 81,
+    "question": "Why do animal cells NOT make their own food by photosynthesis?",
+    "options": [
+      "They do not have mitochondria",
+      "They do not have a nucleus",
+      "They do not have cytoplasm",
+      "They do not have chloroplasts"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 5 & ETEA CT Peshawar (14-05-2022) #22: Animal cells lack chloroplasts."
+  },
+  {
+    "id": "c6_science_ch1_2_q82",
+    "qNum": 82,
+    "question": "Which three inputs does a chloroplast absorb to make food and oxygen?",
+    "options": [
+      "Nitrogen, cellulose, and heat",
+      "Soil, protein, and oxygen",
+      "Sunlight, carbon dioxide, and water",
+      "Oxygen, glucose, and salt"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 5: 'Chloroplast absorbed [absorbs] sunlight, carbon dioxide and water to make food and oxygen.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q83",
+    "qNum": 83,
+    "question": "What analogy does the textbook use on page 5 for how plant cellulose fiber helps our human digestive system?",
+    "options": [
+      "It acts like a pump to push blood",
+      "It acts like a broom to clean our intestines",
+      "It acts like a battery to power muscles",
+      "It acts like a lens to magnify food"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 5: 'When we eat plants, the fiber acts like a broom to clean our intestines.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q84",
+    "qNum": 84,
+    "question": "What is the outermost boundary of an ANIMAL cell?",
+    "options": [
+      "Cell membrane",
+      "Cell wall",
+      "Cytoplasm",
+      "Vacuole"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 4–5: Because animal cells lack a cell wall, the cell membrane is their outermost layer."
+  },
+  {
+    "id": "c6_science_ch1_2_q85",
+    "qNum": 85,
+    "question": "What happens to the size of a plant cell's central vacuole during plant growth, and what support does it give?",
+    "options": [
+      "It hardens into cellulose",
+      "It turns into a nucleus",
+      "It shrinks and disappears completely",
+      "It increases in size and, being fluid-filled, provides support from inside the cell"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 5: 'A fluid filled vacuole provides support from inside to the plant cell. It increases in size during plant growth.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q86",
+    "qNum": 86,
+    "question": "Which substances does a vacuole store when they are in abundance?",
+    "options": [
+      "Red blood cells",
+      "Sunlight and oxygen",
+      "Water and salts",
+      "Chromosomes and DNA"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 5: 'Vacuole stores different types of substances like water and salts if in abundance.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q87",
+    "qNum": 87,
+    "question": "A student builds a cell model with a rigid rectangular box outside a thin inner bag and green beads inside. Which cell is it?",
+    "options": [
+      "Animal cheek cell",
+      "Plant cell",
+      "Red blood cell",
+      "Nerve cell"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 5: Rigid outer wall (cell wall) + green beads (chloroplasts) = plant cell."
+  },
+  {
+    "id": "c6_science_ch1_2_q88",
+    "qNum": 88,
+    "question": "Which of the following is NOT present in an animal cell?",
+    "options": [
+      "Cell wall",
+      "Cytoplasm",
+      "Nucleus",
+      "Cell membrane"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 5 & ETEA CT2 (11-05-2025) #30 & PST D.I. Khan (2022) #95: Cell wall is absent in animal cells."
+  },
+  {
+    "id": "c6_science_ch1_2_q89",
+    "qNum": 89,
+    "question": "Why does a plant cell have a fixed, regular shape while an animal cell has an irregular, flexible shape?",
+    "options": [
+      "Because animal cells lack nuclei",
+      "Because an animal cell has no cytoplasm",
+      "Because a plant cell has no cell membrane",
+      "Because a plant cell has a rigid cellulose cell wall outside its cell membrane"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 5: 'Cell wall gives the plant cell a fixed shape. Animal cell is without cell wall.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q90",
+    "qNum": 90,
+    "question": "Which pair of plant parts contains cells WITH chloroplasts vs. cells WITHOUT chloroplasts?",
+    "options": [
+      "Root hair cell (with) vs. green leaf cell (without)",
+      "Onion bulb inner peel (with) vs. green stem (without)",
+      "Green leaf cell (with) vs. root hair cell (without)",
+      "Both green leaf and root hair cells lack chloroplasts"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 5 & 10 (Q3): Green aerial parts have chloroplasts; underground root hair cells lack them."
+  },
+  {
+    "id": "c6_science_ch1_2_q91",
+    "qNum": 91,
+    "question": "Where is the green pigment chlorophyll located inside a plant cell?",
+    "options": [
+      "Inside the ribosome",
+      "Inside the chloroplast",
+      "Inside the cell wall",
+      "Inside the nucleus"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 5: 'Chloroplast is a special organelle for photosynthesis... It contains a green pigment called chlorophyll.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q92",
+    "qNum": 92,
+    "question": "Is the plant cell wall living or dead according to page 5?",
+    "options": [
+      "It is a hard and dead layer made of cellulose",
+      "It is made of muscle fibers",
+      "It is a soft living gel",
+      "It is a liquid membrane"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 5: 'It is a hard and dead layer made up of cellulose.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q93",
+    "qNum": 93,
+    "question": "Which structure is present in BOTH Figure 1.2 (Animal cell) and Figure 1.3 (Plant cell) on page 4?",
+    "options": [
+      "Cell wall",
+      "Chloroplast",
+      "Large central vacuole",
+      "Mitochondria"
+    ],
+    "answerIndex": 3,
+    "reason": "Figure 1.2 & 1.3 (p. 4): Mitochondria (along with nucleus, cytoplasm, cell membrane, ribosomes) are in both."
+  },
+  {
+    "id": "c6_science_ch1_2_q94",
+    "qNum": 94,
+    "question": "In a Plant vs. Animal Cell Venn diagram, which item belongs strictly in the 'Plant Cell Only' circle?",
+    "options": [
+      "Mitochondrion",
+      "Cell membrane",
+      "Chloroplast",
+      "Ribosome"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 4–5: Chloroplast is unique to plant cells."
+  },
+  {
+    "id": "c6_science_ch1_2_q95",
+    "qNum": 95,
+    "question": "Why is a plant cell's outer wall located OUTSIDE the cell membrane rather than inside it?",
+    "options": [
+      "To make the cell soft and irregular",
+      "To form a rigid, protective outer shell giving the plant cell a fixed shape",
+      "To block water from ever reaching the cell",
+      "To replace the nucleus"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 5: Cell wall lies outside the cell membrane as a hard cellulose layer giving fixed shape."
+  },
+  {
+    "id": "c6_science_ch1_2_q96",
+    "qNum": 96,
+    "question": "Which cell structure is found in BOTH onion peel cells and green leaf cells, even though only leaf cells perform photosynthesis?",
+    "options": [
+      "Cell wall and large central vacuole",
+      "Chloroplasts and haemoglobin",
+      "Only chloroplasts",
+      "Nerve connections"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 3 & 5: Both are plant cells with cell walls and large central vacuoles; only green leaf cells have chloroplasts."
+  },
+  {
+    "id": "c6_science_ch1_2_q97",
+    "qNum": 97,
+    "question": "What does specialization of cells mean?",
+    "options": [
+      "Cells stop dividing after one day",
+      "Cells turn into non-living crystals",
+      "All cells in the body look exactly identical",
+      "Different cells have special shapes and structures adapted to perform specific functions in the body"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 5–6 & Exercise C4 (p. 11): Cell specialization means cells are structurally adapted for particular jobs (e.g., RBCs, nerve, muscle, epithelial)."
+  },
+  {
+    "id": "c6_science_ch1_2_q98",
+    "qNum": 98,
+    "question": "Why does a red blood cell have a large surface area and contain haemoglobin?",
+    "options": [
+      "To secrete digestive acid",
+      "To carry electrical impulses along the spinal cord",
+      "To let oxygen pass through easily and combine with oxygen for transport from lungs to the body",
+      "To contract and move bones"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 5 (Types of Cells table): RBCs transport oxygen using haemoglobin and a large surface area."
+  },
+  {
+    "id": "c6_science_ch1_2_q99",
+    "qNum": 99,
+    "question": "Which substance inside red blood cells combines with oxygen to transport it from the lungs to body parts?",
+    "options": [
+      "Chlorophyll",
+      "Haemoglobin",
+      "Cellulose",
+      "Methylene blue"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 5: Red blood cells contain 'haemoglobin, which combines with oxygen'."
+  },
+  {
+    "id": "c6_science_ch1_2_q100",
+    "qNum": 100,
+    "question": "In what form do nerve cells carry messages all around the body?",
+    "options": [
+      "Electrical signals",
+      "Sound waves",
+      "Light rays",
+      "Liquid droplets"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 5: Nerve cells are very long and thin, have connections at each end, and 'can carry messages in the form of electrical signals'."
+  },
+  {
+    "id": "c6_science_ch1_2_q101",
+    "qNum": 101,
+    "question": "How do muscle cells move different parts of the body?",
+    "options": [
+      "By absorbing sunlight",
+      "By secreting mucus",
+      "By combining with haemoglobin",
+      "By contracting and relaxing"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 6: Muscle cells 'work by contracting and relaxing to move different parts of the body'."
+  },
+  {
+    "id": "c6_science_ch1_2_q102",
+    "qNum": 102,
+    "question": "Which specialized animal cells are arranged as tightly packed sheets on body surfaces and inner cavities?",
+    "options": [
+      "Red blood cells",
+      "Nerve cells",
+      "Epithelium cells",
+      "Muscle cells"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 6: Epithelium cells form tightly packed sheets on body surfaces and inner cavities."
+  },
+  {
+    "id": "c6_science_ch1_2_q103",
+    "qNum": 103,
+    "question": "Which set of functions is performed by epithelium cells according to the table on page 6?",
+    "options": [
+      "Contraction and relaxation only",
+      "Protection, coverage, secretion, excretion, absorption, and filtration",
+      "Photosynthesis and food storage",
+      "Transport of oxygen only"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 6 table: Epithelium cells perform protection, coverage, secretion, excretion, absorption, and filtration."
+  },
+  {
+    "id": "c6_science_ch1_2_q104",
+    "qNum": 104,
+    "question": "Which specialized cell is described as 'very long and thin' with 'connections at each end'?",
+    "options": [
+      "Nerve cell",
+      "Root hair cell",
+      "Red blood cell",
+      "Epithelium cell"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 5: Nerve cells are very long and thin with connections at each end."
+  },
+  {
+    "id": "c6_science_ch1_2_q105",
+    "qNum": 105,
+    "question": "Which two special features of muscle cells are listed in the table on page 6?",
+    "options": [
+      "Tightly packed flat sheets; no mitochondria",
+      "Disc-shaped; contain haemoglobin",
+      "Hard cellulose wall; green chloroplasts",
+      "Long, thin cells grouped into bundles; many mitochondria present"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 6: Muscle cells are long, thin cells grouped into bundles and have many mitochondria present."
+  },
+  {
+    "id": "c6_science_ch1_2_q106",
+    "qNum": 106,
+    "question": "From which organ do red blood cells pick up oxygen to deliver to the rest of the body?",
+    "options": [
+      "Kidneys",
+      "Liver",
+      "Lungs",
+      "Stomach"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 5: Red blood cells 'transport oxygen from lungs to different parts of the body'."
+  },
+  {
+    "id": "c6_science_ch1_2_q107",
+    "qNum": 107,
+    "question": "If a person's red blood cells lacked haemoglobin, what would be directly impaired?",
+    "options": [
+      "Filtering wastes in the kidneys",
+      "Combining with and transporting oxygen from the lungs to the body",
+      "Sending electrical nerve impulses",
+      "Contracting bicep muscles"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 5: Haemoglobin inside RBCs combines with oxygen for transport."
+  },
+  {
+    "id": "c6_science_ch1_2_q108",
+    "qNum": 108,
+    "question": "Why are nerve cells very long and thin with connections at each end?",
+    "options": [
+      "To transmit electrical messages quickly over long distances across the body",
+      "To store large amounts of water",
+      "To absorb sunlight",
+      "To form tight protective sheets on skin"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 5: Long, thin shape and end connections allow rapid electrical message transmission."
+  },
+  {
+    "id": "c6_science_ch1_2_q109",
+    "qNum": 109,
+    "question": "Evaluate the textbook statement: 'Muscles cover the body and they are example of animal tissues.'",
+    "options": [
+      "False — muscles are plant tissues",
+      "True — muscles only protect skin",
+      "True — muscles form the outer skin covering",
+      "False — epithelial tissue covers the body; muscular tissue moves body parts"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise B1 (p. 11) & p. 6 table: Epithelial tissue covers/protects the body; muscular tissue moves body parts (though both are animal tissues)."
+  },
+  {
+    "id": "c6_science_ch1_2_q110",
+    "qNum": 110,
+    "question": "Evaluate the textbook statement: 'Tissues are a group of organisms with shared structure and function.'",
+    "options": [
+      "True — only bacteria form tissues",
+      "True — tissues are made of many organisms",
+      "False — tissues are a group of similar CELLS performing a specific function",
+      "False — tissues are made of organ systems"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise B3 (p. 11) & p. 6: A tissue is a group of similar CELLS (not organisms) performing a specific function."
+  },
+  {
+    "id": "c6_science_ch1_2_q111",
+    "qNum": 111,
+    "question": "Do unicellular organisms have tissues?",
+    "options": [
+      "Yes, every bacterium has four animal tissues",
+      "No, because a tissue requires a group of similar cells, whereas a unicellular organism has only one cell",
+      "Yes, amoeba has vascular tissue",
+      "Only during daytime"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 2, 6 & Exercise C3 (p. 11): Unicellular organisms consist of a single cell and therefore cannot form tissues."
+  },
+  {
+    "id": "c6_science_ch1_2_q112",
+    "qNum": 112,
+    "question": "In the arm diagram, which four tissues are grouped under CONNECTIVE tissue?",
+    "options": [
+      "Fats, bone, cartilage, and blood",
+      "Brain, spinal cord, skin, and blood",
+      "Heart, bicep, skin, and cartilage",
+      "Skin, muscle, nerve, and bone"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 12 (E.2) & p. 6 table & ETEA CT Mardan (08-07-2025) #5 verbatim: Fats, bone, cartilage, and blood are connective tissues."
+  },
+  {
+    "id": "c6_science_ch1_2_q113",
+    "qNum": 113,
+    "question": "Which animal tissue covers, protects, and secretes, and is found in skin and the lining of tubes and organs?",
+    "options": [
+      "Nervous tissue",
+      "Connective tissue",
+      "Muscular tissue",
+      "Epithelial tissue"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 6 table: Epithelial tissue covers, protects, and secretes (skin, lining of tubes and organs; ETEA PET 2019 #60)."
+  },
+  {
+    "id": "c6_science_ch1_2_q114",
+    "qNum": 114,
+    "question": "A group of similar cells performing a specific function is called a:",
+    "options": [
+      "Organ",
+      "Organ system",
+      "Tissue",
+      "Organism"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 6: 'A group of similar cells performing a specific function is called a tissue.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q115",
+    "qNum": 115,
+    "question": "Which of the following organisms does NOT possess tissues?",
+    "options": [
+      "Rose plant",
+      "Amoeba",
+      "Frog",
+      "Human being"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 2 & 11: Amoeba is unicellular, so it lacks tissues."
+  },
+  {
+    "id": "c6_science_ch1_2_q116",
+    "qNum": 116,
+    "question": "In the arm diagram, what is the function of the NERVOUS tissue (nerve) shown?",
+    "options": [
+      "Carries messages around the body",
+      "Contracts to lift weights",
+      "Connects, transports, and supports",
+      "Covers and protects skin"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 6 & 12: Nervous tissue (brain, spinal cord, nerves) carries messages around the body."
+  },
+  {
+    "id": "c6_science_ch1_2_q117",
+    "qNum": 117,
+    "question": "Into how many broad groups are animal tissues classified on page 6?",
+    "options": [
+      "Two (Skin and Bone)",
+      "Three (Blood, Muscle, Nerve)",
+      "Six",
+      "Four (Epithelial, Connective, Muscular, Nervous)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 6: 'Animal tissues are broadly classified into four groups.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q118",
+    "qNum": 118,
+    "question": "What is the function of CONNECTIVE tissue according to the table on page 6?",
+    "options": [
+      "Covers and secretes only",
+      "Photosynthesizes food",
+      "Connects, transports, and supports",
+      "Carries electrical messages only"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 6 table: Connective tissue connects, transports, and supports (bone, blood, cartilage, fats)."
+  },
+  {
+    "id": "c6_science_ch1_2_q119",
+    "qNum": 119,
+    "question": "Where is MUSCULAR tissue found according to the Animal Tissues table on page 6?",
+    "options": [
+      "Bone and cartilage",
+      "Heart and muscles",
+      "Brain and spinal cord",
+      "Skin and tube linings"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 6 table: Muscular tissue moves body parts and is found in the heart and muscles."
+  },
+  {
+    "id": "c6_science_ch1_2_q120",
+    "qNum": 120,
+    "question": "Which animal tissue is correctly matched with its location?",
+    "options": [
+      "Nervous tissue — brain, spinal cord, and nerves",
+      "Muscular tissue — cartilage and fats",
+      "Connective tissue — inner lining of mouth only",
+      "Epithelial tissue — brain and spinal cord"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 6 table: Nervous tissue is found in the brain, spinal cord, and nerves."
+  },
+  {
+    "id": "c6_science_ch1_2_q121",
+    "qNum": 121,
+    "question": "Which level of organization is formed directly when similar cells group together?",
+    "options": [
+      "Organism",
+      "Organelle",
+      "Organ system",
+      "Tissue"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 6 & 9: Cells form tissues."
+  },
+  {
+    "id": "c6_science_ch1_2_q122",
+    "qNum": 122,
+    "question": "Why can a multicellular organism like a human have tissues while a bacterium cannot?",
+    "options": [
+      "Bacteria are non-living",
+      "Bacteria have no cytoplasm",
+      "A human has trillions of specialized cells that group together, while a bacterium is only a single cell",
+      "Humans have cell walls"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 2, 6: Tissues require multiple similar cells working together."
+  },
+  {
+    "id": "c6_science_ch1_2_q123",
+    "qNum": 123,
+    "question": "Which of the following is NOT an example of connective tissue?",
+    "options": [
+      "Blood",
+      "Nerve",
+      "Bone",
+      "Cartilage"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 6 & 12: Nerve belongs to nervous tissue; blood, bone, cartilage, and fats are connective tissues."
+  },
+  {
+    "id": "c6_science_ch1_2_q124",
+    "qNum": 124,
+    "question": "Loose connective tissues, cartilage, bone, blood, and fats all belong to which animal tissue group?",
+    "options": [
+      "Connective tissue",
+      "Muscular tissue",
+      "Nervous tissue",
+      "Epithelial tissue"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 6 table: All five are listed under Connective tissue."
+  },
+  {
+    "id": "c6_science_ch1_2_q125",
+    "qNum": 125,
+    "question": "Which animal tissue lines internal tubes and organs in addition to covering the skin?",
+    "options": [
+      "Supporting tissue",
+      "Muscular tissue",
+      "Nervous tissue",
+      "Epithelial tissue"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 6 table: Epithelial tissue is found in skin and lining of tubes and organs."
+  },
+  {
+    "id": "c6_science_ch1_2_q126",
+    "qNum": 126,
+    "question": "Layers of flat cells that cover and protect plant parts are grouped to form",
+    "options": [
+      "Epidermal tissue",
+      "Photosynthetic tissue",
+      "Supporting tissue",
+      "Vascular tissue"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise A Q10 (p. 11) & p. 6 table: Epidermal tissue covers and protects the surface of leaves, stem, and roots."
+  },
+  {
+    "id": "c6_science_ch1_2_q127",
+    "qNum": 127,
+    "question": "Where is EPIDERMAL tissue found in a plant according to the table on page 6?",
+    "options": [
+      "Only inside vascular bundles",
+      "Inside the animal stomach",
+      "Surface of leaves, stem, and roots",
+      "Only inside the wood of roots"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 6 table: Epidermal tissue is found on the surface of leaves, stem, and roots."
+  },
+  {
+    "id": "c6_science_ch1_2_q128",
+    "qNum": 128,
+    "question": "Which plant tissue makes food and is found in green leaves?",
+    "options": [
+      "Photosynthetic tissue",
+      "Vascular tissue",
+      "Supporting tissue",
+      "Epidermal tissue"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 6 table: Photosynthetic tissue makes food and is found in green leaves."
+  },
+  {
+    "id": "c6_science_ch1_2_q129",
+    "qNum": 129,
+    "question": "Which plant tissue supports and strengthens the plant and is found in the wood of the stem and root?",
+    "options": [
+      "Epidermal tissue",
+      "Photosynthetic tissue",
+      "Vascular tissue",
+      "Supporting tissue"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 6 table: Supporting tissue supports and strengthens (wood of stem and root)."
+  },
+  {
+    "id": "c6_science_ch1_2_q130",
+    "qNum": 130,
+    "question": "What is the function and location of VASCULAR tissue in plants?",
+    "options": [
+      "Makes food; found in green leaves",
+      "Supports wood; found only in roots",
+      "Moves water and food; found in vascular bundles",
+      "Covers and protects; found on leaf surface"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 6 table: Vascular tissue moves water and food and is found in vascular bundles."
+  },
+  {
+    "id": "c6_science_ch1_2_q131",
+    "qNum": 131,
+    "question": "How many plant tissue groups are listed in the Plant Tissues table on page 6?",
+    "options": [
+      "Five",
+      "Four (Epidermal, Photosynthetic, Supporting, Vascular)",
+      "Two (Root and Leaf)",
+      "Three (Xylem, Phloem, Skin)"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 6 table lists 4 plant tissues: Epidermal, Photosynthetic, Supporting, and Vascular."
+  },
+  {
+    "id": "c6_science_ch1_2_q132",
+    "qNum": 132,
+    "question": "Which plant tissue has a protective covering role similar to animal epithelial tissue?",
+    "options": [
+      "Epidermal tissue",
+      "Vascular tissue",
+      "Supporting tissue",
+      "Photosynthetic tissue"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 6: Both animal epithelial tissue and plant epidermal tissue cover and protect surfaces."
+  },
+  {
+    "id": "c6_science_ch1_2_q133",
+    "qNum": 133,
+    "question": "Which of the following is NOT a plant tissue?",
+    "options": [
+      "Supporting tissue",
+      "Vascular tissue",
+      "Epidermal tissue",
+      "Connective tissue"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 6: Connective tissue is an animal tissue; the other three are plant tissues."
+  },
+  {
+    "id": "c6_science_ch1_2_q134",
+    "qNum": 134,
+    "question": "If a plant's vascular bundles were blocked, which function would be directly disrupted?",
+    "options": [
+      "Electrical signaling",
+      "Outer surface protection of the leaf",
+      "Movement of water and food through the plant",
+      "Woody strength of the trunk only"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 6: Vascular tissue in vascular bundles moves water and food."
+  },
+  {
+    "id": "c6_science_ch1_2_q135",
+    "qNum": 135,
+    "question": "In which part of a plant is SUPPORTING tissue located according to page 6?",
+    "options": [
+      "Surface of leaves only",
+      "Wood of stem and root",
+      "Flower petals",
+      "Green mesophyll only"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 6 table: Supporting tissue is found in the wood of stem and root."
+  },
+  {
+    "id": "c6_science_ch1_2_q136",
+    "qNum": 136,
+    "question": "Which plant tissue is richest in chloroplasts because its job is to make food?",
+    "options": [
+      "Photosynthetic tissue",
+      "Epidermal tissue",
+      "Vascular tissue",
+      "Supporting tissue"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 5–6: Photosynthetic tissue in green leaves makes food using chloroplasts."
+  },
+  {
+    "id": "c6_science_ch1_2_q137",
+    "qNum": 137,
+    "question": "What is formed when different tissues join together to perform a special job?",
+    "options": [
+      "A chromosome",
+      "A single cell",
+      "A ribosome",
+      "An organ"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 7: 'Tissues join with other tissues to form an organ. Different tissues of an organ work together to do a special job.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q138",
+    "qNum": 138,
+    "question": "Which four tissues join together to form the STOMACH according to Section 1.4 and Figure 1.4?",
+    "options": [
+      "Epidermal, vascular, supporting, and photosynthetic tissue",
+      "Bone, cartilage, skin, and hair",
+      "Epithelial tissue, muscle tissue, blood (connective) tissue, and nerve tissue",
+      "Only muscle tissue"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 7 & Figure 1.4: 'Epithelial tissue, muscle tissue, blood tissue and nerve tissue join to form an organ e.g. stomach.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q139",
+    "qNum": 139,
+    "question": "What is the special job of the stomach mentioned in Section 1.4?",
+    "options": [
+      "To filter urine",
+      "To digest food",
+      "To breathe air",
+      "To pump blood"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 7: 'For example, stomach is an organ to digest food.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q140",
+    "qNum": 140,
+    "question": "A group of organs working together to carry out a life process is called an:",
+    "options": [
+      "Organ system",
+      "Unicellular body",
+      "Organelle",
+      "Epithelial sheet"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 7: 'A group of organs work together to carry out a life process' (organ system)."
+  },
+  {
+    "id": "c6_science_ch1_2_q141",
+    "qNum": 141,
+    "question": "In Figure 1.4 (Stomach and its tissues), blood is classified under which broad animal tissue category?",
+    "options": [
+      "Muscular tissue",
+      "Nervous tissue",
+      "Epithelial tissue",
+      "Connective tissue"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 6–7: Blood is a connective tissue; Figure 1.4 shows connective tissue and blood alongside epithelial, muscle, and nervous tissues."
+  },
+  {
+    "id": "c6_science_ch1_2_q142",
+    "qNum": 142,
+    "question": "Why is the stomach classified as an ORGAN rather than a TISSUE?",
+    "options": [
+      "Because it is a single giant cell",
+      "Because it contains no blood vessels",
+      "Because it is made of several different types of tissues working together to digest food",
+      "Because it consists of only one type of cell"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 7: An organ combines different tissues working together for a special job."
+  },
+  {
+    "id": "c6_science_ch1_2_q143",
+    "qNum": 143,
+    "question": "In Figure 1.6, which organ is formed from heart muscle tissue?",
+    "options": [
+      "Lung",
+      "Heart",
+      "Stomach",
+      "Kidney"
+    ],
+    "answerIndex": 1,
+    "reason": "Figure 1.6 (p. 9): Heart muscle cell → Heart muscle tissue → Heart (Organ)."
+  },
+  {
+    "id": "c6_science_ch1_2_q144",
+    "qNum": 144,
+    "question": "Which tissue in the stomach wall contracts to churn and mix food?",
+    "options": [
+      "Muscle tissue",
+      "Nerve tissue",
+      "Epidermal tissue",
+      "Supporting tissue"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 6–7: Muscle tissue in the stomach (Figure 1.4) contracts to move/churn food."
+  },
+  {
+    "id": "c6_science_ch1_2_q145",
+    "qNum": 145,
+    "question": "Which tissue forms the inner protective and secretory lining of the stomach?",
+    "options": [
+      "Bone tissue",
+      "Cartilage",
+      "Vascular tissue",
+      "Epithelial tissue"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 6–7: Epithelial tissue covers, protects, and secretes in the stomach lining."
+  },
+  {
+    "id": "c6_science_ch1_2_q146",
+    "qNum": 146,
+    "question": "Imagine if you had no bones, what would happen to you?",
+    "options": [
+      "Wastes would increase in your blood",
+      "Your food would not digest",
+      "Your blood would have more carbon dioxide",
+      "You would be floppy"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise A Q6 (p. 10): Bones (skeletal system) provide structural support; without them, your body would be floppy."
+  },
+  {
+    "id": "c6_science_ch1_2_q147",
+    "qNum": 147,
+    "question": "Liver is a part of:",
+    "options": [
+      "Digestive system",
+      "Circulatory system",
+      "Respiratory system",
+      "Nervous system"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise A Q8 (p. 10) & Figure 1.5a (p. 7) & ETEA PET Ex-FATA (2021) #56: Liver is part of the digestive system."
+  },
+  {
+    "id": "c6_science_ch1_2_q148",
+    "qNum": 148,
+    "question": "Evaluate the textbook statement: 'Nervous system provides support and protection to the organism.'",
+    "options": [
+      "False — the excretory system supports the body",
+      "False — the skeletal system provides support and protection; the nervous system controls all body activities",
+      "True — brain and spinal cord digest food",
+      "True — nerves act as hard bones"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise B5 (p. 11) & p. 8: False — skeletal system supports/protects; nervous system controls all body activities."
+  },
+  {
+    "id": "c6_science_ch1_2_q149",
+    "qNum": 149,
+    "question": "How many major human organ systems are illustrated in Figures 1.5a and 1.5b?",
+    "options": [
+      "Ten",
+      "Four",
+      "Seven (Circulatory, Muscular, Digestive, Respiratory, Nervous, Excretory, Skeletal)",
+      "Five"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 7–8 & Exercise D3 (p. 11): Seven major human organ systems are presented."
+  },
+  {
+    "id": "c6_science_ch1_2_q150",
+    "qNum": 150,
+    "question": "If a student group builds a recycled model of the EXCRETORY system (Figure 1.5b, p. 8), which three labelled organs must they include?",
+    "options": [
+      "Heart, artery, and vein",
+      "Trachea, lung, and rib cage",
+      "Kidney, ureter, and bladder",
+      "Oesophagus, liver, and stomach"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 1.5b (p. 8) & ETEA PST Mardan (09-07-2025) #27: Excretory system = kidney, ureter, bladder."
+  },
+  {
+    "id": "c6_science_ch1_2_q151",
+    "qNum": 151,
+    "question": "How many bones make up the human skeletal system according to Section 1.5?",
+    "options": [
+      "306 bones",
+      "206 bones",
+      "260 bones",
+      "106 bones"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 7 & ETEA PET (27-03-2022) #43: 'In your body 206 bones make up the skeletal system.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q152",
+    "qNum": 152,
+    "question": "Which five components are labelled in the DIGESTIVE system diagram (Figure 1.5a, p. 7)?",
+    "options": [
+      "Oesophagus, liver, stomach, small intestine, and large intestine",
+      "Brain, spinal cord, nerve, oesophagus, and stomach",
+      "Heart, artery, vein, lung, and liver",
+      "Kidney, ureter, bladder, stomach, and liver"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 1.5a (p. 7): Digestive system labels = oesophagus, liver, stomach, small intestine, large intestine."
+  },
+  {
+    "id": "c6_science_ch1_2_q153",
+    "qNum": 153,
+    "question": "Which organ system controls ALL of the body activities (Figure 1.5b, p. 8)?",
+    "options": [
+      "Skeletal system",
+      "Muscular system",
+      "Excretory system",
+      "Nervous system"
+    ],
+    "answerIndex": 3,
+    "reason": "Figure 1.5b (p. 8): 'The nervous system controls all of the body activities.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q154",
+    "qNum": 154,
+    "question": "Which organ system provides oxygen to the blood and removes carbon dioxide (Figure 1.5b, p. 8)?",
+    "options": [
+      "Digestive system",
+      "Excretory system",
+      "Respiratory system",
+      "Circulatory system"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 1.5b (p. 8) & ETEA DM Mardan (08-07-2025) #58 verbatim: The respiratory system provides oxygen to blood and removes CO₂."
+  },
+  {
+    "id": "c6_science_ch1_2_q155",
+    "qNum": 155,
+    "question": "Which two muscles are labelled in the MUSCULAR system diagram (Figure 1.5a, p. 7)?",
+    "options": [
+      "Trachea and lung",
+      "Bicep muscle and tricep muscle",
+      "Skull and rib cage",
+      "Artery and vein"
+    ],
+    "answerIndex": 1,
+    "reason": "Figure 1.5a (p. 7): Bicep muscle and tricep muscle are labelled on the muscular system."
+  },
+  {
+    "id": "c6_science_ch1_2_q156",
+    "qNum": 156,
+    "question": "What does the CIRCULATORY system transport around the body via blood?",
+    "options": [
+      "Digested food, oxygen, carbon dioxide, waste material, and heat",
+      "Only solid bones and cartilage",
+      "Only air and mucus",
+      "Electrical impulses only"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 1.5a (p. 7): Circulatory system (heart, artery, vein) moves blood to transport digested food, O₂, CO₂, waste material, heat, etc."
+  },
+  {
+    "id": "c6_science_ch1_2_q157",
+    "qNum": 157,
+    "question": "What is another name for the 'trachea' given in the Respiratory system diagram (Figure 1.5b, p. 8)?",
+    "options": [
+      "Ureter",
+      "Artery",
+      "Food pipe",
+      "Windpipe"
+    ],
+    "answerIndex": 3,
+    "reason": "Figure 1.5b (p. 8): Label reads 'Trachea (windpipe)' and 'Lung'."
+  },
+  {
+    "id": "c6_science_ch1_2_q158",
+    "qNum": 158,
+    "question": "Which two protective bony structures are labelled on the SKELETAL system diagram (Figure 1.5b, p. 8)?",
+    "options": [
+      "Kidney and bladder",
+      "Bicep and tricep",
+      "Skull and rib cage",
+      "Brain and spinal cord"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 1.5b (p. 8): Skeletal system labels = Skull and Rib cage (supports body & protects delicate organs)."
+  },
+  {
+    "id": "c6_science_ch1_2_q159",
+    "qNum": 159,
+    "question": "Which three components are labelled in the CIRCULATORY system diagram (Figure 1.5a, p. 7)?",
+    "options": [
+      "Brain, spinal cord, and nerve",
+      "Heart, artery, and vein",
+      "Kidney, ureter, and bladder",
+      "Trachea, lung, and rib cage"
+    ],
+    "answerIndex": 1,
+    "reason": "Figure 1.5a (p. 7): Heart, artery, and vein."
+  },
+  {
+    "id": "c6_science_ch1_2_q160",
+    "qNum": 160,
+    "question": "Which three components are labelled in the NERVOUS system diagram (Figure 1.5b, p. 8)?",
+    "options": [
+      "Brain, spinal cord, and nerve",
+      "Skull, rib cage, and bicep",
+      "Liver, stomach, and intestine",
+      "Heart, artery, and vein"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 1.5b (p. 8): Brain, spinal cord, and nerve."
+  },
+  {
+    "id": "c6_science_ch1_2_q161",
+    "qNum": 161,
+    "question": "Which two organ systems work together directly to help the human body move (Figure 1.5a, p. 7)?",
+    "options": [
+      "Circulatory system and hair",
+      "Digestive system and excretory system",
+      "Respiratory system and skin only",
+      "Muscular system and skeletal system (bones)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 7: 'The muscular system works with bones to help the body move.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q162",
+    "qNum": 162,
+    "question": "What is the main function of the DIGESTIVE system (Figure 1.5a, p. 7)?",
+    "options": [
+      "Removes urine from the body",
+      "Pumps blood through veins",
+      "Breaks down food into simpler substances",
+      "Protects the brain"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 1.5a (p. 7): 'The digestive system breaks down food into simpler substances.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q163",
+    "qNum": 163,
+    "question": "Which organ system removes waste from the body using kidneys, ureters, and bladder?",
+    "options": [
+      "Digestive system",
+      "Excretory system",
+      "Skeletal system",
+      "Respiratory system"
+    ],
+    "answerIndex": 1,
+    "reason": "Figure 1.5b (p. 8): 'The excretory system removes waste from the body.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q164",
+    "qNum": 164,
+    "question": "Which organ–organ system pairing is INCORRECT?",
+    "options": [
+      "Ureter — Digestive system",
+      "Spinal cord — Nervous system",
+      "Trachea — Respiratory system",
+      "Artery — Circulatory system"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 1.5b (p. 8) & ETEA CT D.I. Khan (2022) #31: Ureter belongs to the EXCRETORY system, not digestive."
+  },
+  {
+    "id": "c6_science_ch1_2_q165",
+    "qNum": 165,
+    "question": "Which delicate internal organs are protected by the skull and rib cage?",
+    "options": [
+      "Kidneys (by skull) and liver (by femur)",
+      "Stomach (by skull) and bladder (by rib cage)",
+      "Skin (by skull) and nerves (by veins)",
+      "Brain (by skull) and heart/lungs (by rib cage)"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 7–8: The skeletal system (skull, rib cage) protects delicate internal organs."
+  },
+  {
+    "id": "c6_science_ch1_2_q166",
+    "qNum": 166,
+    "question": "Which blood vessels are labelled alongside the heart in the Circulatory system diagram (Figure 1.5a)?",
+    "options": [
+      "Oesophagus and nerve",
+      "Bicep and tricep",
+      "Artery and vein",
+      "Ureter and trachea"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 1.5a (p. 7): Heart, artery, and vein."
+  },
+  {
+    "id": "c6_science_ch1_2_q167",
+    "qNum": 167,
+    "question": "Which tube carries food from the throat down to the stomach in the Digestive system (Figure 1.5a)?",
+    "options": [
+      "Artery",
+      "Oesophagus",
+      "Trachea",
+      "Ureter"
+    ],
+    "answerIndex": 1,
+    "reason": "Figure 1.5a (p. 7): Oesophagus is labelled leading into the stomach."
+  },
+  {
+    "id": "c6_science_ch1_2_q168",
+    "qNum": 168,
+    "question": "Which organ stores urine before removal in the Excretory system (Figure 1.5b)?",
+    "options": [
+      "Bladder",
+      "Lung",
+      "Stomach",
+      "Heart"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 1.5b (p. 8): Excretory system = kidney, ureter, bladder."
+  },
+  {
+    "id": "c6_science_ch1_2_q169",
+    "qNum": 169,
+    "question": "What is the key functional difference between the Circulatory system and the Respiratory system?",
+    "options": [
+      "Circulatory removes urine; Respiratory moves bones",
+      "Both only protect the brain",
+      "Respiratory pumps blood; Circulatory digests food",
+      "Respiratory exchanges O₂ and CO₂ with blood; Circulatory moves blood to transport O₂, CO₂, food, wastes, and heat"
+    ],
+    "answerIndex": 3,
+    "reason": "Figures 1.5a & 1.5b (pp. 7–8): Respiratory supplies O₂/removes CO₂; Circulatory transports substances via blood."
+  },
+  {
+    "id": "c6_science_ch1_2_q170",
+    "qNum": 170,
+    "question": "One of the following is the correct pathway of organization.",
+    "options": [
+      "Cell → organ system → organ → tissue",
+      "Tissue → organ → cell → organ system",
+      "Organ system → cell → organ → tissue",
+      "Cell → tissue → organ → organ system"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise A Q7 (p. 10) & Figure 1.6 (p. 9): Cell → tissue → organ → organ system (→ organism)."
+  },
+  {
+    "id": "c6_science_ch1_2_q171",
+    "qNum": 171,
+    "question": "What is the HIGHEST (most complex) level of cellular organization shown at the base of the pyramid in Figure 1.6?",
+    "options": [
+      "Organ system",
+      "Organism (e.g., Human being)",
+      "Organ",
+      "Tissue"
+    ],
+    "answerIndex": 1,
+    "reason": "Figure 1.6 (p. 9): Cell → Tissue → Organ → Organ Systems → Organism (Human being)."
+  },
+  {
+    "id": "c6_science_ch1_2_q172",
+    "qNum": 172,
+    "question": "What is formed when all organ systems work together so a living being can survive on its own?",
+    "options": [
+      "A complex organism",
+      "An organelle",
+      "A cell membrane",
+      "A single tissue"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 9 (1.6 Organism): 'All organ systems work together to make a complex organism. An organism is able to survive on its own.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q173",
+    "qNum": 173,
+    "question": "In Figure 1.6 (Levels of organization), which example represents the 'Tissue' level?",
+    "options": [
+      "Circulatory system",
+      "Heart muscle cell",
+      "Heart",
+      "Heart muscle tissue"
+    ],
+    "answerIndex": 3,
+    "reason": "Figure 1.6 (p. 9): Heart muscle cell (Cell) → Heart muscle tissue (Tissue) → Heart (Organ) → Circulatory system (Organ System) → Human being (Organism)."
+  },
+  {
+    "id": "c6_science_ch1_2_q174",
+    "qNum": 174,
+    "question": "In Figure 1.6, which example represents the 'Organ Systems' level?",
+    "options": [
+      "Heart",
+      "Heart muscle tissue",
+      "Circulatory system",
+      "Human being"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 1.6 (p. 9): Circulatory system is the Organ Systems example."
+  },
+  {
+    "id": "c6_science_ch1_2_q175",
+    "qNum": 175,
+    "question": "How do all the organ systems of the human body work to maintain normal life processes?",
+    "options": [
+      "Only one system works at a time while others shut down",
+      "They work in coordination with each other",
+      "They compete against one another",
+      "Each system works completely independently without affecting others"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 8–9: 'All organ systems work in coordination with each other to perform the life processes.'"
+  },
+  {
+    "id": "c6_science_ch1_2_q176",
+    "qNum": 176,
+    "question": "Arranging from MOST COMPLEX to SIMPLEST, which order of biological organization is correct?",
+    "options": [
+      "Organism → Organ system → Organ → Tissue → Cell",
+      "Organism → Organ → Organ system → Cell → Tissue",
+      "Cell → Tissue → Organ → Organ system → Organism",
+      "Organ → Tissue → Organism → Cell → Organ system"
+    ],
+    "answerIndex": 0,
+    "reason": "Reverse of Figure 1.6 (p. 9): Organism → Organ system → Organ → Tissue → Cell."
+  },
+  {
+    "id": "c6_science_ch1_2_q177",
+    "qNum": 177,
+    "question": "Which level of organization comes immediately AFTER 'tissue' and immediately BEFORE 'organ system'?",
+    "options": [
+      "Cell",
+      "Organism",
+      "Organelle",
+      "Organ"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 9: Tissue → Organ → Organ system."
+  },
+  {
+    "id": "c6_science_ch1_2_q178",
+    "qNum": 178,
+    "question": "Applying the 5-level hierarchy to the digestive system, which sequence is correctly ordered?",
+    "options": [
+      "Digestive system → Stomach → Cell → Tissue → Human being",
+      "Human being → Cell → Tissue → Stomach → Digestive system",
+      "Stomach epithelial cell → Epithelial tissue → Stomach → Digestive system → Human being",
+      "Stomach → Epithelial tissue → Stomach cell → Human being → Digestive system"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 7 & 9: Cell → Tissue → Organ (Stomach) → Organ System (Digestive) → Organism (Human)."
+  },
+  {
+    "id": "c6_science_ch1_2_q179",
+    "qNum": 179,
+    "question": "Why is a single detached heart NOT considered an organism?",
+    "options": [
+      "Because a heart is a unicellular organism",
+      "Because an organism requires all organ systems working together to survive on its own",
+      "Because a heart has no cells",
+      "Because a heart is made of only one tissue"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 9: Only a complete organism with coordinated organ systems can survive on its own."
+  },
+  {
+    "id": "c6_science_ch1_2_q180",
+    "qNum": 180,
+    "question": "In Figure 1.6, which single cell is shown at the top of the organization pyramid?",
+    "options": [
+      "Heart muscle cell",
+      "Red blood cell",
+      "Nerve cell",
+      "Onion peel cell"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 1.6 (p. 9): Top of pyramid = Cell → Heart muscle cell."
+  },
+  {
+    "id": "c6_science_ch1_2_q181",
+    "qNum": 181,
+    "question": "Which statement is TRUE about levels of organization in multicellular organisms?",
+    "options": [
+      "Organ systems form organelles",
+      "Tissues can survive independently as organisms",
+      "Organs form cells, and cells form tissues",
+      "Cells form tissues, tissues form organs, organs form organ systems, and organ systems form an organism"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Point 4 (p. 9): Cells → tissues → organs → organ systems → organism."
+  },
+  {
+    "id": "c6_science_ch1_2_q182",
+    "qNum": 182,
+    "question": "Why do organisms reproduce, and what happens if a group of organisms is unable to reproduce?",
+    "options": [
+      "To convert vegetative parts into flowers; otherwise roots stop growing",
+      "To increase photosynthesis rate; otherwise leaves turn yellow",
+      "To produce new organisms so the group does not disappear from Earth; otherwise it becomes extinct/disappears",
+      "To absorb more soil water; otherwise stems become woody"
+    ],
+    "answerIndex": 2,
+    "reason": "Reproduction ensures continuation of a group of organisms; without it, the group disappears from Earth (pp. 14, 21)."
+  },
+  {
+    "id": "c6_science_ch1_2_q183",
+    "qNum": 183,
+    "question": "If all members of a plant species permanently lose the ability to reproduce, what will eventually happen to that species?",
+    "options": [
+      "It will produce more clones automatically",
+      "It will disappear from the Earth",
+      "It will turn into an underground stem",
+      "It will grow faster in winter"
+    ],
+    "answerIndex": 1,
+    "reason": "Reproduction prevents a group of organisms from disappearing from Earth (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q184",
+    "qNum": 184,
+    "question": "According to the 'Do you know?' box on page 14, which plant part is the ONLY reproductive part of a flowering plant?",
+    "options": [
+      "Flower",
+      "Root",
+      "Leaf",
+      "Stem"
+    ],
+    "answerIndex": 0,
+    "reason": "Plant parts are divided into the reproductive part (flower only) and vegetative parts (root, stem, leaves) (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q185",
+    "qNum": 185,
+    "question": "Which group of plant structures consists exclusively of vegetative parts?",
+    "options": [
+      "Pollen grain, stem, and ovule",
+      "Flower, pollen, and ovule",
+      "Seed, fruit, and flower",
+      "Root, stem, and leaves"
+    ],
+    "answerIndex": 3,
+    "reason": "Root, stem, and leaves are the vegetative parts of a plant (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q186",
+    "qNum": 186,
+    "question": "In how many main ways do plants reproduce according to Section 2.1?",
+    "options": [
+      "Three ways: sexual, budding, and grafting only",
+      "One way: sexual reproduction only",
+      "Two ways: sexual and asexual reproduction",
+      "Four ways: roots, stems, leaves, and seeds"
+    ],
+    "answerIndex": 2,
+    "reason": "Plants reproduce in two ways: sexual reproduction and asexual reproduction (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q187",
+    "qNum": 187,
+    "question": "All of the following are classified as vegetative parts of a plant EXCEPT:",
+    "options": [
+      "Stem",
+      "Flower",
+      "Leaf",
+      "Root"
+    ],
+    "answerIndex": 1,
+    "reason": "The flower is the reproductive part; root, stem, and leaf are vegetative parts (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q188",
+    "qNum": 188,
+    "question": "Which statement best defines reproduction in living organisms?",
+    "options": [
+      "The process of producing new organisms from their parents",
+      "The bending of a stem toward light",
+      "The breakdown of food to release energy",
+      "The transport of water through xylem"
+    ],
+    "answerIndex": 0,
+    "reason": "Reproduction is the process of producing new organisms from their parents (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q189",
+    "qNum": 189,
+    "question": "Which life process is specifically responsible for producing new organisms from their parents?",
+    "options": [
+      "Transpiration",
+      "Respiration",
+      "Excretion",
+      "Reproduction"
+    ],
+    "answerIndex": 3,
+    "reason": "Reproduction is the process of producing new organisms from their parents (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q190",
+    "qNum": 190,
+    "question": "A student lists four plant organs: root, leaf, flower, and stem. How many of these belong to the vegetative group?",
+    "options": [
+      "Two",
+      "Four",
+      "Three",
+      "One"
+    ],
+    "answerIndex": 2,
+    "reason": "Root, stem, and leaf (3 organs) are vegetative; only the flower is reproductive (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q191",
+    "qNum": 191,
+    "question": "The division of plant parts into reproductive and vegetative groups is based on whether a part:",
+    "options": [
+      "Stores water or stores starch",
+      "Produces gametes/seeds in flowers or supports non-sexual growth and vegetative propagation",
+      "Grows above ground or below ground only",
+      "Contains chlorophyll or lacks chlorophyll"
+    ],
+    "answerIndex": 1,
+    "reason": "Flowers carry out sexual reproduction; roots, stems, and leaves are vegetative parts (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q192",
+    "qNum": 192,
+    "question": "Why is reproduction considered essential for living organisms even though an individual plant can live without reproducing?",
+    "options": [
+      "It ensures the continuation of the species so the group does not vanish from Earth",
+      "It provides oxygen for cellular respiration",
+      "It directly supplies water from the roots to the leaves",
+      "It hardens the cell wall with cellulose"
+    ],
+    "answerIndex": 0,
+    "reason": "Reproduction ensures that a group of organisms does not disappear from Earth (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q193",
+    "qNum": 193,
+    "question": "If a plant loses all its flowers due to frost, which parts can still be used to propagate it asexually?",
+    "options": [
+      "Its ovules only",
+      "None — plants cannot reproduce without flowers",
+      "Its pollen grains only",
+      "Its vegetative parts (root, stem, or leaves)"
+    ],
+    "answerIndex": 3,
+    "reason": "Asexual propagation uses vegetative parts (root, stem, leaves) and does not need flowers (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q194",
+    "qNum": 194,
+    "question": "Which two major processes of plant reproduction are compared and contrasted in Unit 2?",
+    "options": [
+      "Evaporation and condensation",
+      "Photosynthesis and respiration",
+      "Sexual reproduction and asexual reproduction",
+      "Digestion and excretion"
+    ],
+    "answerIndex": 2,
+    "reason": "Unit 2 SLO 2 (p. 13): Compare and contrast sexual and asexual reproduction in plants."
+  },
+  {
+    "id": "c6_science_ch1_2_q195",
+    "qNum": 195,
+    "question": "Which one of the following is not a process involved in vegetative propagation?",
+    "options": [
+      "Cutting",
+      "Tuber",
+      "Runner",
+      "Fertilization"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact printed Exercise Q3 (p. 19): Fertilization is a sexual reproduction process, not vegetative propagation."
+  },
+  {
+    "id": "c6_science_ch1_2_q196",
+    "qNum": 196,
+    "question": "Sexual reproduction is a big advantage to a group of organisms because it provides a lot of",
+    "options": [
+      "variety in organisms.",
+      "identical organisms.",
+      "energy for organisms to survive.",
+      "similar copies of parents."
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Exercise Q4 (p. 19): Sexual reproduction provides variety in organisms."
+  },
+  {
+    "id": "c6_science_ch1_2_q197",
+    "qNum": 197,
+    "question": "In Exercise B (Match the Columns), 'Sexual reproduction' is matched with:",
+    "options": [
+      "Piece of stem, root or leaf",
+      "Formation of new organisms without gametes",
+      "Stems growing along the ground",
+      "Fertilization of gametes"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise B (p. 20) pairs Sexual reproduction with Fertilization of gametes."
+  },
+  {
+    "id": "c6_science_ch1_2_q198",
+    "qNum": 198,
+    "question": "Fertilization belongs to which type of plant reproduction rather than vegetative propagation?",
+    "options": [
+      "Natural vegetative propagation",
+      "Artificial vegetative propagation",
+      "Sexual reproduction",
+      "Budding"
+    ],
+    "answerIndex": 2,
+    "reason": "Fertilization is one of the five processes of sexual reproduction (pp. 14, 19)."
+  },
+  {
+    "id": "c6_science_ch1_2_q199",
+    "qNum": 199,
+    "question": "Which outcome makes sexual reproduction advantageous for a population of plants facing changing conditions?",
+    "options": [
+      "Elimination of flower formation",
+      "Creation of new varieties among offspring",
+      "Bypassing gamete fusion",
+      "Production of genetically identical clones"
+    ],
+    "answerIndex": 1,
+    "reason": "Sexual reproduction creates variety in organisms (pp. 15, 19)."
+  },
+  {
+    "id": "c6_science_ch1_2_q200",
+    "qNum": 200,
+    "question": "The fusion of male and female gametes to form a new organism is called:",
+    "options": [
+      "Fertilization (in sexual reproduction)",
+      "Cutting",
+      "Budding",
+      "Layering"
+    ],
+    "answerIndex": 0,
+    "reason": "Sexual reproduction involves fertilization (fusion) of male and female gametes (pp. 14, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q201",
+    "qNum": 201,
+    "question": "In flowering plants, where are the male gametes located?",
+    "options": [
+      "Inside the ovule",
+      "Along the leaf margin",
+      "Inside the rootstock",
+      "Inside the pollen grain"
+    ],
+    "answerIndex": 3,
+    "reason": "Male gametes are inside the pollen grain (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q202",
+    "qNum": 202,
+    "question": "In flowering plants, where are the female gametes present?",
+    "options": [
+      "In the tuber eye",
+      "In the runner node",
+      "In the ovule",
+      "In the pollen grain"
+    ],
+    "answerIndex": 2,
+    "reason": "Female gametes are present in the ovule (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q203",
+    "qNum": 203,
+    "question": "Which sequence correctly lists all five processes involved in sexual reproduction of plants?",
+    "options": [
+      "Fertilization -> gamete formation -> pollination -> seed dispersal -> budding",
+      "Gamete formation -> pollination -> fertilization -> seed formation -> seed dispersal",
+      "Pollination -> gamete formation -> seed dispersal -> fertilization -> seed formation",
+      "Seed formation -> germination -> cutting -> pollination -> fertilization"
+    ],
+    "answerIndex": 1,
+    "reason": "The 5 processes are gamete formation, pollination, fertilization, seed formation, and seed dispersal (pp. 14, 19)."
+  },
+  {
+    "id": "c6_science_ch1_2_q204",
+    "qNum": 204,
+    "question": "In which part of a flowering plant does sexual reproduction take place?",
+    "options": [
+      "Flowers",
+      "Roots",
+      "Underground stems",
+      "Leaf margins"
+    ],
+    "answerIndex": 0,
+    "reason": "Sexual reproduction takes place in flowers (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q205",
+    "qNum": 205,
+    "question": "In sexual reproduction of plants, which process directly precedes fertilization?",
+    "options": [
+      "Germination",
+      "Cutting",
+      "Seed dispersal",
+      "Pollination"
+    ],
+    "answerIndex": 3,
+    "reason": "Sequence: gamete formation -> pollination -> fertilization -> seed formation -> seed dispersal (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q206",
+    "qNum": 206,
+    "question": "Which of the following processes is ABSENT in asexual reproduction but present in sexual reproduction?",
+    "options": [
+      "Leaf-margin budding",
+      "Root formation from buds",
+      "Pollination and fertilization",
+      "Stem growth along ground"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point 1 (p. 19): Gamete formation, pollination, fertilization, seed formation, and seed dispersal are absent in asexual reproduction."
+  },
+  {
+    "id": "c6_science_ch1_2_q207",
+    "qNum": 207,
+    "question": "Compared to asexual reproduction, sexual reproduction produces offspring that are:",
+    "options": [
+      "Exact genetic clones of one parent",
+      "Genetically varied (new varieties)",
+      "Always formed without seeds",
+      "Always produced faster from stems"
+    ],
+    "answerIndex": 1,
+    "reason": "Sexual reproduction creates new varieties (pp. 15, 19)."
+  },
+  {
+    "id": "c6_science_ch1_2_q208",
+    "qNum": 208,
+    "question": "Which pair of structures directly supplies the male and female gametes for fertilization in a flower?",
+    "options": [
+      "Pollen grain and ovule",
+      "Bulb and tuber",
+      "Runner and bud",
+      "Rootstock and scion"
+    ],
+    "answerIndex": 0,
+    "reason": "Male gametes come from pollen grains and female gametes from ovules (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q209",
+    "qNum": 209,
+    "question": "In Figure 2.1 (Life Cycle of a Plant), what stage immediately follows seed formation to produce a new young plant?",
+    "options": [
+      "Grafting",
+      "Pollination",
+      "Layering",
+      "Germination"
+    ],
+    "answerIndex": 3,
+    "reason": "Figure 2.1 shows: pollen grain + ovule -> pollination -> fertilization -> seed -> germination (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q210",
+    "qNum": 210,
+    "question": "Which of the following is NOT one of the five named processes of sexual reproduction in plants?",
+    "options": [
+      "Gamete formation",
+      "Seed dispersal",
+      "Tissue culture",
+      "Pollination"
+    ],
+    "answerIndex": 2,
+    "reason": "Tissue culture is an artificial vegetative propagation method, not a sexual reproduction process (pp. 14, 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q211",
+    "qNum": 211,
+    "question": "In sexual reproduction of plants, what happens immediately after fertilization?",
+    "options": [
+      "Pollination",
+      "Seed formation",
+      "Layering",
+      "Gamete formation"
+    ],
+    "answerIndex": 1,
+    "reason": "Fertilization is followed by seed formation and then seed dispersal (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q212",
+    "qNum": 212,
+    "question": "In Figure 2.1 (Life Cycle of a Plant), the union of a pollen grain's male gamete with an ovule's female gamete is labeled as:",
+    "options": [
+      "Fertilization",
+      "Layering",
+      "Germination",
+      "Budding"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 2.1 shows pollination leading to fertilization of pollen grain and ovule (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q213",
+    "qNum": 213,
+    "question": "An onion plant produces a new plant without the formation of seeds. This type of reproduction is called",
+    "options": [
+      "budding.",
+      "fragmentation.",
+      "fission.",
+      "vegetative propagation."
+    ],
+    "answerIndex": 3,
+    "reason": "Exact printed Exercise Q5 (p. 19): Producing a new onion plant without seeds is vegetative propagation."
+  },
+  {
+    "id": "c6_science_ch1_2_q214",
+    "qNum": 214,
+    "question": "Two tulip fields are shown: Field A has all uniform orange tulips, while Field B has mixed-colour tulips. Which field is produced by asexual reproduction?",
+    "options": [
+      "Both fields equally",
+      "Neither field",
+      "Field A (uniform, identical orange tulips)",
+      "Field B (mixed-colour tulips)"
+    ],
+    "answerIndex": 2,
+    "reason": "Asexual reproduction produces identical clones (uniform tulip field); tested in ETEA DM Malakand Ph. 2 (2025) #22 (p. 15)."
+  },
+  {
+    "id": "c6_science_ch1_2_q215",
+    "qNum": 215,
+    "question": "In Exercise B (Match the Columns), 'Asexual reproduction' is matched with:",
+    "options": [
+      "Swollen underground stem with buds",
+      "Formation of new organisms without gametes",
+      "Fertilization of gametes",
+      "Underground stem with thick fleshy leaves"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise B (p. 20) matches Asexual reproduction with Formation of new organisms without gametes."
+  },
+  {
+    "id": "c6_science_ch1_2_q216",
+    "qNum": 216,
+    "question": "Which statement accurately differentiates sexual reproduction from asexual reproduction in plants?",
+    "options": [
+      "Sexual involves gametes, flowers, and seeds creating variety; asexual uses vegetative parts without seeds creating clones",
+      "Sexual uses roots and stems; asexual uses pollen and ovules",
+      "Sexual creates identical clones; asexual creates new varieties",
+      "Sexual requires one parent; asexual always requires two parents"
+    ],
+    "answerIndex": 0,
+    "reason": "Sexual reproduction involves gametes/flowers/seeds and creates variety; asexual uses vegetative parts and creates clones (pp. 14–15, 21)."
+  },
+  {
+    "id": "c6_science_ch1_2_q217",
+    "qNum": 217,
+    "question": "Which complete contrast holds between sexual and asexual reproduction in plants?",
+    "options": [
+      "Both require pollination and fertilization in flowers",
+      "Both produce only genetically identical clones",
+      "Sexual: no seeds, faster, clones; Asexual: seeds, slower, new varieties",
+      "Sexual: 2 gametes, pollination & fertilization, slower, new varieties; Asexual: no gametes/seeds, vegetative parts, faster, identical clones"
+    ],
+    "answerIndex": 3,
+    "reason": "Long Q D.1 (p. 21) contrasts sexual and asexual reproduction across gametes, seeds, speed, and variety (pp. 14–15, 18–19)."
+  },
+  {
+    "id": "c6_science_ch1_2_q218",
+    "qNum": 218,
+    "question": "According to the Teaching Point on page 14, vegetative propagation produces natural clones in the form of crops:",
+    "options": [
+      "Only in laboratory glass jars",
+      "Slowly, expensively, and with maximum water requirement",
+      "Quickly, easily, at low cost, and with less water requirement",
+      "Only through cross-pollination and seed dispersal"
+    ],
+    "answerIndex": 2,
+    "reason": "Teaching Point (p. 14): Vegetative propagation produces natural clones quickly, easily, at low cost, and with less water."
+  },
+  {
+    "id": "c6_science_ch1_2_q219",
+    "qNum": 219,
+    "question": "Asexual reproduction in plants from vegetative parts without flower or seed formation is also known as:",
+    "options": [
+      "Sexual fertilization",
+      "Vegetative propagation (or vegetative reproduction)",
+      "Binary fission",
+      "Seed germination"
+    ],
+    "answerIndex": 1,
+    "reason": "Asexual reproduction in plants is also called vegetative propagation (p. 14; ETEA PST Peshawar 15-05-2022 #43)."
+  },
+  {
+    "id": "c6_science_ch1_2_q220",
+    "qNum": 220,
+    "question": "A farmer grows a field of tulips in which every single flower has the exact same colour, shape, and height. These tulips were most likely produced by:",
+    "options": [
+      "Asexual reproduction (vegetative propagation)",
+      "Cross-pollination between different varieties",
+      "Seed dispersal by wind",
+      "Sexual reproduction by seeds"
+    ],
+    "answerIndex": 0,
+    "reason": "Uniform identical plants (clones) result from asexual reproduction (p. 15; ETEA DM Malakand Ph. 2 2025 #22)."
+  },
+  {
+    "id": "c6_science_ch1_2_q221",
+    "qNum": 221,
+    "question": "Which statement is TRUE about asexual reproduction in plants?",
+    "options": [
+      "It is a very slow process",
+      "Male gametes in pollen must fuse with female gametes in ovules",
+      "It always produces seeds inside fruits",
+      "New plants are formed without the fusion of male and female gametes"
+    ],
+    "answerIndex": 3,
+    "reason": "Asexual reproduction forms new organisms without gametes (pp. 14, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q222",
+    "qNum": 222,
+    "question": "Which feature is present in sexual reproduction but absent in asexual reproduction?",
+    "options": [
+      "Production of new plants from parents",
+      "Use of living plant cells",
+      "Seed formation after fertilization",
+      "Continuation of the species"
+    ],
+    "answerIndex": 2,
+    "reason": "Seed formation and fertilization occur only in sexual reproduction (pp. 14, 19)."
+  },
+  {
+    "id": "c6_science_ch1_2_q223",
+    "qNum": 223,
+    "question": "Which of the following is NOT true regarding asexual reproduction in plants?",
+    "options": [
+      "It uses vegetative parts like stems or leaves",
+      "It is a slow process",
+      "It requires only one parent",
+      "It produces identical clones"
+    ],
+    "answerIndex": 1,
+    "reason": "Asexual reproduction is a quick process, NOT slow (pp. 14, 18; ETEA PST Southern Districts 2025 #29)."
+  },
+  {
+    "id": "c6_science_ch1_2_q224",
+    "qNum": 224,
+    "question": "In agriculture, why are vegetative clones described as resource-efficient in the Teaching Point?",
+    "options": [
+      "They grow quickly and easily at low cost with less water requirement",
+      "They eliminate the need for roots",
+      "They require no soil or sunlight",
+      "They mutate into new species every season"
+    ],
+    "answerIndex": 0,
+    "reason": "Teaching Point (p. 14) notes quick, easy, low-cost growth with less water requirement."
+  },
+  {
+    "id": "c6_science_ch1_2_q225",
+    "qNum": 225,
+    "question": "Genetically identical organisms produced by asexual reproduction are called:",
+    "options": [
+      "Gametes",
+      "Ovules",
+      "Varieties",
+      "Clones"
+    ],
+    "answerIndex": 3,
+    "reason": "Clones are genetically identical organisms produced by asexual reproduction (pp. 14–15)."
+  },
+  {
+    "id": "c6_science_ch1_2_q226",
+    "qNum": 226,
+    "question": "What are the two main types of asexual (vegetative) propagation in plants?",
+    "options": [
+      "Pollination and fertilization",
+      "Seed and fruit",
+      "Natural and artificial",
+      "Sexual and asexual"
+    ],
+    "answerIndex": 2,
+    "reason": "Asexual propagation has two main types: natural and artificial (p. 15)."
+  },
+  {
+    "id": "c6_science_ch1_2_q227",
+    "qNum": 227,
+    "question": "Which two structures are NOT required for asexual reproduction in plants?",
+    "options": [
+      "Cells and nuclei",
+      "Flowers and seeds",
+      "Roots and stems",
+      "Buds and leaves"
+    ],
+    "answerIndex": 1,
+    "reason": "Asexual reproduction does not require flower or seed formation (pp. 14–15)."
+  },
+  {
+    "id": "c6_science_ch1_2_q228",
+    "qNum": 228,
+    "question": "When a new rose or onion plant grows from a stem or bulb without any seed formation, the process is:",
+    "options": [
+      "Vegetative propagation",
+      "Sexual reproduction",
+      "Pollination",
+      "Seed dispersal"
+    ],
+    "answerIndex": 0,
+    "reason": "Growing new plants from vegetative parts without seeds is vegetative propagation (pp. 14, 19)."
+  },
+  {
+    "id": "c6_science_ch1_2_q229",
+    "qNum": 229,
+    "question": "If a tulip field displays red, yellow, purple, and white flowers side by side from a single planting, it was most likely grown by:",
+    "options": [
+      "Leaf cutting",
+      "Grafting",
+      "Asexual reproduction (bulbs)",
+      "Sexual reproduction (seeds)"
+    ],
+    "answerIndex": 3,
+    "reason": "Sexual reproduction creates new varieties (mixed colours), unlike asexual cloning (p. 15)."
+  },
+  {
+    "id": "c6_science_ch1_2_q230",
+    "qNum": 230,
+    "question": "How many parents are required for asexual reproduction in plants?",
+    "options": [
+      "Zero parents",
+      "Two parents of different species",
+      "Only one parent",
+      "Three parents"
+    ],
+    "answerIndex": 2,
+    "reason": "Asexual reproduction requires only one parent and no gametes (pp. 18, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q231",
+    "qNum": 231,
+    "question": "Which plant parts are used in vegetative propagation instead of flowers?",
+    "options": [
+      "Pollen grains and ovules",
+      "Root, stem, and leaves",
+      "Sepals and petals",
+      "Seeds and fruits"
+    ],
+    "answerIndex": 1,
+    "reason": "Vegetative propagation forms new plants from roots, stems, or leaves (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q232",
+    "qNum": 232,
+    "question": "Which statement correctly pairs each reproduction mode with its genetic outcome?",
+    "options": [
+      "Asexual -> clones; Sexual -> new varieties",
+      "Asexual -> gametes; Sexual -> buds",
+      "Asexual -> seeds; Sexual -> runners",
+      "Asexual -> new varieties; Sexual -> clones"
+    ],
+    "answerIndex": 0,
+    "reason": "Asexual reproduction produces clones; sexual reproduction creates new varieties (p. 15)."
+  },
+  {
+    "id": "c6_science_ch1_2_q233",
+    "qNum": 233,
+    "question": "Which of the following is NOT listed as an advantage of natural clones in the Teaching Point on page 14?",
+    "options": [
+      "Less water requirement",
+      "Quick and easy production",
+      "Low cost",
+      "Produces genetically different varieties"
+    ],
+    "answerIndex": 3,
+    "reason": "Clones are genetically identical, not different varieties (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q234",
+    "qNum": 234,
+    "question": "Asexual reproduction in plants is also called:",
+    "options": [
+      "Pollination only",
+      "Fertilization only",
+      "Both vegetative reproduction and vegetative propagation",
+      "Seed dispersal only"
+    ],
+    "answerIndex": 2,
+    "reason": "Tested verbatim in ETEA PST Peshawar (15-05-2022) #43 (p. 14)."
+  },
+  {
+    "id": "c6_science_ch1_2_q235",
+    "qNum": 235,
+    "question": "Why are all banana plants in a clonal plantation genetically identical to the parent plant?",
+    "options": [
+      "They grew from the same type of soil",
+      "They were produced by asexual (vegetative) propagation without gamete fusion",
+      "They received the same amount of sunlight",
+      "They were pollinated by the same bee"
+    ],
+    "answerIndex": 1,
+    "reason": "Asexual propagation produces genetically identical clones (pp. 15, 18)."
+  },
+  {
+    "id": "c6_science_ch1_2_q236",
+    "qNum": 236,
+    "question": "According to Key Point 2, vegetative propagation is a type of asexual reproduction that increases the number of identical plants in a:",
+    "options": [
+      "Short time",
+      "Seed-dependent cycle",
+      "Very long time",
+      "10-year cycle only"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Point 2 (p. 19): Vegetative propagation increases identical plants in a short time."
+  },
+  {
+    "id": "c6_science_ch1_2_q237",
+    "qNum": 237,
+    "question": "In Exercise B (Match the Columns), 'Plantlets' is matched with:",
+    "options": [
+      "Stems growing along the ground",
+      "Swollen underground stem with buds",
+      "Piece of stem, root or leaf",
+      "Buds at margins of leaves"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise B (p. 20) matches Plantlets with Buds at margins of leaves (see note #4)."
+  },
+  {
+    "id": "c6_science_ch1_2_q238",
+    "qNum": 238,
+    "question": "What is a bud, and what structures can grow from buds?",
+    "options": [
+      "A male gamete inside pollen; it grows into an ovule",
+      "A ring of bark removed during layering; it grows into a scion",
+      "A small swelling on a plant; it can grow into new branches, leaves, or flowers (and roots/shoots in vegetative propagation)",
+      "A thick underground root; it grows only into seeds"
+    ],
+    "answerIndex": 2,
+    "reason": "DO YOU KNOW? (p. 15) & Exercise C Q3 (p. 21): A bud is a small swelling that grows into branches, leaves, flowers, or new roots/shoots."
+  },
+  {
+    "id": "c6_science_ch1_2_q239",
+    "qNum": 239,
+    "question": "Small plantlets that develop from buds along the margins of juicy leaves are characteristic of:",
+    "options": [
+      "Strawberry",
+      "Air plant (Zakhm-e-Hayat)",
+      "Onion",
+      "Potato"
+    ],
+    "answerIndex": 1,
+    "reason": "Air plant ('Zakhm-e-Hayat') forms buds/plantlets at the margins of its juicy leaves (pp. 15, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q240",
+    "qNum": 240,
+    "question": "During vegetative propagation, what two main structures grow directly from a bud to form a complete new plant?",
+    "options": [
+      "Roots and shoots",
+      "Pollen grains and ovules",
+      "Fruits and seeds",
+      "Petals and sepals"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p. 15): In vegetative propagation, roots and shoots grow from buds to form new plants."
+  },
+  {
+    "id": "c6_science_ch1_2_q241",
+    "qNum": 241,
+    "question": "What is the local name mentioned in the textbook for the Air plant that reproduces by leaf-margin budding?",
+    "options": [
+      "Neem",
+      "Kikar",
+      "Shisham",
+      "Zakhm-e-Hayat"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 2.4 (p. 15) explicitly calls the Air plant 'Zakhm-e-Hayat'."
+  },
+  {
+    "id": "c6_science_ch1_2_q242",
+    "qNum": 242,
+    "question": "Which list contains ALL FOUR natural vegetative propagation methods taught in Unit 2?",
+    "options": [
+      "Cutting, bulbs, grafting, and runners",
+      "Cutting, layering, grafting, and tissue culture",
+      "Budding, bulbs, tuber, and runners",
+      "Pollination, fertilization, germination, and dispersal"
+    ],
+    "answerIndex": 2,
+    "reason": "Natural methods = budding, bulbs, tuber, and runners (pp. 15–16, 19)."
+  },
+  {
+    "id": "c6_science_ch1_2_q243",
+    "qNum": 243,
+    "question": "Where are the vegetative buds located on the Air plant shown in Figure 2.2?",
+    "options": [
+      "Underground at the base of the root",
+      "At the margins (edges) of its juicy leaves",
+      "Inside the flower petals",
+      "Along horizontal stems creeping on soil"
+    ],
+    "answerIndex": 1,
+    "reason": "Figure 2.2 shows buds/plantlets along the margins of Air plant leaves (p. 15)."
+  },
+  {
+    "id": "c6_science_ch1_2_q244",
+    "qNum": 244,
+    "question": "A small swelling on a plant that can develop into new branches, leaves, flowers, or new plants is called a:",
+    "options": [
+      "Bud",
+      "Scion",
+      "Pollen grain",
+      "Ovule"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p. 15): A bud is a small swelling that can grow into branches, leaves, flowers, or new plants."
+  },
+  {
+    "id": "c6_science_ch1_2_q245",
+    "qNum": 245,
+    "question": "If a juicy leaf of Zakhm-e-Hayat (Air plant) falls onto moist soil, how do new plants arise from it?",
+    "options": [
+      "The leaf requires pollination by insects",
+      "The leaf releases seeds from its veins",
+      "The leaf forms an underground onion bulb",
+      "Each bud along the leaf margin develops into a new plant"
+    ],
+    "answerIndex": 3,
+    "reason": "Each leaf-margin bud develops into a new plant (p. 15)."
+  },
+  {
+    "id": "c6_science_ch1_2_q246",
+    "qNum": 246,
+    "question": "A bud can normally grow into all of the following structures EXCEPT:",
+    "options": [
+      "New branches",
+      "New leaves",
+      "Pollen grains directly without a flower",
+      "New flowers"
+    ],
+    "answerIndex": 2,
+    "reason": "A bud grows into new branches, leaves, or flowers (and roots/shoots in vegetative propagation) (p. 15)."
+  },
+  {
+    "id": "c6_science_ch1_2_q247",
+    "qNum": 247,
+    "question": "Air plant (Zakhm-e-Hayat) propagates naturally using which vegetative organ?",
+    "options": [
+      "Root",
+      "Leaf",
+      "Flower",
+      "Underground stem"
+    ],
+    "answerIndex": 1,
+    "reason": "Buds grow at the margins of its juicy leaves (p. 15)."
+  },
+  {
+    "id": "c6_science_ch1_2_q248",
+    "qNum": 248,
+    "question": "Why is budding in Air plant classified as natural rather than artificial vegetative propagation?",
+    "options": [
+      "It occurs naturally on the leaf margins without human intervention",
+      "It produces seeds inside the leaf",
+      "It requires grafting a scion onto a rootstock",
+      "It involves bending a branch and removing bark"
+    ],
+    "answerIndex": 0,
+    "reason": "Natural propagation occurs without human action (pp. 15, 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q249",
+    "qNum": 249,
+    "question": "What type of leaves does the Air plant (Zakhm-e-Hayat) have?",
+    "options": [
+      "Needle-like leaves without buds",
+      "Underground papery scales",
+      "Dry woody spines",
+      "Juicy leaves with buds along their margins"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 2.4 (p. 15): Juicy leaf plants like Air plant ('Zakhm-e-Hayat') have buds at leaf margins."
+  },
+  {
+    "id": "c6_science_ch1_2_q250",
+    "qNum": 250,
+    "question": "In Unit 2, which natural propagation method uses leaf margins rather than underground or creeping stems?",
+    "options": [
+      "Tuber (in potato)",
+      "Runner (in strawberry)",
+      "Budding (in Air plant / Zakhm-e-Hayat)",
+      "Bulb (in onion)"
+    ],
+    "answerIndex": 2,
+    "reason": "Air plant reproduces by buds at the margins of its leaves (p. 15)."
+  },
+  {
+    "id": "c6_science_ch1_2_q251",
+    "qNum": 251,
+    "question": "Tulips, lilies and onions can be reproduced by",
+    "options": [
+      "bulbs.",
+      "tubers.",
+      "cuttings.",
+      "runners."
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Exercise Q6 (p. 19): Tulips, lilies, and onions reproduce by bulbs (ETEA DM 04-07-2021 #78)."
+  },
+  {
+    "id": "c6_science_ch1_2_q252",
+    "qNum": 252,
+    "question": "In Exercise B (Match the Columns), 'Bulb' is matched with:",
+    "options": [
+      "Underground stem with thick fleshy leaves",
+      "Swollen underground stem with buds",
+      "Stems growing along the ground",
+      "Buds at margins of leaves"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise B (p. 20) matches Bulb with Underground stem with thick fleshy leaves."
+  },
+  {
+    "id": "c6_science_ch1_2_q253",
+    "qNum": 253,
+    "question": "Which group of plants reproduces naturally by underground bulbs?",
+    "options": [
+      "Air plant, mint, and banana",
+      "Peaches, plums, and apricots",
+      "Potatoes, roses, and strawberries",
+      "Tulips, lilies, daffodils, and onions"
+    ],
+    "answerIndex": 3,
+    "reason": "Tulips, lilies, daffodils, and onions reproduce by bulbs (p. 19; ETEA DM 04-07-2021 #78)."
+  },
+  {
+    "id": "c6_science_ch1_2_q254",
+    "qNum": 254,
+    "question": "What is the main function of the thick, fleshy leaves of an onion bulb?",
+    "options": [
+      "To form a graft union",
+      "To store food for the developing buds",
+      "To perform pollination",
+      "To creep horizontally along the soil surface"
+    ],
+    "answerIndex": 1,
+    "reason": "A bulb is an underground stem with thick, fleshy leaves that store food (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q255",
+    "qNum": 255,
+    "question": "Botanically, an onion bulb is a modified:",
+    "options": [
+      "Swollen taproot with eyes",
+      "Underground stem with thick, fleshy leaves",
+      "Horizontal above-ground runner",
+      "Juicy aerial leaf"
+    ],
+    "answerIndex": 1,
+    "reason": "A bulb is a type of underground stem with thick, fleshy leaves that store food (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q256",
+    "qNum": 256,
+    "question": "How does an onion bulb produce new onion plants?",
+    "options": [
+      "It produces smaller buds that grow into new plants",
+      "It bends its branches into a soil mound",
+      "It fuses pollen and ovules underground",
+      "It releases airborne spores from its leaves"
+    ],
+    "answerIndex": 0,
+    "reason": "A bulb produces smaller buds that grow into new plants (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q257",
+    "qNum": 257,
+    "question": "Which of the following is an underground stem surrounded by thick, fleshy food-storing leaves?",
+    "options": [
+      "Rose cutting",
+      "Potato tuber",
+      "Strawberry runner",
+      "Onion bulb"
+    ],
+    "answerIndex": 3,
+    "reason": "An onion bulb is an underground stem with thick fleshy leaves that store food (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q258",
+    "qNum": 258,
+    "question": "Which of the following plants does NOT reproduce by bulbs?",
+    "options": [
+      "Onion",
+      "Tulip",
+      "Potato",
+      "Lily"
+    ],
+    "answerIndex": 2,
+    "reason": "Potato reproduces by tubers; onion, tulip, and lily reproduce by bulbs (pp. 16, 19)."
+  },
+  {
+    "id": "c6_science_ch1_2_q259",
+    "qNum": 259,
+    "question": "How does a bulb (onion) differ from a tuber (potato)?",
+    "options": [
+      "A bulb is a root; a tuber is a leaf",
+      "A bulb has thick fleshy food-storing leaves around an underground stem; a tuber is a swollen underground stem with eyes",
+      "A bulb is artificial; a tuber is natural",
+      "A bulb grows above ground; a tuber grows underwater"
+    ],
+    "answerIndex": 1,
+    "reason": "Bulb = underground stem with thick fleshy leaves; tuber = swollen underground stem with buds/eyes (pp. 16, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q260",
+    "qNum": 260,
+    "question": "Figure 2.3 in Unit 2 illustrates natural vegetative propagation using which plant?",
+    "options": [
+      "Onion bulbs",
+      "Air plant leaves",
+      "Potato tuber",
+      "Strawberry runner"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 2.3 is titled 'Onion Bulbs' (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q261",
+    "qNum": 261,
+    "question": "A gardener plants a single onion bulb in moist soil and later harvests several closely clustered onions. These new onions developed from:",
+    "options": [
+      "Seeds formed inside the fleshy leaves",
+      "Runners spreading along the ground",
+      "Stem cuttings dipped in water",
+      "Smaller buds produced by the parent bulb"
+    ],
+    "answerIndex": 3,
+    "reason": "Bulbs produce smaller buds that grow into new plants (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q262",
+    "qNum": 262,
+    "question": "Daffodils, tulips, and lilies are ornamental flowers commonly propagated by:",
+    "options": [
+      "Grafting",
+      "Layering",
+      "Bulbs",
+      "Runners"
+    ],
+    "answerIndex": 2,
+    "reason": "Tulips, lilies, daffodils, and onions reproduce by bulbs (p. 19; ETEA DM 04-07-2021 #78)."
+  },
+  {
+    "id": "c6_science_ch1_2_q263",
+    "qNum": 263,
+    "question": "Which part of an onion bulb stores food to nourish the new buds?",
+    "options": [
+      "Flower petals",
+      "Thick, fleshy leaves",
+      "Thin woody bark",
+      "Aerial runners"
+    ],
+    "answerIndex": 1,
+    "reason": "An onion bulb has thick, fleshy leaves that store food (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q264",
+    "qNum": 264,
+    "question": "A potato can be grown from its seeds, but mostly farmers cut pieces of potato tubers and bury them in soil because",
+    "options": [
+      "it needs more water.",
+      "it is a quick way of producing plants.",
+      "potato pieces are useless.",
+      "it is the habit of farmers."
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise Q1 (p. 19): Burying cut potato tuber pieces is a quick way of producing plants."
+  },
+  {
+    "id": "c6_science_ch1_2_q265",
+    "qNum": 265,
+    "question": "A stem is the part of a shoot system which grows in the air. Sometimes stem can be underground in plants like",
+    "options": [
+      "rose and jasmine.",
+      "mango and orange.",
+      "strawberry and mint.",
+      "potato and onion."
+    ],
+    "answerIndex": 3,
+    "reason": "Exact printed Exercise Q7 (p. 20): Potato (tuber) and onion (bulb) have underground stems."
+  },
+  {
+    "id": "c6_science_ch1_2_q266",
+    "qNum": 266,
+    "question": "Potato tubers have depressions called eyes. If a piece is without an eye it will not grow into a new plant because eyes",
+    "options": [
+      "have seeds.",
+      "have buds.",
+      "can grow branches.",
+      "can grow roots."
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise Q8 (p. 20): Potato eyes have buds needed to grow into a new plant."
+  },
+  {
+    "id": "c6_science_ch1_2_q267",
+    "qNum": 267,
+    "question": "In Exercise B (Match the Columns), 'Tuber' is matched with:",
+    "options": [
+      "Underground stem with thick fleshy leaves",
+      "Stems growing along the ground",
+      "Swollen underground stem with buds",
+      "Buds at margins of leaves"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise B (p. 20) matches Tuber with Swollen underground stem with buds."
+  },
+  {
+    "id": "c6_science_ch1_2_q268",
+    "qNum": 268,
+    "question": "Why do we seldom see potato seeds while seeing plenty of potatoes in the market?",
+    "options": [
+      "Because farmers mostly propagate potatoes vegetatively by planting cut tuber pieces (eyes/buds), which is faster and easier than growing from seeds",
+      "Because potato tubers are actually roots that never form stems",
+      "Because potato seeds are eaten as bulbs",
+      "Because potato plants cannot ever produce flowers"
+    ],
+    "answerIndex": 0,
+    "reason": "Farmers propagate potatoes vegetatively from tuber pieces because it is quicker and easier than using seeds (pp. 16, 19, 21)."
+  },
+  {
+    "id": "c6_science_ch1_2_q269",
+    "qNum": 269,
+    "question": "Why do farmers prefer planting cut potato tuber pieces over potato seeds?",
+    "options": [
+      "Tubers cannot grow in soil",
+      "Potato tubers require more water",
+      "Potato seeds produce identical clones",
+      "It produces new potato plants much more quickly"
+    ],
+    "answerIndex": 3,
+    "reason": "Growing potatoes from tuber pieces is a quick way of producing plants (p. 19)."
+  },
+  {
+    "id": "c6_science_ch1_2_q270",
+    "qNum": 270,
+    "question": "Both potato and onion are similar in that their reproductive vegetative structure is a modified:",
+    "options": [
+      "Above-ground runner",
+      "Taproot",
+      "Underground stem",
+      "Juicy leaf"
+    ],
+    "answerIndex": 2,
+    "reason": "Both potato (tuber) and onion (bulb) are underground stems (pp. 16, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q271",
+    "qNum": 271,
+    "question": "What are the small depressions on the surface of a potato tuber called, and what do they contain?",
+    "options": [
+      "Bulbs; they contain ovules",
+      "Eyes; they contain buds",
+      "Scions; they contain pollen",
+      "Nodes; they contain seeds"
+    ],
+    "answerIndex": 1,
+    "reason": "Depressions on potato tubers are called eyes, and each eye contains a bud (pp. 16, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q272",
+    "qNum": 272,
+    "question": "A swollen, underground stem whose buds can be cut and planted to grow new plants is called a:",
+    "options": [
+      "Tuber",
+      "Scion",
+      "Bulb",
+      "Runner"
+    ],
+    "answerIndex": 0,
+    "reason": "A tuber is a swollen underground stem with buds (pp. 16, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q273",
+    "qNum": 273,
+    "question": "Can a potato plant theoretically be grown from seeds, even though farmers rarely do so?",
+    "options": [
+      "No, potato is completely seedless like banana",
+      "No, potatoes only reproduce by grafting",
+      "Yes, and seeds are faster than tubers",
+      "Yes, but planting tuber pieces is preferred because it is much quicker"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise A Q1 (p. 19) & C Q4 (p. 21): A potato can be grown from seeds, but farmers use tuber pieces for speed."
+  },
+  {
+    "id": "c6_science_ch1_2_q274",
+    "qNum": 274,
+    "question": "In Figure 2.4 (Potato tuber), the sprouting structure labeled on the potato surface is a:",
+    "options": [
+      "Rootstock",
+      "Ovule",
+      "Bud",
+      "Runner"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 2.4 labels the sprouting depression on the potato tuber as 'Bud' (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q275",
+    "qNum": 275,
+    "question": "Why is a potato classified as a stem rather than a root?",
+    "options": [
+      "It produces pollen grains",
+      "It is a swollen underground stem bearing buds (eyes) that can grow into new shoots",
+      "It grows above the ground in the air",
+      "It has thick fleshy leaves like an onion"
+    ],
+    "answerIndex": 1,
+    "reason": "A potato tuber is a swollen underground stem with buds (eyes) (pp. 16, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q276",
+    "qNum": 276,
+    "question": "A farmer cuts one potato into four pieces, ensuring each piece has at least one eye, and plants them. What will happen?",
+    "options": [
+      "Each piece can grow into a new potato plant identical to the parent",
+      "Only one piece can grow because seeds are needed",
+      "None will grow because potatoes must be planted whole",
+      "Four completely different potato varieties will emerge"
+    ],
+    "answerIndex": 0,
+    "reason": "Each bud (eye) on a cut potato piece can grow into a new clonal plant (pp. 16, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q277",
+    "qNum": 277,
+    "question": "Which pair of plants does NOT have underground stems?",
+    "options": [
+      "Onion and tulip",
+      "Potato and lily",
+      "Potato and onion",
+      "Strawberry and mint"
+    ],
+    "answerIndex": 3,
+    "reason": "Strawberry and mint have runners along the ground; potato and onion have underground stems (pp. 16, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q278",
+    "qNum": 278,
+    "question": "A student plants a thick slice of potato that has no eyes on its skin. After two weeks in moist soil, why does no shoot appear?",
+    "options": [
+      "Because eyes contain the pollen grains",
+      "Because potato skin blocks water absorption",
+      "Because there is no bud present on the piece to develop into roots and shoots",
+      "Because potatoes only sprout in darkness"
+    ],
+    "answerIndex": 2,
+    "reason": "Without an eye (bud), a potato piece cannot grow into a new plant (p. 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q279",
+    "qNum": 279,
+    "question": "Potato reproduces naturally by which type of vegetative structure?",
+    "options": [
+      "Bulb (fleshy-leaf stem)",
+      "Tuber (swollen underground stem)",
+      "Runner (surface stem)",
+      "Leaf margin plantlet"
+    ],
+    "answerIndex": 1,
+    "reason": "Potato reproduces by a tuber, which is a swollen underground stem (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q280",
+    "qNum": 280,
+    "question": "Most potatoes sold in markets are genetically identical clones of parent plants because they are raised from:",
+    "options": [
+      "Tuber pieces (vegetative propagation)",
+      "Wind-dispersed seeds",
+      "Grafted scions",
+      "Cross-pollinated flowers"
+    ],
+    "answerIndex": 0,
+    "reason": "Tubers propagate potatoes asexually as clones (pp. 15–16, 21)."
+  },
+  {
+    "id": "c6_science_ch1_2_q281",
+    "qNum": 281,
+    "question": "If a farmer wants to plant 20 new potato plants from 4 large potatoes, what must each cut piece contain?",
+    "options": [
+      "A piece of rootstock",
+      "At least one seed",
+      "A ring of removed bark",
+      "At least one eye (bud)"
+    ],
+    "answerIndex": 3,
+    "reason": "Each cut piece of potato tuber must have an eye (bud) to grow into a new plant (pp. 16, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q282",
+    "qNum": 282,
+    "question": "In a potato tuber, each 'eye' is actually a depression containing a:",
+    "options": [
+      "Seed",
+      "Rootstock",
+      "Bud",
+      "Ovule"
+    ],
+    "answerIndex": 2,
+    "reason": "Potato eyes are depressions that contain buds (pp. 16, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q283",
+    "qNum": 283,
+    "question": "In Exercise B (Match the Columns), 'Runner' is matched with:",
+    "options": [
+      "Underground stem with thick fleshy leaves",
+      "Stems growing along the ground",
+      "Piece of stem, root or leaf",
+      "Swollen underground stem with buds"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise B (p. 20) matches Runner with Stems growing along the ground."
+  },
+  {
+    "id": "c6_science_ch1_2_q284",
+    "qNum": 284,
+    "question": "Which plant is the textbook's primary example of natural vegetative propagation by runners?",
+    "options": [
+      "Strawberry",
+      "Air plant",
+      "Onion",
+      "Potato"
+    ],
+    "answerIndex": 0,
+    "reason": "Strawberry reproduces by runners (p. 16; ETEA PST Bannu-Kohat 22-05-2022 #89; CT Malakand+Dir 04-06-2022 #23)."
+  },
+  {
+    "id": "c6_science_ch1_2_q285",
+    "qNum": 285,
+    "question": "What are runners in vegetative propagation?",
+    "options": [
+      "Swollen underground stems that store starch",
+      "Thick fleshy underground leaves",
+      "Cut branches dipped in water",
+      "Plant stems that grow horizontally along the ground and bear buds forming new plants"
+    ],
+    "answerIndex": 3,
+    "reason": "Runners are plant stems that grow along the ground; buds along runners form new plants (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q286",
+    "qNum": 286,
+    "question": "In Figure 2.5 (Runner of strawberry), what are the four labeled parts?",
+    "options": [
+      "Pollen grain, Ovule, Seed, and Germination",
+      "Tuber, Eye, Bud, and Bulb",
+      "Mother Plant, Runner, Daughter Plant, and Roots",
+      "Scion, Stock, Graft union, and Wrapped"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 2.5 labels: Mother Plant, Runner, Daughter Plant, and Roots (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q287",
+    "qNum": 287,
+    "question": "Besides strawberry, which other plant mentioned in Unit 2 spreads via creeping surface stems (runners)?",
+    "options": [
+      "Mango",
+      "Mint",
+      "Onion",
+      "Potato"
+    ],
+    "answerIndex": 1,
+    "reason": "Strawberry and mint are paired in Exercise A Q7 (p. 20) as non-underground creeping stems (runners)."
+  },
+  {
+    "id": "c6_science_ch1_2_q288",
+    "qNum": 288,
+    "question": "Where do new daughter strawberry plants grow along a runner?",
+    "options": [
+      "From buds along the runner of the parent plant",
+      "From underground bulbs beneath the runner",
+      "From leaf margins of the mother plant",
+      "From graft unions on the stem"
+    ],
+    "answerIndex": 0,
+    "reason": "New strawberry plants grow from buds along runners of the parent plant (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q289",
+    "qNum": 289,
+    "question": "In Figure 2.5, what connects the 'Mother Plant' to the 'Daughter Plant' in a strawberry?",
+    "options": [
+      "Bulb",
+      "Leaf margin",
+      "Rootstock",
+      "Runner"
+    ],
+    "answerIndex": 3,
+    "reason": "Figure 2.5 shows a runner connecting the mother plant to the daughter plant (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q290",
+    "qNum": 290,
+    "question": "How does a runner differ from a tuber and a bulb?",
+    "options": [
+      "A runner requires human grafting to form roots",
+      "A runner is a root, whereas tubers and bulbs are leaves",
+      "A runner grows horizontally along the ground surface, whereas tubers and bulbs grow underground",
+      "A runner is an artificial method, whereas tubers and bulbs are natural"
+    ],
+    "answerIndex": 2,
+    "reason": "Runners grow along the ground; tubers and bulbs are underground stems (pp. 16, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q291",
+    "qNum": 291,
+    "question": "In Figure 2.5, once the daughter strawberry plant develops its own roots into the soil, it is genetically:",
+    "options": [
+      "A completely new variety",
+      "Identical to the mother plant (a clone)",
+      "A hybrid of two different species",
+      "Unable to produce runners"
+    ],
+    "answerIndex": 1,
+    "reason": "Runners are a form of asexual propagation producing clones identical to the mother plant (pp. 15–16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q292",
+    "qNum": 292,
+    "question": "Strawberries reproduce asexually by means of:",
+    "options": [
+      "Runners",
+      "Tubers",
+      "Grafting",
+      "Bulbs"
+    ],
+    "answerIndex": 0,
+    "reason": "Tested verbatim in ETEA PST Bannu-Kohat (22-05-2022) #89 & CT Malakand+Dir (04-06-2022) #23 (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q293",
+    "qNum": 293,
+    "question": "Which of the following is NOT a modified stem used in natural vegetative propagation?",
+    "options": [
+      "Strawberry runner",
+      "Potato tuber",
+      "Onion bulb",
+      "Air plant leaf (budding)"
+    ],
+    "answerIndex": 3,
+    "reason": "Potato (tuber), onion (bulb), and strawberry (runner) are all stems; Air plant propagates via leaf margins (pp. 15–16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q294",
+    "qNum": 294,
+    "question": "Why can strawberry plants rapidly cover a garden bed without producing seeds?",
+    "options": [
+      "Their underground tubers split every week",
+      "Their juicy leaves drop plantlets",
+      "Their runners grow along the ground and form rooted daughter plants at buds",
+      "Their branches are naturally grafted"
+    ],
+    "answerIndex": 2,
+    "reason": "Runners grow along the ground and buds along them develop into new strawberry plants (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q295",
+    "qNum": 295,
+    "question": "In strawberry plants, runners are stems that grow:",
+    "options": [
+      "Vertically into tall tree trunks",
+      "Horizontally along the ground",
+      "Inside the flower",
+      "Deep underground like tubers"
+    ],
+    "answerIndex": 1,
+    "reason": "Runners are plant stems that grow along the ground (p. 16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q296",
+    "qNum": 296,
+    "question": "In Exercise B (Match the Columns), 'Cutting' is matched with:",
+    "options": [
+      "Piece of stem, root or leaf",
+      "Formation of new organisms without gametes",
+      "Stems growing along the ground",
+      "Buds at margins of leaves"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise B (p. 20) matches Cutting with Piece of stem, root or leaf."
+  },
+  {
+    "id": "c6_science_ch1_2_q297",
+    "qNum": 297,
+    "question": "What is the key difference between natural and artificial vegetative propagation?",
+    "options": [
+      "Natural produces clones; artificial produces seeds",
+      "Natural uses flowers; artificial uses pollen",
+      "Natural is faster; artificial never works on fruit trees",
+      "Natural occurs on its own (budding, bulbs, tuber, runners); artificial requires human action (cutting, layering, grafting, tissue culture)"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise C Q5 (p. 21): Natural propagation occurs naturally; artificial propagation requires human action (pp. 15–17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q298",
+    "qNum": 298,
+    "question": "Which pairing correctly classifies both natural and artificial vegetative propagation techniques?",
+    "options": [
+      "Natural: pollination, fertilization | Artificial: germination, dispersal",
+      "Natural: tissue culture, bulbs | Artificial: runners, tubers",
+      "Natural: budding, bulbs, tuber, runners | Artificial: cutting, layering, grafting, tissue culture",
+      "Natural: cutting, layering, grafting | Artificial: budding, bulbs, tuber"
+    ],
+    "answerIndex": 2,
+    "reason": "Long Q D.2 (p. 21) & Key Points 3–4 (p. 19): Natural = budding, bulbs, tuber, runners; Artificial = cutting, layering, grafting, tissue culture."
+  },
+  {
+    "id": "c6_science_ch1_2_q299",
+    "qNum": 299,
+    "question": "Which plant parts can be used to grow new plants by the cutting technique?",
+    "options": [
+      "Pollen and ovule only",
+      "Stem, root, or leaf",
+      "Stem only",
+      "Flower and fruit only"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 2.5 (p. 17) & Match (p. 20): Stem cuttings, root cuttings, and leaf cuttings can all be grown."
+  },
+  {
+    "id": "c6_science_ch1_2_q300",
+    "qNum": 300,
+    "question": "Which of the following requires human action and is therefore an artificial vegetative propagation method?",
+    "options": [
+      "Cutting",
+      "Bulb",
+      "Tuber",
+      "Runner"
+    ],
+    "answerIndex": 0,
+    "reason": "Artificial propagation requires human action: cutting, layering, grafting, tissue culture (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q301",
+    "qNum": 301,
+    "question": "All of the following are artificial vegetative propagation techniques EXCEPT:",
+    "options": [
+      "Layering",
+      "Grafting",
+      "Cutting",
+      "Runner"
+    ],
+    "answerIndex": 3,
+    "reason": "Runner is a natural method; cutting, layering, grafting, and tissue culture are artificial (pp. 16–17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q302",
+    "qNum": 302,
+    "question": "Which ornamental flowering plant is given as the textbook example for stem cutting in Section 2.5?",
+    "options": [
+      "Potato",
+      "Onion",
+      "Rose",
+      "Strawberry"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 2.5 (p. 17): A stem cutting from a rose plant grows roots and forms a new plant (Fig. 2.6)."
+  },
+  {
+    "id": "c6_science_ch1_2_q303",
+    "qNum": 303,
+    "question": "Which list names ALL FOUR common techniques of artificial vegetative propagation in Unit 2?",
+    "options": [
+      "Budding, bulbs, tuber, and runners",
+      "Cutting, layering, grafting, and tissue culture",
+      "Cutting, bulbs, tuber, and layering",
+      "Grafting, pollination, fertilization, and cutting"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 2.5 (p. 17) & Key Point 4 (p. 19): Cutting, layering, grafting, and tissue culture."
+  },
+  {
+    "id": "c6_science_ch1_2_q304",
+    "qNum": 304,
+    "question": "Which three types of cuttings are mentioned in Section 2.5?",
+    "options": [
+      "Stem cuttings, root cuttings, and leaf cuttings",
+      "Bulb cuttings, tuber cuttings, and runner cuttings",
+      "Scion cuttings, stock cuttings, and bark cuttings",
+      "Seed cuttings, flower cuttings, and fruit cuttings"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 2.5 (p. 17): Stem cuttings (e.g., rose), root cuttings, and leaf cuttings."
+  },
+  {
+    "id": "c6_science_ch1_2_q305",
+    "qNum": 305,
+    "question": "A gardener cuts a healthy branch from a rose bush and plants it in moist soil; after a few weeks it develops roots and new leaves. This method is:",
+    "options": [
+      "Natural budding",
+      "Layering",
+      "Grafting",
+      "Stem cutting"
+    ],
+    "answerIndex": 3,
+    "reason": "Planting a detached stem piece that grows roots is cutting (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q306",
+    "qNum": 306,
+    "question": "Which pair consists of ONE natural method and ONE artificial method of vegetative propagation?",
+    "options": [
+      "Bulb and runner",
+      "Cutting and grafting",
+      "Tuber and cutting",
+      "Layering and tissue culture"
+    ],
+    "answerIndex": 2,
+    "reason": "Tuber is natural (p. 16); cutting is artificial (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q307",
+    "qNum": 307,
+    "question": "In what way are natural and artificial vegetative propagation similar?",
+    "options": [
+      "Both involve pollination and fertilization",
+      "Both are asexual methods that produce identical clones without seeds",
+      "Both produce high genetic variation",
+      "Both require human surgical wrapping"
+    ],
+    "answerIndex": 1,
+    "reason": "Both natural and artificial vegetative propagation are asexual and produce clones (pp. 14–17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q308",
+    "qNum": 308,
+    "question": "What must a detached stem cutting develop first in soil or water before it can survive independently as a new plant?",
+    "options": [
+      "Roots",
+      "Bark rings",
+      "Flowers",
+      "Seeds"
+    ],
+    "answerIndex": 0,
+    "reason": "A stem cutting grows roots and then forms a new plant (pp. 17, 22)."
+  },
+  {
+    "id": "c6_science_ch1_2_q309",
+    "qNum": 309,
+    "question": "Which method is the simplest artificial way to multiply a rose bush or geranium plant?",
+    "options": [
+      "Grafting",
+      "Tissue culture",
+      "Natural bulb division",
+      "Stem cutting"
+    ],
+    "answerIndex": 3,
+    "reason": "Rose (p. 17) and geranium (p. 22) are propagated simply by stem cuttings."
+  },
+  {
+    "id": "c6_science_ch1_2_q310",
+    "qNum": 310,
+    "question": "Which of the following is true about artificial vegetative propagation?",
+    "options": [
+      "It always produces seeds",
+      "It includes tubers and runners",
+      "It requires human action to produce new plants",
+      "It happens only in wild forests without humans"
+    ],
+    "answerIndex": 2,
+    "reason": "Artificial vegetative propagation requires human action (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q311",
+    "qNum": 311,
+    "question": "In layering technique no harm is caused to the parent plant because:",
+    "options": [
+      "Few branches are involved",
+      "Some roots are used as rootstock",
+      "Some leaves are removed",
+      "Some buds are added"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Exercise Q10 (p. 20): No harm is caused to the parent plant because few branches are involved."
+  },
+  {
+    "id": "c6_science_ch1_2_q312",
+    "qNum": 312,
+    "question": "Why does the parent shrub remain healthy and unharmed during the layering process?",
+    "options": [
+      "Only a few of its branches are bent and used",
+      "Its entire root system is replaced",
+      "All of its leaves are stripped off",
+      "It is cut down to the ground first"
+    ],
+    "answerIndex": 0,
+    "reason": "In layering, only a few branches are involved, so the parent plant is unharmed (p. 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q313",
+    "qNum": 313,
+    "question": "Which sequence correctly describes the steps of artificial layering shown in Figure 2.7?",
+    "options": [
+      "Cut a potato eye -> bury in soil -> water daily",
+      "Attach a scion to a rootstock -> wrap the graft union",
+      "Detach a stem completely -> dip in water -> wrap around another tree",
+      "Bend a shrub branch to the ground -> remove a ring of bark -> cover with a soil mound so roots develop"
+    ],
+    "answerIndex": 3,
+    "reason": "Layering bends a branch to the ground, removes a ring of bark, and covers it with a soil mound to form roots (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q314",
+    "qNum": 314,
+    "question": "Which artificial propagation method involves burying a still-attached branch in soil so that it develops roots and grows into a new plant?",
+    "options": [
+      "Tissue culture",
+      "Layering",
+      "Grafting",
+      "Cutting"
+    ],
+    "answerIndex": 1,
+    "reason": "Tested verbatim in ETEA PST Peshawar (15-05-2022) #41: branches buried in soil = Layering (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q315",
+    "qNum": 315,
+    "question": "In layering, what is removed from the bent branch before covering that section with a soil mound?",
+    "options": [
+      "All flowers on the shrub",
+      "A ring of bark",
+      "The main taproot",
+      "The entire shoot tip"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 2.5 (p. 17): Layering is done by bending a branch, removing a ring of bark, and covering it with a soil mound."
+  },
+  {
+    "id": "c6_science_ch1_2_q316",
+    "qNum": 316,
+    "question": "Layering is commonly performed on which type of plant mentioned in Section 2.5?",
+    "options": [
+      "Shrubs (whose branches can touch the ground)",
+      "Floating aquatic algae",
+      "Tall seedless banana stems",
+      "Underground onion bulbs"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 2.5 (p. 17): When a branch of a shrub touches the ground, it produces roots and forms a new plant."
+  },
+  {
+    "id": "c6_science_ch1_2_q317",
+    "qNum": 317,
+    "question": "In layering, why is a ring of bark removed from the bent branch before burying it in the soil mound?",
+    "options": [
+      "To stop water from entering the leaves",
+      "To kill the parent shrub",
+      "To attach a scion from another tree",
+      "To stimulate root formation at the buried section"
+    ],
+    "answerIndex": 3,
+    "reason": "Removing a ring of bark and covering with a soil mound promotes root growth (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q318",
+    "qNum": 318,
+    "question": "How does layering differ from stem cutting?",
+    "options": [
+      "In layering, two different plants are joined; in cutting, only one plant is used",
+      "In layering, seeds are planted; in cutting, bulbs are planted",
+      "In layering, the branch stays attached to the parent plant while forming roots in soil; in cutting, the stem is detached first",
+      "Layering is natural; cutting is sexual"
+    ],
+    "answerIndex": 2,
+    "reason": "Layering roots a branch still attached to the parent shrub; cutting detaches the piece first (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q319",
+    "qNum": 319,
+    "question": "In Figure 2.7 (Layering), what grows from the buried, bark-ringed part of the branch inside the soil mound?",
+    "options": [
+      "Tubers",
+      "Roots",
+      "Bulbs",
+      "Pollen grains"
+    ],
+    "answerIndex": 1,
+    "reason": "The buried branch develops roots in the soil mound and forms a new plant (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q320",
+    "qNum": 320,
+    "question": "Why is a soil mound heaped over the bent, bark-ringed section of a branch during layering?",
+    "options": [
+      "To keep the ringed stem moist and dark so roots can grow from it",
+      "To dry out the branch completely",
+      "To attract pollinating insects",
+      "To fuse a scion from another species"
+    ],
+    "answerIndex": 0,
+    "reason": "Covering the ringed branch with a soil mound stimulates root growth to form a new plant (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q321",
+    "qNum": 321,
+    "question": "Once the buried branch in layering has grown its own roots and shoots, what can the gardener do?",
+    "options": [
+      "Remove all its roots",
+      "Pollinate it to make it a shrub",
+      "Convert it into a bulb",
+      "Separate it from the parent plant to grow as an independent clone"
+    ],
+    "answerIndex": 3,
+    "reason": "Once rooted, the layered branch forms a new independent plant (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q322",
+    "qNum": 322,
+    "question": "Which statement accurately describes a plant propagated by layering?",
+    "options": [
+      "It combines a scion and rootstock from two trees",
+      "It grows from an underground bulb",
+      "It is an artificial vegetative clone formed from a rooted branch of a shrub",
+      "It is a sexually produced new variety"
+    ],
+    "answerIndex": 2,
+    "reason": "Layering is an artificial vegetative method that roots a branch of a shrub to produce a clone (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q323",
+    "qNum": 323,
+    "question": "Which artificial technique bends a shrub branch to the ground, removes a bark ring, and covers it with soil?",
+    "options": [
+      "Tissue culture",
+      "Layering",
+      "Grafting",
+      "Cutting"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 2.5 (p. 17) defines layering with these exact steps."
+  },
+  {
+    "id": "c6_science_ch1_2_q324",
+    "qNum": 324,
+    "question": "Grafting is done mostly in fruit trees to provide root stock which has:",
+    "options": [
+      "Weak roots",
+      "Strong and resistant roots",
+      "Diseased roots",
+      "Small roots"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise Q9 (p. 20): Grafting provides rootstock with strong and resistant roots."
+  },
+  {
+    "id": "c6_science_ch1_2_q325",
+    "qNum": 325,
+    "question": "Why do fruit-tree growers attach a desirable scion onto a chosen rootstock?",
+    "options": [
+      "To stop the tree from producing fruit",
+      "To convert a fruit tree into an onion bulb",
+      "To weaken the root system of the tree",
+      "To combine desirable fruit traits with strong, disease-resistant roots"
+    ],
+    "answerIndex": 3,
+    "reason": "Grafting combines strong/resistant rootstock with a desirable top shoot/scion (pp. 17, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q326",
+    "qNum": 326,
+    "question": "In grafting, the roots and bottom portion of one plant attached to the top shoot of another plant are called the:",
+    "options": [
+      "Tuber",
+      "Scion",
+      "Rootstock (or stock)",
+      "Runner"
+    ],
+    "answerIndex": 2,
+    "reason": "Tested verbatim in ETEA PET (27-04-2025) #46: roots and bottom portion = Rootstock (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q327",
+    "qNum": 327,
+    "question": "In grafting, the shoot taken from the top portion of a desirable plant and attached to a rootstock is called the:",
+    "options": [
+      "Scion",
+      "Rootstock",
+      "Bulb",
+      "Plantlet"
+    ],
+    "answerIndex": 0,
+    "reason": "The shoot from the top portion of the other plant is the scion (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q328",
+    "qNum": 328,
+    "question": "Which two parts are combined together in the grafting technique?",
+    "options": [
+      "Rootstock and scion",
+      "Pollen and ovule",
+      "Runner and leaf",
+      "Bulb and tuber"
+    ],
+    "answerIndex": 0,
+    "reason": "Tested verbatim in ETEA CT Hazara (2025) #24: Grafting involves rootstock and scion (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q329",
+    "qNum": 329,
+    "question": "In Figure 2.8 (Grafting), what is the wrapped junction where the scion and stock are joined together called?",
+    "options": [
+      "Leaf margin",
+      "Eye",
+      "Soil mound",
+      "Graft union"
+    ],
+    "answerIndex": 3,
+    "reason": "Figure 2.8 labels: Scion, Stock, Graft union, Wrapped (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q330",
+    "qNum": 330,
+    "question": "Besides cutting, layering, and grafting, which fourth artificial vegetative propagation technique is named in Unit 2?",
+    "options": [
+      "Pollination",
+      "Seed dispersal",
+      "Tissue culture",
+      "Spore formation"
+    ],
+    "answerIndex": 2,
+    "reason": "The four artificial techniques listed are cutting, layering, grafting, and tissue culture (pp. 17, 19)."
+  },
+  {
+    "id": "c6_science_ch1_2_q331",
+    "qNum": 331,
+    "question": "In grafting, which part provides the root system and which part provides the upper shoot/fruit?",
+    "options": [
+      "Both scion and rootstock provide only flowers",
+      "Rootstock (stock) provides the roots; scion provides the upper shoot",
+      "Neither part has roots",
+      "Scion provides the roots; rootstock provides the upper shoot"
+    ],
+    "answerIndex": 1,
+    "reason": "Rootstock = roots and bottom portion; scion = shoot from top portion (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q332",
+    "qNum": 332,
+    "question": "Which type of crop plants most commonly use grafting in agriculture?",
+    "options": [
+      "Fruit trees",
+      "Air plants",
+      "Onions and garlic",
+      "Strawberries and mint"
+    ],
+    "answerIndex": 0,
+    "reason": "Grafting is done for many fruit trees (pp. 17, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q333",
+    "qNum": 333,
+    "question": "How is grafting unique among the four artificial vegetative propagation methods?",
+    "options": [
+      "It is the only method that uses seeds",
+      "It occurs naturally without human help",
+      "It uses only underground bulbs",
+      "It combines parts from TWO plants (rootstock of one + scion of another) into a single growing plant"
+    ],
+    "answerIndex": 3,
+    "reason": "Grafting is the technique of combining two plants: rootstock of one and scion of another (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q334",
+    "qNum": 334,
+    "question": "Why is the graft union wrapped tightly after fitting the scion onto the stock in Figure 2.8?",
+    "options": [
+      "To force the stock to produce pollen",
+      "To detach the roots from the soil",
+      "To hold the scion and stock firmly together and protect the union while tissues heal and join",
+      "To block sunlight from the leaves"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 2.8 shows the scion fitted into the stock at the graft union and wrapped (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q335",
+    "qNum": 335,
+    "question": "If a farmer grafts a sweet-mango scion onto a wild-mango rootstock, what kind of mangoes will the grafted branch bear?",
+    "options": [
+      "Half sweet and half onion",
+      "Sweet mangoes (matching the scion)",
+      "Wild mangoes (matching the rootstock)",
+      "No mangoes at all"
+    ],
+    "answerIndex": 1,
+    "reason": "The scion (upper shoot) determines the desirable fruit characters while the rootstock supplies strong roots (pp. 17–18, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q336",
+    "qNum": 336,
+    "question": "Which of the following terms is NOT labeled in Figure 2.8 (Grafting)?",
+    "options": [
+      "Daughter Plant",
+      "Scion",
+      "Stock",
+      "Graft union"
+    ],
+    "answerIndex": 0,
+    "reason": "'Daughter Plant' is in Fig. 2.5 (Strawberry runner); Fig. 2.8 labels Scion, Stock, Graft union, Wrapped (pp. 16– 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q337",
+    "qNum": 337,
+    "question": "In grafting, the lower plant providing the root system is called the ______, and the upper shoot attached to it is called the ______.",
+    "options": [
+      "runner; bulb",
+      "tuber; eye",
+      "scion; rootstock (stock)",
+      "rootstock (stock); scion"
+    ],
+    "answerIndex": 3,
+    "reason": "Rootstock/stock = bottom root portion; scion = top shoot portion (p. 17)."
+  },
+  {
+    "id": "c6_science_ch1_2_q338",
+    "qNum": 338,
+    "question": "Farmers prefer vegetative propagation methods because they can:",
+    "options": [
+      "Produce new varieties",
+      "Grow plants/crops quickly and easily",
+      "Cope with all types of diseases",
+      "Survive all types of weather changes"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise Q2 (p. 19): Farmers prefer vegetative propagation to grow plants/crops quickly and easily."
+  },
+  {
+    "id": "c6_science_ch1_2_q339",
+    "qNum": 339,
+    "question": "In Activity 2.1, students compare rose plants grown from seeds with rose plants grown from winter stem cuttings under identical soil, water, temperature, and light. Which group produces flowers faster and identically?",
+    "options": [
+      "Rose plants grown from seeds",
+      "Rose plants grown from cuttings",
+      "Neither group grows leaves in 3 months",
+      "Seed-grown roses always produce identical clones faster"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 2.1 (p. 18) demonstrates that rose cuttings establish and flower faster and maintain parent flower traits."
+  },
+  {
+    "id": "c6_science_ch1_2_q340",
+    "qNum": 340,
+    "question": "Which of the following is NOT a reason farmers prefer vegetative propagation?",
+    "options": [
+      "It maintains desirable fruit characters",
+      "It can propagate seedless plants like banana",
+      "It produces new genetic varieties",
+      "It is a quick and easy method"
+    ],
+    "answerIndex": 2,
+    "reason": "No new variety can be produced by vegetative propagation — that is a disadvantage (pp. 18–19)."
+  },
+  {
+    "id": "c6_science_ch1_2_q341",
+    "qNum": 341,
+    "question": "In Activity 2.1, why must both the rose-seed pots and rose-cutting pots receive the same soil, watering, temperature, and light?",
+    "options": [
+      "To convert the cuttings into bulbs",
+      "Because rose seeds do not need water",
+      "Because rose cuttings cannot tolerate sunlight",
+      "To keep environmental variables controlled for a fair comparison"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 2.1 specifies keeping soil, watering, temperature, and light identical to compare seed vs. cutting growth fairly (p. 18)."
+  },
+  {
+    "id": "c6_science_ch1_2_q342",
+    "qNum": 342,
+    "question": "Which seedless fruit plant is specifically cited in Section 2.6 as being propagated by vegetative propagation?",
+    "options": [
+      "Peach",
+      "Almond",
+      "Banana",
+      "Apricot"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 2.6 (p. 18): Plants that do not produce seeds are propagated vegetatively (e.g., banana)."
+  },
+  {
+    "id": "c6_science_ch1_2_q343",
+    "qNum": 343,
+    "question": "How many benefits and how many disadvantages of vegetative propagation are listed in Section 2.6?",
+    "options": [
+      "3 benefits and 3 disadvantages",
+      "5 benefits and 3 disadvantages",
+      "4 benefits and 1 disadvantage",
+      "2 benefits and 5 disadvantages"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 2.6 (p. 18) lists 5 benefits and 3 disadvantages of vegetative propagation."
+  },
+  {
+    "id": "c6_science_ch1_2_q344",
+    "qNum": 344,
+    "question": "Which of the following is a DISADVANTAGE of vegetative propagation listed on page 18?",
+    "options": [
+      "Very little chance of surviving a disease attack",
+      "New plants are produced quickly",
+      "Desirable fruit characters are maintained",
+      "Only one parent is required"
+    ],
+    "answerIndex": 0,
+    "reason": "Because all plants are identical clones, they have very little chance of surviving a disease attack (p. 18)."
+  },
+  {
+    "id": "c6_science_ch1_2_q345",
+    "qNum": 345,
+    "question": "All of the following are disadvantages of vegetative propagation EXCEPT:",
+    "options": [
+      "No new variety can be produced",
+      "Cannot cope with changing environmental conditions",
+      "Very little chance of surviving any disease attack",
+      "No need for pollination"
+    ],
+    "answerIndex": 3,
+    "reason": "'Only one parent required (no need for pollination)' is a BENEFIT, not a disadvantage (p. 18)."
+  },
+  {
+    "id": "c6_science_ch1_2_q346",
+    "qNum": 346,
+    "question": "Why is vegetative propagation especially useful for commercial orchards that sell sweet, uniform fruit?",
+    "options": [
+      "It requires cross-pollination by bees",
+      "It makes trees immune to all diseases",
+      "Desirable fruit characters are maintained identically in every new plant",
+      "Every new tree develops a random fruit taste"
+    ],
+    "answerIndex": 2,
+    "reason": "Benefit #3 (p. 18): Desirable fruit characters are maintained."
+  },
+  {
+    "id": "c6_science_ch1_2_q347",
+    "qNum": 347,
+    "question": "Why is 'no need for pollination' listed as a benefit of vegetative propagation?",
+    "options": [
+      "Because pollination destroys tubers",
+      "Because only one parent plant is needed to produce new plants without gametes",
+      "Because insects are harmful to roots",
+      "Because vegetative plants do not need water"
+    ],
+    "answerIndex": 1,
+    "reason": "Benefit #4 (p. 18): Only one parent is required, so there is no need for pollination."
+  },
+  {
+    "id": "c6_science_ch1_2_q348",
+    "qNum": 348,
+    "question": "If a fungal disease strikes a field of vegetatively propagated clonal potatoes, what is the biggest risk?",
+    "options": [
+      "Because all plants are genetically identical, the entire crop has very little chance of surviving the disease",
+      "Half the crop will immediately mutate into a new resistant variety",
+      "The disease will only affect plants grown from seeds",
+      "The tubers will turn into flowers"
+    ],
+    "answerIndex": 0,
+    "reason": "Disadvantage #3 (p. 18): Clonal crops have very little chance of surviving a disease attack."
+  },
+  {
+    "id": "c6_science_ch1_2_q349",
+    "qNum": 349,
+    "question": "In Activity 2.1, during which season are the rose stem cuttings recommended to be taken?",
+    "options": [
+      "Monsoon only",
+      "Autumn only",
+      "Peak summer",
+      "Winter"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 2.1 (p. 18) specifies taking rose cuttings in winter."
+  },
+  {
+    "id": "c6_science_ch1_2_q350",
+    "qNum": 350,
+    "question": "Over what total observation period do students track small plants, leaves, and flowers in Activity 2.1?",
+    "options": [
+      "10 years",
+      "3 days",
+      "3 months (checked at 1, 2, and 3 months)",
+      "1 week"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 2.1 table records small plants after 1 month, leaves after 2 months, and flowers/total production in 3 months (p. 18)."
+  },
+  {
+    "id": "c6_science_ch1_2_q351",
+    "qNum": 351,
+    "question": "Why can a plant species propagated strictly by vegetative propagation struggle when climate or environmental conditions change?",
+    "options": [
+      "Because clones lack chlorophyll",
+      "Because there is no genetic variety among clones to adapt to new conditions",
+      "Because clones cannot absorb water through roots",
+      "Because clones require pollination"
+    ],
+    "answerIndex": 1,
+    "reason": "Disadvantages #1 & #2 (p. 18): No new variety is produced, so plants cannot cope with changing environmental conditions."
+  },
+  {
+    "id": "c6_science_ch1_2_q352",
+    "qNum": 352,
+    "question": "Which pair correctly matches ONE advantage and ONE disadvantage of vegetative propagation?",
+    "options": [
+      "Advantage: maintains desirable fruit traits | Disadvantage: no new variety produced",
+      "Advantage: resists all diseases | Disadvantage: needs two parents",
+      "Advantage: needs pollination | Disadvantage: needs seeds",
+      "Advantage: produces new varieties | Disadvantage: takes too long"
+    ],
+    "answerIndex": 0,
+    "reason": "Maintains desirable fruit traits (benefit) vs. no new variety can be produced (disadvantage) (p. 18)."
+  },
+  {
+    "id": "c6_science_ch1_2_q353",
+    "qNum": 353,
+    "question": "Which fruit crop is propagated vegetatively specifically because it does not produce seeds?",
+    "options": [
+      "Plum",
+      "Peach",
+      "Cherry",
+      "Banana"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 2.6 (p. 18) gives banana as the example of a seedless plant propagated vegetatively."
+  },
+  {
+    "id": "c6_science_ch1_2_q354",
+    "qNum": 354,
+    "question": "In Exercise E.1, a US university professor created the 'Tree of 40 Fruit' over 10 years, bearing peaches, plums, apricots, nectarines, cherries, and almonds on one tree. Which technique was used?",
+    "options": [
+      "Natural budding",
+      "Runners",
+      "Grafting",
+      "Bulbs"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise E.1 (p. 21): The Tree of 40 Fruit was created by grafting 40 stone-fruit scions onto one tree over 10 years."
+  },
+  {
+    "id": "c6_science_ch1_2_q355",
+    "qNum": 355,
+    "question": "In Exercise E.2, a geranium stem cutting is placed in water for a few days before planting. What type of propagation is this, and why is it placed in water?",
+    "options": [
+      "Natural layering; to remove a ring of bark",
+      "Artificial vegetative propagation (stem cutting); to develop roots",
+      "Grafting; to form a graft union",
+      "Sexual reproduction; to absorb pollen"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise E.2 (p. 22): Stem cutting (artificial vegetative propagation); kept in water to grow roots."
+  },
+  {
+    "id": "c6_science_ch1_2_q356",
+    "qNum": 356,
+    "question": "In Exercise F (Project Work, p. 22), how many groups is the class divided into to grow a crop by vegetative propagation in a school patch or large pot?",
+    "options": [
+      "7 groups",
+      "12 groups",
+      "2 groups",
+      "3 groups"
+    ],
+    "answerIndex": 0,
+    "reason": "Project Work F (p. 22): Divide the class into 7 groups to grow a crop by vegetative propagation."
+  },
+  {
+    "id": "c6_science_ch1_2_q357",
+    "qNum": 357,
+    "question": "How many years did it take to create the famous 'Tree of 40 Fruit' described in Exercise E.1?",
+    "options": [
+      "1 year",
+      "3 months",
+      "40 years",
+      "10 years"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise E.1 (p. 21): It took 10 years to create the Tree of 40 Fruit."
+  },
+  {
+    "id": "c6_science_ch1_2_q358",
+    "qNum": 358,
+    "question": "In Exercise E.2 (c), can we get new varieties of geranium plants from the stem-cutting method shown?",
+    "options": [
+      "Yes, every stem cutting becomes a new species",
+      "Yes, if kept in sunlight for 3 days",
+      "No, because vegetative propagation produces identical clones of the parent plant",
+      "Yes, because water causes fertilization"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise E.2(c) (p. 22): Stem cutting is asexual, so it produces clones and cannot create new varieties."
+  },
+  {
+    "id": "c6_science_ch1_2_q359",
+    "qNum": 359,
+    "question": "If a student group in Project Work F chooses to grow potatoes in a large pot by vegetative propagation, which plant part should they bury?",
+    "options": [
+      "Strawberry petals",
+      "Potato tuber pieces with eyes (buds)",
+      "Dry potato flowers",
+      "Onion leaves"
+    ],
+    "answerIndex": 1,
+    "reason": "Potatoes are propagated vegetatively by planting tuber pieces that have eyes/buds (pp. 16, 20, 22)."
+  },
+  {
+    "id": "c6_science_ch1_2_q360",
+    "qNum": 360,
+    "question": "According to Key Point 5 and SLO 4, how can agriculture be improved using artificial vegetative propagation?",
+    "options": [
+      "By producing better quality, higher-yield crops quickly while preserving desirable fruit traits and strong rootstocks",
+      "By eliminating all roots from crops",
+      "By slowing down crop maturity",
+      "By relying solely on wild seed dispersal"
+    ],
+    "answerIndex": 0,
+    "reason": "SLO 4 (p. 13) & Key Point 5 (p. 19): Artificial vegetative propagation improves agricultural quality and yield."
+  },
+  {
+    "id": "c6_science_ch1_2_q361",
+    "qNum": 361,
+    "question": "Which group of fruits is specifically named in Exercise E.1 as growing on the 'Tree of 40 Fruit'?",
+    "options": [
+      "Apples, pineapples, coconuts, and dates",
+      "Tulips, lilies, daffodils, and roses",
+      "Bananas, onions, potatoes, and strawberries",
+      "Peaches, plums, apricots, nectarines, cherries, and almonds"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise E.1 (p. 21) lists peaches, plums, apricots, nectarines, cherries, and almonds."
+  },
+  {
+    "id": "c6_science_ch1_2_q362",
+    "qNum": 362,
+    "question": "Which plant is illustrated in Exercise E.2 showing Parent plant -> Cutting of stem -> New plants?",
+    "options": [
+      "Strawberry",
+      "Rose",
+      "Geranium",
+      "Air plant"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise E.2 (p. 22) illustrates stem cutting of a Geranium plant."
+  },
+  {
+    "id": "c6_science_ch1_2_q363",
+    "qNum": 363,
+    "question": "How many different types of fruit grow on the single grafted tree described in Exercise E.1?",
+    "options": [
+      "10 types of fruit",
+      "40 types of fruit",
+      "4 types of fruit",
+      "100 types of fruit"
+    ],
+    "answerIndex": 1,
+    "reason": "The Tree of 40 Fruit bears 40 different types of stone fruit on a single tree (p. 21)."
+  },
+  {
+    "id": "c6_science_ch1_2_q364",
+    "qNum": 364,
+    "question": "How could grafting techniques like the Tree of 40 Fruit benefit agriculture in Pakistan (Exercise E.1 c)?",
+    "options": [
+      "Growers can cultivate multiple high-value stone fruits on strong local rootstocks, saving orchard space and preserving rare varieties",
+      "It converts fruit trees into annual grasses",
+      "It increases genetic variation through pollen mixing",
+      "It removes the need for water and soil in orchards"
+    ],
+    "answerIndex": 0,
+    "reason": "Grafting combines strong rootstocks with desirable fruit scions to improve orchard productivity (pp. 17, 21)."
+  },
+  {
+    "id": "c6_science_ch1_2_q365",
+    "qNum": 365,
+    "question": "What are two benefits of propagating geraniums by stem cutting (Exercise E.2 d)?",
+    "options": [
+      "It takes 10 years and produces stone fruits",
+      "It creates brand-new varieties and resists all diseases",
+      "It requires two parent plants and insect pollination",
+      "It is quick and easy, and the new geraniums keep the exact desirable flower colour/traits of the parent"
+    ],
+    "answerIndex": 3,
+    "reason": "Stem cutting is quick/easy and produces clones identical to the parent (pp. 18, 22)."
+  },
+  {
+    "id": "c6_science_ch1_2_q366",
+    "qNum": 366,
+    "question": "Which crop would be MOST suitable for a school group doing Project Work F by bulb propagation in a pot?",
+    "options": [
+      "Peach tree",
+      "Almond tree",
+      "Onion",
+      "Apricot tree"
+    ],
+    "answerIndex": 2,
+    "reason": "Onion grows rapidly from bulbs in a pot or small soil patch (pp. 16, 22)."
+  },
+  {
+    "id": "c6_science_ch1_2_q367",
+    "qNum": 367,
+    "question": "Match the four plants to their textbook propagation methods: Air plant, Onion, Potato, Strawberry.",
+    "options": [
+      "Cutting, Layering, Grafting, Tissue culture",
+      "Budding, Bulb, Tuber, Runner",
+      "Bulb, Budding, Runner, Tuber",
+      "Runner, Tuber, Bulb, Budding"
+    ],
+    "answerIndex": 1,
+    "reason": "Air plant = budding; Onion = bulb; Potato = tuber; Strawberry = runner (pp. 15–16)."
+  },
+  {
+    "id": "c6_science_ch1_2_q368",
+    "qNum": 368,
+    "question": "A fruit grower wants to multiply a single rare, sweet peach tree quickly without losing its taste. Which method should they choose?",
+    "options": [
+      "Artificial vegetative propagation (such as grafting onto a strong rootstock)",
+      "Planting onion bulbs nearby",
+      "Planting random seeds from cross-pollinated flowers",
+      "Waiting for natural runners to grow"
+    ],
+    "answerIndex": 0,
+    "reason": "Grafting maintains desirable fruit traits on strong rootstock quickly (pp. 17–18, 20)."
+  },
+  {
+    "id": "c6_science_ch1_2_q369",
+    "qNum": 369,
+    "question": "What is the correct sequence shown in the Geranium cutting diagram (Exercise E.2, p. 22)?",
+    "options": [
+      "Seed -> Pollination -> Parent plant",
+      "Mother plant -> Runner -> Daughter plant",
+      "Stock -> Graft union -> Tree of 40 Fruit",
+      "Parent plant -> Cutting of stem placed in water -> New plants"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise E.2 (p. 22) shows Parent plant -> Cutting of stem (in water) -> New plants."
+  },
+  {
+    "id": "c6_science_ch1_2_q370",
+    "qNum": 370,
+    "question": "A farmer wants to develop a brand-new, disease-resistant variety of wheat. Which method of reproduction MUST be used?",
+    "options": [
+      "Layering",
+      "Grafting",
+      "Sexual reproduction (to create new genetic varieties)",
+      "Asexual reproduction by cuttings"
+    ],
+    "answerIndex": 2,
+    "reason": "Only sexual reproduction creates new varieties; vegetative propagation produces identical clones (pp. 15, 18–19)."
+  }
+]
