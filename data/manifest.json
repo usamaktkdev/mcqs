@@ -175,6 +175,12 @@
               "title": "Unit 7: Mixtures & Unit 8: Energy",
               "file": "data/class6/science/ch7-8.json",
               "count": 362
+            },
+            {
+              "id": "c6_science_ch9_10",
+              "title": "Unit 9: Electricity & Unit 10: Magnetism",
+              "file": "data/class6/science/ch9-10.json",
+              "count": 358
             }
           ]
         }

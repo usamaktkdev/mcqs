@@ -1,0 +1,4656 @@
+[
+  {
+    "id": "c6_science_ch9_10_q1",
+    "qNum": 1,
+    "question": "Static electricity is best defined as the result of:",
+    "options": [
+      "Conversion of light energy into magnetic energy",
+      "Equal numbers of protons and neutrons in a nucleus",
+      "Continuous flow of electrons through a copper wire",
+      "An imbalance between negative and positive charges in an object"
+    ],
+    "answerIndex": 3,
+    "reason": "Static electricity results from an imbalance between positive and negative charges staying in one place (p. 108, 117)."
+  },
+  {
+    "id": "c6_science_ch9_10_q2",
+    "qNum": 2,
+    "question": "What happens when a balloon is rubbed against dry hair?",
+    "options": [
+      "The hair turns magnetic and points north",
+      "The balloon and hair acquire opposite charges and attract each other",
+      "Both balloon and hair lose all protons and become neutral",
+      "The balloon melts due to current electricity"
+    ],
+    "answerIndex": 1,
+    "reason": "Rubbing transfers electrons between hair and balloon, giving them opposite charges so they attract (p. 108, Fig. 9.2)."
+  },
+  {
+    "id": "c6_science_ch9_10_q3",
+    "qNum": 3,
+    "question": "Which everyday phenomenon is an example of static electricity described in Unit 9?",
+    "options": [
+      "Water boiling in an electric kettle",
+      "Tiny sparks seen when pulling off a wool blanket in winter",
+      "A compass needle pointing North-South",
+      "A bulb glowing in a closed circuit"
+    ],
+    "answerIndex": 1,
+    "reason": "Wool blankets in winter produce tiny sparks due to static electricity built up by rubbing (p. 108)."
+  },
+  {
+    "id": "c6_science_ch9_10_q4",
+    "qNum": 4,
+    "question": "When a plastic comb is combed through dry hair, which particles are transferred between the hair and the comb?",
+    "options": [
+      "Neutrons",
+      "Whole atoms",
+      "Electrons",
+      "Protons"
+    ],
+    "answerIndex": 2,
+    "reason": "Rubbing transfers negatively charged electrons from one object to another (p. 108)."
+  },
+  {
+    "id": "c6_science_ch9_10_q5",
+    "qNum": 5,
+    "question": "When a plastic comb is rubbed on dry hair, the comb becomes ______ charged and the hair becomes ______ charged.",
+    "options": [
+      "positively; neutrally",
+      "positively; negatively",
+      "neutrally; positively",
+      "negatively; positively"
+    ],
+    "answerIndex": 3,
+    "reason": "The plastic comb gains electrons (negatively charged) and dry hair loses electrons (positively charged) (p. 108)."
+  },
+  {
+    "id": "c6_science_ch9_10_q6",
+    "qNum": 6,
+    "question": "When two objects are rubbed together and electrons transfer from one to the other, what happens to the total mass of the two objects combined?",
+    "options": [
+      "It doubles immediately",
+      "It decreases by half",
+      "It remains the same",
+      "It becomes zero"
+    ],
+    "answerIndex": 2,
+    "reason": "Each body's mass changes slightly as electrons move, but the total mass of both objects remains the same (p. 108)."
+  },
+  {
+    "id": "c6_science_ch9_10_q7",
+    "qNum": 7,
+    "question": "Why do strands of dry hair stand apart after being combed with a plastic comb?",
+    "options": [
+      "Air pressure pushes the strands upward",
+      "All strands carry the same charge and repel each other",
+      "Opposite charges develop on adjacent hair strands",
+      "Each strand becomes a tiny permanent magnet"
+    ],
+    "answerIndex": 1,
+    "reason": "Hairs all acquire the same positive charge and therefore repel one another (p. 108)."
+  },
+  {
+    "id": "c6_science_ch9_10_q8",
+    "qNum": 8,
+    "question": "Why is the change in mass of an object after gaining or losing electrons during rubbing barely noticeable?",
+    "options": [
+      "Static charge destroys mass",
+      "Electrons have infinite volume",
+      "Protons cancel out electron mass",
+      "Electrons have negligible mass"
+    ],
+    "answerIndex": 3,
+    "reason": "Electrons have negligible mass, so transferring them changes each object's mass only slightly (p. 108)."
+  },
+  {
+    "id": "c6_science_ch9_10_q9",
+    "qNum": 9,
+    "question": "Electricity that stays in one place on the surface of an object rather than flowing along a wire is called:",
+    "options": [
+      "Current electricity",
+      "Electromagnetism",
+      "Thermal electricity",
+      "Static electricity"
+    ],
+    "answerIndex": 3,
+    "reason": "Static electricity stays in one place on a charged body (pp. 108, 110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q10",
+    "qNum": 10,
+    "question": "If a balloon rubbed on wool or dry hair is brought near a wall, what is observed according to the Teaching Point on p. 108?",
+    "options": [
+      "The wall becomes hot",
+      "The balloon falls faster than normal",
+      "The balloon sticks to the wall",
+      "The balloon immediately bursts"
+    ],
+    "answerIndex": 2,
+    "reason": "A charged balloon rubbed on hair or wool sticks to a wall due to static electric attraction (p. 108)."
+  },
+  {
+    "id": "c6_science_ch9_10_q11",
+    "qNum": 11,
+    "question": "In Figure 9.1, why does the cat's fur stand up when a rubbed balloon is brought close to it?",
+    "options": [
+      "Current electricity flows from the balloon into the ground",
+      "Static electric charges attract the cat's hair toward the balloon",
+      "The balloon blows air onto the cat's fur",
+      "The cat's fur is made of magnetic iron"
+    ],
+    "answerIndex": 1,
+    "reason": "Rubbing charges the balloon with static electricity, which attracts the cat's hair (p. 108, Fig. 9.1)."
+  },
+  {
+    "id": "c6_science_ch9_10_q12",
+    "qNum": 12,
+    "question": "Which principle of physics is applied in extracting smoke and dust particles from gases in industrial smokestacks (ETEA Past Paper)?",
+    "options": [
+      "Static electricity",
+      "Gravitational force",
+      "Magnetism",
+      "Archimedes' principle"
+    ],
+    "answerIndex": 0,
+    "reason": "Electrostatic precipitators use static electricity to attract and remove smoke and dust particles (ETEA BPS-15 B3 #90)."
+  },
+  {
+    "id": "c6_science_ch9_10_q13",
+    "qNum": 13,
+    "question": "Static electricity shocks and sparks are noticed most frequently during:",
+    "options": [
+      "Underwater swimming",
+      "High-humidity summer fog",
+      "Heavy monsoon rain",
+      "Dry winter weather"
+    ],
+    "answerIndex": 3,
+    "reason": "Dry winter air prevents static charges from leaking away, causing sparks from wool blankets (p. 108)."
+  },
+  {
+    "id": "c6_science_ch9_10_q14",
+    "qNum": 14,
+    "question": "Object X loses electrons to Object Y when rubbed together. Which statement is true?",
+    "options": [
+      "Both objects remain electrically neutral",
+      "Object X becomes negatively charged and slightly heavier",
+      "Object X becomes positively charged and slightly lighter",
+      "Object Y becomes positively charged and slightly lighter"
+    ],
+    "answerIndex": 2,
+    "reason": "Losing electrons leaves excess positive charge and removes a tiny amount of electron mass (p. 108)."
+  },
+  {
+    "id": "c6_science_ch9_10_q15",
+    "qNum": 15,
+    "question": "Which of the following is NOT caused by static electricity?",
+    "options": [
+      "Sparks from a woollen blanket in winter",
+      "A ceiling fan spinning when switched on",
+      "Dry hair standing up near a rubbed balloon",
+      "A rubbed plastic comb attracting bits of paper"
+    ],
+    "answerIndex": 1,
+    "reason": "A ceiling fan operates on current electricity flowing through a circuit, not static electricity (pp. 108–110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q16",
+    "qNum": 16,
+    "question": "If a body is negatively charged, then it has:",
+    "options": [
+      "Excess of electrons",
+      "Excess of protons",
+      "Deficiency of electrons",
+      "Deficiency of neutrons"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Unit 9 Ex. A Q6 (p. 118): gaining extra electrons makes a body negatively charged."
+  },
+  {
+    "id": "c6_science_ch9_10_q17",
+    "qNum": 17,
+    "question": "What happens when two bodies carrying the same type of charge are brought near each other?",
+    "options": [
+      "They repel each other",
+      "Nothing happens",
+      "They attract each other",
+      "They cancel each other's mass"
+    ],
+    "answerIndex": 0,
+    "reason": "Like (similar) charges always repel each other (p. 109, Fig. 9.3)."
+  },
+  {
+    "id": "c6_science_ch9_10_q18",
+    "qNum": 18,
+    "question": "In Exercise E Q1, Ball A has a positive charge and Ball B has a negative charge. When brought close, they will:",
+    "options": [
+      "Repel each other",
+      "Show no force",
+      "Attract each other",
+      "Spin in circles"
+    ],
+    "answerIndex": 2,
+    "reason": "Opposite charges (positive and negative) attract each other (pp. 109, 120)."
+  },
+  {
+    "id": "c6_science_ch9_10_q19",
+    "qNum": 19,
+    "question": "In Exercise E Q1 Part II, both Ball A and Ball B carry negative charges. When brought close, they will:",
+    "options": [
+      "Become neutral instantly",
+      "Repel each other",
+      "Stick together permanently",
+      "Attract each other"
+    ],
+    "answerIndex": 1,
+    "reason": "Two negatively charged bodies have like charges and repel each other (pp. 109, 120)."
+  },
+  {
+    "id": "c6_science_ch9_10_q20",
+    "qNum": 20,
+    "question": "How many types of electric charge exist in nature?",
+    "options": [
+      "Two (positive and negative)",
+      "Four",
+      "One (positive only)",
+      "Three (positive, negative, and magnetic)"
+    ],
+    "answerIndex": 0,
+    "reason": "There are two types of electric charge: positive and negative (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q21",
+    "qNum": 21,
+    "question": "When does an object behave as electrically neutral?",
+    "options": [
+      "When it contains no protons at all",
+      "When it has twice as many electrons as protons",
+      "When it is heated to a high temperature",
+      "When it has equal numbers of positive and negative charges"
+    ],
+    "answerIndex": 3,
+    "reason": "Equal numbers of positive and negative charges cancel each other out, leaving the object neutral (p. 109 DO YOU KNOW?)."
+  },
+  {
+    "id": "c6_science_ch9_10_q22",
+    "qNum": 22,
+    "question": "An object that has an excess of positive charges (deficiency of electrons) is said to be:",
+    "options": [
+      "Electrically neutral",
+      "Magnetized",
+      "Positively charged",
+      "Negatively charged"
+    ],
+    "answerIndex": 2,
+    "reason": "Excess positive charge (loss of electrons) makes an object positively charged (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q23",
+    "qNum": 23,
+    "question": "Which pair of charges will attract each other?",
+    "options": [
+      "Two uncharged neutral spheres far apart",
+      "One positive charge and one negative charge",
+      "Two positive charges",
+      "Two negative charges"
+    ],
+    "answerIndex": 1,
+    "reason": "Unlike (opposite) charges attract each other (p. 109, Fig. 9.3)."
+  },
+  {
+    "id": "c6_science_ch9_10_q24",
+    "qNum": 24,
+    "question": "Two positively charged glass rods hung side by side will:",
+    "options": [
+      "Push away from (repel) each other",
+      "Pull toward (attract) each other",
+      "Cancel out and fall down",
+      "Generate current electricity"
+    ],
+    "answerIndex": 0,
+    "reason": "Like charges (positive and positive) repel each other (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q25",
+    "qNum": 25,
+    "question": "If a neutral body loses some of its electrons, it becomes:",
+    "options": [
+      "Neutral because protons also leave",
+      "A superconductor",
+      "Negatively charged due to excess of electrons",
+      "Positively charged due to deficiency of electrons"
+    ],
+    "answerIndex": 3,
+    "reason": "Losing electrons leaves a deficiency of electrons (excess positive charge) (pp. 109, 118)."
+  },
+  {
+    "id": "c6_science_ch9_10_q26",
+    "qNum": 26,
+    "question": "Two suspended balloons move away from each other without touching. This proves that both balloons:",
+    "options": [
+      "Are filled with helium gas",
+      "Carry opposite electric charges",
+      "Carry like (the same type of) electric charges",
+      "Are completely neutral"
+    ],
+    "answerIndex": 2,
+    "reason": "Repulsion occurs only between bodies carrying like charges (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q27",
+    "qNum": 27,
+    "question": "Charged Sphere P attracts Sphere Q (which is negative) and repels Sphere R. What is the charge on Sphere R?",
+    "options": [
+      "Negative",
+      "Positive",
+      "Neutral",
+      "Cannot be charged"
+    ],
+    "answerIndex": 1,
+    "reason": "Since P attracts negative Q, P is positive; since P repels R, R must also be positive (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q28",
+    "qNum": 28,
+    "question": "Which statement correctly describes the electrostatic force between two charged objects (ETEA BPS-15 B1 #100)?",
+    "options": [
+      "It is a non-contact force that can act across space",
+      "It only acts inside copper wires",
+      "It always causes attraction",
+      "It requires physical touching to act"
+    ],
+    "answerIndex": 0,
+    "reason": "Electrostatic force acts at a distance without physical contact (p. 109; ETEA BPS-15 B1 #100)."
+  },
+  {
+    "id": "c6_science_ch9_10_q29",
+    "qNum": 29,
+    "question": "A neutral metallic ball has 100 positive charges. How many negative charges does it contain?",
+    "options": [
+      "200",
+      "0",
+      "50",
+      "100"
+    ],
+    "answerIndex": 3,
+    "reason": "A neutral body has equal numbers of positive and negative charges that cancel out (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q30",
+    "qNum": 30,
+    "question": "Which statement about electric charges is INCORRECT?",
+    "options": [
+      "Like charges repel each other",
+      "Excess electrons produce a negative charge",
+      "Opposite charges repel each other",
+      "Equal positive and negative charges cancel out"
+    ],
+    "answerIndex": 2,
+    "reason": "Opposite charges attract each other, not repel (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q31",
+    "qNum": 31,
+    "question": "What is electrostatic induction?",
+    "options": [
+      "Melting a wire with high electric current",
+      "Creating static charge redistribution in a material by bringing a charged object near it without touching",
+      "Magnetizing an iron nail with a bar magnet",
+      "Transferring charge only by rubbing two metals together"
+    ],
+    "answerIndex": 1,
+    "reason": "Electrostatic induction creates static electricity by bringing a charged object near a material without touching (p. 109 INFORMATION)."
+  },
+  {
+    "id": "c6_science_ch9_10_q32",
+    "qNum": 32,
+    "question": "In Activity 9.1 ('Magic' spoon, p. 109), a rubbed plastic spoon is held over a mixture of salt and pepper. What happens?",
+    "options": [
+      "The pepper jumps up and sticks to the spoon",
+      "Nothing moves toward the spoon",
+      "The salt jumps up while pepper stays behind",
+      "Both salt and pepper repel away from the spoon"
+    ],
+    "answerIndex": 0,
+    "reason": "Pepper jumps and sticks to the charged spoon by electrostatic induction (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q33",
+    "qNum": 33,
+    "question": "In Activity 9.1, why does pepper jump to the charged plastic spoon more readily than salt?",
+    "options": [
+      "Pepper is a magnetic metal",
+      "Salt is positively charged by nature",
+      "Pepper conducts electricity like copper",
+      "Pepper particles are lighter than salt particles"
+    ],
+    "answerIndex": 3,
+    "reason": "Electrostatic induction attracts both, but pepper is lighter than salt so it jumps up first (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q34",
+    "qNum": 34,
+    "question": "In Activity 9.1, for how long are you instructed to rub the plastic spoon on a piece of wool or fleece?",
+    "options": [
+      "About 1 hour",
+      "No rubbing is needed",
+      "About 10 seconds",
+      "About 10 minutes"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 9.1 specifies rubbing the plastic spoon on wool/fleece for 10 seconds (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q35",
+    "qNum": 35,
+    "question": "During electrostatic induction, what happens to the charges inside the neutral material when a charged object is brought nearby?",
+    "options": [
+      "The material turns into a battery",
+      "Charges redistribute so one side has an excess of + or − charge",
+      "All charges disappear permanently",
+      "Protons jump through the air to the charged object"
+    ],
+    "answerIndex": 1,
+    "reason": "Bringing a charged object near without touching redistributes charges, creating excess + on one side and − on the other (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q36",
+    "qNum": 36,
+    "question": "Which key feature distinguishes electrostatic induction from charging by friction?",
+    "options": [
+      "Induction occurs without physical contact between the two objects",
+      "Induction requires vigorous rubbing",
+      "Induction only works on liquids",
+      "Induction destroys electrons"
+    ],
+    "answerIndex": 0,
+    "reason": "Electrostatic induction works by bringing a charged body near a material without touching it (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q37",
+    "qNum": 37,
+    "question": "What happens when a charged ebonite rod is brought near a metallic rod mounted on an insulated stand (ETEA BPS-15 B2 #28)?",
+    "options": [
+      "Light is produced",
+      "Sound is produced",
+      "Heat is produced",
+      "Charge is produced (induced) on the metallic rod"
+    ],
+    "answerIndex": 3,
+    "reason": "Bringing a charged ebonite rod near an insulated metal rod induces charge on it (p. 109; ETEA BPS-15 B2 #28)."
+  },
+  {
+    "id": "c6_science_ch9_10_q38",
+    "qNum": 38,
+    "question": "When a negatively charged rod is held close to (without touching) a neutral object, the side of the object facing the rod becomes:",
+    "options": [
+      "Magnetic north",
+      "Negatively charged",
+      "Positively charged",
+      "Unchanged"
+    ],
+    "answerIndex": 2,
+    "reason": "The negative rod repels electrons to the far side, leaving excess positive charge on the near side (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q39",
+    "qNum": 39,
+    "question": "Which material is used to rub the plastic spoon in Activity 9.1 ('Magic' spoon)?",
+    "options": [
+      "Wet iron sheet",
+      "Wool or fleece cloth",
+      "Copper wire",
+      "Aluminium foil"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 9.1 rubs the plastic spoon on wool or fleece to charge it (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q40",
+    "qNum": 40,
+    "question": "If a positively charged glass rod is brought near small neutral paper bits without touching them, the paper bits are attracted because of:",
+    "options": [
+      "Electrostatic induction",
+      "Current electricity",
+      "Gravity",
+      "Magnetic attraction"
+    ],
+    "answerIndex": 0,
+    "reason": "Electrostatic induction creates opposite charge on the near side of the paper bits, causing attraction (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q41",
+    "qNum": 41,
+    "question": "Why is a plastic spoon used instead of a bare metal spoon held in the hand during Activity 9.1?",
+    "options": [
+      "Plastic is magnetic",
+      "Plastic is heavier than metal",
+      "Metal cannot hold any electrons",
+      "Plastic is an insulator so static charge stays on it instead of flowing through the hand"
+    ],
+    "answerIndex": 3,
+    "reason": "Plastic is an insulator that retains static charge, whereas a hand-held metal spoon conducts charge away (pp. 109–110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q42",
+    "qNum": 42,
+    "question": "When a negatively charged balloon sticks to a neutral wall, the wall surface directly beneath the balloon becomes temporarily:",
+    "options": [
+      "Negatively charged by conduction",
+      "Permanently magnetized",
+      "Positively charged by electrostatic induction",
+      "Chemically dissolved"
+    ],
+    "answerIndex": 2,
+    "reason": "The negatively charged balloon induces an opposite positive charge on the near surface of the wall (pp. 108–109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q43",
+    "qNum": 43,
+    "question": "After the charged rod is moved far away from an isolated neutral object that was never touched, the redistributed charges:",
+    "options": [
+      "Escape into space as light",
+      "Return to an even, neutral distribution",
+      "Turn into magnetic poles",
+      "Remain permanently separated forever"
+    ],
+    "answerIndex": 1,
+    "reason": "Without contact or grounding, removing the inducing body lets the charges redistribute back to neutral (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q44",
+    "qNum": 44,
+    "question": "Which condition is NOT required for electrostatic induction to happen?",
+    "options": [
+      "Physical touching of the two objects",
+      "Close proximity between the objects",
+      "A charged object",
+      "A nearby material with movable charges"
+    ],
+    "answerIndex": 0,
+    "reason": "Electrostatic induction specifically occurs without touching (p. 109)."
+  },
+  {
+    "id": "c6_science_ch9_10_q45",
+    "qNum": 45,
+    "question": "What is the main difference between static electricity and current electricity?",
+    "options": [
+      "Static electricity uses protons, whereas current electricity uses neutrons",
+      "Static electricity only occurs in metals, whereas current only occurs in plastic",
+      "Static electricity is measured in amperes, whereas current cannot be measured",
+      "Static electricity stays in one place, whereas current electricity moves from one place to another"
+    ],
+    "answerIndex": 3,
+    "reason": "Electricity staying in one place is static electricity; moving from one place to another is current electricity (p. 110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q46",
+    "qNum": 46,
+    "question": "Electricity is fundamentally a form of:",
+    "options": [
+      "Magnetic alloy",
+      "Liquid fuel",
+      "Energy",
+      "Matter"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 9.3 (p. 110) defines electricity as a form of energy."
+  },
+  {
+    "id": "c6_science_ch9_10_q47",
+    "qNum": 47,
+    "question": "What is the basic building block of all matter described in the 'DO YOU KNOW?' box on p. 110?",
+    "options": [
+      "Magnet",
+      "Atom",
+      "Cell",
+      "Circuit"
+    ],
+    "answerIndex": 1,
+    "reason": "An atom is the basic building block of all matter (p. 110 DO YOU KNOW?)."
+  },
+  {
+    "id": "c6_science_ch9_10_q48",
+    "qNum": 48,
+    "question": "Which subatomic particles are located inside the nucleus of an atom?",
+    "options": [
+      "Protons and neutrons",
+      "Electrons and protons",
+      "Electrons and neutrons",
+      "Electrons only"
+    ],
+    "answerIndex": 0,
+    "reason": "Protons (+) and neutrons (neutral) are inside the nucleus, while electrons (−) revolve around it (p. 110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q49",
+    "qNum": 49,
+    "question": "Which subatomic particle revolves around the nucleus and carries a negative charge?",
+    "options": [
+      "Neutron",
+      "Photon",
+      "Proton",
+      "Electron"
+    ],
+    "answerIndex": 3,
+    "reason": "Electrons are negatively charged particles that revolve around the nucleus (p. 110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q50",
+    "qNum": 50,
+    "question": "What is the electric charge on a neutron?",
+    "options": [
+      "Variable",
+      "Positive",
+      "Neutral (no charge)",
+      "Negative"
+    ],
+    "answerIndex": 2,
+    "reason": "Neutrons are electrically neutral particles found inside the nucleus (p. 110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q51",
+    "qNum": 51,
+    "question": "Current electricity is specifically the flow of negative charges called:",
+    "options": [
+      "Protons",
+      "Electrons",
+      "Neutrons",
+      "Nuclei"
+    ],
+    "answerIndex": 1,
+    "reason": "Current electricity is the flow of negative charges called electrons (p. 110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q52",
+    "qNum": 52,
+    "question": "Which pair correctly matches an example of static electricity and an example of current electricity?",
+    "options": [
+      "Static: sparks on a wool blanket; Current: electricity powering a room bulb",
+      "Static: motor running on a battery; Current: balloon sticking to wall",
+      "Static: ammeter reading; Current: salt and pepper spoon",
+      "Static: electricity in house wiring; Current: rubbed plastic comb"
+    ],
+    "answerIndex": 0,
+    "reason": "Wool blanket sparks are static electricity; a lit room bulb uses flowing current electricity (pp. 108, 110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q53",
+    "qNum": 53,
+    "question": "What is the electric charge carried by a proton inside the atomic nucleus?",
+    "options": [
+      "Both positive and negative",
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "answerIndex": 3,
+    "reason": "Protons inside the nucleus carry a positive electric charge (p. 110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q54",
+    "qNum": 54,
+    "question": "Why is an ordinary atom electrically neutral?",
+    "options": [
+      "It contains only neutrons",
+      "Protons and neutrons cancel each other",
+      "It has equal numbers of positively charged protons and negatively charged electrons",
+      "Electrons have no charge"
+    ],
+    "answerIndex": 2,
+    "reason": "Equal numbers of positive protons and negative electrons cancel out to make the atom neutral (pp. 109–110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q55",
+    "qNum": 55,
+    "question": "Why do electrons move during electric current and static charging rather than protons?",
+    "options": [
+      "Electrons have positive charge",
+      "Electrons revolve outside the nucleus and can move, while protons are held tightly inside the nucleus",
+      "Protons do not exist in metals",
+      "Protons are lighter than electrons"
+    ],
+    "answerIndex": 1,
+    "reason": "Electrons orbit around the nucleus and are free to transfer or flow, unlike protons locked in the nucleus (p. 110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q56",
+    "qNum": 56,
+    "question": "Which subatomic particle is NOT inside the nucleus of an atom?",
+    "options": [
+      "Electron",
+      "Both proton and neutron",
+      "Proton",
+      "Neutron"
+    ],
+    "answerIndex": 0,
+    "reason": "Electrons revolve around the outside of the nucleus (p. 110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q57",
+    "qNum": 57,
+    "question": "Electricity flowing through the wires of a computer or television is an example of:",
+    "options": [
+      "Static electricity",
+      "Electrostatic induction",
+      "Magnetic induction only",
+      "Current electricity"
+    ],
+    "answerIndex": 3,
+    "reason": "Household and electronic appliances operate using moving current electricity (p. 110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q58",
+    "qNum": 58,
+    "question": "Which statement about an atom is INCORRECT?",
+    "options": [
+      "Neutrons have no electric charge",
+      "Atoms are the basic building blocks of matter",
+      "Electrons are located inside the nucleus",
+      "Protons carry a positive charge"
+    ],
+    "answerIndex": 2,
+    "reason": "Electrons revolve around the nucleus; only protons and neutrons are inside the nucleus (p. 110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q59",
+    "qNum": 59,
+    "question": "A substance that allows electricity to pass through it is called",
+    "options": [
+      "A conductor",
+      "An insulator",
+      "Semiconductor",
+      "Superconductor"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Unit 9 Ex. A Q3 (p. 118): conductors allow electricity (electrons) to pass through."
+  },
+  {
+    "id": "c6_science_ch9_10_q60",
+    "qNum": 60,
+    "question": "All of the following are examples of conductors except:",
+    "options": [
+      "Tap water",
+      "Salt solution",
+      "Metal wire",
+      "Plastic"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact printed Unit 9 Ex. A Q4 (p. 118): plastic is an insulator; tap water, salt solution, and metal wire conduct."
+  },
+  {
+    "id": "c6_science_ch9_10_q61",
+    "qNum": 61,
+    "question": "In Exercise B (Match Columns, p. 119), 'Conductor' matches with:",
+    "options": [
+      "A device that converts chemical energy into electrical energy",
+      "A path for electric current",
+      "A material that does not allow electric current to pass through it",
+      "A material that allows electric current to pass through it"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise B Column A 'Conductor' pairs with Column B (i): allows current to pass (p. 119)."
+  },
+  {
+    "id": "c6_science_ch9_10_q62",
+    "qNum": 62,
+    "question": "Which group lists ONLY conductors named in the 'DO YOU KNOW?' box on p. 110?",
+    "options": [
+      "Silver, Gold, Copper, Steel, Sea water",
+      "Gold, Fabric, Rubber, Steel, Glass",
+      "Glass, Plastic, Rubber, Wood, Paper",
+      "Silver, Copper, Cork, Wool, Ceramic"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 110 lists Silver, Gold, Copper, Steel, and Sea water as conductors."
+  },
+  {
+    "id": "c6_science_ch9_10_q63",
+    "qNum": 63,
+    "question": "Why is it unsafe to go outside holding a metal-framed umbrella during lightning (Exercise D Q1, p. 120)?",
+    "options": [
+      "Umbrellas are made of magnetic steel that pulls clouds down",
+      "Metal is a good conductor and can attract lightning, conducting electric shock through the body",
+      "Plastic handles melt in rain",
+      "Rainwater is an insulator that traps static charge"
+    ],
+    "answerIndex": 1,
+    "reason": "Metal rods/ribs conduct electricity and the human body is also a conductor, creating a severe shock hazard (pp. 110, 112, 120)."
+  },
+  {
+    "id": "c6_science_ch9_10_q64",
+    "qNum": 64,
+    "question": "In Exercise E Q3, a circuit has an open gap between points A and B. Connecting A and B with which object will NOT make the bulb glow?",
+    "options": [
+      "A plastic clip",
+      "A copper wire",
+      "A silver spoon",
+      "A steel spoon"
+    ],
+    "answerIndex": 0,
+    "reason": "A plastic clip is an insulator and blocks current; steel, copper, and silver are conductors (p. 121)."
+  },
+  {
+    "id": "c6_science_ch9_10_q65",
+    "qNum": 65,
+    "question": "A material that does NOT allow electrons to flow through it is called:",
+    "options": [
+      "A filament",
+      "A conductor",
+      "An ammeter",
+      "An insulator"
+    ],
+    "answerIndex": 3,
+    "reason": "Insulators do not allow the flow of electrons (p. 110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q66",
+    "qNum": 66,
+    "question": "According to the 'DO YOU KNOW? Caution' box on p. 112, why must you be careful when handling electrical appliances?",
+    "options": [
+      "Your body is a complete insulator",
+      "Appliances only work on static electricity",
+      "Your body is a conductor of electricity",
+      "Plastic switches conduct electricity"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 112 Caution warns: 'Your body is a conductor of electricity. Therefore, be careful when you handle an electrical appliance.'"
+  },
+  {
+    "id": "c6_science_ch9_10_q67",
+    "qNum": 67,
+    "question": "Current can easily pass through _____ (ETEA BPS-15 B5 #70):",
+    "options": [
+      "Glass strip",
+      "Steel paper clip",
+      "Wooden spoon",
+      "Plastic comb"
+    ],
+    "answerIndex": 1,
+    "reason": "Steel is a metallic conductor; plastic, glass, and wood are insulators (p. 110; ETEA BPS-15 B5 #70)."
+  },
+  {
+    "id": "c6_science_ch9_10_q68",
+    "qNum": 68,
+    "question": "Which of the following is an insulator (ETEA BPS-15 B5 #142)?",
+    "options": [
+      "Glass",
+      "Silver",
+      "Copper",
+      "Aluminum"
+    ],
+    "answerIndex": 0,
+    "reason": "Glass is an insulator, whereas copper, aluminum, and silver are metallic conductors (p. 110; ETEA BPS-15 B5 #142)."
+  },
+  {
+    "id": "c6_science_ch9_10_q69",
+    "qNum": 69,
+    "question": "Why do metals like copper and silver conduct electricity so well?",
+    "options": [
+      "They have no protons in their atoms",
+      "They contain trapped air bubbles",
+      "They are softer than rubber",
+      "They allow electrons to move freely through them"
+    ],
+    "answerIndex": 3,
+    "reason": "Conductors allow electrons to move easily through them (p. 110)."
+  },
+  {
+    "id": "c6_science_ch9_10_q70",
+    "qNum": 70,
+    "question": "Which list contains ONLY insulators from Unit 9?",
+    "options": [
+      "Sea water, Plastic, Glass, Fabric, Cork",
+      "Steel, Rubber, Wool, Paper, Plastic",
+      "Ceramic, Rubber, Wood, Wool, Cork",
+      "Copper, Ceramic, Rubber, Wood, Paper"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 110 lists Glass, Plastic, Ceramic, Rubber, Wood, Fabric, Wool, Cork, and Paper as insulators."
+  },
+  {
+    "id": "c6_science_ch9_10_q71",
+    "qNum": 71,
+    "question": "In Exercise B, 'Insulator' matches with:",
+    "options": [
+      "A metal wire carrying electrons",
+      "A substance that does not allow electricity to pass through it",
+      "A device that glows when current passes",
+      "A group of cells connected together"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise B Column A 'Insulator' matches Column B (vii) (p. 119)."
+  },
+  {
+    "id": "c6_science_ch9_10_q72",
+    "qNum": 72,
+    "question": "Why are electric wires covered with a plastic or rubber coating?",
+    "options": [
+      "Plastic and rubber are insulators that protect people from electric shock",
+      "Plastic makes the electrons flow faster",
+      "Rubber increases the voltage of the battery",
+      "Plastic is a better conductor than copper"
+    ],
+    "answerIndex": 0,
+    "reason": "Insulating coatings prevent the conducting human body from touching live metal wires (pp. 110, 112)."
+  },
+  {
+    "id": "c6_science_ch9_10_q73",
+    "qNum": 73,
+    "question": "Why should you NEVER touch an electrical switch with wet hands?",
+    "options": [
+      "Wet hands cool the bulb filament",
+      "Water acts as a strong insulator",
+      "Water turns plastic switches into magnets",
+      "Tap water and the human body both conduct electricity, increasing shock risk"
+    ],
+    "answerIndex": 3,
+    "reason": "Tap water and the human body are both conductors of electricity (pp. 112, 118)."
+  },
+  {
+    "id": "c6_science_ch9_10_q74",
+    "qNum": 74,
+    "question": "If a student tests four objects in an open circuit gap and the bulb glows for three of them, which object did NOT make the bulb glow?",
+    "options": [
+      "An aluminium strip",
+      "An iron nail",
+      "A wooden ruler",
+      "A brass key"
+    ],
+    "answerIndex": 2,
+    "reason": "Wood is an insulator and prevents current flow, whereas iron, brass, and aluminium conduct (pp. 110, 121)."
+  },
+  {
+    "id": "c6_science_ch9_10_q75",
+    "qNum": 75,
+    "question": "Which material is famously an insulator for electricity yet a good conductor of heat (ETEA BPS-15 B3 #65)?",
+    "options": [
+      "Graphite",
+      "Diamond",
+      "Rubber",
+      "Iron"
+    ],
+    "answerIndex": 1,
+    "reason": "Diamond conducts heat well but is an electrical insulator (ETEA BPS-15 B3 #65)."
+  },
+  {
+    "id": "c6_science_ch9_10_q76",
+    "qNum": 76,
+    "question": "Choose correct direction of current.:",
+    "options": [
+      "Arrows on both top and bottom wires point right toward the bulb",
+      "Arrows form a clockwise loop from (+) top terminal through bulb to (−) bottom terminal",
+      "Arrows form a counter-clockwise loop from (−) bottom terminal through bulb to (+) top terminal",
+      "Arrows on both top and bottom wires point left toward the cell"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Unit 9 Ex. A Q5 (p. 118, options a–d described). Keyed C to match textbook §9.4 p. 111 ('direction of flow of electrons is from negative to positive terminal'); note B shows conventional current (+ to −)."
+  },
+  {
+    "id": "c6_science_ch9_10_q77",
+    "qNum": 77,
+    "question": "What is electric current according to Section 9.4?",
+    "options": [
+      "The chemical paste stored inside a dry cell",
+      "Stationary positive charges on a plastic comb",
+      "The attraction between two bar magnets",
+      "The continuous flow of electrons between two points"
+    ],
+    "answerIndex": 3,
+    "reason": "Electric current is defined as the continuous flow of electrons between two points (p. 111)."
+  },
+  {
+    "id": "c6_science_ch9_10_q78",
+    "qNum": 78,
+    "question": "According to Unit 9 (§9.4, p. 111), what is the direction of flow of electrons in a circuit connected to a cell?",
+    "options": [
+      "From the positive (+) terminal to the negative (−) terminal",
+      "From the middle of the wire toward both terminals",
+      "From the negative (−) terminal to the positive (+) terminal",
+      "Randomly back and forth without a fixed direction"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 9.4 (p. 111, Fig. 9.4) states electrons flow from the negative terminal to the positive terminal of a cell."
+  },
+  {
+    "id": "c6_science_ch9_10_q79",
+    "qNum": 79,
+    "question": "The instrument used for measuring electric current in a circuit is called (ETEA BPS-15 B4 #167):",
+    "options": [
+      "Thermometer",
+      "Ammeter",
+      "Barometer",
+      "Voltmeter"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 111 INFORMATION box: 'An ammeter is an instrument used to measure the flow of electric current in a circuit' (ETEA BPS-15 B4 #167)."
+  },
+  {
+    "id": "c6_science_ch9_10_q80",
+    "qNum": 80,
+    "question": "The flow of charge is called ____ (ETEA BPS-15 B5 #92):",
+    "options": [
+      "Electric current",
+      "Acceleration",
+      "Magnetism",
+      "Momentum"
+    ],
+    "answerIndex": 0,
+    "reason": "Electric current is recognized as the flow of electric charges (p. 107 SLO 2, p. 111; ETEA BPS-15 B5 #92)."
+  },
+  {
+    "id": "c6_science_ch9_10_q81",
+    "qNum": 81,
+    "question": "What does electric current carry as it flows through a circuit?",
+    "options": [
+      "Magnetic filings",
+      "Liquid acid",
+      "Sound waves only",
+      "Electrical energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Electric current carries electrical energy from the cell to devices in the circuit (p. 111)."
+  },
+  {
+    "id": "c6_science_ch9_10_q82",
+    "qNum": 82,
+    "question": "In Figure 9.4, why do electrons leave the negative terminal of a cell and move toward the positive terminal?",
+    "options": [
+      "The bulb sucks electrons out of the air",
+      "Protons push electrons out of the glass bulb",
+      "Like negative charges repel at the (−) terminal and are attracted toward the (+) terminal",
+      "Gravity pulls electrons upward toward the (+) cap"
+    ],
+    "answerIndex": 2,
+    "reason": "Electrons (−) are repelled by the negative terminal and attracted to the positive terminal (pp. 109, 111)."
+  },
+  {
+    "id": "c6_science_ch9_10_q83",
+    "qNum": 83,
+    "question": "The SI unit of electric current is the ampere (A). One ampere is equal to (ETEA BPS-15 B3 #63):",
+    "options": [
+      "Joule × Coulomb",
+      "Coulomb / Second",
+      "Coulomb × Second",
+      "Joule / Coulomb"
+    ],
+    "answerIndex": 1,
+    "reason": "Current is rate of charge flow: 1 Ampere = 1 Coulomb per second (ETEA BPS-15 B3 #63)."
+  },
+  {
+    "id": "c6_science_ch9_10_q84",
+    "qNum": 84,
+    "question": "Why are diagram options (a) and (d) in Unit 9 Exercise A Q5 definitely incorrect?",
+    "options": [
+      "Current cannot flow simultaneously in opposing directions into or out of both terminals; it must form one continuous loop",
+      "The cell is drawn upside down",
+      "A bulb cannot be connected with two wires",
+      "Electrons only move through air"
+    ],
+    "answerIndex": 0,
+    "reason": "Electric current must circulate around a single continuous closed loop (pp. 111, 118)."
+  },
+  {
+    "id": "c6_science_ch9_10_q85",
+    "qNum": 85,
+    "question": "If a continuous stream of electrons moves along a copper wire from point X to point Y, this phenomenon is known as:",
+    "options": [
+      "Demagnetization",
+      "Electrostatic induction",
+      "Static imbalance",
+      "Electric current"
+    ],
+    "answerIndex": 3,
+    "reason": "Continuous flow of electrons between two points is electric current (p. 111)."
+  },
+  {
+    "id": "c6_science_ch9_10_q86",
+    "qNum": 86,
+    "question": "If a cell is reversed in a simple circuit, what happens to the direction of electron flow?",
+    "options": [
+      "The wire turns into an insulator",
+      "It stops completely because cells only work one way",
+      "It reverses, still flowing from the cell's (−) terminal to its (+) terminal",
+      "It flows from (+) to (−) instead"
+    ],
+    "answerIndex": 2,
+    "reason": "Electrons always flow out of the negative terminal toward the positive terminal, so flipping the cell reverses the flow direction (p. 111)."
+  },
+  {
+    "id": "c6_science_ch9_10_q87",
+    "qNum": 87,
+    "question": "How does the direction of electron flow compare with the direction of conventional current?",
+    "options": [
+      "Both flow from (−) to (+)",
+      "Electron flow is from (−) to (+), whereas conventional current is taken from (+) to (−)",
+      "Both flow from (+) to (−)",
+      "Conventional current flows only in open circuits"
+    ],
+    "answerIndex": 1,
+    "reason": "Textbook §9.4 (p. 111) shows electron flow (− to +), which is opposite to conventional current (+ to −)."
+  },
+  {
+    "id": "c6_science_ch9_10_q88",
+    "qNum": 88,
+    "question": "Which device would a student connect in a circuit to check how much electric current is flowing?",
+    "options": [
+      "An ammeter",
+      "A ruler",
+      "A spring balance",
+      "A compass only"
+    ],
+    "answerIndex": 0,
+    "reason": "An ammeter measures the amount of electric current flowing in a circuit (p. 111)."
+  },
+  {
+    "id": "c6_science_ch9_10_q89",
+    "qNum": 89,
+    "question": "In a working circuit, what happens to the flow of electrons if the cell runs out of stored chemical energy?",
+    "options": [
+      "Protons begin flowing instead",
+      "Electrons reverse and charge the cell automatically",
+      "The wire becomes an insulator",
+      "The continuous flow of electrons stops"
+    ],
+    "answerIndex": 3,
+    "reason": "The cell pushes electrons using chemical energy; when depleted, current stops (p. 111)."
+  },
+  {
+    "id": "c6_science_ch9_10_q90",
+    "qNum": 90,
+    "question": "Which statement about electric current is FALSE?",
+    "options": [
+      "Electric current is the continuous flow of electrons",
+      "Electric current carries electrical energy",
+      "Electric current is measured using a barometer",
+      "Electrons flow from the (−) terminal to the (+) terminal of a cell"
+    ],
+    "answerIndex": 2,
+    "reason": "Electric current is measured by an ammeter, not a barometer (p. 111)."
+  },
+  {
+    "id": "c6_science_ch9_10_q91",
+    "qNum": 91,
+    "question": "Cell is a device which converts",
+    "options": [
+      "Chemical energy into electrical energy",
+      "Electrical energy into light energy",
+      "Electrical energy into magnetic energy",
+      "Light energy into electrical energy"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Unit 9 Ex. A Q1 (p. 117): a cell converts chemical energy into electrical energy."
+  },
+  {
+    "id": "c6_science_ch9_10_q92",
+    "qNum": 92,
+    "question": "A battery is",
+    "options": [
+      "A single cell",
+      "A combination of cells in which cells are joined (+) to (−)",
+      "A combination of cells in which cells are joined (+) to (+)",
+      "Unlimited supply of electrical energy"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Unit 9 Ex. A Q2 (p. 118): a battery joins multiple cells (+) to (−)."
+  },
+  {
+    "id": "c6_science_ch9_10_q93",
+    "qNum": 93,
+    "question": "Cell is a device which converts:",
+    "options": [
+      "Chemical energy into electrical energy",
+      "Electrical energy into light energy",
+      "Electrical energy into magnetic energy",
+      "Chemical energy into light energy"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Unit 9 Ex. A Q8 (p. 118, printed duplicate of Q1 with different option d; noted)."
+  },
+  {
+    "id": "c6_science_ch9_10_q94",
+    "qNum": 94,
+    "question": "In Exercise B (Match Columns, p. 119), 'Battery' matches with:",
+    "options": [
+      "A group/combination of two or more cells connected together",
+      "A device that opens or closes a circuit",
+      "A material that blocks electron flow",
+      "A single path for electric current"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise B Column A 'Battery' pairs with Column B (iv): combination of cells (pp. 111, 119)."
+  },
+  {
+    "id": "c6_science_ch9_10_q95",
+    "qNum": 95,
+    "question": "According to the 'Try it out' box on p. 117, which common fruit can be used to light up a small bulb or power a digital clock?",
+    "options": [
+      "Dry raisin",
+      "Lemon",
+      "Dry walnut",
+      "Roasted peanut"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 117 'Try it out': lemons can act as chemical cells to light a small bulb or power a digital clock."
+  },
+  {
+    "id": "c6_science_ch9_10_q96",
+    "qNum": 96,
+    "question": "In a single electric cell, electrical energy is produced by:",
+    "options": [
+      "A chemical reaction inside the cell",
+      "Friction between two woollen cloths",
+      "Spinning a bar magnet inside the cell",
+      "Heating water to steam"
+    ],
+    "answerIndex": 0,
+    "reason": "A cell converts stored chemical energy into electrical energy via a chemical reaction (pp. 111–112)."
+  },
+  {
+    "id": "c6_science_ch9_10_q97",
+    "qNum": 97,
+    "question": "How many terminals does a standard electric cell have?",
+    "options": [
+      "Three — positive, negative, and neutral",
+      "Four",
+      "One — positive only",
+      "Two — one positive (+) and one negative (−)"
+    ],
+    "answerIndex": 3,
+    "reason": "Every electric cell has two terminals: a positive (+) terminal and a negative (−) terminal (p. 111)."
+  },
+  {
+    "id": "c6_science_ch9_10_q98",
+    "qNum": 98,
+    "question": "How must two cells be arranged in a torch to form a properly working battery?",
+    "options": [
+      "Side by side with plastic tape between all terminals",
+      "Positive (+) terminal touching the positive (+) terminal",
+      "Positive (+) terminal of one cell touching the negative (−) terminal of the next",
+      "Negative (−) terminal touching the negative (−) terminal"
+    ],
+    "answerIndex": 2,
+    "reason": "Cells in a battery are joined (+) to (−) so their pushes add together (pp. 111, 118)."
+  },
+  {
+    "id": "c6_science_ch9_10_q99",
+    "qNum": 99,
+    "question": "What is the electrolyte paste commonly used inside a dry cell (ETEA PST Past Paper #138)?",
+    "options": [
+      "Ammonium hydroxide",
+      "Ammonium chloride",
+      "Ammonium bromide",
+      "Hydrogen chloride"
+    ],
+    "answerIndex": 1,
+    "reason": "Dry cells use a paste of ammonium chloride as electrolyte (ETEA PST #138)."
+  },
+  {
+    "id": "c6_science_ch9_10_q100",
+    "qNum": 100,
+    "question": "Which energy transformation occurs inside an electric cell when a circuit is closed?",
+    "options": [
+      "Chemical energy → Electrical energy",
+      "Sound energy → Electrical energy",
+      "Thermal energy → Nuclear energy",
+      "Mechanical energy → Chemical energy"
+    ],
+    "answerIndex": 0,
+    "reason": "A cell transforms chemical energy into electrical energy (pp. 111, 117)."
+  },
+  {
+    "id": "c6_science_ch9_10_q101",
+    "qNum": 101,
+    "question": "A student joins two cells (+) to (+) in a flashlight. What is the most likely result?",
+    "options": [
+      "The flashlight will recharge itself",
+      "The bulb will glow twice as bright",
+      "The cells will form a permanent magnet",
+      "The bulb will not glow because the two equal cells push in opposite directions"
+    ],
+    "answerIndex": 3,
+    "reason": "Joining (+) to (+) opposes the voltage of two identical cells; a proper battery joins (+) to (−) (p. 118)."
+  },
+  {
+    "id": "c6_science_ch9_10_q102",
+    "qNum": 102,
+    "question": "What is the difference between a cell and a battery?",
+    "options": [
+      "A battery is smaller than a single cell",
+      "A cell produces AC while a battery produces static electricity",
+      "A cell is a single unit, whereas a battery is a group of cells connected together",
+      "There is no difference at all"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 111 DO YOU KNOW?: a cell is a single unit; a battery is a group/combination of cells."
+  },
+  {
+    "id": "c6_science_ch9_10_q103",
+    "qNum": 103,
+    "question": "Why can a lemon power a small digital clock when two different metal electrodes are inserted into it?",
+    "options": [
+      "Lemon skin is a metal conductor",
+      "The acidic lemon juice acts as a chemical medium producing electrical energy",
+      "Lemons store sunlight as static sparks",
+      "Lemons contain tiny permanent magnets"
+    ],
+    "answerIndex": 1,
+    "reason": "Chemical energy in the acidic lemon juice reacts with metal electrodes to generate small electric current (p. 117)."
+  },
+  {
+    "id": "c6_science_ch9_10_q104",
+    "qNum": 104,
+    "question": "UPS stands for Uninterruptible Power Supply. It is also commonly known as a (ETEA BPS-15 B1 #37):",
+    "options": [
+      "Battery backup",
+      "Magnetic switch",
+      "Current meter",
+      "Static generator"
+    ],
+    "answerIndex": 0,
+    "reason": "A UPS provides battery backup when main power fails (ETEA BPS-15 B1 #37)."
+  },
+  {
+    "id": "c6_science_ch9_10_q105",
+    "qNum": 105,
+    "question": "What is the main role of a cell or battery in an electric circuit?",
+    "options": [
+      "To break the path of electrons",
+      "To insulate the connecting wires",
+      "To measure current in amperes",
+      "To push electric charges around the circuit"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 9.5 (p. 111): a battery/cell pushes electric charges through the circuit."
+  },
+  {
+    "id": "c6_science_ch9_10_q106",
+    "qNum": 106,
+    "question": "An electric device which easily closes or opens an electric circuit is:",
+    "options": [
+      "Filament",
+      "Electric bulb",
+      "Electric switch",
+      "Electric cell"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Unit 9 Ex. A Q9 (p. 118): an electric switch opens or closes a circuit."
+  },
+  {
+    "id": "c6_science_ch9_10_q107",
+    "qNum": 107,
+    "question": "What is an electric circuit?",
+    "options": [
+      "Any broken piece of insulated wire",
+      "A complete path around which electric current flows",
+      "A plastic rod rubbed with wool",
+      "A magnetic field around a bar magnet"
+    ],
+    "answerIndex": 1,
+    "reason": "An electric circuit is a complete path around which electric current flows (p. 111)."
+  },
+  {
+    "id": "c6_science_ch9_10_q108",
+    "qNum": 108,
+    "question": "What is the role of a switch in an electric circuit?",
+    "options": [
+      "To supply chemical energy to the bulb",
+      "To increase the thickness of the wire",
+      "To connect (close) or disconnect (open) the circuit safely as needed",
+      "To convert light into sound"
+    ],
+    "answerIndex": 2,
+    "reason": "A switch connects or disconnects the circuit path to turn devices on or off (pp. 112, 118–119)."
+  },
+  {
+    "id": "c6_science_ch9_10_q109",
+    "qNum": 109,
+    "question": "In standard electric circuit symbols, how is a single electric cell represented?",
+    "options": [
+      "A circle with an M inside",
+      "A single straight horizontal line",
+      "A circle with an X inside",
+      "One long thin line (+) and one short thick line (−)"
+    ],
+    "answerIndex": 3,
+    "reason": "The symbol for a cell has one long line (+) and one short thick line (−) (p. 112)."
+  },
+  {
+    "id": "c6_science_ch9_10_q110",
+    "qNum": 110,
+    "question": "In Exercise E Q5, which everyday device converts electrical energy into mechanical movement (rotation)?",
+    "options": [
+      "Connecting wire",
+      "Incandescent bulb",
+      "Electric motor (used in fans and blenders)",
+      "Dry cell"
+    ],
+    "answerIndex": 2,
+    "reason": "An electric motor changes electrical energy into mechanical movement (pp. 112, 122)."
+  },
+  {
+    "id": "c6_science_ch9_10_q111",
+    "qNum": 111,
+    "question": "In a circuit diagram, a circle with the letter 'M' inside represents:",
+    "options": [
+      "A bar magnet",
+      "An electric motor",
+      "An ammeter",
+      "A metal wire"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 9.6 (p. 112): a circle with 'M' inside is the symbol for an electric motor."
+  },
+  {
+    "id": "c6_science_ch9_10_q112",
+    "qNum": 112,
+    "question": "Which standard circuit symbol represents an electric bulb?",
+    "options": [
+      "A circle with an 'X' inside it",
+      "A broken straight line with a raised lever",
+      "A circle with 'M' inside",
+      "A pair of parallel unequal lines"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 9.6 (p. 112): a circle with an X inside represents a bulb."
+  },
+  {
+    "id": "c6_science_ch9_10_q113",
+    "qNum": 113,
+    "question": "What does a simple straight line represent in a circuit diagram?",
+    "options": [
+      "Open switch",
+      "Electric cell",
+      "Electric motor",
+      "Connecting wire"
+    ],
+    "answerIndex": 3,
+    "reason": "A straight line represents a connecting wire in circuit diagrams (p. 112)."
+  },
+  {
+    "id": "c6_science_ch9_10_q114",
+    "qNum": 114,
+    "question": "How is a battery symbol different from a single cell symbol?",
+    "options": [
+      "A battery symbol is a circle with 'B'",
+      "A battery symbol has only one vertical line",
+      "A battery symbol shows two or more cell symbols joined in series",
+      "A battery symbol has no positive terminal"
+    ],
+    "answerIndex": 2,
+    "reason": "A battery is drawn as multiple alternating long (+) and short thick (−) lines (p. 112)."
+  },
+  {
+    "id": "c6_science_ch9_10_q115",
+    "qNum": 115,
+    "question": "When current passes through an electric bulb, it converts electrical energy into (ETEA BPS-15 B4 #45):",
+    "options": [
+      "Chemical energy only",
+      "Both light energy and heat energy",
+      "Sound energy only",
+      "Magnetic energy only"
+    ],
+    "answerIndex": 1,
+    "reason": "A glowing bulb produces light energy along with heat energy (p. 112; ETEA BPS-15 B4 #45)."
+  },
+  {
+    "id": "c6_science_ch9_10_q116",
+    "qNum": 116,
+    "question": "Which component lets you turn a classroom fan on and off without disconnecting the wires by hand?",
+    "options": [
+      "Electric switch",
+      "Ammeter",
+      "Wire insulation",
+      "Bulb filament"
+    ],
+    "answerIndex": 0,
+    "reason": "An electric switch safely opens or closes the circuit (pp. 112, 118)."
+  },
+  {
+    "id": "c6_science_ch9_10_q117",
+    "qNum": 117,
+    "question": "In Exercise B, 'Bulb' matches with:",
+    "options": [
+      "A chemical store of energy",
+      "A material that blocks electricity",
+      "A device that opens the path",
+      "A device that produces light when electric current flows through it"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise B Column A 'Bulb' pairs with Column B (iii) (pp. 112, 119)."
+  },
+  {
+    "id": "c6_science_ch9_10_q118",
+    "qNum": 118,
+    "question": "In a cell symbol, which vertical line represents the positive (+) terminal?",
+    "options": [
+      "Both lines equally",
+      "Neither line",
+      "The longer, thinner line",
+      "The shorter, thicker line"
+    ],
+    "answerIndex": 2,
+    "reason": "The long line is (+) and the short thick line is (−) (p. 112)."
+  },
+  {
+    "id": "c6_science_ch9_10_q119",
+    "qNum": 119,
+    "question": "Which one of the following is the purpose of an outlet (socket) in an electrical circuit (ETEA BPS-15 B3 #81)?",
+    "options": [
+      "To reduce wire length",
+      "To connect appliances to the electric supply",
+      "To produce electricity",
+      "To destroy excess electrons"
+    ],
+    "answerIndex": 1,
+    "reason": "An outlet/socket connects electrical appliances to the electric supply (ETEA BPS-15 B3 #81)."
+  },
+  {
+    "id": "c6_science_ch9_10_q120",
+    "qNum": 120,
+    "question": "Why do scientists and engineers use standard circuit symbols instead of realistic drawings?",
+    "options": [
+      "Symbols make circuit diagrams neat, universal, and easy to draw and interpret",
+      "Realistic drawings cannot show wires",
+      "Symbols increase the brightness of the bulb",
+      "Symbols replace the need for batteries"
+    ],
+    "answerIndex": 0,
+    "reason": "Standard symbols let anyone draw and interpret simple circuits quickly and clearly (p. 107 SLO 5, p. 112)."
+  },
+  {
+    "id": "c6_science_ch9_10_q121",
+    "qNum": 121,
+    "question": "Bulb glows only in:",
+    "options": [
+      "Closed circuit",
+      "Open circuit",
+      "In both circuits",
+      "Open circuit if bulb is not fused"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Unit 9 Ex. A Q10 (p. 119): current flows and the bulb glows only in a closed circuit."
+  },
+  {
+    "id": "c6_science_ch9_10_q122",
+    "qNum": 122,
+    "question": "What is the key difference between an open circuit and a closed circuit?",
+    "options": [
+      "An open circuit has no battery while a closed circuit has no switch",
+      "An open circuit makes bulbs brighter than a closed circuit",
+      "A closed circuit has a complete unbroken path for current, while an open circuit has a break",
+      "A closed circuit uses insulators while an open circuit uses conductors"
+    ],
+    "answerIndex": 2,
+    "reason": "Closed circuit = complete path (electrons flow); open circuit = broken path (no flow) (p. 113)."
+  },
+  {
+    "id": "c6_science_ch9_10_q123",
+    "qNum": 123,
+    "question": "In Exercise E Q2, Circuit A connects a cell directly across a wire (short circuit), Circuit B has 1 bulb, and Circuit C has 2 bulbs. In which circuit will the cell be used up most rapidly?",
+    "options": [
+      "Circuit B (1 bulb)",
+      "Circuit A (short circuit)",
+      "Circuit C (2 bulbs)",
+      "All three drain equally fast"
+    ],
+    "answerIndex": 1,
+    "reason": "In Circuit A, a direct wire with no bulb creates a short circuit with very high current, draining the cell fastest (p. 121)."
+  },
+  {
+    "id": "c6_science_ch9_10_q124",
+    "qNum": 124,
+    "question": "When a switch is in the OFF position, the electric circuit is:",
+    "options": [
+      "Open, so electrons cannot travel around the loop",
+      "Short-circuited",
+      "Charged with static electricity",
+      "Closed, so the bulb glows dimly"
+    ],
+    "answerIndex": 0,
+    "reason": "An OFF switch opens the circuit, creating a gap that stops electron flow (p. 113)."
+  },
+  {
+    "id": "c6_science_ch9_10_q125",
+    "qNum": 125,
+    "question": "When a switch is in the ON position in an intact circuit with a good battery and bulb, the circuit is:",
+    "options": [
+      "Insulated",
+      "Open, stopping all electrons",
+      "Broken at the battery",
+      "Closed, allowing electrons to flow and the bulb to glow"
+    ],
+    "answerIndex": 3,
+    "reason": "An ON switch closes the circuit so current flows and lights the bulb (p. 113, Fig. 9.7)."
+  },
+  {
+    "id": "c6_science_ch9_10_q126",
+    "qNum": 126,
+    "question": "Why does a fused bulb prevent current from flowing in a single-loop circuit?",
+    "options": [
+      "Its glass turns into a conductor",
+      "It reverses the battery terminals",
+      "Its broken filament turns the closed circuit into an open circuit",
+      "It absorbs all protons"
+    ],
+    "answerIndex": 2,
+    "reason": "A broken filament breaks the continuous path, creating an open circuit (p. 113)."
+  },
+  {
+    "id": "c6_science_ch9_10_q127",
+    "qNum": 127,
+    "question": "In a circuit diagram, how can you tell immediately that a switch is open?",
+    "options": [
+      "The circle has an X inside",
+      "The lever line is lifted away from the second contact dot, leaving a gap",
+      "There are two long lines side by side",
+      "The lever line lies flat connecting both dots"
+    ],
+    "answerIndex": 1,
+    "reason": "An open switch symbol shows a raised lever with a visible gap (pp. 112–113)."
+  },
+  {
+    "id": "c6_science_ch9_10_q128",
+    "qNum": 128,
+    "question": "Connecting the (+) and (−) terminals of a battery directly with a bare copper wire and no load creates a:",
+    "options": [
+      "Short circuit that heats the wire and drains the battery rapidly",
+      "Trip wire alarm",
+      "Parallel circuit",
+      "Safe open circuit"
+    ],
+    "answerIndex": 0,
+    "reason": "A direct wire across terminals causes a short circuit with excessive current (Ex. E Q2, p. 121)."
+  },
+  {
+    "id": "c6_science_ch9_10_q129",
+    "qNum": 129,
+    "question": "A student builds a circuit with a new cell, copper wires, and a good bulb, yet the bulb does not glow. Which is the MOST likely cause?",
+    "options": [
+      "Copper wire is an insulator",
+      "The circuit is closed",
+      "Electrons are flowing too fast",
+      "A loose wire or open switch has created an open circuit"
+    ],
+    "answerIndex": 3,
+    "reason": "Any break or loose connection makes the circuit open and stops current (p. 113)."
+  },
+  {
+    "id": "c6_science_ch9_10_q130",
+    "qNum": 130,
+    "question": "In Figure 9.8, the bulb is off because:",
+    "options": [
+      "The bulb is connected in parallel",
+      "The wire is too thick",
+      "There is a gap in the wire path, making it an open circuit",
+      "The cell has two positive terminals"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 9.8 illustrates an open circuit where the gap prevents electrons from completing the path (p. 113)."
+  },
+  {
+    "id": "c6_science_ch9_10_q131",
+    "qNum": 131,
+    "question": "Comparing Circuit B (1 cell, 1 bulb) and Circuit C (1 cell, 2 identical bulbs in series) from Exercise E Q2, in which circuit does the cell last LONGER?",
+    "options": [
+      "All last the same time",
+      "Circuit C (2 bulbs in series, less current drawn)",
+      "Circuit B (1 bulb)",
+      "Circuit A (short circuit)"
+    ],
+    "answerIndex": 1,
+    "reason": "Two bulbs in series have higher resistance, draw less current, and drain the cell more slowly (p. 121)."
+  },
+  {
+    "id": "c6_science_ch9_10_q132",
+    "qNum": 132,
+    "question": "A piece of thin metallic wire with a low melting point used to protect circuits from excess current is called a (ETEA PST #113 / #191):",
+    "options": [
+      "Fuse",
+      "Diode",
+      "Capacitor",
+      "Switch"
+    ],
+    "answerIndex": 0,
+    "reason": "A fuse melts and opens the circuit when excessive current flows (ETEA PST #113, #191)."
+  },
+  {
+    "id": "c6_science_ch9_10_q133",
+    "qNum": 133,
+    "question": "Which property of a fuse wire is most critical to its function in circuit protection (ETEA PST #113)?",
+    "options": [
+      "High insulation",
+      "High magnetism",
+      "High tensile strength",
+      "Low melting point"
+    ],
+    "answerIndex": 3,
+    "reason": "A fuse's low melting point ensures it melts quickly to break (open) an overloaded circuit (ETEA PST #113)."
+  },
+  {
+    "id": "c6_science_ch9_10_q134",
+    "qNum": 134,
+    "question": "In Activity 9.2, after building a working simple circuit with a cell, switch, wires, and bulb, students are asked to:",
+    "options": [
+      "Drop the bulb on a hard surface",
+      "Melt the battery on a burner",
+      "Draw the closed circuit diagram using standard electric symbols",
+      "Replace the copper wire with cotton thread"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 9.2 directs students to build a circuit and draw a closed circuit diagram with symbols (p. 113)."
+  },
+  {
+    "id": "c6_science_ch9_10_q135",
+    "qNum": 135,
+    "question": "In the Trip Wire Security Alarm (Activity 9.3, p. 114), what happens when an intruder pulls the string stretched across the doorway?",
+    "options": [
+      "The string breaks the battery in half",
+      "The insulating string slides out, letting the aluminium-foil clothespin ends touch and close the circuit so the buzzer sounds",
+      "The circuit opens and turns the buzzer off",
+      "The clothespin turns into a permanent magnet"
+    ],
+    "answerIndex": 1,
+    "reason": "Pulling the string removes the insulator between the foil-wrapped jaws, closing the circuit and sounding the buzzer (p. 114)."
+  },
+  {
+    "id": "c6_science_ch9_10_q136",
+    "qNum": 136,
+    "question": "Which of the following is the complete list of main items used in Activity 9.3 (Trip Wire Security Alarm, p. 114)?",
+    "options": [
+      "Small buzzer, clothespin, electric wire, aluminium foil, battery, electric tape, and string",
+      "Lemon, salt, pepper, and plastic spoon",
+      "Two glass rods, wool cloth, and rubber balloons",
+      "Bar magnet, iron filings, compass, and wooden stand"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 9.3 (p. 114) lists small buzzer, clothespin, electric wire, aluminium foil, battery, electric tape, and string."
+  },
+  {
+    "id": "c6_science_ch9_10_q137",
+    "qNum": 137,
+    "question": "Why are the gripping ends of the wooden clothespin wrapped in aluminium foil in Activity 9.3?",
+    "options": [
+      "Aluminium foil produces sound directly",
+      "Aluminium foil is an insulator that stops current",
+      "Aluminium foil makes the clothespin magnetic",
+      "Aluminium foil is a conductor that allows current to flow when the jaws touch"
+    ],
+    "answerIndex": 3,
+    "reason": "Wood is an insulator, so aluminium foil provides conducting contact surfaces on the clothespin jaws (p. 114)."
+  },
+  {
+    "id": "c6_science_ch9_10_q138",
+    "qNum": 138,
+    "question": "What electrical role does the piece of string (or card) placed between the foil-wrapped clothespin jaws play before anyone trips it?",
+    "options": [
+      "It acts as a conductor closing the circuit",
+      "It supplies electrical energy like a cell",
+      "It acts as an insulator keeping the circuit open",
+      "It measures current like an ammeter"
+    ],
+    "answerIndex": 2,
+    "reason": "The string separates the conducting foil jaws, keeping the alarm circuit open until pulled (p. 114)."
+  },
+  {
+    "id": "c6_science_ch9_10_q139",
+    "qNum": 139,
+    "question": "In Activity 9.3, which component produces the warning sound when the circuit closes?",
+    "options": [
+      "Electric tape",
+      "Small buzzer",
+      "String",
+      "Clothespin"
+    ],
+    "answerIndex": 1,
+    "reason": "The small buzzer converts electrical energy into sound when the closed circuit activates it (p. 114)."
+  },
+  {
+    "id": "c6_science_ch9_10_q140",
+    "qNum": 140,
+    "question": "Which component in the trip wire security alarm functions like a spring-loaded electric switch?",
+    "options": [
+      "The foil-wrapped clothespin with the string between its jaws",
+      "The doorway frame",
+      "The battery alone",
+      "The electric tape"
+    ],
+    "answerIndex": 0,
+    "reason": "The clothespin jaws act as switch contacts held open by the string and closed by the spring once pulled (p. 114)."
+  },
+  {
+    "id": "c6_science_ch9_10_q141",
+    "qNum": 141,
+    "question": "If a student accidentally uses a strip of copper foil instead of string between the clothespin jaws, what will happen?",
+    "options": [
+      "The buzzer will never sound even when pulled",
+      "The battery will freeze",
+      "The clothespin will repel the wires",
+      "The buzzer will sound continuously right away because copper conducts and closes the circuit"
+    ],
+    "answerIndex": 3,
+    "reason": "A conductor between the jaws keeps the circuit permanently closed instead of open (p. 114)."
+  },
+  {
+    "id": "c6_science_ch9_10_q142",
+    "qNum": 142,
+    "question": "In the trip wire alarm, if the student forgets to wrap the wooden clothespin jaws with aluminium foil, what will happen when the string is pulled?",
+    "options": [
+      "The wooden clothespin will catch fire instantly",
+      "Static electricity will power the buzzer",
+      "The buzzer will NOT sound because wood is an insulator and cannot complete the circuit",
+      "The buzzer will sound twice as loud"
+    ],
+    "answerIndex": 2,
+    "reason": "Wood is an insulator; without conducting aluminium foil, touching jaws cannot close the circuit (pp. 110, 114)."
+  },
+  {
+    "id": "c6_science_ch9_10_q143",
+    "qNum": 143,
+    "question": "Why is electric tape used in assembling the trip wire security alarm (Activity 9.3)?",
+    "options": [
+      "To produce static sparks",
+      "To hold wire connections firmly and insulate exposed joints",
+      "To act as the main conductor",
+      "To replace the battery"
+    ],
+    "answerIndex": 1,
+    "reason": "Electric tape secures the wires to the foil/battery and insulates exposed connections (p. 114)."
+  },
+  {
+    "id": "c6_science_ch9_10_q144",
+    "qNum": 144,
+    "question": "What state is the trip wire security alarm circuit in while waiting (armed) before an intruder enters?",
+    "options": [
+      "Open circuit",
+      "Closed circuit",
+      "Short circuit",
+      "Parallel circuit with three buzzers"
+    ],
+    "answerIndex": 0,
+    "reason": "While armed, the insulating string keeps the circuit open so the battery is not drained and the buzzer is silent (p. 114)."
+  },
+  {
+    "id": "c6_science_ch9_10_q145",
+    "qNum": 145,
+    "question": "Which substitute material could replace the aluminium foil on the clothespin jaws and still make the alarm work?",
+    "options": [
+      "Dry paper",
+      "Rubber band",
+      "Plastic wrap",
+      "Thin copper strip"
+    ],
+    "answerIndex": 3,
+    "reason": "Copper is a conductor like aluminium; plastic, paper, and rubber are insulators (pp. 110, 114)."
+  },
+  {
+    "id": "c6_science_ch9_10_q146",
+    "qNum": 146,
+    "question": "Which substitute material could replace the string between the jaws to keep the armed alarm circuit open?",
+    "options": [
+      "An iron nail",
+      "A steel pin",
+      "A small strip of dry cardboard or plastic",
+      "A copper coin"
+    ],
+    "answerIndex": 2,
+    "reason": "Cardboard and plastic are insulators that keep the foil contacts separated until pulled (pp. 110, 114)."
+  },
+  {
+    "id": "c6_science_ch9_10_q147",
+    "qNum": 147,
+    "question": "Activity 9.3 (Trip Wire Security Alarm) fulfills which Unit 9 SLO on p. 107?",
+    "options": [
+      "Draw the magnetic field of a bar magnet",
+      "Assemble and operate a trip wire security alarm system using simple items (STEAM)",
+      "Measure current with an ammeter",
+      "Compare copper and aluminium wire lengths"
+    ],
+    "answerIndex": 1,
+    "reason": "SLO 10 (p. 107) specifically covers assembling and operating the STEAM trip wire security alarm (p. 114)."
+  },
+  {
+    "id": "c6_science_ch9_10_q148",
+    "qNum": 148,
+    "question": "Adding more bulbs to a circuit with one battery would:",
+    "options": [
+      "Make them brighter",
+      "Make them sharper",
+      "Make them dimmer",
+      "Make them colorless"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Unit 9 Ex. A Q7 (p. 118): adding more bulbs in series with one battery makes them dimmer (pp. 115–116)."
+  },
+  {
+    "id": "c6_science_ch9_10_q149",
+    "qNum": 149,
+    "question": "The circuit which provides more than one path for the current flow is called (ETEA BPS-15 B4 #159):",
+    "options": [
+      "Short circuit",
+      "Series circuit",
+      "Open circuit",
+      "Parallel circuit"
+    ],
+    "answerIndex": 3,
+    "reason": "A parallel circuit provides more than one path for electric current (p. 115; ETEA BPS-15 B4 #159)."
+  },
+  {
+    "id": "c6_science_ch9_10_q150",
+    "qNum": 150,
+    "question": "Why are household wiring circuits connected in parallel rather than in series?",
+    "options": [
+      "Each appliance can work independently without dimming, and if one fails the others keep working",
+      "Parallel circuits use only one path so all rooms turn off together",
+      "Parallel circuits are simpler and use less wire than series circuits",
+      "Household appliances only work on static electricity"
+    ],
+    "answerIndex": 0,
+    "reason": "In parallel circuits, breaking one branch does not stop other branches and adding loads does not dim them (p. 115)."
+  },
+  {
+    "id": "c6_science_ch9_10_q151",
+    "qNum": 151,
+    "question": "In Exercise E Q4, four circuits (a, b, c, d) are shown. Which pairs are series and which are parallel?",
+    "options": [
+      "b and c are series; a and d are parallel",
+      "a and c are series; b and d are parallel",
+      "All four are series circuits",
+      "a and b are series; c and d are parallel"
+    ],
+    "answerIndex": 1,
+    "reason": "In Ex. E Q4 (p. 121), circuits (a) and (c) have one single loop (series), while (b) and (d) have branched paths (parallel)."
+  },
+  {
+    "id": "c6_science_ch9_10_q152",
+    "qNum": 152,
+    "question": "How many paths does a series circuit provide for the flow of electric charges?",
+    "options": [
+      "Only one path",
+      "Zero paths",
+      "Two independent paths",
+      "At least three paths"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 9.8 (p. 115): a series circuit provides only ONE path for electric charges."
+  },
+  {
+    "id": "c6_science_ch9_10_q153",
+    "qNum": 153,
+    "question": "What happens in a series circuit if one bulb fuses or the path is broken anywhere?",
+    "options": [
+      "Only the fused bulb goes off while others stay bright",
+      "The remaining bulbs glow brighter",
+      "The circuit converts into a parallel circuit",
+      "No current flows anywhere in the circuit and all bulbs go off"
+    ],
+    "answerIndex": 3,
+    "reason": "Because there is only one path in a series circuit, any break stops current through the entire circuit (p. 115)."
+  },
+  {
+    "id": "c6_science_ch9_10_q154",
+    "qNum": 154,
+    "question": "Which pair of daily-life examples of a SERIES circuit is explicitly given in Section 9.8?",
+    "options": [
+      "Street lights; car headlights",
+      "Electric bell; maglev train",
+      "String of fairy lights; refrigerator and freezer",
+      "Household power points; computer hardware"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 115 explicitly gives 'string of fairy lights' and 'refrigerator and freezer' as series circuit examples."
+  },
+  {
+    "id": "c6_science_ch9_10_q155",
+    "qNum": 155,
+    "question": "Which pair of daily-life examples of a PARALLEL circuit is explicitly given in Section 9.8?",
+    "options": [
+      "Single bulb circuit; lemon clock",
+      "Household wiring to power points; computer hardware",
+      "String of fairy lights; torch cells",
+      "Refrigerator and freezer; simple alarm"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 115 explicitly gives 'household wiring to power points' and 'computer hardware' as parallel circuit examples."
+  },
+  {
+    "id": "c6_science_ch9_10_q156",
+    "qNum": 156,
+    "question": "What happens to the brightness of existing bulbs when more identical bulbs are added in a PARALLEL circuit?",
+    "options": [
+      "They do not become dim (brightness remains the same)",
+      "They immediately become very dim",
+      "They all turn off",
+      "They melt the switch"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 9.8 (p. 115): adding more lights in parallel does not make them dim."
+  },
+  {
+    "id": "c6_science_ch9_10_q157",
+    "qNum": 157,
+    "question": "When resistances (or bulbs) are connected in series, the current passing through each of them is (ETEA BPS-15 B4 #92):",
+    "options": [
+      "Zero",
+      "Doubled at each bulb",
+      "Different",
+      "Same"
+    ],
+    "answerIndex": 3,
+    "reason": "Because a series circuit has only one path, the same current passes through every component (p. 115; ETEA BPS-15 B4 #92)."
+  },
+  {
+    "id": "c6_science_ch9_10_q158",
+    "qNum": 158,
+    "question": "If a third identical bulb is added in series to a circuit already containing one cell and two bulbs, the bulbs will:",
+    "options": [
+      "Glow only one at a time",
+      "Become brighter",
+      "Become even dimmer",
+      "Stay at the exact same brightness"
+    ],
+    "answerIndex": 2,
+    "reason": "Each additional bulb in series reduces the current and makes all bulbs dimmer (pp. 115, 118)."
+  },
+  {
+    "id": "c6_science_ch9_10_q159",
+    "qNum": 159,
+    "question": "Which advantage does a series circuit have over a parallel circuit according to p. 115?",
+    "options": [
+      "One broken bulb does not affect other bulbs",
+      "It is simple to build and less expensive",
+      "Adding more bulbs keeps them equally bright",
+      "Each appliance has its own independent branch"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 115 notes that series circuits are simple and less expensive."
+  },
+  {
+    "id": "c6_science_ch9_10_q160",
+    "qNum": 160,
+    "question": "If the kitchen light bulb burns out in a home wired in parallel, what happens to the bedroom fan?",
+    "options": [
+      "It continues working normally",
+      "It slows down by half",
+      "It reverses direction",
+      "It stops immediately"
+    ],
+    "answerIndex": 0,
+    "reason": "In a parallel circuit, if one path breaks, current still flows through the other paths (p. 115)."
+  },
+  {
+    "id": "c6_science_ch9_10_q161",
+    "qNum": 161,
+    "question": "How can you visually identify a parallel circuit in a diagram?",
+    "options": [
+      "Only one bulb is present",
+      "All components lie one after another on a single unbroken loop",
+      "There is no switch in the diagram",
+      "The wires split into two or more separate branches that reconnect later"
+    ],
+    "answerIndex": 3,
+    "reason": "Parallel circuits have branching paths so current has more than one route (pp. 115, 121)."
+  },
+  {
+    "id": "c6_science_ch9_10_q162",
+    "qNum": 162,
+    "question": "In a string of old fairy lights wired in series, one tiny bulb breaks. What happens to the rest of the string?",
+    "options": [
+      "Only the broken bulb goes dark",
+      "Half the string glows brighter",
+      "The entire string goes dark",
+      "The bulbs blink faster"
+    ],
+    "answerIndex": 2,
+    "reason": "A break anywhere in a series circuit stops current through all lights (p. 115)."
+  },
+  {
+    "id": "c6_science_ch9_10_q163",
+    "qNum": 163,
+    "question": "Note on textbook wording: Section 9.8 says all paths in a parallel circuit receive current. Physically, for identical bulbs in parallel, each branch receives:",
+    "options": [
+      "Less voltage than a series circuit",
+      "The same voltage and equal current, keeping all bulbs equally bright",
+      "Alternating static charge only",
+      "Zero current unless the first bulb breaks"
+    ],
+    "answerIndex": 1,
+    "reason": "Identical parallel branches receive full battery voltage and equal current (note p. 115 'same amount of current' holds for identical loads; )."
+  },
+  {
+    "id": "c6_science_ch9_10_q164",
+    "qNum": 164,
+    "question": "Which statement is TRUE for a parallel circuit but FALSE for a series circuit?",
+    "options": [
+      "If one bulb is unscrewed, the other bulbs remain lit",
+      "All bulbs must share one single loop",
+      "There is only one path for electrons",
+      "Adding more bulbs makes them dimmer"
+    ],
+    "answerIndex": 0,
+    "reason": "Independent branch operation is the defining advantage of a parallel circuit (p. 115)."
+  },
+  {
+    "id": "c6_science_ch9_10_q165",
+    "qNum": 165,
+    "question": "Which list names ALL FIVE factors affecting bulb brightness tested in Activity 9.5 and SLO 9?",
+    "options": [
+      "Color of bulb, room temperature, wire color, table height, switch shape",
+      "Number of switches, magnet size, compass angle, wire color, cell brand",
+      "Air humidity, gravity, friction, bulb weight, plastic coating",
+      "Number of batteries, number of bulbs, type of wire, length of wire, thickness of wire"
+    ],
+    "answerIndex": 3,
+    "reason": "SLO 9 (p. 107) and Activity 9.5 (p. 116) list: number of batteries, number of bulbs, type of wire, length of wire, and thickness of wire."
+  },
+  {
+    "id": "c6_science_ch9_10_q166",
+    "qNum": 166,
+    "question": "In Activity 9.5, which circuit setup gives the MAXIMUM brightness of the bulb?",
+    "options": [
+      "Setup IV (One battery, 1 bulb, Aluminium, 20 cm, Thin)",
+      "Setup V (One battery, 1 bulb, Copper, 40 cm, Thin)",
+      "Setup II (Two batteries, 1 bulb, Copper, 20 cm, Thin)",
+      "Setup III (One battery, 2 bulbs, Copper, 20 cm, Thin)"
+    ],
+    "answerIndex": 2,
+    "reason": "Setup II doubles the batteries (two cells) with a single bulb and short copper wire, giving maximum brightness (p. 116)."
+  },
+  {
+    "id": "c6_science_ch9_10_q167",
+    "qNum": 167,
+    "question": "In Activity 9.5, which circuit setup gives the MINIMUM brightness of the bulbs?",
+    "options": [
+      "Setup I (One battery, 1 bulb, Copper, 20 cm, Thin)",
+      "Setup III (One battery, 2 bulbs in series, Copper, 20 cm, Thin)",
+      "Setup II (Two batteries, 1 bulb, Copper, 20 cm, Thin)",
+      "Setup VI (One battery, 1 bulb, Copper, 20 cm, Thick)"
+    ],
+    "answerIndex": 1,
+    "reason": "Setup III shares one battery across two bulbs in series, producing the dimmest light (p. 116)."
+  },
+  {
+    "id": "c6_science_ch9_10_q168",
+    "qNum": 168,
+    "question": "In Activity 9.5, comparing Setup I (Copper) and Setup IV (Aluminium) of identical length and thickness, which wire gives MORE brightness?",
+    "options": [
+      "Copper wire",
+      "Aluminium wire",
+      "Both give zero light",
+      "Plastic wire"
+    ],
+    "answerIndex": 0,
+    "reason": "Copper is a better conductor (lower resistance) than aluminium, so it gives greater bulb brightness (p. 116)."
+  },
+  {
+    "id": "c6_science_ch9_10_q169",
+    "qNum": 169,
+    "question": "In Activity 9.5, comparing Setup I (Thin copper) and Setup VI (Thick copper) of equal length (20 cm), which thickness gives MORE brightness?",
+    "options": [
+      "Thickness has no effect",
+      "Neither allows current",
+      "Thin wire",
+      "Thick wire"
+    ],
+    "answerIndex": 3,
+    "reason": "A thicker wire offers less resistance to electron flow, giving brighter light (p. 116)."
+  },
+  {
+    "id": "c6_science_ch9_10_q170",
+    "qNum": 170,
+    "question": "What happens to the brightness of a bulb when you increase the number of batteries joined (+) to (−) in a simple circuit?",
+    "options": [
+      "Brightness never changes",
+      "The bulb glows dimmer",
+      "The bulb glows brighter",
+      "The bulb turns off"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 9.5 diagram (p. 116): single battery = dimmer; multiple batteries = brighter."
+  },
+  {
+    "id": "c6_science_ch9_10_q171",
+    "qNum": 171,
+    "question": "Comparing Setup I (20 cm copper wire) and Setup V (40 cm copper wire) in Activity 9.5, which gives a brighter bulb?",
+    "options": [
+      "Setup V (longer 40 cm wire)",
+      "Setup I (shorter 20 cm wire)",
+      "Both have identical resistance",
+      "Neither bulb glows"
+    ],
+    "answerIndex": 1,
+    "reason": "Shorter wire (20 cm) has less resistance than longer wire (40 cm), so the bulb glows brighter (p. 116)."
+  },
+  {
+    "id": "c6_science_ch9_10_q172",
+    "qNum": 172,
+    "question": "In Activity 9.5, which circuit is used as the 'standard' circuit against which all other five setups are compared?",
+    "options": [
+      "Circuit I (1 battery, 1 bulb, Copper, 20 cm, Thin)",
+      "Circuit IV",
+      "Circuit VI",
+      "Circuit II"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 116 states: 'Use first circuit as standard and compare the brightness of bulb in all circuits with the first one.'"
+  },
+  {
+    "id": "c6_science_ch9_10_q173",
+    "qNum": 173,
+    "question": "How does the same set of 5 factors from Activity 9.5 affect an electric motor if a motor replaces the bulb?",
+    "options": [
+      "They stop the motor from spinning",
+      "They have zero effect on motors",
+      "They reverse the motor permanently",
+      "They affect the speed of the motor in the same way (more batteries/shorter/thicker copper wire → faster)"
+    ],
+    "answerIndex": 3,
+    "reason": "SLO 9 (p. 107) and Activity 9.5 (p. 116) state these factors affect 'brightness of bulbs or speed of motors'."
+  },
+  {
+    "id": "c6_science_ch9_10_q174",
+    "qNum": 174,
+    "question": "Why might the full life-cycle cost of copper cable be lower than aluminium cable (ETEA BPS-15 B3 #80)?",
+    "options": [
+      "Copper is a poor conductor",
+      "Aluminium requires zero maintenance",
+      "Copper is more durable and reliable over time (and a better conductor)",
+      "Copper is more prone to failure"
+    ],
+    "answerIndex": 2,
+    "reason": "Copper is a superior, more durable and reliable conductor than aluminium (p. 116; ETEA BPS-15 B3 #80)."
+  },
+  {
+    "id": "c6_science_ch9_10_q175",
+    "qNum": 175,
+    "question": "To test ONLY the effect of wire length on bulb brightness in a fair experiment, a student should keep constant:",
+    "options": [
+      "Nothing — change all five variables at once",
+      "Number of batteries, number of bulbs, type of wire, and thickness of wire",
+      "Only the color of the table",
+      "Only the length of the wire"
+    ],
+    "answerIndex": 1,
+    "reason": "A fair test changes only one variable (length: 20 cm vs 40 cm, Setups I & V) while keeping all others constant (p. 116)."
+  },
+  {
+    "id": "c6_science_ch9_10_q176",
+    "qNum": 176,
+    "question": "Which combination of wire properties gives the HIGHEST brightness for one battery and one bulb?",
+    "options": [
+      "Short, thick copper wire",
+      "Short, thin aluminium wire",
+      "Long, thin aluminium wire",
+      "Long, thin copper wire"
+    ],
+    "answerIndex": 0,
+    "reason": "Copper (better conductor) + short (less resistance) + thick (more room for current) maximizes brightness (p. 116)."
+  },
+  {
+    "id": "c6_science_ch9_10_q177",
+    "qNum": 177,
+    "question": "If a student replaces a 20 cm copper wire with a 40 cm aluminium wire of the same thickness, the bulb will become:",
+    "options": [
+      "Noticeably brighter",
+      "Unchanged",
+      "Fused immediately",
+      "Noticeably dimmer"
+    ],
+    "answerIndex": 3,
+    "reason": "Both increasing length and switching from copper to aluminium reduce conductivity and dim the bulb (p. 116)."
+  },
+  {
+    "id": "c6_science_ch9_10_q178",
+    "qNum": 178,
+    "question": "In the Activity 9.5 table, what symbol is used in the last column to record brightness levels (Dim, Bright, V. Bright)?",
+    "options": [
+      "Degrees (°C)",
+      "Arrows",
+      "Stars (★, ★★, ★★★)",
+      "Amperes (A)"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 116 table uses 1 star (Dim), 2 stars (Bright), and 3 stars (V. Bright)."
+  },
+  {
+    "id": "c6_science_ch9_10_q179",
+    "qNum": 179,
+    "question": "A toy car's electric motor runs slowly on one cell with long thin aluminium wires. Which single change will make it run FASTER?",
+    "options": [
+      "Replace the wire with thinner aluminium",
+      "Add a second cell joined (+) to (−)",
+      "Make the wires twice as long",
+      "Add a bulb in series with the motor"
+    ],
+    "answerIndex": 1,
+    "reason": "Adding another battery increases push/current and increases motor speed (pp. 107, 116)."
+  },
+  {
+    "id": "c6_science_ch9_10_q180",
+    "qNum": 180,
+    "question": "Which practical habit aligns with Unit 9 Project Work on saving electricity?",
+    "options": [
+      "Switching off lights and fans when leaving a room",
+      "Leaving all parallel appliances running overnight",
+      "Using longer thin wires for all appliances",
+      "Connecting batteries (+) to (+)"
+    ],
+    "answerIndex": 0,
+    "reason": "Unit 9 Project Work (p. 122) promotes a campaign to conserve/ save electricity in daily life."
+  },
+  {
+    "id": "c6_science_ch9_10_q181",
+    "qNum": 181,
+    "question": "Which of the following gets attracted to a magnet?",
+    "options": [
+      "Copy book",
+      "Silver spoon",
+      "Comb",
+      "Common pins"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact printed Unit 10 Ex. A Q1 (p. 130): common pins are made of steel/iron and are attracted to a magnet."
+  },
+  {
+    "id": "c6_science_ch9_10_q182",
+    "qNum": 182,
+    "question": "When a bar magnet is brought near iron dust, most of the dust sticks:",
+    "options": [
+      "Near the middle",
+      "Equally everywhere",
+      "Near two ends",
+      "At the middle and ends"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Unit 10 Ex. A Q3 (p. 130): magnetic force is strongest at the two ends (poles) of a bar magnet."
+  },
+  {
+    "id": "c6_science_ch9_10_q183",
+    "qNum": 183,
+    "question": "Attraction is seen between the poles of two bar magnets in the case of:",
+    "options": [
+      "N-pole of one magnet with N-pole of other",
+      "N-pole of one magnet with S-pole of other",
+      "S-pole of one magnet with S-pole of other",
+      "All of these cases will show attraction"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Unit 10 Ex. A Q5 (p. 130): unlike poles (North and South) attract each other."
+  },
+  {
+    "id": "c6_science_ch9_10_q184",
+    "qNum": 184,
+    "question": "What is a magnet?",
+    "options": [
+      "A device that converts chemical energy into electrical energy",
+      "A copper wire with no current",
+      "An object that produces a magnetic field and attracts magnetic materials such as iron, nickel, and cobalt",
+      "Any piece of plastic rubbed with wool"
+    ],
+    "answerIndex": 2,
+    "reason": "A magnet produces a magnetic field and attracts magnetic materials like iron, nickel, and cobalt (pp. 124, 131)."
+  },
+  {
+    "id": "c6_science_ch9_10_q185",
+    "qNum": 185,
+    "question": "To demonstrate that like poles repel while unlike poles attract (Ex. C Q3, p. 132), you suspend one bar magnet freely and bring the North pole of a second magnet near its North pole. What happens?",
+    "options": [
+      "Nothing happens",
+      "The suspended magnet's North pole sticks to the second magnet",
+      "The suspended magnet loses its magnetism",
+      "The suspended magnet's North pole moves away (repels)"
+    ],
+    "answerIndex": 3,
+    "reason": "Bringing N-pole near N-pole causes repulsion; bringing S-pole near N-pole causes attraction (p. 132)."
+  },
+  {
+    "id": "c6_science_ch9_10_q186",
+    "qNum": 186,
+    "question": "Which of the following is a non-magnetic material (ETEA PST #195)?",
+    "options": [
+      "Cobalt",
+      "Nickel",
+      "Copper",
+      "Iron"
+    ],
+    "answerIndex": 2,
+    "reason": "Iron, nickel, and cobalt are magnetic; copper is non-magnetic (p. 126; ETEA PST #195)."
+  },
+  {
+    "id": "c6_science_ch9_10_q187",
+    "qNum": 187,
+    "question": "The North pole of a laboratory bar magnet is usually painted or coated (ETEA PST Malakand 2022 #155):",
+    "options": [
+      "Green",
+      "Red",
+      "Yellow",
+      "Black"
+    ],
+    "answerIndex": 1,
+    "reason": "Standard bar magnets in Unit 10 (pp. 124–125) and ETEA PST #155 show the North pole coated red."
+  },
+  {
+    "id": "c6_science_ch9_10_q188",
+    "qNum": 188,
+    "question": "Where is the magnetic force of a bar magnet the WEAKEST?",
+    "options": [
+      "Near the middle (center) of the magnet",
+      "Equally strong everywhere",
+      "At the North pole",
+      "At the South pole"
+    ],
+    "answerIndex": 0,
+    "reason": "Magnetic force is concentrated at the two ends (poles) and is weakest at the middle (p. 130)."
+  },
+  {
+    "id": "c6_science_ch9_10_q189",
+    "qNum": 189,
+    "question": "How many poles does every bar magnet possess?",
+    "options": [
+      "One (either North or South)",
+      "Three",
+      "Four",
+      "Two (one North pole and one South pole)"
+    ],
+    "answerIndex": 3,
+    "reason": "Every magnet has two poles: a North (N) pole and a South (S) pole (pp. 124–125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q190",
+    "qNum": 190,
+    "question": "Which set contains ONLY magnetic materials?",
+    "options": [
+      "Iron, aluminium, plastic, wood",
+      "Gold, cobalt, rubber, cork",
+      "Iron, nickel, cobalt, steel",
+      "Silver, copper, glass, paper"
+    ],
+    "answerIndex": 2,
+    "reason": "Iron, nickel, cobalt, and steel are magnetic materials (pp. 126, 130– 131)."
+  },
+  {
+    "id": "c6_science_ch9_10_q191",
+    "qNum": 191,
+    "question": "A bar magnet is rolled in a dish of iron filings and lifted out. The iron filings will form thick clusters:",
+    "options": [
+      "Nowhere on the magnet",
+      "At both ends of the bar magnet",
+      "Only in the exact center",
+      "Only on the North pole"
+    ],
+    "answerIndex": 1,
+    "reason": "Both the North and South poles attract iron filings most strongly (p. 130)."
+  },
+  {
+    "id": "c6_science_ch9_10_q192",
+    "qNum": 192,
+    "question": "Repulsion occurs between two bar magnets when:",
+    "options": [
+      "S-pole of one is brought near S-pole of the other",
+      "N-pole of one is brought near S-pole of the other",
+      "A magnet is brought near iron pins",
+      "A magnet is brought near a silver spoon"
+    ],
+    "answerIndex": 0,
+    "reason": "Like poles (N–N or S–S) repel each other (p. 130)."
+  },
+  {
+    "id": "c6_science_ch9_10_q193",
+    "qNum": 193,
+    "question": "Why is repulsion considered a surer test of magnetism than attraction?",
+    "options": [
+      "Attraction never happens between two magnets",
+      "Iron filings always repel magnets",
+      "Repulsion happens with plastic and wood",
+      "A magnet attracts both an opposite pole and unmagnetized iron, whereas repulsion occurs only between two like poles"
+    ],
+    "answerIndex": 3,
+    "reason": "Only another magnet's like pole can repel a magnet; unmagnetized iron is always attracted (pp. 124, 130)."
+  },
+  {
+    "id": "c6_science_ch9_10_q194",
+    "qNum": 194,
+    "question": "If the South pole of Magnet X pushes away End 1 of Magnet Y, what pole is End 1 of Magnet Y?",
+    "options": [
+      "Non-magnetic end",
+      "North pole",
+      "South pole",
+      "Neutral end"
+    ],
+    "answerIndex": 2,
+    "reason": "Repulsion by a South pole proves End 1 is also a South pole (like poles repel) (pp. 130, 132)."
+  },
+  {
+    "id": "c6_science_ch9_10_q195",
+    "qNum": 195,
+    "question": "What happens if you break a bar magnet cleanly in half?",
+    "options": [
+      "One half has only a North pole and the other only a South pole",
+      "Each half becomes a complete smaller magnet with its own North and South poles",
+      "Both halves lose all magnetism immediately",
+      "Both halves become copper"
+    ],
+    "answerIndex": 1,
+    "reason": "Magnetic poles always exist in North-South pairs; breaking a magnet creates two smaller complete magnets (p. 124)."
+  },
+  {
+    "id": "c6_science_ch9_10_q196",
+    "qNum": 196,
+    "question": "Magnetic force between two magnets is an example of a (ETEA BPS-15 B1 #100):",
+    "options": [
+      "Non-contact force",
+      "Frictional force",
+      "Upthrust force",
+      "Contact force"
+    ],
+    "answerIndex": 0,
+    "reason": "Magnetic force acts across the space (magnetic field) around a magnet without touching (p. 124; ETEA BPS-15 B1 #100)."
+  },
+  {
+    "id": "c6_science_ch9_10_q197",
+    "qNum": 197,
+    "question": "Magnetic lines of force of a bar magnet do not intersect because:",
+    "options": [
+      "The lines have similar charges hence they repel each other",
+      "The lines always diverge from a single point",
+      "A point always has a single net magnetic field",
+      "The lines need magnetic lenses to intersect"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Unit 10 Ex. A Q8 (p. 131): at any single point there is only one net magnetic field direction."
+  },
+  {
+    "id": "c6_science_ch9_10_q198",
+    "qNum": 198,
+    "question": "What is a magnetic field?",
+    "options": [
+      "The metal casing of a battery",
+      "The plastic insulation on a wire",
+      "The weight of a bar magnet",
+      "The region or space around a magnet where its magnetic force can be observed"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 10.1 (p. 124) and SLO 7 (p. 123): the space around a magnet where magnetic force acts."
+  },
+  {
+    "id": "c6_science_ch9_10_q199",
+    "qNum": 199,
+    "question": "How can invisible magnetic field lines around a bar magnet be detected and displayed?",
+    "options": [
+      "Using a thermometer and beaker",
+      "Using iron filings or a plotting (magnetic) compass",
+      "Using an ammeter alone",
+      "Using salt and pepper on a plastic spoon"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 124: magnetic field lines are invisible and are displayed using iron filings or a magnetic compass."
+  },
+  {
+    "id": "c6_science_ch9_10_q200",
+    "qNum": 200,
+    "question": "Outside a bar magnet, from which pole do magnetic field lines originate and at which pole do they terminate?",
+    "options": [
+      "Originate from the North (N) pole and terminate at the South (S) pole",
+      "They never leave the magnet",
+      "Originate from the South (S) pole and terminate at the North (N) pole",
+      "Originate at the middle and end at both poles"
+    ],
+    "answerIndex": 0,
+    "reason": "Outside a bar magnet, field lines emerge from the North pole and enter the South pole (pp. 124, 130, 132)."
+  },
+  {
+    "id": "c6_science_ch9_10_q201",
+    "qNum": 201,
+    "question": "In Activity 10.1, a small plotting compass is moved step by step around a bar magnet on paper. What does joining the pencil dots reveal?",
+    "options": [
+      "The electric current inside the paper",
+      "The weight of the magnet",
+      "A straight line perpendicular to the magnet",
+      "The curved path of a magnetic field line from North pole to South pole"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 10.1 uses a plotting compass to trace continuous curved field lines around a bar magnet (p. 124)."
+  },
+  {
+    "id": "c6_science_ch9_10_q202",
+    "qNum": 202,
+    "question": "Magnetic lines of force always form (ETEA PST Southern Districts / Bannu 2025 #76):",
+    "options": [
+      "Parabola",
+      "Hyperbola",
+      "Closed loop",
+      "A straight open line"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 124 verbatim & ETEA PST 2025 #76: magnetic lines of force always form closed loops."
+  },
+  {
+    "id": "c6_science_ch9_10_q203",
+    "qNum": 203,
+    "question": "Inside a bar magnet, what is the direction of magnetic field lines so that they form closed loops?",
+    "options": [
+      "Field lines do not exist inside a magnet",
+      "From the South (S) pole to the North (N) pole",
+      "From the North (N) pole to the South (S) pole",
+      "From the center outward to both ends"
+    ],
+    "answerIndex": 1,
+    "reason": "Outside: N →S; inside: S→ N to complete closed loops (p. 124 para 2 & Key Points p. 130; note para 1 typo flagged )."
+  },
+  {
+    "id": "c6_science_ch9_10_q204",
+    "qNum": 204,
+    "question": "What does it indicate when magnetic field lines are packed very closely together in a region?",
+    "options": [
+      "The magnetic field is stronger in that region",
+      "The magnetic field is zero there",
+      "The magnet is demagnetized",
+      "The field lines are about to intersect"
+    ],
+    "answerIndex": 0,
+    "reason": "Closer magnetic field lines indicate a stronger magnetic field (strongest near the poles) (p. 124)."
+  },
+  {
+    "id": "c6_science_ch9_10_q205",
+    "qNum": 205,
+    "question": "Where around a bar magnet are the magnetic field lines closest together?",
+    "options": [
+      "At the exact midpoint of the sides",
+      "Uniformly spaced everywhere in space",
+      "Far away from the magnet",
+      "Near the North and South poles"
+    ],
+    "answerIndex": 3,
+    "reason": "Field lines crowd tightly near the two poles where the magnetic field is strongest (p. 124)."
+  },
+  {
+    "id": "c6_science_ch9_10_q206",
+    "qNum": 206,
+    "question": "If two magnetic field lines were to cross at a single point, what impossible situation would occur?",
+    "options": [
+      "Gravity would reverse",
+      "The magnet would turn into silver",
+      "A compass needle at that point would have to point in two different directions at the same time",
+      "The iron filings would melt"
+    ],
+    "answerIndex": 2,
+    "reason": "A point can have only one net magnetic field direction, so field lines never cross (pp. 124, 131)."
+  },
+  {
+    "id": "c6_science_ch9_10_q207",
+    "qNum": 207,
+    "question": "As you move an iron nail farther and farther away from a bar magnet, the magnetic force on it:",
+    "options": [
+      "Becomes stronger without limit",
+      "Becomes weaker until it is no longer noticeable outside the effective magnetic field",
+      "Stays completely constant at all distances",
+      "Changes into repulsion"
+    ],
+    "answerIndex": 1,
+    "reason": "Magnetic field lines spread farther apart with distance, so magnetic force weakens away from the magnet (p. 124)."
+  },
+  {
+    "id": "c6_science_ch9_10_q208",
+    "qNum": 208,
+    "question": "When iron filings are sprinkled on a sheet of paper placed over a bar magnet and tapped gently, they:",
+    "options": [
+      "Arrange themselves along the curved magnetic field lines",
+      "Jump off the paper completely",
+      "Form a single square box",
+      "Pile up only in the four corners of the paper"
+    ],
+    "answerIndex": 0,
+    "reason": "Iron filings align along the invisible magnetic field lines, making the pattern visible (p. 124)."
+  },
+  {
+    "id": "c6_science_ch9_10_q209",
+    "qNum": 209,
+    "question": "Arrows drawn on magnetic field lines outside a bar magnet must always point:",
+    "options": [
+      "Inward into both poles",
+      "Away from the South pole and toward the North pole",
+      "Outward from both poles",
+      "Away from the North pole and toward the South pole"
+    ],
+    "answerIndex": 3,
+    "reason": "Outside the magnet, field arrows point from N to S (pp. 124, 130, 132)."
+  },
+  {
+    "id": "c6_science_ch9_10_q210",
+    "qNum": 210,
+    "question": "Why is a small plotting compass used in Activity 10.1 rather than just guessing field lines by eye?",
+    "options": [
+      "The compass creates the magnetic field",
+      "The compass measures electric current",
+      "Magnetic field lines are invisible, and the compass needle aligns along the exact field direction at each point",
+      "Iron filings cannot be used with bar magnets"
+    ],
+    "answerIndex": 2,
+    "reason": "Magnetic field lines are invisible; a plotting compass directly shows their direction at each point (p. 124)."
+  },
+  {
+    "id": "c6_science_ch9_10_q211",
+    "qNum": 211,
+    "question": "Which property is TRUE of all magnetic field lines around a bar magnet?",
+    "options": [
+      "They are visible to the naked eye in bright light",
+      "They are continuous closed loops that never intersect",
+      "They cross each other near the poles",
+      "They start at the middle and stop in mid-air"
+    ],
+    "answerIndex": 1,
+    "reason": "Magnetic field lines are invisible, continuous closed loops that never intersect (p. 124)."
+  },
+  {
+    "id": "c6_science_ch9_10_q212",
+    "qNum": 212,
+    "question": "Which statement about magnetic field lines is INCORRECT?",
+    "options": [
+      "Magnetic field lines intersect at the poles",
+      "Outside a bar magnet, field lines run from North to South",
+      "Magnetic field lines form closed loops",
+      "Closer field lines mean a stronger magnetic field"
+    ],
+    "answerIndex": 0,
+    "reason": "Magnetic field lines NEVER intersect anywhere, not even near the poles (pp. 124, 131)."
+  },
+  {
+    "id": "c6_science_ch9_10_q213",
+    "qNum": 213,
+    "question": "The pole of the magnet that points towards the geographical South is called:",
+    "options": [
+      "North Pole",
+      "South Pole",
+      "East Pole",
+      "West Pole"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Unit 10 Ex. A Q2 (p. 130): the South-seeking pole pointing toward geographical South is the South Pole."
+  },
+  {
+    "id": "c6_science_ch9_10_q214",
+    "qNum": 214,
+    "question": "The Earth behaves like a huge (ETEA CT Mardan 2022 #84):",
+    "options": [
+      "Disc magnet",
+      "Ring magnet",
+      "Bar magnet",
+      "U magnet"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 125 verbatim & ETEA CT Mardan 2022 #84: Earth acts like a giant bar magnet at its center."
+  },
+  {
+    "id": "c6_science_ch9_10_q215",
+    "qNum": 215,
+    "question": "Why does a freely suspended bar magnet always align itself in the North-South direction?",
+    "options": [
+      "Because silk threads twist only toward North",
+      "Because wind blows from North to South",
+      "Because the Sun pulls the North pole",
+      "Because Earth's magnetic field attracts the magnet to line up with it"
+    ],
+    "answerIndex": 3,
+    "reason": "SLO 9 (p. 123) and §10.2 (p. 125): Earth's magnetic field aligns freely pivoted/suspended magnets North-South."
+  },
+  {
+    "id": "c6_science_ch9_10_q216",
+    "qNum": 216,
+    "question": "The pole of a freely suspended magnet that points toward the geographical North is called its:",
+    "options": [
+      "North Pole",
+      "South Pole",
+      "East Pole",
+      "Equator Pole"
+    ],
+    "answerIndex": 0,
+    "reason": "The North-seeking end of a magnet points toward geographical North and is named the North Pole (p. 125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q217",
+    "qNum": 217,
+    "question": "According to the law of unlike poles attracting, Earth's giant imaginary bar magnet has its magnetic SOUTH pole located near Earth's:",
+    "options": [
+      "Geographical East",
+      "Equator",
+      "Geographical South Pole",
+      "Geographical North Pole"
+    ],
+    "answerIndex": 3,
+    "reason": "Since a magnet's North pole is attracted toward geographical North, Earth's magnetic South pole lies near geographical North (p. 125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q218",
+    "qNum": 218,
+    "question": "What practical navigation instrument is based directly on Earth's magnetic field?",
+    "options": [
+      "Barometer",
+      "Ammeter",
+      "Magnetic compass",
+      "Thermometer"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 10.2 (p. 125): the alignment of a pivoted magnet with Earth's magnetic field is the basis of the magnetic compass."
+  },
+  {
+    "id": "c6_science_ch9_10_q219",
+    "qNum": 219,
+    "question": "If a bar magnet hangs freely and End A points toward geographical South, then End B must be the magnet's:",
+    "options": [
+      "South Pole",
+      "North Pole",
+      "West Pole",
+      "Neutral center"
+    ],
+    "answerIndex": 1,
+    "reason": "End A is the South pole; the opposite end (End B) points toward geographical North and is the North pole (pp. 125, 130)."
+  },
+  {
+    "id": "c6_science_ch9_10_q220",
+    "qNum": 220,
+    "question": "How does Earth's magnetic field affect a freely pivoted compass needle anywhere on Earth's surface?",
+    "options": [
+      "It exerts a magnetic force that aligns the needle along the North-South axis",
+      "It demagnetizes the needle in seconds",
+      "It points the needle toward the nearest building",
+      "It makes the needle spin continuously without stopping"
+    ],
+    "answerIndex": 0,
+    "reason": "Earth's magnetic field attracts the pivoted needle to line up North-South (pp. 123, 125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q221",
+    "qNum": 221,
+    "question": "Before GPS existed, sailors and travelers found their way across oceans and deserts using Earth's magnetic field with a:",
+    "options": [
+      "Aluminium rod",
+      "Simple electric bulb",
+      "Plastic comb",
+      "Magnetic compass"
+    ],
+    "answerIndex": 3,
+    "reason": "A magnetic compass aligns with Earth's magnetic field to show directions (pp. 125, 131)."
+  },
+  {
+    "id": "c6_science_ch9_10_q222",
+    "qNum": 222,
+    "question": "Near Earth's geographical South Pole, which magnetic pole of Earth's giant imaginary bar magnet is located?",
+    "options": [
+      "Magnetic South pole",
+      "No pole",
+      "Magnetic North pole",
+      "Electric negative terminal"
+    ],
+    "answerIndex": 2,
+    "reason": "A compass's South pole is attracted to geographical South, so Earth's magnetic North pole is near geographical South (p. 125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q223",
+    "qNum": 223,
+    "question": "In the diagram of Earth's magnetic field, the field lines curve through space around Earth from:",
+    "options": [
+      "East to West in straight horizontal bars",
+      "One polar region around to the opposite polar region",
+      "Nowhere — Earth has no field lines",
+      "The equator straight into the Sun"
+    ],
+    "answerIndex": 1,
+    "reason": "Earth's magnetic field lines form giant closed loops between its polar regions like a bar magnet (p. 125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q224",
+    "qNum": 224,
+    "question": "Why should you keep iron objects and other magnets away when using a magnetic compass to find Earth's North?",
+    "options": [
+      "Nearby magnets or iron disturb Earth's weak field and deflect the compass needle falsely",
+      "Iron turns the needle East-West permanently",
+      "Iron objects dissolve the compass glass",
+      "Other magnets make Earth stop spinning"
+    ],
+    "answerIndex": 0,
+    "reason": "A nearby strong magnet overrides Earth's local magnetic field and deflects the compass needle (pp. 124–125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q225",
+    "qNum": 225,
+    "question": "Which statement about Earth's magnetism is TRUE?",
+    "options": [
+      "Earth's magnetic field only exists over oceans",
+      "Earth's magnetic field repels all iron filings into space",
+      "Earth's magnetic field is produced by plastic rocks",
+      "Earth has a magnetic field similar to a huge bar magnet at its center"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 10.2 (p. 125): Earth acts as a giant bar magnet at its center."
+  },
+  {
+    "id": "c6_science_ch9_10_q226",
+    "qNum": 226,
+    "question": "Which of the following is NOT explained by Earth's magnetic field?",
+    "options": [
+      "A suspended bar magnet settling North-South",
+      "A floating bar magnet aligning with Earth's North pole",
+      "A rubbed balloon sticking to a wall",
+      "A compass needle pointing North-South"
+    ],
+    "answerIndex": 2,
+    "reason": "A rubbed balloon sticking to a wall is due to static electricity, not Earth's magnetic field (pp. 108, 125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q227",
+    "qNum": 227,
+    "question": "A freely suspended bar magnet rests in:",
+    "options": [
+      "North-South directions",
+      "East-West directions",
+      "Upside down",
+      "Any direction by chance"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Unit 10 Ex. A Q4 (p. 130): a freely suspended bar magnet always rests in North-South directions."
+  },
+  {
+    "id": "c6_science_ch9_10_q228",
+    "qNum": 228,
+    "question": "A freely suspended magnet rests in:",
+    "options": [
+      "East-west direction",
+      "North-south direction",
+      "North-east direction",
+      "North-west direction"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Unit 10 Ex. A Q6 (p. 131, printed duplicate of Q4 with different option order; noted)."
+  },
+  {
+    "id": "c6_science_ch9_10_q229",
+    "qNum": 229,
+    "question": "The purpose of a compass?",
+    "options": [
+      "To tell you directions",
+      "To tell how far you have walked",
+      "To tell what time you left",
+      "To tell where the sun is"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Unit 10 Ex. A Q10 (p. 131): a compass is used to tell directions."
+  },
+  {
+    "id": "c6_science_ch9_10_q230",
+    "qNum": 230,
+    "question": "In Activity 10.2, a bar magnet is placed on a floating piece of cork/foam in a bowl of water. What happens after it stops moving?",
+    "options": [
+      "It points strictly East-West",
+      "It aligns itself with Earth's North-South direction",
+      "It sinks immediately to the bottom",
+      "It spins forever in circles"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.2 lets a bar magnet rotate freely on water so it aligns with Earth's North-South axis (p. 125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q231",
+    "qNum": 231,
+    "question": "In Activity 10.3, what materials are used to suspend a bar magnet freely without magnetic interference?",
+    "options": [
+      "An iron chain and a steel stand",
+      "A silk thread and a wooden stand",
+      "A copper wire connected to a battery",
+      "A rubber band and an iron nail"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.3 suspends the bar magnet by a silk thread from a non-magnetic wooden stand (p. 125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q232",
+    "qNum": 232,
+    "question": "When a magnetic compass is placed on the ground to find direction, its needle will stay along (ETEA PST Malakand 2022 #158):",
+    "options": [
+      "North-south direction",
+      "East-North direction",
+      "North-west direction",
+      "East-West direction"
+    ],
+    "answerIndex": 0,
+    "reason": "A compass needle aligns along the North-South direction (p. 125; ETEA PST Malakand 2022 #158)."
+  },
+  {
+    "id": "c6_science_ch9_10_q233",
+    "qNum": 233,
+    "question": "The painted/marked tip of a magnetic compass needle is always directed toward (ETEA BPS-15 B5 #143):",
+    "options": [
+      "East",
+      "South",
+      "West",
+      "North"
+    ],
+    "answerIndex": 3,
+    "reason": "The North-seeking tip of a compass needle points toward geographical North (p. 125; ETEA BPS-15 B5 #143)."
+  },
+  {
+    "id": "c6_science_ch9_10_q234",
+    "qNum": 234,
+    "question": "Why is a WOODEN stand used instead of an iron stand in Activity 10.3?",
+    "options": [
+      "Wood is heavier than iron",
+      "Wood increases the magnet's strength",
+      "Wood is non-magnetic and will not attract or deflect the suspended bar magnet",
+      "Iron cannot hold a silk thread"
+    ],
+    "answerIndex": 2,
+    "reason": "An iron stand would attract the magnet and prevent it from aligning freely with Earth's field (p. 125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q235",
+    "qNum": 235,
+    "question": "If you gently spin a freely suspended bar magnet and let it settle again, in which direction will it come to rest?",
+    "options": [
+      "East-West direction",
+      "The exact same North-South direction as before",
+      "Vertically upright",
+      "A random new direction each time"
+    ],
+    "answerIndex": 1,
+    "reason": "No matter how many times it is disturbed, a freely moving magnet always returns to North-South (p. 125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q236",
+    "qNum": 236,
+    "question": "You are given an unmarked bar magnet with no 'N' or 'S' labels. How can you identify its North and South poles using only a silk thread?",
+    "options": [
+      "Suspend it freely from its center; the end pointing to geographical North is the North pole",
+      "Rub it with a plastic comb",
+      "Drop it on the floor and see which end breaks",
+      "Heat it on a burner"
+    ],
+    "answerIndex": 0,
+    "reason": "Suspending an unmarked magnet freely lets it align N–S so you can label both poles (pp. 125, 132 Ex. C Q2)."
+  },
+  {
+    "id": "c6_science_ch9_10_q237",
+    "qNum": 237,
+    "question": "A hiker in a thick forest has a small bar magnet and a thread but no compass. How can the hiker find North?",
+    "options": [
+      "Rub the magnet on a tree trunk",
+      "Hold the magnet tightly against a steel knife",
+      "Boil the magnet in water",
+      "Hang the bar magnet freely by its middle and observe its North-South resting line"
+    ],
+    "answerIndex": 3,
+    "reason": "A freely suspended magnet acts as an improvised compass aligning North-South (pp. 125, 131)."
+  },
+  {
+    "id": "c6_science_ch9_10_q238",
+    "qNum": 238,
+    "question": "What is the main component inside a magnetic compass that allows it to indicate directions?",
+    "options": [
+      "A coil of copper wire",
+      "A drop of salt water",
+      "A tiny, lightweight, freely pivoted bar magnet (needle)",
+      "A small dry cell"
+    ],
+    "answerIndex": 2,
+    "reason": "A compass contains a freely pivoted magnetized needle that aligns with Earth's magnetic field (p. 125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q239",
+    "qNum": 239,
+    "question": "In Activity 10.2, why is the bar magnet floated on water in a bowl?",
+    "options": [
+      "Water blocks Earth's magnetic field",
+      "Water reduces friction so the magnet can turn freely to align North-South",
+      "Water magnetizes the bar",
+      "Water conducts electricity to the magnet"
+    ],
+    "answerIndex": 1,
+    "reason": "Floating on water lets the magnet rotate freely with minimal friction (p. 125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q240",
+    "qNum": 240,
+    "question": "If you face the direction pointed to by the North end of a compass needle, which direction is directly to your RIGHT?",
+    "options": [
+      "East",
+      "West",
+      "South",
+      "North-West"
+    ],
+    "answerIndex": 0,
+    "reason": "Facing North puts South behind you, West to your left, and East to your right (p. 125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q241",
+    "qNum": 241,
+    "question": "Which material should NOT be used for the container in Activity 10.2 when floating a bar magnet on water?",
+    "options": [
+      "A glass bowl",
+      "A ceramic bowl",
+      "A plastic bowl",
+      "An iron or steel bowl"
+    ],
+    "answerIndex": 3,
+    "reason": "An iron or steel bowl is magnetic and would attract the magnet, preventing true North-South alignment (p. 125)."
+  },
+  {
+    "id": "c6_science_ch9_10_q242",
+    "qNum": 242,
+    "question": "How can you detect the magnetic field around a current-carrying wire (Ex. B Q4, p. 131 & SLO 1, p. 123)?",
+    "options": [
+      "Shine a flashlight on the wire",
+      "Taste the wire",
+      "Bring a magnetic compass near the wire and observe the deflection of its needle",
+      "Weigh the wire on a scale"
+    ],
+    "answerIndex": 2,
+    "reason": "SLO 1 (p. 123) & §10.3 (p. 126): a magnetic compass needle deflects when placed near a current-carrying wire."
+  },
+  {
+    "id": "c6_science_ch9_10_q243",
+    "qNum": 243,
+    "question": "Which one of the following statements is NOT correct regarding electric and magnetic fields (ETEA PST 2025 #66 verbatim)?",
+    "options": [
+      "No current, no magnetic field",
+      "When current passes through a straight wire, magnetic field line is also produced in a straight line",
+      "A current-flowing coil has a magnetic field similar to that of a bar magnet",
+      "If current switches direction, so does the magnetic field"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA PST 2025 #66 & p. 126 verbatim: a straight current-carrying wire produces CIRCULAR magnetic field lines, NOT straight lines!"
+  },
+  {
+    "id": "c6_science_ch9_10_q244",
+    "qNum": 244,
+    "question": "What is the shape of the magnetic field lines around a straight current-carrying wire?",
+    "options": [
+      "Concentric circles with the wire at the center",
+      "Triangles",
+      "Squares",
+      "Parallel straight lines along the wire"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 10.3 (p. 126): a straight wire carrying electric current produces circular magnetic field lines centered on the wire."
+  },
+  {
+    "id": "c6_science_ch9_10_q245",
+    "qNum": 245,
+    "question": "According to Section 10.3, what are the TWO ways the magnetic field around a current-carrying wire becomes stronger?",
+    "options": [
+      "By replacing copper with plastic",
+      "By moving farther from the wire and decreasing the current",
+      "By switching off the battery and cooling the wire",
+      "By getting closer to the wire and by increasing the electric current"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 126 states the magnetic field strength increases when getting closer to the wire and when current increases."
+  },
+  {
+    "id": "c6_science_ch9_10_q246",
+    "qNum": 246,
+    "question": "According to the 'DO YOU KNOW?' box on p. 126, what happens to the magnetic field around a wire when no electric current flows?",
+    "options": [
+      "The magnetic field doubles",
+      "The wire becomes a permanent magnet",
+      "There is no magnetic field",
+      "The field lines turn into straight lines"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 126 DO YOU KNOW?: 'No current, no magnetic field.'"
+  },
+  {
+    "id": "c6_science_ch9_10_q247",
+    "qNum": 247,
+    "question": "A coil of wire carrying electric current produces a magnetic field similar to that of a:",
+    "options": [
+      "Single electric cell",
+      "Bar magnet",
+      "Wooden stand",
+      "Plastic comb"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 126 DO YOU KNOW?: a current-carrying coil has a magnetic field similar to a bar magnet."
+  },
+  {
+    "id": "c6_science_ch9_10_q248",
+    "qNum": 248,
+    "question": "If the direction of electric current in a wire or coil is reversed, what happens to its magnetic field?",
+    "options": [
+      "The magnetic field also reverses (switches) direction",
+      "The wire melts",
+      "The magnetic field disappears permanently",
+      "The magnetic field stays in the exact same direction"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 126 DO YOU KNOW?: 'If current switches direction, so does the magnetic field.'"
+  },
+  {
+    "id": "c6_science_ch9_10_q249",
+    "qNum": 249,
+    "question": "The coil inside an electric meter is set into motion by which one of the following (ETEA BPS-15 B4 #18)?",
+    "options": [
+      "Manual rotation",
+      "Gravitational pull",
+      "Heat from the live wire",
+      "The current producing a magnetic field"
+    ],
+    "answerIndex": 3,
+    "reason": "Electric current flowing through a coil produces a magnetic field that sets the meter coil in motion (p. 126; ETEA BPS-15 B4 #18)."
+  },
+  {
+    "id": "c6_science_ch9_10_q250",
+    "qNum": 250,
+    "question": "A compass is placed directly beneath a wire connected to a battery and switch. When the switch is closed, the compass needle deflects. When the switch is opened, the needle:",
+    "options": [
+      "Spins rapidly",
+      "Demagnetizes",
+      "Returns to its normal North-South position because the wire's magnetic field disappears",
+      "Stays deflected forever"
+    ],
+    "answerIndex": 2,
+    "reason": "Opening the switch stops current; with no current there is no magnetic field around the wire (p. 126)."
+  },
+  {
+    "id": "c6_science_ch9_10_q251",
+    "qNum": 251,
+    "question": "If you double the electric current flowing through a straight copper wire, the magnetic field around the wire becomes:",
+    "options": [
+      "Straight instead of circular",
+      "Stronger",
+      "Weaker",
+      "Zero"
+    ],
+    "answerIndex": 1,
+    "reason": "Increasing the current increases the strength of the magnetic field around the conductor (p. 126)."
+  },
+  {
+    "id": "c6_science_ch9_10_q252",
+    "qNum": 252,
+    "question": "As a magnetic compass is moved farther away from a straight current-carrying wire, the deflection of its needle:",
+    "options": [
+      "Decreases because the magnetic field weakens with distance",
+      "Increases because the circles get larger",
+      "Remains unchanged at any distance",
+      "Reverses direction"
+    ],
+    "answerIndex": 0,
+    "reason": "The magnetic field is stronger closer to the wire and weaker farther away (p. 126)."
+  },
+  {
+    "id": "c6_science_ch9_10_q253",
+    "qNum": 253,
+    "question": "If you swap the (+) and (−) battery connections on a current-carrying wire next to a compass, the compass needle will:",
+    "options": [
+      "Stop moving completely",
+      "Point straight up",
+      "Deflect in the same direction",
+      "Deflect in the opposite direction"
+    ],
+    "answerIndex": 3,
+    "reason": "Swapping battery terminals reverses the current, which reverses the magnetic field direction (p. 126)."
+  },
+  {
+    "id": "c6_science_ch9_10_q254",
+    "qNum": 254,
+    "question": "Where is the center of the concentric circular magnetic field lines around a straight current-carrying wire?",
+    "options": [
+      "At Earth's North pole",
+      "At the battery",
+      "At the wire itself",
+      "At the compass"
+    ],
+    "answerIndex": 2,
+    "reason": "The circular magnetic field lines have the straight wire at their center (p. 126)."
+  },
+  {
+    "id": "c6_science_ch9_10_q255",
+    "qNum": 255,
+    "question": "How does the magnetic field of a current-carrying COIL differ from that of a STRAIGHT wire?",
+    "options": [
+      "A straight wire has no magnetic field",
+      "A coil's field resembles a bar magnet with distinct N and S poles, whereas a straight wire's field consists of concentric circles",
+      "A coil produces static electricity only",
+      "There is no difference"
+    ],
+    "answerIndex": 1,
+    "reason": "Straight wire → concentric circles; coiled wire → bar-magnet-like field with N and S poles (p. 126)."
+  },
+  {
+    "id": "c6_science_ch9_10_q256",
+    "qNum": 256,
+    "question": "The link between electricity and magnetism — where electric current creates a magnetic field — is the basis of:",
+    "options": [
+      "Electromagnetism",
+      "Filtration",
+      "Distillation",
+      "Static electricity"
+    ],
+    "answerIndex": 0,
+    "reason": "Electric current producing a magnetic field is the core principle of electromagnetism (pp. 126–127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q257",
+    "qNum": 257,
+    "question": "Which of the following materials is the most suitable for making a permanent magnet?",
+    "options": [
+      "Soft Iron",
+      "Nickel",
+      "Copper",
+      "Steel"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact printed Unit 10 Ex. A Q7 (p. 131): steel retains magnetism well and is most suitable for a permanent magnet."
+  },
+  {
+    "id": "c6_science_ch9_10_q258",
+    "qNum": 258,
+    "question": "What is the defining characteristic of a permanent magnet (§10.4, p. 126)?",
+    "options": [
+      "It loses magnetism as soon as current is turned off",
+      "It is made exclusively of soft iron",
+      "It retains its magnetic properties even in the absence of another magnet or electric current",
+      "It attracts only plastic and glass"
+    ],
+    "answerIndex": 2,
+    "reason": "A permanent magnet retains its magnetism without any external magnetic field or current (p. 126)."
+  },
+  {
+    "id": "c6_science_ch9_10_q259",
+    "qNum": 259,
+    "question": "According to Section 10.4, permanent magnets are made from special alloys of which three metals?",
+    "options": [
+      "Aluminium, tin, and lead",
+      "Sodium, potassium, and carbon",
+      "Copper, gold, and silver",
+      "Iron, nickel, and cobalt"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 126 states permanent magnets are made from special alloys of iron, nickel, and cobalt (as well as steel, Ex. A Q7)."
+  },
+  {
+    "id": "c6_science_ch9_10_q260",
+    "qNum": 260,
+    "question": "Why is steel preferred over soft iron for making a permanent magnet?",
+    "options": [
+      "Steel retains its magnetism for a long time after the magnetizing force is removed, whereas soft iron loses it easily",
+      "Steel cannot be demagnetized even by hammering",
+      "Steel is lighter than plastic",
+      "Soft iron is non-magnetic"
+    ],
+    "answerIndex": 0,
+    "reason": "Steel holds its domain alignment (permanent magnet), while soft iron loses magnetism easily (pp. 126–127, 131)."
+  },
+  {
+    "id": "c6_science_ch9_10_q261",
+    "qNum": 261,
+    "question": "Which everyday object uses a permanent magnet rather than an electromagnet?",
+    "options": [
+      "A scrapyard lifting crane magnet",
+      "An electric bell coil",
+      "A maglev train track coil",
+      "A refrigerator door magnet or a standard bar magnet"
+    ],
+    "answerIndex": 3,
+    "reason": "Bar magnets and fridge magnets retain magnetism permanently without electricity (p. 126, Fig. 10.4)."
+  },
+  {
+    "id": "c6_science_ch9_10_q262",
+    "qNum": 262,
+    "question": "How many main types of magnets are classified in Section 10.4?",
+    "options": [
+      "One: permanent only",
+      "Four: series, parallel, open, and closed",
+      "Three: permanent magnet, temporary magnet, and electromagnet",
+      "Two: natural and plastic"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 10.4 (pp. 126–127) and SLO 6 (p. 123) compare permanent, temporary, and electromagnets."
+  },
+  {
+    "id": "c6_science_ch9_10_q263",
+    "qNum": 263,
+    "question": "A manufacturer wants to make compass needles that stay magnetized for years without any battery. Which material should be chosen?",
+    "options": [
+      "Aluminium",
+      "Steel",
+      "Soft iron",
+      "Copper"
+    ],
+    "answerIndex": 1,
+    "reason": "Steel retains permanent magnetism without requiring electric current (pp. 126, 131)."
+  },
+  {
+    "id": "c6_science_ch9_10_q264",
+    "qNum": 264,
+    "question": "How can you easily distinguish a permanent magnet from an electromagnet in a lab?",
+    "options": [
+      "A permanent magnet remains magnetic continuously without needing a battery or power supply",
+      "A permanent magnet has only one pole",
+      "An electromagnet attracts copper",
+      "A permanent magnet is made of soft iron"
+    ],
+    "answerIndex": 0,
+    "reason": "Permanent magnets need no electric current to keep their magnetic field (pp. 126–127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q265",
+    "qNum": 265,
+    "question": "Can the strength of a permanent bar magnet be easily switched ON and OFF at will?",
+    "options": [
+      "Yes, by dipping it in cold water",
+      "Yes, by placing plastic near it",
+      "Yes, by flipping an electric switch attached to it",
+      "No, its magnetic field remains continuously present"
+    ],
+    "answerIndex": 3,
+    "reason": "Unlike electromagnets, permanent magnets cannot be turned on and off with a switch (pp. 126–127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q266",
+    "qNum": 266,
+    "question": "In Figure 10.4, permanent magnets are manufactured in several common shapes such as:",
+    "options": [
+      "Cotton threads",
+      "Liquid droplets",
+      "Bar, horseshoe (U-shaped), and ring/disc shapes",
+      "Hollow paper tubes"
+    ],
+    "answerIndex": 2,
+    "reason": "Permanent magnets come in bar, horseshoe, ring, and disc shapes (p. 126)."
+  },
+  {
+    "id": "c6_science_ch9_10_q267",
+    "qNum": 267,
+    "question": "Can a permanent magnet ever lose its magnetism?",
+    "options": [
+      "No, it is physically impossible to demagnetize a permanent magnet",
+      "Yes, if heated to high temperature, hammered/dropped repeatedly, or placed in an AC coil",
+      "Yes, simply by boiling it in water",
+      "Yes, as soon as you remove it from a battery"
+    ],
+    "answerIndex": 1,
+    "reason": "Even permanent magnets can be demagnetized by heating, hammering/dropping, or AC coils (p. 129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q268",
+    "qNum": 268,
+    "question": "Which metal is NOT part of the iron-nickel-cobalt permanent magnet alloy family named on p. 126?",
+    "options": [
+      "Copper",
+      "Nickel",
+      "Cobalt",
+      "Iron"
+    ],
+    "answerIndex": 0,
+    "reason": "Copper is non-magnetic and not part of the iron-nickel-cobalt magnetic alloy trio (p. 126)."
+  },
+  {
+    "id": "c6_science_ch9_10_q269",
+    "qNum": 269,
+    "question": "Why is a permanent magnet ideal for holding notes on a metal whiteboard?",
+    "options": [
+      "It is made of soft iron that loses magnetism instantly",
+      "It turns off automatically after 5 seconds",
+      "It uses AC current",
+      "It continuously exerts magnetic force without needing wires or batteries"
+    ],
+    "answerIndex": 3,
+    "reason": "Permanent magnets provide continuous magnetic attraction with zero electrical power (p. 126)."
+  },
+  {
+    "id": "c6_science_ch9_10_q270",
+    "qNum": 270,
+    "question": "Which statement about permanent magnets is FALSE?",
+    "options": [
+      "They retain magnetism without an external magnetic field",
+      "They have North and South poles",
+      "They are best made from soft iron",
+      "They can be made from steel or alloys of iron, nickel, and cobalt"
+    ],
+    "answerIndex": 2,
+    "reason": "Soft iron makes temporary magnets; steel and iron-nickel-cobalt alloys make permanent magnets (pp. 126–127, 131)."
+  },
+  {
+    "id": "c6_science_ch9_10_q271",
+    "qNum": 271,
+    "question": "How does a temporary magnet differ from a permanent magnet?",
+    "options": [
+      "A temporary magnet is made of steel while a permanent magnet is made of soft iron",
+      "A temporary magnet acts as a magnet only while inside a strong magnetic field or electric current, then loses magnetism when removed",
+      "A temporary magnet has three poles",
+      "A temporary magnet keeps its magnetism forever"
+    ],
+    "answerIndex": 1,
+    "reason": "Temporary magnets (soft iron) remain magnetic only in the presence of a magnetic field/current (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q272",
+    "qNum": 272,
+    "question": "How can a temporary magnet be made/designed (Ex. D Q1, p. 132)?",
+    "options": [
+      "By placing a piece of soft iron inside a strong magnetic field or inside a current-carrying coil",
+      "By boiling a steel bar in water",
+      "By rubbing a plastic rod with wool",
+      "By heating copper wire on a burner"
+    ],
+    "answerIndex": 0,
+    "reason": "Soft iron becomes a temporary magnet when placed in a magnetic field or current-carrying coil (pp. 127, 132)."
+  },
+  {
+    "id": "c6_science_ch9_10_q273",
+    "qNum": 273,
+    "question": "Which material is specifically used to make temporary magnets according to Section 10.4?",
+    "options": [
+      "Hard steel",
+      "Copper",
+      "Silver",
+      "Soft iron"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 127 states temporary magnets are made of soft iron."
+  },
+  {
+    "id": "c6_science_ch9_10_q274",
+    "qNum": 274,
+    "question": "What happens to a soft iron paperclip attached to a strong bar magnet when you pull the bar magnet away?",
+    "options": [
+      "The paperclip melts",
+      "The paperclip repels iron filings",
+      "The paperclip quickly loses most of its temporary magnetism",
+      "The paperclip stays strongly magnetized forever"
+    ],
+    "answerIndex": 2,
+    "reason": "Soft iron loses its magnetism once removed from the strong magnetic field (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q275",
+    "qNum": 275,
+    "question": "Which type of magnet behaves like a temporary magnet because its magnetism disappears when current is switched off?",
+    "options": [
+      "Compass needle",
+      "Electromagnet",
+      "Natural lodestone",
+      "Steel bar magnet"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 127: an electromagnet behaves like a temporary magnet whose field vanishes when current is turned off."
+  },
+  {
+    "id": "c6_science_ch9_10_q276",
+    "qNum": 276,
+    "question": "Why is soft iron chosen for the core of a temporary magnet or electromagnet?",
+    "options": [
+      "It magnetizes easily when a field is applied and demagnetizes quickly when the field is removed",
+      "It never loses magnetism once magnetized",
+      "It is an electrical insulator",
+      "It is lighter than aluminium"
+    ],
+    "answerIndex": 0,
+    "reason": "Soft iron gains and loses magnetism rapidly, making it ideal for temporary magnets and electromagnets (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q277",
+    "qNum": 277,
+    "question": "Which pair correctly matches magnet type with its material?",
+    "options": [
+      "Permanent magnet: Copper; Temporary magnet: Plastic",
+      "Permanent magnet: Silver; Temporary magnet: Glass",
+      "Permanent magnet: Soft iron; Temporary magnet: Steel",
+      "Permanent magnet: Steel; Temporary magnet: Soft iron"
+    ],
+    "answerIndex": 3,
+    "reason": "Steel → permanent magnet; soft iron → temporary magnet (pp. 126–127, 131)."
+  },
+  {
+    "id": "c6_science_ch9_10_q278",
+    "qNum": 278,
+    "question": "A chain of three soft iron nails hangs end-to-end from the North pole of a bar magnet. The nails stay stuck together because:",
+    "options": [
+      "Gravity pulls them upward",
+      "The nails are glued with static electricity",
+      "Each nail becomes a temporary magnet inside the bar magnet's field",
+      "The nails are made of permanent steel"
+    ],
+    "answerIndex": 2,
+    "reason": "Inside the bar magnet's field, soft iron nails act as temporary magnets and attract each other (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q279",
+    "qNum": 279,
+    "question": "If a scrapyard crane needs to pick up scrap iron and then DROP it cleanly into a truck, which kind of magnet must it use?",
+    "options": [
+      "A permanent steel magnet",
+      "A temporary magnet (electromagnet with soft iron core)",
+      "A compass needle",
+      "A wooden rod"
+    ],
+    "answerIndex": 1,
+    "reason": "A permanent magnet could not release the scrap; a temporary electromagnet drops the load when current turns off (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q280",
+    "qNum": 280,
+    "question": "When a soft iron bar is removed from an external magnetic field, its magnetic domains:",
+    "options": [
+      "Quickly return to random orientations",
+      "Turn into electric charges",
+      "Disappear from the iron atoms",
+      "Stay permanently aligned forever"
+    ],
+    "answerIndex": 0,
+    "reason": "Soft iron's domains easily return to random alignment when the external field is removed (pp. 127, 129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q281",
+    "qNum": 281,
+    "question": "Which property is shared by BOTH permanent magnets and active temporary magnets?",
+    "options": [
+      "Both are made of copper",
+      "Both require continuous AC current",
+      "Both keep magnetism forever",
+      "Both attract iron filings and have North and South poles"
+    ],
+    "answerIndex": 3,
+    "reason": "While active, a temporary magnet has N and S poles and attracts magnetic materials just like a permanent magnet (pp. 126–127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q282",
+    "qNum": 282,
+    "question": "What would go wrong if an electric bell's electromagnet core were made of hard steel instead of soft iron?",
+    "options": [
+      "The bell would ring twice as fast",
+      "Steel is non-magnetic so the bell would not work at all",
+      "The core would stay permanently magnetized even after current stopped, so the bell hammer would stick instead of ringing repeatedly",
+      "The battery would recharge"
+    ],
+    "answerIndex": 2,
+    "reason": "An electric bell needs magnetism to switch on and off rapidly, requiring soft iron rather than permanent steel (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q283",
+    "qNum": 283,
+    "question": "A soft iron nail placed near a strong bar magnet attracts tiny iron pins. The nail is acting as a:",
+    "options": [
+      "Battery",
+      "Temporary magnet",
+      "Insulator",
+      "Permanent magnet"
+    ],
+    "answerIndex": 1,
+    "reason": "A soft iron object acting as a magnet only while inside another magnetic field is a temporary magnet (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q284",
+    "qNum": 284,
+    "question": "Which statement about temporary magnets is INCORRECT?",
+    "options": [
+      "They retain full magnetic strength permanently after leaving a magnetic field",
+      "They act as magnets in the presence of a strong magnetic field or current",
+      "They are commonly made of soft iron",
+      "Electromagnets behave like temporary magnets"
+    ],
+    "answerIndex": 0,
+    "reason": "Temporary magnets lose their magnetism once removed from the magnetic field or current (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q285",
+    "qNum": 285,
+    "question": "What is an electromagnet (Ex. D Q2, p. 132)?",
+    "options": [
+      "A natural magnetic rock found in the ground",
+      "A plastic spoon rubbed with wool",
+      "A permanent bar magnet painted red",
+      "A temporary magnet whose magnetic field is produced by passing electric current through a coil of wire around an iron/steel core"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 10.4 (p. 127): an electromagnet's magnetic field is produced by electric current in a coil around an iron/steel nail."
+  },
+  {
+    "id": "c6_science_ch9_10_q286",
+    "qNum": 286,
+    "question": "What three basic materials are needed to construct a simple classroom electromagnet (Fig. 10.5, p. 127 & Ex. C Q4, p. 132)?",
+    "options": [
+      "A wooden stick, rubber band, and salt water",
+      "A glass rod, wool cloth, and iron filings",
+      "An iron/steel nail, insulated copper wire coiled around it, and a battery (cell)",
+      "A plastic straw, cotton string, and a bar magnet"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 10.5 (p. 127) shows insulated wire coiled tightly around an iron/steel nail and connected to a battery."
+  },
+  {
+    "id": "c6_science_ch9_10_q287",
+    "qNum": 287,
+    "question": "What happens to the magnetic field of an electromagnet the moment the electric current is turned OFF?",
+    "options": [
+      "The poles reverse permanently",
+      "The magnetic field disappears",
+      "The magnetic field becomes twice as strong",
+      "The iron nail turns into copper"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 127: the magnetic field of an electromagnet disappears when the current is turned off."
+  },
+  {
+    "id": "c6_science_ch9_10_q288",
+    "qNum": 288,
+    "question": "Why is insulated copper wire (rather than bare uninsulated wire) wrapped around the iron nail to build an electromagnet?",
+    "options": [
+      "Insulation prevents current from short-circuiting directly through the nail or between adjacent turns",
+      "Plastic insulation creates the magnetic field",
+      "Bare copper does not conduct electricity",
+      "Insulation makes the nail heavier"
+    ],
+    "answerIndex": 0,
+    "reason": "Insulated wire forces current to travel around every loop of the coil instead of shorting through the nail (pp. 127–128)."
+  },
+  {
+    "id": "c6_science_ch9_10_q289",
+    "qNum": 289,
+    "question": "How can you increase the strength of a simple electromagnet?",
+    "options": [
+      "Reduce the number of turns to one",
+      "Disconnect the battery",
+      "Use a wooden pencil instead of an iron nail",
+      "Increase the number of wire turns in the coil or increase the electric current (more batteries)"
+    ],
+    "answerIndex": 3,
+    "reason": "More turns and higher current (from more cells) strengthen the coil's magnetic field (pp. 126–127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q290",
+    "qNum": 290,
+    "question": "How can you reverse the North and South poles of an electromagnet?",
+    "options": [
+      "Remove the iron nail",
+      "Paint the nail a different color",
+      "Reverse the connections of the battery terminals (reverse current direction)",
+      "Cool the nail in water"
+    ],
+    "answerIndex": 2,
+    "reason": "Reversing the direction of electric current reverses the magnetic field and poles of the coil (pp. 126–127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q291",
+    "qNum": 291,
+    "question": "What is the major advantage of an electromagnet over a permanent magnet?",
+    "options": [
+      "It needs no electricity at all",
+      "Its magnetism can be turned ON and OFF, its strength can be adjusted, and its poles can be reversed",
+      "It attracts plastic and glass",
+      "It never heats up"
+    ],
+    "answerIndex": 1,
+    "reason": "Electromagnets are controllable: on/off switching, variable strength, and reversible poles (pp. 126–127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q292",
+    "qNum": 292,
+    "question": "An electromagnet picks up 12 steel paperclips while connected to a cell. When the switch in the circuit is opened, the paperclips:",
+    "options": [
+      "Fall off because the magnetic field disappears",
+      "Fly upward toward the ceiling",
+      "Become permanent magnets forever",
+      "Stick even tighter"
+    ],
+    "answerIndex": 0,
+    "reason": "Opening the switch stops current, turning off the electromagnet so the paperclips drop (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q293",
+    "qNum": 293,
+    "question": "A student winds insulated wire around a PLASTIC pen instead of an iron nail and connects a battery. Compared to using an iron nail, the magnetic effect is:",
+    "options": [
+      "Permanent",
+      "Much stronger",
+      "Identical",
+      "Much weaker because plastic is non-magnetic and does not concentrate the field"
+    ],
+    "answerIndex": 3,
+    "reason": "An iron/steel core greatly strengthens the coil's magnetic field, whereas plastic is non-magnetic (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q294",
+    "qNum": 294,
+    "question": "Before connecting the ends of enameled/insulated copper wire to the battery terminals in an electromagnet, what must you do to the very tips of the wire?",
+    "options": [
+      "Wrap the ends in extra rubber tape",
+      "Dip the ends in oil",
+      "Strip or scrape the insulation off the two ends so metal contacts the battery terminals",
+      "Cut the wire into tiny pieces"
+    ],
+    "answerIndex": 2,
+    "reason": "The bare metal tips must touch the battery terminals to complete a closed circuit (pp. 113, 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q295",
+    "qNum": 295,
+    "question": "Electromagnet A has 20 turns of wire and 1 battery; Electromagnet B has 50 turns of wire and 2 batteries on an identical iron nail. Which will pick up more paperclips?",
+    "options": [
+      "Both pick up zero",
+      "Electromagnet B",
+      "Both pick up the exact same number",
+      "Electromagnet A"
+    ],
+    "answerIndex": 1,
+    "reason": "More turns and higher current (2 batteries) produce a stronger electromagnet (pp. 126–127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q296",
+    "qNum": 296,
+    "question": "When electric current flows through an electromagnet's coil, the two ends of the iron nail behave as:",
+    "options": [
+      "One North pole and one South pole",
+      "Positive and negative static charges only",
+      "Two North poles",
+      "Two South poles"
+    ],
+    "answerIndex": 0,
+    "reason": "A current-carrying coil acts like a bar magnet with a North pole at one end and a South pole at the other (pp. 126–127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q297",
+    "qNum": 297,
+    "question": "Which energy/phenomenon directly produces the magnetic field in an electromagnet?",
+    "options": [
+      "Rubbing the nail with wool",
+      "Heating the nail on a burner",
+      "Floating the nail in water",
+      "Flow of electric current through the wire coil"
+    ],
+    "answerIndex": 3,
+    "reason": "An electromagnet relies on electric current flowing through its coiled wire (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q298",
+    "qNum": 298,
+    "question": "In a circuit diagram of an electromagnet (Ex. C Q4, p. 132), which circuit component lets you turn the electromagnet ON and OFF easily?",
+    "options": [
+      "A glass lens",
+      "A wooden stand",
+      "An electric switch",
+      "An insulator block"
+    ],
+    "answerIndex": 2,
+    "reason": "Adding a switch lets you close or open the circuit to switch the electromagnet on or off (pp. 112, 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q299",
+    "qNum": 299,
+    "question": "Which of the following will NOT strengthen an electromagnet?",
+    "options": [
+      "Using a soft iron core",
+      "Replacing the iron nail with a wooden dowel",
+      "Adding more turns of wire to the coil",
+      "Adding another battery in series (+) to (−)"
+    ],
+    "answerIndex": 1,
+    "reason": "Wood is non-magnetic and weakens the electromagnet instead of strengthening it (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q300",
+    "qNum": 300,
+    "question": "Which list contains ONLY daily-life applications of electromagnets shown in Figure 10.6?",
+    "options": [
+      "Motors and generators, electric bells, maglev trains, lifting magnets, loudspeakers, headphones",
+      "Plastic combs, wool blankets, lemon clocks, glass rods",
+      "Wooden stands, silk threads, salt shakers, cork floats",
+      "Paperclips, dry sand, ceramic cups, rubber bands"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 10.5 & Fig. 10.6 (p. 127) illustrate motors/generators, bells/ buzzers, maglev trains, lifting magnets, headphones, loudspeakers, transformers, musical instruments, and mobile phones."
+  },
+  {
+    "id": "c6_science_ch9_10_q301",
+    "qNum": 301,
+    "question": "Which high-speed train uses powerful electromagnets to levitate above the track and move with minimal friction (Fig. 10.6, p. 127)?",
+    "options": [
+      "Coal freight train",
+      "Cable trolley",
+      "Steam locomotive",
+      "Maglev train"
+    ],
+    "answerIndex": 3,
+    "reason": "Maglev (magnetic levitation) trains use electromagnets (p. 127, Fig. 10.6)."
+  },
+  {
+    "id": "c6_science_ch9_10_q302",
+    "qNum": 302,
+    "question": "In scrapyards and steel factories, heavy iron scrap is lifted and released using:",
+    "options": [
+      "Magnetic compasses",
+      "Permanent bar magnets",
+      "Lifting electromagnets",
+      "Static plastic sheets"
+    ],
+    "answerIndex": 2,
+    "reason": "Lifting magnets (electromagnets) lift heavy iron loads when powered on and release them when powered off (p. 127, Fig. 10.6)."
+  },
+  {
+    "id": "c6_science_ch9_10_q303",
+    "qNum": 303,
+    "question": "Which sound-producing devices illustrated on p. 127 rely on electromagnets?",
+    "options": [
+      "Wooden flutes and paper cones only",
+      "Headphones, loudspeakers, and electric bells/buzzers",
+      "Dry cells and switches only",
+      "Glass mirrors and lenses"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 10.6 (p. 127) explicitly shows headphones, loudspeakers, electric bells/buzzers, and musical instruments."
+  },
+  {
+    "id": "c6_science_ch9_10_q304",
+    "qNum": 304,
+    "question": "Which power-distribution device shown in Figure 10.6 uses electromagnets/coils?",
+    "options": [
+      "Transformer",
+      "Silk thread",
+      "Barometer",
+      "Plastic insulator"
+    ],
+    "answerIndex": 0,
+    "reason": "Transformers are explicitly listed and pictured among electromagnet applications on p. 127."
+  },
+  {
+    "id": "c6_science_ch9_10_q305",
+    "qNum": 305,
+    "question": "An electric generator works on the principle of (ETEA BPS-15 B5 #57):",
+    "options": [
+      "Filtration",
+      "Static friction",
+      "Gravitation",
+      "Electromagnetic induction"
+    ],
+    "answerIndex": 3,
+    "reason": "Motors and generators are key electromagnetic devices (p. 127; ETEA BPS-15 B5 #57)."
+  },
+  {
+    "id": "c6_science_ch9_10_q306",
+    "qNum": 306,
+    "question": "MRI (Magnetic Resonance Imaging) uses very strong electromagnets in medicine because (ETEA PST Batch 2 #45):",
+    "options": [
+      "It heats blood to boiling",
+      "It replaces electric wiring",
+      "It creates highly detailed images of soft tissues inside the body",
+      "It measures atmospheric pressure"
+    ],
+    "answerIndex": 2,
+    "reason": "Strong superconducting electromagnets in MRI machines produce detailed internal body images (ETEA PST #45)."
+  },
+  {
+    "id": "c6_science_ch9_10_q307",
+    "qNum": 307,
+    "question": "Which communication device pictured in Figure 10.6 contains tiny electromagnets (in its speaker/vibrator)?",
+    "options": [
+      "Wooden pencil",
+      "Mobile phone",
+      "Clay pot",
+      "Printed notebook"
+    ],
+    "answerIndex": 1,
+    "reason": "Mobile phones are explicitly listed in Fig. 10.6 (p. 127) as an application of electromagnets."
+  },
+  {
+    "id": "c6_science_ch9_10_q308",
+    "qNum": 308,
+    "question": "How does an electric doorbell use an electromagnet?",
+    "options": [
+      "When the button closes the circuit, the electromagnet pulls a metal striker to hit the bell",
+      "Boiling water rings the bell",
+      "Static charge rubs the bell",
+      "A permanent magnet melts when pressed"
+    ],
+    "answerIndex": 0,
+    "reason": "Electric bells and buzzers use electromagnets to pull a striker/ armature when current flows (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q309",
+    "qNum": 309,
+    "question": "Why are electromagnets used inside loudspeakers and headphones?",
+    "options": [
+      "Electromagnets heat the air to make light",
+      "Electromagnets store chemical energy",
+      "Electromagnets filter out dust",
+      "Changing electric currents vibrate an electromagnet/coil attached to a cone, producing sound waves"
+    ],
+    "answerIndex": 3,
+    "reason": "Loudspeakers and headphones convert varying electrical signals into vibrations via electromagnets (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q310",
+    "qNum": 310,
+    "question": "Which household appliance uses an electric motor (built with electromagnets) to create rotation?",
+    "options": [
+      "Wooden chair",
+      "Rubber doormat",
+      "Ceiling fan or washing machine",
+      "Plain glass tumbler"
+    ],
+    "answerIndex": 2,
+    "reason": "Electric motors in fans, blenders, and washing machines rely on electromagnets (pp. 112, 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q311",
+    "qNum": 311,
+    "question": "Why does a maglev train travel much faster and smoother than a conventional wheeled train?",
+    "options": [
+      "It uses permanent wooden tracks",
+      "Electromagnetic levitation lifts the train off the track, eliminating wheel-on-rail friction",
+      "It runs on static electricity from wool",
+      "It has heavier steel wheels"
+    ],
+    "answerIndex": 1,
+    "reason": "Electromagnets lift and propel maglev trains without track contact friction (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q312",
+    "qNum": 312,
+    "question": "Electric guitars and certain pickups are examples of which electromagnet application listed on p. 127?",
+    "options": [
+      "Musical instruments",
+      "Lifting magnets",
+      "Maglev trains",
+      "Transformers"
+    ],
+    "answerIndex": 0,
+    "reason": "Musical instruments are explicitly pictured in Fig. 10.6 (p. 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q313",
+    "qNum": 313,
+    "question": "Which of the following does NOT use an electromagnet?",
+    "options": [
+      "A scrapyard lifting magnet",
+      "A loudspeaker",
+      "An electric bell",
+      "A simple handheld magnetic compass"
+    ],
+    "answerIndex": 3,
+    "reason": "A magnetic compass uses a tiny permanent magnetized needle, not an electromagnet (pp. 125, 127)."
+  },
+  {
+    "id": "c6_science_ch9_10_q314",
+    "qNum": 314,
+    "question": "What are the three methods of magnetizing a magnetic material described in Section 10.6?",
+    "options": [
+      "Series, parallel, and open circuit",
+      "Heating, hammering, and dropping",
+      "Single touch method, double touch method, and electrical method",
+      "Boiling, freezing, and filtering"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 10.6 (p. 128) describes: 1. Single touch, 2. Double touch, and 3. Electrical method."
+  },
+  {
+    "id": "c6_science_ch9_10_q315",
+    "qNum": 315,
+    "question": "After magnetizing a steel bar using the electrical method (Ex. C Q2, p. 132), how can you tell which end is its North pole and which is its South pole?",
+    "options": [
+      "Weigh both ends on a balance",
+      "Suspend it freely by a silk thread (or test with a known magnet/compass); the end pointing to geographical North is its North pole",
+      "Heat one end on a burner",
+      "Measure its length with a ruler"
+    ],
+    "answerIndex": 1,
+    "reason": "Suspending the newly magnetized bar freely or testing repulsion with a known magnet reveals its N and S poles (pp. 125, 132)."
+  },
+  {
+    "id": "c6_science_ch9_10_q316",
+    "qNum": 316,
+    "question": "There are several methods to magnetize magnetic materials such as single touch or double touch method. The key feature of the double touch method is which one of the following (ETEA PST Peshawar 2025 #64 verbatim)?",
+    "options": [
+      "Opposite poles of two magnets rub in opposite directions",
+      "Opposite poles of two magnets rub in the same direction",
+      "Like poles of two magnets stay still at one end",
+      "Magnets are not used"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA PST Peshawar 2025 #64 & p. 128 verbatim: opposite poles of two magnets are placed at the center and rubbed in opposite directions."
+  },
+  {
+    "id": "c6_science_ch9_10_q317",
+    "qNum": 317,
+    "question": "In the SINGLE touch method (Fig. 10.7, p. 128), how should the bar magnet be moved along the steel bar or needle?",
+    "options": [
+      "Held stationary 10 cm above the steel bar",
+      "Rubbed back and forth without lifting",
+      "Tapped lightly at the center only",
+      "Rubbed from one end to the other in ONE direction, then lifted vertically upward and returned to the start"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 128 Fig. 10.7: stroke from one end to the other, lift vertically upwards, and repeat in the same direction."
+  },
+  {
+    "id": "c6_science_ch9_10_q318",
+    "qNum": 318,
+    "question": "In the DOUBLE touch method (Fig. 10.8, p. 128), where are the opposite poles of the two bar magnets initially placed?",
+    "options": [
+      "At the two ends, then stroked inward",
+      "Stacked on top of each other",
+      "At the center of the steel bar, then stroked outward in opposite directions",
+      "Inside a bowl of water"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 128 Fig. 10.8: opposite poles of two magnets are placed at the center and rubbed outward in opposite directions."
+  },
+  {
+    "id": "c6_science_ch9_10_q319",
+    "qNum": 319,
+    "question": "In the ELECTRICAL method of magnetization (Fig. 10.9, p. 128), what type of electric current is passed through the coil surrounding the steel bar?",
+    "options": [
+      "Static sparks from wool",
+      "Direct current (DC) from a battery",
+      "No current is needed",
+      "Alternating current (AC) from wall mains"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 128 Fig. 10.9: DC current from a battery magnetizes a steel bar/iron nail inside a coil; AC is used for demagnetization (p. 129)!"
+  },
+  {
+    "id": "c6_science_ch9_10_q320",
+    "qNum": 320,
+    "question": "Which magnetization method generally produces the strongest and quickest magnetization of a steel bar?",
+    "options": [
+      "Electrical method (DC coil)",
+      "Rubbing with wool",
+      "Single touch method",
+      "Floating on water"
+    ],
+    "answerIndex": 0,
+    "reason": "Passing DC current through a multi-turn coil produces a strong uniform magnetic field for magnetization (p. 128)."
+  },
+  {
+    "id": "c6_science_ch9_10_q321",
+    "qNum": 321,
+    "question": "A student strokes a steel knitting needle 30 times in one direction with the North pole of a single bar magnet, lifting it vertically each time. Which method is this?",
+    "options": [
+      "Double touch method",
+      "Electrical method",
+      "Demagnetization",
+      "Single touch method"
+    ],
+    "answerIndex": 3,
+    "reason": "Using one magnet stroked in one direction and lifted vertically is the single touch method (p. 128)."
+  },
+  {
+    "id": "c6_science_ch9_10_q322",
+    "qNum": 322,
+    "question": "In the single touch method, why must you NOT rub the magnet back and forth without lifting it?",
+    "options": [
+      "Rubbing backward turns steel into copper",
+      "Rubbing backward reverses the battery",
+      "Rubbing backward opposes and cancels the alignment of magnetic domains created on the forward stroke",
+      "Rubbing backward melts the steel"
+    ],
+    "answerIndex": 2,
+    "reason": "Domains must be aligned in a single direction; stroking back and forth scrambles them again (pp. 128–129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q323",
+    "qNum": 323,
+    "question": "How many bar magnets are used in the double touch method compared to the single touch method?",
+    "options": [
+      "Four in double touch; two in single touch",
+      "Two bar magnets in double touch; one bar magnet in single touch",
+      "One in double touch; two in single touch",
+      "Zero in both"
+    ],
+    "answerIndex": 1,
+    "reason": "Single touch uses 1 magnet; double touch uses 2 magnets with opposite poles at the center (p. 128)."
+  },
+  {
+    "id": "c6_science_ch9_10_q324",
+    "qNum": 324,
+    "question": "Why is a STEEL bar (rather than a copper rod) used in magnetization experiments (Section 10.6)?",
+    "options": [
+      "Steel is a magnetic material that can be magnetized and retain magnetism, whereas copper is non-magnetic",
+      "Copper is too heavy",
+      "Steel conducts electricity better than copper",
+      "Copper melts at room temperature"
+    ],
+    "answerIndex": 0,
+    "reason": "Only magnetic materials (iron, steel, nickel, cobalt) can be magnetized (pp. 126, 128)."
+  },
+  {
+    "id": "c6_science_ch9_10_q325",
+    "qNum": 325,
+    "question": "In the double touch method, why does rubbing with two magnets from the center outward magnetize a bar faster than single touch?",
+    "options": [
+      "It uses alternating current",
+      "It removes all electrons from the bar",
+      "It heats the bar to a high temperature",
+      "Both halves of the bar are aligned simultaneously in the same magnetic direction"
+    ],
+    "answerIndex": 3,
+    "reason": "Opposite poles moving outward from the center align domains along both halves at once (p. 128)."
+  },
+  {
+    "id": "c6_science_ch9_10_q326",
+    "qNum": 326,
+    "question": "What happens if you accidentally place LIKE poles (N and N) at the center in the double touch method and rub outward?",
+    "options": [
+      "The bar floats in air",
+      "The bar becomes twice as strong",
+      "The two halves magnetize in opposing directions, failing to form a proper single bar magnet",
+      "The bar turns into an electromagnet"
+    ],
+    "answerIndex": 2,
+    "reason": "Double touch strictly requires OPPOSITE poles (N and S) at the center rubbed in opposite directions (p. 128)."
+  },
+  {
+    "id": "c6_science_ch9_10_q327",
+    "qNum": 327,
+    "question": "In Figure 10.9, placing a steel bar inside an insulated wire coil connected to a DC battery turns the steel bar into a:",
+    "options": [
+      "Non-magnetic insulator",
+      "Magnetized bar (permanent magnet after DC is switched off)",
+      "Dry cell",
+      "Open switch"
+    ],
+    "answerIndex": 1,
+    "reason": "A steel bar magnetized by DC current in a coil retains magnetism as a permanent magnet (pp. 126, 128)."
+  },
+  {
+    "id": "c6_science_ch9_10_q328",
+    "qNum": 328,
+    "question": "Which of the following is NOT a method of magnetizing a magnetic material?",
+    "options": [
+      "Heating the steel bar strongly on a burner",
+      "Double touch method",
+      "Electrical method using DC current",
+      "Single touch method"
+    ],
+    "answerIndex": 0,
+    "reason": "Heating at high temperature demagnetizes a magnet rather than magnetizing it (pp. 128–129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q329",
+    "qNum": 329,
+    "question": "Which of the following process can not destroy magnet properties of magnet?",
+    "options": [
+      "Hammering",
+      "Heating",
+      "Dropping on a hard surface",
+      "Boiling"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact printed Unit 10 Ex. A Q9 (p. 131) & ETEA CT Peshawar 2025 #68 verbatim: boiling water (100°C) is far too cool to demagnetize a magnet."
+  },
+  {
+    "id": "c6_science_ch9_10_q330",
+    "qNum": 330,
+    "question": "What is demagnetization (Ex. D Q5, p. 132)?",
+    "options": [
+      "The process of strengthening a bar magnet with DC current",
+      "The attraction of iron filings to two poles",
+      "The process of removing the magnetic field (magnetic properties) from a magnetized object",
+      "The alignment of a compass needle"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 10.7 (p. 129): demagnetization is the process of removing the magnetic field from an object."
+  },
+  {
+    "id": "c6_science_ch9_10_q331",
+    "qNum": 331,
+    "question": "How many common methods of demagnetizing a magnet are described in Section 10.7?",
+    "options": [
+      "Two: single touch and double touch",
+      "Three: heating, hammering/dropping on a hard surface, and electrical (AC coil) method",
+      "Four: cooling, painting, floating, and wiping",
+      "One: boiling in water"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 129 details 3 methods: (1) Heating, (2) Hammering / dropping on a hard surface, (3) Electrical method with AC."
+  },
+  {
+    "id": "c6_science_ch9_10_q332",
+    "qNum": 332,
+    "question": "In the electrical method of DEMAGNETIZATION (Fig. 10.12, p. 129), what type of current is connected to the coil?",
+    "options": [
+      "No current",
+      "Direct current (DC)",
+      "Static charge",
+      "Alternating current (AC)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 129 Fig. 10.12: pushing/pulling a bar magnet in a coil connected to alternating current (AC) demagnetizes it."
+  },
+  {
+    "id": "c6_science_ch9_10_q333",
+    "qNum": 333,
+    "question": "In Figure 10.10, how is a magnet demagnetized by heating?",
+    "options": [
+      "By placing it in lukewarm tap water",
+      "By leaving it in the shade",
+      "By wrapping it in wool",
+      "By heating it to a very high temperature over a burner"
+    ],
+    "answerIndex": 3,
+    "reason": "Heating a magnet to a high temperature on a burner disrupts its aligned domains and destroys magnetism (p. 129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q334",
+    "qNum": 334,
+    "question": "In Figure 10.11, how does mechanical shock destroy a magnet's properties?",
+    "options": [
+      "Dropping creates direct current",
+      "Hammering cools the magnet below freezing",
+      "Repeated hammering or dropping on a hard surface jars the magnetic domains out of alignment",
+      "Hammering turns iron into plastic"
+    ],
+    "answerIndex": 2,
+    "reason": "Repeated hammering or dropping on a hard surface scrambles domain alignment and demagnetizes the magnet (p. 129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q335",
+    "qNum": 335,
+    "question": "Demagnetization is the process of removing the magnetic field from an object. Which one of the following processes CANNOT destroy magnetic properties of a magnet (ETEA CT Peshawar 2025 #68)?",
+    "options": [
+      "Dropping on a hard surface",
+      "Boiling",
+      "Hammering",
+      "Heating to high temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA CT Peshawar 2025 #68 lifts Unit 10 p. 129 & Ex. A Q9 verbatim: boiling cannot destroy magnetism."
+  },
+  {
+    "id": "c6_science_ch9_10_q336",
+    "qNum": 336,
+    "question": "Contrast the electrical method for MAGNETIZATION versus DEMAGNETIZATION:",
+    "options": [
+      "Magnetization uses DC current in a coil; demagnetization uses AC current in a coil",
+      "Magnetization uses AC; demagnetization uses DC",
+      "Both use AC",
+      "Neither uses a coil"
+    ],
+    "answerIndex": 0,
+    "reason": "DC (one direction) aligns domains to magnetize (p. 128); AC (reversing direction) scrambles domains to demagnetize (p. 129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q337",
+    "qNum": 337,
+    "question": "Why does boiling a bar magnet in water (100°C) fail to demagnetize it, whereas heating it red-hot on a burner succeeds?",
+    "options": [
+      "Boiling only affects temporary magnets",
+      "Iron cannot get wet",
+      "Water conducts magnetism back into the bar",
+      "Boiling water (100°C) is not hot enough to disturb the magnetic domains of iron/steel"
+    ],
+    "answerIndex": 3,
+    "reason": "Demagnetization by heating requires very high temperature (far above 100°C boiling water) to randomize domains (pp. 129, 131)."
+  },
+  {
+    "id": "c6_science_ch9_10_q338",
+    "qNum": 338,
+    "question": "A science teacher warns students never to drop laboratory bar magnets onto the concrete floor. Why?",
+    "options": [
+      "Dropping reverses Earth's magnetic field",
+      "Dropping makes the magnets too strong to separate",
+      "Dropping on a hard surface can demagnetize the magnets",
+      "Dropping turns the magnets into batteries"
+    ],
+    "answerIndex": 2,
+    "reason": "Dropping on a hard surface is a primary cause of accidental demagnetization (pp. 129, 131)."
+  },
+  {
+    "id": "c6_science_ch9_10_q339",
+    "qNum": 339,
+    "question": "Which action will quickly weaken or destroy a permanent bar magnet?",
+    "options": [
+      "Floating it on a cork in water",
+      "Hitting it repeatedly with a hammer",
+      "Suspending it by a silk thread",
+      "Placing it near iron filings"
+    ],
+    "answerIndex": 1,
+    "reason": "Hammering demagnetizes a magnet by shaking its magnetic domains out of alignment (p. 129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q340",
+    "qNum": 340,
+    "question": "Why does alternating current (AC) in a coil demagnetize a bar magnet?",
+    "options": [
+      "AC rapidly switches direction back and forth, scrambling the aligned domains as the magnet is withdrawn",
+      "AC freezes the steel bar",
+      "AC removes iron atoms from the bar",
+      "AC flows strictly in one direction"
+    ],
+    "answerIndex": 0,
+    "reason": "Alternating current reverses magnetic field direction repeatedly, randomizing the magnet's domains (p. 129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q341",
+    "qNum": 341,
+    "question": "Which care practice helps preserve the strength of laboratory bar magnets?",
+    "options": [
+      "Tapping them with a hammer weekly",
+      "Storing them inside an active AC coil",
+      "Heating them over a burner after every class",
+      "Handling them gently without dropping, hammering, or exposing them to high heat"
+    ],
+    "answerIndex": 3,
+    "reason": "Avoiding shock, high heat, and stray AC fields prevents demagnetization (p. 129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q342",
+    "qNum": 342,
+    "question": "Which pair lists two VALID methods of demagnetization from Section 10.7?",
+    "options": [
+      "Single touch and double touch",
+      "Boiling and freezing",
+      "Heating at high temperature and passing AC through a coil",
+      "DC coil and floating on water"
+    ],
+    "answerIndex": 2,
+    "reason": "Heating, hammering/dropping, and AC coil are the three valid demagnetization methods (p. 129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q343",
+    "qNum": 343,
+    "question": "After a magnet is completely demagnetized by hammering and heating, what happens when it is brought near iron filings?",
+    "options": [
+      "It repels all iron filings",
+      "It no longer attracts the iron filings",
+      "It turns the filings into copper",
+      "It attracts twice as many iron filings"
+    ],
+    "answerIndex": 1,
+    "reason": "A demagnetized object has lost its net magnetic field and no longer attracts iron filings (p. 129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q344",
+    "qNum": 344,
+    "question": "Which of the following does NOT cause demagnetization?",
+    "options": [
+      "Storing a magnet quietly at room temperature away from heat and shocks",
+      "Moving the magnet through an AC-powered coil",
+      "Heating the magnet red-hot on a burner",
+      "Hammering the magnet repeatedly"
+    ],
+    "answerIndex": 0,
+    "reason": "Room-temperature storage without heat, shock, or AC preserves magnetism (p. 129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q345",
+    "qNum": 345,
+    "question": "Do magnets ever lose their magnetic power naturally over time (Ex. C Q1, p. 132 & §10.7, p. 129)?",
+    "options": [
+      "No, magnets grow stronger every year",
+      "Yes, they lose all magnetism within 10 seconds of being made",
+      "No, only copper loses magnetism",
+      "Yes, demagnetization can also occur naturally over a long period of time"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 129 explicitly notes that demagnetization also occurs naturally over time."
+  },
+  {
+    "id": "c6_science_ch9_10_q346",
+    "qNum": 346,
+    "question": "In Exercise D Q7, a tailor stitching buttons drops a steel needle onto the floor. How can you best help the tailor find the needle quickly?",
+    "options": [
+      "Use a thermometer on the floor",
+      "Shine a compass at the ceiling",
+      "Move a bar magnet or electromagnet close over the floor so it attracts and picks up the steel needle",
+      "Pour salt and pepper on the floor"
+    ],
+    "answerIndex": 2,
+    "reason": "A sewing needle is made of steel (magnetic), so sweeping a magnet over the floor attracts and recovers it (p. 132)."
+  },
+  {
+    "id": "c6_science_ch9_10_q347",
+    "qNum": 347,
+    "question": "Unit 10 Project Work (Ex. E, p. 132) asks students to use magnetic materials to try:",
+    "options": [
+      "Measuring current with an ammeter",
+      "Different methods of magnetization and demagnetization",
+      "Building a lemon clock",
+      "Separating salt and pepper with a spoon"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise E Project work (p. 132): 'By using magnetic materials try different methods of magnetization and demagnetization.'"
+  },
+  {
+    "id": "c6_science_ch9_10_q348",
+    "qNum": 348,
+    "question": "According to the 'DO YOU KNOW?' box on p. 129, how are the tiny magnetic regions (domains) arranged inside a MAGNETIZED bar?",
+    "options": [
+      "Aligned neatly in the same direction",
+      "Pointing in completely random directions",
+      "Arranged in circles around the outside",
+      "Missing from the metal"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 129 DO YOU KNOW?: magnetization aligns magnetic domains in one uniform direction."
+  },
+  {
+    "id": "c6_science_ch9_10_q349",
+    "qNum": 349,
+    "question": "According to the 'DO YOU KNOW?' box on p. 129, how are the magnetic domains arranged inside a DEMAGNETIZED (unmagnetized) iron bar?",
+    "options": [
+      "Stacked only at the two ends",
+      "Melted into liquid",
+      "Aligned neatly from South to North",
+      "Randomly oriented in different directions so their effects cancel out"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 129 DO YOU KNOW?: demagnetization leaves magnetic domains randomly oriented."
+  },
+  {
+    "id": "c6_science_ch9_10_q350",
+    "qNum": 350,
+    "question": "What happens to the magnetic domains of a steel bar during the single touch or DC electrical magnetization method?",
+    "options": [
+      "They leave the bar",
+      "They break into random directions",
+      "They rotate and line up in the same direction",
+      "They turn into protons"
+    ],
+    "answerIndex": 2,
+    "reason": "Magnetization works by aligning the material's internal magnetic domains in one direction (pp. 128–129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q351",
+    "qNum": 351,
+    "question": "What happens to the magnetic domains of a bar magnet when it is hammered or heated strongly?",
+    "options": [
+      "They align even more neatly",
+      "They become jumbled into random directions, canceling the net magnetic field",
+      "They double in size",
+      "They move into the air"
+    ],
+    "answerIndex": 1,
+    "reason": "Heat and mechanical shock randomize domain orientations, causing demagnetization (p. 129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q352",
+    "qNum": 352,
+    "question": "What is meant by 'magnetic power' (strength) of a magnet?",
+    "options": [
+      "Its ability to exert magnetic force and attract magnetic materials or align a compass",
+      "Its weight in grams",
+      "Its brightness in stars",
+      "Its electrical resistance in ohms"
+    ],
+    "answerIndex": 0,
+    "reason": "Magnetic power refers to the strength of a magnet's field and force on magnetic materials (pp. 124, 132)."
+  },
+  {
+    "id": "c6_science_ch9_10_q353",
+    "qNum": 353,
+    "question": "Would the magnet trick in Exercise D Q7 work if the tailor had dropped a PLASTIC button instead of a steel needle?",
+    "options": [
+      "Yes, if the magnet is floated in water",
+      "Yes, magnets attract all small objects",
+      "Yes, if the magnet is heated first",
+      "No, because plastic is non-magnetic and is not attracted to a magnet"
+    ],
+    "answerIndex": 3,
+    "reason": "Magnets attract only magnetic materials (iron, steel, nickel, cobalt), not plastic buttons (pp. 130, 132)."
+  },
+  {
+    "id": "c6_science_ch9_10_q354",
+    "qNum": 354,
+    "question": "During the Unit 10 Project, how can a student test whether a steel nail was successfully magnetized and later successfully demagnetized?",
+    "options": [
+      "Measure its color change",
+      "Check if it glows in the dark",
+      "Count how many iron pins it picks up before, after magnetization, and after demagnetization",
+      "Measure its mass with a ruler"
+    ],
+    "answerIndex": 2,
+    "reason": "Testing attraction to small iron pins or iron filings directly verifies magnetization and demagnetization (pp. 128–129, 132)."
+  },
+  {
+    "id": "c6_science_ch9_10_q355",
+    "qNum": 355,
+    "question": "A carpenter accidentally spills iron nails into a box of sawdust. What is the fastest way to separate the iron nails from the sawdust?",
+    "options": [
+      "Heat the sawdust on a burner",
+      "Pass a strong magnet through the mixture to pull out all the iron nails",
+      "Rub a plastic spoon over the box",
+      "Dissolve the iron nails in water"
+    ],
+    "answerIndex": 1,
+    "reason": "Iron nails are magnetic while sawdust is non-magnetic, so a magnet separates them instantly (pp. 124, 132)."
+  },
+  {
+    "id": "c6_science_ch9_10_q356",
+    "qNum": 356,
+    "question": "In terms of magnetic domains, what is the difference between a weak magnet and a strong magnet of the same size?",
+    "options": [
+      "A strong magnet has a higher proportion of its magnetic domains aligned in the same direction",
+      "A strong magnet contains copper domains",
+      "A strong magnet has randomly oriented domains",
+      "A weak magnet has no domains at all"
+    ],
+    "answerIndex": 0,
+    "reason": "Greater domain alignment produces a stronger overall magnetic field (p. 129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q357",
+    "qNum": 357,
+    "question": "Why can a magnet attract an unmagnetized iron nail even though the nail's domains are initially random?",
+    "options": [
+      "The nail is secretly a battery",
+      "The nail's domains disappear",
+      "Static electricity pulls the nail",
+      "The magnet's field temporarily aligns the nail's domains, creating an opposite pole on the near end"
+    ],
+    "answerIndex": 3,
+    "reason": "An external magnetic field temporarily aligns domains in soft iron/ nails, causing attraction (pp. 127, 129)."
+  },
+  {
+    "id": "c6_science_ch9_10_q358",
+    "qNum": 358,
+    "question": "Which statement accurately connects Unit 9 (Electricity) and Unit 10 (Magnetism)?",
+    "options": [
+      "Insulators make the strongest electromagnets",
+      "Open circuits produce the strongest magnetic fields",
+      "Flowing electric current in a wire or coil produces a magnetic field, forming the basis of electromagnets",
+      "Static electricity is identical to Earth's magnetic field"
+    ],
+    "answerIndex": 2,
+    "reason": "Unit 9's electric current flowing in a closed circuit creates Unit 10's magnetic field around a conductor/coil (pp. 111, 126–127)."
+  }
+]
