@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "c8_science_ch5_6_q1",
+    "qNum": 1,
+    "question": "Who discovered atomic number in 1913, enabling elements to be arranged systematically in the Periodic Table?",
+    "options": [
+      "Moseley",
+      "Dalton",
+      "Rutherford",
+      "Mendeleev"
+    ],
+    "answerIndex": 0,
+    "reason": "Atomic number was discovered by Moseley in 1913 (p. 58; CT Kohat 2025 #107)."
+  },
+  {
+    "id": "c8_science_ch5_6_q2",
+    "qNum": 2,
+    "question": "In the modern Periodic Table, elements are arranged in order of increasing:",
+    "options": [
+      "atomic number",
+      "density",
+      "atomic mass",
+      "neutron number"
+    ],
+    "answerIndex": 0,
+    "reason": "Elements in the Periodic Table are arranged in order of increasing atomic number (pp. 58, 69 KP 1)."
+  },
+  {
+    "id": "c8_science_ch5_6_q3",
+    "qNum": 3,
+    "question": "The atomic number of an element is equal to the number of:",
+    "options": [
+      "neutrons in the outermost shell",
+      "protons in the nucleus of its atom",
+      "molecules in one gram",
+      "shells around the nucleus"
+    ],
+    "answerIndex": 1,
+    "reason": "Atomic number is the number of protons in the nucleus of an atom (p. 58)."
+  },
+  {
+    "id": "c8_science_ch5_6_q4",
+    "qNum": 4,
+    "question": "Electrons present in the outermost shell of an atom—which take part in chemical reactions—are called:",
+    "options": [
+      "valence electrons",
+      "inner neutrons",
+      "core isotopes",
+      "nuclear protons"
+    ],
+    "answerIndex": 0,
+    "reason": "Outermost-shell electrons are valence electrons and take part in chemical reactions (pp. 58, 69 KP 5)."
+  },
+  {
+    "id": "c8_science_ch5_6_q5",
+    "qNum": 5,
+    "question": "According to Section 5.1, how many elements are there that combine to form millions of compounds?",
+    "options": [
+      "102",
+      "118",
+      "92",
+      "18"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 5.1 states there are 118 elements combining to form millions of compounds (p. 58)."
+  },
+  {
+    "id": "c8_science_ch5_6_q6",
+    "qNum": 6,
+    "question": "Which subatomic particles determine the chemical properties of elements?",
+    "options": [
+      "Neutrons in the nucleus",
+      "Inner K-shell electrons only",
+      "Valence electrons (outermost shell electrons)",
+      "Positrons"
+    ],
+    "answerIndex": 2,
+    "reason": "Valence electrons take part in chemical reactions and determine chemical properties (p. 58)."
+  },
+  {
+    "id": "c8_science_ch5_6_q7",
+    "qNum": 7,
+    "question": "According to the 'Do You Know?' box on p. 58, what is the atomic number of element nobelium?",
+    "options": [
+      "18",
+      "102",
+      "100",
+      "118"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 58 notes nobelium has atomic number 102 (textbook claim of discovery by Alfred Nobel is flagged )."
+  },
+  {
+    "id": "c8_science_ch5_6_q8",
+    "qNum": 8,
+    "question": "The Periodic Table is widely used across chemistry and physics and is generally regarded as an:",
+    "options": [
+      "icon of chemistry",
+      "measure of density",
+      "instrument of biology",
+      "alloy of metals"
+    ],
+    "answerIndex": 0,
+    "reason": "The Periodic Table is generally seen as an icon of chemistry (p. 58 Do You Know)."
+  },
+  {
+    "id": "c8_science_ch5_6_q9",
+    "qNum": 9,
+    "question": "The energy levels in which electrons are arranged around the nucleus of an atom are called:",
+    "options": [
+      "periods",
+      "metalloids",
+      "shells",
+      "alloys"
+    ],
+    "answerIndex": 2,
+    "reason": "Electrons are arranged in energy levels called shells (p. 58)."
+  },
+  {
+    "id": "c8_science_ch5_6_q10",
+    "qNum": 10,
+    "question": "In which year did Moseley discover atomic number?",
+    "options": [
+      "1982",
+      "1796",
+      "1913",
+      "1869"
+    ],
+    "answerIndex": 2,
+    "reason": "Moseley discovered atomic number in 1913 (p. 58)."
+  },
+  {
+    "id": "c8_science_ch5_6_q11",
+    "qNum": 11,
+    "question": "A table showing the systematic arrangement of elements in order of increasing atomic numbers is called the:",
+    "options": [
+      "Spectrum Table",
+      "Periodic Table",
+      "Reactivity Series",
+      "Food Web"
+    ],
+    "answerIndex": 1,
+    "reason": "A table showing the systematic arrangement of elements is called the Periodic Table (p. 58)."
+  },
+  {
+    "id": "c8_science_ch5_6_q12",
+    "qNum": 12,
+    "question": "Section 5.1 compares organizing elements in the Periodic Table to organizing:",
+    "options": [
+      "books in a study room into groups by common features",
+      "water droplets in a cloud",
+      "planets in a galaxy",
+      "bricks in a kiln"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 5.1 uses arranging books in a study room by common features as an analogy (p. 58)."
+  },
+  {
+    "id": "c8_science_ch5_6_q13",
+    "qNum": 13,
+    "question": "Which statement about atomic number is CORRECT?",
+    "options": [
+      "Atomic number equals the number of neutrons only",
+      "Atomic number has no role in the modern Periodic Table",
+      "Two different elements always share the same atomic number",
+      "Each element has a different atomic number"
+    ],
+    "answerIndex": 3,
+    "reason": "Each element has a different atomic number (p. 58)."
+  },
+  {
+    "id": "c8_science_ch5_6_q14",
+    "qNum": 14,
+    "question": "Which prize did Alfred Nobel—honoured in the name of element 102 (nobelium)— found?",
+    "options": [
+      "Oscar Award",
+      "Fields Medal",
+      "Nobel Peace Prize (Nobel Prizes)",
+      "Pulitzer Prize"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 58 mentions Alfred Nobel who founded the Nobel Peace Prize."
+  },
+  {
+    "id": "c8_science_ch5_6_q15",
+    "qNum": 15,
+    "question": "Why do elements in the Periodic Table need a systematic classification?",
+    "options": [
+      "There are only 5 elements on Earth",
+      "There are 118 elements forming millions of compounds, too many to memorize haphazardly",
+      "Elements never form compounds",
+      "All elements have identical properties"
+    ],
+    "answerIndex": 1,
+    "reason": "118 elements form millions of compounds, requiring systematic organization (p. 58)."
+  },
+  {
+    "id": "c8_science_ch5_6_q16",
+    "qNum": 16,
+    "question": "How many elements are present in the first period?",
+    "options": [
+      "2",
+      "8",
+      "18",
+      "32"
+    ],
+    "answerIndex": 0,
+    "reason": "The first period contains 2 elements: H and He (pp. 59–60, 70 Ex. A Q7)."
+  },
+  {
+    "id": "c8_science_ch5_6_q17",
+    "qNum": 17,
+    "question": "How many horizontal periods are found in the Periodic Table?",
+    "options": [
+      "7",
+      "32",
+      "18",
+      "8"
+    ],
+    "answerIndex": 0,
+    "reason": "Stop & Check (p. 59): the Periodic Table has 7 periods."
+  },
+  {
+    "id": "c8_science_ch5_6_q18",
+    "qNum": 18,
+    "question": "The horizontal rows in the Periodic Table are called:",
+    "options": [
+      "groups",
+      "families",
+      "periods",
+      "blocks"
+    ],
+    "answerIndex": 2,
+    "reason": "Horizontal rows in the Periodic Table are called periods (pp. 59, 69 KP 3)."
+  },
+  {
+    "id": "c8_science_ch5_6_q19",
+    "qNum": 19,
+    "question": "What does the period number of an element tell us about its atomic structure?",
+    "options": [
+      "The number of neutrons in the nucleus",
+      "The number of electronic shells filled with electrons",
+      "Its density in g/cm³",
+      "The number of valence electrons only"
+    ],
+    "answerIndex": 1,
+    "reason": "Period number shows the number of electronic shells in an atom (p. 59; PST Malakand P1 2025 #7)."
+  },
+  {
+    "id": "c8_science_ch5_6_q20",
+    "qNum": 20,
+    "question": "The number of elements in the periods of the Periodic Table ranges from:",
+    "options": [
+      "2 to 32",
+      "8 to 64",
+      "1 to 18",
+      "4 to 16"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 59 states the number of elements in periods ranges from 2 to 32."
+  },
+  {
+    "id": "c8_science_ch5_6_q21",
+    "qNum": 21,
+    "question": "In Activity 5.1, how many elements are present in the second and third periods respectively?",
+    "options": [
+      "2 and 8",
+      "8 and 18",
+      "18 and 32",
+      "8 and 8"
+    ],
+    "answerIndex": 3,
+    "reason": "Period 2 has 8 elements and Period 3 has 8 elements (p. 60 Act. 5.1)."
+  },
+  {
+    "id": "c8_science_ch5_6_q22",
+    "qNum": 22,
+    "question": "Which two elements make up the entire first period of the Periodic Table?",
+    "options": [
+      "Sodium (Na) and Magnesium (Mg)",
+      "Carbon (C) and Nitrogen (N)",
+      "Hydrogen (H) and Helium (He)",
+      "Lithium (Li) and Beryllium (Be)"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B7: Period 1 has 2 elements—H (Z=1) at top left and He (Z=2) at top right (pp. 59, 70)."
+  },
+  {
+    "id": "c8_science_ch5_6_q23",
+    "qNum": 23,
+    "question": "According to Activity 5.1, how many elements are present in the fourth, fifth, and sixth periods respectively?",
+    "options": [
+      "18, 32, and 32",
+      "18, 18, and 32",
+      "8, 18, and 18",
+      "2, 8, and 18"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B18: Period 4 = 18, Period 5 = 18, Period 6 = 32 (pp. 59–60 Act. 5.1)."
+  },
+  {
+    "id": "c8_science_ch5_6_q24",
+    "qNum": 24,
+    "question": "In the Periodic Table, atomic numbers increase as you move:",
+    "options": [
+      "from left to right and from top to bottom",
+      "from right to left and bottom to top",
+      "only diagonally",
+      "randomly across rows"
+    ],
+    "answerIndex": 0,
+    "reason": "Elements are listed in order of increasing atomic numbers from left to right and top to bottom (p. 59)."
+  },
+  {
+    "id": "c8_science_ch5_6_q25",
+    "qNum": 25,
+    "question": "Which element (atomic number 3) sits at the left end of the second row (Period 2)?",
+    "options": [
+      "Helium (He)",
+      "Sodium (Na)",
+      "Hydrogen (H)",
+      "Lithium (Li)"
+    ],
+    "answerIndex": 3,
+    "reason": "Lithium (Li), atomic number 3, is at the left end of the second row (p. 59)."
+  },
+  {
+    "id": "c8_science_ch5_6_q26",
+    "qNum": 26,
+    "question": "Where is Helium (He, atomic number 2) located in the Periodic Table?",
+    "options": [
+      "In the middle of Period 3",
+      "At the top left corner",
+      "At the top right corner",
+      "At the bottom left corner"
+    ],
+    "answerIndex": 2,
+    "reason": "Helium (He, Z=2) is at the top right corner of the Periodic Table (p. 59)."
+  },
+  {
+    "id": "c8_science_ch5_6_q27",
+    "qNum": 27,
+    "question": "Elements in the second period all share which structural feature?",
+    "options": [
+      "They have two valence electrons",
+      "They have two electronic shells",
+      "They have two protons",
+      "They are all noble gases"
+    ],
+    "answerIndex": 1,
+    "reason": "Second period shows two electronic shells (p. 59)."
+  },
+  {
+    "id": "c8_science_ch5_6_q28",
+    "qNum": 28,
+    "question": "Radium (Ra, atomic number 88) in Group IIA lies in which period of Figure 5.1?",
+    "options": [
+      "Period 7",
+      "Period 4",
+      "Period 5",
+      "Period 2"
+    ],
+    "answerIndex": 0,
+    "reason": "In Fig. 5.1, Ra (88) is in Period 7, Group IIA (p. 59; DM CBT 30-06-2025 C1)."
+  },
+  {
+    "id": "c8_science_ch5_6_q29",
+    "qNum": 29,
+    "question": "Which two series of elements are displayed separately below the main body of Figure 5.1?",
+    "options": [
+      "Carbon Series and Oxygen Series",
+      "Halogen Series and Noble Series",
+      "Alkali Series and Metalloid Series",
+      "Lanthanide Series and Actinide Series"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 5.1 displays the Lanthanide Series (La–Lu) and Actinide Series (Ac–Lr) at the bottom (p. 59)."
+  },
+  {
+    "id": "c8_science_ch5_6_q30",
+    "qNum": 30,
+    "question": "An element in Period 1 has how many electronic shells filled with electrons?",
+    "options": [
+      "2 electronic shells",
+      "7 electronic shells",
+      "1 electronic shell",
+      "8 electronic shells"
+    ],
+    "answerIndex": 2,
+    "reason": "Elements in the first period have one electronic shell filled with electrons (p. 59)."
+  },
+  {
+    "id": "c8_science_ch5_6_q31",
+    "qNum": 31,
+    "question": "An element has three electrons in its outermost shell. In which group of the Periodic Table it is likely to be found?",
+    "options": [
+      "Group IA",
+      "Group IIA",
+      "Group IIIA",
+      "Group 0"
+    ],
+    "answerIndex": 2,
+    "reason": "Group number equals the number of outermost (valence) electrons → Group IIIA (p. 70 Ex. A Q3)."
+  },
+  {
+    "id": "c8_science_ch5_6_q32",
+    "qNum": 32,
+    "question": "How many electrons are present in the outermost shell in Group IIIA elements?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "8"
+    ],
+    "answerIndex": 2,
+    "reason": "Group IIIA elements have 3 electrons in their outermost shell (p. 70 Ex. A Q8)."
+  },
+  {
+    "id": "c8_science_ch5_6_q33",
+    "qNum": 33,
+    "question": "Each vertical column in the Periodic Table of elements is called a:",
+    "options": [
+      "period",
+      "shell",
+      "series",
+      "group"
+    ],
+    "answerIndex": 3,
+    "reason": "Vertical columns in the Periodic Table are called groups (pp. 60, 69 KP 2; PST Ex-FATA 2019 #222)."
+  },
+  {
+    "id": "c8_science_ch5_6_q34",
+    "qNum": 34,
+    "question": "How many vertical groups are there in the Periodic Table?",
+    "options": [
+      "18",
+      "8",
+      "32",
+      "7"
+    ],
+    "answerIndex": 0,
+    "reason": "There are 18 groups in the Periodic Table (p. 60)."
+  },
+  {
+    "id": "c8_science_ch5_6_q35",
+    "qNum": 35,
+    "question": "In the Periodic Table, Group A elements are called while Group B elements are _____ called _____.",
+    "options": [
+      "non-metals; metalloids",
+      "main group elements; transition elements",
+      "transition elements; noble gases",
+      "halogens; alkali metals"
+    ],
+    "answerIndex": 1,
+    "reason": "Group A = main group elements; Group B = transition elements (p. 60)."
+  },
+  {
+    "id": "c8_science_ch5_6_q36",
+    "qNum": 36,
+    "question": "Why do elements placed in the same group possess similar chemical properties?",
+    "options": [
+      "They have the same number of electrons in their outermost (valence) shell",
+      "They have the exact same atomic mass",
+      "They have the same number of electronic shells",
+      "They all exist as gases"
+    ],
+    "answerIndex": 0,
+    "reason": "Elements with the same number of valence electrons possess similar chemical properties (pp. 60, 69 KP 6)."
+  },
+  {
+    "id": "c8_science_ch5_6_q37",
+    "qNum": 37,
+    "question": "An element has 5 electrons in its outermost shell. Which main group does it belong to?",
+    "options": [
+      "Group IIIA",
+      "Group VIIA",
+      "Group IIA",
+      "Group VA"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B3: 5 valence electrons places an element in Group VA (pp. 60, 63, 70)."
+  },
+  {
+    "id": "c8_science_ch5_6_q38",
+    "qNum": 38,
+    "question": "How many outermost-shell electrons are present in elements of Group VIA (such as Oxygen and Sulphur)?",
+    "options": [
+      "7",
+      "2",
+      "6",
+      "3"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B8: Group VIA elements have 6 valence electrons (pp. 61, 63, 70)."
+  },
+  {
+    "id": "c8_science_ch5_6_q39",
+    "qNum": 39,
+    "question": "All of the first 18 elements (Hydrogen through Argon) belong to which division of groups?",
+    "options": [
+      "Group B (transition elements)",
+      "Group A (main group elements)",
+      "Lanthanides",
+      "Actinides"
+    ],
+    "answerIndex": 1,
+    "reason": "The first 18 elements are all present in Group A (p. 60)."
+  },
+  {
+    "id": "c8_science_ch5_6_q40",
+    "qNum": 40,
+    "question": "What is the correct chemical symbol for Aluminium (atomic number 13) in Figure 5.2?",
+    "options": [
+      "Al",
+      "aL",
+      "Am",
+      "AL"
+    ],
+    "answerIndex": 0,
+    "reason": "Symbol for Aluminium is Al (p. 61 Fig. 5.2; PET Malakand P1 2025 #27)."
+  },
+  {
+    "id": "c8_science_ch5_6_q41",
+    "qNum": 41,
+    "question": "Which pair of elements both belong to Group IIIA among the first 18 elements?",
+    "options": [
+      "Lithium (Li) and Sodium (Na)",
+      "Carbon (C) and Silicon (Si)",
+      "Nitrogen (N) and Phosphorus (P)",
+      "Boron (B) and Aluminium (Al)"
+    ],
+    "answerIndex": 3,
+    "reason": "In Fig. 5.2, Group IIIA contains B (Z=5) and Al (Z=13) (p. 61)."
+  },
+  {
+    "id": "c8_science_ch5_6_q42",
+    "qNum": 42,
+    "question": "What is the atomic number of Silicon (Si) shown in Figure 5.2?",
+    "options": [
+      "13",
+      "15",
+      "14",
+      "16"
+    ],
+    "answerIndex": 2,
+    "reason": "Silicon (Si) has atomic number 14 (p. 61 Fig. 5.2; CT CBT 11-08-2025 C6)."
+  },
+  {
+    "id": "c8_science_ch5_6_q43",
+    "qNum": 43,
+    "question": "Which element has atomic number 15 and symbol P in Period 3, Group VA?",
+    "options": [
+      "Platinum",
+      "Phosphorus",
+      "Polonium",
+      "Potassium"
+    ],
+    "answerIndex": 1,
+    "reason": "Phosphorus (P) has atomic number 15 in Period 3, Group VA (p. 61 Fig. 5.2)."
+  },
+  {
+    "id": "c8_science_ch5_6_q44",
+    "qNum": 44,
+    "question": "What is the atomic number of Argon (Ar), the last of the first 18 elements?",
+    "options": [
+      "18",
+      "16",
+      "10",
+      "17"
+    ],
+    "answerIndex": 0,
+    "reason": "Argon (Ar) has atomic number 18 in Period 3, Group 0/VIIIA (p. 61 Fig. 5.2)."
+  },
+  {
+    "id": "c8_science_ch5_6_q45",
+    "qNum": 45,
+    "question": "Key Point 4 states that the group number in the Periodic Table represents the:",
+    "options": [
+      "total number of electronic shells",
+      "mass number of the atom",
+      "number of isotopes",
+      "number of electrons in the outermost shell"
+    ],
+    "answerIndex": 3,
+    "reason": "Group number represents the number of electrons in the outermost shell (p. 69 KP 4)."
+  },
+  {
+    "id": "c8_science_ch5_6_q46",
+    "qNum": 46,
+    "question": "Which of the following group contains alkali metals?",
+    "options": [
+      "IA",
+      "IIA",
+      "IIIA",
+      "IVB"
+    ],
+    "answerIndex": 0,
+    "reason": "Group IA contains the alkali metals (pp. 61, 70 Ex. A Q1)."
+  },
+  {
+    "id": "c8_science_ch5_6_q47",
+    "qNum": 47,
+    "question": "Which of the following elements is not an alkali metal?",
+    "options": [
+      "Li",
+      "Na",
+      "K",
+      "Mg"
+    ],
+    "answerIndex": 3,
+    "reason": "Mg (Magnesium) is an alkaline earth metal (Group IIA), not an alkali metal (p. 70 Ex. A Q2)."
+  },
+  {
+    "id": "c8_science_ch5_6_q48",
+    "qNum": 48,
+    "question": "Lithium is in the same group as",
+    "options": [
+      "magnesium.",
+      "sodium.",
+      "calcium.",
+      "carbon."
+    ],
+    "answerIndex": 1,
+    "reason": "Lithium (Li) and Sodium (Na) are both in Group IA (alkali metals) (pp. 61, 70 Ex. A Q5)."
+  },
+  {
+    "id": "c8_science_ch5_6_q49",
+    "qNum": 49,
+    "question": "Which of the following is a halogen?",
+    "options": [
+      "Magnesium",
+      "Sodium",
+      "Helium",
+      "Fluorine"
+    ],
+    "answerIndex": 3,
+    "reason": "Fluorine (F) is a halogen in Group VIIA (pp. 61, 70 Ex. A Q6)."
+  },
+  {
+    "id": "c8_science_ch5_6_q50",
+    "qNum": 50,
+    "question": "Which matching of main groups with their common names (Ex. B Q i) is completely CORRECT?",
+    "options": [
+      "IA: Noble gases; IIA: Halogens; VIIA: Transition; 0: Alkali",
+      "IA: Halogens; IIA: Noble gases; VIIA: Alkali metals; 0: Metalloids",
+      "IA: Alkali metals; IIA: Alkaline earth metals; VIIA: Halogens; 0/VIIIA: Noble gases",
+      "IA: Alkaline earth; IIA: Alkali metals; VIIA: Noble gases; 0: Halogens"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. B Q i & p. 61: IA = Alkali metals, IIA = Alkaline earth metals, VIIA = Halogens, 0/VIIIA = Noble gases."
+  },
+  {
+    "id": "c8_science_ch5_6_q51",
+    "qNum": 51,
+    "question": "Alkali metals are very reactive with air and moisture, so they are stored under:",
+    "options": [
+      "water",
+      "oil",
+      "vinegar",
+      "open air"
+    ],
+    "answerIndex": 1,
+    "reason": "Alkali metals react rapidly with air and moisture so they are kept under oil (p. 61; PST Mardan 2025 #97)."
+  },
+  {
+    "id": "c8_science_ch5_6_q52",
+    "qNum": 52,
+    "question": "The elements of Group IIA are commonly called:",
+    "options": [
+      "Alkaline Earth metals",
+      "Halogens",
+      "Noble gases",
+      "Alkali metals"
+    ],
+    "answerIndex": 0,
+    "reason": "Group IIA elements are Alkaline Earth metals (p. 61; CT Hazara 2025 #24)."
+  },
+  {
+    "id": "c8_science_ch5_6_q53",
+    "qNum": 53,
+    "question": "Why did early chemists give the name 'earths' to alkaline earth metals?",
+    "options": [
+      "Because they never react with any substance",
+      "Because they exist only as gases in space",
+      "Because they are soft enough to cut with paper",
+      "Because they are found both in the Earth's crust and in sea water"
+    ],
+    "answerIndex": 3,
+    "reason": "Alkaline earth metals are found both in the earth's crust ('curst' typo ) and in sea water (p. 61)."
+  },
+  {
+    "id": "c8_science_ch5_6_q54",
+    "qNum": 54,
+    "question": "Which group of the Periodic Table contains the Halogens?",
+    "options": [
+      "Group IA",
+      "Group IIA",
+      "Group VIIA",
+      "Group 0"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B1: Group VIIA contains the Halogens (p. 61)."
+  },
+  {
+    "id": "c8_science_ch5_6_q55",
+    "qNum": 55,
+    "question": "Which of the following is NOT an alkaline earth metal (Group IIA)?",
+    "options": [
+      "Magnesium (Mg)",
+      "Sodium (Na)",
+      "Calcium (Ca)",
+      "Beryllium (Be)"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B2: Na is an alkali metal (Group IA), whereas Be, Mg, Ca are Group IIA (pp. 61–62)."
+  },
+  {
+    "id": "c8_science_ch5_6_q56",
+    "qNum": 56,
+    "question": "Magnesium (Mg) is in the same group (Group IIA) as:",
+    "options": [
+      "beryllium (Be) and calcium (Ca)",
+      "helium (He) and neon (Ne)",
+      "lithium (Li) and sodium (Na)",
+      "fluorine (F) and chlorine (Cl)"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B5: Be, Mg, and Ca all belong to Group IIA (pp. 61– 62)."
+  },
+  {
+    "id": "c8_science_ch5_6_q57",
+    "qNum": 57,
+    "question": "Besides Fluorine (F), which other element among the first 18 is a halogen (Group VIIA)?",
+    "options": [
+      "Argon (Ar)",
+      "Sulphur (S)",
+      "Oxygen (O)",
+      "Chlorine (Cl)"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B6: Fluorine (Z=9) and Chlorine (Z=17) are halogens in Group VIIA (pp. 61, 63)."
+  },
+  {
+    "id": "c8_science_ch5_6_q58",
+    "qNum": 58,
+    "question": "A metal is soft enough to be cut with a knife and reacts rapidly with air and moisture. It belongs to:",
+    "options": [
+      "Group VIIA (Halogens)",
+      "Group IVA",
+      "Group IA (Alkali metals)",
+      "Group 0 (Noble gases)"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B11: Group IA alkali metals are soft, cut with a knife, and very reactive (p. 61)."
+  },
+  {
+    "id": "c8_science_ch5_6_q59",
+    "qNum": 59,
+    "question": "Which physical property of alkali metals is highlighted in the 'Do You Know?' box on p. 61?",
+    "options": [
+      "They never react with moisture",
+      "They are soft and can be cut with a knife",
+      "They are harder than diamond",
+      "They are gases at room temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Alkali metals are soft and can be cut with a knife (p. 61)."
+  },
+  {
+    "id": "c8_science_ch5_6_q60",
+    "qNum": 60,
+    "question": "How many valence electrons do halogens (Group VIIA) possess?",
+    "options": [
+      "7",
+      "1",
+      "2",
+      "8"
+    ],
+    "answerIndex": 0,
+    "reason": "Group VIIA halogens have 7 valence electrons (pp. 61, 63)."
+  },
+  {
+    "id": "c8_science_ch5_6_q61",
+    "qNum": 61,
+    "question": "Which of the following group contains noble gases?",
+    "options": [
+      "IA",
+      "IIA",
+      "VIIA",
+      "0"
+    ],
+    "answerIndex": 3,
+    "reason": "Group 0 (or VIIIA) contains the noble gases (pp. 61, 70 Ex. A Q9)."
+  },
+  {
+    "id": "c8_science_ch5_6_q62",
+    "qNum": 62,
+    "question": "Which pair correctly states commercial uses of noble gases (He and Ne) from Unit 5?",
+    "options": [
+      "Helium is stored under oil; Neon is cut with a knife",
+      "Helium makes steel pots; Neon makes jewellery",
+      "Helium fills airships; Neon is used in glowing advertising signs",
+      "Helium insulates wires; Neon makes bridges"
+    ],
+    "answerIndex": 2,
+    "reason": "Project E & p. 62 Do You Know: He fills airships; Ne is used in glowing neon advertising signs."
+  },
+  {
+    "id": "c8_science_ch5_6_q63",
+    "qNum": 63,
+    "question": "According to p. 61, noble gases are characterized by:",
+    "options": [
+      "violent reaction with water and air",
+      "great stability and extremely low reaction rates",
+      "softness allowing cutting with a knife",
+      "being metals on the left side of the table"
+    ],
+    "answerIndex": 1,
+    "reason": "Noble gases exhibit great stability and extremely low reaction rates (p. 61)."
+  },
+  {
+    "id": "c8_science_ch5_6_q64",
+    "qNum": 64,
+    "question": "Why are airships filled with helium gas?",
+    "options": [
+      "Because helium explodes easily in air",
+      "Because helium is a bright red liquid",
+      "Because helium is heavier than copper",
+      "Because helium is very light and unreactive"
+    ],
+    "answerIndex": 3,
+    "reason": "Airships are filled with helium since it is very light and unreactive (p. 62)."
+  },
+  {
+    "id": "c8_science_ch5_6_q65",
+    "qNum": 65,
+    "question": "Which noble gas gives out light when high-voltage electricity is passed through it and is used in glowing advertising signs?",
+    "options": [
+      "Chlorine",
+      "Helium",
+      "Fluorine",
+      "Neon"
+    ],
+    "answerIndex": 3,
+    "reason": "Neon glows under high voltage and is used in advertising signs (p. 62; CT Dir/Swat 2022 #128)."
+  },
+  {
+    "id": "c8_science_ch5_6_q66",
+    "qNum": 66,
+    "question": "Which three noble gases appear among the first 18 elements?",
+    "options": [
+      "Hydrogen (H), Nitrogen (N), and Oxygen (O)",
+      "Lithium (Li), Sodium (Na), and Potassium (K)",
+      "Helium (He), Neon (Ne), and Argon (Ar)",
+      "Fluorine (F), Chlorine (Cl), and Boron (B)"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 5.2 shows He (2), Ne (10), and Ar (18) in Group 0/VIIIA (p. 61)."
+  },
+  {
+    "id": "c8_science_ch5_6_q67",
+    "qNum": 67,
+    "question": "Group 0 of the Periodic Table is also designated by which Roman numeral group name?",
+    "options": [
+      "Group VIIA",
+      "Group VIIIA",
+      "Group IIA",
+      "Group IA"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B9: Noble gases are Group 0 or VIIIA (pp. 61, 70)."
+  },
+  {
+    "id": "c8_science_ch5_6_q68",
+    "qNum": 68,
+    "question": "On the colour-coded Periodic Table chart in Project Work E, noble gases (red) are placed in which column?",
+    "options": [
+      "The far right column (Group 0 / VIIIA)",
+      "The middle transition block",
+      "The far left column (Group IA)",
+      "The second column (Group IIA)"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B22: noble gases occupy the far right column (pp. 61, 72)."
+  },
+  {
+    "id": "c8_science_ch5_6_q69",
+    "qNum": 69,
+    "question": "What condition makes neon gas emit glowing light inside an 'OPEN' advertising sign?",
+    "options": [
+      "Cooling it under oil",
+      "Hammering it into thin sheets",
+      "Mixing it with iron",
+      "Passing high-voltage electricity through it"
+    ],
+    "answerIndex": 3,
+    "reason": "Neon gives out light when high-voltage electricity is passed through it (p. 62)."
+  },
+  {
+    "id": "c8_science_ch5_6_q70",
+    "qNum": 70,
+    "question": "Which of the following is NOT a noble gas?",
+    "options": [
+      "Neon (Ne)",
+      "Argon (Ar)",
+      "Fluorine (F)",
+      "Helium (He)"
+    ],
+    "answerIndex": 2,
+    "reason": "Fluorine is a halogen (Group VIIA), not a noble gas (p. 61)."
+  },
+  {
+    "id": "c8_science_ch5_6_q71",
+    "qNum": 71,
+    "question": "How many electrons are in the complete valence shell of Helium compared with other noble gases like Neon?",
+    "options": [
+      "Helium has 4; Argon has 18",
+      "Helium has 2 electrons (in K shell); Neon and Argon have 8 electrons",
+      "Helium has 8; Neon has 2",
+      "Both Helium and Neon have 1 electron"
+    ],
+    "answerIndex": 1,
+    "reason": "Helium has 2 electrons in K shell; other noble gases have 8 in their valence shell (pp. 61, 72, 86)."
+  },
+  {
+    "id": "c8_science_ch5_6_q72",
+    "qNum": 72,
+    "question": "Why is helium safer than hydrogen for filling airships?",
+    "options": [
+      "Helium is unreactive (inert), whereas hydrogen burns easily",
+      "Helium is a solid metal",
+      "Hydrogen has higher atomic number than helium",
+      "Helium conducts electricity better than copper"
+    ],
+    "answerIndex": 0,
+    "reason": "Helium is very light and unreactive (p. 62)."
+  },
+  {
+    "id": "c8_science_ch5_6_q73",
+    "qNum": 73,
+    "question": "Compare Group IA (Alkali metals) and Group 0 (Noble gases) in terms of chemical reactivity:",
+    "options": [
+      "Both groups explode on contact with air",
+      "Neither group contains elements in Period 2",
+      "Noble gases are very reactive, whereas alkali metals are inert",
+      "Alkali metals are very reactive, whereas noble gases have extremely low reaction rates"
+    ],
+    "answerIndex": 3,
+    "reason": "Alkali metals are very reactive; noble gases exhibit great stability and extremely low reaction rates (p. 61)."
+  },
+  {
+    "id": "c8_science_ch5_6_q74",
+    "qNum": 74,
+    "question": "Which noble gas lies at the end of Period 3?",
+    "options": [
+      "Chlorine (Cl)",
+      "Helium (He)",
+      "Argon (Ar)",
+      "Neon (Ne)"
+    ],
+    "answerIndex": 2,
+    "reason": "Argon (Ar, Z=18) ends Period 3 in Group 0/VIIIA (p. 61)."
+  },
+  {
+    "id": "c8_science_ch5_6_q75",
+    "qNum": 75,
+    "question": "In Project Work E, which colour code is assigned to halogens and noble gases respectively?",
+    "options": [
+      "Brown for halogens; Blue for noble gases",
+      "Yellow for halogens; Red for noble gases",
+      "Green for halogens; Black for noble gases",
+      "White for halogens; Purple for noble gases"
+    ],
+    "answerIndex": 1,
+    "reason": "Project E: metals = brown, halogens = yellow, noble gases = red, non-metals = blue (p. 72)."
+  },
+  {
+    "id": "c8_science_ch5_6_q76",
+    "qNum": 76,
+    "question": "Period number of neon (atomic number 10) is:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answerIndex": 1,
+    "reason": "Ne (Z=10) = 2, 8 → 2 shells (valence shell L, n=2) → Period 2 (p. 70 Ex. A Q10; CT Bannu 2025 #56)."
+  },
+  {
+    "id": "c8_science_ch5_6_q77",
+    "qNum": 77,
+    "question": "Magnesium (atomic number 12) has electronic distribution 2, 8, 2. What is its location in the Periodic Table (Example 5.2)?",
+    "options": [
+      "Period 3, Group IIA",
+      "Period 2, Group IIA",
+      "Period 2, Group IIIA",
+      "Period 3, Group IA"
+    ],
+    "answerIndex": 0,
+    "reason": "Example 5.2 (p. 63): Mg = 2,8,2 → M shell (n=3, Period 3) and 2 valence e⁻ (Group IIA) (DM 27-04-2025 #68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q78",
+    "qNum": 78,
+    "question": "What is the Periodic Table location of Aluminium (atomic number 13) asked in Ex. C Q1(a)?",
+    "options": [
+      "Period 2, Group IIIA",
+      "Period 3, Group IA",
+      "Period 3, Group IIIA",
+      "Period 4, Group IIIA"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. C Q1(a): Al (13) = 2, 8, 3 → 3 shells (Period 3), 3 valence e⁻ (Group IIIA) (pp. 63, 71)."
+  },
+  {
+    "id": "c8_science_ch5_6_q79",
+    "qNum": 79,
+    "question": "What are the maximum electron capacities of the K, L, and M shells respectively?",
+    "options": [
+      "8, 18, and 32",
+      "2, 8, and 18",
+      "1, 2, and 8",
+      "2, 6, and 10"
+    ],
+    "answerIndex": 1,
+    "reason": "K = 2, L = 8, M = 18 (p. 63 prints 'N' for M; PET Malakand P1 2025 #26)."
+  },
+  {
+    "id": "c8_science_ch5_6_q80",
+    "qNum": 80,
+    "question": "Carbon (atomic number 6) has electronic configuration 2, 4. It belongs to:",
+    "options": [
+      "Period 2, Group IVA",
+      "Period 3, Group IVA",
+      "Period 4, Group IIA",
+      "Period 2, Group IIA"
+    ],
+    "answerIndex": 0,
+    "reason": "Example 5.1 (p. 63): C = 2,4 → L shell (n=2, Period 2), 4 valence e⁻ (Group IVA)."
+  },
+  {
+    "id": "c8_science_ch5_6_q81",
+    "qNum": 81,
+    "question": "Chlorine (atomic number 17) has electronic distribution 2, 8, 7. It is located in:",
+    "options": [
+      "Period 7, Group IIIA",
+      "Period 2, Group VIIA",
+      "Period 3, Group IA",
+      "Period 3, Group VIIA"
+    ],
+    "answerIndex": 3,
+    "reason": "Example 5.3 (p. 63): Cl = 2,8,7 → M shell (n=3, Period 3), 7 valence e⁻ (Group VIIA)."
+  },
+  {
+    "id": "c8_science_ch5_6_q82",
+    "qNum": 82,
+    "question": "In Activity 5.2, the electronic configurations of Li (3), Na (11), and K (19) are 2,1; 2,8,1; and 2,8,8,1. How many outermost electrons do all Group IA elements have?",
+    "options": [
+      "7",
+      "8",
+      "1",
+      "2"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 5.2 (p. 62): all Group IA elements have 1 electron in their outermost shell."
+  },
+  {
+    "id": "c8_science_ch5_6_q83",
+    "qNum": 83,
+    "question": "What is the period number of Argon (atomic number 18, electronic configuration 2, 8, 8)?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B10: Ar (18) = 2,8,8 → valence shell M (n=3) → Period 3 (pp. 61, 63, 70)."
+  },
+  {
+    "id": "c8_science_ch5_6_q84",
+    "qNum": 84,
+    "question": "Locate Silicon (atomic number 14) and Fluorine (atomic number 9) from Ex. C Q1(b– c):",
+    "options": [
+      "Si: Period 3, Group IVA; F: Period 2, Group VIIA",
+      "Si: Period 2, Group IVA; F: Period 3, Group VIIA",
+      "Si: Period 4, Group IIIA; F: Period 2, Group IA",
+      "Si: Period 3, Group VIIA; F: Period 2, Group IVA"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B13: Si = 2,8,4 (P3, IVA); F = 2,7 (P2, VIIA) (pp. 63, 71)."
+  },
+  {
+    "id": "c8_science_ch5_6_q85",
+    "qNum": 85,
+    "question": "In Activity 5.2, what is the electronic distribution of Calcium (Ca, atomic number 20) in Group IIA?",
+    "options": [
+      "2, 8, 2",
+      "2, 2, 8, 8",
+      "2, 8, 10",
+      "2, 8, 8, 2"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B19: Activity 5.2 gives Ca (20) = 2, 8, 8, 2 (2 valence electrons, Group IIA) (p. 62)."
+  },
+  {
+    "id": "c8_science_ch5_6_q86",
+    "qNum": 86,
+    "question": "In the shell-numbering rule on p. 63, n = 1, n = 2, and n = 3 correspond respectively to which shells?",
+    "options": [
+      "P, Q, and R shells",
+      "M, L, and K shells",
+      "K, L, and M shells",
+      "A, B, and C shells"
+    ],
+    "answerIndex": 2,
+    "reason": "n=1 for K shell, n=2 for L shell, n=3 for M shell (p. 63)."
+  },
+  {
+    "id": "c8_science_ch5_6_q87",
+    "qNum": 87,
+    "question": "What is the electronic distribution of Beryllium (Be, atomic number 4) in Group IIA?",
+    "options": [
+      "2, 1",
+      "2, 2",
+      "2, 8, 2",
+      "4"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 5.2 gives Be (4) = 2, 2 (p. 62)."
+  },
+  {
+    "id": "c8_science_ch5_6_q88",
+    "qNum": 88,
+    "question": "An element has electronic distribution 2, 8, 6. What are its atomic number, period, and group?",
+    "options": [
+      "Atomic number 16 (Sulphur), Period 3, Group VIA",
+      "Atomic number 8 (Oxygen), Period 2, Group VIA",
+      "Atomic number 16 (Sulphur), Period 6, Group IIIA",
+      "Atomic number 14 (Silicon), Period 3, Group IVA"
+    ],
+    "answerIndex": 0,
+    "reason": "2 + 8 + 6 = 16 (S); 3 shells = Period 3; 6 valence e⁻ = Group VIA (pp. 61, 63)."
+  },
+  {
+    "id": "c8_science_ch5_6_q89",
+    "qNum": 89,
+    "question": "An element lies in Period 2 and Group VA. What is its atomic number and identity?",
+    "options": [
+      "12 — Magnesium (Mg, configuration 2, 8, 2)",
+      "15 — Phosphorus (P, configuration 2, 8, 5)",
+      "5 — Boron (B, configuration 2, 3)",
+      "7 — Nitrogen (N, configuration 2, 5)"
+    ],
+    "answerIndex": 3,
+    "reason": "Period 2 (2 shells) + Group VA (5 valence e⁻) = 2, 5 → Z = 7 (Nitrogen) (pp. 61, 63)."
+  },
+  {
+    "id": "c8_science_ch5_6_q90",
+    "qNum": 90,
+    "question": "Location of an element in the Periodic Table largely depends on its:",
+    "options": [
+      "colour at room temperature",
+      "melting point alone",
+      "electrons (shell number and valence electron count)",
+      "isotope mass alone"
+    ],
+    "answerIndex": 2,
+    "reason": "Location largely depends on its electrons (p. 63)."
+  },
+  {
+    "id": "c8_science_ch5_6_q91",
+    "qNum": 91,
+    "question": "In the Periodic Table grid of Ex. D Q1, element A is in Period 2 Group IA and element F is in Period 4 Group IA. Which two elements are in the SAME GROUP?",
+    "options": [
+      "C and E",
+      "A and F",
+      "A and B",
+      "B and D"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. D Q1(a): A and F both occupy Group IA, so they are in the same group (pp. 71–72)."
+  },
+  {
+    "id": "c8_science_ch5_6_q92",
+    "qNum": 92,
+    "question": "Carbon (atomic number 6) is placed in Group IVA (Ex. D Q2). How many electrons does carbon need to complete its valence shell, and how many single bonds can it make?",
+    "options": [
+      "Needs 4 electrons; can make 4 single bonds",
+      "Needs 6 electrons; can make 6 single bonds",
+      "Needs 2 electrons; can make 2 single bonds",
+      "Needs 1 electron; can make 1 single bond"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. D Q2(b–c): C (2,4) has 4 valence e⁻, needs 4 more to reach 8, and forms 4 single bonds (p. 72)."
+  },
+  {
+    "id": "c8_science_ch5_6_q93",
+    "qNum": 93,
+    "question": "In Ex. D Q3, the electronic configurations of Oxygen (Z=8), Fluorine (Z=9), and Neon (Z=10) are respectively:",
+    "options": [
+      "O: 2,8 · F: 2,7 · Ne: 2,6",
+      "O: 2,4 · F: 2,5 · Ne: 2,6",
+      "O: 2,8,6 · F: 2,8,7 · Ne: 2,8,8",
+      "O: 2,6 · F: 2,7 · Ne: 2,8"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. D Q3 (p. 72): O(8)=2,6; F(9)=2,7; Ne(10)=2,8."
+  },
+  {
+    "id": "c8_science_ch5_6_q94",
+    "qNum": 94,
+    "question": "In Ex. D Q1, element B (Period 3, Group IIA) and element D (Period 3, Group VA) are present in the same:",
+    "options": [
+      "noble gas family",
+      "halogen column",
+      "period (Period 3)",
+      "group (Group IA)"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. D Q1(b): B and D lie in the same horizontal row (Period 3) (pp. 71–72)."
+  },
+  {
+    "id": "c8_science_ch5_6_q95",
+    "qNum": 95,
+    "question": "In Ex. D Q1, element E is positioned in the far-right column (Group 0 / VIIIA). Element E is a:",
+    "options": [
+      "halogen",
+      "noble gas",
+      "alkali metal",
+      "alkaline earth metal"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. D Q1(e, g): E lies in Group 0/VIIIA, so it is a noble gas (pp. 71–72)."
+  },
+  {
+    "id": "c8_science_ch5_6_q96",
+    "qNum": 96,
+    "question": "In Ex. D Q1, which element is an alkaline earth metal and has 2 electrons in its outermost shell?",
+    "options": [
+      "Element B (Group IIA)",
+      "Element A (Group IA)",
+      "Element C (Group IIIA)",
+      "Element E (Group 0)"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. D Q1(f, h): B is in Group IIA (alkaline earth metal, 2 valence electrons) (pp. 71–72)."
+  },
+  {
+    "id": "c8_science_ch5_6_q97",
+    "qNum": 97,
+    "question": "What is the key difference among the electronic structures of Oxygen (2,6), Fluorine (2,7), and Neon (2,8) in Ex. D Q3?",
+    "options": [
+      "All three have identical valence electrons",
+      "Oxygen has a full valence shell while Neon does not",
+      "They have different numbers of shells (1, 2, and 3)",
+      "All have 2 shells (Period 2), but their valence electrons increase by 1 across the period (6 → 7 → 8)"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. D Q3 (p. 72): same 2 shells (K, L), valence electrons increase 6 → 7 → 8 (Ne has complete octet)."
+  },
+  {
+    "id": "c8_science_ch5_6_q98",
+    "qNum": 98,
+    "question": "In the Ex. D Q1 Periodic Table grid, what is the group number of element C (first element in the p-block of Period 2)?",
+    "options": [
+      "Group 0",
+      "Group IA",
+      "Group IIIA",
+      "Group VIIA"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B15: Ex. D Q1(c) — C sits in Group IIIA (Boron's position) (pp. 71–72)."
+  },
+  {
+    "id": "c8_science_ch5_6_q99",
+    "qNum": 99,
+    "question": "Why is Carbon (atomic number 6) placed in Group IVA of the Periodic Table (Ex. D Q2a)?",
+    "options": [
+      "Because it has 4 electronic shells",
+      "Because it has 4 electrons in its outermost (valence) shell",
+      "Because it is a noble gas",
+      "Because it has 4 neutrons only"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B16: C (2,4) has 4 valence electrons, placing it in Group IVA (pp. 63, 72)."
+  },
+  {
+    "id": "c8_science_ch5_6_q100",
+    "qNum": 100,
+    "question": "Among Oxygen (2,6), Fluorine (2,7), and Neon (2,8), which element has a completely filled valence shell and does not readily react?",
+    "options": [
+      "Neon (Ne)",
+      "Fluorine (F)",
+      "All three equally",
+      "Oxygen (O)"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B17: Neon has 8 electrons in its valence L shell (complete octet) (pp. 61, 72, 86)."
+  },
+  {
+    "id": "c8_science_ch5_6_q101",
+    "qNum": 101,
+    "question": "In Ex. D Q1(d), which two elements have the SAME number of electrons in their outermost shell?",
+    "options": [
+      "D and E",
+      "B and C",
+      "C and D",
+      "A and F (both in Group IA, 1 valence electron)"
+    ],
+    "answerIndex": 3,
+    "reason": "A and F share Group IA, so both have 1 valence electron (pp. 71–72)."
+  },
+  {
+    "id": "c8_science_ch5_6_q102",
+    "qNum": 102,
+    "question": "How many electrons must Oxygen (2,6) and Fluorine (2,7) each gain or share to achieve Neon's (2,8) stable configuration?",
+    "options": [
+      "Oxygen needs 1; Fluorine needs 2",
+      "Both need 4",
+      "Oxygen needs 2; Fluorine needs 1",
+      "Oxygen needs 6; Fluorine needs 7"
+    ],
+    "answerIndex": 2,
+    "reason": "O (2,6) needs 2 e⁻ and F (2,7) needs 1 e⁻ to reach 8 valence electrons (p. 72)."
+  },
+  {
+    "id": "c8_science_ch5_6_q103",
+    "qNum": 103,
+    "question": "In Ex. D Q1, element D lies in Period 3, Group VA. Which real element occupies this position?",
+    "options": [
+      "Silicon (Si, Z=14)",
+      "Phosphorus (P, Z=15)",
+      "Sulphur (S, Z=16)",
+      "Nitrogen (N, Z=7)"
+    ],
+    "answerIndex": 1,
+    "reason": "Period 3, Group VA = Phosphorus (P, Z=15, configuration 2,8,5) (pp. 61, 71)."
+  },
+  {
+    "id": "c8_science_ch5_6_q104",
+    "qNum": 104,
+    "question": "Silicon (Z=14) is directly below Carbon (Z=6) in Group IVA. How many valence electrons does Silicon have?",
+    "options": [
+      "4",
+      "6",
+      "2",
+      "3"
+    ],
+    "answerIndex": 0,
+    "reason": "Both C (2,4) and Si (2,8,4) are in Group IVA with 4 valence electrons (pp. 61, 71–72)."
+  },
+  {
+    "id": "c8_science_ch5_6_q105",
+    "qNum": 105,
+    "question": "Which period of the Periodic Table contains Oxygen (8), Fluorine (9), and Neon (10)?",
+    "options": [
+      "Period 1",
+      "Period 3",
+      "Period 4",
+      "Period 2"
+    ],
+    "answerIndex": 3,
+    "reason": "O, F, and Ne all have 2 shells (K and L), placing them in Period 2 (pp. 61, 72)."
+  },
+  {
+    "id": "c8_science_ch5_6_q106",
+    "qNum": 106,
+    "question": "Which of the following elements is a metalloid?",
+    "options": [
+      "Gold",
+      "Sulphur",
+      "Iron",
+      "Silicon"
+    ],
+    "answerIndex": 3,
+    "reason": "Silicon (Si) is a metalloid (pp. 64, 70 Ex. A Q4)."
+  },
+  {
+    "id": "c8_science_ch5_6_q107",
+    "qNum": 107,
+    "question": "In which portions of the Periodic Table are metals and non-metals located respectively (Ex. B Q v)?",
+    "options": [
+      "Metals only in Group 0; Non-metals only in Group IA",
+      "Metals on the left-hand side; Non-metals on the right-hand side",
+      "Metals on the right-hand side; Non-metals on the left-hand side",
+      "Both mixed randomly in Period 1 only"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. B Q v & p. 64 Fig. 5.3: metals appear on the left-hand side; non-metals on the right-hand side."
+  },
+  {
+    "id": "c8_science_ch5_6_q108",
+    "qNum": 108,
+    "question": "Based on their properties, elements in the Periodic Table are classified into which three categories?",
+    "options": [
+      "Metals, Non-metals, and Metalloids",
+      "Solids, Liquids, and Plasma",
+      "Acids, Bases, and Salts",
+      "Alloys, Mixtures, and Solutions"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 5.4 classifies elements into Metals, Non-metals, and Metalloids (p. 64)."
+  },
+  {
+    "id": "c8_science_ch5_6_q109",
+    "qNum": 109,
+    "question": "Which three elements are given as textbook examples of METALLOIDS on p. 64?",
+    "options": [
+      "Carbon, Sulphur, and Oxygen",
+      "Lithium, Sodium, and Potassium",
+      "Copper, Silver, and Gold",
+      "Boron, Silicon, and Germanium"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 64 lists Boron, Silicon, and Germanium as examples of metalloids."
+  },
+  {
+    "id": "c8_science_ch5_6_q110",
+    "qNum": 110,
+    "question": "In which physical state do most non-metals exist at room temperature?",
+    "options": [
+      "Plasma state",
+      "Liquid state",
+      "Gaseous state",
+      "Metallic solid state"
+    ],
+    "answerIndex": 2,
+    "reason": "Most non-metals exist in the gaseous state (pp. 64, 66, 69 KP 10)."
+  },
+  {
+    "id": "c8_science_ch5_6_q111",
+    "qNum": 111,
+    "question": "Which list contains ONLY textbook examples of NON-METALS from p. 64?",
+    "options": [
+      "Copper, Silver, Gold, Aluminium, Iron",
+      "Carbon, Sulphur, Hydrogen, Oxygen, Nitrogen",
+      "Boron, Silicon, Germanium, Copper",
+      "Iron, Gold, Oxygen, Neon"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 64 lists Carbon, Sulphur, Hydrogen, Oxygen, Nitrogen as non-metals."
+  },
+  {
+    "id": "c8_science_ch5_6_q112",
+    "qNum": 112,
+    "question": "Which pair consists ONLY of metalloids named in Section 5.4?",
+    "options": [
+      "Boron and Germanium",
+      "Sulphur and Nitrogen",
+      "Copper and Aluminium",
+      "Gold and Iron"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B4: Boron, Silicon, and Germanium are metalloids (pp. 64, 70)."
+  },
+  {
+    "id": "c8_science_ch5_6_q113",
+    "qNum": 113,
+    "question": "In Figure 5.3, where do the metalloids (B, Si, Ge, As, Sb, Te, Po) lie?",
+    "options": [
+      "Only in the Actinide series",
+      "In Group IA on the far left",
+      "In Group 0 on the far right",
+      "Along the stair-step boundary separating metals on the left from non-metals on the right"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B12: Fig. 5.3 shows metalloids forming the diagonal band between metals and non-metals (p. 64)."
+  },
+  {
+    "id": "c8_science_ch5_6_q114",
+    "qNum": 114,
+    "question": "Which list contains ONLY textbook examples of METALS from p. 64?",
+    "options": [
+      "Boron, Silicon, Carbon, Sulphur",
+      "Hydrogen, Oxygen, Nitrogen, Neon",
+      "Copper, Silver, Gold, Aluminium, Iron",
+      "Sulphur, Phosphorus, Chlorine, Argon"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 64 lists Copper, Silver, Gold, Aluminium, Iron as metals."
+  },
+  {
+    "id": "c8_science_ch5_6_q115",
+    "qNum": 115,
+    "question": "Which non-metal is placed at the top left (above Group IA) in Figure 5.3 despite being a non-metal?",
+    "options": [
+      "Lithium (Li)",
+      "Hydrogen (H)",
+      "Beryllium (Be)",
+      "Helium (He)"
+    ],
+    "answerIndex": 1,
+    "reason": "Hydrogen (H) is a non-metal positioned separately at the top in Fig. 5.3 (p. 64)."
+  },
+  {
+    "id": "c8_science_ch5_6_q116",
+    "qNum": 116,
+    "question": "All of the following are metals EXCEPT:",
+    "options": [
+      "Sulphur",
+      "Aluminium",
+      "Copper",
+      "Silver"
+    ],
+    "answerIndex": 0,
+    "reason": "Sulphur is a non-metal; Cu, Ag, Al are metals (p. 64)."
+  },
+  {
+    "id": "c8_science_ch5_6_q117",
+    "qNum": 117,
+    "question": "All of the following are non-metals EXCEPT:",
+    "options": [
+      "Carbon",
+      "Oxygen",
+      "Nitrogen",
+      "Germanium"
+    ],
+    "answerIndex": 3,
+    "reason": "Germanium is a metalloid, not a pure non-metal (p. 64)."
+  },
+  {
+    "id": "c8_science_ch5_6_q118",
+    "qNum": 118,
+    "question": "In the textbook text beneath Figure 5.3, metals and non-metals are described as shown by which colours?",
+    "options": [
+      "Metals in black; Non-metals in white",
+      "Metals in red; Non-metals in orange",
+      "Metals in dark blue; Non-metals in sky blue",
+      "Metals in yellow; Non-metals in green"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 64 text notes metals on left (dark blue) and non-metals on right (sky blue)."
+  },
+  {
+    "id": "c8_science_ch5_6_q119",
+    "qNum": 119,
+    "question": "Why are elements like Boron, Silicon, and Germanium classified separately as metalloids?",
+    "options": [
+      "They are synthetic alloys",
+      "They show properties intermediate between metals and non-metals",
+      "They are all radioactive gases",
+      "They have zero electrons"
+    ],
+    "answerIndex": 1,
+    "reason": "Metalloids occupy the third category between metals and non-metals based on properties (p. 64)."
+  },
+  {
+    "id": "c8_science_ch5_6_q120",
+    "qNum": 120,
+    "question": "Which of the following elements is a metal located on the left side of the Periodic Table?",
+    "options": [
+      "Iron",
+      "Oxygen",
+      "Nitrogen",
+      "Sulphur"
+    ],
+    "answerIndex": 0,
+    "reason": "Iron is a metal on the left side of the Periodic Table (p. 64)."
+  },
+  {
+    "id": "c8_science_ch5_6_q121",
+    "qNum": 121,
+    "question": "In Activity 5.3, when you hammer thick pieces of iron, copper, and aluminium versus coke (carbon) and sulphur, what happens?",
+    "options": [
+      "All five melt into liquids",
+      "None of them change shape",
+      "Coke and sulphur flatten smoothly; iron shatters",
+      "Iron, copper, and aluminium flatten into thinner sheets; coke and sulphur break into smaller pieces"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 5.3 (p. 65): metals are malleable (flatten); non-metals break into smaller pieces (non-malleable)."
+  },
+  {
+    "id": "c8_science_ch5_6_q122",
+    "qNum": 122,
+    "question": "The property by which a metal flattens and becomes thinner when beaten with a hammer is called:",
+    "options": [
+      "density",
+      "sonority",
+      "malleability",
+      "conductivity"
+    ],
+    "answerIndex": 2,
+    "reason": "Metals flatten when beaten because they are malleable (p. 65)."
+  },
+  {
+    "id": "c8_science_ch5_6_q123",
+    "qNum": 123,
+    "question": "In Activity 5.4, copper, iron, and aluminium wires bend into different shapes without breaking, whereas a graphite (carbon) rod breaks. This demonstrates:",
+    "options": [
+      "sonority of graphite",
+      "flexibility of metals vs. non-flexibility of non-metals",
+      "low density of iron",
+      "high conductivity of sulphur"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 5.4 (p. 66): metals are flexible; non-metals (graphite rod) do not bend and break (non-flexible)."
+  },
+  {
+    "id": "c8_science_ch5_6_q124",
+    "qNum": 124,
+    "question": "How is the density of a substance defined on p. 66?",
+    "options": [
+      "Mass per unit volume",
+      "Force per unit area",
+      "Length per unit time",
+      "Volume per unit mass"
+    ],
+    "answerIndex": 0,
+    "reason": "Density of a substance is its mass per unit volume (p. 66)."
+  },
+  {
+    "id": "c8_science_ch5_6_q125",
+    "qNum": 125,
+    "question": "According to p. 66, what is the density of copper compared with the density of water?",
+    "options": [
+      "Both equal 1 g/cm³",
+      "Copper = 1 g/cm³; Water = 8.96 g/cm³",
+      "Copper = 0.5 g/cm³; Water = 10 g/cm³",
+      "Copper = 8.96 g/cm³; Water = 1 g/cm³"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 66 states copper density = 8.96 g per cm³ whereas water = 1 g per cm³."
+  },
+  {
+    "id": "c8_science_ch5_6_q126",
+    "qNum": 126,
+    "question": "Compared with metals, non-metals generally have:",
+    "options": [
+      "shiny appearance, high density, and high melting points",
+      "malleability and ductility",
+      "dull appearance, low density, and low melting and boiling points",
+      "high electrical and thermal conductivities"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 5.4 & KP 8 (pp. 65, 69): non-metals are dull, low density, non-malleable, non-ductile, low m.p./b.p."
+  },
+  {
+    "id": "c8_science_ch5_6_q127",
+    "qNum": 127,
+    "question": "In Activity 5.5, small bars or nuts of copper, iron, and aluminium sink when placed in a trough of water because:",
+    "options": [
+      "metals are gases at room temperature",
+      "metals have higher density than water",
+      "metals are non-malleable",
+      "water has higher density than metals"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B20: metals sink in water because most metals are denser than water (p. 66)."
+  },
+  {
+    "id": "c8_science_ch5_6_q128",
+    "qNum": 128,
+    "question": "Why can metal wires be transformed into different shapes without breaking (Ex. B Q vi)?",
+    "options": [
+      "Because metals are flexible and ductile",
+      "Because metals are gases",
+      "Because metals are brittle",
+      "Because metals have low melting points"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B12: metals are flexible (p. 66) and ductile (p. 65), so wires bend without breaking (p. 71)."
+  },
+  {
+    "id": "c8_science_ch5_6_q129",
+    "qNum": 129,
+    "question": "Which property allows metals to be drawn into thin wires?",
+    "options": [
+      "Brittleness",
+      "Dullness",
+      "Low density",
+      "Ductility (ductile)"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 5.4 & KP 7 list metals as ductile (able to be drawn into wires) (pp. 65, 69)."
+  },
+  {
+    "id": "c8_science_ch5_6_q130",
+    "qNum": 130,
+    "question": "All of the following are physical properties of metals in Figure 5.4 EXCEPT:",
+    "options": [
+      "high density",
+      "malleable and ductile",
+      "low melting and boiling points",
+      "shiny appearance"
+    ],
+    "answerIndex": 2,
+    "reason": "Metals possess HIGH melting and boiling points, not low (p. 65 Fig. 5.4)."
+  },
+  {
+    "id": "c8_science_ch5_6_q131",
+    "qNum": 131,
+    "question": "Which two non-metals are tested with a hammer in Activity 5.3?",
+    "options": [
+      "Oxygen and helium",
+      "Coke (carbon) and sulphur",
+      "Copper and aluminium",
+      "Gold and silver"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 5.3 beats coke (carbon) and sulphur (p. 65)."
+  },
+  {
+    "id": "c8_science_ch5_6_q132",
+    "qNum": 132,
+    "question": "Using p. 66 values (copper = 8.96 g/cm³, water = 1 g/cm³), copper is approximately how many times denser than water?",
+    "options": [
+      "About 9 times (8.96 times)",
+      "About 2 times",
+      "Half as dense",
+      "100 times"
+    ],
+    "answerIndex": 0,
+    "reason": "8.96 / 1 = 8.96 ≈ 9 times denser than water (p. 66)."
+  },
+  {
+    "id": "c8_science_ch5_6_q133",
+    "qNum": 133,
+    "question": "A solid substance has a dull appearance and shatters into powder when struck with a hammer. It is most likely a:",
+    "options": [
+      "alloy",
+      "noble gas",
+      "metal",
+      "non-metal"
+    ],
+    "answerIndex": 3,
+    "reason": "Dull and non-malleable (breaks when beaten) identifies a non-metal (p. 65)."
+  },
+  {
+    "id": "c8_science_ch5_6_q134",
+    "qNum": 134,
+    "question": "Which appearance describes fresh metal surfaces versus non-metals in Figure 5.4?",
+    "options": [
+      "Both have dull appearance",
+      "Metals: dull; Non-metals: shiny",
+      "Metals: shiny appearance; Non-metals: dull appearance",
+      "Both are always transparent"
+    ],
+    "answerIndex": 2,
+    "reason": "Metals have shiny appearance; non-metals have dull appearance (p. 65 Fig. 5.4)."
+  },
+  {
+    "id": "c8_science_ch5_6_q135",
+    "qNum": 135,
+    "question": "In Activity 5.5, which substance is heavier (denser) per unit volume: water or metals like iron and copper?",
+    "options": [
+      "Water",
+      "Metals (copper, iron, aluminium)",
+      "Both have identical density",
+      "Neither has mass"
+    ],
+    "answerIndex": 1,
+    "reason": "Metals have higher density than water and sink in it (p. 66 Act. 5.5)."
+  },
+  {
+    "id": "c8_science_ch5_6_q136",
+    "qNum": 136,
+    "question": "In Activity 5.6, a metal spoon and a wooden spoon are placed in a bowl of hot soup. Which spoon gets hot faster, and which should you use to eat?",
+    "options": [
+      "Metal spoon gets hot faster; use the wooden spoon to eat",
+      "Both stay equally cold",
+      "Wooden spoon melts immediately",
+      "Wooden spoon gets hot faster; use the metal spoon to eat"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 5.6 (p. 67): metal has high thermal conductivity; wood (non-metal) has low thermal conductivity."
+  },
+  {
+    "id": "c8_science_ch5_6_q137",
+    "qNum": 137,
+    "question": "Why are electrical cables covered with plastic?",
+    "options": [
+      "Plastic produces a ringing sound",
+      "Plastic conducts electricity faster than copper",
+      "Plastic makes the cable heavier",
+      "Plastic is a non-metal electrical insulator that does not allow electric current to pass through it"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. B Q vii & p. 67: plastic is an electrical insulator (non-metal with strongly held valence electrons)."
+  },
+  {
+    "id": "c8_science_ch5_6_q138",
+    "qNum": 138,
+    "question": "Non-metals are poor conductors of electricity EXCEPT which form of carbon?",
+    "options": [
+      "Sulphur",
+      "Phosphorus",
+      "Graphite",
+      "Plastic"
+    ],
+    "answerIndex": 2,
+    "reason": "Non-metals are poor conductors of electricity except graphite (a form of carbon) (p. 67)."
+  },
+  {
+    "id": "c8_science_ch5_6_q139",
+    "qNum": 139,
+    "question": "Why do metals conduct electricity easily whereas non-metals do not?",
+    "options": [
+      "Non-metals have zero protons",
+      "Metal valence electrons are loosely held and flow freely, whereas non-metal valence electrons are strongly held by nuclei",
+      "Metals are always liquids",
+      "Metals have no electrons at all"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 67 explains loosely held valence electrons in metals vs. strongly held valence electrons in non-metals."
+  },
+  {
+    "id": "c8_science_ch5_6_q140",
+    "qNum": 140,
+    "question": "The property of metals to produce a deep, ringing sound when struck is called:",
+    "options": [
+      "sonorous (sonority)",
+      "thermal conductivity",
+      "malleability",
+      "ductility"
+    ],
+    "answerIndex": 0,
+    "reason": "Metals produce ringing sound so they are sonorous (p. 67; PST Hazara 2025 #64)."
+  },
+  {
+    "id": "c8_science_ch5_6_q141",
+    "qNum": 141,
+    "question": "The ability of a material to allow heat to pass through it is called:",
+    "options": [
+      "electrical insulation",
+      "sonority",
+      "malleability",
+      "thermal conductivity"
+    ],
+    "answerIndex": 3,
+    "reason": "Ability to allow heat to pass through is thermal conductivity (p. 67)."
+  },
+  {
+    "id": "c8_science_ch5_6_q142",
+    "qNum": 142,
+    "question": "In Activity 5.7, hammering an aluminium plate, a copper plate, and a wooden plate shows that a ringing sound is produced by:",
+    "options": [
+      "only the plastic plate",
+      "none of the plates",
+      "aluminium and copper plates (metals)",
+      "only the wooden plate"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B21: metals (Al, Cu) are sonorous; plastic/wood/ carbon/phosphorus are non-sonorous (p. 67)."
+  },
+  {
+    "id": "c8_science_ch5_6_q143",
+    "qNum": 143,
+    "question": "Why are copper and aluminium used to make electricity cables?",
+    "options": [
+      "They shatter when bent",
+      "They are good conductors of electricity and ductile/flexible",
+      "They are electrical insulators",
+      "They are non-metals"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B11: Cu and Al are good electrical conductors and ductile (pp. 67, 70)."
+  },
+  {
+    "id": "c8_science_ch5_6_q144",
+    "qNum": 144,
+    "question": "All of the following are properties of metals EXCEPT:",
+    "options": [
+      "they are non-sonorous",
+      "they are malleable",
+      "they are ductile",
+      "they are good conductors of electricity"
+    ],
+    "answerIndex": 0,
+    "reason": "Metals ARE sonorous, not non-sonorous (p. 67; PST Malakand P1 2025 #13)."
+  },
+  {
+    "id": "c8_science_ch5_6_q145",
+    "qNum": 145,
+    "question": "A material that does not allow electric current to pass through it (such as plastic) is called an:",
+    "options": [
+      "electrolyte",
+      "sonorous conductor",
+      "alloy",
+      "electrical insulator"
+    ],
+    "answerIndex": 3,
+    "reason": "Plastic does not allow electric current to pass through → electrical insulator (p. 67)."
+  },
+  {
+    "id": "c8_science_ch5_6_q146",
+    "qNum": 146,
+    "question": "Which three non-metallic materials are named on p. 67 as NOT producing a ringing sound (non-sonorous)?",
+    "options": [
+      "Brass, steel, and zinc",
+      "Copper, aluminium, and iron",
+      "Carbon, phosphorus, and wood",
+      "Gold, silver, and bronze"
+    ],
+    "answerIndex": 2,
+    "reason": "Carbon, phosphorus, or wood do not produce ringing sound → non-sonorous (p. 67)."
+  },
+  {
+    "id": "c8_science_ch5_6_q147",
+    "qNum": 147,
+    "question": "The ability of a material to allow electricity to pass through it is called:",
+    "options": [
+      "thermal insulation",
+      "electrical conductivity",
+      "flexibility",
+      "density"
+    ],
+    "answerIndex": 1,
+    "reason": "Ability to allow electricity to pass through is electrical conductivity (p. 67)."
+  },
+  {
+    "id": "c8_science_ch5_6_q148",
+    "qNum": 148,
+    "question": "In Figure 5.5 (Electrical wires), which metal is specifically highlighted on p. 67 as a good conductor used to make electrical wires?",
+    "options": [
+      "Copper",
+      "Phosphorus",
+      "Carbon (coke)",
+      "Sulphur"
+    ],
+    "answerIndex": 0,
+    "reason": "Copper is a good conductor of electricity and therefore used to make electrical wires (p. 67)."
+  },
+  {
+    "id": "c8_science_ch5_6_q149",
+    "qNum": 149,
+    "question": "Through which of the following household objects will electric current pass easily?",
+    "options": [
+      "A wooden spoon",
+      "A plastic comb",
+      "A glass strip",
+      "A steel paper clip"
+    ],
+    "answerIndex": 3,
+    "reason": "Steel is a metallic conductor; plastic, glass, and wood are insulators (p. 67; CT D.I. Khan 2022 #70)."
+  },
+  {
+    "id": "c8_science_ch5_6_q150",
+    "qNum": 150,
+    "question": "Why is wood used for handles of cooking pans while metal is used for the pan body?",
+    "options": [
+      "Wood conducts heat faster than steel",
+      "Metal melts at room temperature",
+      "Metal conducts heat quickly to cook food; wood has low thermal conductivity so it protects hands from burns",
+      "Wood is more sonorous than copper"
+    ],
+    "answerIndex": 2,
+    "reason": "Metals have high thermal conductivity; wood has low thermal conductivity (p. 67)."
+  },
+  {
+    "id": "c8_science_ch5_6_q151",
+    "qNum": 151,
+    "question": "Why are many pots, kettles, and frying pans made of STEEL instead of pure iron (Ex. B Q iii)?",
+    "options": [
+      "Steel is a non-metal insulator",
+      "Steel is harder/stronger, has a higher melting point, shiny appearance, good thermal conductivity, and resists corrosion by food acids",
+      "Pure iron is a gas at room temperature",
+      "Pure iron cannot conduct heat"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. B Q iii & p. 68: steel is stronger, shiny, good thermal conductor, higher m.p., resists food acid corrosion."
+  },
+  {
+    "id": "c8_science_ch5_6_q152",
+    "qNum": 152,
+    "question": "Which three properties make gold and silver suitable for making jewellery (Ex. B Q iv)?",
+    "options": [
+      "Shiny appearance, ductility, and malleability (plus softness to shape into rings/bangles)",
+      "Electrical insulation and non-flexibility",
+      "Dullness, brittleness, and low density",
+      "Low melting point and gaseous state"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. B Q iv & p. 68: gold and silver are shiny, ductile, malleable, and soft enough to shape easily."
+  },
+  {
+    "id": "c8_science_ch5_6_q153",
+    "qNum": 153,
+    "question": "A harder, stronger metallic material formed by mixing a metal with small amounts of other metals or non-metals (like carbon) is called an:",
+    "options": [
+      "metalloid",
+      "isotope",
+      "halogen",
+      "alloy"
+    ],
+    "answerIndex": 3,
+    "reason": "Metals are mixed with small amounts of other metals or non-metals to form alloys (pp. 68–69 KP 9)."
+  },
+  {
+    "id": "c8_science_ch5_6_q154",
+    "qNum": 154,
+    "question": "Brass is an alloy made by mixing:",
+    "options": [
+      "iron and carbon",
+      "gold and silver",
+      "copper and zinc",
+      "copper and tin"
+    ],
+    "answerIndex": 2,
+    "reason": "Brass is an alloy of copper and zinc (p. 68; PST Hazara 2025 #69; PST Malakand 2022 #145)."
+  },
+  {
+    "id": "c8_science_ch5_6_q155",
+    "qNum": 155,
+    "question": "Bronze is an alloy made by mixing:",
+    "options": [
+      "aluminium and magnesium",
+      "copper and tin",
+      "copper and zinc",
+      "iron and carbon"
+    ],
+    "answerIndex": 1,
+    "reason": "Bronze is an alloy of copper and tin (p. 68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q156",
+    "qNum": 156,
+    "question": "Steel is an alloy of iron containing a small amount of:",
+    "options": [
+      "carbon and other metals",
+      "sulphur and phosphorus",
+      "helium and neon",
+      "fluorine and chlorine"
+    ],
+    "answerIndex": 0,
+    "reason": "Steel is an alloy of iron containing a small amount of carbon and other metals (p. 68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q157",
+    "qNum": 157,
+    "question": "Which chemical advantage of steel makes it ideal for cooking acidic foods like tomato curry?",
+    "options": [
+      "Steel melts at 50 °C",
+      "Steel absorbs all heat without transferring it",
+      "Steel turns food acids into sugar",
+      "Steel does not corrode easily by acids present in food"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B11: steel does not corrode easily by acids present in food (p. 68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q158",
+    "qNum": 158,
+    "question": "How do jewellers produce different coloured shades in gold jewellery?",
+    "options": [
+      "By freezing gold in water",
+      "By mixing gold with sulphur and carbon",
+      "By mixing gold with small amounts of silver and copper",
+      "By dipping gold in helium gas"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B12: mixing gold with small amounts of silver and copper produces different coloured shades (p. 68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q159",
+    "qNum": 159,
+    "question": "Which alloy–composition matching is completely CORRECT?",
+    "options": [
+      "Steel: Cu + Zn; Brass: Fe + C; Bronze: Cu + Sn",
+      "Steel: Fe + C; Brass: Cu + Zn; Bronze: Cu + Sn",
+      "Steel: Cu + Sn; Brass: Cu + Zn; Bronze: Fe + C",
+      "Steel: Al + Mg; Brass: Au + Ag; Bronze: Fe + Zn"
+    ],
+    "answerIndex": 1,
+    "reason": "Steel = iron + carbon; Brass = copper + zinc; Bronze = copper + tin (p. 68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q160",
+    "qNum": 160,
+    "question": "Figure 5.6 shows steel being used to manufacture:",
+    "options": [
+      "kettles, frying pans, and cooking pots",
+      "glowing neon signs",
+      "airship balloons",
+      "electrical cable insulation"
+    ],
+    "answerIndex": 0,
+    "reason": "Steel is used to make kettles, frying pans, and pots (p. 68 Fig. 5.6)."
+  },
+  {
+    "id": "c8_science_ch5_6_q161",
+    "qNum": 161,
+    "question": "Why are pure metals often converted into alloys before making tools or utensils?",
+    "options": [
+      "Alloys have lower strength than pure metals",
+      "Alloys are always non-metals",
+      "Pure metals cannot conduct heat",
+      "Most pure metals are not very hard or strong; alloying makes them harder and stronger"
+    ],
+    "answerIndex": 3,
+    "reason": "Most metals are not very hard or strong; alloying makes them harder and stronger (pp. 68–69 KP 9)."
+  },
+  {
+    "id": "c8_science_ch5_6_q162",
+    "qNum": 162,
+    "question": "Both Brass and Bronze share which common base metal?",
+    "options": [
+      "Iron",
+      "Aluminium",
+      "Copper",
+      "Gold"
+    ],
+    "answerIndex": 2,
+    "reason": "Brass = copper + zinc; Bronze = copper + tin → copper is common to both (p. 68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q163",
+    "qNum": 163,
+    "question": "Which items of jewellery are named on p. 68 as easily shaped from soft, malleable gold and silver?",
+    "options": [
+      "Aeroplane wings and solar panels",
+      "Rings, bangles, and necklaces",
+      "Electrical cable jackets",
+      "Bridges and railway tracks"
+    ],
+    "answerIndex": 1,
+    "reason": "Gold and silver are shaped into rings, bangles, and necklaces ('neckless' typo ) (p. 68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q164",
+    "qNum": 164,
+    "question": "Which element distinguishes Brass from Bronze?",
+    "options": [
+      "Brass uses zinc, whereas Bronze uses tin",
+      "Brass uses magnesium, whereas Bronze uses zirconium",
+      "Brass uses iron, whereas Bronze uses gold",
+      "Brass uses carbon, whereas Bronze uses silicon"
+    ],
+    "answerIndex": 0,
+    "reason": "Brass = Cu + Zn; Bronze = Cu + Sn (p. 68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q165",
+    "qNum": 165,
+    "question": "Materials are chosen for making objects primarily on the basis of their:",
+    "options": [
+      "alphabetical name",
+      "date of discovery",
+      "cost of packaging",
+      "physical properties"
+    ],
+    "answerIndex": 3,
+    "reason": "Materials are chosen on the basis of their physical properties (p. 68 Sec. 5.5)."
+  },
+  {
+    "id": "c8_science_ch5_6_q166",
+    "qNum": 166,
+    "question": "Which trio correctly links a metal's property to its practical use (Ex. C Q2)?",
+    "options": [
+      "Iron (lightest metal) → airships; Wood (malleable) → rings; Neon (hard alloy) → pans",
+      "Copper (insulator) → cable covers; Carbon (ductile) → aeroplanes; Silver (dull) → roads",
+      "Copper (electrical conductor) → wires; Aluminium (light & strong) → bicycle frames; Iron (resists load stress) → bridges",
+      "Sulphur (conductor) → wires; Gold (brittle) → bridges; Plastic (sonorous) → bells"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. C Q2 & pp. 67–69: Cu → wires, Al → bikes/aerospace, Fe → bridges/buildings, Steel → pans, Au → jewellery."
+  },
+  {
+    "id": "c8_science_ch5_6_q167",
+    "qNum": 167,
+    "question": "Aluminium is malleable, light, and strong, making it widely used for:",
+    "options": [
+      "glowing neon signs",
+      "bicycle frames and rims",
+      "filling airships",
+      "insulating electrical wires"
+    ],
+    "answerIndex": 1,
+    "reason": "Aluminium is used to make bicycle frames and rims (p. 68 Fig. 5.8)."
+  },
+  {
+    "id": "c8_science_ch5_6_q168",
+    "qNum": 168,
+    "question": "Alloys of aluminium with which two metals are used in aeroplanes, solar panels, and aerospace technologies?",
+    "options": [
+      "Magnesium and zirconium",
+      "Carbon and sulphur",
+      "Gold and silver",
+      "Tin and lead"
+    ],
+    "answerIndex": 0,
+    "reason": "Alloys of aluminium with magnesium and zirconium are used in aeroplanes, solar panels, and aerospace (p. 68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q169",
+    "qNum": 169,
+    "question": "Why is iron extensively used in the construction of bridges and buildings?",
+    "options": [
+      "Because it has a very low melting point",
+      "Because it is an electrical insulator",
+      "Because it is lighter than helium",
+      "Because it can resist high load stress and strain"
+    ],
+    "answerIndex": 3,
+    "reason": "Iron resists high load stress and strain, capable of lifting/ supporting heavy weights (p. 69 Fig. 5.9)."
+  },
+  {
+    "id": "c8_science_ch5_6_q170",
+    "qNum": 170,
+    "question": "Which three properties make aluminium–magnesium–zirconium alloys ideal for aeroplanes and aerospace technologies?",
+    "options": [
+      "Electrical insulation and low strength",
+      "Low melting point, easily corroded, and heavy",
+      "Withstand high temperatures, highly corrosion resistant, and high strength",
+      "Softness, brittleness, and dullness"
+    ],
+    "answerIndex": 2,
+    "reason": "Al–Mg–Zr alloys withstand high temperatures, are highly corrosion resistant, and possess high strength (p. 68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q171",
+    "qNum": 171,
+    "question": "An aerospace engineer needs a lightweight, high-strength, corrosion-resistant material that withstands high temperatures for an aircraft body. Which choice fits p. 68?",
+    "options": [
+      "Pure soft gold",
+      "Alloy of aluminium with magnesium and zirconium",
+      "Coke (carbon) rods",
+      "Plastic foam"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B14: Al alloys with Mg and Zr are used for aeroplanes and aerospace technologies (p. 68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q172",
+    "qNum": 172,
+    "question": "A civil engineer selecting reinforcement bars for a multi-storey building and bridge relies on iron mainly for its ability to:",
+    "options": [
+      "resist high load stress and strain",
+      "float on water",
+      "act as an electrical insulator",
+      "glow under high voltage"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B14: iron resists high load stress and strain in bridges and buildings (p. 69)."
+  },
+  {
+    "id": "c8_science_ch5_6_q173",
+    "qNum": 173,
+    "question": "Figure 5.8 illustrates uses of aluminium in which pair of vehicles?",
+    "options": [
+      "A hot-air balloon and a tractor",
+      "A submarine and a steam train",
+      "A wooden cart and a canoe",
+      "A bicycle and an aeroplane (jet aircraft)"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 5.8 depicts a bicycle and a jet aircraft (p. 68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q174",
+    "qNum": 174,
+    "question": "Besides aeroplanes, what renewable-energy equipment uses high-strength aluminium alloys according to p. 68?",
+    "options": [
+      "Coal furnaces",
+      "Oil tankers",
+      "Solar panels",
+      "Wooden windmills"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 68 names aeroplanes, solar panels, and other aerospace technologies."
+  },
+  {
+    "id": "c8_science_ch5_6_q175",
+    "qNum": 175,
+    "question": "Why is aluminium preferred over pure iron for bicycle frames and rims?",
+    "options": [
+      "Aluminium is a non-metal",
+      "Aluminium is light while still being strong and malleable",
+      "Iron cannot resist any load",
+      "Aluminium is much heavier than iron"
+    ],
+    "answerIndex": 1,
+    "reason": "Aluminium is malleable, light, and strong → ideal for bicycle frames and rims (p. 68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q176",
+    "qNum": 176,
+    "question": "Figure 5.9 shows workers laying iron bars for:",
+    "options": [
+      "building and bridge construction",
+      "neon sign bending",
+      "jewellery casting",
+      "wire insulation"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 5.9 shows Use of Iron in construction (p. 69)."
+  },
+  {
+    "id": "c8_science_ch5_6_q177",
+    "qNum": 177,
+    "question": "Which property is NOT listed on p. 68 for aluminium?",
+    "options": [
+      "Malleable",
+      "Light",
+      "Strong",
+      "Brittle and heavy"
+    ],
+    "answerIndex": 3,
+    "reason": "Aluminium is described as malleable, light, and strong (p. 68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q178",
+    "qNum": 178,
+    "question": "Zirconium and magnesium are alloyed with which metal to build aerospace components?",
+    "options": [
+      "Sodium",
+      "Potassium",
+      "Aluminium",
+      "Gold"
+    ],
+    "answerIndex": 2,
+    "reason": "Alloys of aluminium with magnesium and zirconium are used in aerospace (p. 68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q179",
+    "qNum": 179,
+    "question": "Which metal–use pair is INCORRECT according to Section 5.5?",
+    "options": [
+      "Gold — rings, bangles, and necklaces",
+      "Iron — filling airships",
+      "Aluminium — bicycle frames and rims",
+      "Steel — kettles and frying pans"
+    ],
+    "answerIndex": 1,
+    "reason": "Helium (not iron) fills airships; iron is used in bridges and buildings (pp. 62, 68–69)."
+  },
+  {
+    "id": "c8_science_ch5_6_q180",
+    "qNum": 180,
+    "question": "Because iron resists high load stress and strain, it is capable of:",
+    "options": [
+      "lifting and supporting the weight of different heavy things at one time",
+      "floating on water",
+      "insulating electric cables",
+      "replacing oxygen in air"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 69 states iron resists high load stress and strain, capable of lifting weight of different things at one time."
+  },
+  {
+    "id": "c8_science_ch5_6_q181",
+    "qNum": 181,
+    "question": "Which of the following is not a chemical reaction?",
+    "options": [
+      "Rusting",
+      "Frying an egg",
+      "Photosynthesis",
+      "Melting of ice"
+    ],
+    "answerIndex": 3,
+    "reason": "Melting of ice is a physical change, not a chemical reaction (p. 91 Ex. A Q7)."
+  },
+  {
+    "id": "c8_science_ch5_6_q182",
+    "qNum": 182,
+    "question": "How is a chemical reaction defined in Section 6.1 (Ex. B Q i)?",
+    "options": [
+      "Cutting paper into smaller pieces",
+      "A change of state that forms no new substance",
+      "The conversion of a substance into a new substance (a chemical change)",
+      "Mixing sand and iron filings without reaction"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. B Q i & p. 74: a chemical reaction converts a substance into a new substance."
+  },
+  {
+    "id": "c8_science_ch5_6_q183",
+    "qNum": 183,
+    "question": "When a cut apple is left in air, iron in the apple reacts with oxygen to form iron oxide, whose colour is:",
+    "options": [
+      "bright blue",
+      "light green",
+      "white",
+      "yellow-brown"
+    ],
+    "answerIndex": 3,
+    "reason": "Cut apple forms yellow-brown iron oxide (Fe³⁺) (p. 74; CT Hazara 2025 #25)."
+  },
+  {
+    "id": "c8_science_ch5_6_q184",
+    "qNum": 184,
+    "question": "In the apple oxidation diagram on p. 74 (Fe²⁺ → Fe³⁺), what is the colour of Fe²⁺ before oxidation?",
+    "options": [
+      "Light green",
+      "Dark red",
+      "Pale pink",
+      "Yellow-brown"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 74 shows Fe²⁺ (Light green) —(Oxidation)→ Fe³⁺ (Yellow brown) (CT Kohat 2025 #108; PST CBT 06-12-2025 C12)."
+  },
+  {
+    "id": "c8_science_ch5_6_q185",
+    "qNum": 185,
+    "question": "What is the balanced chemical equation for the rusting of iron shown on p. 77?",
+    "options": [
+      "Fe₂O₃(s) → 2Fe(s) + 3O₂(g)",
+      "Fe(s) + O₂(g) → FeO(s)",
+      "2Fe(s) + H₂O(l) → Fe₂O(s)",
+      "4Fe(s) + 3O₂(g) —(H₂O)→ 2Fe₂O₃(s)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 77 prints 4Fe(s) + 3O₂(g) —(H₂O)→ 2Fe₂O₃(s) (iron oxide / rust)."
+  },
+  {
+    "id": "c8_science_ch5_6_q186",
+    "qNum": 186,
+    "question": "When you light a matchstick (Fig. 6.1), it burns and changes into which new substances?",
+    "options": [
+      "Iron oxide and hydrogen",
+      "Salt and glucose",
+      "Carbon dioxide, water, and ash",
+      "Nitrogen and neon"
+    ],
+    "answerIndex": 2,
+    "reason": "Lighting a matchstick converts it into carbon dioxide, water, and ash (p. 74)."
+  },
+  {
+    "id": "c8_science_ch5_6_q187",
+    "qNum": 187,
+    "question": "Which of the following IS a chemical reaction?",
+    "options": [
+      "Evaporation of water",
+      "Rusting of iron",
+      "Condensation of vapours",
+      "Melting of ice"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B29: rusting of iron forms new substance Fe₂O₃ (p. 77, 91; DM Malakand P2 2025 #29)."
+  },
+  {
+    "id": "c8_science_ch5_6_q188",
+    "qNum": 188,
+    "question": "Which statement is ALWAYS true whenever a chemical reaction occurs?",
+    "options": [
+      "New substances are formed",
+      "Total mass disappears",
+      "No change in bonding occurs",
+      "Only physical state changes"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B33: whenever a chemical reaction occurs, new substances are formed (p. 74)."
+  },
+  {
+    "id": "c8_science_ch5_6_q189",
+    "qNum": 189,
+    "question": "The Unit 6 cover photograph on p. 73 highlights that a chemical reaction is used to fire a:",
+    "options": [
+      "Solar Panel",
+      "Wind Turbine",
+      "Magnetic Compass",
+      "Ballistic Missile"
+    ],
+    "answerIndex": 3,
+    "reason": "Unit 6 cover caption: 'A chemical reaction is used to fire a Ballistic Missile' (p. 73)."
+  },
+  {
+    "id": "c8_science_ch5_6_q190",
+    "qNum": 190,
+    "question": "By which chemical process does Fe²⁺ (light green) turn into Fe³⁺ (yellow-brown) on a cut apple?",
+    "options": [
+      "Precipitation",
+      "Sublimation",
+      "Oxidation",
+      "Neutralization"
+    ],
+    "answerIndex": 2,
+    "reason": "Fe²⁺ —(Oxidation)→ Fe³⁺ (p. 74 Do You Know)."
+  },
+  {
+    "id": "c8_science_ch5_6_q191",
+    "qNum": 191,
+    "question": "Rusting of iron requires iron, oxygen, and the presence of:",
+    "options": [
+      "vinegar",
+      "water (H₂O / moisture)",
+      "nitrogen gas",
+      "helium"
+    ],
+    "answerIndex": 1,
+    "reason": "Rusting equation shows H₂O above the arrow: 4Fe + 3O₂ — (H₂O)→ 2Fe₂O₃ (p. 77; PST CBT C11)."
+  },
+  {
+    "id": "c8_science_ch5_6_q192",
+    "qNum": 192,
+    "question": "According to the opening paragraph on p. 74, plants prepare sugar for growth from carbon dioxide and water in the presence of:",
+    "options": [
+      "sunlight",
+      "iron oxide",
+      "sodium hydroxide",
+      "butyric acid"
+    ],
+    "answerIndex": 0,
+    "reason": "Plants prepare sugar from CO₂ and water in presence of sunlight (pp. 74, 77)."
+  },
+  {
+    "id": "c8_science_ch5_6_q193",
+    "qNum": 193,
+    "question": "What is the chemical name and formula of rust given on p. 77?",
+    "options": [
+      "Copper sulphate, CuSO₄",
+      "Calcium oxide, CaO",
+      "Iron chloride, FeCl₂",
+      "Iron oxide, Fe₂O₃"
+    ],
+    "answerIndex": 3,
+    "reason": "Rust is iron oxide, Fe₂O₃ (p. 77)."
+  },
+  {
+    "id": "c8_science_ch5_6_q194",
+    "qNum": 194,
+    "question": "When coal (carbon) burns in air, what product is formed?",
+    "options": [
+      "Ammonia (NH₃)",
+      "Hydrogen gas (H₂)",
+      "Carbon dioxide (CO₂)",
+      "Calcium carbonate (CaCO₃)"
+    ],
+    "answerIndex": 2,
+    "reason": "C(s) + O₂(g) → CO₂(g) (p. 76)."
+  },
+  {
+    "id": "c8_science_ch5_6_q195",
+    "qNum": 195,
+    "question": "When natural gas (methane, CH₄) burns in air, which two products are formed?",
+    "options": [
+      "Oxygen and hydrogen",
+      "Carbon dioxide and water vapours",
+      "Carbon monoxide and ash",
+      "Nitrogen and salt"
+    ],
+    "answerIndex": 1,
+    "reason": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g) (p. 76)."
+  },
+  {
+    "id": "c8_science_ch5_6_q196",
+    "qNum": 196,
+    "question": "When copper sulphate solution is mixed with sodium hydroxide solution, the chemical reaction is indicated by:",
+    "options": [
+      "Emission of a gas",
+      "Odour change",
+      "Temperature change",
+      "Formation of precipitate"
+    ],
+    "answerIndex": 3,
+    "reason": "CuSO₄ + NaOH forms a blue precipitate (pp. 75–76 Activity 6.1, p. 91 Ex. A Q8)."
+  },
+  {
+    "id": "c8_science_ch5_6_q197",
+    "qNum": 197,
+    "question": "What happens when few drops of iodine solution is added in starch solution?",
+    "options": [
+      "Gas is emitted",
+      "Precipitates are formed",
+      "Colour change occurs",
+      "Bad odour is emitted"
+    ],
+    "answerIndex": 2,
+    "reason": "Starch + iodine changes colour from brown to blue (pp. 75– 76 Activity 6.1, p. 91 Ex. A Q9)."
+  },
+  {
+    "id": "c8_science_ch5_6_q198",
+    "qNum": 198,
+    "question": "In Activity 6.1 Beaker 3 (25 cm³ vinegar + half spoon baking soda), which two signs of a chemical reaction are observed?",
+    "options": [
+      "Blue precipitate and bad odour",
+      "Brown-to-blue colour change only",
+      "Effervescence (emission of gas) and coldness (temperature change)",
+      "Bright flame and melting"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 6.1 Beaker 3 (p. 76): effervescence (gas given off) and coldness (heat absorbed)."
+  },
+  {
+    "id": "c8_science_ch5_6_q199",
+    "qNum": 199,
+    "question": "Which list gives ALL FIVE observable signs of a chemical reaction listed on p. 76?",
+    "options": [
+      "Mass loss, volume gain, sonority, lustre, magnetism",
+      "Colour change, formation of precipitate, emission of a gas, odour change, temperature change",
+      "Evaporation, condensation, diffusion, osmosis, density",
+      "Melting, freezing, boiling, cutting, bending"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 76 lists (i) colour change, (ii) precipitate, (iii) gas emission, (iv) odour change, (v) temperature change."
+  },
+  {
+    "id": "c8_science_ch5_6_q200",
+    "qNum": 200,
+    "question": "The formation of an insoluble solid when two solutions are mixed or a gas is bubbled into a solution is called:",
+    "options": [
+      "precipitation",
+      "evaporation",
+      "effervescence",
+      "combustion"
+    ],
+    "answerIndex": 0,
+    "reason": "Precipitation is the formation of an insoluble solid when two solutions are mixed or a gas is bubbled in (p. 76)."
+  },
+  {
+    "id": "c8_science_ch5_6_q201",
+    "qNum": 201,
+    "question": "Butter left in open air develops bad taste and odour because bacteria convert butter fat into:",
+    "options": [
+      "citric acid",
+      "hydrochloric acid",
+      "acetic acid",
+      "butyric acid"
+    ],
+    "answerIndex": 3,
+    "reason": "Chemical action of bacteria converts butter fat into butyric acid (p. 76; Try it out p. 77)."
+  },
+  {
+    "id": "c8_science_ch5_6_q202",
+    "qNum": 202,
+    "question": "According to the 'Do You Know?' box on p. 77, how does 'burning' differ from 'combustion'?",
+    "options": [
+      "Combustion occurs only in water; burning occurs only in vacuum",
+      "They have opposite chemical meanings",
+      "Combustion is any reaction with oxygen releasing energy; if a flame is also produced, it is called burning",
+      "Burning never uses oxygen; combustion never releases energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Reaction with oxygen releasing energy = combustion; if flame is also produced = burning (p. 77)."
+  },
+  {
+    "id": "c8_science_ch5_6_q203",
+    "qNum": 203,
+    "question": "What is the exact colour of the precipitate formed when copper sulphate solution reacts with sodium hydroxide solution in Activity 6.1?",
+    "options": [
+      "Black precipitate",
+      "Blue precipitate",
+      "White precipitate",
+      "Yellow-brown precipitate"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B30: Beaker 2 produces a blue precipitate (p. 76 Conclusion 2)."
+  },
+  {
+    "id": "c8_science_ch5_6_q204",
+    "qNum": 204,
+    "question": "In Activity 6.1 Beaker 1, adding iodine solution to starch solution causes a colour change from:",
+    "options": [
+      "brown to blue",
+      "blue to colourless",
+      "green to yellow",
+      "white to red"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B31: colour changed from brown to blue in Beaker 1 (p. 76 Conclusion 1)."
+  },
+  {
+    "id": "c8_science_ch5_6_q205",
+    "qNum": 205,
+    "question": "To design an experiment showing odour change is a sign of a chemical reaction (Try it out, p. 77), which everyday food is suggested?",
+    "options": [
+      "Bending a copper wire",
+      "Shining light on a mirror",
+      "Freezing distilled water",
+      "Leaving butter in open air for some days until butyric acid forms"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B41: Teaching Point p. 77 suggests performing the odour-change activity with butter."
+  },
+  {
+    "id": "c8_science_ch5_6_q206",
+    "qNum": 206,
+    "question": "In Activity 6.1 Beaker 3, fizzing/bubbling occurred because a chemical reaction gave off a gas. What is this fizzing called on p. 76?",
+    "options": [
+      "Hydrogenation",
+      "Precipitation",
+      "Effervescence",
+      "Oxidation"
+    ],
+    "answerIndex": 2,
+    "reason": "Conclusion 3 (p. 76): effervescence occurs when a chemical reaction gives off a gas."
+  },
+  {
+    "id": "c8_science_ch5_6_q207",
+    "qNum": 207,
+    "question": "In Activity 6.1, feeling the coldness on the outside of Beaker 3 (vinegar + baking soda) indicates that:",
+    "options": [
+      "heat is released into the surroundings",
+      "heat is absorbed in this reaction",
+      "no chemical reaction took place",
+      "a solid metal formed"
+    ],
+    "answerIndex": 1,
+    "reason": "Conclusion 4 (p. 76): coldness of the third beaker indicates heat is absorbed."
+  },
+  {
+    "id": "c8_science_ch5_6_q208",
+    "qNum": 208,
+    "question": "How much copper sulphate solution is placed in Beaker 2 in Activity 6.1?",
+    "options": [
+      "2 cm³",
+      "50 cm³",
+      "100 cm³",
+      "25 cm³"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 6.1 uses 2 cm³ of copper sulphate solution in Beaker 2 and 25 cm³ vinegar in Beaker 3 (p. 75)."
+  },
+  {
+    "id": "c8_science_ch5_6_q209",
+    "qNum": 209,
+    "question": "Match Activity 6.1 Beakers 1, 2, and 3 to their primary visual signs:",
+    "options": [
+      "1: White precipitate; 2: Melting; 3: Boiling",
+      "1: Effervescence; 2: Colourless gas; 3: Blue solid",
+      "1: Odour; 2: Flame; 3: Rust",
+      "1: Colour change (brown→blue); 2: Blue precipitate; 3: Effervescence + coldness"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact beaker results from Activity 6.1 (pp. 75–76)."
+  },
+  {
+    "id": "c8_science_ch5_6_q210",
+    "qNum": 210,
+    "question": "Which of the following is NOT listed among the 5 signs of a chemical reaction on p. 76?",
+    "options": [
+      "Colour change",
+      "Formation of precipitate",
+      "Increase in magnetic strength",
+      "Emission of a gas"
+    ],
+    "answerIndex": 2,
+    "reason": "The 5 signs are colour change, precipitate, gas emission, odour change, and temperature change (p. 76)."
+  },
+  {
+    "id": "c8_science_ch5_6_q211",
+    "qNum": 211,
+    "question": "The reaction between sodium and water produces",
+    "options": [
+      "H₂",
+      "O₂",
+      "NaCl",
+      "Na₂CO₃"
+    ],
+    "answerIndex": 0,
+    "reason": "2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g) produces H₂ gas (pp. 79, 90 Ex. A Q2)."
+  },
+  {
+    "id": "c8_science_ch5_6_q212",
+    "qNum": 212,
+    "question": "Which of the following reaction is unbalanced?",
+    "options": [
+      "C(s) + O₂(g) → CO₂(g)",
+      "H₂(g) + Cl₂(g) → 2HCl(g)",
+      "KClO₃(s) → KCl(s) + O₂(g)",
+      "Ca(s) + S(s) → CaS(s)"
+    ],
+    "answerIndex": 2,
+    "reason": "KClO₃ → KCl + O₂ has 3 O on left vs. 2 O on right (unbalanced; balanced is 2KClO₃ → 2KCl + 3O₂) (p. 91 Ex. A Q5)."
+  },
+  {
+    "id": "c8_science_ch5_6_q213",
+    "qNum": 213,
+    "question": "Which of the following is not a balanced chemical reaction?",
+    "options": [
+      "H₂(g) + Cl₂(g) → 2HCl(g)",
+      "H₂(g) + O₂(g) → 2H₂O(l)",
+      "C(s) + O₂(g) → CO₂(g)",
+      "2NH₃(g) ⇌ N₂(g) + 3H₂(g)"
+    ],
+    "answerIndex": 1,
+    "reason": "H₂ + O₂ → 2H₂O has 2 H on left vs. 4 H on right (balanced is 2H₂ + O₂ → 2H₂O) (p. 91 Ex. A Q10)."
+  },
+  {
+    "id": "c8_science_ch5_6_q214",
+    "qNum": 214,
+    "question": "What is the correctly balanced chemical equation for the reaction between sodium and water (Example 4.2, p. 79)?",
+    "options": [
+      "2Na(s) + H₂O(l) → Na₂O(s) + H₂(g)",
+      "Na(s) + 2H₂O(l) → NaOH(aq) + 2H₂(g)",
+      "Na(s) + H₂O(l) → NaOH(aq) + H₂(g)",
+      "2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g)"
+    ],
+    "answerIndex": 3,
+    "reason": "Example 4.2 (p. 79): 2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g) (DM Hazara 20-07-2025 #2)."
+  },
+  {
+    "id": "c8_science_ch5_6_q215",
+    "qNum": 215,
+    "question": "The symbolic representation of a chemical reaction showing reactants and products is called a:",
+    "options": [
+      "valence shell",
+      "chemical equation",
+      "periodic table",
+      "bar graph"
+    ],
+    "answerIndex": 1,
+    "reason": "The symbolic representation of a chemical reaction is a chemical equation (pp. 77, 90 KP 4)."
+  },
+  {
+    "id": "c8_science_ch5_6_q216",
+    "qNum": 216,
+    "question": "In chemical equations, the physical state symbols (s), (l), (g), and (aq) stand respectively for:",
+    "options": [
+      "solid, liquid, gas, and aqueous",
+      "salt, light, gram, and air",
+      "soluble, liquid, gold, and acid",
+      "solid, litre, gas, and alloy"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 77: (s) solid, (l) liquid, (g) gas, (aq) aqueous."
+  },
+  {
+    "id": "c8_science_ch5_6_q217",
+    "qNum": 217,
+    "question": "When balancing a chemical equation, what rule must NEVER be broken?",
+    "options": [
+      "Delete products until atoms match",
+      "Add new elements not in the reactants",
+      "Always change subscripts to match atom counts",
+      "Never change the subscripts / chemical formulae; only adjust coefficients in front"
+    ],
+    "answerIndex": 3,
+    "reason": "Use coefficients only; never alter chemical formulae/ subscripts (pp. 78–79, 90 KP 6)."
+  },
+  {
+    "id": "c8_science_ch5_6_q218",
+    "qNum": 218,
+    "question": "Besides hydrogen gas (H₂), what aqueous compound is formed when sodium reacts with water?",
+    "options": [
+      "Calcium oxide, CaO(s)",
+      "Sodium chloride, NaCl(aq)",
+      "Sodium hydroxide, NaOH(aq)",
+      "Sodium carbonate, Na₂CO₃(aq)"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B24: 2Na + 2H₂O → 2NaOH(aq) + H₂(g) (pp. 79, 90)."
+  },
+  {
+    "id": "c8_science_ch5_6_q219",
+    "qNum": 219,
+    "question": "What is the balanced equation for the decomposition of KClO₃(s) into KCl(s) and O₂(g)?",
+    "options": [
+      "KClO₃(s) → KCl(s) + 3O₂(g)",
+      "2KClO₃(s) → 2KCl(s) + 3O₂(g)",
+      "3KClO₃(s) → 3KCl(s) + 2O₂(g)",
+      "2KClO₃(s) → KCl(s) + O₂(g)"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B27: 2K, 2Cl, 6O on both sides → 2KClO₃ → 2KCl + 3O₂ (p. 91)."
+  },
+  {
+    "id": "c8_science_ch5_6_q220",
+    "qNum": 220,
+    "question": "What is the balanced chemical equation for H₂(g) + O₂(g) → H₂O(g)?",
+    "options": [
+      "2H₂(g) + O₂(g) → 2H₂O(g)",
+      "2H₂(g) + 2O₂(g) → 2H₂O(g)",
+      "H₂(g) + O₂(g) → 2H₂O(g)",
+      "H₂(g) + 2O₂(g) → 2H₂O(g)"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B32: 2H₂ + O₂ → 2H₂O (p. 79; PST Peshawar 2025 #106/#45)."
+  },
+  {
+    "id": "c8_science_ch5_6_q221",
+    "qNum": 221,
+    "question": "Which is the correctly balanced equation for the decomposition of hydrogen peroxide H₂O₂(l)?",
+    "options": [
+      "2H₂O₂(l) → H₂O(l) + 2O₂(g)",
+      "H₂O₂(l) → H₂O(l) + O₂(g)",
+      "H₂O₂(l) → 2H₂O(l) + O₂(g)",
+      "2H₂O₂(l) → 2H₂O(l) + O₂(g)"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B42: 4H and 4O on both sides → 2H₂O₂ → 2H₂O + O₂ (p. 79)."
+  },
+  {
+    "id": "c8_science_ch5_6_q222",
+    "qNum": 222,
+    "question": "What is the balanced chemical equation for burning methane (natural gas) in oxygen?",
+    "options": [
+      "CH₄(g) + O₂(g) → CO₂(g) + H₂O(g)",
+      "2CH₄(g) + O₂(g) → 2CO₂(g) + H₂O(g)",
+      "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)",
+      "CH₄(g) + 3O₂(g) → CO₂(g) + 2H₂O(g)"
+    ],
+    "answerIndex": 2,
+    "reason": "Example 4.1 (pp. 78–79) & Ex. B Q iii (p. 91): 1 C, 4 H, 4 O on both sides."
+  },
+  {
+    "id": "c8_science_ch5_6_q223",
+    "qNum": 223,
+    "question": "Balance the formation of calcium oxide and silver oxide from p. 79: Ca + O₂ → CaO and Ag + O₂ → Ag₂O:",
+    "options": [
+      "2Ca + 2O₂ → 2CaO and 2Ag + O₂ → 2Ag₂O",
+      "2Ca + O₂ → 2CaO and 4Ag + O₂ → 2Ag₂O",
+      "Ca + O₂ → 2CaO and 4Ag + 2O₂ → 2Ag₂O",
+      "Ca + 2O₂ → CaO and 2Ag + O₂ → Ag₂O"
+    ],
+    "answerIndex": 1,
+    "reason": "2Ca + O₂ → 2CaO; 4Ag + O₂ → 2Ag₂O (p. 79 Balance box)."
+  },
+  {
+    "id": "c8_science_ch5_6_q224",
+    "qNum": 224,
+    "question": "When no coefficient is written in front of a formula in a chemical equation, what number is assumed?",
+    "options": [
+      "1",
+      "10",
+      "0",
+      "2"
+    ],
+    "answerIndex": 0,
+    "reason": "Step (iv) on p. 78: when no coefficient is written, it is assumed to be 1."
+  },
+  {
+    "id": "c8_science_ch5_6_q225",
+    "qNum": 225,
+    "question": "What is the balanced equation for burning magnesium (Mg) in oxygen to produce magnesium oxide (MgO)?",
+    "options": [
+      "Mg(s) + O₂(g) → MgO(s)",
+      "Mg(s) + 2O₂(g) → 2MgO(s)",
+      "2Mg(s) + 2O₂(g) → MgO(s)",
+      "2Mg(s) + O₂(g) → 2MgO(s)"
+    ],
+    "answerIndex": 3,
+    "reason": "Practice Q ii (p. 77): 2Mg(s) + O₂(g) → 2MgO(s)."
+  },
+  {
+    "id": "c8_science_ch5_6_q226",
+    "qNum": 226,
+    "question": "In Activity 6.2, mixing 50 cm³ sodium sulphate solution with 20 cm³ calcium chloride solution in a conical flask on a balance (300.23 g) produces a white precipitate while the total mass:",
+    "options": [
+      "doubles to 600.46 g",
+      "drops to zero",
+      "remains exactly 300.23 g (mass of products equals mass of reactants)",
+      "drops by half because a precipitate forms"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 6.2 (p. 80): mass stays 300.23 g before and after mixing, proving Law of Conservation of Mass."
+  },
+  {
+    "id": "c8_science_ch5_6_q227",
+    "qNum": 227,
+    "question": "When coal burns it produces CO₂ and leaves ash that is lighter than the original coal (Ex. D Q i). Does this contradict the Law of Conservation of Mass?",
+    "options": [
+      "No; ash is actually heavier than coal + oxygen",
+      "No; the missing mass escaped into the air as carbon dioxide gas, so total mass of ash + CO₂ equals mass of coal + O₂",
+      "Yes; burning destroys atoms permanently",
+      "Yes; carbon turns into vacuum"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. D Q i (p. 92): CO₂ gas escapes into the air; total mass of all reactants equals all products."
+  },
+  {
+    "id": "c8_science_ch5_6_q228",
+    "qNum": 228,
+    "question": "The Law of Conservation of Mass states that in a chemical reaction:",
+    "options": [
+      "the total mass of all products is equal to the total mass of all reactants",
+      "atoms are created from nothing",
+      "products always weigh less than reactants",
+      "mass is converted into electricity"
+    ],
+    "answerIndex": 0,
+    "reason": "Total mass of all products equals total mass of all reactants (pp. 80, 90 KP 7, 91 Ex. B Q ii)."
+  },
+  {
+    "id": "c8_science_ch5_6_q229",
+    "qNum": 229,
+    "question": "Why is mass always conserved during a chemical reaction?",
+    "options": [
+      "Because all products are solids",
+      "Because temperature never changes",
+      "Because no bonds ever break",
+      "Because atoms are neither created nor lost; they are only rearranged"
+    ],
+    "answerIndex": 3,
+    "reason": "Atoms are neither created nor lost—only rearranged (pp. 78, 80, 90 KP 5)."
+  },
+  {
+    "id": "c8_science_ch5_6_q230",
+    "qNum": 230,
+    "question": "What is the balanced chemical equation for the Activity 6.2 conservation-of-mass reaction?",
+    "options": [
+      "CaCO₃(s) → CaO(s) + CO₂(g)",
+      "NaCl(aq) + CaSO₄(s) → Na₂SO₄(aq) + CaCl₂(aq)",
+      "Na₂SO₄(aq) + CaCl₂(aq) → 2NaCl(aq) + CaSO₄(s)",
+      "Na₂SO₄(aq) + HCl(aq) → NaCl(aq) + H₂O(l)"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 6.2 (p. 80): Na₂SO₄(aq) + CaCl₂(aq) → 2NaCl(aq) + CaSO₄(s)."
+  },
+  {
+    "id": "c8_science_ch5_6_q231",
+    "qNum": 231,
+    "question": "In Activity 6.2, which white precipitate forms inside the NaCl solution?",
+    "options": [
+      "Silver chloride (AgCl)",
+      "Calcium sulphate (CaSO₄)",
+      "Copper hydroxide",
+      "Iron oxide (Fe₂O₃)"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. on p. 80 labels 'CaSO₄ white precipitate in NaCl solution'."
+  },
+  {
+    "id": "c8_science_ch5_6_q232",
+    "qNum": 232,
+    "question": "In the reaction 4Fe + 3O₂ → 2Fe₂O₃, if the combined mass of reactants is 320 g, what will be the mass of the product?",
+    "options": [
+      "320 g (same as that of reactants)",
+      "640 g",
+      "0 g",
+      "160 g"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B33: by Law of Conservation of Mass, product mass = 320 g (p. 80; CT Mardan 2022 #28)."
+  },
+  {
+    "id": "c8_science_ch5_6_q233",
+    "qNum": 233,
+    "question": "If 14.2 g of Na₂SO₄ reacts completely with 11.1 g of CaCl₂ in a closed flask, what is the combined mass of NaCl and CaSO₄ produced?",
+    "options": [
+      "50.6 g",
+      "3.1 g",
+      "14.2 g",
+      "25.3 g"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B43: 14.2 + 11.1 = 25.3 g by Law of Conservation of Mass (p. 80)."
+  },
+  {
+    "id": "c8_science_ch5_6_q234",
+    "qNum": 234,
+    "question": "In Ex. D Q i, burning coal in air (C(s) + O₂(g) → CO₂(g)) is classified as:",
+    "options": [
+      "a decomposition reaction",
+      "a double displacement reaction",
+      "a combustion (and synthesis/combination) reaction",
+      "a physical change"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B37: C + O₂ → CO₂ is combustion (and synthesis) (pp. 80, 82, 92)."
+  },
+  {
+    "id": "c8_science_ch5_6_q235",
+    "qNum": 235,
+    "question": "Which instrument is used to measure the mass before and after mixing in Activity 6.2?",
+    "options": [
+      "Ammeter",
+      "Top-loading balance",
+      "Barometer",
+      "Thermometer"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 6.2 materials list a top-loading balance (p. 80)."
+  },
+  {
+    "id": "c8_science_ch5_6_q236",
+    "qNum": 236,
+    "question": "Why is the calcium chloride test tube placed INSIDE the conical flask before weighing in Activity 6.2?",
+    "options": [
+      "So the initial mass includes both solutions and both glass containers before mixing",
+      "To filter out the salt",
+      "To cool the flask to 0 °C",
+      "To let CO₂ escape"
+    ],
+    "answerIndex": 0,
+    "reason": "Weighing the whole setup before and after mixing ensures an exact mass comparison (p. 80)."
+  },
+  {
+    "id": "c8_science_ch5_6_q237",
+    "qNum": 237,
+    "question": "When 12 g of carbon burns completely with 32 g of oxygen, how many grams of carbon dioxide are formed?",
+    "options": [
+      "20 g",
+      "12 g",
+      "32 g",
+      "44 g"
+    ],
+    "answerIndex": 3,
+    "reason": "12 g + 32 g = 44 g by Law of Conservation of Mass (p. 80)."
+  },
+  {
+    "id": "c8_science_ch5_6_q238",
+    "qNum": 238,
+    "question": "Why is balancing a chemical equation directly tied to the Law of Conservation of Mass?",
+    "options": [
+      "Because balancing creates extra atoms",
+      "Because only gases have mass",
+      "Because equal numbers of each atom on both sides guarantee equal total mass of reactants and products",
+      "Because balanced equations always have zero mass"
+    ],
+    "answerIndex": 2,
+    "reason": "A balanced chemical equation is based on the principle that atoms are neither created nor lost (p. 80)."
+  },
+  {
+    "id": "c8_science_ch5_6_q239",
+    "qNum": 239,
+    "question": "The reaction in Activity 6.2 (Na₂SO₄ + CaCl₂ → 2NaCl + CaSO₄) is also an example of which reaction type?",
+    "options": [
+      "Synthesis reaction",
+      "Double displacement (precipitation) reaction",
+      "Combustion reaction",
+      "Decomposition reaction"
+    ],
+    "answerIndex": 1,
+    "reason": "Na⁺ and Ca²⁺ exchange partners to form insoluble CaSO₄ precipitate (pp. 80, 82)."
+  },
+  {
+    "id": "c8_science_ch5_6_q240",
+    "qNum": 240,
+    "question": "If coal were burned inside a completely sealed, rigid, airtight container on a balance, what would happen to the balance reading?",
+    "options": [
+      "It would stay completely unchanged",
+      "It would decrease sharply",
+      "It would double",
+      "It would drop to zero"
+    ],
+    "answerIndex": 0,
+    "reason": "Trapping the CO₂ gas inside confirms total mass remains conserved (pp. 80, 92)."
+  },
+  {
+    "id": "c8_science_ch5_6_q241",
+    "qNum": 241,
+    "question": "Commercially, sodium is obtained by passing electricity through molten NaCl, producing Na and Cl₂ (Stop & Check, p. 81). What is the balanced equation and reaction type?",
+    "options": [
+      "2Na + Cl₂ → 2NaCl; Combustion reaction",
+      "NaCl + H₂O → NaOH + HCl; Double displacement",
+      "NaCl → Na + Cl; Synthesis reaction",
+      "2NaCl(l) → 2Na(l) + Cl₂(g); Decomposition reaction"
+    ],
+    "answerIndex": 3,
+    "reason": "Stop & Check (p. 81): 2NaCl → 2Na + Cl₂ is a decomposition reaction."
+  },
+  {
+    "id": "c8_science_ch5_6_q242",
+    "qNum": 242,
+    "question": "A chemical reaction in which two or more substances combine to form a single compound is called a:",
+    "options": [
+      "double displacement reaction",
+      "decomposition reaction",
+      "synthesis (addition / combination) reaction",
+      "displacement reaction"
+    ],
+    "answerIndex": 2,
+    "reason": "Two or more substances combining to form a single compound = synthesis/addition/combination reaction (pp. 80, 90 KP 8)."
+  },
+  {
+    "id": "c8_science_ch5_6_q243",
+    "qNum": 243,
+    "question": "A chemical reaction in which a single compound breaks down into two or more simpler substances is called a:",
+    "options": [
+      "synthesis reaction",
+      "decomposition reaction",
+      "combustion reaction",
+      "double displacement reaction"
+    ],
+    "answerIndex": 1,
+    "reason": "One compound breaking into two or more simpler substances = decomposition reaction (pp. 81, 90 KP 9)."
+  },
+  {
+    "id": "c8_science_ch5_6_q244",
+    "qNum": 244,
+    "question": "During electrical discharges in the atmosphere, nitrogen combines with oxygen (N₂ + O₂ → 2NO) to produce:",
+    "options": [
+      "nitric oxide (NO)",
+      "ammonia",
+      "carbon dioxide",
+      "nitrous oxide"
+    ],
+    "answerIndex": 0,
+    "reason": "N₂(g) + O₂(g) → 2NO(g) produces nitric oxide (p. 81; PST Bannu/D.I. Khan 2025 #60)."
+  },
+  {
+    "id": "c8_science_ch5_6_q245",
+    "qNum": 245,
+    "question": "When silver chloride (2AgCl) breaks down in sunlight into silver (2Ag) and chlorine (Cl₂), what type of reaction occurs?",
+    "options": [
+      "Displacement reaction",
+      "Synthesis reaction",
+      "Combustion reaction",
+      "Decomposition reaction"
+    ],
+    "answerIndex": 3,
+    "reason": "2AgCl(s) —(sunlight)→ 2Ag(s) + Cl₂(g) is a decomposition reaction (p. 81; PST Malakand P1 2025 #17)."
+  },
+  {
+    "id": "c8_science_ch5_6_q246",
+    "qNum": 246,
+    "question": "Industrial decomposition of limestone (CaCO₃) by heating produces carbon dioxide and _____, a major constituent of cement.",
+    "options": [
+      "sodium chloride (NaCl)",
+      "iron oxide (Fe₂O₃)",
+      "lime (calcium oxide, CaO)",
+      "methane (CH₄)"
+    ],
+    "answerIndex": 2,
+    "reason": "CaCO₃(s) —(heat)→ CaO(s) + CO₂(g); lime (CaO) is a major constituent of cement (p. 81)."
+  },
+  {
+    "id": "c8_science_ch5_6_q247",
+    "qNum": 247,
+    "question": "In the commercial electrolysis of molten sodium chloride (Stop & Check, p. 81), which gas is produced alongside sodium metal?",
+    "options": [
+      "Oxygen gas (O₂)",
+      "Chlorine gas (Cl₂)",
+      "Nitrogen gas (N₂)",
+      "Hydrogen gas (H₂)"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B43: electrolysis of molten NaCl yields Na and Cl₂ (p. 81)."
+  },
+  {
+    "id": "c8_science_ch5_6_q248",
+    "qNum": 248,
+    "question": "Which reaction is an example of a COMBINATION (synthesis) reaction (Ex. B Q viii-b)?",
+    "options": [
+      "C(s) + O₂(g) → CO₂(g)",
+      "NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l)",
+      "CaCO₃(s) → CaO(s) + CO₂(g)",
+      "Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g)"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B35: C + O₂ → CO₂ combines two reactants into one product (pp. 80, 92)."
+  },
+  {
+    "id": "c8_science_ch5_6_q249",
+    "qNum": 249,
+    "question": "Adding hydrogen to vegetable oil in the presence of a catalyst (a synthesis/ hydrogenation reaction) converts it into:",
+    "options": [
+      "vinegar and aspirin",
+      "cement and lime",
+      "silver chloride",
+      "vegetable ghee and margarine"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 81 Do You Know: addition of H₂ to vegetable oil converts it into vegetable ghee and margarine (CT Hazara 2022 #85)."
+  },
+  {
+    "id": "c8_science_ch5_6_q250",
+    "qNum": 250,
+    "question": "The breakdown of ammonia gas (2NH₃(g) ⇌ N₂(g) + 3H₂(g)) is an example of:",
+    "options": [
+      "a combustion reaction",
+      "a double displacement reaction",
+      "a decomposition reaction",
+      "a synthesis reaction"
+    ],
+    "answerIndex": 2,
+    "reason": "2NH₃ ⇌ N₂ + 3H₂ is given as a decomposition example on p. 81."
+  },
+  {
+    "id": "c8_science_ch5_6_q251",
+    "qNum": 251,
+    "question": "What are two other names used on p. 80 for a synthesis reaction?",
+    "options": [
+      "Combustion and rusting",
+      "Addition reaction and combination reaction",
+      "Decomposition and electrolysis",
+      "Precipitation and neutralization"
+    ],
+    "answerIndex": 1,
+    "reason": "Synthesis reaction is also called addition or combination reaction (p. 80)."
+  },
+  {
+    "id": "c8_science_ch5_6_q252",
+    "qNum": 252,
+    "question": "What energy source drives the decomposition of silver chloride (2AgCl → 2Ag + Cl₂)?",
+    "options": [
+      "Sunlight",
+      "Freezing",
+      "Magnetic field",
+      "Sound waves"
+    ],
+    "answerIndex": 0,
+    "reason": "2AgCl(s) —(sunlight)→ 2Ag(s) + Cl₂(g) (p. 81)."
+  },
+  {
+    "id": "c8_science_ch5_6_q253",
+    "qNum": 253,
+    "question": "How are synthesis and decomposition reactions related to each other?",
+    "options": [
+      "Both always produce CO₂ and water",
+      "Both exchange two ions between two compounds",
+      "Both always require sunlight",
+      "They are opposites: synthesis builds 1 compound from 2+ substances, while decomposition breaks 1 compound into 2+ simpler substances"
+    ],
+    "answerIndex": 3,
+    "reason": "Synthesis (2+ → 1) is the exact reverse of decomposition (1 → 2+) (pp. 80–81, 90 KP 8–9)."
+  },
+  {
+    "id": "c8_science_ch5_6_q254",
+    "qNum": 254,
+    "question": "What is the chemical formula of limestone, which decomposes on heating to produce lime?",
+    "options": [
+      "NaHCO₃",
+      "CaO",
+      "CaCO₃",
+      "Na₂CO₃"
+    ],
+    "answerIndex": 2,
+    "reason": "Limestone is CaCO₃; lime is CaO (p. 81)."
+  },
+  {
+    "id": "c8_science_ch5_6_q255",
+    "qNum": 255,
+    "question": "Which reaction represents synthesis of nitric oxide during lightning?",
+    "options": [
+      "2NH₃(g) → N₂(g) + 3H₂(g)",
+      "N₂(g) + O₂(g) → 2NO(g)",
+      "2AgCl(s) → 2Ag(s) + Cl₂(g)",
+      "CaCO₃(s) → CaO(s) + CO₂(g)"
+    ],
+    "answerIndex": 1,
+    "reason": "N₂(g) + O₂(g) → 2NO(g) (p. 81)."
+  },
+  {
+    "id": "c8_science_ch5_6_q256",
+    "qNum": 256,
+    "question": "The reaction between magnesium and hydrochloric acid is: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g). Which substance indicates the reaction has taken place?",
+    "options": [
+      "Mg",
+      "HCl",
+      "H₂",
+      "MgCl₂"
+    ],
+    "answerIndex": 2,
+    "reason": "Emission of hydrogen gas (H₂) bubbles visibly indicates the reaction (p. 91 Ex. A Q4; CT Malakand P1 2025 #14)."
+  },
+  {
+    "id": "c8_science_ch5_6_q257",
+    "qNum": 257,
+    "question": "What is a double displacement reaction, and which equation is a textbook example (Ex. B Q vii)?",
+    "options": [
+      "Two atoms or groups exchange places; e.g., AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)",
+      "Two elements combine; e.g., C + O₂ → CO₂",
+      "One compound breaks down; e.g., CaCO₃ → CaO + CO₂",
+      "One element replaces another; e.g., Zn + H₂SO₄ → ZnSO₄ + H₂"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. B Q vii & p. 82: double displacement exchanges two atoms/groups (AgNO₃ + NaCl or NaOH + HCl)."
+  },
+  {
+    "id": "c8_science_ch5_6_q258",
+    "qNum": 258,
+    "question": "A chemical reaction in which a more reactive element takes the place of a less reactive element in a compound is called a:",
+    "options": [
+      "synthesis reaction",
+      "decomposition reaction",
+      "displacement reaction",
+      "combustion reaction"
+    ],
+    "answerIndex": 2,
+    "reason": "More reactive element replacing less reactive element = displacement reaction (pp. 82, 90 KP 10)."
+  },
+  {
+    "id": "c8_science_ch5_6_q259",
+    "qNum": 259,
+    "question": "Which gas is released when zinc (Zn) displaces hydrogen from sulphuric acid (H₂SO₄)?",
+    "options": [
+      "Carbon dioxide (CO₂)",
+      "Hydrogen (H₂)",
+      "Chlorine (Cl₂)",
+      "Oxygen (O₂)"
+    ],
+    "answerIndex": 1,
+    "reason": "Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g) (p. 82; CT Mardan 2025 #107/#10)."
+  },
+  {
+    "id": "c8_science_ch5_6_q260",
+    "qNum": 260,
+    "question": "Iron can be extracted from iron oxide (Fe₂O₃) by heating with coke (carbon) in which displacement reaction?",
+    "options": [
+      "2Fe₂O₃(s) + 3C(s) → 4Fe(s) + 3CO₂(g)",
+      "NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l)",
+      "4Fe(s) + 3O₂(g) → 2Fe₂O₃(s)",
+      "Fe(s) + H₂SO₄(aq) → FeSO₄(aq) + H₂(g)"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 82 prints 2Fe₂O₃(s) + 3C(s) → 4Fe(s) + 3CO₂(g)."
+  },
+  {
+    "id": "c8_science_ch5_6_q261",
+    "qNum": 261,
+    "question": "A chemical reaction between substances and oxygen in which CO₂, heat, and light (flame) are generated is called a:",
+    "options": [
+      "double displacement reaction",
+      "decomposition reaction",
+      "precipitation reaction",
+      "combustion reaction"
+    ],
+    "answerIndex": 3,
+    "reason": "Combustion reacts substances with oxygen to generate CO₂, heat, and light (p. 82)."
+  },
+  {
+    "id": "c8_science_ch5_6_q262",
+    "qNum": 262,
+    "question": "The reaction Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g) is an example of which type of reaction?",
+    "options": [
+      "Combustion reaction",
+      "Synthesis reaction",
+      "Displacement reaction",
+      "Decomposition reaction"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B26: more reactive Mg displaces H from HCl (pp. 82, 91)."
+  },
+  {
+    "id": "c8_science_ch5_6_q263",
+    "qNum": 263,
+    "question": "In the general pattern AB + C → A + BC, what type of chemical reaction is represented?",
+    "options": [
+      "Decomposition reaction",
+      "Single displacement reaction",
+      "Double displacement reaction",
+      "Synthesis reaction"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B35: AB + C → A + BC is single displacement (p. 82; CT D.I. Khan 2022 #68)."
+  },
+  {
+    "id": "c8_science_ch5_6_q264",
+    "qNum": 264,
+    "question": "The neutralization reaction NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l) is classified on p. 82 as a:",
+    "options": [
+      "double displacement reaction",
+      "synthesis reaction",
+      "decomposition reaction",
+      "combustion reaction"
+    ],
+    "answerIndex": 0,
+    "reason": "NaOH + HCl → NaCl + H₂O is given as a double displacement example (p. 82)."
+  },
+  {
+    "id": "c8_science_ch5_6_q265",
+    "qNum": 265,
+    "question": "When silver nitrate (AgNO₃) solution is added to sodium chloride (NaCl) solution, which two new compounds form?",
+    "options": [
+      "Sodium hydroxide and water",
+      "Silver sulphate and hydrochloric acid",
+      "Silver oxide and chlorine gas",
+      "Silver chloride (AgCl) and sodium nitrate (NaNO₃)"
+    ],
+    "answerIndex": 3,
+    "reason": "AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq) (p. 82)."
+  },
+  {
+    "id": "c8_science_ch5_6_q266",
+    "qNum": 266,
+    "question": "In Pakistan, methane (CH₄) burned in combustion reactions is commonly known on p. 82 as:",
+    "options": [
+      "neon gas",
+      "water gas",
+      "sui gas",
+      "laughing gas"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 82 prints 'Burning of methane (sui gas) is a combustion reaction'."
+  },
+  {
+    "id": "c8_science_ch5_6_q267",
+    "qNum": 267,
+    "question": "In combustion reactions, light is emitted in the form of a:",
+    "options": [
+      "precipitate",
+      "flame",
+      "crystal",
+      "frost"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 82: light is emitted in the form of flame."
+  },
+  {
+    "id": "c8_science_ch5_6_q268",
+    "qNum": 268,
+    "question": "What distinguishes a displacement reaction from a double displacement reaction?",
+    "options": [
+      "In displacement, 1 more reactive element replaces a less reactive element; in double displacement, 2 atoms/groups exchange places",
+      "Double displacement involves only 1 reactant",
+      "Displacement occurs only in noble gases",
+      "Displacement always needs sunlight; double displacement always makes a flame"
+    ],
+    "answerIndex": 0,
+    "reason": "Displacement = 1 element replaces another; double displacement = 2 atoms/groups swap places (p. 82)."
+  },
+  {
+    "id": "c8_science_ch5_6_q269",
+    "qNum": 269,
+    "question": "In the extraction of iron (2Fe₂O₃ + 3C → 4Fe + 3CO₂), what form of carbon is used to displace iron?",
+    "options": [
+      "Aspirin",
+      "Diamond",
+      "Butyric acid",
+      "Coke (carbon)"
+    ],
+    "answerIndex": 3,
+    "reason": "Iron is extracted from Fe₂O₃ by heating with Coke (Carbon) (p. 82)."
+  },
+  {
+    "id": "c8_science_ch5_6_q270",
+    "qNum": 270,
+    "question": "In AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq), which product forms as an insoluble solid precipitate?",
+    "options": [
+      "Sodium nitrate, NaNO₃(aq)",
+      "Sodium chloride, NaCl(aq)",
+      "Silver chloride, AgCl(s)",
+      "Silver nitrate, AgNO₃(aq)"
+    ],
+    "answerIndex": 2,
+    "reason": "AgCl(s) is marked solid (s) precipitate (p. 82)."
+  },
+  {
+    "id": "c8_science_ch5_6_q271",
+    "qNum": 271,
+    "question": "In Activity 6.4, adding one spoon of calcium chloride and one spoon of magnesium sulphate to 50 cm³ of water causes the thermometer reading to:",
+    "options": [
+      "stay constant at 0 °C",
+      "rise, showing an exothermic reaction",
+      "boil the glass rod",
+      "drop, showing an endothermic reaction"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 6.4 (pp. 84–85): thermometer shows a rise in temperature → exothermic reaction."
+  },
+  {
+    "id": "c8_science_ch5_6_q272",
+    "qNum": 272,
+    "question": "In Ex. D Q iv, Beaker A's temperature changes from 25 °C to 40 °C while Beaker B's changes from 25 °C to 20 °C. Which is exothermic and what is its temperature change?",
+    "options": [
+      "Beaker A is exothermic (+15 °C rise)",
+      "Beaker A is endothermic (+15 °C)",
+      "Beaker B is exothermic (−5 °C drop)",
+      "Both are endothermic"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. D Q iv (p. 92): Beaker A rises +15 °C (exothermic); Beaker B drops −5 °C (endothermic)."
+  },
+  {
+    "id": "c8_science_ch5_6_q273",
+    "qNum": 273,
+    "question": "A chemical reaction that evolves heat or light into its surroundings is called an:",
+    "options": [
+      "endothermic reaction",
+      "electrolysis reaction",
+      "precipitation reaction",
+      "exothermic reaction"
+    ],
+    "answerIndex": 3,
+    "reason": "Exothermic (Greek exo = evolve, therm = heat) evolves heat or light (pp. 83, 90 KP 12)."
+  },
+  {
+    "id": "c8_science_ch5_6_q274",
+    "qNum": 274,
+    "question": "In every cell of our body, glucose reacts with oxygen (C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O) to release energy for life functions. This respiration process is:",
+    "options": [
+      "a decomposition of limestone",
+      "a physical change",
+      "an exothermic reaction",
+      "an endothermic reaction"
+    ],
+    "answerIndex": 2,
+    "reason": "Cellular respiration is an exothermic reaction releasing energy and keeping the body warm (p. 85; PST Hazara 2022 #176)."
+  },
+  {
+    "id": "c8_science_ch5_6_q275",
+    "qNum": 275,
+    "question": "What does LPG stand for in the exothermic fuels section on p. 85?",
+    "options": [
+      "Liquid phosphorus gas",
+      "Liquefied petroleum gas",
+      "Low pressure gas",
+      "Light propane gel"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 85 defines LPG as liquefied petroleum gas."
+  },
+  {
+    "id": "c8_science_ch5_6_q276",
+    "qNum": 276,
+    "question": "Batteries powering cell phones, laptops, car starters, flashlights, and heart pacers rely on:",
+    "options": [
+      "exothermic reactions",
+      "endothermic reactions",
+      "photosynthesis",
+      "ozone decomposition"
+    ],
+    "answerIndex": 0,
+    "reason": "An exothermic reaction keeps batteries functioning (p. 85 Fig. 6.7)."
+  },
+  {
+    "id": "c8_science_ch5_6_q277",
+    "qNum": 277,
+    "question": "Which two salts are dissolved in 50 cm³ of water in Activity 6.4 to demonstrate an exothermic temperature rise?",
+    "options": [
+      "Baking soda and citric acid",
+      "Potassium chlorate and starch",
+      "Sodium chloride and silver nitrate",
+      "Calcium chloride and magnesium sulphate"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B44: Activity 6.4 uses calcium chloride and magnesium sulphate in water (p. 84)."
+  },
+  {
+    "id": "c8_science_ch5_6_q278",
+    "qNum": 278,
+    "question": "If a reaction raises the temperature of water in a beaker from 22 °C to 34 °C, the temperature change is and the reaction is _____. _____",
+    "options": [
+      "0 °C; neutral",
+      "−12 °C; endothermic",
+      "+12 °C; exothermic",
+      "+56 °C; endothermic"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B40: 34 − 22 = +12 °C rise → heat evolved → exothermic (p. 92)."
+  },
+  {
+    "id": "c8_science_ch5_6_q279",
+    "qNum": 279,
+    "question": "In Ex. D Q iii, which two processes are classified as EXOTHERMIC reactions?",
+    "options": [
+      "Decomposition and Baking soda + vinegar",
+      "Combustion and Neutralization",
+      "Photosynthesis and Water electrolysis",
+      "Baking cake and Instant cold packs"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B39: combustion and neutralization evolve heat (exothermic) (pp. 83, 92)."
+  },
+  {
+    "id": "c8_science_ch5_6_q280",
+    "qNum": 280,
+    "question": "From which language is the word 'exothermic' derived, and what do 'exo' and 'therm' mean?",
+    "options": [
+      "Greek; exo = evolve, therm = heat",
+      "Arabic; exo = light, therm = flame",
+      "French; exo = bond, therm = energy",
+      "Latin; exo = absorb, therm = cold"
+    ],
+    "answerIndex": 0,
+    "reason": "Exothermic is a Greek word: exo = evolve, therm = heat (p. 83)."
+  },
+  {
+    "id": "c8_science_ch5_6_q281",
+    "qNum": 281,
+    "question": "In Figure 6.3 (Exothermic Reaction), arrows pointing OUTWARD from the flask represent:",
+    "options": [
+      "water freezing",
+      "heat being absorbed from the surroundings",
+      "gas entering the flask",
+      "heat being released into the surroundings"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 6.3 shows outward heat arrows for exothermic reactions (p. 83)."
+  },
+  {
+    "id": "c8_science_ch5_6_q282",
+    "qNum": 282,
+    "question": "Which of the following reactions is NOT an exothermic reaction?",
+    "options": [
+      "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)",
+      "2H₂(g) + O₂(g) → 2H₂O(l)",
+      "CaCO₃(s) → CaO(s) + CO₂(g)",
+      "C(s) + O₂(g) → CO₂(g)"
+    ],
+    "answerIndex": 2,
+    "reason": "CaCO₃ decomposition is endothermic; the other three are exothermic (p. 83; PET 27-04-2025 #60)."
+  },
+  {
+    "id": "c8_science_ch5_6_q283",
+    "qNum": 283,
+    "question": "How do exothermic reactions differ from endothermic reactions in their need for an external energy source?",
+    "options": [
+      "Endothermic reactions never need any energy",
+      "Exothermic reactions may need an initial energy source to start but then continue on their own; endothermic reactions need a continuous energy source",
+      "Neither type involves energy",
+      "Exothermic reactions need continuous heating forever"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 83 explicitly contrasts continuous energy supply (endothermic) vs. self-sustaining after start (exothermic)."
+  },
+  {
+    "id": "c8_science_ch5_6_q284",
+    "qNum": 284,
+    "question": "All of the following are daily-life uses of burning fuels (coal, natural gas, LPG) listed on p. 85 EXCEPT:",
+    "options": [
+      "cooling sprained muscles in instant cold packs",
+      "driving vehicles and generating electricity",
+      "cooking food and boiling water",
+      "warming homes during winter"
+    ],
+    "answerIndex": 0,
+    "reason": "Instant cold packs use endothermic reactions, not fuel combustion (pp. 85–86)."
+  },
+  {
+    "id": "c8_science_ch5_6_q285",
+    "qNum": 285,
+    "question": "Besides powering cell phones and laptops, p. 85 notes batteries (exothermic reactions) are used in medical devices such as:",
+    "options": [
+      "stethoscopes",
+      "thermometers",
+      "wooden splints",
+      "heart pacers"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 85 lists heart pacers, flashlights, toys, electronic calculators, and car engines."
+  },
+  {
+    "id": "c8_science_ch5_6_q286",
+    "qNum": 286,
+    "question": "Photosynthesis in green plants is",
+    "options": [
+      "synthesis.",
+      "decomposition.",
+      "combustion.",
+      "endothermic."
+    ],
+    "answerIndex": 3,
+    "reason": "Page 83 explicitly states 'photosynthesis, is a natural endothermic reaction' → endothermic (p. 90 Ex. A Q3)."
+  },
+  {
+    "id": "c8_science_ch5_6_q287",
+    "qNum": 287,
+    "question": "An endothermic reaction occurs when",
+    "options": [
+      "carbon burns in air.",
+      "electrical discharges in the atmosphere nitrogen combines with oxygen.",
+      "natural gas burns in air.",
+      "hydrogen combines with oxygen to form water."
+    ],
+    "answerIndex": 1,
+    "reason": "N₂ + O₂ → 2NO during atmospheric electrical discharges absorbs energy (endothermic); the other three burn exothermically (p. 91 Ex. A Q6)."
+  },
+  {
+    "id": "c8_science_ch5_6_q288",
+    "qNum": 288,
+    "question": "In Activity 6.3, mixing 50 cm³ of vinegar with half a spoon of baking soda causes the thermometer temperature to:",
+    "options": [
+      "decrease, proving the reaction is endothermic",
+      "increase, proving the reaction is exothermic",
+      "stay unchanged",
+      "ignite into flame"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 6.3 (p. 84) & Ex. D Q iii (p. 92): vinegar + baking soda lowers temperature (endothermic)."
+  },
+  {
+    "id": "c8_science_ch5_6_q289",
+    "qNum": 289,
+    "question": "A chemical reaction that absorbs energy (heat) from its surroundings is called an:",
+    "options": [
+      "combustion reaction",
+      "neutralization reaction",
+      "exothermic reaction",
+      "endothermic reaction"
+    ],
+    "answerIndex": 3,
+    "reason": "Endothermic (Greek endo = absorb, therm = heat) absorbs energy from surroundings (pp. 83, 90 KP 13)."
+  },
+  {
+    "id": "c8_science_ch5_6_q290",
+    "qNum": 290,
+    "question": "At what temperature is limestone (CaCO₃) heated to decompose endothermically into CaO and CO₂?",
+    "options": [
+      "0 °C",
+      "100 °C",
+      "1000 °C",
+      "25 °C"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 83 states limestone decomposes when heated at 1000 °C: CaCO₃ + heat → CaO + CO₂ (CT Peshawar 2025 #73)."
+  },
+  {
+    "id": "c8_science_ch5_6_q291",
+    "qNum": 291,
+    "question": "In the upper atmosphere, ozone (O₃) protects life by absorbing harmful UV rays in which natural endothermic reaction?",
+    "options": [
+      "3O₂(g) → 2O₃(g) + heat",
+      "2O₃(g) —(Ultraviolet Light)→ 3O₂(g)",
+      "2H₂O(l) → 2H₂(g) + O₂(g)",
+      "C(s) + O₂(g) → CO₂(g)"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 83 prints 2O₃(g) —(Ultraviolet Light)→ 3O₂(g) as a vital natural endothermic reaction."
+  },
+  {
+    "id": "c8_science_ch5_6_q292",
+    "qNum": 292,
+    "question": "Sherbet sweets give a cool, fizzy, refreshing feeling in the mouth because they contain a mixture of dry:",
+    "options": [
+      "citric acid and sodium hydrogen carbonate (reacting endothermically in saliva)",
+      "sodium hydroxide and copper sulphate",
+      "methane and oxygen",
+      "calcium chloride and magnesium sulphate"
+    ],
+    "answerIndex": 0,
+    "reason": "Sherbet sweets contain dry citric acid + NaHCO₃ reacting endothermically in saliva (p. 85)."
+  },
+  {
+    "id": "c8_science_ch5_6_q293",
+    "qNum": 293,
+    "question": "What is the balanced equation for photosynthesis—the natural endothermic reaction producing food and oxygen?",
+    "options": [
+      "2H₂O → 2H₂ + O₂",
+      "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O",
+      "CO₂ + H₂O → CH₄ + O₂",
+      "6CO₂(g) + 6H₂O(l) → C₆H₁₂O₆(aq) + 6O₂(g)"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B25: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ occurs only in sunlight (p. 83)."
+  },
+  {
+    "id": "c8_science_ch5_6_q294",
+    "qNum": 294,
+    "question": "Passing electricity through water to decompose it (2H₂O(l) → 2H₂(g) + O₂(g)) is an example of:",
+    "options": [
+      "an exothermic reaction",
+      "a combustion reaction",
+      "an endothermic reaction",
+      "a synthesis reaction"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B28: electrolysis of water absorbs electrical energy (endothermic) (p. 83)."
+  },
+  {
+    "id": "c8_science_ch5_6_q295",
+    "qNum": 295,
+    "question": "Which daily-life pair consists exclusively of ENDOTHERMIC reactions from p. 86 (Ex. B Q ix-b)?",
+    "options": [
+      "Cellular respiration and burning coal",
+      "Baking a cake and activating an instant cold pack",
+      "Dissolving CaCl₂ and lighting a matchstick",
+      "Burning LPG and running a car battery"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B35: baking cake (Fig. 6.8), instant cold packs (Fig. 6.9), and photosynthesis are endothermic (p. 86)."
+  },
+  {
+    "id": "c8_science_ch5_6_q296",
+    "qNum": 296,
+    "question": "How does an instant cold pack reduce swelling and pain in muscle sprains and strains?",
+    "options": [
+      "Kneading breaks an inner partition so two ingredients mix and undergo an endothermic reaction, dropping the temperature",
+      "It releases heat into the injury",
+      "It burns LPG inside the pack",
+      "It generates an electric current"
+    ],
+    "answerIndex": 0,
+    "reason": "Instant cold packs mix two separated ingredients to create a cooling endothermic reaction (p. 86)."
+  },
+  {
+    "id": "c8_science_ch5_6_q297",
+    "qNum": 297,
+    "question": "When cake dough is heated in an oven, an reaction occurs, absorbing heat to _____ turn the dough fluffy.",
+    "options": [
+      "exothermic",
+      "electrolysis",
+      "displacement",
+      "endothermic"
+    ],
+    "answerIndex": 3,
+    "reason": "Baking cake is an endothermic chemical change (p. 86 Fig. 6.8; CT Hazara 2025 #28)."
+  },
+  {
+    "id": "c8_science_ch5_6_q298",
+    "qNum": 298,
+    "question": "In Figure 6.4 (Endothermic Reaction), arrows pointing INWARD toward the flask indicate that:",
+    "options": [
+      "the flask is burning",
+      "precipitate is settling",
+      "heat is absorbed from the surroundings",
+      "heat is released to the surroundings"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 6.4 shows inward heat arrows for endothermic reactions (p. 83)."
+  },
+  {
+    "id": "c8_science_ch5_6_q299",
+    "qNum": 299,
+    "question": "In the word 'endothermic' (Greek origin), 'endo' means and 'therm' means _____. _____",
+    "options": [
+      "to freeze; cold",
+      "to absorb; heat",
+      "to evolve; heat",
+      "to burn; light"
+    ],
+    "answerIndex": 1,
+    "reason": "Endo = to absorb; therm = heat (p. 83)."
+  },
+  {
+    "id": "c8_science_ch5_6_q300",
+    "qNum": 300,
+    "question": "In Activity 6.3, how long is the thermometer suspended in 50 cm³ of vinegar before recording the initial temperature?",
+    "options": [
+      "Five minutes",
+      "One second",
+      "Two hours",
+      "One day"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 6.3 procedure: suspend thermometer in 50 cm³ vinegar for 5 minutes before recording initial temperature (p. 84)."
+  },
+  {
+    "id": "c8_science_ch5_6_q301",
+    "qNum": 301,
+    "question": "Element X is in Group IA and Element Y is in Group VIIA (Ex. D Q ii). What type of bond forms between them, and how?",
+    "options": [
+      "No bond forms because both are noble gases",
+      "Ionic bond: Y loses 7 electrons to X",
+      "Covalent bond: X and Y share 3 pairs of electrons",
+      "Ionic bond: X loses 1 electron to form X⁺ and Y gains 1 electron to form Y⁻"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. D Q ii (p. 92): Group IA metal loses 1 e⁻ (X⁺) and Group VIIA non-metal gains 1 e⁻ (Y⁻) → ionic bond."
+  },
+  {
+    "id": "c8_science_ch5_6_q302",
+    "qNum": 302,
+    "question": "In forming magnesium oxide (MgO, where Mg=12 and O=8, Ex. B Q v), how are electrons transferred?",
+    "options": [
+      "Mg loses 1 electron and O gains 1 electron",
+      "Oxygen loses 2 electrons to Magnesium",
+      "Magnesium (2,8,2) loses 2 electrons to Oxygen (2,6), forming Mg²⁺ and O²⁻ ions",
+      "Mg and O share 1 pair of electrons"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. B Q v (p. 91): Mg (2,8,2) transfers 2 valence e⁻ to O (2,6) → Mg²⁺ (2,8) and O²⁻ (2,8)."
+  },
+  {
+    "id": "c8_science_ch5_6_q303",
+    "qNum": 303,
+    "question": "How is an ionic bond formed between sodium (Z=11) and chlorine (Z=17) in NaCl?",
+    "options": [
+      "Sodium and chlorine mutually share 2 pairs of electrons",
+      "Sodium transfers its 1 valence electron to chlorine, forming Na⁺ and Cl⁻ held by strong electrostatic forces",
+      "Chlorine transfers 7 electrons to sodium",
+      "Both atoms lose all their electrons"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. C Q1 & p. 87: Na (2,8,1) transfers 1 e⁻ to Cl (2,8,7) → Na⁺ (2,8) and Cl⁻ (2,8,8) attract electrostatically."
+  },
+  {
+    "id": "c8_science_ch5_6_q304",
+    "qNum": 304,
+    "question": "The forces of attraction that hold atoms together in substances are called:",
+    "options": [
+      "chemical bonds",
+      "frictional forces",
+      "magnetic poles",
+      "gravitational forces"
+    ],
+    "answerIndex": 0,
+    "reason": "Forces of attraction holding atoms together in substances are chemical bonds (p. 86)."
+  },
+  {
+    "id": "c8_science_ch5_6_q305",
+    "qNum": 305,
+    "question": "Why do atoms other than noble gases tend to gain, lose, or share electrons?",
+    "options": [
+      "To lose all shells",
+      "To destroy their nuclei",
+      "To become radioactive",
+      "To acquire the complete valence-shell electronic configuration of the nearest noble gas"
+    ],
+    "answerIndex": 3,
+    "reason": "Atoms gain, lose, or share electrons to acquire the electronic configuration of the next/nearest noble gas (p. 86)."
+  },
+  {
+    "id": "c8_science_ch5_6_q306",
+    "qNum": 306,
+    "question": "The electrostatic force of attraction that binds oppositely charged ions together is called an:",
+    "options": [
+      "covalent bond",
+      "hydrogen bond",
+      "ionic bond",
+      "metallic lustre"
+    ],
+    "answerIndex": 2,
+    "reason": "Force of attraction binding oppositely charged ions = ionic bond (pp. 87, 90 KP 14)."
+  },
+  {
+    "id": "c8_science_ch5_6_q307",
+    "qNum": 307,
+    "question": "In ionic bond formation, metal atoms lose electrons to form while non-metal _____ atoms gain electrons to form _____.",
+    "options": [
+      "neutrons; protons",
+      "cations (positive ions); anions (negative ions)",
+      "noble gases; halogens",
+      "anions; cations"
+    ],
+    "answerIndex": 1,
+    "reason": "Metals lose electrons → cations (+); non-metals gain electrons → anions (−) (p. 87; PST Mardan 2022 #128)."
+  },
+  {
+    "id": "c8_science_ch5_6_q308",
+    "qNum": 308,
+    "question": "Potassium (Group IA) reacts with Fluorine (Group VIIA) to form KF. What type of bond is present in KF?",
+    "options": [
+      "Ionic bond",
+      "Triple covalent bond",
+      "Single covalent bond",
+      "Double covalent bond"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B38: Group IA metal + Group VIIA non-metal → electron transfer → ionic bond (pp. 87, 92)."
+  },
+  {
+    "id": "c8_science_ch5_6_q309",
+    "qNum": 309,
+    "question": "After forming Na⁺ and Cl⁻ ions in NaCl, how many electrons are in the outermost shell of EACH ion?",
+    "options": [
+      "1 in Na⁺ and 7 in Cl⁻",
+      "2 in Na⁺ and 8 in Cl⁻",
+      "8 in Na⁺ and 18 in Cl⁻",
+      "8 electrons in both Na⁺ (2,8) and Cl⁻ (2,8,8)"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B34: Na⁺ has 2,8 (Ne config) and Cl⁻ has 2,8,8 (Ar config)—both have 8 outer electrons (p. 87)."
+  },
+  {
+    "id": "c8_science_ch5_6_q310",
+    "qNum": 310,
+    "question": "Ionic compounds are typically formed when:",
+    "options": [
+      "two identical non-metal atoms share electrons",
+      "water evaporates",
+      "metals combine with non-metals",
+      "two noble gases collide"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B36: ionic bonds occur in compounds combining metals with non-metals (p. 87)."
+  },
+  {
+    "id": "c8_science_ch5_6_q311",
+    "qNum": 311,
+    "question": "How many valence electrons give Helium its complete, unreactive shell compared with Neon and Argon?",
+    "options": [
+      "Helium has 0 electrons",
+      "Helium has 2 in K shell; Neon and Argon have 8 in their valence shell",
+      "All noble gases have 2 valence electrons",
+      "Helium has 8; Neon has 2"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 86: Helium has 2 electrons in K shell; other noble gases have 8 electrons in valence shell."
+  },
+  {
+    "id": "c8_science_ch5_6_q312",
+    "qNum": 312,
+    "question": "What are the two main types of chemical bonds listed on p. 87?",
+    "options": [
+      "Ionic bonds and covalent bonds",
+      "Thermal bonds and nuclear bonds",
+      "Magnetic bonds and elastic bonds",
+      "Gravitational bonds and ionic bonds"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 87 lists 1. Ionic bonds and 2. Covalent bonds."
+  },
+  {
+    "id": "c8_science_ch5_6_q313",
+    "qNum": 313,
+    "question": "Which diagram method is used on p. 87 to show valence electron transfer between Na and Cl?",
+    "options": [
+      "Distance-time graphs",
+      "Bar charts",
+      "Food web diagrams",
+      "Electron-dot and electron-cross structures"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 87 represents NaCl formation using electron-dot and electron-cross structures."
+  },
+  {
+    "id": "c8_science_ch5_6_q314",
+    "qNum": 314,
+    "question": "What type of force pulls Na⁺ and Cl⁻ ions tightly together in solid sodium chloride?",
+    "options": [
+      "Friction",
+      "Weak gravitational forces",
+      "Strong electrostatic forces",
+      "Air pressure"
+    ],
+    "answerIndex": 2,
+    "reason": "Oppositely charged ions are pulled together by strong electrostatic forces (p. 87)."
+  },
+  {
+    "id": "c8_science_ch5_6_q315",
+    "qNum": 315,
+    "question": "In NaCl formation, which nearest noble gas configurations do Na⁺ (10 e⁻) and Cl⁻ (18 e⁻) achieve respectively?",
+    "options": [
+      "Helium (2) and Neon (2,8)",
+      "Neon (2,8) and Argon (2,8,8)",
+      "Argon (2,8,8) and Helium (2)",
+      "Both achieve Helium (2)"
+    ],
+    "answerIndex": 1,
+    "reason": "Na⁺ (2,8) matches Neon; Cl⁻ (2,8,8) matches Argon (p. 87)."
+  },
+  {
+    "id": "c8_science_ch5_6_q316",
+    "qNum": 316,
+    "question": "Which of the following group contains alkali metals?",
+    "options": [
+      "II A",
+      "III A",
+      "VII A",
+      "I A"
+    ],
+    "answerIndex": 3,
+    "reason": "Group I A contains alkali metals (p. 90 Ex. A Q1; printed in Unit 6 Assessment )."
+  },
+  {
+    "id": "c8_science_ch5_6_q317",
+    "qNum": 317,
+    "question": "According to the Ionic Compounds table on p. 88, which ionic compound is an ingredient in toothpaste?",
+    "options": [
+      "Sodium carbonate (Na₂CO₃)",
+      "Sodium hydroxide (NaOH)",
+      "Calcium carbonate (CaCO₃)",
+      "Sodium fluoride (NaF)"
+    ],
+    "answerIndex": 3,
+    "reason": "Table p. 88: NaF (Sodium fluoride) = ingredient in toothpaste."
+  },
+  {
+    "id": "c8_science_ch5_6_q318",
+    "qNum": 318,
+    "question": "Which ionic compound is listed on p. 88 as used for baking soda and as an antacid?",
+    "options": [
+      "Sodium chloride (NaCl)",
+      "Sodium fluoride (NaF)",
+      "Sodium hydrogen carbonate (NaHCO₃)",
+      "Sodium hydroxide (NaOH)"
+    ],
+    "answerIndex": 2,
+    "reason": "Table p. 88: NaHCO₃ (Sodium hydrogen carbonate) = baking soda & antacid (CT D.I. Khan 2022 #63)."
+  },
+  {
+    "id": "c8_science_ch5_6_q319",
+    "qNum": 319,
+    "question": "Which ionic compound on p. 88 is used in making drain cleaner and soap?",
+    "options": [
+      "Sodium fluoride (NaF)",
+      "Sodium hydroxide (NaOH)",
+      "Calcium carbonate (CaCO₃)",
+      "Sodium chloride (NaCl)"
+    ],
+    "answerIndex": 1,
+    "reason": "Table p. 88: NaOH (Sodium hydroxide) = making drain cleaner and soap."
+  },
+  {
+    "id": "c8_science_ch5_6_q320",
+    "qNum": 320,
+    "question": "According to the p. 88 table, calcium carbonate (CaCO₃) is used in making:",
+    "options": [
+      "cement, lime, and carbon dioxide",
+      "aspirin and vinegar",
+      "toothpaste and soap",
+      "ordinary table salt"
+    ],
+    "answerIndex": 0,
+    "reason": "Table p. 88: CaCO₃ = making cement, lime, and carbon dioxide."
+  },
+  {
+    "id": "c8_science_ch5_6_q321",
+    "qNum": 321,
+    "question": "Sodium carbonate (Na₂CO₃) is listed on p. 88 as an ingredient in:",
+    "options": [
+      "toothpaste",
+      "aspirin tablets",
+      "salad seasoning",
+      "cleaning agents"
+    ],
+    "answerIndex": 3,
+    "reason": "Table p. 88: Na₂CO₃ (Sodium carbonate) = ingredient in cleaning agents."
+  },
+  {
+    "id": "c8_science_ch5_6_q322",
+    "qNum": 322,
+    "question": "Most of the everyday ionic compounds on p. 88 (NaCl, NaF, NaHCO₃, Na₂CO₃, NaOH) contain Sodium (Na), which belongs to:",
+    "options": [
+      "Group VIIA (halogens)",
+      "Group 0 (noble gases)",
+      "Group IA (alkali metals)",
+      "Group IIA (alkaline earth metals)"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B23: Na is a Group IA alkali metal forming Na⁺ in ionic compounds (pp. 88, 90)."
+  },
+  {
+    "id": "c8_science_ch5_6_q323",
+    "qNum": 323,
+    "question": "What is the everyday use of sodium chloride (NaCl) listed on p. 88?",
+    "options": [
+      "Toothpaste fluoride",
+      "Ordinary table or common salt",
+      "Drain cleaner",
+      "Cement production"
+    ],
+    "answerIndex": 1,
+    "reason": "Table p. 88: NaCl = ordinary table or common salt."
+  },
+  {
+    "id": "c8_science_ch5_6_q324",
+    "qNum": 324,
+    "question": "Which formula–name pair from the p. 88 Ionic Compounds table is CORRECT?",
+    "options": [
+      "NaHCO₃ — Sodium hydrogen carbonate; Na₂CO₃ — Sodium carbonate",
+      "Na₂CO₃ — Baking soda; NaF — Table salt",
+      "NaOH — Calcium carbonate; CaCO₃ — Drain cleaner",
+      "NaCl — Toothpaste; NaF — Soap"
+    ],
+    "answerIndex": 0,
+    "reason": "NaHCO₃ = sodium hydrogen carbonate; Na₂CO₃ = sodium carbonate (p. 88)."
+  },
+  {
+    "id": "c8_science_ch5_6_q325",
+    "qNum": 325,
+    "question": "What is the chemical formula of sodium hydroxide (used in drain cleaner and soap)?",
+    "options": [
+      "NaCl",
+      "Na₂CO₃",
+      "NaF",
+      "NaOH"
+    ],
+    "answerIndex": 3,
+    "reason": "Sodium hydroxide = NaOH (p. 88)."
+  },
+  {
+    "id": "c8_science_ch5_6_q326",
+    "qNum": 326,
+    "question": "What is the chemical formula of sodium carbonate (used in cleaning agents)?",
+    "options": [
+      "NaOH",
+      "NaHCO₃",
+      "Na₂CO₃",
+      "CaCO₃"
+    ],
+    "answerIndex": 2,
+    "reason": "Sodium carbonate = Na₂CO₃ (p. 88)."
+  },
+  {
+    "id": "c8_science_ch5_6_q327",
+    "qNum": 327,
+    "question": "Which of the following is NOT listed in the 'Some ionic compounds used in everyday life' table on p. 88?",
+    "options": [
+      "Sodium fluoride (NaF)",
+      "Glucose (C₆H₁₂O₆)",
+      "Sodium carbonate (Na₂CO₃)",
+      "Calcium carbonate (CaCO₃)"
+    ],
+    "answerIndex": 1,
+    "reason": "Glucose (C₆H₁₂O₆) is a covalent compound (p. 89), not an ionic compound (p. 88)."
+  },
+  {
+    "id": "c8_science_ch5_6_q328",
+    "qNum": 328,
+    "question": "A person with stomach acidity takes an antacid. Which ionic compound from p. 88 is used as an antacid?",
+    "options": [
+      "Sodium hydrogen carbonate (NaHCO₃)",
+      "Sodium fluoride (NaF)",
+      "Sodium chloride (NaCl)",
+      "Sodium hydroxide (NaOH)"
+    ],
+    "answerIndex": 0,
+    "reason": "NaHCO₃ is used as baking soda and antacid (p. 88)."
+  },
+  {
+    "id": "c8_science_ch5_6_q329",
+    "qNum": 329,
+    "question": "How do the formulas of baking soda (NaHCO₃) and washing/cleaning soda (Na₂CO₃) differ?",
+    "options": [
+      "They have identical formulas",
+      "Baking soda contains calcium",
+      "Sodium carbonate contains fluorine",
+      "Baking soda has 1 Na and 1 H (NaHCO₃); sodium carbonate has 2 Na and no H (Na₂CO₃)"
+    ],
+    "answerIndex": 3,
+    "reason": "NaHCO₃ = sodium hydrogen carbonate (baking soda); Na₂CO₃ = sodium carbonate (cleaning agents) (p. 88)."
+  },
+  {
+    "id": "c8_science_ch5_6_q330",
+    "qNum": 330,
+    "question": "How many everyday ionic compounds are listed in the table on p. 88?",
+    "options": [
+      "2",
+      "10",
+      "6 (NaCl, NaF, NaHCO₃, Na₂CO₃, CaCO₃, NaOH)",
+      "18"
+    ],
+    "answerIndex": 2,
+    "reason": "The p. 88 table lists 6 everyday ionic compounds."
+  },
+  {
+    "id": "c8_science_ch5_6_q331",
+    "qNum": 331,
+    "question": "What are double and triple covalent bonds (Ex. B Q vi & Ex. C Q2)?",
+    "options": [
+      "Double transfers 2 ions; triple transfers 3 ions",
+      "Double covalent bond shares 2 electron pairs (e.g., O₂); triple covalent bond shares 3 electron pairs (e.g., N₂)",
+      "Double occurs only in NaCl; triple occurs only in NaOH",
+      "Double shares 1 electron; triple shares 2 electrons"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. B Q vi & p. 89: double = 2 shared electron pairs (O₂); triple = 3 shared electron pairs (N₂)."
+  },
+  {
+    "id": "c8_science_ch5_6_q332",
+    "qNum": 332,
+    "question": "In hydrogen chloride (HCl, Ex. B Q x), hydrogen (1 valence e⁻) and chlorine (7 valence e⁻) form what type of bond?",
+    "options": [
+      "A single covalent bond (sharing 1 pair of electrons: H–Cl)",
+      "An ionic bond between two metals",
+      "A double covalent bond",
+      "A triple covalent bond"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. B Q x (p. 92): H (needs 1) and Cl (needs 1) mutually share 1 electron pair → single covalent bond."
+  },
+  {
+    "id": "c8_science_ch5_6_q333",
+    "qNum": 333,
+    "question": "A chemical bond formed by the mutual sharing of electrons between two atoms is called a:",
+    "options": [
+      "ionic bond",
+      "electrostatic bond",
+      "metallic bond",
+      "covalent bond"
+    ],
+    "answerIndex": 3,
+    "reason": "Bond formed by mutual sharing of electrons = covalent bond (pp. 88, 90 KP 15)."
+  },
+  {
+    "id": "c8_science_ch5_6_q334",
+    "qNum": 334,
+    "question": "In a hydrogen molecule (H₂), two hydrogen atoms share one electron pair to form a _____, achieving the electron configuration of _____.",
+    "options": [
+      "triple covalent bond; argon",
+      "ionic bond; lithium",
+      "single covalent bond; helium (2 electrons)",
+      "double covalent bond; neon (8 electrons)"
+    ],
+    "answerIndex": 2,
+    "reason": "Each H achieves helium's 2-electron configuration by sharing 1 pair (single covalent bond, H–H) (pp. 88–89)."
+  },
+  {
+    "id": "c8_science_ch5_6_q335",
+    "qNum": 335,
+    "question": "An oxygen atom (Group VIA) has 6 valence electrons and needs 2 more. In an O₂ molecule, each O atom contributes 2 electrons to form a:",
+    "options": [
+      "ionic bond (O⁺O⁻)",
+      "double covalent bond (O=O)",
+      "single covalent bond (O–O)",
+      "triple covalent bond (O≡O)"
+    ],
+    "answerIndex": 1,
+    "reason": "O₂ shares 2 electron pairs → double covalent bond (O=O) (p. 89)."
+  },
+  {
+    "id": "c8_science_ch5_6_q336",
+    "qNum": 336,
+    "question": "In a nitrogen molecule (N₂), two nitrogen atoms share three electron pairs to form a:",
+    "options": [
+      "triple covalent bond (N≡N)",
+      "single covalent bond (N–N)",
+      "double covalent bond (N=N)",
+      "ionic bond"
+    ],
+    "answerIndex": 0,
+    "reason": "N₂ shares 3 electron pairs → triple covalent bond (N≡N) (p. 89)."
+  },
+  {
+    "id": "c8_science_ch5_6_q337",
+    "qNum": 337,
+    "question": "Which matching of molecule to covalent bond type is completely CORRECT?",
+    "options": [
+      "H₂: triple; O₂: double; N₂: single",
+      "H₂: ionic; O₂: single; N₂: double",
+      "H₂: double; O₂: single; N₂: triple",
+      "H₂: single; O₂: double; N₂: triple"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B36: H₂ = single, O₂ = double, N₂ = triple covalent bond (pp. 88–89, 92)."
+  },
+  {
+    "id": "c8_science_ch5_6_q338",
+    "qNum": 338,
+    "question": "How many total electrons (not pairs) are shared between the two atoms in a single (H₂), double (O₂), and triple (N₂) covalent bond respectively?",
+    "options": [
+      "2, 6, and 8 electrons",
+      "1, 2, and 3 electrons",
+      "2, 4, and 6 electrons",
+      "4, 8, and 12 electrons"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B34: 1 pair = 2 e⁻, 2 pairs = 4 e⁻, 3 pairs = 6 e⁻ (pp. 88–89)."
+  },
+  {
+    "id": "c8_science_ch5_6_q339",
+    "qNum": 339,
+    "question": "In structural chemical formulas on pp. 88–89, one shared pair of electrons is represented by a:",
+    "options": [
+      "plus sign (+)",
+      "dash (–)",
+      "bracket ([ ])",
+      "arrow (→)"
+    ],
+    "answerIndex": 1,
+    "reason": "A shared pair of electrons is also represented by a dash (–) in a molecule (p. 88)."
+  },
+  {
+    "id": "c8_science_ch5_6_q340",
+    "qNum": 340,
+    "question": "A molecule made of two atoms (such as H₂, O₂, or N₂) is called a:",
+    "options": [
+      "diatomic molecule",
+      "crystal lattice",
+      "metalloid",
+      "monoatomic ion"
+    ],
+    "answerIndex": 0,
+    "reason": "Two hydrogen atoms share valence electrons to form a diatomic molecule (p. 88)."
+  },
+  {
+    "id": "c8_science_ch5_6_q341",
+    "qNum": 341,
+    "question": "Why is an H₂ molecule more stable than two separate hydrogen atoms?",
+    "options": [
+      "One hydrogen becomes a metal",
+      "Both atoms lose all their protons",
+      "The nuclei fuse into helium",
+      "The shared electron pair is attracted to both hydrogen nuclei, giving each atom helium's complete 2-electron shell"
+    ],
+    "answerIndex": 3,
+    "reason": "Shared pair attracted to both nuclei gives a more stable helium-like configuration (p. 88)."
+  },
+  {
+    "id": "c8_science_ch5_6_q342",
+    "qNum": 342,
+    "question": "In an N₂ molecule, how many valence electrons does each nitrogen atom (Group VA) start with, and how many does it contribute to the triple bond?",
+    "options": [
+      "Starts with 6; contributes 2",
+      "Starts with 7; contributes 1",
+      "Starts with 5 valence electrons; contributes 3 electrons to the shared triple bond",
+      "Starts with 4; contributes 4"
+    ],
+    "answerIndex": 2,
+    "reason": "Nitrogen (2,5) has 5 valence e⁻ and shares 3 e⁻ each (3 pairs total = N≡N) (p. 89)."
+  },
+  {
+    "id": "c8_science_ch5_6_q343",
+    "qNum": 343,
+    "question": "In a water molecule (H₂O, Teaching Point p. 89), oxygen forms how many single covalent bonds with hydrogen atoms?",
+    "options": [
+      "Two double covalent bonds",
+      "Two single covalent bonds (H–O–H)",
+      "One ionic bond",
+      "One triple covalent bond"
+    ],
+    "answerIndex": 1,
+    "reason": "O (6 valence e⁻) shares 1 pair with each of two H atoms → two single covalent bonds (p. 89)."
+  },
+  {
+    "id": "c8_science_ch5_6_q344",
+    "qNum": 344,
+    "question": "What is the fundamental difference between an ionic bond and a covalent bond?",
+    "options": [
+      "Ionic bond transfers electrons between metal & non-metal forming oppositely charged ions; covalent bond mutually shares electrons between atoms",
+      "Ionic bonds never involve valence electrons",
+      "Ionic bond shares electrons; covalent bond transfers protons",
+      "Covalent bonds occur only between alkali metals"
+    ],
+    "answerIndex": 0,
+    "reason": "Ionic = electron transfer/electrostatic attraction; covalent = mutual sharing of electrons (pp. 87–88)."
+  },
+  {
+    "id": "c8_science_ch5_6_q345",
+    "qNum": 345,
+    "question": "In the dot-and-cross diagram of O₂, how many unshared (lone) valence electrons remain on EACH oxygen atom outside the shared region?",
+    "options": [
+      "2 electrons (1 lone pair)",
+      "6 electrons",
+      "0 electrons",
+      "4 electrons (2 lone pairs)"
+    ],
+    "answerIndex": 3,
+    "reason": "Each O has 6 valence e⁻: 2 are shared in O=O and 4 remain unshared on each atom (p. 89 diagram)."
+  },
+  {
+    "id": "c8_science_ch5_6_q346",
+    "qNum": 346,
+    "question": "In Project Work E, drizzling baking powder over a wash basin and squeezing lemon juice on top produces fizzing because:",
+    "options": [
+      "no chemical change occurs",
+      "it forms metallic iron",
+      "citric acid in lemon juice reacts chemically with baking powder (sodium hydrogen carbonate), releasing CO₂ gas bubbles that help scrub stains",
+      "lemon juice freezes the baking powder into ice"
+    ],
+    "answerIndex": 2,
+    "reason": "Project Work E (p. 92): acid (lemon juice) + baking powder undergoes effervescent chemical reaction."
+  },
+  {
+    "id": "c8_science_ch5_6_q347",
+    "qNum": 347,
+    "question": "According to the Covalent Compounds table on p. 89, what is the chemical formula of Aspirin?",
+    "options": [
+      "NaHCO₃",
+      "C₉H₈O₄",
+      "C₆H₁₂O₆",
+      "CH₃COOH"
+    ],
+    "answerIndex": 1,
+    "reason": "Table p. 89: Aspirin = C₉H₈O₄ (DM CBT 30-06-2025 C4)."
+  },
+  {
+    "id": "c8_science_ch5_6_q348",
+    "qNum": 348,
+    "question": "According to the p. 89 table, Aspirin (C₉H₈O₄) is used to treat:",
+    "options": [
+      "pain, fever, and inflammations",
+      "iron deficiency anaemia",
+      "drain blockages",
+      "tooth decay"
+    ],
+    "answerIndex": 0,
+    "reason": "Table p. 89: Aspirin is used to treat pain, fever, and inflammations ('inflamations' typo )."
+  },
+  {
+    "id": "c8_science_ch5_6_q349",
+    "qNum": 349,
+    "question": "What is the chemical formula and everyday use of Vinegar (acetic acid) in the p. 89 Covalent Compounds table?",
+    "options": [
+      "NaCl — used in cement",
+      "C₉H₈O₄ — used in drain cleaner",
+      "C₆H₁₂O₆ — used in toothpaste",
+      "CH₃COOH — used as preservative and seasoning for food and salad"
+    ],
+    "answerIndex": 3,
+    "reason": "Table p. 89: CH₃COOH (Vinegar) = preservative and seasoning food and salad."
+  },
+  {
+    "id": "c8_science_ch5_6_q350",
+    "qNum": 350,
+    "question": "What is the chemical formula and use of Glucose in the p. 89 Covalent Compounds table?",
+    "options": [
+      "Na₂CO₃ — cleaning agent",
+      "CH₃COOH — pain reliever",
+      "C₆H₁₂O₆ — ingredient in baking, cooking, and beverages",
+      "H₂O — making cement"
+    ],
+    "answerIndex": 2,
+    "reason": "Table p. 89: C₆H₁₂O₆ (Glucose) = ingredient in baking, cooking, and beverages."
+  },
+  {
+    "id": "c8_science_ch5_6_q351",
+    "qNum": 351,
+    "question": "Which covalent compound on p. 89 is described as essential so that 'no living thing can survive without it'?",
+    "options": [
+      "Vinegar (CH₃COOH)",
+      "Water (H₂O)",
+      "Aspirin (C₉H₈O₄)",
+      "Glucose (C₆H₁₂O₆)"
+    ],
+    "answerIndex": 1,
+    "reason": "Table p. 89: H₂O (Water) — no living thing can survive without it; drinking, cooking, cleaning, agriculture, industries."
+  },
+  {
+    "id": "c8_science_ch5_6_q352",
+    "qNum": 352,
+    "question": "In Project Work E, after scrubbing the baking-powder-and-lemon-juice paste on the wash basin for 2–3 minutes, how long should it be left before rinsing with plain water?",
+    "options": [
+      "5 minutes",
+      "24 hours",
+      "10 seconds",
+      "5 hours"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B45: scrub for 2–3 minutes, leave for 5 minutes, then wash off with plain water (p. 92)."
+  },
+  {
+    "id": "c8_science_ch5_6_q353",
+    "qNum": 353,
+    "question": "Which list contains ONLY COVALENT compounds from the p. 89 table?",
+    "options": [
+      "NaF, C₉H₈O₄, CaCO₃, NaOH",
+      "NaCl, NaF, NaOH, CaCO₃",
+      "NaHCO₃, Na₂CO₃, H₂O, NaCl",
+      "H₂O, C₆H₁₂O₆, CH₃COOH, C₉H₈O₄"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 89 covalent table lists H₂O, C₆H₁₂O₆, CH₃COOH, and C₉H₈O₄."
+  },
+  {
+    "id": "c8_science_ch5_6_q354",
+    "qNum": 354,
+    "question": "How many total atoms are present in one molecule of Aspirin (C₉H₈O₄)?",
+    "options": [
+      "12 atoms",
+      "24 atoms",
+      "21 atoms (9 C + 8 H + 4 O)",
+      "8 atoms"
+    ],
+    "answerIndex": 2,
+    "reason": "9 + 8 + 4 = 21 atoms in C₉H₈O₄ (p. 89)."
+  },
+  {
+    "id": "c8_science_ch5_6_q355",
+    "qNum": 355,
+    "question": "How many total atoms are present in one molecule of Glucose (C₆H₁₂O₆)?",
+    "options": [
+      "21 atoms",
+      "24 atoms (6 C + 12 H + 6 O)",
+      "12 atoms",
+      "18 atoms"
+    ],
+    "answerIndex": 1,
+    "reason": "6 + 12 + 6 = 24 atoms in C₆H₁₂O₆ (p. 89)."
+  },
+  {
+    "id": "c8_science_ch5_6_q356",
+    "qNum": 356,
+    "question": "How many carbon, hydrogen, and oxygen atoms are in one molecule of vinegar/ acetic acid (CH₃COOH)?",
+    "options": [
+      "2 C, 4 H, and 2 O (8 atoms total)",
+      "3 C, 4 H, and 2 O",
+      "1 C, 3 H, and 2 O",
+      "2 C, 3 H, and 1 O"
+    ],
+    "answerIndex": 0,
+    "reason": "CH₃COOH contains 2 C, 4 H, and 2 O = 8 atoms (p. 89)."
+  },
+  {
+    "id": "c8_science_ch5_6_q357",
+    "qNum": 357,
+    "question": "All of the following are covalent compounds listed on p. 89 EXCEPT:",
+    "options": [
+      "Water (H₂O)",
+      "Vinegar (CH₃COOH)",
+      "Aspirin (C₉H₈O₄)",
+      "Sodium chloride (NaCl)"
+    ],
+    "answerIndex": 3,
+    "reason": "NaCl is an ionic compound (p. 88), whereas H₂O, CH₃COOH, and C₉H₈O₄ are covalent (p. 89)."
+  },
+  {
+    "id": "c8_science_ch5_6_q358",
+    "qNum": 358,
+    "question": "Which three chemical elements make up Glucose (C₆H₁₂O₆), Vinegar (CH₃COOH), and Aspirin (C₉H₈O₄)?",
+    "options": [
+      "Nitrogen, Phosphorus, and Sulphur",
+      "Calcium, Carbon, and Fluorine",
+      "Carbon, Hydrogen, and Oxygen",
+      "Sodium, Chlorine, and Oxygen"
+    ],
+    "answerIndex": 2,
+    "reason": "All three covalent organic compounds on p. 89 consist of C, H, and O."
+  },
+  {
+    "id": "c8_science_ch5_6_q359",
+    "qNum": 359,
+    "question": "Which compound–bond type–use trio from pp. 88–89 is completely CORRECT?",
+    "options": [
+      "C₆H₁₂O₆ — Ionic — Cement production",
+      "CH₃COOH — Covalent — Preservative & salad seasoning",
+      "NaF — Covalent — Pain & fever medicine",
+      "C₉H₈O₄ — Ionic — Drain cleaner"
+    ],
+    "answerIndex": 1,
+    "reason": "CH₃COOH (vinegar) is covalent and used as preservative/ seasoning (p. 89)."
+  },
+  {
+    "id": "c8_science_ch5_6_q360",
+    "qNum": 360,
+    "question": "Besides drinking and cooking, which three sectors are listed for Water (H₂O) in the p. 89 table?",
+    "options": [
+      "Cleaning, agriculture, and industries",
+      "Mining, jewellery, and neon signs",
+      "Cement, soap, and toothpaste",
+      "Airships, bridges, and cables"
+    ],
+    "answerIndex": 0,
+    "reason": "Table p. 89: Water is used for drinking, cooking, cleaning, in agriculture and industries."
+  }
+]
