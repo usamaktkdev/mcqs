@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "c7_science_ch7_8_q1",
+    "qNum": 1,
+    "question": "The mixture of solid and liquid is called a solution. What is the liquid called?",
+    "options": [
+      "Solute",
+      "Solvent",
+      "Suspension",
+      "Sediment"
+    ],
+    "answerIndex": 1,
+    "reason": "In a solid-in-liquid solution, the liquid that dissolves the solid is the solvent (p. 90 Ex. A Q1)."
+  },
+  {
+    "id": "c7_science_ch7_8_q2",
+    "qNum": 2,
+    "question": "When you pass by a kitchen and smell food being cooked, the cooking vapours act as the solute while the solvent is:",
+    "options": [
+      "Smoke",
+      "Water vapour",
+      "Oil droplets",
+      "Air"
+    ],
+    "answerIndex": 3,
+    "reason": "Cooking smell/vapours (solute) disperse uniformly in air (solvent) (p. 76 Point to ponder)."
+  },
+  {
+    "id": "c7_science_ch7_8_q3",
+    "qNum": 3,
+    "question": "In vinegar, which substance acts as the solute and which acts as the solvent?",
+    "options": [
+      "Solute: water; Solvent: acetic acid",
+      "Solute: citric acid; Solvent: alcohol",
+      "Solute: salt; Solvent: water",
+      "Solute: acetic acid; Solvent: water"
+    ],
+    "answerIndex": 3,
+    "reason": "Vinegar consists of acetic acid (solute) dissolved in water (solvent) (p. 77 Try it out)."
+  },
+  {
+    "id": "c7_science_ch7_8_q4",
+    "qNum": 4,
+    "question": "A homogeneous mixture of two or more substances is scientifically called a:",
+    "options": [
+      "Solution",
+      "Element",
+      "Suspension",
+      "Compound"
+    ],
+    "answerIndex": 0,
+    "reason": "A solution is defined as a homogeneous mixture of two or more substances (p. 76; CT Hazara 2022)."
+  },
+  {
+    "id": "c7_science_ch7_8_q5",
+    "qNum": 5,
+    "question": "Which basic equation correctly represents the two components of a solution?",
+    "options": [
+      "Solution = Solute × Solvent",
+      "Solute = Solution + Solvent",
+      "Solvent = Solution + Solute",
+      "Solution = Solute + Solvent"
+    ],
+    "answerIndex": 3,
+    "reason": "Every solution is formed by combining a solute and a solvent: Solution = Solute + Solvent (p. 76)."
+  },
+  {
+    "id": "c7_science_ch7_8_q6",
+    "qNum": 6,
+    "question": "In a binary solution, the component present in the smaller amount that gets dissolved is called the:",
+    "options": [
+      "Solvent",
+      "Solute",
+      "Precipitate",
+      "Filtrate"
+    ],
+    "answerIndex": 1,
+    "reason": "The solute is the substance that dissolves and is usually present in a smaller amount (p. 76)."
+  },
+  {
+    "id": "c7_science_ch7_8_q7",
+    "qNum": 7,
+    "question": "The component of a solution that is usually present in the greater amount and dissolves the other substance is the:",
+    "options": [
+      "Residue",
+      "Solvent",
+      "Alloy",
+      "Solute"
+    ],
+    "answerIndex": 1,
+    "reason": "The solvent is present in greater quantity and dissolves the solute (p. 76)."
+  },
+  {
+    "id": "c7_science_ch7_8_q8",
+    "qNum": 8,
+    "question": "Why is a solution described as a 'homogeneous' mixture?",
+    "options": [
+      "Its particles mix uniformly and look the same throughout",
+      "It can only be made from two solids",
+      "Its components form separate visible layers",
+      "It always contains water as a solvent"
+    ],
+    "answerIndex": 0,
+    "reason": "Homogeneous means uniform composition throughout with no visible boundary between components (pp. 76, 78)."
+  },
+  {
+    "id": "c7_science_ch7_8_q9",
+    "qNum": 9,
+    "question": "When table salt dissolves completely in water to form a clear mixture, the table salt is called the:",
+    "options": [
+      "Solvent",
+      "Sediment",
+      "Suspension",
+      "Solute"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. A Q1: the dissolved solid (salt) is the solute, while the liquid (water) is the solvent (pp. 76, 90)."
+  },
+  {
+    "id": "c7_science_ch7_8_q10",
+    "qNum": 10,
+    "question": "In chocolate milk, which pair correctly identifies the solvent and solute?",
+    "options": [
+      "Solvent: water; Solute: milk",
+      "Solvent: sugar; Solute: chocolate",
+      "Solvent: milk; Solute: chocolate (cocoa)",
+      "Solvent: chocolate; Solute: milk"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Try it out (p. 77): milk is the solvent and chocolate/cocoa powder is the solute."
+  },
+  {
+    "id": "c7_science_ch7_8_q11",
+    "qNum": 11,
+    "question": "In jelly and sea water respectively, the solutes are:",
+    "options": [
+      "Acetic acid and jelly crystals",
+      "Jelly crystals and salt",
+      "Water and salt",
+      "Milk and sugar"
+    ],
+    "answerIndex": 1,
+    "reason": "Jelly has jelly crystals as solute in water; sea water has salt as solute in water (p. 77 Try it out)."
+  },
+  {
+    "id": "c7_science_ch7_8_q12",
+    "qNum": 12,
+    "question": "Lemonade is prepared by mixing lemon juice, sugar, and water. Which component is the solvent?",
+    "options": [
+      "Water",
+      "Sugar",
+      "Lemon juice",
+      "Both sugar and lemon juice"
+    ],
+    "answerIndex": 0,
+    "reason": "Water is present in the largest amount and dissolves the sugar and lemon juice (p. 76)."
+  },
+  {
+    "id": "c7_science_ch7_8_q13",
+    "qNum": 13,
+    "question": "In a fizzy drink, which substances act as solutes dissolved in water?",
+    "options": [
+      "Oxygen and chalk",
+      "Alcohol and iodine",
+      "Nitrogen and salt",
+      "Carbon dioxide and sugar"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 7.2 (p. 76) identifies fizzy drink as carbon dioxide and sugar dissolved in water."
+  },
+  {
+    "id": "c7_science_ch7_8_q14",
+    "qNum": 14,
+    "question": "In atmospheric air, nitrogen acts as the solvent because it:",
+    "options": [
+      "Is liquid at room temperature",
+      "Is the heaviest gas",
+      "Is present in the greatest amount",
+      "Supports combustion"
+    ],
+    "answerIndex": 2,
+    "reason": "Nitrogen makes up the largest portion of air, so O₂, CO₂, and noble gases are solutes in nitrogen (p. 76 Fig. 7.2)."
+  },
+  {
+    "id": "c7_science_ch7_8_q15",
+    "qNum": 15,
+    "question": "Which of the following is NOT a true statement about a solution?",
+    "options": [
+      "It is a homogeneous mixture",
+      "It can only exist in the liquid state",
+      "It consists of at least one solute and one solvent",
+      "Its solute particles are evenly distributed"
+    ],
+    "answerIndex": 1,
+    "reason": "Solutions can exist in solid, liquid, and gaseous states—not only as liquids (pp. 76, 79)."
+  },
+  {
+    "id": "c7_science_ch7_8_q16",
+    "qNum": 16,
+    "question": "In aqueous solution which of the following is most soluble solute?",
+    "options": [
+      "Oil",
+      "Sugar",
+      "Chalk",
+      "Sand"
+    ],
+    "answerIndex": 1,
+    "reason": "Sugar dissolves readily in water, whereas oil, chalk, and sand are insoluble in water (p. 90 Ex. A Q4)."
+  },
+  {
+    "id": "c7_science_ch7_8_q17",
+    "qNum": 17,
+    "question": "Why is water commonly called the 'universal solvent'?",
+    "options": [
+      "It is the densest liquid in nature",
+      "It dissolves every substance on Earth without exception",
+      "It is found only in oceans",
+      "It dissolves more substances than any other liquid"
+    ],
+    "answerIndex": 3,
+    "reason": "Water is called the universal solvent because it can dissolve more substances than any other liquid (p. 77)."
+  },
+  {
+    "id": "c7_science_ch7_8_q18",
+    "qNum": 18,
+    "question": "A solution in which water is used as the solvent is specifically known as an:",
+    "options": [
+      "Alcoholic solution",
+      "Organic solution",
+      "Aqueous solution",
+      "Metallic solution"
+    ],
+    "answerIndex": 2,
+    "reason": "Any water-based solution is termed an aqueous solution (p. 77)."
+  },
+  {
+    "id": "c7_science_ch7_8_q19",
+    "qNum": 19,
+    "question": "Which of the following sets consists ENTIRELY of aqueous solutions?",
+    "options": [
+      "Sugar solution, salt solution, mineral water",
+      "Tincture of iodine, smoke, dental filling",
+      "Paint in turpentine, nail polish in acetone, air",
+      "Gold jewellery, bronze, air"
+    ],
+    "answerIndex": 0,
+    "reason": "Sugar solution, salt solution, and mineral water all use water as solvent (p. 77)."
+  },
+  {
+    "id": "c7_science_ch7_8_q20",
+    "qNum": 20,
+    "question": "According to Unit 7, water is widely used as a solvent in the production of:",
+    "options": [
+      "Food, soaps, and detergents",
+      "Aerospace alloys",
+      "Paints, inks, and dyes",
+      "Plastics and lacquers"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p. 78) states that water is used as a solvent in food, soaps, and detergents."
+  },
+  {
+    "id": "c7_science_ch7_8_q21",
+    "qNum": 21,
+    "question": "Mineral water is classified as an aqueous solution because it contains:",
+    "options": [
+      "Pure water with no solutes",
+      "Water dissolved in oil",
+      "Sand suspended in water",
+      "Minerals dissolved in water"
+    ],
+    "answerIndex": 3,
+    "reason": "Mineral water has dissolved mineral salts (solutes) in water (solvent) (p. 77)."
+  },
+  {
+    "id": "c7_science_ch7_8_q22",
+    "qNum": 22,
+    "question": "Which of the following solutes is practically INSOLUBLE in an aqueous solution?",
+    "options": [
+      "Sugar",
+      "Acetic acid",
+      "Sand",
+      "Table salt"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. A Q4: sand does not dissolve in water, unlike salt, sugar, and acetic acid (pp. 77, 79, 90)."
+  },
+  {
+    "id": "c7_science_ch7_8_q23",
+    "qNum": 23,
+    "question": "A student stirs equal spoonfuls of chalk powder, sand, oil, and sugar into four separate glasses of water. Which glass forms a clear aqueous solution?",
+    "options": [
+      "The glass with oil",
+      "The glass with sugar",
+      "The glass with chalk powder",
+      "The glass with sand"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. A Q4: only sugar dissolves completely in water to form a clear aqueous solution (pp. 79, 90)."
+  },
+  {
+    "id": "c7_science_ch7_8_q24",
+    "qNum": 24,
+    "question": "Which of the following is NOT an aqueous solution?",
+    "options": [
+      "Tincture of iodine",
+      "Sea water",
+      "Vinegar",
+      "Sugar solution"
+    ],
+    "answerIndex": 0,
+    "reason": "Tincture of iodine uses alcohol (not water) as its solvent (pp. 76–77)."
+  },
+  {
+    "id": "c7_science_ch7_8_q25",
+    "qNum": 25,
+    "question": "Even though water is called the universal solvent, it CANNOT dissolve:",
+    "options": [
+      "Sugar",
+      "Carbon dioxide gas",
+      "Common salt",
+      "Cooking oil"
+    ],
+    "answerIndex": 3,
+    "reason": "Water dissolves many substances, but not oils/fats due to unlike chemical composition (pp. 77, 84)."
+  },
+  {
+    "id": "c7_science_ch7_8_q26",
+    "qNum": 26,
+    "question": "In sea water, the universal solvent water dissolves primarily:",
+    "options": [
+      "Chalk",
+      "Sand",
+      "Salt",
+      "Oil"
+    ],
+    "answerIndex": 2,
+    "reason": "Sea water is an aqueous solution with water as solvent and salt as solute (p. 77 Try it out)."
+  },
+  {
+    "id": "c7_science_ch7_8_q27",
+    "qNum": 27,
+    "question": "Preparing a cup of sweet tea by dissolving sugar in hot water produces a(n):",
+    "options": [
+      "Solid solution",
+      "Aqueous solution",
+      "Gaseous solution",
+      "Insoluble mixture"
+    ],
+    "answerIndex": 1,
+    "reason": "Since water is the solvent in tea, dissolving sugar in it forms an aqueous solution (pp. 77, 88)."
+  },
+  {
+    "id": "c7_science_ch7_8_q28",
+    "qNum": 28,
+    "question": "The term 'aqueous' in 'aqueous solution' refers to which solvent?",
+    "options": [
+      "Water",
+      "Turpentine",
+      "Acetone",
+      "Alcohol"
+    ],
+    "answerIndex": 0,
+    "reason": "Aqueous means water-based—water is the solvent (p. 77)."
+  },
+  {
+    "id": "c7_science_ch7_8_q29",
+    "qNum": 29,
+    "question": "Normal saline used in hospitals is an aqueous solution of:",
+    "options": [
+      "Acetic acid in water",
+      "Sugar in water",
+      "Iodine in alcohol",
+      "Sodium chloride in water"
+    ],
+    "answerIndex": 3,
+    "reason": "Saline solutions are aqueous solutions of sodium chloride (salt) in water (p. 84)."
+  },
+  {
+    "id": "c7_science_ch7_8_q30",
+    "qNum": 30,
+    "question": "In jelly preparation, dissolving jelly crystals in water produces an aqueous solution where water is the:",
+    "options": [
+      "Solute",
+      "Precipitate",
+      "Solvent",
+      "Crystal seed"
+    ],
+    "answerIndex": 2,
+    "reason": "Water dissolves the jelly crystals, acting as the solvent (p. 77 Try it out)."
+  },
+  {
+    "id": "c7_science_ch7_8_q31",
+    "qNum": 31,
+    "question": "When salt dissolves in water, why can we no longer see the individual salt grains?",
+    "options": [
+      "The water chemically destroys the salt",
+      "The solute particles break apart and mix uniformly, becoming too small to see",
+      "The salt floats invisibly on the surface",
+      "The salt turns into a gas and escapes"
+    ],
+    "answerIndex": 1,
+    "reason": "Solute particles separate and spread uniformly throughout the solvent, becoming too tiny to be seen (p. 78 §7.3)."
+  },
+  {
+    "id": "c7_science_ch7_8_q32",
+    "qNum": 32,
+    "question": "A solute that dissolves completely in a given solvent is called a:",
+    "options": [
+      "Soluble solute",
+      "Alloy",
+      "Insoluble solute",
+      "Sediment"
+    ],
+    "answerIndex": 0,
+    "reason": "A soluble solute dissolves completely in a solvent, e.g., sugar in water (p. 79 DO YOU KNOW?)."
+  },
+  {
+    "id": "c7_science_ch7_8_q33",
+    "qNum": 33,
+    "question": "A substance that does NOT dissolve in a given solvent is described as:",
+    "options": [
+      "Soluble",
+      "Aqueous",
+      "Concentrated",
+      "Insoluble"
+    ],
+    "answerIndex": 3,
+    "reason": "An insoluble solute does not dissolve in the solvent, e.g., sand in water (p. 79 DO YOU KNOW?)."
+  },
+  {
+    "id": "c7_science_ch7_8_q34",
+    "qNum": 34,
+    "question": "Which pair correctly gives one soluble and one insoluble substance in water?",
+    "options": [
+      "Oil (soluble) and salt (insoluble)",
+      "Chalk (soluble) and vinegar (insoluble)",
+      "Sugar (soluble) and sand (insoluble)",
+      "Sand (soluble) and sugar (insoluble)"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 79 DO YOU KNOW?: Sugar + Water = soluble; Sand + Water = insoluble."
+  },
+  {
+    "id": "c7_science_ch7_8_q35",
+    "qNum": 35,
+    "question": "In Fig. 7.3 (Salt + Water → Salt Solution), how are salt and water particles arranged after dissolving?",
+    "options": [
+      "Salt particles evaporate from the beaker",
+      "Salt particles are distributed evenly among water particles",
+      "Salt particles stay clumped at the bottom",
+      "Water particles sit below salt particles"
+    ],
+    "answerIndex": 1,
+    "reason": "In a true solution, solute particles mix uniformly among solvent particles (p. 78 Fig. 7.3)."
+  },
+  {
+    "id": "c7_science_ch7_8_q36",
+    "qNum": 36,
+    "question": "After a soluble solid dissolves completely in water, the resulting solution appears:",
+    "options": [
+      "Clear and uniform throughout",
+      "Cloudy with floating chunks",
+      "Separated into two layers",
+      "Opaque with sediment"
+    ],
+    "answerIndex": 0,
+    "reason": "Uniformly dispersed microscopic solute particles produce a clear, homogeneous solution (p. 78)."
+  },
+  {
+    "id": "c7_science_ch7_8_q37",
+    "qNum": 37,
+    "question": "Even though smoke contains solid soot particles, Unit 7 classifies smoke as a solution because:",
+    "options": [
+      "Air is a solid solvent",
+      "Soot is heavier than water",
+      "Soot dissolves in liquid water",
+      "Tiny solid carbon/soot particles are dispersed in air"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of STOP AND CHECK (p. 78): smoke has solid soot/ carbon particles as solute in air as solvent."
+  },
+  {
+    "id": "c7_science_ch7_8_q38",
+    "qNum": 38,
+    "question": "When a spoonful of sugar dissolves in a glass of water, what happens to the total mass of the mixture?",
+    "options": [
+      "It doubles automatically",
+      "It decreases because sugar disappears",
+      "It equals the sum of the mass of water and the mass of sugar",
+      "It becomes zero"
+    ],
+    "answerIndex": 2,
+    "reason": "Dissolving is a physical mixing of particles; the sugar particles are still present, so mass is conserved (p. 78)."
+  },
+  {
+    "id": "c7_science_ch7_8_q39",
+    "qNum": 39,
+    "question": "If you stir sand into a glass of water and let it stand for five minutes, what will you observe?",
+    "options": [
+      "The sand dissolves completely",
+      "The sand settles at the bottom because it is insoluble",
+      "The sand floats on top like oil",
+      "The water turns into jelly"
+    ],
+    "answerIndex": 1,
+    "reason": "Sand is insoluble in water and settles out instead of forming a solution (p. 79)."
+  },
+  {
+    "id": "c7_science_ch7_8_q40",
+    "qNum": 40,
+    "question": "Why does salt water taste equally salty at the top and at the bottom of a well-stirred glass?",
+    "options": [
+      "Solute particles are uniformly distributed throughout the solvent",
+      "Water tastes salty on its own",
+      "Salt sinks only to the bottom",
+      "Salt floats only at the top"
+    ],
+    "answerIndex": 0,
+    "reason": "Uniform distribution of solute particles makes every part of a homogeneous solution identical (p. 78)."
+  },
+  {
+    "id": "c7_science_ch7_8_q41",
+    "qNum": 41,
+    "question": "Which of the following substances is soluble in water?",
+    "options": [
+      "Olive oil",
+      "Chalk powder",
+      "Sand",
+      "Table salt (NaCl)"
+    ],
+    "answerIndex": 3,
+    "reason": "Table salt (NaCl) is readily soluble in water, while chalk, sand, and olive oil are insoluble (pp. 78, 83–84)."
+  },
+  {
+    "id": "c7_science_ch7_8_q42",
+    "qNum": 42,
+    "question": "Which of the following pairs contains ONLY water-insoluble substances?",
+    "options": [
+      "Sugar and salt",
+      "Acetic acid and sugar",
+      "Sand and chalk",
+      "Salt and lemon juice"
+    ],
+    "answerIndex": 2,
+    "reason": "Both sand and chalk do not dissolve in water (pp. 79, 90)."
+  },
+  {
+    "id": "c7_science_ch7_8_q43",
+    "qNum": 43,
+    "question": "In a salt solution, the solute particles are:",
+    "options": [
+      "Visible as shiny white crystals",
+      "Too small to be seen with the naked eye",
+      "Larger than sand grains",
+      "Large enough to be trapped by ordinary filter paper"
+    ],
+    "answerIndex": 1,
+    "reason": "Solute particles in a solution are too small to be seen (p. 78 §7.3)."
+  },
+  {
+    "id": "c7_science_ch7_8_q44",
+    "qNum": 44,
+    "question": "A substance that is insoluble in water may still be soluble in another solvent such as:",
+    "options": [
+      "Turpentine or acetone",
+      "Ice",
+      "Sand",
+      "Chalk"
+    ],
+    "answerIndex": 0,
+    "reason": "Different solvents (like turpentine or acetone) dissolve substances that water cannot (pp. 78, 84, 88)."
+  },
+  {
+    "id": "c7_science_ch7_8_q45",
+    "qNum": 45,
+    "question": "When salt dissolves in water, the taste of the salt:",
+    "options": [
+      "Disappears completely",
+      "Turns sour",
+      "Becomes sweet",
+      "Remains present throughout the solution"
+    ],
+    "answerIndex": 3,
+    "reason": "Dissolving keeps the chemical identity of salt particles, so the solution tastes salty (p. 78)."
+  },
+  {
+    "id": "c7_science_ch7_8_q46",
+    "qNum": 46,
+    "question": "Which statement correctly evaluates the claim: 'Air is an example of a liquid-in-gas solution'?",
+    "options": [
+      "True, because air is always wet",
+      "False, because air is a solid-in-gas solution",
+      "False, because air is a gas-in-gas solution (O₂ and other gases in N₂)",
+      "True, because air contains liquid nitrogen"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. B (b) is False: dry air is a gas-in-gas solution; humid air is liquid-in-gas (pp. 79, 90)."
+  },
+  {
+    "id": "c7_science_ch7_8_q47",
+    "qNum": 47,
+    "question": "Smoke (soot/carbon particles in air) is an example of which type of solution?",
+    "options": [
+      "Gas in gas",
+      "Solid in gas",
+      "Gas in solid",
+      "Liquid in gas"
+    ],
+    "answerIndex": 1,
+    "reason": "Smoke consists of solid carbon/soot particles in air = solid in gas (pp. 78–79; CT Bannu 2025 #48)."
+  },
+  {
+    "id": "c7_science_ch7_8_q48",
+    "qNum": 48,
+    "question": "Dental fillings (mercury in silver) are an example of which type of solution?",
+    "options": [
+      "Liquid in solid",
+      "Solid in liquid",
+      "Solid in solid",
+      "Liquid in liquid"
+    ],
+    "answerIndex": 0,
+    "reason": "Dental amalgam/fillings = liquid mercury dissolved in solid silver = liquid in solid (p. 79; DM 2025 #71, PST 2019 #223)."
+  },
+  {
+    "id": "c7_science_ch7_8_q49",
+    "qNum": 49,
+    "question": "Hydrogen gas dissolved in palladium metal is an example of which type of solution?",
+    "options": [
+      "Solid in gas",
+      "Solid in solid",
+      "Gas in liquid",
+      "Gas in solid"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.1 (p. 79) lists hydrogen in palladium as a gas-in-solid solution."
+  },
+  {
+    "id": "c7_science_ch7_8_q50",
+    "qNum": 50,
+    "question": "Humid air (water vapour/moisture in air) is classified in Activity 7.1 as a:",
+    "options": [
+      "Solid in gas solution",
+      "Gas in gas solution",
+      "Liquid in gas solution",
+      "Gas in liquid solution"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 7.1 (p. 79) gives humid air (water in air) as the example of liquid in gas."
+  },
+  {
+    "id": "c7_science_ch7_8_q51",
+    "qNum": 51,
+    "question": "Alcohol (ethanol in water) is an example of which type of solution?",
+    "options": [
+      "Solid in liquid",
+      "Liquid in liquid",
+      "Gas in liquid",
+      "Liquid in solid"
+    ],
+    "answerIndex": 1,
+    "reason": "Ethanol (liquid) dissolved in water (liquid) is a liquid-in-liquid solution (p. 79 Activity 7.1)."
+  },
+  {
+    "id": "c7_science_ch7_8_q52",
+    "qNum": 52,
+    "question": "Bronze (tin in copper) is an example of a:",
+    "options": [
+      "Solid in solid solution",
+      "Solid in liquid solution",
+      "Gas in solid solution",
+      "Liquid in solid solution"
+    ],
+    "answerIndex": 0,
+    "reason": "Metal alloys like bronze (tin in copper) are solid-in-solid solutions (p. 79 Activity 7.1)."
+  },
+  {
+    "id": "c7_science_ch7_8_q53",
+    "qNum": 53,
+    "question": "Oxygen gas dissolved in water (which aquatic animals breathe) is an example of a:",
+    "options": [
+      "Solid in liquid solution",
+      "Gas in gas solution",
+      "Liquid in gas solution",
+      "Gas in liquid solution"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.1 (p. 79) lists oxygen gas in water as a gas-in-liquid solution."
+  },
+  {
+    "id": "c7_science_ch7_8_q54",
+    "qNum": 54,
+    "question": "Which pair correctly matches a gas-in-gas solution and a liquid-in-gas solution?",
+    "options": [
+      "Smoke (gas in gas) and bronze (liquid in gas)",
+      "Salt water (gas in gas) and air (liquid in gas)",
+      "Air (gas in gas) and humid air (liquid in gas)",
+      "Dental filling (gas in gas) and vinegar (liquid in gas)"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. B (b): Air = O₂ in N₂ (gas in gas); Humid air = water in air (liquid in gas) (p. 79)."
+  },
+  {
+    "id": "c7_science_ch7_8_q55",
+    "qNum": 55,
+    "question": "In bronze (tin in copper), which metal acts as the solute and which as the solvent?",
+    "options": [
+      "Solute: zinc; Solvent: iron",
+      "Solute: tin; Solvent: copper",
+      "Solute: silver; Solvent: mercury",
+      "Solute: copper; Solvent: tin"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Activity 7.1 (p. 79): bronze is 'tin in copper', so tin is the solute and copper is the solvent."
+  },
+  {
+    "id": "c7_science_ch7_8_q56",
+    "qNum": 56,
+    "question": "Based on the three states of matter (solid, liquid, gas), how many total types of solutions are listed in Activity 7.1?",
+    "options": [
+      "9",
+      "12",
+      "3",
+      "6"
+    ],
+    "answerIndex": 0,
+    "reason": "3 solute states × 3 solvent states = 9 types of solutions in Activity 7.1 (p. 79)."
+  },
+  {
+    "id": "c7_science_ch7_8_q57",
+    "qNum": 57,
+    "question": "Salt water (salt in water) is an example of which type of solution?",
+    "options": [
+      "Liquid in solid",
+      "Liquid in liquid",
+      "Solid in solid",
+      "Solid in liquid"
+    ],
+    "answerIndex": 3,
+    "reason": "Salt (solid) dissolved in water (liquid) is a solid-in-liquid solution (p. 79)."
+  },
+  {
+    "id": "c7_science_ch7_8_q58",
+    "qNum": 58,
+    "question": "In dental fillings (amalgam), which substance is the liquid solute and which is the solid solvent?",
+    "options": [
+      "Solute: tin; Solvent: copper",
+      "Solute: gold; Solvent: silver",
+      "Solute: mercury; Solvent: silver",
+      "Solute: silver; Solvent: mercury"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 7.1 (p. 79) lists dental fillings as 'mercury in silver' (liquid mercury solute in solid silver solvent)."
+  },
+  {
+    "id": "c7_science_ch7_8_q59",
+    "qNum": 59,
+    "question": "Which of the following is a SOLID-in-SOLID solution?",
+    "options": [
+      "Hydrogen in palladium",
+      "Bronze",
+      "Smoke",
+      "Dental filling"
+    ],
+    "answerIndex": 1,
+    "reason": "Bronze (tin in copper) is a solid-in-solid metallic alloy solution (p. 79)."
+  },
+  {
+    "id": "c7_science_ch7_8_q60",
+    "qNum": 60,
+    "question": "A carbonated fizzy drink (CO₂ gas dissolved in water) is mainly an example of:",
+    "options": [
+      "Gas in liquid",
+      "Gas in solid",
+      "Liquid in gas",
+      "Solid in gas"
+    ],
+    "answerIndex": 0,
+    "reason": "Carbon dioxide gas dissolved in liquid water is a gas-in-liquid solution (pp. 76, 79, 87)."
+  },
+  {
+    "id": "c7_science_ch7_8_q61",
+    "qNum": 61,
+    "question": "Turpentine is commonly used as a solvent in the production of:",
+    "options": [
+      "Normal saline",
+      "Metal alloys",
+      "Food and soft drinks",
+      "Paints, inks, and dyes"
+    ],
+    "answerIndex": 3,
+    "reason": "DO YOU KNOW? (p. 78) states turpentine is used as a solvent in paints, inks, and dyes (CT Bannu 2025 #52; PET CBT 2025 C12)."
+  },
+  {
+    "id": "c7_science_ch7_8_q62",
+    "qNum": 62,
+    "question": "Normal saline solution, used to treat dehydration and clean wounds, is composed of:",
+    "options": [
+      "Water and acetic acid",
+      "Water and sugar",
+      "Water and sodium chloride (salt)",
+      "Alcohol and iodine"
+    ],
+    "answerIndex": 2,
+    "reason": "DO YOU KNOW? (p. 84): Saline solutions are water + sodium chloride (DM Hazara 2025 #8)."
+  },
+  {
+    "id": "c7_science_ch7_8_q63",
+    "qNum": 63,
+    "question": "Which liquid solvent is used in nail polish remover, paint and varnish remover, plastics, lacquers, and textiles?",
+    "options": [
+      "Water",
+      "Acetone",
+      "Saline",
+      "Vinegar"
+    ],
+    "answerIndex": 1,
+    "reason": "DO YOU KNOW? (p. 88) highlights acetone for nail polish remover, paint/varnish remover, plastics, lacquers, and textiles."
+  },
+  {
+    "id": "c7_science_ch7_8_q64",
+    "qNum": 64,
+    "question": "According to Fig. 7.2, gold jewellery is a solid alloy solution composed of:",
+    "options": [
+      "80% gold and 20% silver and other metals",
+      "99% gold and 1% mercury",
+      "60% gold and 40% tin",
+      "50% gold and 50% copper"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 7.2 (p. 76) specifies gold jewellery as an alloy of 80% gold + 20% silver and other metals."
+  },
+  {
+    "id": "c7_science_ch7_8_q65",
+    "qNum": 65,
+    "question": "Tincture of iodine, used as an antiseptic on cuts, is a solution of:",
+    "options": [
+      "Alcohol dissolved in oil",
+      "Iodine dissolved in water",
+      "Salt dissolved in alcohol",
+      "Iodine dissolved in alcohol"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 7.2 (p. 76) lists tincture of iodine as an antiseptic made of iodine dissolved in alcohol."
+  },
+  {
+    "id": "c7_science_ch7_8_q66",
+    "qNum": 66,
+    "question": "Alloys (solid solutions of metals) are widely used in manufacturing:",
+    "options": [
+      "Soaps and detergents",
+      "Nail polish removers",
+      "Cars, aerospace components, and vehicles",
+      "Lemonade and sharbat"
+    ],
+    "answerIndex": 2,
+    "reason": "DO YOU KNOW? (p. 78) notes that alloys are solid solutions used in cars, aerospace, and vehicles (CT CBT 2025 C8)."
+  },
+  {
+    "id": "c7_science_ch7_8_q67",
+    "qNum": 67,
+    "question": "What are the two main medical uses of saline solutions mentioned in Unit 7?",
+    "options": [
+      "Making rock candy and sharbat",
+      "Treating dehydration and cleaning/treating wounds",
+      "Cleaning copper coins and jewellery",
+      "Removing nail polish and paint"
+    ],
+    "answerIndex": 1,
+    "reason": "DO YOU KNOW? (p. 84): Saline solutions treat dehydration and clean/treat wounds."
+  },
+  {
+    "id": "c7_science_ch7_8_q68",
+    "qNum": 68,
+    "question": "In gold jewellery (80% gold + 20% silver and other metals), which substance acts as the solvent?",
+    "options": [
+      "Gold",
+      "Mercury",
+      "Silver",
+      "Copper"
+    ],
+    "answerIndex": 0,
+    "reason": "Gold is present in the greater proportion (80%), so gold is the solvent and silver/other metals (20%) are solutes (p. 76)."
+  },
+  {
+    "id": "c7_science_ch7_8_q69",
+    "qNum": 69,
+    "question": "In tincture of iodine, the solute and solvent are respectively:",
+    "options": [
+      "Alcohol and iodine",
+      "Water and iodine",
+      "Iodine and turpentine",
+      "Iodine and alcohol"
+    ],
+    "answerIndex": 3,
+    "reason": "Iodine (solute) is dissolved in alcohol (solvent) to make tincture of iodine (p. 76 Fig. 7.2)."
+  },
+  {
+    "id": "c7_science_ch7_8_q70",
+    "qNum": 70,
+    "question": "Why is acetone effective in removing nail polish when plain water is not?",
+    "options": [
+      "Water freezes nail polish",
+      "Acetone turns nail polish into salt",
+      "Acetone acts as an organic solvent that dissolves nail polish compounds",
+      "Acetone is heavier than water"
+    ],
+    "answerIndex": 2,
+    "reason": "Acetone is a specialized liquid solvent used in nail polish and varnish removers (p. 88)."
+  },
+  {
+    "id": "c7_science_ch7_8_q71",
+    "qNum": 71,
+    "question": "Which industrial solvent is best matched with paints, inks, and dyes?",
+    "options": [
+      "Vinegar",
+      "Turpentine",
+      "Water",
+      "Normal saline"
+    ],
+    "answerIndex": 1,
+    "reason": "Turpentine is specifically cited as the solvent for paints, inks, and dyes (p. 78)."
+  },
+  {
+    "id": "c7_science_ch7_8_q72",
+    "qNum": 72,
+    "question": "An alloy is best described as a:",
+    "options": [
+      "Homogeneous solid solution of metals",
+      "Heterogeneous mixture of sand and metal",
+      "Gaseous mixture of noble gases",
+      "Liquid-in-liquid emulsion"
+    ],
+    "answerIndex": 0,
+    "reason": "Alloys are homogeneous solid solutions of metals (pp. 76, 78–79; CT CBT 2025 C8)."
+  },
+  {
+    "id": "c7_science_ch7_8_q73",
+    "qNum": 73,
+    "question": "Which of the following is NOT listed among the uses of acetone on p. 88?",
+    "options": [
+      "Paint and varnish remover",
+      "Plastics, lacquers, and textiles",
+      "Nail polish remover",
+      "Treating human dehydration"
+    ],
+    "answerIndex": 3,
+    "reason": "Treating dehydration is a use of normal saline, not acetone (pp. 84, 88)."
+  },
+  {
+    "id": "c7_science_ch7_8_q74",
+    "qNum": 74,
+    "question": "Which set of daily-life items are ALL solutions?",
+    "options": [
+      "Chalk, mud, oil, sand",
+      "Sand in water, oil in water, chalk in water, gravel",
+      "Lemonade, vinegar, tea, sea water",
+      "Pure gold bar, iron nail, brick, glass"
+    ],
+    "answerIndex": 2,
+    "reason": "Lemonade, vinegar, tea, and sea water are all homogeneous solutions (pp. 76–77, 88, 92)."
+  },
+  {
+    "id": "c7_science_ch7_8_q75",
+    "qNum": 75,
+    "question": "Which pairing of solvent and industry is INCORRECT according to Unit 7?",
+    "options": [
+      "Turpentine → paints, inks, and dyes",
+      "Turpentine → drinking saline for dehydration",
+      "Water → food, soaps, and detergents",
+      "Acetone → nail polish remover and lacquers"
+    ],
+    "answerIndex": 1,
+    "reason": "Saline for dehydration uses water and sodium chloride, never turpentine (pp. 78, 84)."
+  },
+  {
+    "id": "c7_science_ch7_8_q76",
+    "qNum": 76,
+    "question": "A dilute solution is correctly defined as a solution containing a:",
+    "options": [
+      "Relatively small amount of solute in a given amount of solvent",
+      "Zero amount of solvent",
+      "Solid solute that never dissolves",
+      "Very large amount of solute in a small solvent"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. B (c) is True: a dilute solution contains a relatively small amount of solute (pp. 80, 90; CT Kohat 2025 #117)."
+  },
+  {
+    "id": "c7_science_ch7_8_q77",
+    "qNum": 77,
+    "question": "Bilqees makes a cup of coffee that tastes bitter and then adds even more coffee powder to it. Her resulting coffee is:",
+    "options": [
+      "Pure solvent",
+      "Dilute",
+      "Unsoluble",
+      "Concentrated"
+    ],
+    "answerIndex": 3,
+    "reason": "Adding more solute (coffee powder) increases concentration, making the coffee more concentrated (p. 90 Ex. C Q1)."
+  },
+  {
+    "id": "c7_science_ch7_8_q78",
+    "qNum": 78,
+    "question": "Beaker 1 has 10 mL of coloured solute in 20 mL of solvent (dark), and Beaker 2 has 10 mL of solute in 40 mL of solvent (light). Which beaker is more concentrated?",
+    "options": [
+      "Beaker 2",
+      "Both have equal concentration",
+      "Beaker 1",
+      "Neither is a solution"
+    ],
+    "answerIndex": 2,
+    "reason": "Beaker 1 has the same solute in half the solvent volume, so it is darker and more concentrated (p. 91 Ex. E Q1)."
+  },
+  {
+    "id": "c7_science_ch7_8_q79",
+    "qNum": 79,
+    "question": "How can you convert a dilute salt solution into a concentrated salt solution?",
+    "options": [
+      "Pour half of the solution into another glass",
+      "Add more solute (salt) OR evaporate some of the solvent (water)",
+      "Filter it through cloth",
+      "Add more water to it"
+    ],
+    "answerIndex": 1,
+    "reason": "Increasing solute or decreasing solvent (by evaporation) increases concentration (p. 91 Ex. E Q1)."
+  },
+  {
+    "id": "c7_science_ch7_8_q80",
+    "qNum": 80,
+    "question": "In Unit 7's STOP AND CHECK boxes, coffee and washing-machine soapy water are classified as ______, while thick cough syrup is classified as ______:",
+    "options": [
+      "Dilute; concentrated",
+      "Insoluble; soluble",
+      "Concentrated; dilute",
+      "Saturated; unsaturated"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 82 STOP AND CHECK: coffee = dilute, cough syrup = concentrated; p. 84: washing powder in machine = dilute."
+  },
+  {
+    "id": "c7_science_ch7_8_q81",
+    "qNum": 81,
+    "question": "The amount of solute dissolved in a given amount of solvent is called the of the ______ solution.",
+    "options": [
+      "Density",
+      "Evaporation",
+      "Crystallization",
+      "Concentration"
+    ],
+    "answerIndex": 3,
+    "reason": "Concentration is defined as the amount of solute present in a given amount of solvent (p. 80; CT Kohat 2025 #117)."
+  },
+  {
+    "id": "c7_science_ch7_8_q82",
+    "qNum": 82,
+    "question": "A solution containing a relatively large (major) quantity of dissolved solute in a given amount of solvent is called a:",
+    "options": [
+      "Pure solvent",
+      "Insoluble mixture",
+      "Concentrated solution",
+      "Dilute solution"
+    ],
+    "answerIndex": 2,
+    "reason": "A concentrated solution holds a relatively large amount of solute (p. 80; PST Lower Dir 2022 #186)."
+  },
+  {
+    "id": "c7_science_ch7_8_q83",
+    "qNum": 83,
+    "question": "In Activity 7.2 (Sharbat), Glass #1 has 1 spoon sugar + 1 spoon sharbat, while Glass #2 has 3 spoons sugar + 3 spoons sharbat in equal water. Glass #2 is:",
+    "options": [
+      "Equal in concentration to Glass #1",
+      "More concentrated and tastier",
+      "More dilute and less tasty",
+      "An insoluble mixture"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 7.2 (p. 80): Glass #2 has more solute in the same water, making it concentrated and tastier."
+  },
+  {
+    "id": "c7_science_ch7_8_q84",
+    "qNum": 84,
+    "question": "Which of the following sugar solutions is the MOST concentrated? (Compare g/L)",
+    "options": [
+      "30 g of sugar in 0.1 L of water (300 g/L)",
+      "120 g of sugar in 1 L of water (120 g/L)",
+      "400 g of sugar in 4 L of water (100 g/L)",
+      "50 g of sugar in 0.5 L of water (100 g/L)"
+    ],
+    "answerIndex": 0,
+    "reason": "30 g / 0.1 L = 300 g/L, the highest ratio of solute to solvent (p. 80; PET 27-04-2025 #48)."
+  },
+  {
+    "id": "c7_science_ch7_8_q85",
+    "qNum": 85,
+    "question": "If Bilqees's concentrated coffee tastes too strong, how can she make it more dilute?",
+    "options": [
+      "Boil away half of the water",
+      "Stir it faster",
+      "Add more coffee powder",
+      "Add more water (solvent)"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. C Q1: adding more solvent (water) lowers the concentration, diluting the coffee (pp. 80, 90)."
+  },
+  {
+    "id": "c7_science_ch7_8_q86",
+    "qNum": 86,
+    "question": "A student adds 20 mL of water to a beaker containing 10 mL of dye in 20 mL of water. The solution becomes:",
+    "options": [
+      "Insoluble",
+      "Twice as concentrated",
+      "More dilute and lighter in colour",
+      "Supersaturated"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. E Q1 (p. 91): doubling the solvent from 20 mL to 40 mL dilutes the solution and lightens its colour."
+  },
+  {
+    "id": "c7_science_ch7_8_q87",
+    "qNum": 87,
+    "question": "When comparing two glasses of the same coloured drink, the darker glass generally indicates a:",
+    "options": [
+      "More dilute solution",
+      "More concentrated solution",
+      "Pure solvent",
+      "Lower solute amount"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 7.4 (p. 80) shows darker colour corresponds to more solute particles (concentrated solution)."
+  },
+  {
+    "id": "c7_science_ch7_8_q88",
+    "qNum": 88,
+    "question": "Solution X has 15 g of salt in 100 mL of water, and Solution Y has 5 g of salt in 100 mL of water. Which statement is correct?",
+    "options": [
+      "X is more concentrated than Y",
+      "Both have identical concentration",
+      "X is dilute and Y is concentrated",
+      "Y is more concentrated than X"
+    ],
+    "answerIndex": 0,
+    "reason": "For equal solvent volumes (100 mL), 15 g solute (X) is more concentrated than 5 g solute (Y) (p. 80)."
+  },
+  {
+    "id": "c7_science_ch7_8_q89",
+    "qNum": 89,
+    "question": "Pouring half of a concentrated sharbat glass into an empty cup changes the concentration of the remaining sharbat by:",
+    "options": [
+      "Making it zero",
+      "Cutting it in half",
+      "Doubling it",
+      "Keeping it unchanged (same solute-to-solvent ratio)"
+    ],
+    "answerIndex": 3,
+    "reason": "Because a solution is homogeneous, pouring out a portion leaves the solute-to-solvent ratio unchanged (pp. 76, 80)."
+  },
+  {
+    "id": "c7_science_ch7_8_q90",
+    "qNum": 90,
+    "question": "Which solution is the MOST dilute?",
+    "options": [
+      "20 g salt in 100 mL water",
+      "10 g salt in 100 mL water",
+      "5 g salt in 100 mL water",
+      "25 g salt in 100 mL water"
+    ],
+    "answerIndex": 2,
+    "reason": "5 g in 100 mL has the smallest amount of solute per unit solvent (p. 80)."
+  },
+  {
+    "id": "c7_science_ch7_8_q91",
+    "qNum": 91,
+    "question": "Which acid present in cola drinks quickly removes tarnish from copper pennies?",
+    "options": [
+      "Citric acid",
+      "Phosphoric acid",
+      "Hydrochloric acid",
+      "Acetic acid"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 7.3 (p. 81) states cola contains phosphoric acid, which quickly removes copper oxide tarnish (DM Hazara 2025 #3)."
+  },
+  {
+    "id": "c7_science_ch7_8_q92",
+    "qNum": 92,
+    "question": "When copper pennies react with oxygen in the air over time, they develop a dull tarnish layer made of:",
+    "options": [
+      "Copper oxide",
+      "Iron rust",
+      "Copper chloride",
+      "Copper sulfate"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 7.3 (p. 81): oxygen combines with copper to form copper oxide tarnish."
+  },
+  {
+    "id": "c7_science_ch7_8_q93",
+    "qNum": 93,
+    "question": "Which acid in citrus juices (such as lemon or orange juice) helps clean tarnished copper coins?",
+    "options": [
+      "Phosphoric acid",
+      "Acetic acid",
+      "Sulfuric acid",
+      "Citric acid"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.3 (p. 81) identifies citric acid in citrus juices as an effective tarnish cleaner."
+  },
+  {
+    "id": "c7_science_ch7_8_q94",
+    "qNum": 94,
+    "question": "Why is tomato ketchup effective at cleaning oxidized copper pennies?",
+    "options": [
+      "It contains phosphoric acid and bleach",
+      "It contains sand particles",
+      "It contains salt and vinegar (acetic acid)",
+      "It contains sugar and oil"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 7.3 (p. 81): ketchup contains salt and acetic acid (in vinegar), which react with copper oxide."
+  },
+  {
+    "id": "c7_science_ch7_8_q95",
+    "qNum": 95,
+    "question": "Which four household acidic food solutions are tested in Activity 7.3 for cleaning tarnished copper coins?",
+    "options": [
+      "Sugar water, saline, jelly, and tea",
+      "Ketchup, cola, citrus juice, and vinegar with salt",
+      "Water, oil, milk, and honey",
+      "Soap, shampoo, turpentine, and acetone"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 7.3 (pp. 81–82) tests ketchup, cola, citrus juice, and vinegar + salt."
+  },
+  {
+    "id": "c7_science_ch7_8_q96",
+    "qNum": 96,
+    "question": "In Activity 7.3, how long are the tarnished coins soaked in the cleaning solutions before scrubbing with toothbrushes?",
+    "options": [
+      "Overnight",
+      "10 seconds",
+      "1 minute",
+      "1 month"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 7.3 (pp. 81–82) instructs soaking the coins overnight before scrubbing."
+  },
+  {
+    "id": "c7_science_ch7_8_q97",
+    "qNum": 97,
+    "question": "Which pairing of household cleaner and its active acid is CORRECT?",
+    "options": [
+      "Citrus juice → phosphoric acid",
+      "Ketchup → nitric acid",
+      "Cola → citric acid",
+      "Vinegar → acetic acid"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Activity 7.3 (p. 81): vinegar contains acetic acid, cola contains phosphoric acid, citrus juice contains citric acid."
+  },
+  {
+    "id": "c7_science_ch7_8_q98",
+    "qNum": 98,
+    "question": "Which safety gear and tools are listed in Activity 7.3 when handling acidic coin-cleaning solutions?",
+    "options": [
+      "Magnets and filter paper",
+      "Metal forceps and bare hands",
+      "Plastic spoons, latex gloves, and toothbrushes",
+      "Bunsen burner and test tubes"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 7.3 (p. 81) specifies plastic spoons, latex gloves, and toothbrushes."
+  },
+  {
+    "id": "c7_science_ch7_8_q99",
+    "qNum": 99,
+    "question": "What type of chemical property do ketchup, cola, citrus juice, and vinegar share that enables them to clean copper oxide?",
+    "options": [
+      "They are all alkaline",
+      "They are all acidic solutions",
+      "They are all oily",
+      "They are all solid alloys"
+    ],
+    "answerIndex": 1,
+    "reason": "All four are acidic food solutions that react with and remove copper oxide tarnish (p. 81)."
+  },
+  {
+    "id": "c7_science_ch7_8_q100",
+    "qNum": 100,
+    "question": "Tarnishing of copper coins in air is an example of:",
+    "options": [
+      "Oxidation (reaction with oxygen)",
+      "Crystallization",
+      "Evaporation",
+      "Dissolving"
+    ],
+    "answerIndex": 0,
+    "reason": "Copper reacts with oxygen in air to become oxidized (copper oxide) (pp. 75, 81)."
+  },
+  {
+    "id": "c7_science_ch7_8_q101",
+    "qNum": 101,
+    "question": "Which of the following is NOT one of the acidic coin cleaners tested in Activity 7.3?",
+    "options": [
+      "Vinegar and salt",
+      "Cola",
+      "Ketchup",
+      "Cooking oil"
+    ],
+    "answerIndex": 3,
+    "reason": "Cooking oil is non-acidic and not used in Activity 7.3 (pp. 81–82)."
+  },
+  {
+    "id": "c7_science_ch7_8_q102",
+    "qNum": 102,
+    "question": "Why is a plastic spoon preferred over a metal spoon in Activity 7.3?",
+    "options": [
+      "Plastic is heavier",
+      "Plastic dissolves copper oxide",
+      "Plastic does not react with the acidic cleaning solutions",
+      "Metal spoons float on cola"
+    ],
+    "answerIndex": 2,
+    "reason": "Plastic spoons avoid unwanted reactions with acidic solutions like vinegar and phosphoric acid (p. 81)."
+  },
+  {
+    "id": "c7_science_ch7_8_q103",
+    "qNum": 103,
+    "question": "After soaking a dull tarnished copper coin in cola overnight and rinsing it, the coin looks bright and shiny because:",
+    "options": [
+      "Sugar crystallized on the coin",
+      "Phosphoric acid removed the dull copper oxide layer",
+      "Water melted the copper",
+      "Cola coats it with gold"
+    ],
+    "answerIndex": 1,
+    "reason": "Phosphoric acid dissolves/removes the dull copper oxide tarnish, exposing fresh copper underneath (p. 81)."
+  },
+  {
+    "id": "c7_science_ch7_8_q104",
+    "qNum": 104,
+    "question": "In Activity 7.3, what substance is mixed with vinegar to boost its coin-cleaning action?",
+    "options": [
+      "Salt",
+      "Sand",
+      "Sugar",
+      "Oil"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 7.3 (p. 81) pairs vinegar with salt (just as ketchup combines vinegar and salt)."
+  },
+  {
+    "id": "c7_science_ch7_8_q105",
+    "qNum": 105,
+    "question": "Which two cleaners in Activity 7.3 both rely on acetic acid plus salt?",
+    "options": [
+      "Cola and citrus juice",
+      "Cola and vinegar",
+      "Citrus juice and water",
+      "Ketchup and the vinegar-salt mixture"
+    ],
+    "answerIndex": 3,
+    "reason": "Both ketchup (contains salt + vinegar/acetic acid) and the vinegar + salt mixture use acetic acid and salt (p. 81)."
+  },
+  {
+    "id": "c7_science_ch7_8_q106",
+    "qNum": 106,
+    "question": "According to the STOP AND CHECK box on p. 85, does every substance have the same solubility in water?",
+    "options": [
+      "Yes, at room temperature only",
+      "No, only gases have solubility",
+      "No, every substance has a different solubility",
+      "Yes, all solids dissolve up to 36 g per 100 mL"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 85 STOP AND CHECK confirms that every substance has a different solubility."
+  },
+  {
+    "id": "c7_science_ch7_8_q107",
+    "qNum": 107,
+    "question": "The maximum amount of solute that can dissolve in a certain quantity of solvent at a particular temperature is called its:",
+    "options": [
+      "Crystallization",
+      "Solubility",
+      "Concentration",
+      "Evaporation"
+    ],
+    "answerIndex": 1,
+    "reason": "Solubility is the maximum amount of solute that can dissolve in a given solvent at a specific temperature (p. 83)."
+  },
+  {
+    "id": "c7_science_ch7_8_q108",
+    "qNum": 108,
+    "question": "According to Fig. 7.5, what is the maximum mass of NaCl (table salt) that can dissolve in 100 mL of water at room temperature?",
+    "options": [
+      "36.0 g",
+      "10.0 g",
+      "30.0 g",
+      "40.0 g"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 7.5 (p. 83) shows the upper solubility limit of NaCl in 100 mL of water is 36.0 g."
+  },
+  {
+    "id": "c7_science_ch7_8_q109",
+    "qNum": 109,
+    "question": "If 40.0 g of NaCl is added to 100 mL of water whose solubility limit is 36.0 g, how much NaCl remains undissolved at the bottom?",
+    "options": [
+      "36.0 g",
+      "10.0 g",
+      "0.0 g",
+      "4.0 g"
+    ],
+    "answerIndex": 3,
+    "reason": "40.0 g − 36.0 g = 4.0 g of NaCl remains undissolved (p. 83 Fig. 7.5)."
+  },
+  {
+    "id": "c7_science_ch7_8_q110",
+    "qNum": 110,
+    "question": "What does it mean to say that dissolving a solute in a given solvent has an 'upper limit'?",
+    "options": [
+      "Solute dissolves only at 0°C",
+      "Solute can dissolve infinitely in 100 mL of water",
+      "Beyond a fixed maximum amount at a given temperature, extra solute stops dissolving",
+      "Only 1 gram of any solute can dissolve"
+    ],
+    "answerIndex": 2,
+    "reason": "SLO 4 & §7.5 (pp. 75, 83): at a given temperature, a fixed amount of solvent can dissolve only up to a maximum limit."
+  },
+  {
+    "id": "c7_science_ch7_8_q111",
+    "qNum": 111,
+    "question": "How does 'dissolving' differ from 'solubility' according to p. 83?",
+    "options": [
+      "They are unrelated",
+      "Dissolving is the process of mixing solute into solvent; solubility is the maximum amount that can dissolve",
+      "Solubility is a verb and dissolving is a unit",
+      "Dissolving happens only in gases"
+    ],
+    "answerIndex": 1,
+    "reason": "DO YOU KNOW? (p. 83) distinguishes the process (dissolving) from the quantitative limit (solubility)."
+  },
+  {
+    "id": "c7_science_ch7_8_q112",
+    "qNum": 112,
+    "question": "At the same temperature, 100 mL of water dissolves much more sugar than table salt. This demonstrates that:",
+    "options": [
+      "Different substances have different solubilities",
+      "Sugar is insoluble",
+      "Salt has no upper limit",
+      "Water is not a solvent"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of p. 85 STOP AND CHECK: each substance has its own characteristic solubility in a given solvent."
+  },
+  {
+    "id": "c7_science_ch7_8_q113",
+    "qNum": 113,
+    "question": "If 30.0 g of NaCl is added to 100 mL of water (solubility limit = 36.0 g), how much MORE NaCl can still dissolve?",
+    "options": [
+      "30.0 g",
+      "0.0 g",
+      "10.0 g",
+      "6.0 g"
+    ],
+    "answerIndex": 3,
+    "reason": "36.0 g − 30.0 g = 6.0 g more NaCl can dissolve before the solution becomes saturated (p. 83 Fig. 7.5)."
+  },
+  {
+    "id": "c7_science_ch7_8_q114",
+    "qNum": 114,
+    "question": "Based on NaCl's solubility of 36.0 g per 100 mL of water, what is the maximum NaCl that can dissolve in 200 mL of water at the same temperature?",
+    "options": [
+      "18.0 g",
+      "36.0 g",
+      "72.0 g",
+      "100.0 g"
+    ],
+    "answerIndex": 2,
+    "reason": "Doubling the solvent volume from 100 mL to 200 mL doubles the capacity: 36.0 g × 2 = 72.0 g (p. 83)."
+  },
+  {
+    "id": "c7_science_ch7_8_q115",
+    "qNum": 115,
+    "question": "If 50.0 g of NaCl is stirred into 100 mL of water (max solubility 36.0 g), how much salt settles undissolved?",
+    "options": [
+      "36.0 g",
+      "14.0 g",
+      "50.0 g",
+      "4.0 g"
+    ],
+    "answerIndex": 1,
+    "reason": "50.0 g − 36.0 g = 14.0 g remains undissolved at the bottom (p. 83)."
+  },
+  {
+    "id": "c7_science_ch7_8_q116",
+    "qNum": 116,
+    "question": "Why must temperature always be stated when reporting a substance's solubility?",
+    "options": [
+      "Because solubility changes with temperature",
+      "Because temperature has no effect on solubility",
+      "Because solvent volume never changes",
+      "Because water boils at 0°C"
+    ],
+    "answerIndex": 0,
+    "reason": "Solubility is defined 'at a particular temperature' because temperature changes how much solute dissolves (pp. 83, 85)."
+  },
+  {
+    "id": "c7_science_ch7_8_q117",
+    "qNum": 117,
+    "question": "Based on 36.0 g NaCl per 100 mL water, how much NaCl is needed to saturate 50 mL of water at the same temperature?",
+    "options": [
+      "9.0 g",
+      "36.0 g",
+      "72.0 g",
+      "18.0 g"
+    ],
+    "answerIndex": 3,
+    "reason": "Half the solvent volume (50 mL) holds half the solute: 36.0 g / 2 = 18.0 g (p. 83)."
+  },
+  {
+    "id": "c7_science_ch7_8_q118",
+    "qNum": 118,
+    "question": "When extra salt added to water stops dissolving and settles at the bottom despite stirring, the solution has reached its:",
+    "options": [
+      "Freezing point",
+      "Dilution point",
+      "Solubility limit (saturation)",
+      "Boiling point"
+    ],
+    "answerIndex": 2,
+    "reason": "Undissolved solute remaining at the bottom indicates the upper solubility limit has been reached (p. 83)."
+  },
+  {
+    "id": "c7_science_ch7_8_q119",
+    "qNum": 119,
+    "question": "Solubility of a solid in water is commonly expressed as grams of solute per:",
+    "options": [
+      "1 newton of pressure",
+      "100 mL (or 100 g) of solvent at a given temperature",
+      "1 metre of water",
+      "1 second of stirring"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 7.5 (p. 83) expresses NaCl solubility as 36.0 g per 100 mL of water."
+  },
+  {
+    "id": "c7_science_ch7_8_q120",
+    "qNum": 120,
+    "question": "When 30.0 g of NaCl is added to 100 mL of water (limit 36.0 g), how much salt remains undissolved?",
+    "options": [
+      "0.0 g (all dissolves)",
+      "6.0 g",
+      "4.0 g",
+      "30.0 g"
+    ],
+    "answerIndex": 0,
+    "reason": "Since 30.0 g is below the 36.0 g limit, all 30.0 g dissolves completely (p. 83 Fig. 7.5)."
+  },
+  {
+    "id": "c7_science_ch7_8_q121",
+    "qNum": 121,
+    "question": "A solution containing less solute than its capacity to dissolve is:",
+    "options": [
+      "Saturated",
+      "Unsaturated",
+      "Supersaturated",
+      "Aqueous"
+    ],
+    "answerIndex": 1,
+    "reason": "A solution holding less solute than its maximum capacity is unsaturated (p. 90 Ex. A Q2)."
+  },
+  {
+    "id": "c7_science_ch7_8_q122",
+    "qNum": 122,
+    "question": "When the more solute is dissolved in saturated solution, the solution becomes:",
+    "options": [
+      "Saturated",
+      "Unsaturated",
+      "Supersaturated",
+      "Dilute"
+    ],
+    "answerIndex": 2,
+    "reason": "Dissolving additional solute into a saturated solution (by heating) forms a supersaturated solution (p. 90 Ex. A Q3)."
+  },
+  {
+    "id": "c7_science_ch7_8_q123",
+    "qNum": 123,
+    "question": "How is a supersaturated solution prepared in the laboratory or kitchen?",
+    "options": [
+      "By adding ice to an unsaturated solution",
+      "By heating a saturated solution, dissolving extra solute, and carefully cooling it",
+      "By filtering sand out of water",
+      "By stirring oil into cold water"
+    ],
+    "answerIndex": 1,
+    "reason": "Heating increases solubility so extra solute dissolves; careful cooling produces an unstable supersaturated solution (pp. 85–86, 90 Ex. C Q3)."
+  },
+  {
+    "id": "c7_science_ch7_8_q124",
+    "qNum": 124,
+    "question": "Which sequence correctly orders solutions from LEAST to MOST dissolved solute at a given temperature?",
+    "options": [
+      "Supersaturated → Saturated → Unsaturated",
+      "Saturated → Supersaturated → Unsaturated",
+      "Unsaturated → Saturated → Supersaturated",
+      "Saturated → Unsaturated → Supersaturated"
+    ],
+    "answerIndex": 2,
+    "reason": "Unsaturated (< max) < Saturated (= max) < Supersaturated (> normal max) (pp. 83, 85, 91 Ex. D Q1)."
+  },
+  {
+    "id": "c7_science_ch7_8_q125",
+    "qNum": 125,
+    "question": "Rock candy is described in Unit 7 as the best example of:",
+    "options": [
+      "An insoluble suspension",
+      "A dilute solution",
+      "A gas-in-liquid solution",
+      "Crystallization from a supersaturated solution"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.4 (p. 86): rock candy is the best example of crystallization of a supersaturated solution (CT Hazara 2025 #26; PST 2025 #137)."
+  },
+  {
+    "id": "c7_science_ch7_8_q126",
+    "qNum": 126,
+    "question": "A saturated solution is one which:",
+    "options": [
+      "Contains no solute",
+      "Always has crystals floating on top",
+      "Cannot dissolve any more solute at a given temperature",
+      "Can dissolve unlimited solute"
+    ],
+    "answerIndex": 2,
+    "reason": "A saturated solution holds the maximum solute possible at that temperature (p. 83; PET 2019 #90)."
+  },
+  {
+    "id": "c7_science_ch7_8_q127",
+    "qNum": 127,
+    "question": "A solution which can still dissolve more solute at a given temperature is called:",
+    "options": [
+      "Supersaturated solution",
+      "Unsaturated solution",
+      "Solid solution",
+      "Saturated solution"
+    ],
+    "answerIndex": 1,
+    "reason": "An unsaturated solution is below its solubility limit and can dissolve more solute (p. 83; CT Dir/Swat 2022 #123)."
+  },
+  {
+    "id": "c7_science_ch7_8_q128",
+    "qNum": 128,
+    "question": "When an unstable supersaturated solution cools down, excess dissolved solute separates out as solid crystals. This process is called:",
+    "options": [
+      "Crystallization",
+      "Filtration",
+      "Evaporation",
+      "Sublimation"
+    ],
+    "answerIndex": 0,
+    "reason": "Cooling a supersaturated solution causes excess solute to form crystals — crystallization (pp. 85–86 Fig. 7.8)."
+  },
+  {
+    "id": "c7_science_ch7_8_q129",
+    "qNum": 129,
+    "question": "In Activity 7.4 (making rock candy), what ratio of water to sugar is heated to prepare the supersaturated syrup?",
+    "options": [
+      "3 cups water + 1 cup sugar",
+      "1 cup water + 1 spoon sugar",
+      "2 cups water + 1 cup salt",
+      "1 cup water + 3 cups sugar"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.4 (p. 86) uses 1 cup of water and 3 cups of sugar."
+  },
+  {
+    "id": "c7_science_ch7_8_q130",
+    "qNum": 130,
+    "question": "When 30.0 g of NaCl is dissolved in 100 mL of water (capacity 36.0 g), the solution is:",
+    "options": [
+      "Supersaturated",
+      "Insoluble",
+      "Unsaturated",
+      "Saturated"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. A Q2 & Fig. 7.5 (p. 83): 30.0 g < 36.0 g capacity, so it is unsaturated."
+  },
+  {
+    "id": "c7_science_ch7_8_q131",
+    "qNum": 131,
+    "question": "Why is a supersaturated solution described as 'unstable'?",
+    "options": [
+      "It cannot hold any solute",
+      "Its excess dissolved solute readily comes out of solution as crystals when cooled or disturbed",
+      "It explodes when stirred",
+      "It turns into a gas immediately"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. A Q3 (p. 85): supersaturated solutions are unstable and crystallize easily upon cooling or seeding."
+  },
+  {
+    "id": "c7_science_ch7_8_q132",
+    "qNum": 132,
+    "question": "In Activity 7.4, why are wooden sticks wetted and rolled in sugar before placing them in the hot sugar syrup?",
+    "options": [
+      "To provide seed crystals (crystal seeding) for rock candy crystals to grow on",
+      "To keep the sticks from floating",
+      "To cool the syrup instantly",
+      "To make the solution unsaturated"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. C Q3 & SLO 9 (pp. 75, 86): crystal seeding gives a surface where excess sugar crystallizes."
+  },
+  {
+    "id": "c7_science_ch7_8_q133",
+    "qNum": 133,
+    "question": "In Unit 7's 'Food for thought', a saturated solution is compared to being:",
+    "options": [
+      "Frozen",
+      "Boiling",
+      "Empty",
+      "Full"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. D Q1 (p. 83 Food for thought): think of a saturated solution as 'full'."
+  },
+  {
+    "id": "c7_science_ch7_8_q134",
+    "qNum": 134,
+    "question": "What safety caution is highlighted in Activity 7.4 when making rock candy?",
+    "options": [
+      "Keep magnets away from the pot",
+      "Use latex gloves for strong acid",
+      "The boiling sugar-water solution is extremely hot and can cause burns",
+      "Avoid breathing nitrogen gas"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 7.4 (p. 86) warns that the hot sugar solution is extremely hot."
+  },
+  {
+    "id": "c7_science_ch7_8_q135",
+    "qNum": 135,
+    "question": "You drop one tiny crystal of salt into a clear salt solution and it immediately dissolves. The original solution was:",
+    "options": [
+      "Saturated",
+      "Unsaturated",
+      "Supersaturated",
+      "Insoluble"
+    ],
+    "answerIndex": 1,
+    "reason": "Because more solute dissolved at the same temperature, the solution was unsaturated (p. 83)."
+  },
+  {
+    "id": "c7_science_ch7_8_q136",
+    "qNum": 136,
+    "question": "According to the rule 'like dissolves like', which statement is scientifically TRUE?",
+    "options": [
+      "Substances with similar chemical features dissolve easily in each other",
+      "Oil dissolves easily in water",
+      "All solutes dissolve equally in all solvents",
+      "Substances with unlike chemical features dissolve more easily than like substances"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. B (d) is False: like substances dissolve in like substances; unlike substances (oil & water) do not (pp. 84, 90)."
+  },
+  {
+    "id": "c7_science_ch7_8_q137",
+    "qNum": 137,
+    "question": "Why does the nature of the solute and solvent affect solubility?",
+    "options": [
+      "Because only solids have a chemical nature",
+      "Because all solvents have the same chemical formula",
+      "Because solute colour determines solubility",
+      "Because solutes dissolve best in solvents with similar chemical properties ('like dissolves like')"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 84 & Ex. C Q5 (p. 90): compounds with similar chemical features dissolve in each other."
+  },
+  {
+    "id": "c7_science_ch7_8_q138",
+    "qNum": 138,
+    "question": "Khushi tries to dissolve olive oil in water, but it forms a separate layer on top. Why does olive oil NOT dissolve in water?",
+    "options": [
+      "Olive oil is a solid",
+      "Water is too hot",
+      "Olive oil and water have unlike chemical compositions",
+      "Olive oil is denser than water"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. C Q6 & p. 84 Fig. 7.6: oil and water have unlike chemical features, so they do not dissolve in each other."
+  },
+  {
+    "id": "c7_science_ch7_8_q139",
+    "qNum": 139,
+    "question": "What are the THREE main factors that affect the solubility of a solute in a solvent?",
+    "options": [
+      "Stirring, grinding, and filtering",
+      "Nature of solute and solvent, temperature, and pressure",
+      "Evaporation, freezing, and boiling",
+      "Colour, shape, and mass"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.6 (p. 84) & Ex. E Q2 (p. 92): nature of solute/solvent, temperature, and pressure (PST Mardan 2022 #125)."
+  },
+  {
+    "id": "c7_science_ch7_8_q140",
+    "qNum": 140,
+    "question": "In Project F (removing oil pollutants from water), why can surface oil be skimmed with a spoon or absorbed before straining with cheese cloth?",
+    "options": [
+      "Oil is insoluble in water and floats on top as a separate layer",
+      "Oil evaporates instantly",
+      "Oil dissolves completely in water",
+      "Oil sinks beneath the sand"
+    ],
+    "answerIndex": 0,
+    "reason": "Because oil and water do not mix and oil floats on top, oil pollutants form a surface layer (pp. 84, 92)."
+  },
+  {
+    "id": "c7_science_ch7_8_q141",
+    "qNum": 141,
+    "question": "The chemical rule that summarizes which solutes dissolve in which solvents is:",
+    "options": [
+      "Opposites attract",
+      "Heavier sinks faster",
+      "Hot always freezes",
+      "Like dissolves like"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.6 (p. 84) states the rule 'like dissolves like'."
+  },
+  {
+    "id": "c7_science_ch7_8_q142",
+    "qNum": 142,
+    "question": "When oil and water are poured into the same beaker and shaken, after standing:",
+    "options": [
+      "They form a uniform clear solution",
+      "Both turn into a solid",
+      "Water sinks to the bottom and oil floats on top",
+      "Oil sinks to the bottom and water floats on top"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 7.6 (p. 84): water sinks to the bottom and oil floats on top because they are unlike and oil is less dense."
+  },
+  {
+    "id": "c7_science_ch7_8_q143",
+    "qNum": 143,
+    "question": "Why do ocean oil spills spread across the sea surface instead of dissolving into sea water?",
+    "options": [
+      "Oil is heavier than sea water",
+      "Oil and water have unlike chemical compositions and oil floats on water",
+      "Sea water is already saturated with sand",
+      "Ocean water is too warm"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 84 connects oil-water immiscibility directly to oil spills floating on water."
+  },
+  {
+    "id": "c7_science_ch7_8_q144",
+    "qNum": 144,
+    "question": "Grease stains on clothes do not wash off with plain water alone because:",
+    "options": [
+      "Grease and water are chemically unlike",
+      "Water is not a liquid",
+      "Grease is a gas",
+      "Water is denser than grease only when frozen"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. B (d) (p. 84): grease (oil-like) and water are chemically unlike, so plain water cannot dissolve grease."
+  },
+  {
+    "id": "c7_science_ch7_8_q145",
+    "qNum": 145,
+    "question": "Oil-based paint cannot be cleaned from a paintbrush with plain water, so painters use turpentine because:",
+    "options": [
+      "Turpentine is sweeter than water",
+      "Water is a solid",
+      "Turpentine freezes the paint",
+      "Turpentine is chemically similar to oil-based paint ('like dissolves like')"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. C Q5 (pp. 78, 84): turpentine matches oil-based paint's chemical nature."
+  },
+  {
+    "id": "c7_science_ch7_8_q146",
+    "qNum": 146,
+    "question": "If Khushi vigorously shakes a sealed bottle containing olive oil and water and then sets it on a table, what happens?",
+    "options": [
+      "A supersaturated solution forms",
+      "The oil permanently dissolves",
+      "The two liquids separate again, with olive oil floating above water",
+      "The water floats above the olive oil"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. C Q6 (p. 84 Fig. 7.6): unlike liquids separate into layers on standing, oil on top."
+  },
+  {
+    "id": "c7_science_ch7_8_q147",
+    "qNum": 147,
+    "question": "Which of the following is NOT one of the three factors that change the solubility limit of a solute?",
+    "options": [
+      "Nature of solute and solvent",
+      "Stirring with a spoon",
+      "Temperature",
+      "Pressure (for gases)"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. E Q2 (pp. 84, 88): stirring speeds up dissolving rate but does not increase the solubility limit."
+  },
+  {
+    "id": "c7_science_ch7_8_q148",
+    "qNum": 148,
+    "question": "Salt and sugar dissolve readily in water because they:",
+    "options": [
+      "Have chemical features compatible with water",
+      "Are always liquids",
+      "Contain oil",
+      "Are lighter than air"
+    ],
+    "answerIndex": 0,
+    "reason": "By 'like dissolves like', salt and sugar have chemical features that dissolve in water (p. 84)."
+  },
+  {
+    "id": "c7_science_ch7_8_q149",
+    "qNum": 149,
+    "question": "Which pair of liquids will NOT form a homogeneous solution?",
+    "options": [
+      "Lemon juice and water",
+      "Ethanol and water",
+      "Acetic acid and water",
+      "Olive oil and water"
+    ],
+    "answerIndex": 3,
+    "reason": "Olive oil and water have unlike compositions and separate into two layers (p. 84)."
+  },
+  {
+    "id": "c7_science_ch7_8_q150",
+    "qNum": 150,
+    "question": "Why is water able to dissolve table salt easily while acetone dissolves nail polish?",
+    "options": [
+      "Acetone is hotter than water",
+      "Salt is heavier than nail polish",
+      "Each solvent dissolves solutes with similar chemical features",
+      "Water only dissolves white solids"
+    ],
+    "answerIndex": 2,
+    "reason": "This illustrates 'like dissolves like' across different solvents (pp. 84, 88)."
+  },
+  {
+    "id": "c7_science_ch7_8_q151",
+    "qNum": 151,
+    "question": "Choose the most effective factor for increasing solubility in a solution.",
+    "options": [
+      "Grinding",
+      "Stirring",
+      "Heating",
+      "Increasing pressure"
+    ],
+    "answerIndex": 2,
+    "reason": "Heating increases the solubility of solids and liquids in a solvent; grinding and stirring only speed up dissolving rate (p. 90 Ex. A Q5)."
+  },
+  {
+    "id": "c7_science_ch7_8_q152",
+    "qNum": 152,
+    "question": "Evaluate the statement: 'Dissolving of a solid in a liquid increases when temperature decreases.'",
+    "options": [
+      "False, solubility of most solids in liquids decreases when temperature decreases",
+      "False, because solids cannot dissolve in liquids",
+      "True, cold water holds more solid solute",
+      "True, for sugar only"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. B (a) is False: raising temperature increases solid solubility, while lowering temperature decreases it (pp. 85, 90)."
+  },
+  {
+    "id": "c7_science_ch7_8_q153",
+    "qNum": 153,
+    "question": "Increasing the pressure above a liquid has what effect on the solubility of a gas in that liquid?",
+    "options": [
+      "It decreases gas solubility",
+      "It has no effect at all",
+      "It freezes the liquid",
+      "It increases gas solubility"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. B (e) is True: increasing pressure increases the solubility of a gas in a liquid (pp. 87, 90)."
+  },
+  {
+    "id": "c7_science_ch7_8_q154",
+    "qNum": 154,
+    "question": "How does raising temperature affect the solubility of solid solutes like sugar in water?",
+    "options": [
+      "It has no effect on sugar solubility",
+      "It increases the amount of sugar that can dissolve",
+      "It turns sugar insoluble",
+      "It decreases the amount of sugar that can dissolve"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 7.7 (p. 85) & Ex. C Q2 (p. 90): higher temperature increases solubility of solids and liquids."
+  },
+  {
+    "id": "c7_science_ch7_8_q155",
+    "qNum": 155,
+    "question": "Why do bubbles of carbon dioxide rush out rapidly when you open a cold soda bottle?",
+    "options": [
+      "Air turns into sugar inside the bottle",
+      "Opening the bottle drops the pressure, lowering CO₂ solubility in the liquid",
+      "Opening the bottle increases pressure",
+      "Opening the bottle freezes the soda"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 7.9 (p. 87) & Ex. C Q4 (p. 90): CO₂ is dissolved under high pressure; releasing pressure decreases its solubility so it bubbles out."
+  },
+  {
+    "id": "c7_science_ch7_8_q156",
+    "qNum": 156,
+    "question": "How does increasing temperature affect the solubility of GASES (like oxygen or CO₂) in water?",
+    "options": [
+      "It decreases gas solubility",
+      "It increases gas solubility",
+      "It has zero effect",
+      "It turns gas into a solid"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 87 & Ex. C Q7 (p. 90): unlike solids, raising temperature DECREASES the solubility of gases in liquids."
+  },
+  {
+    "id": "c7_science_ch7_8_q157",
+    "qNum": 157,
+    "question": "Soft-drink factories bottle carbonated beverages under high pressure and low temperature because both conditions:",
+    "options": [
+      "Prevent sugar from dissolving",
+      "Remove water from the bottle",
+      "Decrease CO₂ solubility",
+      "Maximize the amount of CO₂ gas dissolved in the drink"
+    ],
+    "answerIndex": 3,
+    "reason": "High pressure and low temperature both increase gas solubility in liquids (pp. 87, 91 Ex. D Q2)."
+  },
+  {
+    "id": "c7_science_ch7_8_q158",
+    "qNum": 158,
+    "question": "How does changing pressure affect the solubility of SOLIDS and LIQUIDS?",
+    "options": [
+      "It works only on sugar",
+      "It doubles their solubility",
+      "It hardly affects (has almost no effect on) them",
+      "It makes all solids insoluble"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 87 states that pressure hardly affects the solubility of solids and liquids; it mainly affects gases."
+  },
+  {
+    "id": "c7_science_ch7_8_q159",
+    "qNum": 159,
+    "question": "A student wants to dissolve MORE sugar than the room-temperature saturation limit in 100 mL of water. Which action will actually work?",
+    "options": [
+      "Stirring faster at room temperature",
+      "Heating the water to a higher temperature",
+      "Grinding the sugar at room temperature",
+      "Shaking the beaker at room temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. A Q5 (pp. 85, 90): only heating increases the solubility limit of a solid; stirring/grinding only change speed."
+  },
+  {
+    "id": "c7_science_ch7_8_q160",
+    "qNum": 160,
+    "question": "When a hot saturated sugar solution is cooled down to room temperature, its solubility:",
+    "options": [
+      "Decreases, causing excess sugar to crystallize out",
+      "Stays identical",
+      "Becomes infinite",
+      "Increases"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. B (a) (p. 85): cooling lowers solid solubility, leading to crystallization."
+  },
+  {
+    "id": "c7_science_ch7_8_q161",
+    "qNum": 161,
+    "question": "Decreasing the pressure over a carbonated drink causes the solubility of CO₂ gas in the drink to:",
+    "options": [
+      "Turn into a solid",
+      "Increase",
+      "Stay constant",
+      "Decrease"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. B (e) (p. 87): lower pressure → lower gas solubility."
+  },
+  {
+    "id": "c7_science_ch7_8_q162",
+    "qNum": 162,
+    "question": "In which glass of water can the GREATEST mass of sugar dissolve?",
+    "options": [
+      "100 mL of ice-cold water (5°C)",
+      "100 mL of room-temperature water (25°C)",
+      "100 mL of hot water (80°C)",
+      "All three dissolve the exact same maximum mass"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. C Q2 (p. 85 Fig. 7.7): higher temperature allows more sugar to dissolve."
+  },
+  {
+    "id": "c7_science_ch7_8_q163",
+    "qNum": 163,
+    "question": "Why is a sealed soda bottle under higher pressure than the outside air?",
+    "options": [
+      "To increase the solubility of sugar",
+      "To keep CO₂ gas dissolved in the liquid",
+      "To keep the water frozen",
+      "To dissolve the plastic bottle"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. C Q4 (p. 87 Fig. 7.9): high pressure keeps CO₂ dissolved in the soda water."
+  },
+  {
+    "id": "c7_science_ch7_8_q164",
+    "qNum": 164,
+    "question": "Why does a warm glass of soda go flat (lose its fizz) faster than an ice-cold glass of soda?",
+    "options": [
+      "Higher temperature decreases the solubility of CO₂ gas, so it escapes faster",
+      "Sugar pushes CO₂ out only when cold",
+      "Warm water dissolves more CO₂",
+      "Cold soda has no CO₂"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. C Q7 (p. 87): raising temperature lowers gas solubility, so CO₂ escapes rapidly."
+  },
+  {
+    "id": "c7_science_ch7_8_q165",
+    "qNum": 165,
+    "question": "If river water becomes much warmer due to hot factory discharge, what happens to the amount of dissolved oxygen available for fish?",
+    "options": [
+      "It increases sharply",
+      "It stays completely unchanged",
+      "Oxygen turns into solid salt",
+      "It decreases because gas solubility falls as temperature rises"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. D Q2 (p. 87): warmer water holds less dissolved oxygen gas."
+  },
+  {
+    "id": "c7_science_ch7_8_q166",
+    "qNum": 166,
+    "question": "Which three methods accelerate the rate at which a solid solute dissolves in a liquid?",
+    "options": [
+      "Evaporating, decanting, and sealing",
+      "Adding oil, cooling, and resting",
+      "Heating, stirring, and grinding into smaller pieces",
+      "Cooling, filtering, and freezing"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.7 (pp. 88–89) & Ex. C Q8 (p. 91): heating, stirring, and grinding into smaller pieces speed up dissolving."
+  },
+  {
+    "id": "c7_science_ch7_8_q167",
+    "qNum": 167,
+    "question": "How does HEATING a solvent accelerate the dissolving of a solid solute?",
+    "options": [
+      "It reduces contact between solute and solvent",
+      "It makes particles move faster and collide more frequently, breaking up the solute quickly",
+      "It slows down solvent particles",
+      "It turns the solid into oil"
+    ],
+    "answerIndex": 1,
+    "reason": "Higher temperature gives particles more energy so they mix and dissolve faster (p. 88 Fig. 7.10)."
+  },
+  {
+    "id": "c7_science_ch7_8_q168",
+    "qNum": 168,
+    "question": "Why does STIRRING a cup of tea after adding sugar make the sugar dissolve faster?",
+    "options": [
+      "Stirring distributes solute particles throughout the solvent and brings fresh solvent into contact with sugar",
+      "Stirring increases the solubility limit",
+      "Stirring cools the tea",
+      "Stirring changes sugar into salt"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 7.11 (p. 88): stirring distributes solute particles throughout the solvent (tea)."
+  },
+  {
+    "id": "c7_science_ch7_8_q169",
+    "qNum": 169,
+    "question": "Decreasing the size of solid solute particles (grinding) causes the rate of dissolving in a liquid to:",
+    "options": [
+      "Stop completely",
+      "Remain unchanged",
+      "Decrease",
+      "Increase"
+    ],
+    "answerIndex": 3,
+    "reason": "Figs. 7.12–7.13 (p. 89): smaller pieces expose more surface area to the solvent and dissolve faster (PST Lower Dir 2022 #185)."
+  },
+  {
+    "id": "c7_science_ch7_8_q170",
+    "qNum": 170,
+    "question": "Unit 7 compares whole coffee beans (Fig. 7.12) with granulated coffee (Fig. 7.13) to show that:",
+    "options": [
+      "Coffee is insoluble in water",
+      "Whole coffee beans dissolve faster",
+      "Granulated (ground) coffee dissolves much faster than whole beans",
+      "Neither dissolves in hot water"
+    ],
+    "answerIndex": 2,
+    "reason": "Figs. 7.12–7.13 (p. 89): granulated coffee has smaller particles and dissolves faster than whole beans."
+  },
+  {
+    "id": "c7_science_ch7_8_q171",
+    "qNum": 171,
+    "question": "In Fig. 7.11 (stirring sugar into a cup of tea), the tea acts as the and the sugar ______ acts as the ______:",
+    "options": [
+      "Solute; solvent",
+      "Solvent; solute",
+      "Alloy; precipitate",
+      "Sediment; filtrate"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 7.11 (p. 88) labels tea as the solvent and sugar as the solute."
+  },
+  {
+    "id": "c7_science_ch7_8_q172",
+    "qNum": 172,
+    "question": "Under which set of conditions will a cube of sugar dissolve the FASTEST in 100 mL of water?",
+    "options": [
+      "Crushed powder, hot water, continuous stirring",
+      "Whole cube, hot water, no stirring",
+      "Crushed powder, cold water, no stirring",
+      "Whole cube, cold water, no stirring"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. C Q8 (pp. 88–89): combining all three factors —crushing, heating, and stirring—gives the fastest dissolving."
+  },
+  {
+    "id": "c7_science_ch7_8_q173",
+    "qNum": 173,
+    "question": "Under which conditions will a spoonful of salt dissolve the SLOWEST in water?",
+    "options": [
+      "Large crystal in hot stirred water",
+      "Fine powdered salt in hot stirred water",
+      "Fine powdered salt in warm unstirred water",
+      "Large rock-salt crystal in cold unstirred water"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. C Q8 (pp. 88–89): large particle size + low temperature + no stirring = slowest dissolving."
+  },
+  {
+    "id": "c7_science_ch7_8_q174",
+    "qNum": 174,
+    "question": "Why does powdered sugar dissolve faster than a single large sugar lump of the same mass?",
+    "options": [
+      "Powdered sugar has greater mass",
+      "Powdered sugar is hotter",
+      "Powdered sugar exposes a much larger surface area to water particles",
+      "Sugar lumps are insoluble"
+    ],
+    "answerIndex": 2,
+    "reason": "Breaking a solid into smaller pieces exposes more solute particles to the solvent at once (p. 89)."
+  },
+  {
+    "id": "c7_science_ch7_8_q175",
+    "qNum": 175,
+    "question": "Which statement accurately compares stirring and heating for a solid in water?",
+    "options": [
+      "Neither affects the rate of dissolving",
+      "Both increase the rate of dissolving, and heating also increases the solubility limit",
+      "Both decrease the rate of dissolving",
+      "Stirring increases the solubility limit, while heating does not"
+    ],
+    "answerIndex": 1,
+    "reason": "Stirring speeds up dissolving only; heating both speeds up dissolving and increases solid solubility (pp. 85, 88)."
+  },
+  {
+    "id": "c7_science_ch7_8_q176",
+    "qNum": 176,
+    "question": "Why do people stir oral rehydration salt (ORS) packets in water with a spoon?",
+    "options": [
+      "To speed up dissolving by spreading salt and sugar particles evenly",
+      "To increase air pressure",
+      "To make the water colder",
+      "To make the salt insoluble"
+    ],
+    "answerIndex": 0,
+    "reason": "Stirring accelerates dissolving by distributing solute particles throughout the solvent (p. 88)."
+  },
+  {
+    "id": "c7_science_ch7_8_q177",
+    "qNum": 177,
+    "question": "Why do pharmacists sometimes crush a soluble tablet or provide powdered medicine to mix in water?",
+    "options": [
+      "To slow down dissolving",
+      "To turn it into a gas",
+      "To remove its active ingredient",
+      "To make it dissolve faster due to smaller particle size"
+    ],
+    "answerIndex": 3,
+    "reason": "Grinding a solid into smaller pieces accelerates dissolving in water (p. 89)."
+  },
+  {
+    "id": "c7_science_ch7_8_q178",
+    "qNum": 178,
+    "question": "A student tests the effect of temperature on dissolving rate by putting 10 g of sugar in hot water and 10 g of sugar in cold water. To keep the test fair, she must:",
+    "options": [
+      "Use salt in one glass and sugar in the other",
+      "Use 50 mL of hot water and 200 mL of cold water",
+      "Use the same sugar particle size, water volume, and stirring in both glasses",
+      "Stir only the hot water"
+    ],
+    "answerIndex": 2,
+    "reason": "A fair test changes only temperature while keeping solute mass, particle size, volume, and stirring constant (p. 88)."
+  },
+  {
+    "id": "c7_science_ch7_8_q179",
+    "qNum": 179,
+    "question": "Which of the following actions will NOT accelerate the dissolving of a solid in water?",
+    "options": [
+      "Grinding the solid into powder",
+      "Cooling the water with ice",
+      "Heating the water",
+      "Stirring the mixture"
+    ],
+    "answerIndex": 1,
+    "reason": "Cooling slows down particle motion and reduces dissolving rate (pp. 88, 90)."
+  },
+  {
+    "id": "c7_science_ch7_8_q180",
+    "qNum": 180,
+    "question": "When preparing hot sharbat quickly for guests, the fastest way to dissolve sugar crystals is to:",
+    "options": [
+      "Use fine sugar in warm water and stir briskly",
+      "Leave large crystals untouched in cold water",
+      "Place ice cubes on top of sugar lumps",
+      "Cover the glass without stirring"
+    ],
+    "answerIndex": 0,
+    "reason": "Fine particle size + warm solvent + stirring maximizes dissolving speed (pp. 88–89)."
+  },
+  {
+    "id": "c7_science_ch7_8_q181",
+    "qNum": 181,
+    "question": "If a body changes its position with respect to another body or its surroundings, it is said to be in a state of:",
+    "options": [
+      "Equilibrium",
+      "Gravity",
+      "Rest",
+      "Motion"
+    ],
+    "answerIndex": 3,
+    "reason": "Motion is the change in position relative to surroundings (p. 94, 106 Ex. C Q1; PET 27-03-2022 #55)."
+  },
+  {
+    "id": "c7_science_ch7_8_q182",
+    "qNum": 182,
+    "question": "A student sitting quietly in a classroom is at rest relative to the classroom walls, but relative to an astronaut on a space station the student is:",
+    "options": [
+      "Moving only when the teacher walks",
+      "Also completely at rest",
+      "In motion, because the Earth is moving",
+      "Floating weightlessly"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 94 explains that motion is relative: a seated student moves with Earth relative to an astronaut in space."
+  },
+  {
+    "id": "c7_science_ch7_8_q183",
+    "qNum": 183,
+    "question": "The actual path (whether straight or curved) travelled by a moving object is called its:",
+    "options": [
+      "Force",
+      "Distance",
+      "Mass",
+      "Gravity"
+    ],
+    "answerIndex": 1,
+    "reason": "Distance is defined as the actual path travelled by a body, straight or curved (p. 94)."
+  },
+  {
+    "id": "c7_science_ch7_8_q184",
+    "qNum": 184,
+    "question": "Why are the states of 'rest' and 'motion' described as relative?",
+    "options": [
+      "Because they depend on the observer's frame of reference",
+      "Because all objects move at the same speed",
+      "Because only animals can move",
+      "Because nothing in the universe ever moves"
+    ],
+    "answerIndex": 0,
+    "reason": "Whether an object is at rest or in motion depends on the observer watching it (p. 94)."
+  },
+  {
+    "id": "c7_science_ch7_8_q185",
+    "qNum": 185,
+    "question": "When a body does NOT change its position with respect to its immediate surroundings, it is said to be:",
+    "options": [
+      "In free fall",
+      "Accelerating",
+      "In uniform motion",
+      "At rest"
+    ],
+    "answerIndex": 3,
+    "reason": "No change in position relative to surroundings defines the state of rest (p. 94)."
+  },
+  {
+    "id": "c7_science_ch7_8_q186",
+    "qNum": 186,
+    "question": "The measure of how fast an object travels a certain distance is called its:",
+    "options": [
+      "Weight",
+      "Volume",
+      "Speed",
+      "Friction"
+    ],
+    "answerIndex": 2,
+    "reason": "Speed tells us how fast distance is travelled (p. 94)."
+  },
+  {
+    "id": "c7_science_ch7_8_q187",
+    "qNum": 187,
+    "question": "Two friends sit next to each other inside a moving bus. Relative to each other they are ______, while relative to a tree outside they are ______:",
+    "options": [
+      "Both at rest",
+      "At rest; in motion",
+      "Both in motion",
+      "In motion; at rest"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. C Q1 (p. 94): passengers do not change position relative to each other (rest), but do relative to outside trees (motion)."
+  },
+  {
+    "id": "c7_science_ch7_8_q188",
+    "qNum": 188,
+    "question": "A runner jogs 200 m east and then 200 m west back to the start. What is the total distance travelled?",
+    "options": [
+      "400 m",
+      "100 m",
+      "0 m",
+      "200 m"
+    ],
+    "answerIndex": 0,
+    "reason": "Distance is the total actual path length covered: 200 m + 200 m = 400 m (p. 94)."
+  },
+  {
+    "id": "c7_science_ch7_8_q189",
+    "qNum": 189,
+    "question": "Which statement about distance is TRUE?",
+    "options": [
+      "Distance can only be measured along a straight line",
+      "Distance is measured in newtons",
+      "Distance is always zero for a moving car",
+      "Distance can be measured along both straight and curved paths"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 94 notes that distance is the actual path, whether straight or curved."
+  },
+  {
+    "id": "c7_science_ch7_8_q190",
+    "qNum": 190,
+    "question": "What is the standard SI unit used to measure distance?",
+    "options": [
+      "Kilogram (kg)",
+      "Newton (N)",
+      "Metre (m)",
+      "Second (s)"
+    ],
+    "answerIndex": 2,
+    "reason": "Distance is measured in metres (m) in the SI system (pp. 96–97)."
+  },
+  {
+    "id": "c7_science_ch7_8_q191",
+    "qNum": 191,
+    "question": "A book lying on a desk inside a classroom is at rest relative to:",
+    "options": [
+      "A passing satellite",
+      "The desk and classroom floor",
+      "The Sun",
+      "The Moon"
+    ],
+    "answerIndex": 1,
+    "reason": "Its position does not change relative to the desk and classroom floor (p. 94)."
+  },
+  {
+    "id": "c7_science_ch7_8_q192",
+    "qNum": 192,
+    "question": "Two students walk the same 100 m track. Ali takes 20 s and Bilal takes 25 s. Who moves faster?",
+    "options": [
+      "Ali",
+      "Bilal",
+      "Both have equal speed",
+      "Neither is moving"
+    ],
+    "answerIndex": 0,
+    "reason": "Covering the same distance in less time means greater speed (Ali: 5 m/s vs. Bilal: 4 m/s) (p. 94)."
+  },
+  {
+    "id": "c7_science_ch7_8_q193",
+    "qNum": 193,
+    "question": "In 10 seconds, Car A travels 120 m and Car B travels 180 m. Which car has the greater speed?",
+    "options": [
+      "Both have identical speed",
+      "Cannot be determined",
+      "Car A",
+      "Car B"
+    ],
+    "answerIndex": 3,
+    "reason": "Covering more distance in the same time means higher speed (Car B: 18 m/s vs. Car A: 12 m/s) (p. 94)."
+  },
+  {
+    "id": "c7_science_ch7_8_q194",
+    "qNum": 194,
+    "question": "A cyclist rides 12 km along a winding hill road to reach a village 8 km away in a straight line. The distance travelled by the cyclist is:",
+    "options": [
+      "4 km",
+      "8 km",
+      "12 km",
+      "20 km"
+    ],
+    "answerIndex": 2,
+    "reason": "Distance is the actual curved path length travelled = 12 km (p. 94)."
+  },
+  {
+    "id": "c7_science_ch7_8_q195",
+    "qNum": 195,
+    "question": "Which of the following is NOT an example of motion?",
+    "options": [
+      "Earth revolving around the Sun",
+      "A parked car remaining stationary relative to the road",
+      "A sprinter running 100 m",
+      "A bullet train travelling between cities"
+    ],
+    "answerIndex": 1,
+    "reason": "A parked car whose position does not change relative to the road is at rest (p. 94)."
+  },
+  {
+    "id": "c7_science_ch7_8_q196",
+    "qNum": 196,
+    "question": "Which of the following animal has highest running speed?",
+    "options": [
+      "Horse",
+      "Turtle",
+      "Cheetah",
+      "Silver ant"
+    ],
+    "answerIndex": 2,
+    "reason": "The cheetah is the fastest land animal at 112 km/h (70 mph) (p. 95 & p. 105 Ex. A Q4)."
+  },
+  {
+    "id": "c7_science_ch7_8_q197",
+    "qNum": 197,
+    "question": "According to Fig. 8.1, Usain Bolt ran the 100 m world record in:",
+    "options": [
+      "11.58 s",
+      "8.58 s",
+      "10.58 s",
+      "9.58 s"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 8.1 (p. 94): Usain Bolt's 100 m world record is 9.58 seconds."
+  },
+  {
+    "id": "c7_science_ch7_8_q198",
+    "qNum": 198,
+    "question": "Usain Bolt's speed during his 100 m world-record sprint was approximately:",
+    "options": [
+      "25 m/s (90 km/h)",
+      "5.0 m/s (18 km/h)",
+      "10.4 m/s (37.5 km/h)",
+      "30 m/s (108 km/h)"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 8.1 (p. 94) lists Usain Bolt's speed as 10.4 m/s (37.5 km/h)."
+  },
+  {
+    "id": "c7_science_ch7_8_q199",
+    "qNum": 199,
+    "question": "According to Fig. 8.2 ('IMAGINE THE SPEED'), the top running speed of a cheetah is:",
+    "options": [
+      "112 km/h (70 mph)",
+      "500 km/h",
+      "37.5 km/h",
+      "70 km/h"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 8.2 (p. 95) gives the cheetah's speed as 112 km/h (70 mph)."
+  },
+  {
+    "id": "c7_science_ch7_8_q200",
+    "qNum": 200,
+    "question": "What speed is listed for the Japan bullet train in Fig. 8.2?",
+    "options": [
+      "500 km/h",
+      "40,000 km/h",
+      "112 km/h",
+      "300 km/h"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 8.2 (p. 95) states the Japan bullet train travels at 500 km/h."
+  },
+  {
+    "id": "c7_science_ch7_8_q201",
+    "qNum": 201,
+    "question": "What is the speed of a space rocket according to Fig. 8.2?",
+    "options": [
+      "500 km/h",
+      "4,000 km/h",
+      "112 km/h",
+      "40,000 km/h"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 8.2 (p. 95) lists a space rocket's speed as 40,000 km/h."
+  },
+  {
+    "id": "c7_science_ch7_8_q202",
+    "qNum": 202,
+    "question": "The Saharan Silver Ant, featured in Fig. 8.2, moves at a speed of:",
+    "options": [
+      "20 km/h",
+      "37.5 km/h",
+      "3.1 km/h",
+      "0.5 km/h"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 8.2 (p. 95) lists the Saharan Silver Ant at 3.1 km/h."
+  },
+  {
+    "id": "c7_science_ch7_8_q203",
+    "qNum": 203,
+    "question": "Using the animal speed chart on p. 95, which animal is the SECOND fastest runner after the cheetah (70 mph)?",
+    "options": [
+      "Snail (0.00738 mph)",
+      "Impala (50–60 mph)",
+      "Elephant (20 mph)",
+      "Cat (25–30 mph)"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. A Q4 (p. 95 chart): Cheetah 70 mph > Impala 50–60 mph > Racehorse 43–50 mph > Greyhound 40 mph."
+  },
+  {
+    "id": "c7_science_ch7_8_q204",
+    "qNum": 204,
+    "question": "Which animal on the p. 95 speed chart has the LOWEST speed at 0.00738 mph?",
+    "options": [
+      "Snail",
+      "Elephant",
+      "Cat",
+      "Greyhound"
+    ],
+    "answerIndex": 0,
+    "reason": "The p. 95 chart lists the snail at 0.00738 mph."
+  },
+  {
+    "id": "c7_science_ch7_8_q205",
+    "qNum": 205,
+    "question": "According to the p. 95 speed chart, how does Usain Bolt (27 mph) compare to a greyhound (40 mph) and an elephant (20 mph)?",
+    "options": [
+      "Slower than both",
+      "Equal to a greyhound",
+      "Faster than both",
+      "Faster than an elephant, but slower than a greyhound"
+    ],
+    "answerIndex": 3,
+    "reason": "20 mph (elephant) < 27 mph (Usain Bolt) < 40 mph (greyhound) (p. 95)."
+  },
+  {
+    "id": "c7_science_ch7_8_q206",
+    "qNum": 206,
+    "question": "On the p. 95 speed chart, a racehorse runs at approximately:",
+    "options": [
+      "70 mph",
+      "20 mph",
+      "43–50 mph",
+      "27 mph"
+    ],
+    "answerIndex": 2,
+    "reason": "The p. 95 animal speed chart lists racehorse at 43–50 mph."
+  },
+  {
+    "id": "c7_science_ch7_8_q207",
+    "qNum": 207,
+    "question": "On the p. 95 speed chart, a domestic cat runs at approximately:",
+    "options": [
+      "50–60 mph",
+      "25–30 mph",
+      "70 mph",
+      "0.00738 mph"
+    ],
+    "answerIndex": 1,
+    "reason": "The p. 95 chart lists cat at 25–30 mph."
+  },
+  {
+    "id": "c7_science_ch7_8_q208",
+    "qNum": 208,
+    "question": "Which sequence correctly orders speeds from SLOWEST to FASTEST according to Fig. 8.2?",
+    "options": [
+      "Silver ant → Cheetah → Bullet train → Space rocket",
+      "Bullet train → Cheetah → Silver ant → Space rocket",
+      "Space rocket → Bullet train → Cheetah → Silver ant",
+      "Cheetah → Silver ant → Space rocket → Bullet train"
+    ],
+    "answerIndex": 0,
+    "reason": "3.1 km/h (Silver ant) < 112 km/h (Cheetah) < 500 km/h (Bullet train) < 40,000 km/h (Space rocket) (p. 95)."
+  },
+  {
+    "id": "c7_science_ch7_8_q209",
+    "qNum": 209,
+    "question": "Approximately how many times faster is a space rocket (40,000 km/h) than a Japan bullet train (500 km/h)?",
+    "options": [
+      "50 times",
+      "8 times",
+      "800 times",
+      "80 times"
+    ],
+    "answerIndex": 3,
+    "reason": "40,000 ÷ 500 = 80 times faster (p. 95 Fig. 8.2)."
+  },
+  {
+    "id": "c7_science_ch7_8_q210",
+    "qNum": 210,
+    "question": "Verify Usain Bolt's average speed for 100 m in 9.58 s using v = S / T:",
+    "options": [
+      "100 × 9.58 ≈ 958 m/s",
+      "9.58 ÷ 100 ≈ 0.0958 m/s",
+      "100 ÷ 9.58 ≈ 10.4 m/s",
+      "100 − 9.58 ≈ 90.4 m/s"
+    ],
+    "answerIndex": 2,
+    "reason": "v = 100 m / 9.58 s ≈ 10.44 m/s (printed 10.4 m/s in Fig. 8.1, p. 94)."
+  },
+  {
+    "id": "c7_science_ch7_8_q211",
+    "qNum": 211,
+    "question": "By dividing distance of a moving body with time, we obtain",
+    "options": [
+      "speed.",
+      "mass.",
+      "gravity.",
+      "force."
+    ],
+    "answerIndex": 0,
+    "reason": "Speed = Distance ÷ Time (v = S / T) (p. 96 & p. 105 Ex. A Q2)."
+  },
+  {
+    "id": "c7_science_ch7_8_q212",
+    "qNum": 212,
+    "question": "If a body moves for 10 seconds with speed of 30 m/s then its covered distance is:",
+    "options": [
+      "30 m",
+      "3m",
+      "300 m",
+      "150 m"
+    ],
+    "answerIndex": 2,
+    "reason": "S = v × T = 30 m/s × 10 s = 300 m (p. 105 Ex. A Q3)."
+  },
+  {
+    "id": "c7_science_ch7_8_q213",
+    "qNum": 213,
+    "question": "Unit of speed is:",
+    "options": [
+      "N",
+      "m/s",
+      "kg m",
+      "kg m/s"
+    ],
+    "answerIndex": 1,
+    "reason": "The SI unit of speed is metre per second (m/s) (p. 96 & p. 105 Ex. A Q6)."
+  },
+  {
+    "id": "c7_science_ch7_8_q214",
+    "qNum": 214,
+    "question": "Which statement correctly defines speed?",
+    "options": [
+      "Time taken per unit mass",
+      "Distance covered by an object per unit time",
+      "Mass multiplied by distance",
+      "Force applied per unit area"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. B (1) is True: speed is the distance covered per unit time (pp. 96, 106)."
+  },
+  {
+    "id": "c7_science_ch7_8_q215",
+    "qNum": 215,
+    "question": "From the Speed Triangle (S at top; v and T at bottom), which formula finds TIME (T)?",
+    "options": [
+      "T = S + v",
+      "T = S / v",
+      "T = S × v",
+      "T = v / S"
+    ],
+    "answerIndex": 1,
+    "reason": "Covering T in the Speed Triangle leaves S / v (p. 96)."
+  },
+  {
+    "id": "c7_science_ch7_8_q216",
+    "qNum": 216,
+    "question": "From the Speed Triangle, which formula calculates DISTANCE (S)?",
+    "options": [
+      "S = v × T",
+      "S = v / T",
+      "S = T / v",
+      "S = v + T"
+    ],
+    "answerIndex": 0,
+    "reason": "Covering S in the Speed Triangle leaves v × T (p. 96)."
+  },
+  {
+    "id": "c7_science_ch7_8_q217",
+    "qNum": 217,
+    "question": "In which year and city did an international conference approve the SI (System International) units?",
+    "options": [
+      "1980 in Tokyo",
+      "1920 in New York",
+      "1947 in London",
+      "1960 in Paris"
+    ],
+    "answerIndex": 3,
+    "reason": "INFORMATION box (p. 97): the 1960 Paris conference approved SI units."
+  },
+  {
+    "id": "c7_science_ch7_8_q218",
+    "qNum": 218,
+    "question": "Besides the SI unit m/s, which bigger units are commonly used for the speed of cars and trains?",
+    "options": [
+      "s/m and h/km",
+      "kg/s and N/m",
+      "km/h and mi/h (mph)",
+      "cm and mm"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 96 lists km/h and mi/h as bigger practical units of speed."
+  },
+  {
+    "id": "c7_science_ch7_8_q219",
+    "qNum": 219,
+    "question": "In the equation v = S / T, what do the symbols v, S, and T stand for respectively?",
+    "options": [
+      "Volume, Second, Temperature",
+      "Speed, Distance, Time",
+      "Velocity, Surface, Tension",
+      "Value, Slope, Total"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. A Q2 (p. 96): v = speed, S = distance, T = time."
+  },
+  {
+    "id": "c7_science_ch7_8_q220",
+    "qNum": 220,
+    "question": "A bus moves for 15 seconds at a constant speed of 20 m/s. What distance does it cover?",
+    "options": [
+      "300 m",
+      "150 m",
+      "400 m",
+      "35 m"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. A Q3: S = v × T = 20 m/s × 15 s = 300 m (p. 96)."
+  },
+  {
+    "id": "c7_science_ch7_8_q221",
+    "qNum": 221,
+    "question": "Why is the SI unit of speed m/s?",
+    "options": [
+      "Because 1 m = 1 s",
+      "Because mass is in metres and time is in seconds",
+      "Because force is in m/s",
+      "Because distance is in metres (m) and time is in seconds (s), and speed = distance / time"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. A Q6 (p. 96): dividing SI distance (m) by SI time (s) yields m/s."
+  },
+  {
+    "id": "c7_science_ch7_8_q222",
+    "qNum": 222,
+    "question": "How much time will a car moving at 25 m/s take to cover a distance of 500 m?",
+    "options": [
+      "10 s",
+      "25 s",
+      "20 s",
+      "12,500 s"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. B (1): T = S / v = 500 m ÷ 25 m/s = 20 s (p. 96)."
+  },
+  {
+    "id": "c7_science_ch7_8_q223",
+    "qNum": 223,
+    "question": "Before SI units were adopted worldwide, which traditional length unit was used in Pakistan and India, and which in England?",
+    "options": [
+      "Newton in Pakistan/India; mile in England",
+      "Guz in Pakistan/India; foot in England",
+      "Gram in Pakistan/India; second in England",
+      "Kilometre in Pakistan/India; metre in England"
+    ],
+    "answerIndex": 1,
+    "reason": "INFORMATION box (p. 97) mentions 'guz' in Pakistan/India and 'foot' in England."
+  },
+  {
+    "id": "c7_science_ch7_8_q224",
+    "qNum": 224,
+    "question": "A runner covers 400 m in 50 s. What is the runner's speed?",
+    "options": [
+      "8 m/s",
+      "20 m/s",
+      "6 m/s",
+      "10 m/s"
+    ],
+    "answerIndex": 0,
+    "reason": "v = S / T = 400 m ÷ 50 s = 8 m/s (p. 96)."
+  },
+  {
+    "id": "c7_science_ch7_8_q225",
+    "qNum": 225,
+    "question": "A train travels at 90 km/h for 4 hours. What distance does it cover?",
+    "options": [
+      "22.5 km",
+      "180 km",
+      "450 km",
+      "360 km"
+    ],
+    "answerIndex": 3,
+    "reason": "S = v × T = 90 km/h × 4 h = 360 km (p. 96)."
+  },
+  {
+    "id": "c7_science_ch7_8_q226",
+    "qNum": 226,
+    "question": "A car travels 180 km in the first part of a trip and 120 km in the second part, taking 3 hours in total. What is its average speed?",
+    "options": [
+      "90 km/h",
+      "150 km/h",
+      "100 km/h",
+      "60 km/h"
+    ],
+    "answerIndex": 2,
+    "reason": "Worked Example (p. 97): Total distance = 180 + 120 = 300 km; Average speed = 300 km ÷ 3 h = 100 km/h."
+  },
+  {
+    "id": "c7_science_ch7_8_q227",
+    "qNum": 227,
+    "question": "A cyclist travels 20 km east in 1 hour and then 10 km north in 30 minutes. What is the cyclist's average speed?",
+    "options": [
+      "30 km/h",
+      "20 km/h",
+      "15 km/h",
+      "25 km/h"
+    ],
+    "answerIndex": 1,
+    "reason": "STOP AND CHECK (p. 98): Total distance = 20 + 10 = 30 km; Total time = 1 h + 0.5 h = 1.5 h; 30 ÷ 1.5 = 20 km/h."
+  },
+  {
+    "id": "c7_science_ch7_8_q228",
+    "qNum": 228,
+    "question": "A boy cycles 15 km in 1.5 hours. What is his average speed in km/h?",
+    "options": [
+      "10 km/h",
+      "7.5 km/h",
+      "15 km/h",
+      "22.5 km/h"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. C Q2 (p. 106): Average speed = 15 km ÷ 1.5 h = 10 km/h."
+  },
+  {
+    "id": "c7_science_ch7_8_q229",
+    "qNum": 229,
+    "question": "Which formula correctly calculates AVERAGE SPEED over a journey with changing speeds?",
+    "options": [
+      "Total Time ÷ Total Distance",
+      "Total Distance × Total Time",
+      "(Initial speed + Final speed) × Time",
+      "Total Distance ÷ Total Time"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 96 defines Average Speed = Total Distance / Total Time."
+  },
+  {
+    "id": "c7_science_ch7_8_q230",
+    "qNum": 230,
+    "question": "Why do we usually calculate 'average speed' for a long road trip?",
+    "options": [
+      "Because time stops at traffic lights",
+      "Because cars always travel at one exact speed",
+      "Because a vehicle's speed changes due to traffic, stops, and turns",
+      "Because distance cannot be measured"
+    ],
+    "answerIndex": 2,
+    "reason": "Real journeys involve speeding up, slowing down, and stopping, so Total Distance ÷ Total Time gives average speed (pp. 96–97)."
+  },
+  {
+    "id": "c7_science_ch7_8_q231",
+    "qNum": 231,
+    "question": "When calculating average speed in km/h, 30 minutes must be converted into:",
+    "options": [
+      "0.3 hours",
+      "0.5 hours",
+      "3.0 hours",
+      "30 hours"
+    ],
+    "answerIndex": 1,
+    "reason": "30 minutes ÷ 60 min/h = 0.5 hours (p. 98 STOP AND CHECK)."
+  },
+  {
+    "id": "c7_science_ch7_8_q232",
+    "qNum": 232,
+    "question": "In Ex. C Q2, the boy's average speed is 10 km/h. Expressed in SI units (m/s), this is approximately:",
+    "options": [
+      "2.78 m/s",
+      "36.0 m/s",
+      "1.50 m/s",
+      "10.0 m/s"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. C Q2 (p. 106): 10 × (5/18) = 50/18 ≈ 2.78 m/ s."
+  },
+  {
+    "id": "c7_science_ch7_8_q233",
+    "qNum": 233,
+    "question": "A van covers 140 km in 2 hours and then 160 km in 3 hours. What is its average speed for the whole trip?",
+    "options": [
+      "75 km/h",
+      "50 km/h",
+      "70 km/h",
+      "60 km/h"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Worked Ex.: Total distance = 300 km; Total time = 5 h; 300 ÷ 5 = 60 km/h (p. 97)."
+  },
+  {
+    "id": "c7_science_ch7_8_q234",
+    "qNum": 234,
+    "question": "A bus travels 60 km in 1 hour, stops for 30 minutes, and then travels 90 km in 1.5 hours. What is its average speed for the entire journey?",
+    "options": [
+      "40 km/h",
+      "60 km/h",
+      "50 km/h",
+      "75 km/h"
+    ],
+    "answerIndex": 2,
+    "reason": "Total distance = 60 + 90 = 150 km; Total time = 1 + 0.5 + 1.5 = 3 h; Average speed = 150 ÷ 3 = 50 km/h (p. 96)."
+  },
+  {
+    "id": "c7_science_ch7_8_q235",
+    "qNum": 235,
+    "question": "A student walks 600 m in 5 minutes (300 s). What is the student's average speed in m/s?",
+    "options": [
+      "3.0 m/s",
+      "2.0 m/s",
+      "120 m/s",
+      "1.5 m/s"
+    ],
+    "answerIndex": 1,
+    "reason": "v = 600 m ÷ 300 s = 2.0 m/s (p. 96)."
+  },
+  {
+    "id": "c7_science_ch7_8_q236",
+    "qNum": 236,
+    "question": "A car travels 240 km in 4 hours. How many hours would it take to travel 360 km at the same average speed?",
+    "options": [
+      "6 hours",
+      "8 hours",
+      "5 hours",
+      "7 hours"
+    ],
+    "answerIndex": 0,
+    "reason": "Average speed = 240 ÷ 4 = 60 km/h; Time for 360 km = 360 ÷ 60 = 6 hours (p. 96)."
+  },
+  {
+    "id": "c7_science_ch7_8_q237",
+    "qNum": 237,
+    "question": "An athlete runs 100 m in 10 s and then jogs 200 m in 40 s. What is the athlete's average speed?",
+    "options": [
+      "5 m/s",
+      "7.5 m/s",
+      "10 m/s",
+      "6 m/s"
+    ],
+    "answerIndex": 3,
+    "reason": "Total distance = 300 m; Total time = 50 s; Average speed = 300 ÷ 50 = 6 m/s (p. 96)."
+  },
+  {
+    "id": "c7_science_ch7_8_q238",
+    "qNum": 238,
+    "question": "A train covers 45 km in 45 minutes (0.75 hours). What is its average speed in km/h?",
+    "options": [
+      "75 km/h",
+      "90 km/h",
+      "60 km/h",
+      "45 km/h"
+    ],
+    "answerIndex": 2,
+    "reason": "v = 45 km ÷ 0.75 h = 60 km/h (p. 97)."
+  },
+  {
+    "id": "c7_science_ch7_8_q239",
+    "qNum": 239,
+    "question": "A motorbike covers 150 m in 10 s and then 250 m in 15 s. Find its average speed.",
+    "options": [
+      "25 m/s",
+      "16 m/s",
+      "12 m/s",
+      "20 m/s"
+    ],
+    "answerIndex": 1,
+    "reason": "Total distance = 400 m; Total time = 25 s; Average speed = 400 ÷ 25 = 16 m/s (p. 96)."
+  },
+  {
+    "id": "c7_science_ch7_8_q240",
+    "qNum": 240,
+    "question": "A car goes 60 km at 60 km/h (1 h) and returns 60 km at 30 km/h (2 h). What is its average speed for the round trip?",
+    "options": [
+      "40 km/h",
+      "45 km/h",
+      "30 km/h",
+      "50 km/h"
+    ],
+    "answerIndex": 0,
+    "reason": "Total distance = 120 km; Total time = 1 + 2 = 3 h; Average speed = 120 ÷ 3 = 40 km/h (not 45 km/h) (p. 96)."
+  },
+  {
+    "id": "c7_science_ch7_8_q241",
+    "qNum": 241,
+    "question": "Which instrument on a vehicle's dashboard measures instantaneous speed, and which measures total distance covered?",
+    "options": [
+      "Thermometer measures speed; barometer measures distance",
+      "Both measure only time",
+      "Odometer measures speed; speedometer measures distance",
+      "Speedometer measures instantaneous speed; odometer measures total distance"
+    ],
+    "answerIndex": 3,
+    "reason": "DO YOU KNOW? (p. 97) & Ex. C Q3 (p. 106): speedometer = instantaneous speed; odometer = distance covered."
+  },
+  {
+    "id": "c7_science_ch7_8_q242",
+    "qNum": 242,
+    "question": "To convert a speed from km/h into m/s, you multiply by:",
+    "options": [
+      "3600",
+      "18/5",
+      "5/18",
+      "1000"
+    ],
+    "answerIndex": 2,
+    "reason": "1 km/h = 1000 m / 3600 s = 5/18 m/s (p. 97)."
+  },
+  {
+    "id": "c7_science_ch7_8_q243",
+    "qNum": 243,
+    "question": "To convert a speed from m/s into km/h, you multiply by:",
+    "options": [
+      "5/18",
+      "18/5",
+      "60",
+      "1/1000"
+    ],
+    "answerIndex": 1,
+    "reason": "1 m/s = 3600 / 1000 km/h = 18/5 km/h (p. 97)."
+  },
+  {
+    "id": "c7_science_ch7_8_q244",
+    "qNum": 244,
+    "question": "A car is moving with a speed of 36 km/h. Its speed in m/s is:",
+    "options": [
+      "10 m/s",
+      "18 m/s",
+      "20 m/s",
+      "5 m/s"
+    ],
+    "answerIndex": 0,
+    "reason": "36 × (5/18) = 10 m/s (p. 97; PST Ex-FATA 2021 #251)."
+  },
+  {
+    "id": "c7_science_ch7_8_q245",
+    "qNum": 245,
+    "question": "How many metres are in 1 kilometre, and how many seconds are in 1 hour?",
+    "options": [
+      "10,000 m and 3600 s",
+      "100 m and 60 s",
+      "1000 m and 600 s",
+      "1000 m and 3600 s"
+    ],
+    "answerIndex": 3,
+    "reason": "1 km = 1000 m and 1 hour = 60 × 60 = 3600 s (p. 97)."
+  },
+  {
+    "id": "c7_science_ch7_8_q246",
+    "qNum": 246,
+    "question": "The device in a car that records the total kilometres driven since the car was manufactured is the:",
+    "options": [
+      "Speedometer",
+      "Voltmeter",
+      "Odometer",
+      "Ammeter"
+    ],
+    "answerIndex": 2,
+    "reason": "An odometer measures the total distance covered by a vehicle (p. 97 DO YOU KNOW?)."
+  },
+  {
+    "id": "c7_science_ch7_8_q247",
+    "qNum": 247,
+    "question": "While driving, a driver glances at the dashboard needle pointing to '80 km/h' at that exact moment. Which meter is the driver reading?",
+    "options": [
+      "Barometer",
+      "Speedometer",
+      "Hygrometer",
+      "Odometer"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. C Q3 (p. 97): instantaneous speed at a given moment is read from the speedometer."
+  },
+  {
+    "id": "c7_science_ch7_8_q248",
+    "qNum": 248,
+    "question": "Convert 72 km/h into m/s.",
+    "options": [
+      "20 m/s",
+      "25 m/s",
+      "10 m/s",
+      "15 m/s"
+    ],
+    "answerIndex": 0,
+    "reason": "72 × (5/18) = 4 × 5 = 20 m/s (p. 97)."
+  },
+  {
+    "id": "c7_science_ch7_8_q249",
+    "qNum": 249,
+    "question": "Convert 18 km/h into m/s.",
+    "options": [
+      "2 m/s",
+      "10 m/s",
+      "18 m/s",
+      "5 m/s"
+    ],
+    "answerIndex": 3,
+    "reason": "18 × (5/18) = 5 m/s (p. 97)."
+  },
+  {
+    "id": "c7_science_ch7_8_q250",
+    "qNum": 250,
+    "question": "Convert 54 km/h into m/s.",
+    "options": [
+      "12 m/s",
+      "18 m/s",
+      "15 m/s",
+      "10 m/s"
+    ],
+    "answerIndex": 2,
+    "reason": "54 × (5/18) = 3 × 5 = 15 m/s (p. 97)."
+  },
+  {
+    "id": "c7_science_ch7_8_q251",
+    "qNum": 251,
+    "question": "Convert 90 km/h into m/s.",
+    "options": [
+      "30 m/s",
+      "25 m/s",
+      "15 m/s",
+      "20 m/s"
+    ],
+    "answerIndex": 1,
+    "reason": "90 × (5/18) = 5 × 5 = 25 m/s (p. 97)."
+  },
+  {
+    "id": "c7_science_ch7_8_q252",
+    "qNum": 252,
+    "question": "Convert 108 km/h into m/s.",
+    "options": [
+      "30 m/s",
+      "20 m/s",
+      "25 m/s",
+      "36 m/s"
+    ],
+    "answerIndex": 0,
+    "reason": "108 × (5/18) = 6 × 5 = 30 m/s (p. 97)."
+  },
+  {
+    "id": "c7_science_ch7_8_q253",
+    "qNum": 253,
+    "question": "A sprinter runs at 10 m/s. What is this speed in km/h?",
+    "options": [
+      "54 km/h",
+      "72 km/h",
+      "18 km/h",
+      "36 km/h"
+    ],
+    "answerIndex": 3,
+    "reason": "10 × (18/5) = 2 × 18 = 36 km/h (p. 97)."
+  },
+  {
+    "id": "c7_science_ch7_8_q254",
+    "qNum": 254,
+    "question": "A train travels at 25 m/s. What is its speed in km/h?",
+    "options": [
+      "108 km/h",
+      "50 km/h",
+      "90 km/h",
+      "72 km/h"
+    ],
+    "answerIndex": 2,
+    "reason": "25 × (18/5) = 5 × 18 = 90 km/h (p. 97)."
+  },
+  {
+    "id": "c7_science_ch7_8_q255",
+    "qNum": 255,
+    "question": "Which speed is GREATER: 20 m/s or 54 km/h?",
+    "options": [
+      "54 km/h",
+      "20 m/s (equals 72 km/h)",
+      "Both are equal",
+      "Cannot be compared"
+    ],
+    "answerIndex": 1,
+    "reason": "20 m/s = 20 × (18/5) = 72 km/h, which is greater than 54 km/h (p. 97)."
+  },
+  {
+    "id": "c7_science_ch7_8_q256",
+    "qNum": 256,
+    "question": "You draw distance-time graph for a moving car and get straight line parallel to time axis. Then speed of the car is",
+    "options": [
+      "increasing.",
+      "decreasing.",
+      "uniform.",
+      "at rest."
+    ],
+    "answerIndex": 3,
+    "reason": "A horizontal line parallel to the time axis shows distance is not changing — the car is at rest (pp. 99, 105 Ex. A Q8)."
+  },
+  {
+    "id": "c7_science_ch7_8_q257",
+    "qNum": 257,
+    "question": "On a standard distance-time graph, which quantity is plotted along the horizontal (x) axis and which along the vertical (y) axis?",
+    "options": [
+      "Force on x-axis; Time on y-axis",
+      "Distance on x-axis; Time on y-axis",
+      "Speed on x-axis; Force on y-axis",
+      "Time on x-axis; Distance on y-axis"
+    ],
+    "answerIndex": 3,
+    "reason": "Figs. 8.6–8.8 (p. 99): Time is always on the horizontal x-axis and Distance on the vertical y-axis."
+  },
+  {
+    "id": "c7_science_ch7_8_q258",
+    "qNum": 258,
+    "question": "The point where the horizontal x-axis and vertical y-axis intersect perpendicularly on a graph is called the:",
+    "options": [
+      "Slope",
+      "Peak",
+      "Origin",
+      "Tangent"
+    ],
+    "answerIndex": 2,
+    "reason": "The two perpendicular axes meet at the origin (0, 0) (p. 99)."
+  },
+  {
+    "id": "c7_science_ch7_8_q259",
+    "qNum": 259,
+    "question": "The slope (gradient) of a distance-time graph represents:",
+    "options": [
+      "Speed",
+      "Mass",
+      "Gravity",
+      "Force"
+    ],
+    "answerIndex": 0,
+    "reason": "Slope = ΔDistance / ΔTime = Speed (pp. 99–100; DM Hazara 2025 #7)."
+  },
+  {
+    "id": "c7_science_ch7_8_q260",
+    "qNum": 260,
+    "question": "In Fig. 8.7, an object's distance stays at 10 m for t = 0 s, 1 s, 2 s, 3 s, 4 s, and 5 s. What is its speed?",
+    "options": [
+      "0 m/s (at rest)",
+      "50 m/s",
+      "10 m/s",
+      "2 m/s"
+    ],
+    "answerIndex": 0,
+    "reason": "Constant distance (10 m) means zero change in distance, so speed = 0 m/s (at rest) (p. 99 Fig. 8.7)."
+  },
+  {
+    "id": "c7_science_ch7_8_q261",
+    "qNum": 261,
+    "question": "In the cricket match graph (Pakistan vs. India) shown in Fig. 8.5, what do the dots marked along the run-rate line represent?",
+    "options": [
+      "Sixes hit",
+      "Wide balls",
+      "Time-outs",
+      "Wickets fallen"
+    ],
+    "answerIndex": 3,
+    "reason": "DO YOU KNOW? (p. 98 Fig. 8.5): dots on the cricket runs-vs-overs graph indicate wickets."
+  },
+  {
+    "id": "c7_science_ch7_8_q262",
+    "qNum": 262,
+    "question": "How does the distance-time graph of a parked bus appear?",
+    "options": [
+      "A straight line sloping downward",
+      "A zigzag line",
+      "A straight horizontal line parallel to the time axis",
+      "A steep upward curve"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. A Q8 (p. 99): a stationary/parked bus produces a horizontal line parallel to the x-axis (time)."
+  },
+  {
+    "id": "c7_science_ch7_8_q263",
+    "qNum": 263,
+    "question": "On the same distance-time graph, Line P is steeper than Line Q. This tells us that:",
+    "options": [
+      "Object P is heavier than Object Q",
+      "Object P is moving faster than Object Q",
+      "Object Q is moving faster than Object P",
+      "Both objects are at rest"
+    ],
+    "answerIndex": 1,
+    "reason": "A steeper slope on a distance-time graph means a greater speed (pp. 99–100)."
+  },
+  {
+    "id": "c7_science_ch7_8_q264",
+    "qNum": 264,
+    "question": "In a distance-time graph, the angle between the x-axis (time) and y-axis (distance) is:",
+    "options": [
+      "90° (perpendicular)",
+      "45°",
+      "60°",
+      "180°"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 99 specifies two perpendicular axes (90°) meeting at the origin."
+  },
+  {
+    "id": "c7_science_ch7_8_q265",
+    "qNum": 265,
+    "question": "At the origin of a distance-time graph, the values of time and distance are:",
+    "options": [
+      "Time = 10 s, Distance = 0",
+      "Time = 0, Distance = 10 m",
+      "Time = 1 s, Distance = 1 m",
+      "Time = 0, Distance = 0"
+    ],
+    "answerIndex": 3,
+    "reason": "The origin is the (0, 0) intersection of the axes (p. 99)."
+  },
+  {
+    "id": "c7_science_ch7_8_q266",
+    "qNum": 266,
+    "question": "A horizontal line on a distance-time graph is drawn at distance = 25 m from t = 2 s to t = 8 s. How far did the object move during those 6 seconds?",
+    "options": [
+      "6 m",
+      "25 m",
+      "0 m",
+      "150 m"
+    ],
+    "answerIndex": 2,
+    "reason": "Distance stayed at 25 m throughout, so distance moved = 25 − 25 = 0 m (p. 99)."
+  },
+  {
+    "id": "c7_science_ch7_8_q267",
+    "qNum": 267,
+    "question": "On the cricket match graph (Fig. 8.5, p. 98), which two quantities are plotted on the x-axis and y-axis?",
+    "options": [
+      "Runs on x-axis; Wickets on y-axis",
+      "Overs on x-axis; Runs on y-axis",
+      "Distance on x-axis; Speed on y-axis",
+      "Players on x-axis; Time on y-axis"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 8.5 (p. 98) plots overs along the horizontal axis and runs along the vertical axis."
+  },
+  {
+    "id": "c7_science_ch7_8_q268",
+    "qNum": 268,
+    "question": "What is the main advantage of representing motion using a distance-time graph?",
+    "options": [
+      "It gives a clear visual picture of how speed changes over time",
+      "It replaces force with mass",
+      "It works only for stationary objects",
+      "It removes the need for units"
+    ],
+    "answerIndex": 0,
+    "reason": "Graphs visually show rest, uniform speed, speeding up, and slowing down at a glance (pp. 98–100)."
+  },
+  {
+    "id": "c7_science_ch7_8_q269",
+    "qNum": 269,
+    "question": "What is the slope of a horizontal line on a distance-time graph?",
+    "options": [
+      "Negative",
+      "Infinite",
+      "10 m/s",
+      "Zero"
+    ],
+    "answerIndex": 3,
+    "reason": "Zero change in distance divided by time gives slope = 0 (speed = 0) (p. 99)."
+  },
+  {
+    "id": "c7_science_ch7_8_q270",
+    "qNum": 270,
+    "question": "Why is time plotted on the horizontal x-axis of a distance-time graph?",
+    "options": [
+      "Time is always smaller than distance",
+      "Distance cannot be plotted vertically",
+      "Time is the independent variable",
+      "Time is measured in metres"
+    ],
+    "answerIndex": 2,
+    "reason": "Standard scientific graphs place the independent variable (time) on the horizontal x-axis (p. 99)."
+  },
+  {
+    "id": "c7_science_ch7_8_q271",
+    "qNum": 271,
+    "question": "If a body covers equal distance in equal intervals of time then speed will be",
+    "options": [
+      "Increasing.",
+      "decreasing.",
+      "uniform.",
+      "zero."
+    ],
+    "answerIndex": 2,
+    "reason": "Covering equal distances in equal time intervals defines uniform (constant) speed (pp. 99, 105 Ex. A Q7)."
+  },
+  {
+    "id": "c7_science_ch7_8_q272",
+    "qNum": 272,
+    "question": "In the distance-time graph of Ex. C Q8, segment A–B is horizontal, B–C is a straight upward slant, and C–D curves flatter. They represent respectively:",
+    "options": [
+      "Rest, decreasing speed, uniform speed",
+      "Rest, uniform speed, decreasing speed",
+      "Uniform speed, rest, increasing speed",
+      "Increasing speed, decreasing speed, rest"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. C Q8 (p. 107): A–B horizontal = rest; B–C straight slanted = uniform speed; C–D flattening curve = decreasing speed."
+  },
+  {
+    "id": "c7_science_ch7_8_q273",
+    "qNum": 273,
+    "question": "In Ex. E Q1, a car's distance at 0, 10, 20, 30, 40 s is 0, 40, 80, 120, 160 m. Its motion is:",
+    "options": [
+      "Increasing speed of 40 m/s",
+      "Decreasing speed of 4 m/s",
+      "At rest",
+      "Uniform speed of 4 m/s"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. E Q1 (p. 107): every 10 s the car covers 40 m → uniform speed = 40 m ÷ 10 s = 4 m/s."
+  },
+  {
+    "id": "c7_science_ch7_8_q274",
+    "qNum": 274,
+    "question": "What shape does the distance-time graph take when an object moves with UNIFORM speed?",
+    "options": [
+      "A circle",
+      "A flattening curve",
+      "A straight slanted (inclined) line",
+      "A horizontal line"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 8.9 (p. 99): uniform speed produces a straight slanted line."
+  },
+  {
+    "id": "c7_science_ch7_8_q275",
+    "qNum": 275,
+    "question": "On a distance-time graph, a curve that bends UPWARD (becoming steeper with time) represents:",
+    "options": [
+      "Decreasing speed",
+      "Increasing speed",
+      "Object at rest",
+      "Uniform speed"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 8.10 (p. 100): an upward-steepening curve shows increasing speed."
+  },
+  {
+    "id": "c7_science_ch7_8_q276",
+    "qNum": 276,
+    "question": "On a distance-time graph, a curve that bends DOWNWARD / FLATTENS OUT with time represents:",
+    "options": [
+      "Decreasing speed",
+      "Increasing speed",
+      "Uniform speed",
+      "Infinite speed"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 8.11 (p. 100): a flattening curve shows the object covers less distance each second (decreasing speed)."
+  },
+  {
+    "id": "c7_science_ch7_8_q277",
+    "qNum": 277,
+    "question": "In Fig. 8.9, a body is at 0, 10, 20, 30, 40, 50 m at t = 0, 1, 2, 3, 4, 5 s. What is its uniform speed?",
+    "options": [
+      "20 m/s",
+      "50 m/s",
+      "5 m/s",
+      "10 m/s"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 8.9 (p. 99): 10 m every 1 s = 10 m/s uniform speed."
+  },
+  {
+    "id": "c7_science_ch7_8_q278",
+    "qNum": 278,
+    "question": "Which distance table (for t = 0, 1, 2, 3, 4 s) shows UNIFORM speed?",
+    "options": [
+      "10, 10, 10, 10, 10 m",
+      "0, 10, 30, 60, 100 m",
+      "0, 5, 10, 15, 20 m",
+      "0, 50, 90, 120, 130 m"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. A Q7 (p. 99): 0, 5, 10, 15, 20 m adds an equal 5 m every second → uniform speed."
+  },
+  {
+    "id": "c7_science_ch7_8_q279",
+    "qNum": 279,
+    "question": "If a car starts from rest, speeds up smoothly, cruises steadily, and then brakes to a stop, its distance-time graph segments appear in order as:",
+    "options": [
+      "Flattening curve → straight slant → upward curve",
+      "Upward curve → straight slant → flattening curve",
+      "Horizontal line → upward curve → horizontal line",
+      "Straight slant → horizontal line → upward curve"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. C Q8 (pp. 99–100): speeding up = upward curve, cruising = straight slant, braking = flattening curve."
+  },
+  {
+    "id": "c7_science_ch7_8_q280",
+    "qNum": 280,
+    "question": "Continuing the uniform motion of the car in Ex. E Q1 (4 m/s), what total distance will it have covered at t = 50 s?",
+    "options": [
+      "200 m",
+      "180 m",
+      "240 m",
+      "160 m"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. E Q1 (p. 107): S = 4 m/s × 50 s = 200 m."
+  },
+  {
+    "id": "c7_science_ch7_8_q281",
+    "qNum": 281,
+    "question": "In Fig. 8.10, distances at t = 0, 1, 2, 3, 4, 5 s are 0, 10, 30, 60, 100, 150 m. Because distances covered each second are 10, 20, 30, 40, 50 m, the speed is:",
+    "options": [
+      "Zero",
+      "Uniform",
+      "Decreasing",
+      "Increasing"
+    ],
+    "answerIndex": 3,
+    "reason": "Covering larger distances in each successive second means increasing speed (p. 100 Fig. 8.10)."
+  },
+  {
+    "id": "c7_science_ch7_8_q282",
+    "qNum": 282,
+    "question": "In Fig. 8.11, distances at t = 0, 1, 2, 3, 4, 5 s are 0, 50, 90, 120, 130, 135 m. Because distances covered each second are 50, 40, 30, 10, 5 m, the speed is:",
+    "options": [
+      "Uniform",
+      "Increasing",
+      "Decreasing",
+      "Zero"
+    ],
+    "answerIndex": 2,
+    "reason": "Covering smaller distances each successive second means decreasing speed (p. 100 Fig. 8.11)."
+  },
+  {
+    "id": "c7_science_ch7_8_q283",
+    "qNum": 283,
+    "question": "A straight slanted distance-time line passes through (0 s, 0 m) and (8 s, 64 m). What is the object's uniform speed?",
+    "options": [
+      "16 m/s",
+      "8 m/s",
+      "56 m/s",
+      "4 m/s"
+    ],
+    "answerIndex": 1,
+    "reason": "Slope = 64 m ÷ 8 s = 8 m/s (p. 99)."
+  },
+  {
+    "id": "c7_science_ch7_8_q284",
+    "qNum": 284,
+    "question": "When an object covers UNEQUAL distances in equal intervals of time, its speed is:",
+    "options": [
+      "Non-uniform (variable)",
+      "Always 10 m/s",
+      "Uniform",
+      "Always zero"
+    ],
+    "answerIndex": 0,
+    "reason": "Unequal distances in equal intervals indicate non-uniform (increasing or decreasing) speed (p. 100)."
+  },
+  {
+    "id": "c7_science_ch7_8_q285",
+    "qNum": 285,
+    "question": "Which distance-time graph shape matches a cyclist applying brakes while approaching a red traffic light?",
+    "options": [
+      "Upward-steepening curve",
+      "Straight steep line",
+      "Vertical line",
+      "Flattening curve (decreasing speed)"
+    ],
+    "answerIndex": 3,
+    "reason": "Braking reduces speed, shown by a curve that flattens out over time (p. 100 Fig. 8.11)."
+  },
+  {
+    "id": "c7_science_ch7_8_q286",
+    "qNum": 286,
+    "question": "SI unit of force is",
+    "options": [
+      "kilogram.",
+      "centi-second.",
+      "meter.",
+      "newton."
+    ],
+    "answerIndex": 3,
+    "reason": "The SI unit of force is the newton (N) (p. 101 & p. 105 Ex. A Q1)."
+  },
+  {
+    "id": "c7_science_ch7_8_q287",
+    "qNum": 287,
+    "question": "Can a force change the direction of a moving object without stopping it?",
+    "options": [
+      "Yes, but only in space",
+      "Yes, e.g., a cricket batsman hitting a bowled ball in a new direction",
+      "No, force only changes mass",
+      "No, only gravity changes direction"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. B (3) is True: force can change a moving object's direction (pp. 101, 106)."
+  },
+  {
+    "id": "c7_science_ch7_8_q288",
+    "qNum": 288,
+    "question": "How is ONE NEWTON (1 N) of force defined in Unit 8?",
+    "options": [
+      "Force that increases the speed of a 1 kg body by 1 m/s every second",
+      "Force that moves 10 kg by 1 m",
+      "Weight of a 100 kg object",
+      "Force that stops any moving car"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 101 & Ex. C Q4 (p. 106): 1 N is the force that increases the speed of a 1 kg body by 1 m/s each second."
+  },
+  {
+    "id": "c7_science_ch7_8_q289",
+    "qNum": 289,
+    "question": "Force is defined as an agent that or an object. ______ ______",
+    "options": [
+      "Melts; freezes",
+      "Dissolves; filters",
+      "Pushes; pulls",
+      "Heats; cools"
+    ],
+    "answerIndex": 2,
+    "reason": "Force is an agent that pushes or pulls an object (p. 101 §8.3)."
+  },
+  {
+    "id": "c7_science_ch7_8_q290",
+    "qNum": 290,
+    "question": "The SI unit of force, newton (N), is named in honour of:",
+    "options": [
+      "Niels Bohr",
+      "Albert Einstein",
+      "Sir Isaac Newton",
+      "John Dalton"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 101 notes that the newton (N) is named after Sir Isaac Newton."
+  },
+  {
+    "id": "c7_science_ch7_8_q291",
+    "qNum": 291,
+    "question": "To completely describe a force, which TWO things must be specified?",
+    "options": [
+      "Mass and colour",
+      "Strength (magnitude) and direction",
+      "Volume and temperature",
+      "Length and time"
+    ],
+    "answerIndex": 1,
+    "reason": "A force has both strength (magnitude) and direction (pp. 101, 103; PST Peshawar 2025 #109; PET Ex-FATA 2021 #66)."
+  },
+  {
+    "id": "c7_science_ch7_8_q292",
+    "qNum": 292,
+    "question": "Which of the following is a possible effect of applying a force to an object?",
+    "options": [
+      "All of the above",
+      "Speeding up, slowing down, or changing direction",
+      "Changing the shape or size of an object",
+      "Starting motion or stopping a moving object"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 101 & Figs. 8.12–8.14 list all four effects: changing rest/ motion, speed, direction, and shape/size."
+  },
+  {
+    "id": "c7_science_ch7_8_q293",
+    "qNum": 293,
+    "question": "What is the correct SI symbol for the unit of force?",
+    "options": [
+      "m/s",
+      "n",
+      "kg",
+      "N"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. A Q1 (p. 101): newton is symbolized by capital N."
+  },
+  {
+    "id": "c7_science_ch7_8_q294",
+    "qNum": 294,
+    "question": "When a goalkeeper catches a fast-moving football, the force applied by the goalkeeper's hands:",
+    "options": [
+      "Increases the ball's speed",
+      "Increases the ball's mass",
+      "Brings the moving ball to rest",
+      "Turns it into a non-contact force"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. B (3) (p. 101): a force can stop a moving object."
+  },
+  {
+    "id": "c7_science_ch7_8_q295",
+    "qNum": 295,
+    "question": "If a 1 N force acts continuously on a 1 kg block initially at rest (no friction), what will its speed be after 3 seconds?",
+    "options": [
+      "2 m/s",
+      "3 m/s",
+      "6 m/s",
+      "1 m/s"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. C Q4 (p. 101): speed increases by 1 m/s each second → 3 m/s after 3 s."
+  },
+  {
+    "id": "c7_science_ch7_8_q296",
+    "qNum": 296,
+    "question": "Squeezing a rubber ball or stretching a spring demonstrates that force can change an object's:",
+    "options": [
+      "Shape and size",
+      "Temperature only",
+      "Chemical formula",
+      "Atomic number"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 101 states that force can change the shape or size of an object."
+  },
+  {
+    "id": "c7_science_ch7_8_q297",
+    "qNum": 297,
+    "question": "When a force is applied in the SAME direction as a moving bicycle's motion, the bicycle's speed:",
+    "options": [
+      "Decreases",
+      "Immediately becomes zero",
+      "Reverses instantly",
+      "Increases"
+    ],
+    "answerIndex": 3,
+    "reason": "A push in the direction of motion increases speed (p. 101)."
+  },
+  {
+    "id": "c7_science_ch7_8_q298",
+    "qNum": 298,
+    "question": "When a force (such as braking friction) acts OPPOSITE to a moving car's direction, the car:",
+    "options": [
+      "Gains mass",
+      "Floats upward",
+      "Slows down",
+      "Speeds up"
+    ],
+    "answerIndex": 2,
+    "reason": "A force opposite to motion decreases speed (p. 101)."
+  },
+  {
+    "id": "c7_science_ch7_8_q299",
+    "qNum": 299,
+    "question": "Which of the following CANNOT be changed simply by applying a push or pull to a solid stone?",
+    "options": [
+      "Its state of rest",
+      "Its mass",
+      "Its speed",
+      "Its direction of motion"
+    ],
+    "answerIndex": 1,
+    "reason": "Force changes motion, speed, direction, or shape, not the amount of matter (mass) in a solid stone (p. 101)."
+  },
+  {
+    "id": "c7_science_ch7_8_q300",
+    "qNum": 300,
+    "question": "Two equal forces acting in opposite directions on the SAME object are called balanced forces; their directions are:",
+    "options": [
+      "Opposite",
+      "Parallel",
+      "Perpendicular",
+      "Circular"
+    ],
+    "answerIndex": 0,
+    "reason": "Balanced forces on the same object have equal magnitude and opposite direction (pp. 101, 103; PET Ex-FATA 2021 #72)."
+  },
+  {
+    "id": "c7_science_ch7_8_q301",
+    "qNum": 301,
+    "question": "Friction is classified as a contact force because it:",
+    "options": [
+      "Requires magnets",
+      "Pulls objects toward Earth's centre",
+      "Acts across empty space",
+      "Occurs only when two surfaces are in physical contact"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. B (5) is True: friction requires physical contact between two surfaces (pp. 102, 106)."
+  },
+  {
+    "id": "c7_science_ch7_8_q302",
+    "qNum": 302,
+    "question": "Forces that act only when two objects physically touch each other are called:",
+    "options": [
+      "Magnetic forces",
+      "Non-contact forces",
+      "Contact forces",
+      "Gravitational forces"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 102 & Ex. C Q5 (p. 106): contact forces require physical contact between interacting objects."
+  },
+  {
+    "id": "c7_science_ch7_8_q303",
+    "qNum": 303,
+    "question": "In Activity 8.1, which FIVE forces from the 8 listed are CONTACT forces?",
+    "options": [
+      "Gravity, Electric, Magnetic, Friction, Normal",
+      "Friction, Normal, Applied, Drag, Spring",
+      "Gravity, Applied, Drag, Magnetic, Spring",
+      "Electric, Normal, Friction, Gravity, Drag"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 8.1 (p. 102): Contact = Friction, Normal, Applied, Drag, Spring (5); Non-contact = Gravity, Electric, Magnetic (3)."
+  },
+  {
+    "id": "c7_science_ch7_8_q304",
+    "qNum": 304,
+    "question": "A contact force acts only when objects are in physical contact. Identify the CONTACT force from the following:",
+    "options": [
+      "Upthrust of liquid",
+      "Magnetic force",
+      "Electrostatic force",
+      "Gravitational force"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 102 lists upthrust of liquid among contact forces (PET 27-04-2025 #65 verbatim!)."
+  },
+  {
+    "id": "c7_science_ch7_8_q305",
+    "qNum": 305,
+    "question": "Which of the following lists contains ONLY contact forces?",
+    "options": [
+      "Electrostatic force, upthrust, friction, spring force",
+      "Gravity, friction, tension, normal force",
+      "Magnetic force, drag force, surface tension, applied force",
+      "Tension in a string, spring force, air resistance, muscular force"
+    ],
+    "answerIndex": 3,
+    "reason": "All four—tension, spring force, air resistance, and muscular force—require physical contact (p. 102)."
+  },
+  {
+    "id": "c7_science_ch7_8_q306",
+    "qNum": 306,
+    "question": "The upward supporting force exerted by a table on a book resting on it is called the:",
+    "options": [
+      "Magnetic force",
+      "Electrostatic force",
+      "Normal reaction force",
+      "Drag force"
+    ],
+    "answerIndex": 2,
+    "reason": "Normal reaction force is a contact force exerted perpendicular to a supporting surface (p. 102)."
+  },
+  {
+    "id": "c7_science_ch7_8_q307",
+    "qNum": 307,
+    "question": "The force transmitted through a stretched rope or cable when pulled tight is called:",
+    "options": [
+      "Surface tension",
+      "Tension in string",
+      "Gravity",
+      "Upthrust"
+    ],
+    "answerIndex": 1,
+    "reason": "Tension in a string is a contact force listed on p. 102."
+  },
+  {
+    "id": "c7_science_ch7_8_q308",
+    "qNum": 308,
+    "question": "A rolling football gradually slows down and stops on grass mainly due to which contact force?",
+    "options": [
+      "Friction",
+      "Electrostatic force",
+      "Gravity",
+      "Magnetic force"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. B (5) (p. 102): friction between the ball and grass opposes motion."
+  },
+  {
+    "id": "c7_science_ch7_8_q309",
+    "qNum": 309,
+    "question": "Kicking a football with your foot involves which type of force?",
+    "options": [
+      "Non-contact magnetic force",
+      "Electrostatic force",
+      "Gravitational force only",
+      "Contact (applied / muscular) force"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. C Q5 (p. 102): kicking a ball requires physical contact between foot and ball."
+  },
+  {
+    "id": "c7_science_ch7_8_q310",
+    "qNum": 310,
+    "question": "Air resistance acting on a falling parachute is an example of which contact force?",
+    "options": [
+      "Spring force",
+      "Tension",
+      "Drag force",
+      "Magnetic force"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Activity 8.1 (p. 102): air resistance / drag force opposes motion through air and requires contact with air molecules."
+  },
+  {
+    "id": "c7_science_ch7_8_q311",
+    "qNum": 311,
+    "question": "Surface tension of water (allowing small insects to walk on water) is classified on p. 102 as a:",
+    "options": [
+      "Gravitational force",
+      "Contact force",
+      "Non-contact force",
+      "Magnetic force"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 102 explicitly lists surface tension under contact forces."
+  },
+  {
+    "id": "c7_science_ch7_8_q312",
+    "qNum": 312,
+    "question": "The force exerted by a compressed or stretched coiled spring is called:",
+    "options": [
+      "Spring force (contact)",
+      "Gravitational force (non-contact)",
+      "Electric force (non-contact)",
+      "Upthrust"
+    ],
+    "answerIndex": 0,
+    "reason": "Spring force requires physical contact with the spring (p. 102)."
+  },
+  {
+    "id": "c7_science_ch7_8_q313",
+    "qNum": 313,
+    "question": "Which of the following is NOT a contact force?",
+    "options": [
+      "Upthrust of liquid",
+      "Surface tension",
+      "Friction",
+      "Gravitational force"
+    ],
+    "answerIndex": 3,
+    "reason": "Gravitational force acts at a distance without physical contact (p. 102)."
+  },
+  {
+    "id": "c7_science_ch7_8_q314",
+    "qNum": 314,
+    "question": "A boat floats on water because the water pushes upward on the hull with a contact force called:",
+    "options": [
+      "Spring force",
+      "Tension",
+      "Upthrust of liquid",
+      "Magnetic force"
+    ],
+    "answerIndex": 2,
+    "reason": "Upthrust of liquid is the upward contact force exerted by a fluid on an immersed object (p. 102)."
+  },
+  {
+    "id": "c7_science_ch7_8_q315",
+    "qNum": 315,
+    "question": "Pushing a shopping trolley with your hands is an example of:",
+    "options": [
+      "Non-contact electric force",
+      "Applied / muscular contact force",
+      "Magnetic force",
+      "Upthrust"
+    ],
+    "answerIndex": 1,
+    "reason": "Applied/muscular force acts through physical contact between hands and trolley (p. 102)."
+  },
+  {
+    "id": "c7_science_ch7_8_q316",
+    "qNum": 316,
+    "question": "Which of the followirigs is non-contact force?",
+    "options": [
+      "Gravity",
+      "Friction",
+      "Spring force",
+      "Tension is string"
+    ],
+    "answerIndex": 0,
+    "reason": "Gravity acts at a distance without physical contact; friction, spring force, and tension are contact forces (p. 106 Ex. A Q10)."
+  },
+  {
+    "id": "c7_science_ch7_8_q317",
+    "qNum": 317,
+    "question": "Why is gravitational force classified as a non-contact force?",
+    "options": [
+      "Because it pushes objects upward",
+      "Because it acts only when objects rub together",
+      "Because it occurs only in liquids",
+      "Because Earth pulls objects toward it even when they are not touching the ground"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. B (4) is True: gravity acts across a distance with no physical contact needed (pp. 102, 106)."
+  },
+  {
+    "id": "c7_science_ch7_8_q318",
+    "qNum": 318,
+    "question": "Forces that act between two objects without any physical contact between them are called:",
+    "options": [
+      "Non-contact forces",
+      "Contact forces",
+      "Muscular forces",
+      "Applied forces"
+    ],
+    "answerIndex": 0,
+    "reason": "Non-contact forces act at a distance without physical touch (p. 102 §8.4)."
+  },
+  {
+    "id": "c7_science_ch7_8_q319",
+    "qNum": 319,
+    "question": "Which three forces are listed in Unit 8 as NON-CONTACT forces?",
+    "options": [
+      "Tension, normal force, and spring force",
+      "Gravitational force (weight), magnetic force, and electrostatic (electric) force",
+      "Muscular force, surface tension, and applied force",
+      "Friction, drag, and upthrust"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 102 & Activity 8.1 list gravity, magnetic, and electrostatic/electric as the three non-contact forces."
+  },
+  {
+    "id": "c7_science_ch7_8_q320",
+    "qNum": 320,
+    "question": "The downward gravitational pull of Earth on an object is also known as its:",
+    "options": [
+      "Weight",
+      "Drag",
+      "Friction",
+      "Tension"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 102 identifies gravitational force on an object as its weight."
+  },
+  {
+    "id": "c7_science_ch7_8_q321",
+    "qNum": 321,
+    "question": "A bar magnet pulling iron paperclips from a few centimetres away demonstrates:",
+    "options": [
+      "Contact friction",
+      "Upthrust",
+      "Spring force",
+      "Non-contact magnetic force"
+    ],
+    "answerIndex": 3,
+    "reason": "A magnet attracts iron across empty space without touching it — magnetic non-contact force (p. 102)."
+  },
+  {
+    "id": "c7_science_ch7_8_q322",
+    "qNum": 322,
+    "question": "A plastic comb rubbed on dry hair attracts tiny bits of paper without touching them due to:",
+    "options": [
+      "Spring force",
+      "Upthrust",
+      "Electrostatic (electric) force",
+      "Gravitational force"
+    ],
+    "answerIndex": 2,
+    "reason": "Charged objects attract or repel at a distance via electrostatic/electric force (p. 102)."
+  },
+  {
+    "id": "c7_science_ch7_8_q323",
+    "qNum": 323,
+    "question": "Which of the following is NOT a non-contact force?",
+    "options": [
+      "Electrostatic force",
+      "Air resistance (drag)",
+      "Gravitational force",
+      "Magnetic force"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. A Q10 (p. 102): air resistance/drag requires physical contact with air molecules."
+  },
+  {
+    "id": "c7_science_ch7_8_q324",
+    "qNum": 324,
+    "question": "Which non-contact force keeps the Moon orbiting around the Earth and planets orbiting around the Sun?",
+    "options": [
+      "Gravitational force",
+      "Magnetic force",
+      "Electrostatic force",
+      "Normal force"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. B (4) (p. 102): gravity acts across vast distances of space."
+  },
+  {
+    "id": "c7_science_ch7_8_q325",
+    "qNum": 325,
+    "question": "An apple detaches from a tree branch and falls straight to the ground because of:",
+    "options": [
+      "Magnetic force",
+      "Upthrust",
+      "Tension in string",
+      "Gravitational force"
+    ],
+    "answerIndex": 3,
+    "reason": "Earth's gravitational pull accelerates the falling apple downward without contact (p. 102)."
+  },
+  {
+    "id": "c7_science_ch7_8_q326",
+    "qNum": 326,
+    "question": "When the north poles of two magnets are brought close together, they push each other away without touching. This repulsion is a:",
+    "options": [
+      "Muscular force",
+      "Contact force",
+      "Non-contact magnetic force",
+      "Frictional force"
+    ],
+    "answerIndex": 2,
+    "reason": "Magnetic attraction and repulsion both act at a distance (non-contact) (p. 102)."
+  },
+  {
+    "id": "c7_science_ch7_8_q327",
+    "qNum": 327,
+    "question": "Which pair consists of ONE contact force and ONE non-contact force?",
+    "options": [
+      "Gravity and magnetic force",
+      "Friction and electrostatic force",
+      "Tension and spring force",
+      "Drag and upthrust"
+    ],
+    "answerIndex": 1,
+    "reason": "Friction is a contact force; electrostatic force is a non-contact force (p. 102)."
+  },
+  {
+    "id": "c7_science_ch7_8_q328",
+    "qNum": 328,
+    "question": "Unlike gravity (which only attracts), magnetic and electrostatic forces can:",
+    "options": [
+      "Both attract and repel",
+      "Act only in water",
+      "Act only when touching",
+      "Only repel"
+    ],
+    "answerIndex": 0,
+    "reason": "Like poles/charges repel while unlike poles/charges attract at a distance (p. 102)."
+  },
+  {
+    "id": "c7_science_ch7_8_q329",
+    "qNum": 329,
+    "question": "Out of the 8 forces listed in Activity 8.1, how many are NON-CONTACT forces?",
+    "options": [
+      "6",
+      "2",
+      "5",
+      "3"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 8.1 (p. 102) has 3 non-contact forces: Gravity, Electric, and Magnetic."
+  },
+  {
+    "id": "c7_science_ch7_8_q330",
+    "qNum": 330,
+    "question": "Because weight is a gravitational force, its SI unit is the:",
+    "options": [
+      "Kilogram (kg)",
+      "Metre (m)",
+      "Newton (N)",
+      "Second (s)"
+    ],
+    "answerIndex": 2,
+    "reason": "All forces—including weight/gravity—are measured in newtons (N) (pp. 101–102)."
+  },
+  {
+    "id": "c7_science_ch7_8_q331",
+    "qNum": 331,
+    "question": "Every action has reaction equal in magnitude but",
+    "options": [
+      "opposite.",
+      "perpendicular.",
+      "parallel.",
+      "anti-parallel."
+    ],
+    "answerIndex": 0,
+    "reason": "Newton's Third Law states every action has an equal and opposite reaction (pp. 103, 105 Ex. A Q5)."
+  },
+  {
+    "id": "c7_science_ch7_8_q332",
+    "qNum": 332,
+    "question": "Evaluate the statement: 'Action and reaction forces act on the same body.'",
+    "options": [
+      "False, action and reaction always act on two DIFFERENT bodies",
+      "False, because only action exists",
+      "True, which is why they always cancel out",
+      "True, for non-contact forces only"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. B (2) is False: action and reaction always act on two different interacting bodies (pp. 103, 106)."
+  },
+  {
+    "id": "c7_science_ch7_8_q333",
+    "qNum": 333,
+    "question": "Even though action and reaction forces are equal in magnitude and opposite in direction, why do they NOT cancel each other out?",
+    "options": [
+      "Because action is slightly stronger than reaction",
+      "Because reaction happens 5 seconds later",
+      "Because they act in the same direction",
+      "Because they act on two DIFFERENT objects"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 103 & Ex. C Q6 (p. 107): forces can cancel only when acting on the same body; action and reaction act on two different bodies."
+  },
+  {
+    "id": "c7_science_ch7_8_q334",
+    "qNum": 334,
+    "question": "The principle 'Every action has an equal but opposite reaction' is known as:",
+    "options": [
+      "Newton's Second Law",
+      "Law of Solubility",
+      "Newton's Third Law",
+      "Newton's First Law"
+    ],
+    "answerIndex": 2,
+    "reason": "Action-reaction pairs are governed by Newton's Third Law of Motion (pp. 103–104; PET CBT 2025 C1)."
+  },
+  {
+    "id": "c7_science_ch7_8_q335",
+    "qNum": 335,
+    "question": "Can a single isolated force ever exist in nature without a reaction force?",
+    "options": [
+      "Yes, when friction is zero",
+      "No, forces ALWAYS occur in action-reaction pairs",
+      "Yes, whenever an object is at rest",
+      "Yes, only for gravity"
+    ],
+    "answerIndex": 1,
+    "reason": "SLO 8 & §8.5 (pp. 93, 103): forces always work in simultaneous action-reaction pairs."
+  },
+  {
+    "id": "c7_science_ch7_8_q336",
+    "qNum": 336,
+    "question": "If Object A pushes Object B to the right with a force of 25 N, Object B pushes Object A:",
+    "options": [
+      "To the left with 25 N",
+      "To the right with 25 N",
+      "To the left with 50 N",
+      "With 0 N"
+    ],
+    "answerIndex": 0,
+    "reason": "Reaction is equal in magnitude (25 N) and opposite in direction (to the left) (p. 103)."
+  },
+  {
+    "id": "c7_science_ch7_8_q337",
+    "qNum": 337,
+    "question": "When a bat hits a ball, when does the reaction force of the ball on the bat occur?",
+    "options": [
+      "Before the bat touches the ball",
+      "Only after the ball lands",
+      "1 second after the hit",
+      "Simultaneously (at the exact same instant) as the action force"
+    ],
+    "answerIndex": 3,
+    "reason": "Action and reaction occur simultaneously during the interaction (p. 103)."
+  },
+  {
+    "id": "c7_science_ch7_8_q338",
+    "qNum": 338,
+    "question": "Which statement accurately compares an action force and its reaction force?",
+    "options": [
+      "Unequal in magnitude, opposite in direction",
+      "Unequal in magnitude, same direction",
+      "Equal in magnitude, opposite in direction",
+      "Equal in magnitude, perpendicular in direction"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. A Q5 (p. 103): action and reaction are always equal in magnitude and opposite in direction."
+  },
+  {
+    "id": "c7_science_ch7_8_q339",
+    "qNum": 339,
+    "question": "Two equal and opposite forces CAN cancel each other only when they act on:",
+    "options": [
+      "Two different bodies",
+      "The SAME body",
+      "A rocket in space",
+      "A moving swimmer"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. B (2) (p. 103): balanced forces cancel on one body; action-reaction act on two different bodies."
+  },
+  {
+    "id": "c7_science_ch7_8_q340",
+    "qNum": 340,
+    "question": "A girl presses her palm against a wall with a force of 40 N. What force does the wall exert back on her palm?",
+    "options": [
+      "40 N in the opposite direction",
+      "20 N",
+      "80 N in the same direction",
+      "0 N"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex. C Q6 (p. 103): the wall pushes back with an equal 40 N reaction force in the opposite direction."
+  },
+  {
+    "id": "c7_science_ch7_8_q341",
+    "qNum": 341,
+    "question": "A heavy book pushes downward on a table with a force of 15 N. The reaction force is the table pushing:",
+    "options": [
+      "Upward with 30 N",
+      "Downward on the book with 15 N",
+      "Sideways with 15 N",
+      "Upward on the book with 15 N"
+    ],
+    "answerIndex": 3,
+    "reason": "Action: book pushes table down (15 N); Reaction: table pushes book up (15 N) (p. 103)."
+  },
+  {
+    "id": "c7_science_ch7_8_q342",
+    "qNum": 342,
+    "question": "If you kick a heavy stone with your foot, your foot hurts because:",
+    "options": [
+      "The stone has no reaction force",
+      "Gravity stops acting",
+      "The stone exerts an equal and opposite reaction force back on your foot",
+      "Friction disappears"
+    ],
+    "answerIndex": 2,
+    "reason": "By Newton's Third Law, the stone pushes back on your foot with the same force you kicked it with (p. 103)."
+  },
+  {
+    "id": "c7_science_ch7_8_q343",
+    "qNum": 343,
+    "question": "A hammer strikes a nail with a force of 100 N downward. What is the reaction force?",
+    "options": [
+      "The wood pulling the nail downward",
+      "The nail pushing upward on the hammer with 100 N",
+      "Air pushing the hammer sideways",
+      "Gravity pulling the hammer down"
+    ],
+    "answerIndex": 1,
+    "reason": "The exact reaction to 'hammer pushes nail down (100 N)' is 'nail pushes hammer up (100 N)' (p. 103)."
+  },
+  {
+    "id": "c7_science_ch7_8_q344",
+    "qNum": 344,
+    "question": "Which of the following is NOT true about an action-reaction pair?",
+    "options": [
+      "They always cancel each other to zero",
+      "They act on two different bodies",
+      "They have equal magnitudes",
+      "They act in opposite directions"
+    ],
+    "answerIndex": 0,
+    "reason": "Action and reaction never cancel each other because they act on two separate bodies (p. 103)."
+  },
+  {
+    "id": "c7_science_ch7_8_q345",
+    "qNum": 345,
+    "question": "Earth pulls an apple downward with a gravitational force of 2 N. What is the reaction force?",
+    "options": [
+      "Air pushing the apple down with 2 N",
+      "The tree pushing the apple down",
+      "There is no reaction force",
+      "The apple pulling Earth upward with a gravitational force of 2 N"
+    ],
+    "answerIndex": 3,
+    "reason": "Action: Earth pulls apple (2 N down); Reaction: apple pulls Earth (2 N up) (p. 103)."
+  },
+  {
+    "id": "c7_science_ch7_8_q346",
+    "qNum": 346,
+    "question": "A person is swimming in a pool, swimming is an example of",
+    "options": [
+      "action and reaction forces.",
+      "friction.",
+      "gravity.",
+      "all of these."
+    ],
+    "answerIndex": 0,
+    "reason": "A swimmer pushes water backward (action) and water pushes the swimmer forward (reaction) (p. 106 Ex. A Q9)."
+  },
+  {
+    "id": "c7_science_ch7_8_q347",
+    "qNum": 347,
+    "question": "When a person walks forward (Fig. 8.16), what are the action and reaction forces?",
+    "options": [
+      "Foot pulls air upward; ground pulls foot down",
+      "Foot pushes ground backward (action); ground pushes foot forward (reaction)",
+      "Foot pushes ground forward; ground pushes foot backward",
+      "Gravity pushes foot forward; air pushes ground"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 8.16 (p. 103) & Ex. C Q7 (p. 107): foot pushes ground backward (action), and ground pushes person forward (reaction)."
+  },
+  {
+    "id": "c7_science_ch7_8_q348",
+    "qNum": 348,
+    "question": "In Ex. E Q2, a boy standing on a stationary skateboard throws a heavy ball forward. In which direction will the boy and skateboard move?",
+    "options": [
+      "Forward, with the ball",
+      "Straight upward",
+      "Backward (opposite to the ball's direction)",
+      "He will not move at all"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. E Q2 (p. 108): boy pushes ball forward (action) → ball pushes boy & skateboard backward (reaction)."
+  },
+  {
+    "id": "c7_science_ch7_8_q349",
+    "qNum": 349,
+    "question": "How does a space rocket accelerate upward during launch (Fig. 8.18)?",
+    "options": [
+      "Magnets pull it from space",
+      "Gravity pushes it upward",
+      "Its exhaust pushes against the air only",
+      "Hot exhaust gases are expelled downward (action), pushing the rocket upward (reaction)"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 8.18 (p. 104): rocket pushes exhaust gases downward (action); gases push rocket upward (reaction)."
+  },
+  {
+    "id": "c7_science_ch7_8_q350",
+    "qNum": 350,
+    "question": "When a rubber ball hits a brick wall and bounces back (Fig. 8.15), the ball bounces back because:",
+    "options": [
+      "The ball has no mass",
+      "Gravity pulls it sideways",
+      "The wall exerts an equal and opposite reaction force on the ball",
+      "Air pressure stops the wall"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 8.15 (p. 103): ball pushes wall (action); wall pushes ball back (reaction)."
+  },
+  {
+    "id": "c7_science_ch7_8_q351",
+    "qNum": 351,
+    "question": "When the neck of an inflated balloon is released (Fig. 8.17), air rushes out backward and the balloon shoots:",
+    "options": [
+      "Backward with the air",
+      "Forward in the opposite direction",
+      "Straight downward",
+      "In a stationary hover"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 8.17 (p. 104): balloon pushes air backward (action); escaping air pushes balloon forward (reaction)."
+  },
+  {
+    "id": "c7_science_ch7_8_q352",
+    "qNum": 352,
+    "question": "In Project F (building a water rocket), water and compressed air shoot downward from the nozzle, causing the bottle rocket to:",
+    "options": [
+      "Launch upward by reaction force",
+      "Stay still",
+      "Dissolve",
+      "Sink into the ground"
+    ],
+    "answerIndex": 0,
+    "reason": "Project F (p. 108): downward expulsion of water/air (action) creates upward thrust (reaction)."
+  },
+  {
+    "id": "c7_science_ch7_8_q353",
+    "qNum": 353,
+    "question": "To move FORWARD while swimming in a pool, a swimmer must push the water with their hands and feet in which direction?",
+    "options": [
+      "Downward only",
+      "Forward",
+      "Upward",
+      "Backward"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex. A Q9 (p. 106): pushing water backward (action) makes water push the swimmer forward (reaction)."
+  },
+  {
+    "id": "c7_science_ch7_8_q354",
+    "qNum": 354,
+    "question": "A boatman rows a boat forward by pushing the water backward with the oars. The forward motion of the boat is caused by:",
+    "options": [
+      "Gravitational pull of the river",
+      "Magnetic force",
+      "The reaction force of water pushing forward on the oars",
+      "Air resistance"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex. C Q7 (pp. 103–104): oars push water backward (action); water pushes oars and boat forward (reaction)."
+  },
+  {
+    "id": "c7_science_ch7_8_q355",
+    "qNum": 355,
+    "question": "If the boy on the skateboard in Ex. E Q2 throws the ball to the EAST, the skateboard rolls to the:",
+    "options": [
+      "North",
+      "West",
+      "South",
+      "East"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex. E Q2 (p. 108): reaction pushes the skateboard directly opposite (west)."
+  },
+  {
+    "id": "c7_science_ch7_8_q356",
+    "qNum": 356,
+    "question": "Why can a space rocket still accelerate in the vacuum of outer space where there is no air?",
+    "options": [
+      "It pushes its own exhaust gases backward, and the gases push the rocket forward by action-reaction",
+      "Gravity turns off",
+      "It pushes against sunlight",
+      "Space is full of water"
+    ],
+    "answerIndex": 0,
+    "reason": "Action-reaction between the rocket and its expelled exhaust gases needs no outside air (p. 104 Fig. 8.18)."
+  },
+  {
+    "id": "c7_science_ch7_8_q357",
+    "qNum": 357,
+    "question": "When a gun fires a bullet forward, the gun kicks backward (recoils) into the shooter's shoulder due to:",
+    "options": [
+      "Friction",
+      "Magnetic force",
+      "Electrostatic force",
+      "Action-reaction forces (Newton's Third Law)"
+    ],
+    "answerIndex": 3,
+    "reason": "Gun pushes bullet forward (action); bullet pushes gun backward causing recoil (reaction) (p. 103)."
+  },
+  {
+    "id": "c7_science_ch7_8_q358",
+    "qNum": 358,
+    "question": "A bird flies upward and forward by pushing air downward and backward with its wings. The air pushes the bird upward and forward by:",
+    "options": [
+      "Electrostatic force",
+      "Surface tension",
+      "Reaction force",
+      "Gravity"
+    ],
+    "answerIndex": 2,
+    "reason": "Wings push air down/back (action); air pushes bird up/ forward (reaction) (pp. 103–104)."
+  },
+  {
+    "id": "c7_science_ch7_8_q359",
+    "qNum": 359,
+    "question": "When a passenger steps forward off a small floating boat onto the shore, the boat moves:",
+    "options": [
+      "In a circle",
+      "Backward away from the shore",
+      "Forward onto the shore",
+      "Straight downward"
+    ],
+    "answerIndex": 1,
+    "reason": "Foot pushes boat backward (action) to move passenger forward; boat recoils backward (pp. 103–104)."
+  },
+  {
+    "id": "c7_science_ch7_8_q360",
+    "qNum": 360,
+    "question": "Why is it difficult to walk on smooth wet ice?",
+    "options": [
+      "Low friction prevents your foot from pushing backward strongly on the ice to get a forward reaction",
+      "Gravity disappears on ice",
+      "Ice is heavier than concrete",
+      "Air resistance increases on ice"
+    ],
+    "answerIndex": 0,
+    "reason": "Walking requires pushing backward on the ground (action) via friction so the ground pushes you forward (reaction) (p. 103 Fig. 8.16)."
+  }
+]

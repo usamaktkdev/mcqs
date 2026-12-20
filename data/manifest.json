@@ -211,6 +211,12 @@
               "title": "Unit 3: Immunity and Diseases & Unit 4: Physical and Chemical Changes",
               "file": "data/class7/science/ch3-4.json",
               "count": 360
+            },
+            {
+              "id": "c7_science_ch7_8",
+              "title": "Unit 7: Solutions & Unit 8: Force and Motion",
+              "file": "data/class7/science/ch7-8.json",
+              "count": 360
             }
           ]
         }

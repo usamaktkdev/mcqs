@@ -402,6 +402,7 @@ def extract_pdf_pages_pypdfium2(pdf_path: Path) -> Tuple[List[List[WordBox]], Li
             cur_chars: List[str] = []
             wx0 = wtop = 1e9
             wx1 = wbot = -1e9
+            prev_left: Optional[float] = None
             prev_right: Optional[float] = None
 
             def flush_word() -> None:
@@ -418,6 +419,7 @@ def extract_pdf_pages_pypdfium2(pdf_path: Path) -> Tuple[List[List[WordBox]], Li
                 cp = int(raw.FPDFText_GetUnicode(tp, i))
                 if cp in (0, 0xFFFE, 0xFFFF):
                     flush_word()
+                    prev_left = None
                     prev_right = None
                     continue
                 # PDFium encodes wrapped line-end hyphens as U+0002 (kGeneratedHyphen)
@@ -427,6 +429,7 @@ def extract_pdf_pages_pypdfium2(pdf_path: Path) -> Tuple[List[List[WordBox]], Li
                     ch = chr(cp)
                     if ch.isspace():
                         flush_word()
+                        prev_left = None
                         prev_right = None
                         continue
                     if cp < 32:
@@ -443,8 +446,15 @@ def extract_pdf_pages_pypdfium2(pdf_path: Path) -> Tuple[List[List[WordBox]], Li
                     same_line = not (y_bot < wtop - 2.5 or y_top > wbot + 2.5)
                     word_h = max(wbot - wtop, y_bot - y_top, 6.0)
                     horiz_gap = left_f - prev_right
-                    # Split on line change, backward horizontal jump, or column/space gap
-                    if (not same_line) or horiz_gap < -3.0 or horiz_gap > max(2.2, word_h * 0.26):
+                    # PDFium decomposes ligature glyphs (fi, fl, ff, ffi, ffl) into multiple
+                    # characters sharing the exact same charbox — never split them mid-word.
+                    is_same_ligature_box = (
+                        prev_left is not None
+                        and abs(left_f - prev_left) < 0.5
+                        and abs(right_f - prev_right) < 0.5
+                    )
+                    # Split on line change, backward horizontal jump (non-ligature), or column/space gap
+                    if (not same_line) or ((not is_same_ligature_box) and horiz_gap < -3.0) or horiz_gap > max(2.2, word_h * 0.26):
                         flush_word()
 
                 cur_chars.append(ch)
@@ -456,6 +466,7 @@ def extract_pdf_pages_pypdfium2(pdf_path: Path) -> Tuple[List[List[WordBox]], Li
                     wtop = y_top
                 if y_bot > wbot:
                     wbot = y_bot
+                prev_left = left_f
                 prev_right = right_f
 
             flush_word()
