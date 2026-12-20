@@ -181,6 +181,12 @@
               "title": "Unit 9: Electricity & Unit 10: Magnetism",
               "file": "data/class6/science/ch9-10.json",
               "count": 358
+            },
+            {
+              "id": "c6_science_ch11_12",
+              "title": "Unit 11: Technology in Everyday Life & Unit 12: Solar System",
+              "file": "data/class6/science/ch11-12.json",
+              "count": 360
             }
           ]
         }
