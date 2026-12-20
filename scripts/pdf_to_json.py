@@ -209,7 +209,7 @@ def join_wrapped_lines(line_texts: Sequence[str]) -> str:
             continue
         if not out:
             out = seg
-        elif re.search(r"[A-Za-z0-9]-$", out) and re.match(r"^[a-z]", seg):
+        elif re.search(r"[A-Za-z0-9]-$", out) and re.match(r"^[A-Za-z0-9]", seg):
             out = out + seg
         else:
             out = out + " " + seg
@@ -420,11 +420,17 @@ def extract_pdf_pages_pypdfium2(pdf_path: Path) -> Tuple[List[List[WordBox]], Li
                     flush_word()
                     prev_right = None
                     continue
-                ch = chr(cp)
-                if ch.isspace():
-                    flush_word()
-                    prev_right = None
-                    continue
+                # PDFium encodes wrapped line-end hyphens as U+0002 (kGeneratedHyphen)
+                if cp == 0x0002:
+                    ch = "-"
+                else:
+                    ch = chr(cp)
+                    if ch.isspace():
+                        flush_word()
+                        prev_right = None
+                        continue
+                    if cp < 32:
+                        continue
 
                 left, bottom_pdf, right, top_pdf = tp.get_charbox(i)
                 y_top = ph - float(top_pdf)
@@ -1357,9 +1363,11 @@ def parse_answer_key_word_columns(
     buf_q: Optional[str] = None
     buf_key: Optional[str] = None
     buf_reasons: List[str] = []
+    buf_q_page: int = -1
+    buf_q_top: float = -1e9
 
     def flush_buffered_row() -> None:
-        nonlocal buf_q, buf_key, buf_reasons
+        nonlocal buf_q, buf_key, buf_reasons, buf_q_page, buf_q_top
         if buf_q is not None and buf_key is not None:
             m_q = _Q_CELL_RE.match(re.sub(r"\s+", "", buf_q))
             m_k = _KEY_CELL_RE.match(buf_key)
@@ -1371,6 +1379,8 @@ def parse_answer_key_word_columns(
         buf_q = None
         buf_key = None
         buf_reasons = []
+        buf_q_page = -1
+        buf_q_top = -1e9
 
     def extract_header_bounds(
         ln: LineBox,
@@ -1441,10 +1451,20 @@ def parse_answer_key_word_columns(
                 continue
             if end_boundary and p_idx == end_boundary[0] and ln.top >= end_boundary[1] - 2.0:
                 break
-            if is_running_footer_or_header(ln, repeated_sigs):
+            txt = ln.text.strip()
+            # Never drop a wrapped trailing Q# digit (e.g., "0" under "Q18" -> Q180)
+            # when it falls in the bottom 11% margin and looks like a bare page number.
+            is_wrapped_q_digit = (
+                buf_q is not None
+                and col_bounds is not None
+                and buf_q_page == p_idx
+                and 0.0 <= (ln.top - buf_q_top) <= 24.0
+                and bool(re.match(r"^\d{1,2}$", txt))
+                and all(w.x0 < col_bounds[1] - 4.0 for w in ln.words)
+            )
+            if not is_wrapped_q_digit and is_running_footer_or_header(ln, repeated_sigs):
                 continue
 
-            txt = ln.text.strip()
             if _ANSWER_KEY_HEADING_RE.match(txt):
                 prev_ln = ln
                 continue
@@ -1499,6 +1519,8 @@ def parse_answer_key_word_columns(
                 buf_q = q_str
                 buf_key = key_str
                 buf_reasons = [reason_str] if reason_str else []
+                buf_q_page = p_idx
+                buf_q_top = ln.top
             elif buf_q is not None:
                 # Wrapped trailing digit(s) of a 3- or 4-digit Q# (e.g., "Q10" + "9" -> "Q109")
                 if q_str and re.match(r"^\d+$", q_str) and not key_str:

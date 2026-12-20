@@ -85,6 +85,12 @@
               "title": "Chapter 5: Forms of Energy and Energy Transfer & Chapter 6: Force and Motion",
               "file": "data/class4/science/ch5-6.json",
               "count": 219
+            },
+            {
+              "id": "c4_science_ch7_8",
+              "title": "Chapter 7: Earth and its Resources & Chapter 8: Earth’s Weather and Climate",
+              "file": "data/class4/science/ch7-8.json",
+              "count": 198
             }
           ]
         }

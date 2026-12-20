@@ -1,0 +1,2576 @@
+[
+  {
+    "id": "c4_science_ch7_8_q1",
+    "qNum": 1,
+    "question": "About what percentage of the Earth's surface is land?",
+    "options": [
+      "1 percent",
+      "21 percent",
+      "29 percent",
+      "30 percent"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Exercise Q1.ii (p. 91): About 29% of the Earth's surface is land (and 71% is water, p. 82)."
+  },
+  {
+    "id": "c4_science_ch7_8_q2",
+    "qNum": 2,
+    "question": "What will happen if natural resources run out?",
+    "options": [
+      "Nothing will change in human daily life",
+      "Artificial substitutes will instantly replace air, water, and soil",
+      "Life and daily necessities will become unsustainable because there is no substitute for natural resources",
+      "Earth's surface will turn completely into oceans"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 82 states there is no substitute for natural resources; if misused, they will become unavailable and threaten life."
+  },
+  {
+    "id": "c4_science_ch7_8_q3",
+    "qNum": 3,
+    "question": "In Activity 7.1, pressing a holed plastic bottle repeatedly inflates the balloon fixed on its lid. What does this prove?",
+    "options": [
+      "Water is heavier than air",
+      "Heat expands plastic bottles",
+      "Soil contains gravel",
+      "Air is present everywhere around us"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim Activity 7.1 conclusion (p. 82): 'Air entered the bottle, through the hole... and inflated the balloon. It means that air is present everywhere around us.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q4",
+    "qNum": 4,
+    "question": "If 29% of Earth's surface is land, approximately what percentage of Earth's surface is covered by water?",
+    "options": [
+      "97%",
+      "11%",
+      "71%",
+      "50%"
+    ],
+    "answerIndex": 2,
+    "reason": "About 71% of the Earth's surface is covered by water and the remaining 29% is land (p. 82; PST 2025 #57)."
+  },
+  {
+    "id": "c4_science_ch7_8_q5",
+    "qNum": 5,
+    "question": "The basic material that humans get from land, sea, or air is called:",
+    "options": [
+      "Industrial waste",
+      "Artificial polymers",
+      "Synthetic alloys",
+      "Natural resources"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim definition (p. 82): 'The basic material that humans get from land, sea or air are called natural resources.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q6",
+    "qNum": 6,
+    "question": "In Activity 7.1, why is one end of a small piece of paper taped over the hole on the bottle lid while the other end remains free?",
+    "options": [
+      "To block air from entering the balloon completely",
+      "To measure the temperature of the air",
+      "To act as a one-way valve so air enters the balloon without escaping back out",
+      "To filter dust from water"
+    ],
+    "answerIndex": 2,
+    "reason": "The paper flap on the lid acts as a simple valve letting air push into the balloon on each squeeze (p. 82)."
+  },
+  {
+    "id": "c4_science_ch7_8_q7",
+    "qNum": 7,
+    "question": "According to 'For Your Information', about what percentage of the land is cultivated in the world?",
+    "options": [
+      "5.2%",
+      "11%",
+      "71%",
+      "29%"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim For Your Information (p. 82): 'About 11% of the land is cultivated in the world.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q8",
+    "qNum": 8,
+    "question": "On a globe of the Earth, blue represents water, whereas green or light brown (Khaki) indicates:",
+    "options": [
+      "Glaciers",
+      "Air",
+      "Clouds",
+      "Land"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 82 states blue represents water and green or light brown (Khaki) indicates land."
+  },
+  {
+    "id": "c4_science_ch7_8_q9",
+    "qNum": 9,
+    "question": "About what percentage of the total water present on Earth is found in the oceans?",
+    "options": [
+      "71%",
+      "29%",
+      "3%",
+      "97%"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim (p. 83): 'About 97% of the water present on Earth is in the oceans.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q10",
+    "qNum": 10,
+    "question": "Only about what percentage of the Earth's total water is freshwater?",
+    "options": [
+      "29%",
+      "71%",
+      "3%",
+      "11%"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 83 states the remaining 3% of Earth's water is freshwater in glaciers, rivers, streams, and lakes."
+  },
+  {
+    "id": "c4_science_ch7_8_q11",
+    "qNum": 11,
+    "question": "The Earth's surface consists of land and water, and it is surrounded by:",
+    "options": [
+      "Fossils",
+      "Air",
+      "Minerals",
+      "Crude oil"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 1 (p. 90): 'The Earth's surface consists of land and water which is surrounded by air.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q12",
+    "qNum": 12,
+    "question": "Which statement accurately compares water and land on Earth's surface?",
+    "options": [
+      "Water covers more than twice as much of Earth's surface as land (71% vs. 29%)",
+      "Land covers more of Earth's surface than water (71% vs. 29%)",
+      "Land and water cover equal 50% shares of Earth's surface",
+      "Land covers 97% and water covers 3% of Earth's surface"
+    ],
+    "answerIndex": 0,
+    "reason": "71% water is more than double the 29% land share of Earth's surface (p. 82)."
+  },
+  {
+    "id": "c4_science_ch7_8_q13",
+    "qNum": 13,
+    "question": "Which statement about natural resources is NOT true according to Chapter 7?",
+    "options": [
+      "Misuse of natural resources creates a danger that they will become unavailable",
+      "Natural resources are used to make daily life items",
+      "Humans obtain natural resources from land, sea, or air",
+      "Humans can easily replace all natural resources with artificial substitutes"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 82 explicitly states: 'There is no substitute for natural resources.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q14",
+    "qNum": 14,
+    "question": "If the hole at the bottom of the plastic bottle in Activity 7.1 were sealed shut, what would happen?",
+    "options": [
+      "The bottle would melt",
+      "The balloon would inflate twice as fast",
+      "Outside air could not enter the bottle to refill it when squeezed repeatedly",
+      "Water would form inside the bottle"
+    ],
+    "answerIndex": 2,
+    "reason": "In Activity 7.1, outside air enters through the bottom hole to inflate the balloon when pressed (p. 82)."
+  },
+  {
+    "id": "c4_science_ch7_8_q15",
+    "qNum": 15,
+    "question": "From where do oceans get water?",
+    "options": [
+      "From underground crude oil reservoirs",
+      "From rainwater and melted mountain snow flowing through rivers and streams",
+      "From burning coal and natural gas",
+      "From rocks and minerals"
+    ],
+    "answerIndex": 1,
+    "reason": "Rainwater and melting snow on mountains join rivers and streams and flow into lakes and oceans (pp. 83, 90)."
+  },
+  {
+    "id": "c4_science_ch7_8_q16",
+    "qNum": 16,
+    "question": "How does water reach oceans and lakes?",
+    "options": [
+      "Rainwater and melting mountain snow enter rivers and streams, which flow into lakes and oceans",
+      "Soil absorbs all rainwater permanently",
+      "Glaciers jump directly into the sea without rivers",
+      "Air blows ocean water uphill into mountains"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 83 & Key Point 3 (p. 90): Rainwater and melted snow join rivers and streams flowing towards lakes and oceans."
+  },
+  {
+    "id": "c4_science_ch7_8_q17",
+    "qNum": 17,
+    "question": "In the Chapter 7 Project, students make a model of the flow of water from:",
+    "options": [
+      "Desert to forest",
+      "Ocean to cloud",
+      "Well to tap",
+      "Glacier to sea"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim Project (p. 92): 'Make a model of the flow of water from glacier to sea.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q18",
+    "qNum": 18,
+    "question": "How do living organisms inside the soil breathe (Opening Bubble 3, p. 81)?",
+    "options": [
+      "They do not need oxygen to survive",
+      "They breathe liquid water instead of air",
+      "Air is present in the spaces inside the soil",
+      "They only breathe at night on the surface"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 84 explains that air is present in soil and water, due to which living beings can breathe inside soil and water."
+  },
+  {
+    "id": "c4_science_ch7_8_q19",
+    "qNum": 19,
+    "question": "The 3% freshwater on Earth is found in:",
+    "options": [
+      "Crude oil and coal mines",
+      "Glaciers, rivers, streams, and lakes",
+      "Volcanoes and deserts",
+      "Oceans and seas only"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 83 states the remaining 3% freshwater is present in glaciers, rivers, streams, and lakes."
+  },
+  {
+    "id": "c4_science_ch7_8_q20",
+    "qNum": 20,
+    "question": "Which sequence shows the natural path of melted mountain snow shown in the p. 92 diagram?",
+    "options": [
+      "Glacier → Streams & Rivers → Lakes / Sea",
+      "Rivers → Glacier → Sea → Lakes",
+      "Sea → Lakes → Rivers → Glacier",
+      "Lakes → Glacier → Streams → Sea"
+    ],
+    "answerIndex": 0,
+    "reason": "Snow/glaciers melt on mountains, flow into streams and rivers, and finally fall into lakes and oceans (pp. 83, 92)."
+  },
+  {
+    "id": "c4_science_ch7_8_q21",
+    "qNum": 21,
+    "question": "Besides drinking, cooking, washing, and watering crops, running water is also used to:",
+    "options": [
+      "Make glass",
+      "Extract salt",
+      "Form fossils",
+      "Generate electricity"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 83 explicitly states: 'Running water is also used to generate electricity.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q22",
+    "qNum": 22,
+    "question": "Fish and other aquatic animals can survive underwater because:",
+    "options": [
+      "Sunlight turns water into soil",
+      "Fish do not breathe",
+      "Air is present dissolved in water",
+      "Water contains gravel and clay"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 84 states air is present in soil and water, due to which living beings can breathe inside soil and water."
+  },
+  {
+    "id": "c4_science_ch7_8_q23",
+    "qNum": 23,
+    "question": "Fast-blowing air (wind) is used by humans to:",
+    "options": [
+      "Preserve fossils",
+      "Generate electricity",
+      "Make pottery",
+      "Form coal"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 84 states: 'Fast blowing air is also used to generate electricity.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q24",
+    "qNum": 24,
+    "question": "What happens to snow falling on high mountains when it melts?",
+    "options": [
+      "It becomes water, flows into rivers and streams, and finally reaches lakes and oceans",
+      "It turns directly into crude oil",
+      "It stays permanently frozen forever",
+      "It turns into mineral salt"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 83 explains melting mountain snow flows into rivers and streams and finally falls into lakes and oceans."
+  },
+  {
+    "id": "c4_science_ch7_8_q25",
+    "qNum": 25,
+    "question": "When water is slowly added to dry soil in a glass and shaken, what is observed?",
+    "options": [
+      "The water freezes immediately",
+      "The glass turns blue",
+      "The soil turns into sand",
+      "Air bubbles start coming out of the soil"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim Activity 7.2 (p. 84): 'Air bubbles start coming out of the soil. This proves that there is air in the soil.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q26",
+    "qNum": 26,
+    "question": "Which of the following is NOT listed as a freshwater reservoir in the 3% pie chart on p. 83?",
+    "options": [
+      "Lakes",
+      "Glaciers",
+      "Oceans",
+      "Rivers"
+    ],
+    "answerIndex": 2,
+    "reason": "Oceans hold 97% salty water; glaciers, rivers, streams, and lakes hold the 3% freshwater (p. 83)."
+  },
+  {
+    "id": "c4_science_ch7_8_q27",
+    "qNum": 27,
+    "question": "Why do mountain rivers eventually empty into lakes or oceans?",
+    "options": [
+      "Wind pushes rivers uphill to oceans",
+      "Water naturally flows downward from higher mountains to lower lakes and oceans",
+      "Oceans pull rivers using magnets",
+      "Trees pump river water to the sea"
+    ],
+    "answerIndex": 1,
+    "reason": "SLO 2 (p. 81): Water in rivers and streams flows from mountains to oceans or lakes."
+  },
+  {
+    "id": "c4_science_ch7_8_q28",
+    "qNum": 28,
+    "question": "Which set of materials is listed for the glacier-to-sea Project model on p. 92?",
+    "options": [
+      "Chipboard, clay, soil, sand, water, lime, green and blue colours, toy carts, and pebbles",
+      "Glass prism, mirror, torch, and thermometer",
+      "Iron nails, wooden ruler, and magnet",
+      "Plaster of paris, copper wire, battery, and bulb"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 92 Project lists chipboard, clay, soil, sand, water, lime, green and blue colours, toy carts, and pebbles."
+  },
+  {
+    "id": "c4_science_ch7_8_q29",
+    "qNum": 29,
+    "question": "Which reservoir accounts for the largest portion of Earth's 3% freshwater (ETEA CT 2025 #79)?",
+    "options": [
+      "Biological organisms",
+      "Rivers and streams",
+      "Lakes",
+      "Glaciers and permanent ice sheets"
+    ],
+    "answerIndex": 3,
+    "reason": "Glaciers and ice caps hold the majority of Earth's 3% freshwater (p. 83 diagram; ETEA CT Kohat 2025 #79)."
+  },
+  {
+    "id": "c4_science_ch7_8_q30",
+    "qNum": 30,
+    "question": "Glass is made from:",
+    "options": [
+      "sugar.",
+      "sand.",
+      "plastic.",
+      "rubber."
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.i (p. 91): Glass is made from sand (p. 83; ETEA DM Mardan 2025 #60)."
+  },
+  {
+    "id": "c4_science_ch7_8_q31",
+    "qNum": 31,
+    "question": "In Activity 7.2, slowly adding water to soil in a glass and shaking it produces air bubbles. What does this prove?",
+    "options": [
+      "Soil is made only of glass",
+      "There is air in the soil",
+      "Water has no air",
+      "There is oil in the soil"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim Activity 7.2 (p. 84): 'Air bubbles start coming out of the soil. This proves that there is air in the soil.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q32",
+    "qNum": 32,
+    "question": "According to p. 83, clay is used to make bricks and pottery, while sand is commonly used to make:",
+    "options": [
+      "Jewellery and wires",
+      "Paper and rubber",
+      "Buildings and glass",
+      "Petrol and diesel"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim (p. 83): 'clay is used to make bricks and pottery while sand is commonly used to make buildings and glass.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q33",
+    "qNum": 33,
+    "question": "Why do air bubbles escape when water fills the tiny spaces in dry soil?",
+    "options": [
+      "Soil particles dissolve into gas",
+      "Glass reacts with soil to make bubbles",
+      "Water boils inside cold soil",
+      "Water displaces the air trapped between soil particles"
+    ],
+    "answerIndex": 3,
+    "reason": "Water pushes out the air trapped in pores between soil particles, producing visible bubbles (p. 84)."
+  },
+  {
+    "id": "c4_science_ch7_8_q34",
+    "qNum": 34,
+    "question": "World Soil Day is celebrated every year on:",
+    "options": [
+      "15th October",
+      "5th June",
+      "5th December",
+      "22nd March"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim Interesting Information (p. 84): 'World Soil Day is celebrated on 5th December every year.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q35",
+    "qNum": 35,
+    "question": "Soil is the outer layer of the Earth which contains:",
+    "options": [
+      "Gold, silver, and copper only",
+      "Water, air, fertile matter, and gravel",
+      "Only dry sand and glass",
+      "Crude oil, coal, and natural gas"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim (p. 84): 'Soil is the outer layer of the Earth which contains water, air, fertile matter and gravel.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q36",
+    "qNum": 36,
+    "question": "Which of the following is a key role of soil in nature and daily life?",
+    "options": [
+      "Provides essential nutrients to plants, shelter to organisms, and makes bricks, glass, and utensils",
+      "Generates hydroelectricity directly",
+      "Produces kerosene and petrol",
+      "Forms the core of the Sun"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 84 states soil provides essential nutrients to plants, shelter to organisms, and is used for bricks, glass, and utensils."
+  },
+  {
+    "id": "c4_science_ch7_8_q37",
+    "qNum": 37,
+    "question": "Forests cover what percentage of the total area of Pakistan?",
+    "options": [
+      "29%",
+      "71%",
+      "11%",
+      "5.2%"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim Do you know? (p. 84): 'Forests cover 5.2% of the total area of Pakistan.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q38",
+    "qNum": 38,
+    "question": "Pakistan's largest natural forest is located in the city of ______ in Balochistan province.",
+    "options": [
+      "Gwadar",
+      "Quetta",
+      "Ziarat",
+      "Turbat"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim Do you know? (p. 84): 'Pakistan's largest natural forest is located in the city of Ziarat in Balochistan province.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q39",
+    "qNum": 39,
+    "question": "Which pairing of natural material and product is CORRECT according to p. 83?",
+    "options": [
+      "Clay → glass; Sand → pottery",
+      "Clay → pottery; Sand → glass",
+      "Sugar → glass; Rubber → bricks",
+      "Coal → pottery; Salt → glass"
+    ],
+    "answerIndex": 1,
+    "reason": "Clay is used to make bricks and pottery, while sand is used to make buildings and glass (p. 83)."
+  },
+  {
+    "id": "c4_science_ch7_8_q40",
+    "qNum": 40,
+    "question": "Which of the following is NOT listed among the four components of soil on p. 84?",
+    "options": [
+      "Crude oil",
+      "Fertile matter",
+      "Gravel",
+      "Water"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 84 lists water, air, fertile matter, and gravel as components of soil — not crude oil."
+  },
+  {
+    "id": "c4_science_ch7_8_q41",
+    "qNum": 41,
+    "question": "According to 'Do you know?', a pencil is made from the wood of a tree, while rubber (eraser) is obtained from:",
+    "options": [
+      "Melted iron ore",
+      "Crushed sand and clay",
+      "Refined coal and salt",
+      "The secretion of a rubber tree"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim Do you know? (p. 83): 'the rubber is obtained from the secretion of a rubber tree.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q42",
+    "qNum": 42,
+    "question": "The part of the Earth that is completely covered with trees is called a:",
+    "options": [
+      "Glacier",
+      "Mineral",
+      "Forest",
+      "Fossil"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim (p. 84): 'The part of the Earth that is completely covered with trees is called a forest.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q43",
+    "qNum": 43,
+    "question": "Which three benefits of forests are highlighted on p. 84?",
+    "options": [
+      "Provide salt, gold, and silver",
+      "Provide timber, natural habitats for animals, and fresh oxygenated air",
+      "Provide sand, gravel, and glass",
+      "Provide crude oil, coal, and natural gas"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 84 states forests provide timber, natural habitats for animals, and fresh oxygenated air."
+  },
+  {
+    "id": "c4_science_ch7_8_q44",
+    "qNum": 44,
+    "question": "Ziarat, home to Pakistan's largest natural forest, is situated in which province?",
+    "options": [
+      "Balochistan",
+      "Sindh",
+      "Khyber Pakhtunkhwa",
+      "Punjab"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 84 Do you know?: Ziarat is in Balochistan province."
+  },
+  {
+    "id": "c4_science_ch7_8_q45",
+    "qNum": 45,
+    "question": "Which natural resources are used to generate electricity?",
+    "options": [
+      "Only clay and sand",
+      "Only gold and silver",
+      "Only fossils and gravel",
+      "Running water, fast-blowing wind, solar energy, natural oil, natural gas, and coal"
+    ],
+    "answerIndex": 3,
+    "reason": "Chapters 5 & 7 (pp. 83–85, 89) list water, wind, solar energy, crude oil, natural gas, and coal for electricity generation."
+  },
+  {
+    "id": "c4_science_ch7_8_q46",
+    "qNum": 46,
+    "question": "Which of the following is NOT used as a fuel to generate electricity?",
+    "options": [
+      "Natural gas",
+      "Coal",
+      "Sand",
+      "Natural oil"
+    ],
+    "answerIndex": 2,
+    "reason": "Natural oil, natural gas, and coal are fuels used to generate electricity (p. 85); sand is used for glass/buildings."
+  },
+  {
+    "id": "c4_science_ch7_8_q47",
+    "qNum": 47,
+    "question": "Which set of products is obtained from crude oil according to 'Interesting Information'?",
+    "options": [
+      "Wood, rubber, cotton, and wool",
+      "Kerosene, petrol, diesel, engine oil, grease, petroleum jelly, and coaltar",
+      "Gold, silver, copper, iron, and salt",
+      "Clay, sand, gravel, and humus"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim Interesting Information (p. 85): kerosene, petrol, diesel, engine oil, grease, petroleum jelly, and coaltar."
+  },
+  {
+    "id": "c4_science_ch7_8_q48",
+    "qNum": 48,
+    "question": "Crude oil found underground is mainly used by humans as:",
+    "options": [
+      "Fuel in vehicles/transport and for generating electricity",
+      "Drinking water for crops",
+      "Raw material for making pottery",
+      "A renewable air purifier"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 85 states crude oil is used as fuel in vehicles/transport and burned to generate electricity."
+  },
+  {
+    "id": "c4_science_ch7_8_q49",
+    "qNum": 49,
+    "question": "Besides heating, cooking in homes, and generating electricity, natural gas is also used to make:",
+    "options": [
+      "Pottery",
+      "Bricks",
+      "Glass",
+      "Fertilizers"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim (p. 85): 'It is also used to make fertilizers.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q50",
+    "qNum": 50,
+    "question": "Coal is an important underground natural resource that is primarily used as a:",
+    "options": [
+      "Pottery clay",
+      "Mineral salt",
+      "Fuel",
+      "Fertilizer only"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 85 states: 'Coal is also an important natural resource that is used as a fuel.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q51",
+    "qNum": 51,
+    "question": "Which of the following is NOT obtained from crude oil?",
+    "options": [
+      "Kerosene",
+      "Natural salt",
+      "Petroleum jelly",
+      "Coaltar"
+    ],
+    "answerIndex": 1,
+    "reason": "Salt is a mineral dug from mines (like Khewra), whereas kerosene, petroleum jelly, and coaltar come from crude oil (p. 85)."
+  },
+  {
+    "id": "c4_science_ch7_8_q52",
+    "qNum": 52,
+    "question": "Which group contains ONLY renewable natural resources used to generate electricity?",
+    "options": [
+      "Wind, water, and solar energy",
+      "Petrol, diesel, and kerosene",
+      "Coal, wind, and diesel",
+      "Coal, oil, and natural gas"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 89 step 3 explicitly names wind, water, and solar energy as renewable resources to generate electricity."
+  },
+  {
+    "id": "c4_science_ch7_8_q53",
+    "qNum": 53,
+    "question": "In Activity 7.3, which minerals correspond to the gold ring, electric wires, and Himalayan salt lamp shown in the pictures?",
+    "options": [
+      "Sand, wood, and rubber",
+      "Silver, clay, and coal",
+      "Iron, sand, and petrol",
+      "Gold, copper, and salt"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.3 pictures show a gold ring (gold), electrical wires (copper), and salt lamps (salt) (pp. 85–86)."
+  },
+  {
+    "id": "c4_science_ch7_8_q54",
+    "qNum": 54,
+    "question": "Which mineral is most commonly used inside electrical wires shown in Activity 7.3?",
+    "options": [
+      "Salt",
+      "Clay",
+      "Copper",
+      "Sand"
+    ],
+    "answerIndex": 2,
+    "reason": "Copper is a mineral metal used to make electric wires (pp. 85–86)."
+  },
+  {
+    "id": "c4_science_ch7_8_q55",
+    "qNum": 55,
+    "question": "Simple solid chemical substances present in the Earth and obtained by digging are called:",
+    "options": [
+      "Glaciers",
+      "Minerals",
+      "Forests",
+      "Fossils"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim (p. 85): 'Minerals are simple solid chemical substances which are present in the Earth. They are obtained by digging the Earth.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q56",
+    "qNum": 56,
+    "question": "The second largest mine of natural salt in the world is located in Pakistan at:",
+    "options": [
+      "Khewra (Pind Dadan Khan)",
+      "Turbat (Balochistan)",
+      "Ziarat (Balochistan)",
+      "Skardu (Gilgit Baltistan)"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim Interesting Information (p. 85): 'The second largest mine of natural salt in the world is located at Khewra (Pind Dadan Khan) in Pakistan.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q57",
+    "qNum": 57,
+    "question": "Which group consists ENTIRELY of minerals listed on p. 85?",
+    "options": [
+      "Petrol, diesel, kerosene, and grease",
+      "Wood, rubber, cotton, and paper",
+      "Rain, snow, clouds, and wind",
+      "Gold, silver, copper, iron, and salt"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 85 lists gold, silver, copper, iron, and salt as examples of minerals."
+  },
+  {
+    "id": "c4_science_ch7_8_q58",
+    "qNum": 58,
+    "question": "Minerals dug from the Earth are commonly used to make:",
+    "options": [
+      "Timber and paper",
+      "Sunlight and wind",
+      "Wires, coins, jewellery, and utensils",
+      "Rain and snow"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim (p. 85): 'They are used to make many items such as wires, coins, jewellery and utensils.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q59",
+    "qNum": 59,
+    "question": "What is the global rank of the Khewra natural salt mine in Pakistan?",
+    "options": [
+      "Tenth largest in the world",
+      "Second largest in the world",
+      "Largest in the world",
+      "Fifth largest in the world"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 85 states Khewra is the second largest mine of natural salt in the world."
+  },
+  {
+    "id": "c4_science_ch7_8_q60",
+    "qNum": 60,
+    "question": "In Activity 7.3, a hand pump and metal bucket are primarily made from which mineral?",
+    "options": [
+      "Iron",
+      "Gold",
+      "Salt",
+      "Sand"
+    ],
+    "answerIndex": 0,
+    "reason": "Hand pumps and heavy utility buckets are made from iron, one of the minerals listed on p. 85."
+  },
+  {
+    "id": "c4_science_ch7_8_q61",
+    "qNum": 61,
+    "question": "Remains of dead animals and plants found in the earth are called:",
+    "options": [
+      "soil.",
+      "minerals.",
+      "stones.",
+      "fossils."
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Exercise Q1.iii (p. 91): Remains of dead animals and plants found in the earth are called fossils (p. 87)."
+  },
+  {
+    "id": "c4_science_ch7_8_q62",
+    "qNum": 62,
+    "question": "In Activity 7.4, a footprint is pressed into a wet mixture of one part cement and two parts sand and left for a week. What happens?",
+    "options": [
+      "The mixture turns into clay pottery",
+      "The mixture evaporates completely",
+      "The mixture hardens into stone and preserves the footprint",
+      "The footprint disappears in one hour"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim Activity 7.4 (p. 86): 'the mixture in the pot has become solid and turned into stone. Your footprint is also preserved in it.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q63",
+    "qNum": 63,
+    "question": "In Activity 7.5, what material is mixed with water and poured over a toy or shell imprint in wet soil to make a model fossil?",
+    "options": [
+      "Salt water",
+      "Plaster of paris",
+      "Crude oil",
+      "Liquid wax"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 7.5 step 3 (p. 87): Mix a quarter of plaster of paris with water and pour over the imprint."
+  },
+  {
+    "id": "c4_science_ch7_8_q64",
+    "qNum": 64,
+    "question": "What are fossils, and about which organisms do they provide information?",
+    "options": [
+      "Imprints or remains of ancient dead organisms that tell us about extinct plants and animals from long ago",
+      "Fresh minerals formed yesterday",
+      "Weather instruments used by meteorologists",
+      "Living animals currently found in forests"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 87: Fossils are imprints/remains of organisms that lived thousands/millions of years ago and no longer exist."
+  },
+  {
+    "id": "c4_science_ch7_8_q65",
+    "qNum": 65,
+    "question": "We found the skulls of various animals during excavation (Q3.i, p. 92). How do we know about their feed?",
+    "options": [
+      "By checking the local weather",
+      "By measuring the colour of the soil around them",
+      "By weighing the museum glass case",
+      "By examining the shape and structure of their teeth and jaws"
+    ],
+    "answerIndex": 3,
+    "reason": "Skull teeth and jaws reveal diet: sharp pointed teeth (skull 2) indicate carnivores, while flat teeth/beak (skull 1) indicate herbivores (p. 92)."
+  },
+  {
+    "id": "c4_science_ch7_8_q66",
+    "qNum": 66,
+    "question": "Jellyfish is a soft invertebrate. Can we obtain a fossil of a jellyfish?",
+    "options": [
+      "Yes, jellyfish skeletons are the easiest fossils to dig up",
+      "No animal from the sea can ever leave a fossil",
+      "It is very rare/difficult because jellyfish lack hard bones or shells, though faint imprints can occasionally form",
+      "Yes, because jellyfish have heavy iron bones"
+    ],
+    "answerIndex": 2,
+    "reason": "Soft-bodied invertebrates decay quickly without hard parts; only rare imprints in fine sediment survive (p. 92)."
+  },
+  {
+    "id": "c4_science_ch7_8_q67",
+    "qNum": 67,
+    "question": "According to SLO 4 and p. 87, fossils of ancient plants and animals are found under:",
+    "options": [
+      "Glass and plastic",
+      "Rocks, soil, and sea",
+      "Only active volcanoes",
+      "Clouds and wind"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 87 & SLO 4 (p. 81): Fossils are found in rocks, soil, and under the sea."
+  },
+  {
+    "id": "c4_science_ch7_8_q68",
+    "qNum": 68,
+    "question": "What ratio of cement to sand is used in Activity 7.4 to model a preserved footprint?",
+    "options": [
+      "One part cement and two parts sand",
+      "One part clay and three parts gravel",
+      "Two parts cement and one part sand",
+      "Equal parts cement and salt"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 7.4 step 1 (p. 86): 'adding water into one part cement and two parts sand.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q69",
+    "qNum": 69,
+    "question": "In Activity 7.5, how long is the plaster-of-paris fossil cast left to dry before cutting the glass?",
+    "options": [
+      "Five minutes",
+      "One month",
+      "One year",
+      "Two to three days"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.5 step 5 (p. 87): 'Now leave this glass for two to three days so that it dries.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q70",
+    "qNum": 70,
+    "question": "Where do the ancient animal skeletons displayed in museums come from (Opening Bubble 2 & p. 87 Do you know?)?",
+    "options": [
+      "They were formed from ocean salt",
+      "They were collected from living dinosaurs",
+      "They were preserved as fossils in soil and rocks and dug out",
+      "They were carved from tree wood"
+    ],
+    "answerIndex": 2,
+    "reason": "Do you know? (p. 87): 'The skeletons of many ancient animals are still preserved in soil and rocks. They are dug out from soil and rocks.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q71",
+    "qNum": 71,
+    "question": "In Exercise Q3.i, Skull 2 has long jaws lined with sharp, pointed teeth. What type of feeder was it?",
+    "options": [
+      "Producer",
+      "Carnivore (meat-eater)",
+      "Herbivore (plant-eater)",
+      "Decomposer"
+    ],
+    "answerIndex": 1,
+    "reason": "Sharp, pointed teeth in elongated jaws are adapted for catching and eating meat (p. 92)."
+  },
+  {
+    "id": "c4_science_ch7_8_q72",
+    "qNum": 72,
+    "question": "Why are dinosaur skeletons much more commonly found as fossils than jellyfish?",
+    "options": [
+      "Dinosaurs had hard bones that resisted decay, whereas jellyfish have soft bodies",
+      "Jellyfish never lived in the ocean",
+      "Dinosaurs lived only ten years ago",
+      "Jellyfish are made of solid minerals"
+    ],
+    "answerIndex": 0,
+    "reason": "Hard bones and shells preserve easily in rock/soil, while soft tissues decay rapidly (pp. 87, 92)."
+  },
+  {
+    "id": "c4_science_ch7_8_q73",
+    "qNum": 73,
+    "question": "According to 'Interesting Information', dinosaurs were:",
+    "options": [
+      "Soft-bodied sea invertebrates",
+      "Small flying insects",
+      "Giant mammals still living in Balochistan",
+      "Lizard-like giant animals that lived millions of years ago and are now extinct"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim Interesting Information (p. 87): 'Dinosaurs were lizards-like giant animals. They were present on Earth millions of years ago but are now extinct.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q74",
+    "qNum": 74,
+    "question": "Fossils include NOT only preserved bones or skeletons, but also:",
+    "options": [
+      "Fresh green leaves on trees",
+      "Only liquid petroleum",
+      "Imprints (such as footprints or insect/leaf impressions) in rock and soil",
+      "Modern plastic toys"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 87 defines fossils as 'imprints or remains' of ancient organisms (illustrated with skull, skeleton, and dragonfly imprint)."
+  },
+  {
+    "id": "c4_science_ch7_8_q75",
+    "qNum": 75,
+    "question": "Which three fossil examples are illustrated across the top of p. 87?",
+    "options": [
+      "Gold bars, silver bars, and pink salt",
+      "A dinosaur skull, an ancient animal skeleton, and a winged insect imprint",
+      "Solar panels, wind turbines, and a dam",
+      "Barometer, anemometer, and rain gauge"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 87 top figures show a fossilized skull, a full skeleton, and a dragonfly-like insect imprint in rock."
+  },
+  {
+    "id": "c4_science_ch7_8_q76",
+    "qNum": 76,
+    "question": "In Activity 7.5, which objects are suggested for pressing into wet soil to make an imprint?",
+    "options": [
+      "A small plastic toy, coin, or oyster (sea-shell)",
+      "A thermometer or barometer",
+      "A glass prism or mirror",
+      "A burning candle or matchstick"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 7.5 step 2 (p. 87): 'Press a small plastic toy, coin or oyster (sea-shell) into this soil to make a mark.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q77",
+    "qNum": 77,
+    "question": "In Activity 7.4, how long is the cement-and-sand footprint left to harden into stone?",
+    "options": [
+      "For one year",
+      "For one hour",
+      "For one night only",
+      "For a week"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.4 step 3 (p. 86): 'Make your footprint on it and leave it for a week.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q78",
+    "qNum": 78,
+    "question": "Which statement about fossils is INCORRECT?",
+    "options": [
+      "Fossils are remains or imprints of ancient plants and animals",
+      "Fossils are found in rocks, soil, and under the sea",
+      "Fossils form overnight in soft air",
+      "Fossils provide evidence of extinct organisms like dinosaurs"
+    ],
+    "answerIndex": 2,
+    "reason": "Fossils take long geological periods to form in rocks, soil, or sea — never overnight in air (p. 87)."
+  },
+  {
+    "id": "c4_science_ch7_8_q79",
+    "qNum": 79,
+    "question": "Which real-world fossil type is modeled by pressing a foot into wet cement-sand in Activity 7.4?",
+    "options": [
+      "Crude oil deposit",
+      "Trace/imprint fossil",
+      "Renewable forest",
+      "Mineral vein"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 7.4 models how footprints become preserved imprints when mud/sediment hardens into rock (p. 86)."
+  },
+  {
+    "id": "c4_science_ch7_8_q80",
+    "qNum": 80,
+    "question": "Why is a brush used in step 6 of Activity 7.5 after cutting away the disposable glass?",
+    "options": [
+      "To gently remove the soil sticking to the dried plaster fossil",
+      "To break the fossil into powder",
+      "To paint the fossil green and blue",
+      "To dissolve the plaster in water"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 7.5 step 6 (p. 87): 'Use a brush to remove the soil present on fossil.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q81",
+    "qNum": 81,
+    "question": "An organism that once lived on Earth millions of years ago but no longer exists today is described as:",
+    "options": [
+      "Renewable",
+      "Biodegradable",
+      "Temperate",
+      "Extinct"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 87 Interesting Information: Dinosaurs lived millions of years ago and are now extinct."
+  },
+  {
+    "id": "c4_science_ch7_8_q82",
+    "qNum": 82,
+    "question": "In Exercise Q3.i, Skull 1 (horned dinosaur with beak-like mouth) most likely belonged to a:",
+    "options": [
+      "Soft-bodied worm",
+      "Marine fish",
+      "Plant-eating animal (herbivore)",
+      "Flesh-eating predator only"
+    ],
+    "answerIndex": 2,
+    "reason": "Skull 1 is a horned herbivore (Triceratops-like) with a beak adapted for cropping plants (p. 92)."
+  },
+  {
+    "id": "c4_science_ch7_8_q83",
+    "qNum": 83,
+    "question": "Which organism is MOST likely to leave a well-preserved skeleton fossil?",
+    "options": [
+      "A drop of rainwater",
+      "A bony vertebrate such as a dinosaur or fish",
+      "A soft-bodied jellyfish",
+      "An earthworm with no shell"
+    ],
+    "answerIndex": 1,
+    "reason": "Hard bones and shells preserve far more readily than soft invertebrate bodies (pp. 87, 92)."
+  },
+  {
+    "id": "c4_science_ch7_8_q84",
+    "qNum": 84,
+    "question": "An example of non-renewable resources is:",
+    "options": [
+      "oil.",
+      "soil.",
+      "air.",
+      "solar energy."
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Exercise Q1.v (p. 91): Oil is a non-renewable resource; soil, air, and solar energy are renewable (p. 88)."
+  },
+  {
+    "id": "c4_science_ch7_8_q85",
+    "qNum": 85,
+    "question": "Why are forests called renewable resources?",
+    "options": [
+      "Because forests are made of coal and petrol",
+      "Because trees can never be cut down",
+      "Because trees take millions of years to form underground",
+      "Because new trees can be planted and regrown to replace those that are used"
+    ],
+    "answerIndex": 3,
+    "reason": "Forests can be replaced after use through planting and natural regrowth, making them renewable (pp. 88–89)."
+  },
+  {
+    "id": "c4_science_ch7_8_q86",
+    "qNum": 86,
+    "question": "What is the main difference between renewable and non-renewable resources?",
+    "options": [
+      "Renewable resources are unlimited and replaceable after use; non-renewable resources are limited and take millions of years to form",
+      "There is no difference between them",
+      "Renewable resources are dug from mines; non-renewable resources come from trees",
+      "Renewable resources cause pollution; non-renewable resources never run out"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 88 & Key Points 6–7 (p. 90): Non-renewable are limited/take millions of years; renewable are unlimited/replaceable."
+  },
+  {
+    "id": "c4_science_ch7_8_q87",
+    "qNum": 87,
+    "question": "Which of the following is NOT a non-renewable resource (ETEA CT 2025 #49 pattern)?",
+    "options": [
+      "Coal",
+      "Water energy (Hydropower)",
+      "Natural gas",
+      "Diesel"
+    ],
+    "answerIndex": 1,
+    "reason": "Water energy is renewable (p. 88); coal, natural gas, and diesel are non-renewable fossil fuels."
+  },
+  {
+    "id": "c4_science_ch7_8_q88",
+    "qNum": 88,
+    "question": "Even though forests are renewable, what happens if humans cut them down recklessly without replanting?",
+    "options": [
+      "They can run out or become unusable",
+      "They increase oxygen in the atmosphere",
+      "They prevent global warming",
+      "They automatically turn into crude oil in one week"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 89 warns that careless use can cause even renewable resources like trees to run out or become unusable."
+  },
+  {
+    "id": "c4_science_ch7_8_q89",
+    "qNum": 89,
+    "question": "Which group contains ONLY non-renewable resources listed on p. 88?",
+    "options": [
+      "Forests, coal, and solar energy",
+      "Air, water, soil, and forests",
+      "Solar energy, wind energy, and water energy",
+      "Coal, petrol, diesel, and natural gas"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 88 lists coal, petrol, diesel, and natural gas as non-renewable resources."
+  },
+  {
+    "id": "c4_science_ch7_8_q90",
+    "qNum": 90,
+    "question": "How long do non-renewable resources like coal, petrol, and natural gas take to form?",
+    "options": [
+      "A few days",
+      "One season",
+      "Millions of years",
+      "Ten years"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim (p. 88): 'coal, petrol, diesel and natural gas take millions of years to form.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q91",
+    "qNum": 91,
+    "question": "Unlimited resources that can be replaced (obtained again) after use are called:",
+    "options": [
+      "Fossil fuels",
+      "Renewable resources",
+      "Minerals",
+      "Non-renewable resources"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim (pp. 88, 90): 'Those unlimited resources which can be replaced after use are called renewable resources.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q92",
+    "qNum": 92,
+    "question": "Limited resources that cannot be replaced easily once used are called:",
+    "options": [
+      "Non-renewable resources",
+      "Recycled resources",
+      "Renewable resources",
+      "Solar resources"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim (p. 88): 'Such limited resources are called non-renewable resources. Once they are used, they can not be replaced by new ones easily.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q93",
+    "qNum": 93,
+    "question": "Which three renewable energy sources are pictured at the bottom of p. 88?",
+    "options": [
+      "Natural gas, coal, and petrol",
+      "Gold, silver, and salt",
+      "Clay, sand, and gravel",
+      "Solar energy, wind energy, and water energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 88 bottom photos are labelled 'Solar energy', 'Wind energy', and 'Water energy'."
+  },
+  {
+    "id": "c4_science_ch7_8_q94",
+    "qNum": 94,
+    "question": "According to p. 88, some renewable resources (such as solar, wind, and water energy) are also used as:",
+    "options": [
+      "Fossil imprints",
+      "Chemical pollutants",
+      "Fuel substitutes",
+      "Mineral ores"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim (p. 88): 'Some of these resources are also used as fuel substitutes.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q95",
+    "qNum": 95,
+    "question": "All of the following are renewable resources EXCEPT (ETEA PET 2022 #46 pattern):",
+    "options": [
+      "Solar energy",
+      "Fossil fuel (natural gas)",
+      "Wind",
+      "Water"
+    ],
+    "answerIndex": 1,
+    "reason": "Fossil fuels (coal, oil, natural gas) are non-renewable; wind, water, and solar energy are renewable (p. 88)."
+  },
+  {
+    "id": "c4_science_ch7_8_q96",
+    "qNum": 96,
+    "question": "Which pair consists of TWO renewable resources?",
+    "options": [
+      "Forests and soil",
+      "Coal and petrol",
+      "Diesel and natural gas",
+      "Crude oil and coal"
+    ],
+    "answerIndex": 0,
+    "reason": "Air, water, soil, forests, and solar energy are listed as renewable resources on p. 88."
+  },
+  {
+    "id": "c4_science_ch7_8_q97",
+    "qNum": 97,
+    "question": "Compared to coal, solar energy is advantageous because solar energy is:",
+    "options": [
+      "Found only by digging deep mines",
+      "Unable to generate electricity",
+      "Limited and takes millions of years to form",
+      "Unlimited and replaceable after use"
+    ],
+    "answerIndex": 3,
+    "reason": "Solar energy is an unlimited renewable resource, whereas coal is finite and non-renewable (p. 88)."
+  },
+  {
+    "id": "c4_science_ch7_8_q98",
+    "qNum": 98,
+    "question": "Which of the following are two disadvantages of deforestation?",
+    "options": [
+      "Cooling of the Polar Zone",
+      "Increase in clean drinking water and wildlife",
+      "Loss of animal habitats and reduction of fresh oxygenated air/land resources (leading to climatic change)",
+      "Creation of new coal mines overnight"
+    ],
+    "answerIndex": 2,
+    "reason": "Deforestation destroys animal habitats, reduces oxygen/timber, and contributes to climatic change and resource loss (pp. 84, 88–89)."
+  },
+  {
+    "id": "c4_science_ch7_8_q99",
+    "qNum": 99,
+    "question": "Cutting down forests on a large scale is called:",
+    "options": [
+      "Plantation",
+      "Deforestation",
+      "Recycling",
+      "Conservation"
+    ],
+    "answerIndex": 1,
+    "reason": "Deforestation (cutting down trees/forests) is pictured on p. 89 as a major harmful human activity."
+  },
+  {
+    "id": "c4_science_ch7_8_q100",
+    "qNum": 100,
+    "question": "Growing population, excessive use of fossil fuels, and deforestation are causing humans to face:",
+    "options": [
+      "Climatic change, pollution, and lack of clean drinking water",
+      "A decrease in Earth's land area",
+      "More forests in every city",
+      "Unlimited supplies of petrol and coal"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim (p. 88): 'humans are facing problems such as climatic change, pollution and lack of clean drinking water.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q101",
+    "qNum": 101,
+    "question": "According to Key Point 8, man's careless (lavish) use of natural resources is causing:",
+    "options": [
+      "Higher ocean salt levels only",
+      "Faster formation of coal",
+      "More fresh oxygen in cities",
+      "Irreparable damage to Earth's environment"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim Key Point 8 (p. 90): 'Man's careless use of natural resources is causing irreparable damage to Earth's environment.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q102",
+    "qNum": 102,
+    "question": "Which three materials are specifically named on p. 89 as items we should recycle instead of throwing away?",
+    "options": [
+      "Coal, petrol, and diesel",
+      "Air, sunlight, and wind",
+      "Paper, plastic, and glass",
+      "Rain, snow, and hail"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 89 step 2: 'Recycle paper, plastic, glass and other materials instead of throwing them away.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q103",
+    "qNum": 103,
+    "question": "Why should we plant trees on a large scale according to p. 89?",
+    "options": [
+      "Trees turn ocean water into salt",
+      "Trees provide oxygen and wood and serve as natural habitats for many animals",
+      "Trees replace all minerals",
+      "Trees produce petrol and diesel directly"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim (p. 89 step 1): 'Trees not only provide oxygen and wood but are also natural habitats for many animals.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q104",
+    "qNum": 104,
+    "question": "Which of the following is one of the 5 ways to conserve natural resources listed on p. 89?",
+    "options": [
+      "Use water and electricity carefully and protect air, water, and land from pollution",
+      "Cut down forests to build more roads",
+      "Burn more coal and diesel in factories",
+      "Throw plastic and glass into rivers"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 89 lists steps 4–5: protect air, water, and land from pollution, and use water and electricity carefully."
+  },
+  {
+    "id": "c4_science_ch7_8_q105",
+    "qNum": 105,
+    "question": "Which three harmful human impacts are shown in the photographs at the top of p. 89?",
+    "options": [
+      "Plantation, saving water, and recycling",
+      "Solar energy, wind energy, and water energy",
+      "Natural gas, coal, and petrol",
+      "Deforestation, air pollution, and water pollution"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 89 top photos are labelled 'Deforestation', 'Air pollution', and 'Water pollution'."
+  },
+  {
+    "id": "c4_science_ch7_8_q106",
+    "qNum": 106,
+    "question": "To make things reusable is called:",
+    "options": [
+      "recycling.",
+      "conservation of resources.",
+      "care.",
+      "cycling."
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Exercise Q1.iv (p. 91): To make things reusable is called recycling (pp. 89–90)."
+  },
+  {
+    "id": "c4_science_ch7_8_q107",
+    "qNum": 107,
+    "question": "Water is a renewable resource, yet why is there NOT plenty of clean drinking water for every human being on Earth?",
+    "options": [
+      "Because rainwater never reaches rivers",
+      "Because water is a non-renewable mineral",
+      "97% of Earth's water is salty ocean water, only 3% is freshwater (much in glaciers), and pollution/wastage reduce usable water",
+      "Because oceans contain 97% freshwater that cannot be reached"
+    ],
+    "answerIndex": 2,
+    "reason": "Only 3% of Earth's water is freshwater (p. 83), and human pollution, population growth, and waste cause scarcity (pp. 88, 92)."
+  },
+  {
+    "id": "c4_science_ch7_8_q108",
+    "qNum": 108,
+    "question": "How does recycling help conserve natural resources (Key Point 9, p. 90)?",
+    "options": [
+      "By making used materials reusable so fewer new raw resources are consumed",
+      "By burning plastic and paper in open air",
+      "By dumping glass into oceans",
+      "By increasing the use of fossil fuels"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Point 9 (p. 90): 'Recycling saves natural resources by making things reusable.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q109",
+    "qNum": 109,
+    "question": "Regarding Investigate Q4.i ('Is there anything that is not made from natural resources?'), what is the scientifically accurate conclusion?",
+    "options": [
+      "Yes — pencils and rubber are completely artificial",
+      "Yes — electricity never uses natural resources",
+      "Yes — plastic and glass do not come from Earth",
+      "No — every physical product (even plastic, glass, or paper) originates from Earth's natural resources"
+    ],
+    "answerIndex": 3,
+    "reason": "All material goods derive from natural resources (sand → glass, crude oil → plastic, trees → paper/wood) (pp. 82–85, 92)."
+  },
+  {
+    "id": "c4_science_ch7_8_q110",
+    "qNum": 110,
+    "question": "Which three positive conservation practices are pictured at the bottom of p. 89?",
+    "options": [
+      "Flooding, drought, and storms",
+      "Deforestation, air pollution, and water pollution",
+      "Plantation, saving water, and recycling",
+      "Coal mining, oil drilling, and gas burning"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 89 bottom photos are labelled 'Plantation', 'Saving water', and 'Recycling'."
+  },
+  {
+    "id": "c4_science_ch7_8_q111",
+    "qNum": 111,
+    "question": "Regarding Investigate Q4.iii ('Is it possible that we have more resources than those of the past?'), which statement is most accurate?",
+    "options": [
+      "Coal and crude oil are increasing faster than we use them",
+      "Non-renewable fossil fuels are decreasing as we burn them, though new technology lets us harness renewable solar and wind energy",
+      "We have unlimited fossil fuels that never decrease",
+      "Human population growth increases non-renewable reserves"
+    ],
+    "answerIndex": 1,
+    "reason": "Finite fossil fuels shrink with use (p. 88), while renewable technologies expand usable clean energy (p. 89)."
+  },
+  {
+    "id": "c4_science_ch7_8_q112",
+    "qNum": 112,
+    "question": "Pollution caused by non-biodegradable materials like plastic is reduced by applying the (ETEA PST 2022 #55):",
+    "options": [
+      "3R Principle (Reduce, Reuse, Recycle)",
+      "4R Principle",
+      "5R Principle",
+      "2R Principle"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA PST 2022 #55 tests the 3R Principle (Reduce, Reuse, Recycle), directly linked to p. 89 recycling."
+  },
+  {
+    "id": "c4_science_ch7_8_q113",
+    "qNum": 113,
+    "question": "If it rains suddenly, what do you observe?",
+    "options": [
+      "Weather condition",
+      "Climate",
+      "Weather and climate",
+      "Location"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Exercise Q1.i (p. 98): Sudden rain is a short-term weather condition (p. 94)."
+  },
+  {
+    "id": "c4_science_ch7_8_q114",
+    "qNum": 114,
+    "question": "How do weathers change (Opening Bubble 1, p. 93)?",
+    "options": [
+      "Because minerals melt underground every afternoon",
+      "Because ocean salt evaporates into rocks",
+      "Due to changes in sunlight, air pressure, rain, clouds, wind, and Earth's tilt and annual motion around the Sun",
+      "Because fossils move under the sea"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 94 lists sunlight, air pressure, rain, clouds, and Earth's annual motion and axial tilt as causes of weather change."
+  },
+  {
+    "id": "c4_science_ch7_8_q115",
+    "qNum": 115,
+    "question": "How do weather and climate differ?",
+    "options": [
+      "Weather occurs only in winter, whereas climate occurs only in summer",
+      "Weather is the short-duration daily atmospheric condition, whereas climate is the average long-lasting weather condition of an area",
+      "Weather and climate mean the exact same thing",
+      "Weather lasts for decades, whereas climate changes every hour"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 94 & Key Points 1–2 (p. 98): Weather = temporary/short-duration; Climate = general/average long-duration."
+  },
+  {
+    "id": "c4_science_ch7_8_q116",
+    "qNum": 116,
+    "question": "Which statement from the p. 94 comparison box is an example of CLIMATE rather than weather?",
+    "options": [
+      "Today's wind speed is 15 km/h.",
+      "Yesterday, the weather was a little cold.",
+      "It suddenly started raining this afternoon.",
+      "This year, it is expected that Monsoon rains will begin early."
+    ],
+    "answerIndex": 3,
+    "reason": "Page 94 box gives 'This year, it is expected that Monsoon rains will begin early' as the climate example."
+  },
+  {
+    "id": "c4_science_ch7_8_q117",
+    "qNum": 117,
+    "question": "Why is the climate of the Earth different at different locations (Opening Bubble 2, p. 93)?",
+    "options": [
+      "Because all places receive vertical Sun rays equally",
+      "Because only one hemisphere has air",
+      "Because rain gauges are placed in different cities",
+      "Because of differences in distance from the Equator (angle of Sun rays), height from sea level, and nearby water bodies"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 96–97 explain climate varies by geographical location (vertical vs. slanted rays), altitude, and water bodies."
+  },
+  {
+    "id": "c4_science_ch7_8_q118",
+    "qNum": 118,
+    "question": "The temporary change in the conditions of an environment is called (Key Point 1, p. 98):",
+    "options": [
+      "Global warming",
+      "Meteorology",
+      "Weather",
+      "Climate"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim Key Point 1 (p. 98): 'The temporary change in the conditions of an environment is called weather.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q119",
+    "qNum": 119,
+    "question": "The study of weather conditions is called ______, and the people related to this study are known as ______.",
+    "options": [
+      "Ecology; Ecologists",
+      "Meteorology; Meteorologists",
+      "Biology; Biologists",
+      "Geology; Geologists"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim Do you know? (p. 94): 'The study of weather conditions is called Meteorology. The people related to this study are known as Meteorologists.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q120",
+    "qNum": 120,
+    "question": "Weather of a particular location is described in terms of:",
+    "options": [
+      "Temperature, humidity, precipitation (rain or snow), clouds, and winds",
+      "Gold, silver, copper, and iron",
+      "Fossils, minerals, and soil",
+      "Gravity, friction, and levers"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 94 & SLO 2 (p. 93) list temperature, humidity, precipitation (rain or snow), clouds, and winds."
+  },
+  {
+    "id": "c4_science_ch7_8_q121",
+    "qNum": 121,
+    "question": "According to 'Do you know?', what two astronomical factors are responsible for changes in weather?",
+    "options": [
+      "The phases of the Moon only",
+      "Ocean tides and earthquakes",
+      "The distance between Mars and Jupiter",
+      "Annual rotation of the Earth around the Sun and the tilt of the Earth on its axis"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim Do you know? (p. 94): 'Annual rotation of the Earth around the Sun and the tilt of the Earth on its axis'."
+  },
+  {
+    "id": "c4_science_ch7_8_q122",
+    "qNum": 122,
+    "question": "According to 'Do you know?', the climate of a region affects people's:",
+    "options": [
+      "Number of senses",
+      "Number of bones in the skeleton",
+      "Living habits, diet, growth, and colour (as well as clothing)",
+      "Type of blood group"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 94 Do you know? states climate affects living habits, diet, growth, colour, and dresses of people."
+  },
+  {
+    "id": "c4_science_ch7_8_q123",
+    "qNum": 123,
+    "question": "People in cold-climate regions wear warm dresses, sweaters, and gloves, whereas people in hot-climate regions wear:",
+    "options": [
+      "Heavy woollen coats",
+      "Thin and light dresses",
+      "Thick fur boots",
+      "Metal helmets"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim Do you know? (p. 94): 'people of the regions of hot climate wear thin and light dresses.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q124",
+    "qNum": 124,
+    "question": "A sudden afternoon thunderstorm passes over Peshawar in two hours. This is an example of:",
+    "options": [
+      "Weather",
+      "Polar zone",
+      "Global cooling",
+      "Climate"
+    ],
+    "answerIndex": 0,
+    "reason": "Short-duration daily atmospheric events like sudden storms are weather (p. 94)."
+  },
+  {
+    "id": "c4_science_ch7_8_q125",
+    "qNum": 125,
+    "question": "Why do hilly areas become popular spots of recreation during summer (Opening Bubble 3, p. 93)?",
+    "options": [
+      "Because hilly areas are inside the Tropical Zone",
+      "Because hilly areas receive more vertical Sun rays",
+      "Because hilly areas have no air pressure",
+      "Because higher height from sea level makes hilly areas cooler than low-lying plains"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 97 states that with rising height from sea level, the climate becomes cooler."
+  },
+  {
+    "id": "c4_science_ch7_8_q126",
+    "qNum": 126,
+    "question": "Which of the following is NOT a form of precipitation mentioned in Chapter 8?",
+    "options": [
+      "Rain",
+      "Snow",
+      "Wind",
+      "Hail"
+    ],
+    "answerIndex": 2,
+    "reason": "Rain, snow, and hail are forms of precipitation falling from clouds (pp. 94–95); wind is moving air."
+  },
+  {
+    "id": "c4_science_ch7_8_q127",
+    "qNum": 127,
+    "question": "In Project i and ii, students construct a simple wind vane and a simple rain gauge. What does each measure?",
+    "options": [
+      "Wind vane measures humidity; rain gauge measures wind speed",
+      "Wind vane shows wind direction; rain gauge measures the amount of rain (in millimetres)",
+      "Both instruments measure temperature only",
+      "Wind vane measures air temperature; rain gauge measures air pressure"
+    ],
+    "answerIndex": 1,
+    "reason": "A wind vane detects wind direction (ETEA CT 2019), and a rain gauge with a millimetre scale measures rainfall (pp. 95, 99)."
+  },
+  {
+    "id": "c4_science_ch7_8_q128",
+    "qNum": 128,
+    "question": "In Project ii, the paper strip attached to the plastic-bottle rain gauge is marked in which unit?",
+    "options": [
+      "Millimetre scale",
+      "Degree Celsius scale",
+      "Kilometre scale",
+      "Kilogram scale"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim Project ii (p. 99): 'paper strip (marked in millimetre scale).'"
+  },
+  {
+    "id": "c4_science_ch7_8_q129",
+    "qNum": 129,
+    "question": "Which instrument is used to measure air pressure?",
+    "options": [
+      "Anemometer",
+      "Rain Gauge",
+      "Thermometer",
+      "Barometer"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 95 Interesting Information: Barometer = instrument to measure the air pressure."
+  },
+  {
+    "id": "c4_science_ch7_8_q130",
+    "qNum": 130,
+    "question": "According to 'Interesting Information', which instrument is used to measure the speed and direction of wind?",
+    "options": [
+      "Rain Gauge",
+      "Thermometer",
+      "Anemometer",
+      "Barometer"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 95 prints Anemometer as 'Instrument to measure the speed and direction of wind'."
+  },
+  {
+    "id": "c4_science_ch7_8_q131",
+    "qNum": 131,
+    "question": "Which instrument is used to measure the amount of rain?",
+    "options": [
+      "Thermometer",
+      "Rain Gauge",
+      "Barometer",
+      "Anemometer"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 95 Interesting Information: Rain Gauge = instrument to measure the amount of rain."
+  },
+  {
+    "id": "c4_science_ch7_8_q132",
+    "qNum": 132,
+    "question": "Which instrument is used to measure the temperature of air?",
+    "options": [
+      "Thermometer",
+      "Barometer",
+      "Rain Gauge",
+      "Anemometer"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 95 Interesting Information: Thermometer = instrument to measure the temperature of air."
+  },
+  {
+    "id": "c4_science_ch7_8_q133",
+    "qNum": 133,
+    "question": "What helps meteorologists predict changes in weather conditions for the next few days?",
+    "options": [
+      "Number of trees in a park",
+      "Colour of sand on a beach",
+      "Depth of underground salt mines",
+      "Movement of winds and clouds in the upper atmosphere of a region"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim (p. 95): 'The movement of winds and clouds in the upper atmosphere of a region helps us to predict the change in weather conditions for the next few days.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q134",
+    "qNum": 134,
+    "question": "Wind vane is used to detect the ______ of the wind (ETEA CT 2019 verbatim match):",
+    "options": [
+      "Pressure",
+      "Speed",
+      "Direction",
+      "Temperature"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA CT (24-11-2019) verbatim: Wind vane detects the direction of the wind (linked to p. 99 Project i)."
+  },
+  {
+    "id": "c4_science_ch7_8_q135",
+    "qNum": 135,
+    "question": "In Activity 8.1, what three daily observations do students record for one week (Monday to Sunday)?",
+    "options": [
+      "Air pressure, soil colour, and plant height",
+      "Maximum temperature, minimum temperature, and weather (using weather symbols)",
+      "Rainfall in litres, wind vane weight, and cloud mass",
+      "Ocean depth, river speed, and glacier length"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 8.1 table (p. 95) has rows for Maximum Temperature, Minimum Temperature, and Weather."
+  },
+  {
+    "id": "c4_science_ch7_8_q136",
+    "qNum": 136,
+    "question": "In the Activity 8.1 weather-symbol chart, a cloud with two lightning bolts underneath represents:",
+    "options": [
+      "Rain with thunder",
+      "Snowing",
+      "Windy",
+      "Warm and dry"
+    ],
+    "answerIndex": 0,
+    "reason": "The third top-row symbol in Activity 8.1 (p. 95) shows a dark cloud with lightning bolts labelled 'Rain with thunder'."
+  },
+  {
+    "id": "c4_science_ch7_8_q137",
+    "qNum": 137,
+    "question": "Which pair of weather symbols from Activity 8.1 both show solid or liquid precipitation falling from a cloud?",
+    "options": [
+      "Windy and Partial cloudy",
+      "Warm and dry and Windy",
+      "Cloudy and Partial cloudy",
+      "Hailing and Drizzling"
+    ],
+    "answerIndex": 3,
+    "reason": "Hailing, Drizzling, Snowing, and Rain with thunder show falling precipitation in Activity 8.1 (p. 95)."
+  },
+  {
+    "id": "c4_science_ch7_8_q138",
+    "qNum": 138,
+    "question": "In Activity 8.1, a bright sun partially behind a cloud represents which weather condition?",
+    "options": [
+      "Snowing",
+      "Drizzling",
+      "Partial cloudy",
+      "Hailing"
+    ],
+    "answerIndex": 2,
+    "reason": "The bottom-left symbol in Activity 8.1 (p. 95) shows a sun peeking behind a cloud labelled 'Partial cloudy'."
+  },
+  {
+    "id": "c4_science_ch7_8_q139",
+    "qNum": 139,
+    "question": "The maximum rain in one day in Pakistan (620 millimetres) was recorded on 23rd July 2001 in:",
+    "options": [
+      "Quetta",
+      "Islamabad",
+      "Lahore",
+      "Karachi"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim Do you know? (p. 96): 'The maximum rain in one day in Pakistan was on 23rd July 2001 in Islamabad. On that day, 620 millimeter rain was recorded.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q140",
+    "qNum": 140,
+    "question": "According to 'Interesting Information', the maximum day temperature of 58°C was recorded in 1922 in the desert of:",
+    "options": [
+      "Libya (Africa)",
+      "Gobi (Asia)",
+      "Thar (Pakistan)",
+      "Sahara (Morocco)"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim Interesting Information (p. 96): '58 degree Centigrade was recorded in 1922 in the desert of Libya (Africa)'."
+  },
+  {
+    "id": "c4_science_ch7_8_q141",
+    "qNum": 141,
+    "question": "The maximum temperature in Pakistan of 53.7°C was recorded on 28th May 2017 in:",
+    "options": [
+      "Mohenjo Daro (Sindh)",
+      "Quetta (Balochistan)",
+      "Islamabad",
+      "Turbat (Balochistan)"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim Do you know? (p. 96): 'The maximum temperature in Pakistan was 53.7°C in Turbat (Baluchistan) on 28th May, 2017.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q142",
+    "qNum": 142,
+    "question": "A maximum temperature of 53.5°C was recorded on 26th May 2010 in which Pakistani location?",
+    "options": [
+      "Skardu (Gilgit Baltistan)",
+      "Karachi (Sindh)",
+      "Mohenjo Daro (Sindh)",
+      "Turbat (Balochistan)"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim Do you know? (p. 96): 'and was 53.5°C in Mohenjo Daro (Sindh) on 26th May, 2010.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q143",
+    "qNum": 143,
+    "question": "According to 'Do you know?', the minimum temperature recorded in Quetta on 8th January 1970 was ______, while at K-2 peak it was ______.",
+    "options": [
+      "-10°C; -30°C",
+      "-18°C; -51°C",
+      "-51°C; -18°C",
+      "0°C; -18°C"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim Do you know? (p. 97): '-18 degree Centigrade in Quetta on 8th January 1970 whereas it was -51 degree Centigrade at K-2 peak.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q144",
+    "qNum": 144,
+    "question": "How much rainfall was recorded in Islamabad on 23rd July 2001 (Pakistan's 1-day record, p. 96)?",
+    "options": [
+      "620 millimetres",
+      "62 millimetres",
+      "120 millimetres",
+      "1620 millimetres"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 96 Do you know? states 620 millimetres of rain was recorded in Islamabad on 23rd July 2001."
+  },
+  {
+    "id": "c4_science_ch7_8_q145",
+    "qNum": 145,
+    "question": "Which zone of the Earth receives vertical Sun rays?",
+    "options": [
+      "Temperate",
+      "Tropical",
+      "Polar",
+      "All of these"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.ii (p. 98): The Tropical Zone around the Equator receives vertical Sun rays (p. 96)."
+  },
+  {
+    "id": "c4_science_ch7_8_q146",
+    "qNum": 146,
+    "question": "The climate of the regions of Polar Zone is:",
+    "options": [
+      "extremely cold.",
+      "warm.",
+      "humid.",
+      "mild."
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Exercise Q1.iii (p. 98): The Polar Zone receives more slanted, weak Sun rays, so its climate is extremely cold (pp. 96–97)."
+  },
+  {
+    "id": "c4_science_ch7_8_q147",
+    "qNum": 147,
+    "question": "In how many zones the Earth is divided on the basis of climate?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.v (p. 98): Earth is divided into 3 climate zones — Tropical, Temperate, and Polar (p. 96)."
+  },
+  {
+    "id": "c4_science_ch7_8_q148",
+    "qNum": 148,
+    "question": "Why does climate change with distance from the equator?",
+    "options": [
+      "Sun rays become more slanted and weaker as we move away from the Equator, making the climate less hot",
+      "Air disappears as we move away from the Equator",
+      "Oceans freeze at the Equator",
+      "Sun rays become more vertical near the poles"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 96–97 explain Sun rays fall vertically at the Equator and become increasingly slanted and weak toward the poles."
+  },
+  {
+    "id": "c4_science_ch7_8_q149",
+    "qNum": 149,
+    "question": "Why is the climate of Polar Zone very cold?",
+    "options": [
+      "Because water bodies warm the poles",
+      "Because the Polar Zone receives vertical Sun rays",
+      "Because there are too many factories at the poles",
+      "Because Sun rays falling on the North and South Poles are more slanted and weak"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 97 states: 'Here, the Sun rays are more slanted and weak. Therefore, the climate of this Zone is the coldest.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q150",
+    "qNum": 150,
+    "question": "In which zone is our country (Pakistan) located on the basis of climate?",
+    "options": [
+      "In the Polar Zone around the North Pole",
+      "Directly on the Equator inside the Tropical Zone",
+      "Mostly in the Temperate Zone (north of the Tropical Zone, with distinct seasons)",
+      "Inside the Antarctic ice sheet"
+    ],
+    "answerIndex": 2,
+    "reason": "Pakistan lies north of the Tropic of Cancer, placing most of the country in the Temperate Zone (p. 96 map, p. 99 Q2.v)."
+  },
+  {
+    "id": "c4_science_ch7_8_q151",
+    "qNum": 151,
+    "question": "In the Exercise Q3.i globe diagram, what are the three climate zones from the middle (Equator) outward to the poles?",
+    "options": [
+      "Temperate Zone (middle), Polar Zone (intermediate), Tropical Zone (poles)",
+      "Tropical Zone (middle/red), Temperate Zones (intermediate/white), Polar Zones (top & bottom/blue)",
+      "Desert Zone (middle), Forest Zone (intermediate), Ocean Zone (poles)",
+      "Polar Zone (middle), Tropical Zone (intermediate), Temperate Zone (poles)"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 96 & p. 99 diagrams place Tropical around the Equator, Temperate in between, and Polar at both poles."
+  },
+  {
+    "id": "c4_science_ch7_8_q152",
+    "qNum": 152,
+    "question": "What is the climate of the Tropical, Temperate, and Polar zones respectively, and why?",
+    "options": [
+      "Hot (vertical rays), Mild (slanted/weak rays), and Coldest (more slanted/weak rays)",
+      "All three zones have the same mild climate",
+      "Coldest (vertical rays), Hot (slanted rays), and Mild (no rays)",
+      "Mild (vertical rays), Coldest (slanted rays), and Hot (more slanted rays)"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 96–97: Tropical = hot (vertical rays); Temperate = mild (slanted rays); Polar = coldest (more slanted/weak rays)."
+  },
+  {
+    "id": "c4_science_ch7_8_q153",
+    "qNum": 153,
+    "question": "The Tropical Zone consists of regions located around the:",
+    "options": [
+      "North Pole only",
+      "South Pole only",
+      "K-2 peak",
+      "Equator"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 96: 'Tropical Zone consists of the regions located around the equator.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q154",
+    "qNum": 154,
+    "question": "Where on Earth is the temperature at its minimum (the coldest regions)?",
+    "options": [
+      "In the Temperate Zone",
+      "Near warm ocean coasts",
+      "At the North and South Poles (Polar Zone)",
+      "Along the Equator (Tropical Zone)"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 97: 'Eventually, the temperature is minimum at the poles, hence these are the coldest regions of the Earth.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q155",
+    "qNum": 155,
+    "question": "Which list names all three climate zones of the Earth in order from hottest to coldest?",
+    "options": [
+      "Tropical Zone, Polar Zone, Temperate Zone",
+      "Tropical Zone, Temperate Zone, Polar Zone",
+      "Polar Zone, Temperate Zone, Tropical Zone",
+      "Temperate Zone, Tropical Zone, Polar Zone"
+    ],
+    "answerIndex": 1,
+    "reason": "From hottest to coldest: Tropical (hot) → Temperate (mild) → Polar (coldest) (pp. 96–97)."
+  },
+  {
+    "id": "c4_science_ch7_8_q156",
+    "qNum": 156,
+    "question": "As we move away from the Equator toward either pole, the climate becomes:",
+    "options": [
+      "Less hot (progressively cooler)",
+      "Hotter and more humid",
+      "Completely unchanged",
+      "Warmer because rays get vertical"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim (p. 97): 'As we move away from the equator, the climate becomes less hot.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q157",
+    "qNum": 157,
+    "question": "Which regions make up the Polar Zone?",
+    "options": [
+      "The areas between the Tropical and Polar zones",
+      "All desert regions of Africa",
+      "The areas directly along the Equator",
+      "The areas around the North and South Poles of the Earth"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 96–97: 'It consists of the areas around the north and south poles of the Earth.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q158",
+    "qNum": 158,
+    "question": "Which zone lies BETWEEN the Tropical Zone and the Polar Zone?",
+    "options": [
+      "Glacial Zone",
+      "Equatorial Zone",
+      "Temperate Zone",
+      "Arctic Zone"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim (p. 96): 'Temperate Zone is located between Tropical and Polar Zones.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q159",
+    "qNum": 159,
+    "question": "According to 'Do you know?', the Equator is:",
+    "options": [
+      "A real mountain range around the Earth",
+      "An imaginary line that divides the Earth into two equal parts",
+      "The coldest line at the North Pole",
+      "An instrument that measures air pressure"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim Do you know? (p. 96): 'The Equator is an imaginary line that divides the Earth into two equal parts.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q160",
+    "qNum": 160,
+    "question": "Why is the climate of the Temperate Zone mild?",
+    "options": [
+      "Because Sun rays fall slant and are weaker than in the Tropical Zone",
+      "Because there is no sunlight at all",
+      "Because the Temperate Zone has no air",
+      "Because Sun rays fall vertically all year"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim (p. 96): 'Here, the Sun rays fall slant. The climate of this zone is mild due to weak Sun rays.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q161",
+    "qNum": 161,
+    "question": "The Equator is halfway between the North Pole and the South Pole at (ETEA PST 2025 #77):",
+    "options": [
+      "90 degree longitude",
+      "90 degree latitude",
+      "0 degree longitude",
+      "0 degree latitude"
+    ],
+    "answerIndex": 3,
+    "reason": "ETEA PST Malakand 2025 #77 verbatim: Equator is at 0° latitude, dividing Earth into two equal hemispheres (p. 96)."
+  },
+  {
+    "id": "c4_science_ch7_8_q162",
+    "qNum": 162,
+    "question": "Which factor determines whether a climate zone is hot, mild, or coldest?",
+    "options": [
+      "The colour of rocks in the region",
+      "The number of salt mines",
+      "Whether the Sun's rays fall vertically or slanting on the region",
+      "The speed of river boats"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 96: 'The climate or weather changes of any region depend upon falling of Sun rays vertically or slanting.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q163",
+    "qNum": 163,
+    "question": "Regions located around the Equator have a hot climate because:",
+    "options": [
+      "They are highest above sea level",
+      "The Sun's rays fall vertically there",
+      "They have no oceans nearby",
+      "The Sun's rays fall most slanted there"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 96: In the Tropical Zone around the Equator, Sun rays fall vertically, making the climate hot."
+  },
+  {
+    "id": "c4_science_ch7_8_q164",
+    "qNum": 164,
+    "question": "How many Temperate Zones appear on the labelled globe diagram on p. 96?",
+    "options": [
+      "Two (one in the Northern Hemisphere and one in the Southern Hemisphere)",
+      "Four",
+      "One (at the Equator)",
+      "Three"
+    ],
+    "answerIndex": 0,
+    "reason": "The p. 96 globe shows two Temperate Zones (north and south of the Tropical Zone) and two Polar Zones."
+  },
+  {
+    "id": "c4_science_ch7_8_q165",
+    "qNum": 165,
+    "question": "All of the following are listed on p. 96 as factors affecting the climate of a geographical location EXCEPT:",
+    "options": [
+      "Temperature and air pressure",
+      "Speed and direction of wind",
+      "Humidity, rain, and snow",
+      "Type of minerals underground"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 96 lists temperature, air pressure, wind speed/direction, humidity, rain, and snow — not underground minerals."
+  },
+  {
+    "id": "c4_science_ch7_8_q166",
+    "qNum": 166,
+    "question": "Which zone receives the MOST slanted and weakest Sun rays?",
+    "options": [
+      "Temperate Zone",
+      "Equatorial belt",
+      "Polar Zone",
+      "Tropical Zone"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 97: In the Polar Zone, Sun rays are more slanted and weak, making it the coldest."
+  },
+  {
+    "id": "c4_science_ch7_8_q167",
+    "qNum": 167,
+    "question": "Which pairing of climate zone and climate is CORRECT?",
+    "options": [
+      "Tropical → humid only; Temperate → freezing; Polar → dry only",
+      "Tropical → hot; Temperate → mild; Polar → coldest",
+      "Tropical → mild; Temperate → hot; Polar → warm",
+      "Tropical → coldest; Temperate → hot; Polar → mild"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 96–97: Tropical = hot, Temperate = mild, Polar = coldest."
+  },
+  {
+    "id": "c4_science_ch7_8_q168",
+    "qNum": 168,
+    "question": "Which of the following is NOT one of the three main climate zones of the Earth?",
+    "options": [
+      "Volcanic Zone",
+      "Tropical Zone",
+      "Temperate Zone",
+      "Polar Zone"
+    ],
+    "answerIndex": 0,
+    "reason": "Earth's three climate zones are Tropical, Temperate, and Polar (p. 96)."
+  },
+  {
+    "id": "c4_science_ch7_8_q169",
+    "qNum": 169,
+    "question": "A city located at 5° latitude (near the Equator) compared to a city at 75° latitude (near the pole) will generally be:",
+    "options": [
+      "Covered in permanent ice",
+      "Identical in temperature",
+      "Much colder",
+      "Much hotter"
+    ],
+    "answerIndex": 3,
+    "reason": "Closer to the Equator means more vertical Sun rays and a hotter climate (pp. 96–97)."
+  },
+  {
+    "id": "c4_science_ch7_8_q170",
+    "qNum": 170,
+    "question": "If the Polar Zone received vertical Sun rays instead of slanted rays, its climate would become:",
+    "options": [
+      "Mild only at night",
+      "Even colder than before",
+      "Hot instead of extremely cold",
+      "Completely unaffected"
+    ],
+    "answerIndex": 2,
+    "reason": "Vertical Sun rays concentrate heat (as in the Tropical Zone), whereas slanted rays are weak (pp. 96–97)."
+  },
+  {
+    "id": "c4_science_ch7_8_q171",
+    "qNum": 171,
+    "question": "Because Pakistan lies mainly in the Temperate Zone, it experiences:",
+    "options": [
+      "Permanent polar ice year-round",
+      "Distinct seasons (summer, winter, spring, autumn)",
+      "Only one unchanging freezing season",
+      "Vertical Sun rays every single day"
+    ],
+    "answerIndex": 1,
+    "reason": "Temperate-zone regions experience moderate/seasonal variations between summer and winter (pp. 96, 99)."
+  },
+  {
+    "id": "c4_science_ch7_8_q172",
+    "qNum": 172,
+    "question": "How many Polar Zones are shown on the Earth diagram on p. 96 and p. 99?",
+    "options": [
+      "Two (around the North Pole and South Pole)",
+      "Three",
+      "Four",
+      "One (at the North Pole only)"
+    ],
+    "answerIndex": 0,
+    "reason": "Both the North Pole and South Pole caps form the Polar Zone (pp. 96–97, 99)."
+  },
+  {
+    "id": "c4_science_ch7_8_q173",
+    "qNum": 173,
+    "question": "Which zone has a climate that is neither extremely hot like the Tropical Zone nor extremely cold like the Polar Zone?",
+    "options": [
+      "Arctic Zone",
+      "Polar Zone",
+      "Equatorial Zone",
+      "Temperate Zone"
+    ],
+    "answerIndex": 3,
+    "reason": "The Temperate Zone lies between Tropical and Polar and has a mild climate (p. 96)."
+  },
+  {
+    "id": "c4_science_ch7_8_q174",
+    "qNum": 174,
+    "question": "What is the relation between climate and the height from sea level?",
+    "options": [
+      "With the rise of height from sea level, the climate becomes hotter and winter disappears",
+      "Height from sea level has no effect on climate",
+      "With the rise of height from sea level, the climate becomes cooler and the duration of winter season increases",
+      "Higher places always have mild coastal climates"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim Interesting Information (p. 97): 'With the rise of height from the sea level, the climate becomes cooler and the duration of winter season increases.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q175",
+    "qNum": 175,
+    "question": "In winter, the temperature of Skardu (Gilgit Baltistan) is below 0°C while the temperature of Karachi is mild. Why is it so?",
+    "options": [
+      "Skardu is located on the Equator",
+      "Skardu is at high altitude far from the sea (cooler, longer winter), whereas Karachi is at sea level beside the Arabian Sea (water body keeps climate mild)",
+      "Karachi has no wind or clouds",
+      "Karachi is at a higher altitude than Skardu"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 97 Interesting Information: water bodies make adjacent land mild (Karachi), while high altitude makes climate cooler (Skardu)."
+  },
+  {
+    "id": "c4_science_ch7_8_q176",
+    "qNum": 176,
+    "question": "As you climb higher up a mountain above sea level, what happens to the duration of the winter season?",
+    "options": [
+      "It increases",
+      "It turns into summer",
+      "It decreases to zero",
+      "It stays exactly the same"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 97: 'With the rise of height from the sea level, the climate becomes cooler and the duration of winter season increases.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q177",
+    "qNum": 177,
+    "question": "Which geographical feature keeps Karachi's winter climate mild compared to inland high-altitude cities?",
+    "options": [
+      "High mountain glaciers surrounding Karachi",
+      "Its position in the Polar Zone",
+      "Lack of sunlight in Sindh",
+      "Its location beside a large water body (the Arabian Sea) and low elevation at sea level"
+    ],
+    "answerIndex": 3,
+    "reason": "Water bodies make the climate of adjacent land areas mild (p. 97)."
+  },
+  {
+    "id": "c4_science_ch7_8_q178",
+    "qNum": 178,
+    "question": "According to 'Interesting Information', water bodies make the climate of adjacent land areas:",
+    "options": [
+      "Extremely dry",
+      "Desert-like",
+      "Mild",
+      "Extremely cold"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim Interesting Information (p. 97): 'Waterbodies make the climate of the adjacent land areas mild.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q179",
+    "qNum": 179,
+    "question": "Why is the minimum temperature at K-2 peak (-51°C) much colder than Quetta (-18°C)?",
+    "options": [
+      "K-2 peak receives vertical Sun rays",
+      "K-2 peak is at a much greater height above sea level",
+      "K-2 peak is closer to the Arabian Sea",
+      "Quetta is in the Polar Zone"
+    ],
+    "answerIndex": 1,
+    "reason": "Higher height from sea level makes the climate dramatically cooler (p. 97)."
+  },
+  {
+    "id": "c4_science_ch7_8_q180",
+    "qNum": 180,
+    "question": "Families travel from hot plains to hilly areas (like Murree, Naran, or Swat) in summer mainly because:",
+    "options": [
+      "Higher altitude makes hilly areas cooler and pleasant",
+      "Hilly areas are closer to the Equator",
+      "Hilly areas have higher air pressure",
+      "Hilly areas have no rainfall"
+    ],
+    "answerIndex": 0,
+    "reason": "Rising height above sea level cools the climate (pp. 93, 97)."
+  },
+  {
+    "id": "c4_science_ch7_8_q181",
+    "qNum": 181,
+    "question": "Atmospheric pressure at low-altitude Peshawar is ______ than at high-altitude Murree (ETEA CT 2022 #46):",
+    "options": [
+      "Equal",
+      "Zero",
+      "Less",
+      "Greater"
+    ],
+    "answerIndex": 3,
+    "reason": "ETEA CT Bannu & Kohat 2022 #46: Atmospheric pressure is greater at lower altitude (Peshawar) than at higher altitude (Murree)."
+  },
+  {
+    "id": "c4_science_ch7_8_q182",
+    "qNum": 182,
+    "question": "Between a coastal town beside the sea and a high-altitude mountain town, which one will have a milder winter?",
+    "options": [
+      "Neither is affected by location",
+      "The high-altitude mountain town",
+      "The coastal town beside the sea",
+      "Both will be below -18°C"
+    ],
+    "answerIndex": 2,
+    "reason": "Water bodies moderate adjacent land to keep it mild, while high altitude brings cold, long winters (p. 97)."
+  },
+  {
+    "id": "c4_science_ch7_8_q183",
+    "qNum": 183,
+    "question": "Which statement correctly links altitude and climate?",
+    "options": [
+      "Higher altitude → hotter climate and shorter winter",
+      "Higher altitude → cooler climate and longer winter",
+      "Lower altitude → colder climate and longer winter",
+      "Altitude only affects rainfall, never temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 97: Rising height above sea level causes cooler climate and longer winters."
+  },
+  {
+    "id": "c4_science_ch7_8_q184",
+    "qNum": 184,
+    "question": "Skardu, cited in Exercise Q3.iii for having below-zero winter temperatures, is a city in:",
+    "options": [
+      "Gilgit Baltistan",
+      "Balochistan",
+      "Punjab",
+      "Sindh"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise Q3.iii (p. 99) explicitly identifies Skardu as 'a city of Gilgit Baltistan'."
+  },
+  {
+    "id": "c4_science_ch7_8_q185",
+    "qNum": 185,
+    "question": "Due to the smoke and gases emitted from factories and vehicles, the average temperature of the Earth is:",
+    "options": [
+      "increasing.",
+      "decreasing.",
+      "not affected.",
+      "sometime increasing and sometime decreasing."
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Exercise Q1.iv (p. 98): Smoke and gases from factories and vehicles increase Earth's average temperature (p. 97)."
+  },
+  {
+    "id": "c4_science_ch7_8_q186",
+    "qNum": 186,
+    "question": "In Activity 8.2, which four climate labels are matched to the four landscape pictures (green meadow, snowy mountains, sand dunes, cracked earth)?",
+    "options": [
+      "Tropical, polar, ocean, and river",
+      "Windy, thunder, hailing, and drizzling",
+      "Mild, snow, desert, and dry",
+      "Renewable, fossil, mineral, and soil"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 8.2 (p. 97): 'Identify the climate (dry, mild, desert and snow) in the following pictures.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q187",
+    "qNum": 187,
+    "question": "The increase in the average temperature of the Earth caused by heat, smoke, and gases from factories and vehicles is called:",
+    "options": [
+      "Precipitation",
+      "Global warming",
+      "Recycling",
+      "Meteorology"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 97 & ETEA PET 2025 #94: Increase in Earth's average temperature is called global warming."
+  },
+  {
+    "id": "c4_science_ch7_8_q188",
+    "qNum": 188,
+    "question": "In Activity 8.2, the picture of cracked, parched soil with no vegetation represents which climate?",
+    "options": [
+      "Rain with thunder",
+      "Mild",
+      "Snow",
+      "Dry"
+    ],
+    "answerIndex": 3,
+    "reason": "Cracked parched ground illustrates a dry climate, whereas sand dunes show desert and green flowers show mild (p. 97)."
+  },
+  {
+    "id": "c4_science_ch7_8_q189",
+    "qNum": 189,
+    "question": "Which human sources are explicitly named on p. 97 as releasing heat, smoke, and gases that cause global warming?",
+    "options": [
+      "Rain gauges and thermometers",
+      "Ocean currents and glaciers",
+      "Wind turbines and solar panels",
+      "Factories, vehicles, and other human activities"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim (p. 97): 'The heat, smoke and gases released from factories, vehicles and other human activities...'"
+  },
+  {
+    "id": "c4_science_ch7_8_q190",
+    "qNum": 190,
+    "question": "According to p. 97, global warming is very harmful for:",
+    "options": [
+      "Only underground minerals",
+      "Only the Moon's surface",
+      "Climate and life on land and in water",
+      "Only factory chimneys"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim (p. 97): 'Global warming is very harmful for climate and life on land and in water.'"
+  },
+  {
+    "id": "c4_science_ch7_8_q191",
+    "qNum": 191,
+    "question": "How many degree(s) has the global average temperature increased in the last 100 years (ETEA PET 2025 #94 & CT CBT 2025 #20)?",
+    "options": [
+      "12°C",
+      "1°C",
+      "5°C",
+      "10°C"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA PET 2025 #94 & CT CBT 2025 #20 key: Global average temperature has increased by about 1°C in the last 100 years."
+  },
+  {
+    "id": "c4_science_ch7_8_q192",
+    "qNum": 192,
+    "question": "The process in which atmospheric gases trap heat and increase Earth's temperature is called (ETEA PST 2025 #52):",
+    "options": [
+      "Greenhouse Effect",
+      "Photosynthesis",
+      "Ozone Depletion",
+      "Solar Flaring"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA PST Bannu/D.I. Khan 2025 #52: Greenhouse effect traps heat and drives global warming (linked to p. 97)."
+  },
+  {
+    "id": "c4_science_ch7_8_q193",
+    "qNum": 193,
+    "question": "Which phenomenon does NOT lead to global warming (ETEA CT 2022 #22)?",
+    "options": [
+      "Increase of CO₂ concentration in air",
+      "Burning fossil fuels",
+      "Greenhouse effect",
+      "Photosynthesis"
+    ],
+    "answerIndex": 3,
+    "reason": "ETEA CT Bannu & Kohat 2022 #22: Photosynthesis absorbs CO₂ rather than causing global warming."
+  },
+  {
+    "id": "c4_science_ch7_8_q194",
+    "qNum": 194,
+    "question": "Which action would BEST help slow down global warming?",
+    "options": [
+      "Burning more coal and diesel",
+      "Increasing smoke from factories and vehicles",
+      "Planting trees and switching from fossil fuels to solar and wind energy",
+      "Cutting down remaining forests"
+    ],
+    "answerIndex": 2,
+    "reason": "Planting trees and using clean renewable energy reduce heat-trapping smoke and gases (pp. 89, 97)."
+  },
+  {
+    "id": "c4_science_ch7_8_q195",
+    "qNum": 195,
+    "question": "In Activity 8.2, which landscape picture represents a 'mild' climate?",
+    "options": [
+      "Snow-covered mountain peaks",
+      "Green meadow with blooming flowers under soft clouds",
+      "Endless sand dunes",
+      "Cracked parched mud"
+    ],
+    "answerIndex": 1,
+    "reason": "The top-left picture of green grass and flowers under gentle clouds represents a mild climate (p. 97)."
+  },
+  {
+    "id": "c4_science_ch7_8_q196",
+    "qNum": 196,
+    "question": "Does the Moon have storms, rains, and snowfall like our Earth (Investigate Q4, p. 99)?",
+    "options": [
+      "No — the Moon has no atmosphere (air) or liquid water, so it has no rain, storms, snowfall, or Earth-like weather",
+      "Yes — the Moon has hurricanes every week",
+      "Only during the Polar Zone winter",
+      "Yes — the Moon has daily monsoon rains and snow"
+    ],
+    "answerIndex": 0,
+    "reason": "Weather requires an atmosphere and water vapour; because the Moon lacks both, it has no storms, rain, or snowfall (p. 99)."
+  },
+  {
+    "id": "c4_science_ch7_8_q197",
+    "qNum": 197,
+    "question": "Why can clouds, rain, and wind NEVER form on the Moon?",
+    "options": [
+      "Because the Moon is larger than the Earth",
+      "Because the Moon receives no sunlight",
+      "Because the Moon is made of ice",
+      "Because the Moon has no atmosphere (air) and no liquid water"
+    ],
+    "answerIndex": 3,
+    "reason": "Without air (atmosphere) and water, clouds, wind, and precipitation cannot occur (pp. 94, 99)."
+  },
+  {
+    "id": "c4_science_ch7_8_q198",
+    "qNum": 198,
+    "question": "How does the Moon's surface environment differ from Earth's climate?",
+    "options": [
+      "The Moon has three climate zones with mild oceans",
+      "Earth has no atmosphere while the Moon has thick clouds",
+      "Earth has an atmosphere that produces weather and moderates temperatures, whereas the airless Moon has no weather and extreme temperature swings",
+      "Both Earth and the Moon experience identical rainfall"
+    ],
+    "answerIndex": 2,
+    "reason": "Earth's atmosphere supports weather and moderates heat; the airless Moon has no weather and extreme hot/cold swings (p. 99)."
+  }
+]
