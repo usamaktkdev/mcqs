@@ -1,0 +1,2953 @@
+[
+  {
+    "id": "c4_science_ch3_4_q1",
+    "qNum": 1,
+    "question": "What kind of food should we eat to stay healthy?",
+    "options": [
+      "Only sweets and sugary drinks",
+      "Only raw vegetables without grains or milk",
+      "A balanced diet containing proper quantities from all food groups",
+      "Only meat and fried foods every day"
+    ],
+    "answerIndex": 2,
+    "reason": "A balanced diet with proper quantities of all food groups keeps the body healthy and energetic (pp. 32, 37–38)."
+  },
+  {
+    "id": "c4_science_ch3_4_q2",
+    "qNum": 2,
+    "question": "If our body temperature increases from 98.6°F to 101°F then it's cause is:",
+    "options": [
+      "hot weather",
+      "fever",
+      "sitting in the sun",
+      "sitting near fire"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.i keys (b) fever when body temperature crosses 98.6°F."
+  },
+  {
+    "id": "c4_science_ch3_4_q3",
+    "qNum": 3,
+    "question": "Which group lists three reasons of sickness mentioned in Chapter 3?",
+    "options": [
+      "Exercise, balanced diet, and clean water",
+      "Brushing teeth, sleeping 8 hours, and washing hands",
+      "Germs, shortage of healthy food, and pollution",
+      "Vaccination, wearing mask, and filtration"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 33 states causes of disease include germs, shortage of healthy food, and pollution."
+  },
+  {
+    "id": "c4_science_ch3_4_q4",
+    "qNum": 4,
+    "question": "What is a benefit of coughing?",
+    "options": [
+      "It removes obstruction of the windpipe such as mucus",
+      "It kills bacteria inside the stomach",
+      "It cools down body temperature directly",
+      "It lowers high blood sugar in diabetes"
+    ],
+    "answerIndex": 0,
+    "reason": "Do you know? #4 (p. 33): coughing removes obstruction of the windpipe such as mucus."
+  },
+  {
+    "id": "c4_science_ch3_4_q5",
+    "qNum": 5,
+    "question": "Why do we do regular exercise such as walking, running, and playing?",
+    "options": [
+      "To remain fit and maintain good health",
+      "To make contagious diseases non-contagious",
+      "To increase body temperature above 98.6°F",
+      "To replace the need for clean drinking water"
+    ],
+    "answerIndex": 0,
+    "reason": "Regular exercise like walking, running, and playing keeps the body fit (pp. 32, 37)."
+  },
+  {
+    "id": "c4_science_ch3_4_q6",
+    "qNum": 6,
+    "question": "Which statement about fever is CORRECT according to p. 33?",
+    "options": [
+      "Fever is a contagious bacterial disease",
+      "Fever occurs when body temperature drops below 37°C",
+      "Fever is not a disease, but a symptom of a disease",
+      "Fever is measured in kilograms"
+    ],
+    "answerIndex": 2,
+    "reason": "Do you know? #1 (p. 33) & ETEA CT 2025 #48: fever is a symptom of a disease, not a disease."
+  },
+  {
+    "id": "c4_science_ch3_4_q7",
+    "qNum": 7,
+    "question": "Which of the following is NOT listed as a cause of disease on p. 33?",
+    "options": [
+      "Shortage of healthy food",
+      "Regular physical exercise",
+      "Pollution",
+      "Germs"
+    ],
+    "answerIndex": 1,
+    "reason": "Germs, shortage of healthy food, and pollution cause disease; exercise promotes good health (pp. 33, 37)."
+  },
+  {
+    "id": "c4_science_ch3_4_q8",
+    "qNum": 8,
+    "question": "Cough is an instant response of our body caused by:",
+    "options": [
+      "Soreness and scratchiness of the throat",
+      "Uncontrolled cell division in the liver",
+      "Low water content in the blood",
+      "Lack of calcium in milk"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 33 defines cough as an instant response due to soreness and scratchiness of the throat."
+  },
+  {
+    "id": "c4_science_ch3_4_q9",
+    "qNum": 9,
+    "question": "What is the normal human body temperature on the Fahrenheit and Celsius scales?",
+    "options": [
+      "96.8°F or 35°C",
+      "100°F or 40°C",
+      "98.0°F or 32°C",
+      "98.6°F or 37°C"
+    ],
+    "answerIndex": 3,
+    "reason": "Normal human body temperature is 98.6°F or 37°C (p. 33, Key Point 1)."
+  },
+  {
+    "id": "c4_science_ch3_4_q10",
+    "qNum": 10,
+    "question": "Which instrument is used to measure human body temperature?",
+    "options": [
+      "Stethoscope",
+      "Hygrometer",
+      "Clinical thermometer",
+      "Barometer"
+    ],
+    "answerIndex": 2,
+    "reason": "Do you know? #3 (p. 33): human body temperature is measured by a clinical thermometer."
+  },
+  {
+    "id": "c4_science_ch3_4_q11",
+    "qNum": 11,
+    "question": "According to p. 33, the body temperature of humans is commonly measured in degree Fahrenheit, written as:",
+    "options": [
+      "°N",
+      "°F",
+      "°K",
+      "°M"
+    ],
+    "answerIndex": 1,
+    "reason": "Do you know? #2 (p. 33): degree Fahrenheit is written as °F."
+  },
+  {
+    "id": "c4_science_ch3_4_q12",
+    "qNum": 12,
+    "question": "How are viruses and bacteria present in the nose expelled out of the body?",
+    "options": [
+      "Due to sneezing",
+      "Due to sleeping",
+      "Due to drinking milk",
+      "Due to brushing teeth"
+    ],
+    "answerIndex": 0,
+    "reason": "Do you know? #5 (p. 33): viruses and bacteria present in the nose are expelled out due to sneezing."
+  },
+  {
+    "id": "c4_science_ch3_4_q13",
+    "qNum": 13,
+    "question": "Which one of the following is described as BOTH a disease and a symptom of a disease?",
+    "options": [
+      "Diabetes",
+      "Polio",
+      "Fever",
+      "Flu"
+    ],
+    "answerIndex": 3,
+    "reason": "Do you know? #6 (p. 33): flu is a disease as well as a symptom of a disease."
+  },
+  {
+    "id": "c4_science_ch3_4_q14",
+    "qNum": 14,
+    "question": "Why is pure drinking water essential for human life?",
+    "options": [
+      "It increases body temperature to 101°F",
+      "It replaces all proteins and grains in the diet",
+      "It prevents water-borne diseases and helps blood circulate oxygen and food",
+      "It turns contagious diseases into immunity"
+    ],
+    "answerIndex": 2,
+    "reason": "Pure water supports blood circulation of oxygen/food and prevents cholera, typhoid, and hepatitis (p. 39)."
+  },
+  {
+    "id": "c4_science_ch3_4_q15",
+    "qNum": 15,
+    "question": "A child's clinical thermometer reads 39°C (102.2°F). This reading indicates:",
+    "options": [
+      "Normal healthy body temperature",
+      "Fever, because body temperature has crossed 37°C / 98.6°F",
+      "A shortage of salt in the stomach",
+      "A normal cooling response after exercise"
+    ],
+    "answerIndex": 1,
+    "reason": "Any temperature above 37°C (98.6°F) indicates fever (p. 33)."
+  },
+  {
+    "id": "c4_science_ch3_4_q16",
+    "qNum": 16,
+    "question": "Observing symptoms such as fever, cough, and flu is primarily important in order to:",
+    "options": [
+      "Diagnose a disease",
+      "Avoid drinking clean water",
+      "Replace vaccination",
+      "Increase the spread of germs"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 33 states it is important to observe the symptoms of a disease to diagnose it."
+  },
+  {
+    "id": "c4_science_ch3_4_q17",
+    "qNum": 17,
+    "question": "Compare the protective roles of coughing and sneezing:",
+    "options": [
+      "Coughing prevents polio; sneezing prevents cancer",
+      "Coughing expels germs from the stomach; sneezing clears the liver",
+      "Both coughing and sneezing lower blood sugar",
+      "Coughing clears mucus/obstruction from the windpipe; sneezing expels viruses and bacteria from the nose"
+    ],
+    "answerIndex": 3,
+    "reason": "Do you know? #4 & #5 (p. 33) contrast windpipe mucus removal (coughing) and nasal germ expulsion (sneezing)."
+  },
+  {
+    "id": "c4_science_ch3_4_q18",
+    "qNum": 18,
+    "question": "If any one of your class fellow suffers from flu, why do teachers advise him/her to take rest at home?",
+    "options": [
+      "Because flu is a non-contagious disease",
+      "Because flu is caused only by sitting in the sun",
+      "So that other children may not get flu, as it is transmitted from one child to another",
+      "Because resting at home cures polio permanently"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 33 explains teachers advise rest at home so other children do not catch contagious flu."
+  },
+  {
+    "id": "c4_science_ch3_4_q19",
+    "qNum": 19,
+    "question": "What is the cause of polio?",
+    "options": [
+      "Bacteria",
+      "Virus",
+      "House fly",
+      "Mosquito"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.iv: Polio is caused by a virus (pp. 34, 42)."
+  },
+  {
+    "id": "c4_science_ch3_4_q20",
+    "qNum": 20,
+    "question": "What is the main difference between contagious and non-contagious diseases?",
+    "options": [
+      "Contagious diseases are always caused by lack of sleep",
+      "Contagious diseases can be transmitted from one person to another, whereas non-contagious diseases cannot",
+      "Contagious diseases affect only plants, whereas non\u0002 contagious affect animals",
+      "Non-contagious diseases spread by coughing, whereas contagious do not"
+    ],
+    "answerIndex": 1,
+    "reason": "Contagious diseases transmit person to person; non\u0002 contagious diseases do not (p. 34)."
+  },
+  {
+    "id": "c4_science_ch3_4_q21",
+    "qNum": 21,
+    "question": "A disease that can be transmitted from one person to another is called a:",
+    "options": [
+      "Non-contagious disease",
+      "Deficiency symptom",
+      "Hereditary trait",
+      "Contagious disease"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 34 defines contagious disease as one transmitted from one person to another."
+  },
+  {
+    "id": "c4_science_ch3_4_q22",
+    "qNum": 22,
+    "question": "In which parts of the human body does the polio virus remain present, and what permanent damage can it cause?",
+    "options": [
+      "Liver and skin; causes high blood sugar",
+      "Eyes and kidneys; causes throat soreness",
+      "Throat and intestine; paralyses the legs permanently",
+      "Lungs and heart; causes runny nose only"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 34: polio virus remains in the throat and intestine and paralyses the legs permanently."
+  },
+  {
+    "id": "c4_science_ch3_4_q23",
+    "qNum": 23,
+    "question": "Which of the following groups contains ONLY contagious diseases listed in Chapter 3?",
+    "options": [
+      "TB, hepatitis, diabetes, cancer",
+      "Flu, polio, TB, hepatitis, COVID-19",
+      "Diabetes, cancer, flu, polio",
+      "Cancer, diabetes, fever, cough"
+    ],
+    "answerIndex": 1,
+    "reason": "Flu, polio, TB, hepatitis, and COVID-19 are contagious; diabetes and cancer are non-contagious (p. 34)."
+  },
+  {
+    "id": "c4_science_ch3_4_q24",
+    "qNum": 24,
+    "question": "Tuberculosis (TB) is caused by a germ called ____ and usually affects the ____.",
+    "options": [
+      "Bacteria; lungs",
+      "Virus; liver",
+      "Fungus; kidneys",
+      "Virus; legs"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 34: TB is caused by bacteria and usually affects the lungs."
+  },
+  {
+    "id": "c4_science_ch3_4_q25",
+    "qNum": 25,
+    "question": "The inflammatory condition of the liver is called:",
+    "options": [
+      "Diabetes",
+      "Polio",
+      "Tuberculosis",
+      "Hepatitis"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 34: the inflammatory condition of the liver is called hepatitis."
+  },
+  {
+    "id": "c4_science_ch3_4_q26",
+    "qNum": 26,
+    "question": "Through which routes are hepatitis germs transmitted according to p. 34?",
+    "options": [
+      "Touching dry clothes only",
+      "Conversation and sunlight only",
+      "Polluted water, food, or blood",
+      "Mosquito bites only"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 34: germs of hepatitis are transmitted through polluted water, food, or blood."
+  },
+  {
+    "id": "c4_science_ch3_4_q27",
+    "qNum": 27,
+    "question": "COVID-19 is caused by ____ and spread worldwide in ____ through social contacts and respiration.",
+    "options": [
+      "Bacteria; 2015–2016",
+      "Corona virus; 2019–2020",
+      "Polio virus; 2010–2011",
+      "Fungus; 2019–2020"
+    ],
+    "answerIndex": 1,
+    "reason": "Interesting Information (p. 34): COVID-19 is caused by corona virus, affected the world in 2019–2020 via social contacts and respiration."
+  },
+  {
+    "id": "c4_science_ch3_4_q28",
+    "qNum": 28,
+    "question": "Which of the following is NOT a contagious disease?",
+    "options": [
+      "Diabetes",
+      "Hepatitis",
+      "Polio",
+      "Tuberculosis (TB)"
+    ],
+    "answerIndex": 0,
+    "reason": "Diabetes is a non-contagious disease (p. 34)."
+  },
+  {
+    "id": "c4_science_ch3_4_q29",
+    "qNum": 29,
+    "question": "What are the typical complaints of a flu patient mentioned on p. 34?",
+    "options": [
+      "Inflammation of the liver only",
+      "Permanent leg paralysis",
+      "Excess urination and weight loss",
+      "Congested or runny nose and headache"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 34 states a flu patient complains about congested or runny nose and headache."
+  },
+  {
+    "id": "c4_science_ch3_4_q30",
+    "qNum": 30,
+    "question": "How is the polio virus transmitted from one person to another?",
+    "options": [
+      "Through blood transfusion only",
+      "Through mosquito bites",
+      "Through food, water, and air",
+      "It cannot be transmitted"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 34: polio virus is transmitted through food, water, and air, and has no treatment."
+  },
+  {
+    "id": "c4_science_ch3_4_q31",
+    "qNum": 31,
+    "question": "Which statement about TB, flu, and COVID-19 transmission is TRUE?",
+    "options": [
+      "None of them affect the lungs",
+      "All three spread through coughing, sneezing, using articles of the affected person, and conversation",
+      "All three are non-contagious",
+      "All three spread only through polluted river water"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 34 lists coughing, sneezing, use of affected person's articles, and conversation for TB, flu, and COVID-19."
+  },
+  {
+    "id": "c4_science_ch3_4_q32",
+    "qNum": 32,
+    "question": "Which contagious disease on p. 34 explicitly has NO treatment once contracted, making prevention by drops essential?",
+    "options": [
+      "Polio",
+      "Fever",
+      "Flu",
+      "Cough"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 34 states 'There is no treatment of this disease' for polio."
+  },
+  {
+    "id": "c4_science_ch3_4_q33",
+    "qNum": 33,
+    "question": "Match the disease to its causative germ: TB vs. Polio vs. COVID-19.",
+    "options": [
+      "TB = virus; Polio = bacteria; COVID-19 = bacteria",
+      "All three are caused by bacteria",
+      "TB = fungus; Polio = virus; COVID-19 = bacteria",
+      "TB = bacteria; Polio = virus; COVID-19 = virus"
+    ],
+    "answerIndex": 3,
+    "reason": "TB is bacterial; Polio and COVID-19 are viral (p. 34)."
+  },
+  {
+    "id": "c4_science_ch3_4_q34",
+    "qNum": 34,
+    "question": "Which major cancer hospital of Pakistan listed on p. 34 is located in Islamabad?",
+    "options": [
+      "Kiran",
+      "Baitulskoon",
+      "Nori",
+      "Inmol"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 34 Interesting Information: Nori is in Islamabad."
+  },
+  {
+    "id": "c4_science_ch3_4_q35",
+    "qNum": 35,
+    "question": "Inmol cancer hospital is located in which city of Pakistan?",
+    "options": [
+      "Islamabad",
+      "Lahore",
+      "Karachi",
+      "Peshawar"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 34 Interesting Information & caption: Inmol, Lahore."
+  },
+  {
+    "id": "c4_science_ch3_4_q36",
+    "qNum": 36,
+    "question": "Which two cancer hospitals listed on p. 34 are located in Karachi (besides Shaukat Khanum)?",
+    "options": [
+      "Kiran and Baitulskoon",
+      "Nori and Inmol",
+      "Inmol and Kiran",
+      "Nori and Baitulskoon"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 34 lists Kiran (Karachi) and Baitulskoon (Karachi)."
+  },
+  {
+    "id": "c4_science_ch3_4_q37",
+    "qNum": 37,
+    "question": "Shaukat Khanum Memorial Hospital has branches listed on p. 34 in which three cities?",
+    "options": [
+      "Peshawar, Mardan, and Swat",
+      "Lahore, Islamabad, and Faisalabad",
+      "Islamabad, Quetta, and Multan",
+      "Lahore, Peshawar, and Karachi"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 34 lists Shaukat Khanum Memorial Hospital (Lahore, Peshawar, Karachi)."
+  },
+  {
+    "id": "c4_science_ch3_4_q38",
+    "qNum": 38,
+    "question": "Which hospital-city pairing from p. 34 is INCORRECT?",
+    "options": [
+      "Baitulskoon — Karachi",
+      "Nori — Islamabad",
+      "Kiran — Islamabad",
+      "Inmol — Lahore"
+    ],
+    "answerIndex": 2,
+    "reason": "Kiran is in Karachi, not Islamabad (p. 34)."
+  },
+  {
+    "id": "c4_science_ch3_4_q39",
+    "qNum": 39,
+    "question": "In diabetes, which substance increases to a high level in the blood?",
+    "options": [
+      "Oxygen",
+      "Sugar",
+      "Calcium",
+      "Chlorine"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 34: in diabetes, the sugar level becomes high in the blood."
+  },
+  {
+    "id": "c4_science_ch3_4_q40",
+    "qNum": 40,
+    "question": "Which of the following is NOT listed as a common symptom of diabetes on p. 34?",
+    "options": [
+      "Permanent paralysis of the legs",
+      "Excess urination",
+      "Extreme fatigue and weight loss",
+      "Feeling very thirsty and hungry"
+    ],
+    "answerIndex": 0,
+    "reason": "Permanent leg paralysis is caused by polio; thirst, hunger, excess urination, fatigue, and weight loss are diabetes symptoms (p. 34)."
+  },
+  {
+    "id": "c4_science_ch3_4_q41",
+    "qNum": 41,
+    "question": "Which three body organs are specifically named on p. 34 as affected by diabetes?",
+    "options": [
+      "Windpipe, ears, and tongue",
+      "Lungs, throat, and nose",
+      "Teeth, nails, and hair",
+      "Heart, kidneys, and eyes"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 34: diabetes affects body organs such as heart, kidneys, and eyes."
+  },
+  {
+    "id": "c4_science_ch3_4_q42",
+    "qNum": 42,
+    "question": "An uncontrolled increase in the number of cells of an affected organ occurs in:",
+    "options": [
+      "Diabetes",
+      "Flu",
+      "Cancer",
+      "Hepatitis"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 34: in cancer, there is an uncontrolled increase in the number of cells of the affected organ."
+  },
+  {
+    "id": "c4_science_ch3_4_q43",
+    "qNum": 43,
+    "question": "According to p. 34, cancer can occur in any part of the body, including:",
+    "options": [
+      "Only the legs",
+      "Liver, stomach, intestine, and blood",
+      "Only the teeth",
+      "Only the nose and throat"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 34 lists liver, stomach, intestine, and blood as examples where cancer can occur."
+  },
+  {
+    "id": "c4_science_ch3_4_q44",
+    "qNum": 44,
+    "question": "It is necessary for the prevention from contagious disease:",
+    "options": [
+      "Wearing mask, washing hand, vaccination.",
+      "Wearing mask, washing hand sitting in the sun.",
+      "Washing hands, sitting in the sun, sleeping more.",
+      "Vaccination, washing hand, not sitting in the sun."
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Exercise Q1.v: (a) Wearing mask, washing hand, vaccination (pp. 35–36, 42)."
+  },
+  {
+    "id": "c4_science_ch3_4_q45",
+    "qNum": 45,
+    "question": "Which action does NOT help prevent the spread of contagious diseases?",
+    "options": [
+      "Sitting in the sun instead of getting vaccinated",
+      "Washing hands with soap for at least 20 seconds",
+      "Wearing a mask over nose and mouth",
+      "Getting vaccinated on time"
+    ],
+    "answerIndex": 0,
+    "reason": "The three preventive measures are washing hands, wearing a mask, and vaccination (pp. 35–36)."
+  },
+  {
+    "id": "c4_science_ch3_4_q46",
+    "qNum": 46,
+    "question": "For at least how many seconds should we wash our hands properly with soap?",
+    "options": [
+      "10 seconds",
+      "2 minutes",
+      "20 seconds",
+      "5 seconds"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 35: wash your hands properly for at least 20 seconds with soap."
+  },
+  {
+    "id": "c4_science_ch3_4_q47",
+    "qNum": 47,
+    "question": "Global Hand Washing Day is celebrated every year on:",
+    "options": [
+      "14th August",
+      "15th October",
+      "22nd March",
+      "22nd April"
+    ],
+    "answerIndex": 1,
+    "reason": "Do you know? (p. 35): Global hand washing day is celebrated on 15th October of every year."
+  },
+  {
+    "id": "c4_science_ch3_4_q48",
+    "qNum": 48,
+    "question": "In the 'Seven Steps for Hand Wash' on p. 35, what is Step 1 and what is Step 7?",
+    "options": [
+      "Step 1: Rub hands palm to palm with water; Step 7: Rub both wrists in a rotating manner, rinse and dry thoroughly",
+      "Step 1: Rub wrists; Step 7: Rub palms together",
+      "Step 1: Rub fingertips; Step 7: Rub thumbs",
+      "Step 1: Dry hands; Step 7: Apply water"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 35 lists Step 1 (palm to palm with water) through Step 7 (wrists in rotating manner, rinse and dry)."
+  },
+  {
+    "id": "c4_science_ch3_4_q49",
+    "qNum": 49,
+    "question": "When should we wash our hands with soap according to p. 35?",
+    "options": [
+      "Only when hands look muddy",
+      "Only before going to sleep",
+      "Only once a week",
+      "Before and after meals, and after using the toilet"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 35: wash hands before and after meals and after using the toilet."
+  },
+  {
+    "id": "c4_science_ch3_4_q50",
+    "qNum": 50,
+    "question": "In the Seven Steps for Hand Wash, which step comes immediately after 'Rub the back of both hands' (Step 2)?",
+    "options": [
+      "Step 7: Rub both wrists",
+      "Step 5: Rub thumb in a rotating manner",
+      "Step 3: Palm to palm with the fingers interlocked",
+      "Step 6: Rub fingertips into opposite palm"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 35: Step 2 is back of both hands, followed by Step 3 (palm to palm with fingers interlocked)."
+  },
+  {
+    "id": "c4_science_ch3_4_q51",
+    "qNum": 51,
+    "question": "Which step of hand washing specifically cleans the fingertips by rubbing them into the palm of the opposite hand?",
+    "options": [
+      "Step 1",
+      "Step 6",
+      "Step 2",
+      "Step 4"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 35: Step 6 is 'Rub the finger tips into palm of your opposite hand. Repeat for both hands.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q52",
+    "qNum": 52,
+    "question": "What are the benefits of wearing a mask?",
+    "options": [
+      "It protects the nose and mouth so germs cannot enter the body",
+      "It purifies turbid drinking water",
+      "It lowers normal body temperature below 37°C",
+      "It supplies extra calcium to the bones"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 36: a mask protects the nose and mouth from the environment so germs cannot enter."
+  },
+  {
+    "id": "c4_science_ch3_4_q53",
+    "qNum": 53,
+    "question": "If you have flu then what you will do to save yourself and others?",
+    "options": [
+      "will exercise",
+      "will sleep for more time",
+      "will sit in the sun",
+      "will wear mask"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Exercise Q1.iii: (d) will wear mask (p. 42)."
+  },
+  {
+    "id": "c4_science_ch3_4_q54",
+    "qNum": 54,
+    "question": "How does vaccination save us from diseases?",
+    "options": [
+      "It washes germs off the skin with soap",
+      "It removes solid particles from drinking water",
+      "It increases blood sugar level to fight germs",
+      "Weak or dead germs are introduced into the body so antibodies are produced in the blood and immunity develops"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 36: weak or dead germs trigger antibody production in blood, developing immunity."
+  },
+  {
+    "id": "c4_science_ch3_4_q55",
+    "qNum": 55,
+    "question": "Which practice is WRONG when using a face mask according to p. 36?",
+    "options": [
+      "Disposing of a used mask properly",
+      "Reusing a used mask instead of disposing of it properly",
+      "Wearing a mask when you have flu",
+      "Covering both nose and mouth"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 36 warns: 'Do not use the used mask and dispose it off in a proper way.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q56",
+    "qNum": 56,
+    "question": "A student with flu wears a mask covering nose and mouth. This primarily prevents:",
+    "options": [
+      "Transmission of flu germs to other people during coughing, sneezing, or talking",
+      "Turbidity in drinking water",
+      "Diabetes and cancer",
+      "Tooth decay"
+    ],
+    "answerIndex": 0,
+    "reason": "Wearing a mask stops respiratory germs from entering or spreading via nose and mouth (pp. 34, 36)."
+  },
+  {
+    "id": "c4_science_ch3_4_q57",
+    "qNum": 57,
+    "question": "During vaccination, what is produced in the blood to fight the disease?",
+    "options": [
+      "Mucus",
+      "Sugar",
+      "Calcium",
+      "Antibodies"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 36: antibodies are produced in the blood to fight the disease and develop immunity."
+  },
+  {
+    "id": "c4_science_ch3_4_q58",
+    "qNum": 58,
+    "question": "In the vaccination process, what is injected or administered into the body?",
+    "options": [
+      "Chlorine gas",
+      "Polluted water",
+      "Weak or dead germs of a disease",
+      "Active strong bacteria"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 36 & Key Point 5 (p. 41): weak or dead germs are administered through drops or injection."
+  },
+  {
+    "id": "c4_science_ch3_4_q59",
+    "qNum": 59,
+    "question": "Under the Government of Pakistan campaign, polio drops should be administered to children up to the age of:",
+    "options": [
+      "Fifteen (15) years",
+      "Five (5) years",
+      "Two (2) years",
+      "Ten (10) years"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 36: polio drops should be administered to children up to the age of five years."
+  },
+  {
+    "id": "c4_science_ch3_4_q60",
+    "qNum": 60,
+    "question": "Why has the Government of Pakistan launched a nationwide polio drops campaign?",
+    "options": [
+      "Because polio is a dangerous disease that may cause lifelong disability (leg paralysis) and has no treatment",
+      "Because polio is a non-contagious disease",
+      "Because polio drops replace a balanced diet",
+      "Because polio only affects adults over 40"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 34 & 36: polio causes lifelong disability/permanent leg paralysis and has no treatment, so drops prevent it."
+  },
+  {
+    "id": "c4_science_ch3_4_q61",
+    "qNum": 61,
+    "question": "Which two parts of the face must a mask protect from the environment?",
+    "options": [
+      "Forehead and chin",
+      "Cheeks and neck",
+      "Eyes and ears",
+      "Nose and mouth"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 36: 'Mask is a protection of your nose and mouth from environment.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q62",
+    "qNum": 62,
+    "question": "Key Point 5 states that vaccination improves ____ of the body and is given through ____.",
+    "options": [
+      "Filtration; boiling",
+      "Blood sugar; tablets only",
+      "Immunity; drops or injection",
+      "Temperature; exercise"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point 5 (p. 41): vaccination improves immunity by administering weak or dead germs through drops or injection."
+  },
+  {
+    "id": "c4_science_ch3_4_q63",
+    "qNum": 63,
+    "question": "What should we do for maintaining a good health?",
+    "options": [
+      "Eating only meat, sleeping 4 hours, and skipping exercise",
+      "Balanced diet, drinking clean water, regular exercise, brushing teeth twice daily, and getting enough sleep",
+      "Drinking turbid water and reusing masks",
+      "Avoiding grains and fruits"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 37 lists the 5 basic ways to maintain good health."
+  },
+  {
+    "id": "c4_science_ch3_4_q64",
+    "qNum": 64,
+    "question": "If you do not sleep at night then how will you feel in the morning?",
+    "options": [
+      "Tired, sluggish, and unable to concentrate properly",
+      "Immune to contagious diseases",
+      "Taller than children who sleep 8–10 hours",
+      "More energetic and healthier than after 9 hours of sleep"
+    ],
+    "answerIndex": 0,
+    "reason": "Sound and complete sleep (8–10 hours for children) is necessary to feel fresh and healthy (p. 37)."
+  },
+  {
+    "id": "c4_science_ch3_4_q65",
+    "qNum": 65,
+    "question": "While observing a home kitchen for disease-causing factors, which factor is MOST likely to spread disease?",
+    "options": [
+      "Storing clean fruits and vegetables properly",
+      "Boiling drinking water for 5–10 minutes",
+      "Washing hands with soap for 20 seconds",
+      "Uncovered food, dirty utensils, and unwashed hands"
+    ],
+    "answerIndex": 3,
+    "reason": "Uncovered food, flies, dirty water/utensils, and unwashed hands spread germs in a kitchen (p. 43)."
+  },
+  {
+    "id": "c4_science_ch3_4_q66",
+    "qNum": 66,
+    "question": "Which of the following is NOT one of the five basic ways of maintaining good health on p. 37?",
+    "options": [
+      "Balanced diet",
+      "Drinking clean water",
+      "Eating only one type of food every day",
+      "Brushing teeth twice a day"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 37 lists balanced diet, clean water, exercise, brushing teeth, and enough sleep."
+  },
+  {
+    "id": "c4_science_ch3_4_q67",
+    "qNum": 67,
+    "question": "How many hours must children sleep daily for sound and complete sleep?",
+    "options": [
+      "5 to 6 hours",
+      "8 to 10 hours",
+      "14 to 16 hours",
+      "3 to 4 hours"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 37: children must sleep 8 to 10 hours daily."
+  },
+  {
+    "id": "c4_science_ch3_4_q68",
+    "qNum": 68,
+    "question": "Which kitchen habit best prevents the spread of food- and water-borne diseases?",
+    "options": [
+      "Keeping food covered, washing hands with soap, and using clean/boiled water",
+      "Washing hands for 2 seconds without soap",
+      "Leaving garbage uncovered near cooked food",
+      "Drinking unfiltered canal water"
+    ],
+    "answerIndex": 0,
+    "reason": "Clean water, soap handwashing, and hygiene prevent germ spread (pp. 35, 39–40, 43)."
+  },
+  {
+    "id": "c4_science_ch3_4_q69",
+    "qNum": 69,
+    "question": "According to p. 37, when should you brush your teeth?",
+    "options": [
+      "Once a week after lunch",
+      "Only in the morning",
+      "Only after eating sweets",
+      "Twice a day: once in the morning after getting up and at night before going to sleep"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 37 (#4): brush teeth twice a day — morning after getting up and night before going to sleep."
+  },
+  {
+    "id": "c4_science_ch3_4_q70",
+    "qNum": 70,
+    "question": "Which three examples of regular exercise are explicitly given on p. 37?",
+    "options": [
+      "Boiling, filtering, and stirring",
+      "Coughing, sneezing, and resting",
+      "Walking, running, and playing",
+      "Sleeping, sitting, and reading"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 37 (#3): exercise regularly to remain fit, e.g., walking, running, and playing."
+  },
+  {
+    "id": "c4_science_ch3_4_q71",
+    "qNum": 71,
+    "question": "According to p. 37 (#2), most diseases are caused by:",
+    "options": [
+      "Walking and running",
+      "Drinking polluted water",
+      "Brushing teeth twice a day",
+      "Sleeping 8 to 10 hours"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 37 (#2): most of the diseases are caused by drinking polluted water."
+  },
+  {
+    "id": "c4_science_ch3_4_q72",
+    "qNum": 72,
+    "question": "Which statement about maintaining good health is INCORRECT?",
+    "options": [
+      "Children need only 4 hours of sleep daily",
+      "Regular exercise keeps us fit",
+      "Balanced diet includes milk, cereals, meat, vegetables, and fruits",
+      "Clean drinking water prevents many diseases"
+    ],
+    "answerIndex": 0,
+    "reason": "Children must sleep 8 to 10 hours daily, not 4 hours (p. 37)."
+  },
+  {
+    "id": "c4_science_ch3_4_q73",
+    "qNum": 73,
+    "question": "How many basic ways of maintaining good health are numbered on p. 37?",
+    "options": [
+      "7",
+      "9",
+      "3",
+      "5"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 37 numbers 5 basic ways: balanced diet, clean water, exercise, brushing teeth, getting enough sleep."
+  },
+  {
+    "id": "c4_science_ch3_4_q74",
+    "qNum": 74,
+    "question": "A student sleeps 9 hours, brushes teeth morning and night, drinks boiled water, and eats all four food groups, but never exercises. Which healthy habit from p. 37 is missing?",
+    "options": [
+      "Drinking clean water",
+      "Balanced diet",
+      "Regular exercise (walking, running, playing)",
+      "Getting enough sleep"
+    ],
+    "answerIndex": 2,
+    "reason": "Regular exercise is one of the 5 essential habits listed on p. 37."
+  },
+  {
+    "id": "c4_science_ch3_4_q75",
+    "qNum": 75,
+    "question": "Why is sound and complete sleep listed as a pillar of good health on p. 37?",
+    "options": [
+      "It replaces drinking water",
+      "It allows the body and mind to rest and recover, keeping children healthy and active",
+      "It acts as a vaccine against TB",
+      "It increases blood sugar"
+    ],
+    "answerIndex": 1,
+    "reason": "Sound and complete sleep (8–10 hours for children) is essential for good health (p. 37)."
+  },
+  {
+    "id": "c4_science_ch3_4_q76",
+    "qNum": 76,
+    "question": "If flies sit on uncovered food in the kitchen, which preventive step stops germs from reaching the family?",
+    "options": [
+      "Cover food properly and keep the kitchen clean and free of garbage",
+      "Avoid eating vegetables",
+      "Skip handwashing before meals",
+      "Increase the room temperature"
+    ],
+    "answerIndex": 0,
+    "reason": "Covering food and proper hygiene prevent germ contamination (pp. 35, 43)."
+  },
+  {
+    "id": "c4_science_ch3_4_q77",
+    "qNum": 77,
+    "question": "If you take only meat or only vegetable every day, can you remain healthy?",
+    "options": [
+      "Yes, as long as you sleep 10 hours",
+      "Yes, meat alone provides every nutrient needed",
+      "Yes, vegetables alone provide all fats and dairy needed",
+      "No, because the body needs proper quantities from all four food groups"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 38 explains we must take proper quantities from different food groups to fulfil body needs."
+  },
+  {
+    "id": "c4_science_ch3_4_q78",
+    "qNum": 78,
+    "question": "What is meant by a balanced diet?",
+    "options": [
+      "A diet consisting only of milk and butter",
+      "A diet containing the maximum possible amount of sugar",
+      "A diet that contains different kinds of food in proper quantities and proportions to fulfil the need of the body",
+      "Eating only once a day"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact textbook definition on p. 38 and Key Point 6 on p. 41."
+  },
+  {
+    "id": "c4_science_ch3_4_q79",
+    "qNum": 79,
+    "question": "Into how many food groups has food been divided in Chapter 3?",
+    "options": [
+      "Three (Solid, Liquid, Gas)",
+      "Four (Dairy, Grain, Meat/Protein, Fruit & Vegetable)",
+      "Six (Vitamins A–F)",
+      "Two (Plant and Animal)"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 37–38 & Key Point 8 (p. 41): food is divided into four groups."
+  },
+  {
+    "id": "c4_science_ch3_4_q80",
+    "qNum": 80,
+    "question": "Besides keeping us healthy and energetic, what else develops in our body by taking a balanced diet?",
+    "options": [
+      "Immunity against diseases",
+      "Turbidity in blood",
+      "High blood sugar",
+      "Fever above 98.6°F"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 38: 'The immunity against diseases also takes place in our body by taking balanced diet.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q81",
+    "qNum": 81,
+    "question": "Which group of foods belongs strictly to the Dairy group?",
+    "options": [
+      "Wheat, rice, barley, maize",
+      "Beef, mutton, fish, eggs",
+      "Apple, carrot, cabbage, potato",
+      "Milk, butter, cheese, yogurt"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 37: Dairy group includes milk and milk products such as butter, cheese, and yogurt."
+  },
+  {
+    "id": "c4_science_ch3_4_q82",
+    "qNum": 82,
+    "question": "Wheat, rice, barley, pearl millet, maize, and pulses are placed in which food group on p. 37?",
+    "options": [
+      "Fruit and Vegetable group",
+      "Meat/Protein group",
+      "Grain group",
+      "Dairy group"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 37 lists wheat, rice, barley, pearl millet, maize, pulses under the Grain group."
+  },
+  {
+    "id": "c4_science_ch3_4_q83",
+    "qNum": 83,
+    "question": "Beef, mutton, fish, chicken, nuts, legumes, and eggs belong to which food group?",
+    "options": [
+      "Fruit and Vegetable group",
+      "Meat/Protein group",
+      "Dairy group",
+      "Grain group"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 37 lists beef, mutton, fish, chicken, nuts, legumes, and eggs under the Meat/Protein group."
+  },
+  {
+    "id": "c4_science_ch3_4_q84",
+    "qNum": 84,
+    "question": "Odd one out — three items belong to the Fruit and Vegetable group on p. 38, while one belongs to the Meat/Protein group:",
+    "options": [
+      "Nuts",
+      "Lady finger",
+      "Turnip",
+      "Papaya"
+    ],
+    "answerIndex": 0,
+    "reason": "Nuts belong to the Meat/Protein group (p. 37); lady finger, turnip, and papaya are in Fruit & Vegetable (p. 38)."
+  },
+  {
+    "id": "c4_science_ch3_4_q85",
+    "qNum": 85,
+    "question": "Which statement about food component needs is TRUE according to p. 38?",
+    "options": [
+      "A balanced diet excludes the dairy group",
+      "A balanced diet decreases immunity",
+      "Every person of every age needs the exact same quantity of food",
+      "The need of food components varies for each person"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 38 states: 'The need of food components for each person varies.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q86",
+    "qNum": 86,
+    "question": "Which food item is incorrectly matched with its textbook food group?",
+    "options": [
+      "Radish — Fruit and Vegetable group",
+      "Cheese — Dairy group",
+      "Pearl millet — Dairy group",
+      "Legumes — Meat/Protein group"
+    ],
+    "answerIndex": 2,
+    "reason": "Pearl millet belongs to the Grain group, not the Dairy group (p. 37)."
+  },
+  {
+    "id": "c4_science_ch3_4_q87",
+    "qNum": 87,
+    "question": "A meal has chapati (wheat), chicken curry, spinach salad, and a glass of yogurt. This meal is a balanced diet because it includes:",
+    "options": [
+      "Only the Grain and Dairy groups",
+      "All four food groups (Grain, Meat/Protein, Fruit & Vegetable, and Dairy)",
+      "Only proteins and fats",
+      "Only fruits and vegetables"
+    ],
+    "answerIndex": 1,
+    "reason": "Wheat = Grain, chicken = Meat/Protein, spinach = Fruit & Veg, yogurt = Dairy (pp. 37–38)."
+  },
+  {
+    "id": "c4_science_ch3_4_q88",
+    "qNum": 88,
+    "question": "Which list contains ONLY vegetables explicitly named on p. 38?",
+    "options": [
+      "Lady finger, turnip, radish, carrot, cabbage, potato",
+      "Wheat, rice, barley, maize",
+      "Butter, cheese, yogurt, milk",
+      "Apple, orange, banana, mango, grapes, papaya"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 38 names lady finger, turnip, radish, carrot, cabbage, and potato as vegetables."
+  },
+  {
+    "id": "c4_science_ch3_4_q89",
+    "qNum": 89,
+    "question": "The height of children increases rapidly in the early age. What type of food should they take more at this age?",
+    "options": [
+      "Only salty snacks",
+      "Only sugary candies and soda",
+      "Only plain white rice with no protein or milk",
+      "Protein-rich and calcium/mineral-rich foods (milk, yogurt, eggs, meat, fruits & vegetables) as part of a balanced diet"
+    ],
+    "answerIndex": 3,
+    "reason": "Rapid growth in children requires proteins and growth minerals like calcium (milk, yogurt, meat, vegetables, fruits; pp. 37–39)."
+  },
+  {
+    "id": "c4_science_ch3_4_q90",
+    "qNum": 90,
+    "question": "When designing a healthy lunch box menu, which combination is BEST?",
+    "options": [
+      "Potato chips and a sugary cola only",
+      "Two chocolate bars and candy",
+      "Whole-wheat sandwich with boiled egg/chicken, apple slices, and a small yogurt",
+      "Only fried samosas every day"
+    ],
+    "answerIndex": 2,
+    "reason": "A healthy lunch box combines Grain, Meat/Protein, Fruit/Veg, and Dairy groups (pp. 37–39)."
+  },
+  {
+    "id": "c4_science_ch3_4_q91",
+    "qNum": 91,
+    "question": "In which food most of the calcium is found?",
+    "options": [
+      "Meat",
+      "Rice",
+      "Milk",
+      "Pulse"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Exercise Q1.ii: (c) Milk (pp. 39, 42)."
+  },
+  {
+    "id": "c4_science_ch3_4_q92",
+    "qNum": 92,
+    "question": "Minerals such as calcium, iron, sodium, chlorine, fluorine, and iodine are especially important for our:",
+    "options": [
+      "Growth",
+      "Mask disposal",
+      "Fever production",
+      "Water turbidity"
+    ],
+    "answerIndex": 0,
+    "reason": "Interesting information (p. 39): these minerals are very important for our growth."
+  },
+  {
+    "id": "c4_science_ch3_4_q93",
+    "qNum": 93,
+    "question": "According to the 'Interesting information' box on p. 39, minerals are found in:",
+    "options": [
+      "Only rainwater",
+      "Only plastic containers",
+      "Only table sugar",
+      "Vegetables, fruits, meat, and dry fruits (and calcium in milk and yogurt)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 39 lists vegetables, fruits, meat, dry fruits, and specifically milk and yogurt for calcium."
+  },
+  {
+    "id": "c4_science_ch3_4_q94",
+    "qNum": 94,
+    "question": "Besides milk, which other dairy food is explicitly named on p. 39 as a source of calcium?",
+    "options": [
+      "Potato",
+      "Radish",
+      "Yogurt",
+      "Wheat"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 39: 'Calcium is found in milk, yogurt etc.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q95",
+    "qNum": 95,
+    "question": "Which of the following is NOT among the six minerals listed in the 'Interesting information' box on p. 39?",
+    "options": [
+      "Iodine",
+      "Gold",
+      "Calcium",
+      "Iron"
+    ],
+    "answerIndex": 1,
+    "reason": "The six minerals listed on p. 39 are calcium, iron, sodium, chlorine, fluorine, and iodine."
+  },
+  {
+    "id": "c4_science_ch3_4_q96",
+    "qNum": 96,
+    "question": "Why should dry fruits be included occasionally in a student's daily diet?",
+    "options": [
+      "They are a good source of minerals needed for growth",
+      "They contain chlorine to kill germs",
+      "They replace clean drinking water",
+      "They cure contagious polio"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 39 states growth minerals are found in vegetables, fruits, meat, and dry fruits."
+  },
+  {
+    "id": "c4_science_ch3_4_q97",
+    "qNum": 97,
+    "question": "Which mineral is most strongly linked to milk and yogurt on p. 39?",
+    "options": [
+      "Chromium",
+      "Lead",
+      "Mercury",
+      "Calcium"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 39 explicitly highlights calcium in milk and yogurt."
+  },
+  {
+    "id": "c4_science_ch3_4_q98",
+    "qNum": 98,
+    "question": "Pour clean water in two glasses and stir a little soil into one glass so it becomes turbid. If you are asked to drink from one of the glasses, what will be your answer?",
+    "options": [
+      "Neither glass contains water",
+      "Drink from the turbid glass because soil adds vitamins",
+      "Drink only from the glass with clean water, because turbid/polluted water contains dirt and germs",
+      "Drink equally from both glasses"
+    ],
+    "answerIndex": 2,
+    "reason": "Clean water is essential for healthy life; turbid/polluted water contains dirt and germs (p. 39)."
+  },
+  {
+    "id": "c4_science_ch3_4_q99",
+    "qNum": 99,
+    "question": "When a little soil is stirred into clean water, the cloudy/muddy water is described on p. 39 as:",
+    "options": [
+      "Filtered",
+      "Turbid",
+      "Distilled",
+      "Boiled"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 3.3 (p. 39): 'The water of the glass will become turbid.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q100",
+    "qNum": 100,
+    "question": "What percentage of the human body consists of water according to p. 39?",
+    "options": [
+      "60% (Sixty percent)",
+      "35%",
+      "95%",
+      "20%"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 39: 'Sixty percent of human body consists of water.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q101",
+    "qNum": 101,
+    "question": "Due to water, blood circulates in the human body and provides ____ to every part of the body.",
+    "options": [
+      "Calcium only",
+      "Chlorine and soil",
+      "Germs and dust",
+      "Oxygen and food"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 39: blood circulates and provides oxygen and food to every part of the body due to water."
+  },
+  {
+    "id": "c4_science_ch3_4_q102",
+    "qNum": 102,
+    "question": "Which three diseases are explicitly named on p. 39 as caused by drinking polluted water?",
+    "options": [
+      "Cancer, diabetes, and flu",
+      "TB, COVID-19, and diabetes",
+      "Cholera, typhoid, and hepatitis",
+      "Cough, cancer, and fever"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 39: drinking polluted water may cause diseases like cholera, typhoid, and hepatitis."
+  },
+  {
+    "id": "c4_science_ch3_4_q103",
+    "qNum": 103,
+    "question": "World Water Day is celebrated every year on:",
+    "options": [
+      "22nd April",
+      "22nd March",
+      "5th June",
+      "15th October"
+    ],
+    "answerIndex": 1,
+    "reason": "Do you know? (p. 39): Every year on 22nd March global/World Water Day is celebrated."
+  },
+  {
+    "id": "c4_science_ch3_4_q104",
+    "qNum": 104,
+    "question": "Which of the following is NOT listed as a factor polluting water on p. 40?",
+    "options": [
+      "Boiling water for 10 minutes",
+      "Air gases, dirt, and garbage",
+      "Poisonous water from homes and factories",
+      "Insecticides and fertilizers"
+    ],
+    "answerIndex": 0,
+    "reason": "Boiling cleans water; air gases/dirt in rain, sewage, factory waste, insecticides, fertilizers, and garbage pollute it (p. 40)."
+  },
+  {
+    "id": "c4_science_ch3_4_q105",
+    "qNum": 105,
+    "question": "What is the main purpose of celebrating World Water Day on 22nd March?",
+    "options": [
+      "To promote handwashing with soap",
+      "To administer polio drops",
+      "To celebrate tree plantation",
+      "To provide awareness among people to avoid wastage of water"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 39 Do you know?: purpose is to provide awareness among people to avoid wastage of water."
+  },
+  {
+    "id": "c4_science_ch3_4_q106",
+    "qNum": 106,
+    "question": "How do gases, dirt, and particles present in the air pollute ponds, canals, rivers, and lakes?",
+    "options": [
+      "They come only from boiling pots",
+      "They are produced by clean water",
+      "They mix with rainwater, which then reaches those water bodies",
+      "They are added by filtration plants"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 40: air gases, dirt, and particles mix with rainwater and reach ponds, canals, rivers, and lakes."
+  },
+  {
+    "id": "c4_science_ch3_4_q107",
+    "qNum": 107,
+    "question": "Are germs present in water also killed by filtration, and why is chlorine used in large filtration plants?",
+    "options": [
+      "Yes, filtration kills germs; chlorine is used to boil water",
+      "No, filtration only removes solid particles; chlorine is used to kill harmful germs/bacteria in water",
+      "Yes, filter paper kills all germs; chlorine is added only for colour",
+      "No, filtration adds germs; chlorine makes water turbid"
+    ],
+    "answerIndex": 1,
+    "reason": "Filtration separates insoluble particles but does not kill germs; chlorine kills harmful bacteria/germs (p. 40; ETEA CT 2022 #1)."
+  },
+  {
+    "id": "c4_science_ch3_4_q108",
+    "qNum": 108,
+    "question": "In a public drinking water filtration plant, what is the function of the filter and how is water made completely suitable for drinking?",
+    "options": [
+      "The filter separates solid particles; germs must also be killed by boiling or chlorination",
+      "The filter heats the water to 100°C",
+      "The filter adds fertilizers to water",
+      "The filter turns liquid water into solid ice"
+    ],
+    "answerIndex": 0,
+    "reason": "Filters remove suspended particles; boiling (5–10 min) or chlorination kills germs to make water safe (pp. 40, 42–43)."
+  },
+  {
+    "id": "c4_science_ch3_4_q109",
+    "qNum": 109,
+    "question": "Which gas/chemical is added in large water filtration plants to kill harmful bacteria and germs?",
+    "options": [
+      "Carbon dioxide",
+      "Hydrogen",
+      "Nitrogen",
+      "Chlorine"
+    ],
+    "answerIndex": 3,
+    "reason": "Point to Ponder (p. 40) & ETEA CT Hazara 2022 #1 / PST Ex-FATA 2021 #17: chlorine kills harmful bacteria."
+  },
+  {
+    "id": "c4_science_ch3_4_q110",
+    "qNum": 110,
+    "question": "Which two methods of cleaning water are highlighted in Chapter 3 Key Point 10?",
+    "options": [
+      "Vaccination and masking",
+      "Freezing and stirring",
+      "Boiling and filtration",
+      "Pressing and melting"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point 10 (p. 41): boiling of water and filtration are the two methods of cleaning water."
+  },
+  {
+    "id": "c4_science_ch3_4_q111",
+    "qNum": 111,
+    "question": "After water reaches boiling point in a pot, for how long should it be kept boiling to kill germs?",
+    "options": [
+      "10 to 20 seconds",
+      "5 to 10 minutes",
+      "1 minute only",
+      "1 to 2 hours"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 40: keep heating till boiling, then let it boil for another 5 to 10 minutes to kill germs."
+  },
+  {
+    "id": "c4_science_ch3_4_q112",
+    "qNum": 112,
+    "question": "According to p. 40, what is the EASIEST way to clean water and kill germs in it?",
+    "options": [
+      "Boiling",
+      "Leaving it open in sunlight",
+      "Passing through a cloth only",
+      "Adding soil"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 40: boiling for 5–10 minutes kills germs and is 'the easiest way to clean water.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q113",
+    "qNum": 113,
+    "question": "The process by which solid particles present in water are separated by passing through a filter is called:",
+    "options": [
+      "Condensation",
+      "Evaporation",
+      "Vaccination",
+      "Filtration"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 40 definition of filtration."
+  },
+  {
+    "id": "c4_science_ch3_4_q114",
+    "qNum": 114,
+    "question": "In the labeled diagram 'The process of filtration' on p. 40, which items are used to separate particles from water?",
+    "options": [
+      "Burner, steel plate, and bowl",
+      "Wooden rod and two balloons",
+      "Funnel, filter paper, and flask",
+      "Clinical thermometer and soap"
+    ],
+    "answerIndex": 2,
+    "reason": "The p. 40 diagram labels Funnel, Filter paper, Filtrate, Flask, and Water obtained."
+  },
+  {
+    "id": "c4_science_ch3_4_q115",
+    "qNum": 115,
+    "question": "How is separating tea leaves from tea with a sieve similar to water filtration?",
+    "options": [
+      "Both processes turn liquid into gas",
+      "Particles larger than the pores are trapped by the sieve/filter while clean liquid passes through",
+      "Both processes add chlorine gas",
+      "Both processes kill all bacteria by heat"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 40 uses the tea-sieve analogy: particles cannot pass through the pores of the filter."
+  },
+  {
+    "id": "c4_science_ch3_4_q116",
+    "qNum": 116,
+    "question": "Which statement comparing boiling and simple filtration is TRUE?",
+    "options": [
+      "Boiling kills germs, whereas simple filtration separates solid particles without killing germs",
+      "Boiling removes sand particles while filtration kills viruses",
+      "Filtration kills all germs, whereas boiling only removes sand",
+      "Neither boiling nor filtration improves water quality"
+    ],
+    "answerIndex": 0,
+    "reason": "Boiling kills germs (p. 40); simple filtration traps insoluble particles (p. 40, Q3)."
+  },
+  {
+    "id": "c4_science_ch3_4_q117",
+    "qNum": 117,
+    "question": "In the p. 40 filtration diagram, what is the clear liquid that passes through the filter paper into the flask called?",
+    "options": [
+      "Residue",
+      "Turbid soil",
+      "Vapour",
+      "Filtrate (water obtained)"
+    ],
+    "answerIndex": 3,
+    "reason": "The clear filtered liquid collected through the funnel into the flask is the filtrate / water obtained (p. 40 )."
+  },
+  {
+    "id": "c4_science_ch3_4_q118",
+    "qNum": 118,
+    "question": "If canal water is muddy (turbid) and also contains germs, what is the best sequence to make it safe to drink?",
+    "options": [
+      "Add more soil and stir it",
+      "Freeze it for 2 minutes",
+      "First filter out the mud/particles, then boil for 5–10 minutes (or chlorinate) to kill germs",
+      "Drink it immediately without filtering or boiling"
+    ],
+    "answerIndex": 2,
+    "reason": "Filtration removes mud/particles first, and boiling (5–10 min) or chlorine kills the germs (p. 40)."
+  },
+  {
+    "id": "c4_science_ch3_4_q119",
+    "qNum": 119,
+    "question": "What is the external appearance of metals?",
+    "options": [
+      "All metals are invisible gases",
+      "All metals are shiny",
+      "All metals are transparent like glass",
+      "All metals are dull and powdery"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 50 & Key Point 12 (p. 53): all the metals are shiny."
+  },
+  {
+    "id": "c4_science_ch3_4_q120",
+    "qNum": 120,
+    "question": "Which one of these groups is the correct example of the three states of matter?",
+    "options": [
+      "Snow, Rain, Cloud",
+      "Dew, Rain, Water vapours",
+      "Snow, Cloud, Steam",
+      "Rain, Water vapours, Cloud"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Exercise Q1.ii keys (a) Snow (solid), Rain (liquid), Cloud (treated as gas in Class 4 )."
+  },
+  {
+    "id": "c4_science_ch3_4_q121",
+    "qNum": 121,
+    "question": "What is matter, and what are its three general states?",
+    "options": [
+      "Only hard objects; iron, wood, and rubber",
+      "Only liquids; water, milk, and oil",
+      "Anything that produces light; heat, sound, and light",
+      "Anything that occupies space and possesses mass; solid, liquid, and gas"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 45 & Key Point 1 (p. 53): anything occupying space and possessing mass; solid, liquid, and gas."
+  },
+  {
+    "id": "c4_science_ch3_4_q122",
+    "qNum": 122,
+    "question": "Which group lists ONLY metals mentioned in Chapter 4?",
+    "options": [
+      "Milk, cheese, wheat, apple",
+      "Wood, rubber, plastic, foam",
+      "Iron, copper, gold, silver, aluminum",
+      "Water, steam, ice, air"
+    ],
+    "answerIndex": 2,
+    "reason": "Iron, copper, gold, silver, and aluminum are metals discussed on pp. 50–52."
+  },
+  {
+    "id": "c4_science_ch3_4_q123",
+    "qNum": 123,
+    "question": "Which group in Exercise Q1.ii lacks a SOLID state of matter altogether?",
+    "options": [
+      "Snow, Rain, Cloud",
+      "Dew, Rain, Water vapours",
+      "Ice, Water, Steam",
+      "Brick, Water, Air"
+    ],
+    "answerIndex": 1,
+    "reason": "Dew and rain are liquids and water vapours are gas — no solid is present."
+  },
+  {
+    "id": "c4_science_ch3_4_q124",
+    "qNum": 124,
+    "question": "Which of the following is NOT an example of matter?",
+    "options": [
+      "Sunlight (light)",
+      "A wooden table",
+      "A glass of water",
+      "Air inside a balloon"
+    ],
+    "answerIndex": 0,
+    "reason": "Light has no mass and does not occupy space, so it is not matter."
+  },
+  {
+    "id": "c4_science_ch3_4_q125",
+    "qNum": 125,
+    "question": "Anything which occupies space and possesses mass is called:",
+    "options": [
+      "Temperature",
+      "Density",
+      "Conduction",
+      "Matter"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact textbook box definition on p. 45."
+  },
+  {
+    "id": "c4_science_ch3_4_q126",
+    "qNum": 126,
+    "question": "In the 'Three states of matter' picture on p. 45, a brick, a glass of water, and rising steam represent respectively:",
+    "options": [
+      "Gas, liquid, and solid",
+      "Liquid, solid, and gas",
+      "Solid, liquid, and gas",
+      "Metal, non-metal, and liquid"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 45 illustrates Solid (brick), Liquid (water), and Gas (steam)."
+  },
+  {
+    "id": "c4_science_ch3_4_q127",
+    "qNum": 127,
+    "question": "Why does ice float on water?",
+    "options": [
+      "Because ice is a good conductor of electricity",
+      "Because ice has less density than liquid water",
+      "Because ice has no mass",
+      "Because ice has greater density than liquid water"
+    ],
+    "answerIndex": 1,
+    "reason": "Objects with less density than water float on water (pp. 44, 51)."
+  },
+  {
+    "id": "c4_science_ch3_4_q128",
+    "qNum": 128,
+    "question": "Which trio correctly gives one example each of solid, liquid, and gas in that order?",
+    "options": [
+      "Brick, milk, oxygen",
+      "Water, juice, milk",
+      "Steam, water, ice",
+      "Air, oil, iron"
+    ],
+    "answerIndex": 0,
+    "reason": "Brick = solid, milk = liquid, oxygen = gas (p. 45)."
+  },
+  {
+    "id": "c4_science_ch3_4_q129",
+    "qNum": 129,
+    "question": "What is the key difference between a solid and a liquid?",
+    "options": [
+      "A solid has no definite volume, whereas a liquid has fixed shape",
+      "Both solid and liquid have no definite volume",
+      "A liquid cannot flow, whereas a solid flows easily",
+      "A solid has definite shape and volume, whereas a liquid has definite volume but no definite shape"
+    ],
+    "answerIndex": 3,
+    "reason": "Solids have definite shape and volume; liquids have definite volume but take the shape of their vessel (pp. 45–46)."
+  },
+  {
+    "id": "c4_science_ch3_4_q130",
+    "qNum": 130,
+    "question": "Take a cup of water and pour it into a glass. What happens to the volume and shape of the water?",
+    "options": [
+      "Its volume becomes less while its shape stays like a cup",
+      "It turns into a solid",
+      "Its shape changes to match the glass, while its volume remains definite (the same)",
+      "Both its shape and volume increase"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 45 conclusion: 'Water changes its shape but its volume remains definite.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q131",
+    "qNum": 131,
+    "question": "When three balloons of different shapes (heart, oval, round) are inflated with air, what do you conclude?",
+    "options": [
+      "Gases cannot enter balloons",
+      "Gases have no definite shape and take the shape of their container",
+      "All balloons become square",
+      "Air has a fixed cube shape"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 4.3 (p. 46) demonstrates that gases have neither a fixed shape nor a definite volume."
+  },
+  {
+    "id": "c4_science_ch3_4_q132",
+    "qNum": 132,
+    "question": "Why does an inflated balloon burst when placed in the sunshine?",
+    "options": [
+      "Heat from the sunshine makes the air/gas inside expand, increasing pressure until it bursts",
+      "Sunlight freezes the air inside into ice",
+      "Sunlight removes all mass from the rubber",
+      "The air inside turns into liquid water"
+    ],
+    "answerIndex": 0,
+    "reason": "Heating causes gas inside the balloon to expand and press outward until the balloon bursts (p. 46)."
+  },
+  {
+    "id": "c4_science_ch3_4_q133",
+    "qNum": 133,
+    "question": "When you press a book, table, pen, or chair, it neither becomes smaller nor changes volume. This proves it is a:",
+    "options": [
+      "Gas",
+      "Vapour",
+      "Liquid",
+      "Solid"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 45: solids neither become smaller on pressing nor change volume."
+  },
+  {
+    "id": "c4_science_ch3_4_q134",
+    "qNum": 134,
+    "question": "Air is described on p. 46 as:",
+    "options": [
+      "A non-matter form of light",
+      "A single solid metal",
+      "A combination of various gases",
+      "A liquid with fixed shape"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 46: 'Air is the combination of various gases.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q135",
+    "qNum": 135,
+    "question": "Which property of gases is shown by pressing an inflated balloon with both hands?",
+    "options": [
+      "Gas has a rigid fixed shape like a brick",
+      "Gas can be pressed (compressed) and changes shape",
+      "Gas cannot be touched or pressed",
+      "Gas turns into metal when pressed"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 46 asks 'Can gas be pressed? Press an inflated balloon' to show gases are compressible."
+  },
+  {
+    "id": "c4_science_ch3_4_q136",
+    "qNum": 136,
+    "question": "Which state of matter has BOTH a definite shape and a definite volume?",
+    "options": [
+      "Solid",
+      "Gas",
+      "Plasma",
+      "Liquid"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 45 box: 'Solids have definite shape and volume.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q137",
+    "qNum": 137,
+    "question": "Which state of matter has a definite volume but NO definite shape?",
+    "options": [
+      "Metal only",
+      "Solid",
+      "Gas",
+      "Liquid"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 46 box: 'Liquids have definite volume but have no definite shape.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q138",
+    "qNum": 138,
+    "question": "Which state of matter has NEITHER a fixed shape NOR a definite volume and spreads throughout all available space?",
+    "options": [
+      "Solid",
+      "Liquid",
+      "Gas",
+      "Ice"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 46 box: 'Gases have neither a fixed shape nor a definite volume' (ETEA PST Bannu Kohat 2022 #43)."
+  },
+  {
+    "id": "c4_science_ch3_4_q139",
+    "qNum": 139,
+    "question": "If 200 mL of milk is poured from a jug into a flat bowl, its shape ____ and its volume ____.",
+    "options": [
+      "Changes; doubles to 400 mL",
+      "Changes; remains 200 mL",
+      "Remains the same; remains 200 mL",
+      "Remains the same; decreases"
+    ],
+    "answerIndex": 1,
+    "reason": "Liquids change shape to fit the vessel while keeping a definite volume (pp. 45–46)."
+  },
+  {
+    "id": "c4_science_ch3_4_q140",
+    "qNum": 140,
+    "question": "Although gases are not visible to us, how can we detect the presence of a flower's fragrance in a room?",
+    "options": [
+      "By smelling its fragrance/odour as the gas spreads throughout the available space",
+      "By filtering the air through paper",
+      "By weighing the shadow of the flower",
+      "By seeing solid cubes floating in the air"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 46: gases are not visible, but we can feel/smell their fragrance or odour (e.g., flower)."
+  },
+  {
+    "id": "c4_science_ch3_4_q141",
+    "qNum": 141,
+    "question": "Why is a bicycle tyre more likely to burst if parked in hot summer sunshine?",
+    "options": [
+      "The rubber melts into water",
+      "The tyre loses all air mass",
+      "The air turns into a solid",
+      "The air inside expands when heated by the sun"
+    ],
+    "answerIndex": 3,
+    "reason": "Same thermal expansion principle as the inflated balloon in sunshine (p. 46)."
+  },
+  {
+    "id": "c4_science_ch3_4_q142",
+    "qNum": 142,
+    "question": "Tie an uninflated balloon at one end of a wooden rod and an inflated balloon at the other end. Which end bends down and why?",
+    "options": [
+      "Neither end bends down because air has no mass",
+      "Both ends move upward together",
+      "The inflated balloon end bends down because air has mass",
+      "The uninflated balloon end bends down because air has negative mass"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 4.4 (p. 47) proves air has mass, so the inflated balloon side is heavier and bends down."
+  },
+  {
+    "id": "c4_science_ch3_4_q143",
+    "qNum": 143,
+    "question": "Among the four objects pictured in Activity 4.4 on p. 47 — Football, Book, Pen, and Glass — which object occupies the MOST space?",
+    "options": [
+      "Book",
+      "Football",
+      "Pen",
+      "Glass"
+    ],
+    "answerIndex": 1,
+    "reason": "The football has the largest volume (occupies the most space) among the four pictured items (p. 47)."
+  },
+  {
+    "id": "c4_science_ch3_4_q144",
+    "qNum": 144,
+    "question": "Which one of these has the most volume?",
+    "options": [
+      "Book",
+      "Pencil",
+      "Eraser",
+      "Cricketbat"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Exercise Q1.i: (d) Cricketbat occupies the most space (p. 54)."
+  },
+  {
+    "id": "c4_science_ch3_4_q145",
+    "qNum": 145,
+    "question": "What does Activity 4.4 (inflated vs. uninflated balloon on a wooden balance rod) prove about air?",
+    "options": [
+      "Air has mass (and is therefore matter)",
+      "Air conducts electricity",
+      "Air has a fixed shape",
+      "Air is a liquid"
+    ],
+    "answerIndex": 0,
+    "reason": "The rod tilting toward the inflated balloon proves air possesses mass (p. 47)."
+  },
+  {
+    "id": "c4_science_ch3_4_q146",
+    "qNum": 146,
+    "question": "The space that an object occupies is called its:",
+    "options": [
+      "Texture",
+      "Mass",
+      "Volume",
+      "Density"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 47 box & Key Point 5 (p. 53): space that an object occupies is called its volume."
+  },
+  {
+    "id": "c4_science_ch3_4_q147",
+    "qNum": 147,
+    "question": "Arrange the four Exercise Q1.i objects from SMALLEST volume to LARGEST volume:",
+    "options": [
+      "Cricketbat, Book, Pencil, Eraser",
+      "Eraser, Pencil, Book, Cricketbat",
+      "Book, Eraser, Cricketbat, Pencil",
+      "Pencil, Cricketbat, Eraser, Book"
+    ],
+    "answerIndex": 1,
+    "reason": "Volume increases from eraser → pencil → book → cricket bat (p. 54)."
+  },
+  {
+    "id": "c4_science_ch3_4_q148",
+    "qNum": 148,
+    "question": "Quantity of matter in a body is called its:",
+    "options": [
+      "Mass",
+      "Colour",
+      "Height",
+      "Volume"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 47 box & Key Point 6 (p. 53): quantity of matter in a body is called mass."
+  },
+  {
+    "id": "c4_science_ch3_4_q149",
+    "qNum": 149,
+    "question": "According to 'Do you know?' #1 on p. 47, the mass of a matter:",
+    "options": [
+      "Disappears when poured into a glass",
+      "Becomes zero in water",
+      "Doubles in sunshine",
+      "Remains constant"
+    ],
+    "answerIndex": 3,
+    "reason": "Do you know? #1 (p. 47): 'The mass of a matter remains constant.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q150",
+    "qNum": 150,
+    "question": "Mass is measured in gram or kilogram. How many grams are equal to 1 kilogram?",
+    "options": [
+      "10 grams",
+      "100 grams",
+      "1000 grams",
+      "10,000 grams"
+    ],
+    "answerIndex": 2,
+    "reason": "Do you know? #2 (p. 47): 1 Kilogram = 1000 grams."
+  },
+  {
+    "id": "c4_science_ch3_4_q151",
+    "qNum": 151,
+    "question": "If 1 kilogram = 1000 grams, then 1 gram is equal to how many kilograms?",
+    "options": [
+      "100 kg",
+      "1/1000 kg (0.001 kg)",
+      "1000 kg",
+      "1/100 kg (0.01 kg)"
+    ],
+    "answerIndex": 1,
+    "reason": "1 kg = 1000 g → 1 g = 1/1000 kg (ETEA CT Bannu 2022 #47)."
+  },
+  {
+    "id": "c4_science_ch3_4_q152",
+    "qNum": 152,
+    "question": "A bag of rice has a mass of 3.5 kilograms. What is its mass in grams?",
+    "options": [
+      "3500 grams",
+      "35,000 grams",
+      "350 grams",
+      "35 grams"
+    ],
+    "answerIndex": 0,
+    "reason": "3.5 × 1000 g = 3500 g (using 1 kg = 1000 g, p. 47)."
+  },
+  {
+    "id": "c4_science_ch3_4_q153",
+    "qNum": 153,
+    "question": "Which pair correctly matches Mass and Volume to their definitions?",
+    "options": [
+      "Mass = space occupied; Volume = quantity of matter",
+      "Mass = temperature; Volume = colour",
+      "Mass = floating ability; Volume = conductivity",
+      "Mass = quantity of matter; Volume = space occupied"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 47 defines mass as quantity of matter and volume as space occupied."
+  },
+  {
+    "id": "c4_science_ch3_4_q154",
+    "qNum": 154,
+    "question": "Which list contains ONLY physical properties used to classify objects on p. 46?",
+    "options": [
+      "Contagiousness, fever, and immunity",
+      "Price, brand name, and age",
+      "Mass, volume, temperature, conductivity, and ability to float or sink",
+      "Taste, smell of flowers, and vaccination"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 46 lists mass, volume, temperature, ability to conduct heat/electricity, and ability to float or sink."
+  },
+  {
+    "id": "c4_science_ch3_4_q155",
+    "qNum": 155,
+    "question": "A metal block has a mass of 2500 grams. What is its mass in kilograms?",
+    "options": [
+      "250 kg",
+      "2.5 kg",
+      "0.25 kg",
+      "25 kg"
+    ],
+    "answerIndex": 1,
+    "reason": "2500 ÷ 1000 = 2.5 kg (p. 47)."
+  },
+  {
+    "id": "c4_science_ch3_4_q156",
+    "qNum": 156,
+    "question": "Put a piece of wood in a cloth bag and make a small hole at the bottom. Why will the wooden piece NOT come out through the small hole?",
+    "options": [
+      "Because the shape of a solid remains fixed due to strong forces of attraction between its particles",
+      "Because wood dissolves in air",
+      "Because wood particles move freely in all directions",
+      "Because wood has no volume"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 48 explains the wooden piece will not come out due to its fixed shape as a solid."
+  },
+  {
+    "id": "c4_science_ch3_4_q157",
+    "qNum": 157,
+    "question": "Which state of matter has the lowest density?",
+    "options": [
+      "Liquid",
+      "Metal",
+      "Solid",
+      "Gas"
+    ],
+    "answerIndex": 3,
+    "reason": "Gas particles are farthest apart with the fewest particles per unit volume, giving the lowest density (pp. 49, 55)."
+  },
+  {
+    "id": "c4_science_ch3_4_q158",
+    "qNum": 158,
+    "question": "Compare the arrangement of particles in a solid and a gas:",
+    "options": [
+      "Gas particles have stronger forces of attraction than solid particles",
+      "Solid particles are far apart; gas particles are tightly packed",
+      "Solid particles are strongly attached and close together; gas particles are much farther apart and move freely in all directions",
+      "Both solid and gas particles vibrate only at fixed positions"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 48–49 contrast tightly bound vibrating solid particles with far-apart fast-moving gas particles."
+  },
+  {
+    "id": "c4_science_ch3_4_q159",
+    "qNum": 159,
+    "question": "In Activity 4.7, why does water flow fast out of a small hole made at the bottom of a plastic bag?",
+    "options": [
+      "Because water has a fixed rigid shape",
+      "Because forces of attraction among liquid particles are weaker than in solids, so particles can move and flow",
+      "Because water particles cannot collide",
+      "Because plastic turns water into gas"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 48: water flows out fast due to weaker forces of attraction among its particles."
+  },
+  {
+    "id": "c4_science_ch3_4_q160",
+    "qNum": 160,
+    "question": "Arrange the three states of matter from HIGHEST to LOWEST force of attraction between particles:",
+    "options": [
+      "Solid → Liquid → Gas",
+      "Liquid → Solid → Gas",
+      "Gas → Solid → Liquid",
+      "Gas → Liquid → Solid"
+    ],
+    "answerIndex": 0,
+    "reason": "Forces of attraction are strongest in solids, weaker in liquids, and weakest in gases (pp. 48–49)."
+  },
+  {
+    "id": "c4_science_ch3_4_q161",
+    "qNum": 161,
+    "question": "Why are cooking utensils made of metals?",
+    "options": [
+      "Because metals dissolve in warm water",
+      "Because metals are non-conductors of heat",
+      "Because metals have no definite shape",
+      "Because metals such as iron, copper, and aluminum are good conductors of heat"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 52 & Key Point 14 (p. 53): metals are good conductors of heat, so they are used to make cooking utensils."
+  },
+  {
+    "id": "c4_science_ch3_4_q162",
+    "qNum": 162,
+    "question": "How do particles move inside a solid according to p. 48?",
+    "options": [
+      "They fly freely in all directions",
+      "They leave the solid and fill the room",
+      "They vibrate to and fro about their mean position",
+      "They flow like water through small holes"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 48: 'The particles vibrate to and fro about their mean position.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q163",
+    "qNum": 163,
+    "question": "In which state of matter are the attractive forces among particles the STRONGEST?",
+    "options": [
+      "Gas",
+      "Solid",
+      "Vapour",
+      "Liquid"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 48 & ETEA CT Peshawar 2022 #4: strong forces of attraction hold solid particles tightly."
+  },
+  {
+    "id": "c4_science_ch3_4_q164",
+    "qNum": 164,
+    "question": "Which statement accurately describes the particles of a liquid?",
+    "options": [
+      "They are near each other, have weaker attraction than solids, keep colliding, and can move near or far",
+      "They have stronger attraction than solids",
+      "They are locked tightly and can never move past one another",
+      "They are much farther apart than gas particles"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 48 describes liquid particles as near each other, weaker attraction than solids, colliding and flowing."
+  },
+  {
+    "id": "c4_science_ch3_4_q165",
+    "qNum": 165,
+    "question": "Why do gas particles move fast and occupy all available space?",
+    "options": [
+      "They are strongly attached in rows",
+      "They have very high density",
+      "They cannot collide with container walls",
+      "They are much farther apart and have weaker forces of attraction, moving freely in all directions"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 49 & ETEA CT DIK 2022 #79: gas particles are far apart with weak forces of attraction."
+  },
+  {
+    "id": "c4_science_ch3_4_q166",
+    "qNum": 166,
+    "question": "In the three particle arrangement diagrams, a neat tightly packed grid of touching circles represents a ____, while widely scattered circles represent a ____.",
+    "options": [
+      "Liquid; solid",
+      "Gas; liquid",
+      "Solid; gas",
+      "Gas; solid"
+    ],
+    "answerIndex": 2,
+    "reason": "Tightly packed rows = solid (p. 48); widely scattered particles = gas (p. 49)."
+  },
+  {
+    "id": "c4_science_ch3_4_q167",
+    "qNum": 167,
+    "question": "Why can water escape through a tiny pinhole in a plastic bag while a wooden block cannot escape through a hole of the same size?",
+    "options": [
+      "Water has no volume",
+      "Water is a liquid whose particles flow and change shape; wood is a solid with fixed shape",
+      "Water is a solid and wood is a gas",
+      "Wood has weaker particle attraction than water"
+    ],
+    "answerIndex": 1,
+    "reason": "Activities 4.6 & 4.7 (p. 48) contrast fixed-shape solids with flowing liquids."
+  },
+  {
+    "id": "c4_science_ch3_4_q168",
+    "qNum": 168,
+    "question": "Which statement about gases is FALSE?",
+    "options": [
+      "Gas particles are strongly attached in fixed rows",
+      "Gas particles are much farther apart than in solids",
+      "Gas particles move freely in all directions",
+      "Gases have no definite shape or volume"
+    ],
+    "answerIndex": 0,
+    "reason": "Tightly attached fixed rows describe solids, not gases (pp. 48–49)."
+  },
+  {
+    "id": "c4_science_ch3_4_q169",
+    "qNum": 169,
+    "question": "Why can solids NOT be easily pressed into a smaller size?",
+    "options": [
+      "They have no mass",
+      "They flow away when pressed",
+      "Their particles are very far apart",
+      "Their particles are already strongly attached and packed tightly together"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 48: strong forces of attraction keep solid particles tightly attached so they cannot be easily pressed."
+  },
+  {
+    "id": "c4_science_ch3_4_q170",
+    "qNum": 170,
+    "question": "In Activity 4.8, ice is heated to water and then vapours, cooled on an inclined steel plate into a bowl, and placed in a freezer. What does this activity prove?",
+    "options": [
+      "Heating water turns it directly into solid ice",
+      "Ice can never turn back into solid after melting",
+      "Water can change reversibly among all three states (solid, liquid, and gas) by heating and cooling",
+      "Steel plates turn water into metal"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 4.8 (p. 49) demonstrates interconversion of solid ice, liquid water, and gaseous vapours by heating/cooling."
+  },
+  {
+    "id": "c4_science_ch3_4_q171",
+    "qNum": 171,
+    "question": "Water, ice and steam all have different temperatures. What is the order from coldest to hottest?",
+    "options": [
+      "Steam, Ice, Water",
+      "Ice, Steam, Water",
+      "Steam, Water, Ice",
+      "Ice, Water, Steam"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Exercise Q1.v: (d) Ice, Water, Steam (p. 54)."
+  },
+  {
+    "id": "c4_science_ch3_4_q172",
+    "qNum": 172,
+    "question": "In the Activity 4.8 diagram on p. 49, which four items are labeled?",
+    "options": [
+      "Steel plate, Boiling water, Burner, and Bowl",
+      "Football, Book, Pen, and Glass",
+      "Brick, Foam, Balance, and Magnet",
+      "Funnel, Filter paper, Filtrate, and Flask"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 49 diagram labels: Steel plate, Boiling water, Burner, Bowl."
+  },
+  {
+    "id": "c4_science_ch3_4_q173",
+    "qNum": 173,
+    "question": "What is the order of water, ice, and steam from HOTTEST to COLDEST?",
+    "options": [
+      "Ice, Steam, Water",
+      "Ice, Water, Steam",
+      "Water, Steam, Ice",
+      "Steam, Water, Ice"
+    ],
+    "answerIndex": 3,
+    "reason": "Reverse of coldest-to-hottest (Exercise Q1.v, p. 54): Steam > Water > Ice."
+  },
+  {
+    "id": "c4_science_ch3_4_q174",
+    "qNum": 174,
+    "question": "In Activity 4.8, heating solid ice changes it into liquid water. This change of solid to liquid by heat is called:",
+    "options": [
+      "Freezing",
+      "Melting",
+      "Condensation",
+      "Filtration"
+    ],
+    "answerIndex": 1,
+    "reason": "Solid → liquid by absorption of heat is melting (p. 49; ETEA PST 2022 #54)."
+  },
+  {
+    "id": "c4_science_ch3_4_q175",
+    "qNum": 175,
+    "question": "When boiling water changes into vapours (gas) and then cools on the steel plate to form liquid drops, the cooling step is called:",
+    "options": [
+      "Freezing",
+      "Condensation",
+      "Sublimation",
+      "Melting"
+    ],
+    "answerIndex": 1,
+    "reason": "Gas/vapour cooling back into liquid drops is condensation (p. 49)."
+  },
+  {
+    "id": "c4_science_ch3_4_q176",
+    "qNum": 176,
+    "question": "When liquid water in the bowl is placed in a freezer for a few hours, it changes into:",
+    "options": [
+      "Solid ice",
+      "Light blue metal",
+      "Water vapour",
+      "Steam"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 4.8 (p. 49): putting liquid water in a freezer changes it into solid ice."
+  },
+  {
+    "id": "c4_science_ch3_4_q177",
+    "qNum": 177,
+    "question": "Which sequence correctly traces the states of water during Activity 4.8 from start to finish?",
+    "options": [
+      "Gas → Solid → Liquid → Gas",
+      "Liquid → Gas → Solid → Liquid",
+      "Solid → Gas → Solid → Gas",
+      "Solid (ice) → Liquid (water) → Gas (vapours) → Liquid (drops) → Solid (ice)"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 4.8 starts with ice, melts to water, boils to vapours, condenses to water drops, and freezes back to ice (p. 49)."
+  },
+  {
+    "id": "c4_science_ch3_4_q178",
+    "qNum": 178,
+    "question": "Why is the steel plate held in an INCLINED way over the beaker of boiling water in Activity 4.8?",
+    "options": [
+      "To freeze the beaker immediately",
+      "To dissolve the steel plate",
+      "So the condensed water drops slide down and drip into the bowl",
+      "To block the burner flame"
+    ],
+    "answerIndex": 2,
+    "reason": "Holding the plate inclined lets cooled vapour drops run down drop by drop into the bowl (p. 49)."
+  },
+  {
+    "id": "c4_science_ch3_4_q179",
+    "qNum": 179,
+    "question": "During Activity 4.8, what causes liquid water in the beaker to turn into vapours?",
+    "options": [
+      "Pressing it with hands",
+      "Heating it further with the burner",
+      "Putting it in a freezer",
+      "Stirring soil into it"
+    ],
+    "answerIndex": 1,
+    "reason": "Additional heat turns liquid water into vapours (gas) (p. 49)."
+  },
+  {
+    "id": "c4_science_ch3_4_q180",
+    "qNum": 180,
+    "question": "Which statement about ice, water, and steam is TRUE?",
+    "options": [
+      "They are three states of the same substance (water) at different temperatures",
+      "They are three completely different metals",
+      "Ice is hotter than steam",
+      "Steam is the solid state of water"
+    ],
+    "answerIndex": 0,
+    "reason": "Ice (solid), water (liquid), and steam (gas) are the three states of water at rising temperatures (pp. 49, 54)."
+  },
+  {
+    "id": "c4_science_ch3_4_q181",
+    "qNum": 181,
+    "question": "Put two spoons made of steel and wood in a cup of hot water. After few minutes the steel spoon become hot whereas, the wooden spoon does not become hot. What does it show?",
+    "options": [
+      "The steel became hot soon in the presence of wood.",
+      "Metal is a better conductor of heat than wood.",
+      "Wood is a better conductor of heat than metal.",
+      "Metal heats the water quickly than wood."
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.iii: (b) Metal is a better conductor of heat than wood (pp. 49, 54)."
+  },
+  {
+    "id": "c4_science_ch3_4_q182",
+    "qNum": 182,
+    "question": "Why does the electrician wear rubber gloves during repairing of electric switch at your home?",
+    "options": [
+      "Because rubber melts electric wires",
+      "Because rubber is a good conductor of electricity",
+      "Because rubber is a non-conductor (insulator) of electricity and protects from electric shock",
+      "Because rubber makes the wire heavier"
+    ],
+    "answerIndex": 2,
+    "reason": "Rubber is a non-conductor (p. 49), preventing electric current from passing into the electrician's body."
+  },
+  {
+    "id": "c4_science_ch3_4_q183",
+    "qNum": 183,
+    "question": "In Activity 4.9, a steel spoon, a plastic scale, and a wooden pencil are placed in warm water for 1–2 minutes. Whose outer end feels HOT?",
+    "options": [
+      "Only the plastic scale",
+      "Only the wooden pencil",
+      "All three feel equally hot",
+      "Only the steel spoon (metal)"
+    ],
+    "answerIndex": 3,
+    "reason": "Steel (metal) is a conductor of heat; plastic and wood are non-conductors (p. 49)."
+  },
+  {
+    "id": "c4_science_ch3_4_q184",
+    "qNum": 184,
+    "question": "Which material would be DANGEROUS for an electrician to wear on their hands while repairing a live switch?",
+    "options": [
+      "Copper mesh gloves",
+      "Thick plastic-coated gloves",
+      "Dry insulating gloves",
+      "Dry rubber gloves"
+    ],
+    "answerIndex": 0,
+    "reason": "Copper is a good conductor of electricity (p. 52), whereas rubber/plastic are non-conductors."
+  },
+  {
+    "id": "c4_science_ch3_4_q185",
+    "qNum": 185,
+    "question": "Objects that allow heat to pass through them are called ____, while objects that do not allow heat to pass are called ____.",
+    "options": [
+      "Heavy metals; light metals",
+      "Non-conductors; conductors",
+      "Solids; liquids",
+      "Conductors; non-conductors"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 49 & Key Point 11 (p. 53) definitions of conductors and non-conductors."
+  },
+  {
+    "id": "c4_science_ch3_4_q186",
+    "qNum": 186,
+    "question": "Which three metals are explicitly named on p. 52 as good conductors of ELECTRICITY used to make electric wire?",
+    "options": [
+      "Wood, rubber, and plastic",
+      "Mercury, foam, and paper",
+      "Copper, aluminum, and silver",
+      "Glass, rubber, and wood"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 52: metals such as copper, aluminum, and silver allow electricity to pass and make electric wire."
+  },
+  {
+    "id": "c4_science_ch3_4_q187",
+    "qNum": 187,
+    "question": "Which three metals are explicitly named on p. 52 as good conductors of HEAT used to make cooking utensils?",
+    "options": [
+      "Foam, paper, and glass",
+      "Iron, copper, and aluminum",
+      "Silver, mercury, and sodium",
+      "Wood, plastic, and rubber"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 52: iron, copper, and aluminum are good conductors of heat used for cooking utensils."
+  },
+  {
+    "id": "c4_science_ch3_4_q188",
+    "qNum": 188,
+    "question": "Odd one out — three are conductors of heat/electricity, while ONE is a non-conductor:",
+    "options": [
+      "Rubber",
+      "Aluminum",
+      "Iron",
+      "Copper"
+    ],
+    "answerIndex": 0,
+    "reason": "Wood and rubber are non-conductors; iron, copper, and aluminum are conductors (pp. 49, 52)."
+  },
+  {
+    "id": "c4_science_ch3_4_q189",
+    "qNum": 189,
+    "question": "Why is a frying pan made of aluminum or iron, while its handle is often made of wood or plastic?",
+    "options": [
+      "Wood conducts heat faster than aluminum",
+      "Aluminum cannot conduct heat",
+      "Plastic melts to flavour the food",
+      "Metal conducts heat to cook food, while wood/plastic is a non-conductor that protects the hand"
+    ],
+    "answerIndex": 3,
+    "reason": "Metals conduct heat for cooking; non-conductors like wood/plastic block heat transfer (pp. 49, 52)."
+  },
+  {
+    "id": "c4_science_ch3_4_q190",
+    "qNum": 190,
+    "question": "In Activity 4.9, how long do you wait after pouring warm water into the beaker before touching the outer ends of the spoon, scale, and pencil?",
+    "options": [
+      "1 second",
+      "1 day",
+      "1–2 minutes",
+      "1–2 hours"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 4.9 (p. 49): 'Wait for 1–2 minutes. Touch the outer end of these objects.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q191",
+    "qNum": 191,
+    "question": "Through which of the following objects can electric current pass easily?",
+    "options": [
+      "A rubber eraser",
+      "A copper wire or steel paper clip",
+      "A plastic scale",
+      "A wooden pencil"
+    ],
+    "answerIndex": 1,
+    "reason": "Metals conduct electricity; plastic, wood, and rubber are non-conductors (pp. 49, 52; ETEA CT DIK 2022 #29)."
+  },
+  {
+    "id": "c4_science_ch3_4_q192",
+    "qNum": 192,
+    "question": "In Activity 4.10, rubber, pencil, piece of paper, and wooden piece are put in water. Which group floats on water?",
+    "options": [
+      "Pencil, piece of paper, and wooden piece",
+      "Only rubber",
+      "Only marbles and steel spoon",
+      "None of them float"
+    ],
+    "answerIndex": 0,
+    "reason": "Wood, pencil, and paper have lower density than water and float; rubber eraser sinks (pp. 50–51)."
+  },
+  {
+    "id": "c4_science_ch3_4_q193",
+    "qNum": 193,
+    "question": "Put a brick on one pan of a balance and a bigger piece of foam on the other pan. To which side will the balance tilt?",
+    "options": [
+      "It stays perfectly level",
+      "Both pans move upward",
+      "Toward the foam, because foam has a larger volume",
+      "Toward the brick, because brick has much greater density and mass than foam"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 4.12 (p. 52): brick has much higher density than foam, so the balance tilts toward the brick."
+  },
+  {
+    "id": "c4_science_ch3_4_q194",
+    "qNum": 194,
+    "question": "A piece of ice has been put into a glass of water. Which picture is showing the correct position of the ice?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Exercise Q1.iv: D — ice has lower density than water, so it floats at the surface with part above water (pp. 44, 51, 54)."
+  },
+  {
+    "id": "c4_science_ch3_4_q195",
+    "qNum": 195,
+    "question": "Two objects having equal volume on a balance sit at different heights. Why?",
+    "options": [
+      "They have the exact same density",
+      "They have different masses (different densities) — the high-density object is heavier and goes down",
+      "Volume determines which side goes down",
+      "The low-density object is heavier"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 51: two objects of equal volume may have different mass; higher density weighs down the balance."
+  },
+  {
+    "id": "c4_science_ch3_4_q196",
+    "qNum": 196,
+    "question": "What key lesson does Activity 4.12 (small brick vs. bigger foam on a balance) teach?",
+    "options": [
+      "Foam has higher density than brick",
+      "Balances measure only colour",
+      "An object with smaller volume can have greater mass if its density is higher",
+      "Bigger volume always means greater mass"
+    ],
+    "answerIndex": 2,
+    "reason": "Brick has smaller volume than the foam block yet greater mass because its density is much higher (p. 52)."
+  },
+  {
+    "id": "c4_science_ch3_4_q197",
+    "qNum": 197,
+    "question": "Ice floats on liquid water (Exercise Q1.iv, Picture D) because:",
+    "options": [
+      "Water pushes all solids to the bottom",
+      "The density of ice is greater than the density of water",
+      "Ice has no mass",
+      "The density of ice is less than the density of water"
+    ],
+    "answerIndex": 3,
+    "reason": "Objects with less density than water float on water (pp. 51, 54)."
+  },
+  {
+    "id": "c4_science_ch3_4_q198",
+    "qNum": 198,
+    "question": "The mass present in a definite volume is called its:",
+    "options": [
+      "Conductivity",
+      "Temperature",
+      "Density",
+      "Texture"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact textbook box definition on p. 51."
+  },
+  {
+    "id": "c4_science_ch3_4_q199",
+    "qNum": 199,
+    "question": "The floating and sinking of objects in water depends on their:",
+    "options": [
+      "Shininess",
+      "Density",
+      "Taste",
+      "Colour"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 51 & ETEA DM 2025 #85: floating and sinking of objects depends on their density."
+  },
+  {
+    "id": "c4_science_ch3_4_q200",
+    "qNum": 200,
+    "question": "An object floats on water if its density is ____ the density of water, and sinks if its density is ____ the density of water.",
+    "options": [
+      "Less than; more than",
+      "Zero; less than",
+      "More than; less than",
+      "Equal to; zero"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 51: less density than water → float; more density than water → sink."
+  },
+  {
+    "id": "c4_science_ch3_4_q201",
+    "qNum": 201,
+    "question": "According to p. 52, metals usually have:",
+    "options": [
+      "Zero density",
+      "Lower density than air",
+      "Lower density than foam",
+      "More (high) density"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 52: 'The metals usually have more density.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q202",
+    "qNum": 202,
+    "question": "In the p. 51 'Density' seesaw diagram, two cubes of the SAME size (volume) are shown: one has many tightly packed dots (High density) and the other has few dots (Low density). Which cube rests lower?",
+    "options": [
+      "Both stay at the exact same height",
+      "Neither cube has mass",
+      "The High density cube",
+      "The Low density cube"
+    ],
+    "answerIndex": 2,
+    "reason": "More mass in the same volume means higher density, tipping the seesaw down on the high-density side (p. 51)."
+  },
+  {
+    "id": "c4_science_ch3_4_q203",
+    "qNum": 203,
+    "question": "A steel key sinks in a bucket of water while a wooden ruler floats. This shows that:",
+    "options": [
+      "Water has higher density than steel",
+      "Steel has higher density than water, whereas wood has lower density than water",
+      "Wood has higher density than steel",
+      "Steel has no volume"
+    ],
+    "answerIndex": 1,
+    "reason": "Sinking means density > water; floating means density < water (p. 51)."
+  },
+  {
+    "id": "c4_science_ch3_4_q204",
+    "qNum": 204,
+    "question": "If you place a small iron cube and a large pillow of foam on opposite pans of a balance, the iron pan drops down because:",
+    "options": [
+      "Iron has a much higher density (more mass per unit volume) than foam",
+      "Foam has greater mass than iron",
+      "Iron is a gas",
+      "Foam is attracted to gravity less strongly per gram"
+    ],
+    "answerIndex": 0,
+    "reason": "Same density principle as brick vs. foam in Activity 4.12 (p. 52)."
+  },
+  {
+    "id": "c4_science_ch3_4_q205",
+    "qNum": 205,
+    "question": "Which statement about an object that sinks to the bottom of a glass of water is TRUE?",
+    "options": [
+      "Its volume is always larger than the glass",
+      "It must be made of wood",
+      "Its density is less than the density of water",
+      "Its density is greater than the density of water"
+    ],
+    "answerIndex": 3,
+    "reason": "Objects denser than water sink (p. 51)."
+  },
+  {
+    "id": "c4_science_ch3_4_q206",
+    "qNum": 206,
+    "question": "Which statement about the appearance of metals is stated on p. 50 and Key Point 12?",
+    "options": [
+      "Metals are transparent",
+      "Only gold is shiny",
+      "All the metals are shiny",
+      "Metals are never shiny"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 50 & Key Point 12 (p. 53): 'All the metals are shiny.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q207",
+    "qNum": 207,
+    "question": "Iron is hard and strong; therefore, according to p. 50, iron is used to make:",
+    "options": [
+      "Beautification of sweets",
+      "Various tools and machines",
+      "Rubber gloves",
+      "Filter paper"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 50: hard and strong metals like iron are used to make various tools and machines."
+  },
+  {
+    "id": "c4_science_ch3_4_q208",
+    "qNum": 208,
+    "question": "Which three metals are named as SOFT metals on p. 50, used to make foil sheets and wires?",
+    "options": [
+      "Gold, silver, and copper",
+      "Wood, rubber, and plastic",
+      "Brick, glass, and foam",
+      "Iron, chromium, and titanium"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 50: soft metals such as gold, silver, and copper are used to make foil sheets and wires."
+  },
+  {
+    "id": "c4_science_ch3_4_q209",
+    "qNum": 209,
+    "question": "According to 'For your information' on p. 51, what are silver foils and aluminum foil used for respectively?",
+    "options": [
+      "Both are used only to make bells",
+      "Silver foils: electric wires; Aluminum foil: beautification of sweets",
+      "Silver foils: tools and machines; Aluminum foil: magnets",
+      "Silver foils: beautification of sweets; Aluminum foil: covering cooked food and other things"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 51 For your information: silver foils beautify sweets; aluminum foil covers cooked food."
+  },
+  {
+    "id": "c4_science_ch3_4_q210",
+    "qNum": 210,
+    "question": "Metals are usually solid at room temperature. Which metal (named on p. 52) is the famous LIQUID exception?",
+    "options": [
+      "Iron",
+      "Copper",
+      "Mercury",
+      "Aluminum"
+    ],
+    "answerIndex": 2,
+    "reason": "Metals are usually solid (p. 50); mercury is the only liquid elemental metal at room temperature (ETEA DM 2025 #59)."
+  },
+  {
+    "id": "c4_science_ch3_4_q211",
+    "qNum": 211,
+    "question": "Which household items are listed as examples of metal objects in Activity 4.11?",
+    "options": [
+      "Balloon, water, and foam",
+      "Ornaments, knife, spoon, and cooking utensils",
+      "Filter paper and cloth bag",
+      "Book, pencil, eraser, and paper"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 4.11 (p. 50) lists ornaments, knife, spoon, and cooking utensils."
+  },
+  {
+    "id": "c4_science_ch3_4_q212",
+    "qNum": 212,
+    "question": "Compare iron and copper based on p. 50 ('Texture of Metals'):",
+    "options": [
+      "Iron is hard and strong (tools/machines); copper is softer (wires/foils)",
+      "Neither iron nor copper is a metal",
+      "Copper is harder than iron",
+      "Iron is a liquid and copper is a gas"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 50 contrasts hard, strong iron with softer gold, silver, and copper."
+  },
+  {
+    "id": "c4_science_ch3_4_q213",
+    "qNum": 213,
+    "question": "According to p. 51 ('Colours of Metals'), what is the colour of Tin and Nickel?",
+    "options": [
+      "Yellow",
+      "Reddish",
+      "Light blue",
+      "Light pink"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 51 verbatim & ETEA CT Malakand 2022 #91: Tin and Nickel are light pink."
+  },
+  {
+    "id": "c4_science_ch3_4_q214",
+    "qNum": 214,
+    "question": "According to p. 51, what are the colours of Gold, Copper, and Silver respectively?",
+    "options": [
+      "Light blue, grey, and pink",
+      "Reddish, white, and yellow",
+      "Yellow, reddish, and white",
+      "White, yellow, and reddish"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 51: Gold is yellow, Copper is reddish, Silver is white."
+  },
+  {
+    "id": "c4_science_ch3_4_q215",
+    "qNum": 215,
+    "question": "According to Class 4 textbook p. 51, Zinc, Chromium, and Aluminum are ____ in colour, while most metals are ____ in colour.",
+    "options": [
+      "Reddish; light pink",
+      "Light blue; grey",
+      "Yellow; reddish",
+      "Light pink; white"
+    ],
+    "answerIndex": 1,
+    "reason": "Class 4 p. 51 states Zinc, Chromium, and Aluminum are light blue and most metals are grey."
+  },
+  {
+    "id": "c4_science_ch3_4_q216",
+    "qNum": 216,
+    "question": "Which metal–colour pair from p. 51 is INCORRECT?",
+    "options": [
+      "Copper — white",
+      "Gold — yellow",
+      "Silver — white",
+      "Nickel — light pink"
+    ],
+    "answerIndex": 0,
+    "reason": "Copper is reddish, not white (p. 51)."
+  },
+  {
+    "id": "c4_science_ch3_4_q217",
+    "qNum": 217,
+    "question": "What colour are MOST metals according to the final sentence of 'Colours of Metals' on p. 51?",
+    "options": [
+      "Reddish",
+      "Light pink",
+      "Yellow",
+      "Grey"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 51: 'Most of the metals are grey in colour.'"
+  },
+  {
+    "id": "c4_science_ch3_4_q218",
+    "qNum": 218,
+    "question": "Which three metals are pictured under the caption 'Colour of metals' on p. 51?",
+    "options": [
+      "Mercury, Magnesium, and Titanium",
+      "Gold, Silver, and Copper",
+      "Chromium, Aluminum, and Zinc",
+      "Iron, Tin, and Nickel"
+    ],
+    "answerIndex": 2,
+    "reason": "The p. 51 'Colour of metals' figure shows Chromium, Aluminum, and Zinc."
+  },
+  {
+    "id": "c4_science_ch3_4_q219",
+    "qNum": 219,
+    "question": "Why is metal used in a bell?",
+    "options": [
+      "Because metals are soft like foam",
+      "Because metals have high density and produce a clear ringing sound when struck",
+      "Because metals are non-conductors of heat",
+      "Because metals float on water"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 52 states: 'If you strike any metal you can hear the sound of the metal due to its density' (sonorous )."
+  },
+  {
+    "id": "c4_science_ch3_4_q220",
+    "qNum": 220,
+    "question": "Why are metals like gold and silver preferred for making ornaments?",
+    "options": [
+      "They are shiny, attractive in colour, and soft enough to be shaped into fine designs",
+      "They are gases at room temperature",
+      "They dissolve in warm water",
+      "They are dull and break into powder easily"
+    ],
+    "answerIndex": 0,
+    "reason": "Metals are shiny (p. 50), attractively coloured (p. 51), and soft/workable like gold and silver (p. 50)."
+  },
+  {
+    "id": "c4_science_ch3_4_q221",
+    "qNum": 221,
+    "question": "According to 'Do you know?' #1 on p. 52, which three metals are listed as HEAVY metals?",
+    "options": [
+      "Wood, rubber, and plastic",
+      "Magnesium, aluminum, and titanium",
+      "Gold, silver, and copper",
+      "Zinc, mercury, and chromium"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 52 Do you know? #1: heavy metals (zinc, mercury, chromium, etc.)."
+  },
+  {
+    "id": "c4_science_ch3_4_q222",
+    "qNum": 222,
+    "question": "Which one of the following is a LIGHT metal (NOT a heavy metal) according to p. 52?",
+    "options": [
+      "Zinc",
+      "Mercury",
+      "Titanium",
+      "Chromium"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 52 Do you know? #1 & ETEA PST CBT 2025 #5: magnesium, aluminum, and titanium are light metals."
+  },
+  {
+    "id": "c4_science_ch3_4_q223",
+    "qNum": 223,
+    "question": "Which metals are attracted by a magnet?",
+    "options": [
+      "Aluminum, wood, and plastic",
+      "Iron, nickel, and cobalt",
+      "Mercury, rubber, and glass",
+      "Gold, silver, and copper"
+    ],
+    "answerIndex": 1,
+    "reason": "Iron, nickel, and cobalt are magnetic metals attracted by a magnet (p. 52 Do you know? #2 )."
+  },
+  {
+    "id": "c4_science_ch3_4_q224",
+    "qNum": 224,
+    "question": "Which group contains ONLY light metals listed in 'Do you know?' #1 on p. 52?",
+    "options": [
+      "Magnesium, aluminum, and titanium",
+      "Chromium, copper, and titanium",
+      "Zinc, mercury, and chromium",
+      "Iron, mercury, and zinc"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 52 Do you know? #1 explicitly lists magnesium, aluminum, and titanium as light metals."
+  },
+  {
+    "id": "c4_science_ch3_4_q225",
+    "qNum": 225,
+    "question": "On what basis are metals classified into heavy metals and light metals on p. 52?",
+    "options": [
+      "Colour",
+      "Taste",
+      "Boiling point",
+      "Density"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 52 Do you know? #1: 'On the basis of density metals are called heavy metals... and light metals...'"
+  },
+  {
+    "id": "c4_science_ch3_4_q226",
+    "qNum": 226,
+    "question": "Which four items are pictured under 'Uses of metals' on p. 52?",
+    "options": [
+      "Funnel, Flask, Burner, and Bowl",
+      "Cricket bat, Book, Pencil, and Eraser",
+      "Steel utensil, Aluminum utensils, Aluminum wire, and Copper wire",
+      "Silver foil, Gold bangles, Brick, and Foam"
+    ],
+    "answerIndex": 2,
+    "reason": "The p. 52 'Uses of metals' strip shows Steel Utensil, Aluminum Utensils, Aluminum wire, and Copper wire."
+  },
+  {
+    "id": "c4_science_ch3_4_q227",
+    "qNum": 227,
+    "question": "Which statement from Chapter 4 Key Points is INCORRECT?",
+    "options": [
+      "All the metals are shiny",
+      "All metals are soft and liquid",
+      "Generally, matter occurs in three states: solid, liquid, and gas",
+      "The space that an object occupies is called its volume"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 13 (p. 53): 'Usually the metals are solid, some are soft, some are hard and strong.'"
+  }
+]

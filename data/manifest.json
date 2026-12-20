@@ -73,6 +73,12 @@
               "title": "Chapter 2: Ecosystem",
               "file": "data/class4/science/ch2.json",
               "count": 163
+            },
+            {
+              "id": "c4_science_ch3_4",
+              "title": "Chapter 3: Human Health & Chapter 4: Matter and Its Characteristics",
+              "file": "data/class4/science/ch3-4.json",
+              "count": 227
             }
           ]
         }
