@@ -223,6 +223,12 @@
               "title": "Unit 9: Waves and Energy & Unit 10: Heat and Temperature",
               "file": "data/class7/science/ch9-10.json",
               "count": 360
+            },
+            {
+              "id": "c7_science_ch11_12",
+              "title": "Unit 11: Technology in Everyday Life & Unit 12: Earth and Space",
+              "file": "data/class7/science/ch11-12.json",
+              "count": 360
             }
           ]
         }

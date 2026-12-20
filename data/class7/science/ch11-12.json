@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "c7_science_ch11_12_q1",
+    "qNum": 1,
+    "question": "The percentage of fresh water on earth is not more than only",
+    "options": [
+      "2%",
+      "30%",
+      "20%",
+      "25%"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q1 & Fig. 11.1 (p. 148): 98% of Earth's water is salt water and only 2% is fresh water."
+  },
+  {
+    "id": "c7_science_ch11_12_q2",
+    "qNum": 2,
+    "question": "Why is water conservation essential as the human population increases?",
+    "options": [
+      "Salt water can be drunk directly without treatment",
+      "Earth's oceans are drying up completely each year",
+      "Increasing population raises water demand and causes water shortages if wasted",
+      "Water is only needed for drinking and not for industry"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 148 states that increasing population raises water demand, leading to water shortages unless conserved."
+  },
+  {
+    "id": "c7_science_ch11_12_q3",
+    "qNum": 3,
+    "question": "According to Figure 11.1, what percentage of the Earth's surface is covered by water and by land respectively?",
+    "options": [
+      "98% water and 2% land",
+      "87% water and 13% land",
+      "70% water and 30% land",
+      "50% water and 50% land"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 11.1 (p. 148) shows Earth's surface is 70% water and 30% land."
+  },
+  {
+    "id": "c7_science_ch11_12_q4",
+    "qNum": 4,
+    "question": "What percentage of the world's total water is salt water?",
+    "options": [
+      "70%",
+      "98%",
+      "12%",
+      "87%"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 11.1 (p. 148): World Water Distribution is 98% salt water and 2% fresh water."
+  },
+  {
+    "id": "c7_science_ch11_12_q5",
+    "qNum": 5,
+    "question": "Which source holds the largest share (87%) of the Earth's fresh water?",
+    "options": [
+      "Atmospheric clouds",
+      "Groundwater",
+      "Ice (glaciers and ice sheets)",
+      "Rivers and lakes"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 11.1 (p. 148): Fresh water is distributed as 87% ice, 12% groundwater, and 1% rivers and lakes."
+  },
+  {
+    "id": "c7_science_ch11_12_q6",
+    "qNum": 6,
+    "question": "What percentage of Earth's fresh water is found in groundwater?",
+    "options": [
+      "87%",
+      "1%",
+      "12%",
+      "2%"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 11.1 (p. 148): Groundwater makes up 12% of Earth's fresh water."
+  },
+  {
+    "id": "c7_science_ch11_12_q7",
+    "qNum": 7,
+    "question": "Only what percentage of the Earth's fresh water is present in rivers and lakes?",
+    "options": [
+      "12%",
+      "1%",
+      "30%",
+      "2%"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 11.1 (p. 148): Rivers and lakes account for just 1% of Earth's fresh water."
+  },
+  {
+    "id": "c7_science_ch11_12_q8",
+    "qNum": 8,
+    "question": "If 2% of Earth's water is fresh water, then the remaining 98% consists of:",
+    "options": [
+      "River water",
+      "Groundwater",
+      "Glacial ice",
+      "Salt water"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B1: 100% − 2% fresh water = 98% salt water (p. 148)."
+  },
+  {
+    "id": "c7_science_ch11_12_q9",
+    "qNum": 9,
+    "question": "Page 148 lists domestic uses of water such as drinking, bathing, cleaning, cooking, and washing. Which of the following is NOT a domestic use?",
+    "options": [
+      "Cooking food",
+      "Bathing",
+      "Washing clothes",
+      "Irrigating large agricultural farms"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B11: Irrigation is an agricultural use, whereas drinking, bathing, cleaning, cooking, and washing are domestic uses (p. 148)."
+  },
+  {
+    "id": "c7_science_ch11_12_q10",
+    "qNum": 10,
+    "question": "Carefully using water in order to avoid any wastage is defined as:",
+    "options": [
+      "Water distillation",
+      "Water pollution",
+      "Water conservation",
+      "Water desalination"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 148 defines water conservation as carefully using water in order to avoid any wastage."
+  },
+  {
+    "id": "c7_science_ch11_12_q11",
+    "qNum": 11,
+    "question": "According to the 'DO YOU KNOW?' box on page 148, what hardship do people in water-scarce areas of Pakistan face?",
+    "options": [
+      "They only experience shortages during monsoon",
+      "They must travel long distances to reach a water source",
+      "They have unlimited piped drinking water",
+      "They rely solely on desalination plants"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 148 DO YOU KNOW? notes people in many areas of Pakistan lack safe, clean water and travel long distances to reach a water source."
+  },
+  {
+    "id": "c7_science_ch11_12_q12",
+    "qNum": 12,
+    "question": "Arrange the three fresh-water reservoirs in Figure 11.1 from LARGEST to SMALLEST share:",
+    "options": [
+      "Rivers and lakes → Groundwater → Ice",
+      "Ice → Groundwater → Rivers and lakes",
+      "Groundwater → Ice → Rivers and lakes",
+      "Ice → Rivers and lakes → Groundwater"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 11.1 (p. 148): Ice (87%) > Groundwater (12%) > Rivers and lakes (1%)."
+  },
+  {
+    "id": "c7_science_ch11_12_q13",
+    "qNum": 13,
+    "question": "Rivers and lakes hold 1% of Earth's fresh water, and fresh water is 2% of total water. Roughly what percentage of Earth's TOTAL water is in rivers and lakes?",
+    "options": [
+      "1%",
+      "0.2%",
+      "2%",
+      "0.02%"
+    ],
+    "answerIndex": 3,
+    "reason": "1% of 2% = 0.01 × 2% = 0.02% of Earth's total water (derived from Fig. 11.1, p. 148)."
+  },
+  {
+    "id": "c7_science_ch11_12_q14",
+    "qNum": 14,
+    "question": "Which statement about Earth's water distribution is INCORRECT?",
+    "options": [
+      "87% of fresh water is stored as ice",
+      "About 70% of Earth's surface is covered by water",
+      "Most of Earth's fresh water is easily available in rivers and lakes",
+      "98% of world water is salt water"
+    ],
+    "answerIndex": 2,
+    "reason": "Only 1% of fresh water is in rivers and lakes; 87% is locked in ice (p. 148)."
+  },
+  {
+    "id": "c7_science_ch11_12_q15",
+    "qNum": 15,
+    "question": "Why is water needed in both agriculture and industry besides domestic purposes?",
+    "options": [
+      "Only to generate ocean tides",
+      "To irrigate crops and run manufacturing/cooling processes",
+      "Only to wash roads",
+      "Industry does not use water at all"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 148 highlights that water is essential for domestic life, agriculture, and industry."
+  },
+  {
+    "id": "c7_science_ch11_12_q16",
+    "qNum": 16,
+    "question": "According to Figure 11.2 ('Ten Facts About Water Scarcity'), how many people lack direct access to drinking water?",
+    "options": [
+      "2.1 billion",
+      "90 million",
+      "4.8 billion",
+      "300 million"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 11.2 (p. 149): 2.1 billion people do not have direct access to drinking water."
+  },
+  {
+    "id": "c7_science_ch11_12_q17",
+    "qNum": 17,
+    "question": "According to Figure 11.2, which sector is the main consumer of water, using 70% of the world's available water each year?",
+    "options": [
+      "Shipping",
+      "Domestic households",
+      "Desalination plants",
+      "Agriculture"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 11.2 (p. 149): Agriculture is the main consumer, using 70% of the world's available water each year."
+  },
+  {
+    "id": "c7_science_ch11_12_q18",
+    "qNum": 18,
+    "question": "By what percentage is global water consumption projected to increase from now to 2050?",
+    "options": [
+      "+10%",
+      "+70%",
+      "+30%",
+      "+90%"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 11.2 (p. 149): +30% is the increase in water consumption from now to 2050."
+  },
+  {
+    "id": "c7_science_ch11_12_q19",
+    "qNum": 19,
+    "question": "What percentage of natural disasters are caused by water according to Figure 11.2?",
+    "options": [
+      "48%",
+      "90%",
+      "30%",
+      "70%"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 11.2 (p. 149): 90% of natural disasters are caused by water."
+  },
+  {
+    "id": "c7_science_ch11_12_q20",
+    "qNum": 20,
+    "question": "What percentage of water is wasted each day by the world's water pipelines?",
+    "options": [
+      "30%",
+      "90%",
+      "48%",
+      "70%"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 11.2 (p. 149): 30% of water is wasted each day by the world's water pipelines."
+  },
+  {
+    "id": "c7_science_ch11_12_q21",
+    "qNum": 21,
+    "question": "What percentage of dams around the world are used for irrigation?",
+    "options": [
+      "30%",
+      "70%",
+      "90%",
+      "48%"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 11.2 (p. 149): 48% of dams around the world are used for irrigation."
+  },
+  {
+    "id": "c7_science_ch11_12_q22",
+    "qNum": 22,
+    "question": "How many people receive their drinking water from desalination plants according to Figure 11.2?",
+    "options": [
+      "48 million",
+      "700 million",
+      "300 million",
+      "2.1 billion"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 11.2 (p. 149): 300 million people get their drinking water from desalination plants."
+  },
+  {
+    "id": "c7_science_ch11_12_q23",
+    "qNum": 23,
+    "question": "Which pairing of water-scarcity statistic and meaning from Figure 11.2 is CORRECT?",
+    "options": [
+      "70% — water wasted daily by pipelines",
+      "48% — percentage of world dams used for irrigation",
+      "90% — water used by agriculture each year",
+      "30% — percentage of natural disasters caused by water"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B12: 48% of dams are for irrigation; 90% = water disasters, 70% = agriculture, 30% = pipeline loss (p. 149)."
+  },
+  {
+    "id": "c7_science_ch11_12_q24",
+    "qNum": 24,
+    "question": "Both the projected rise in water consumption by 2050 AND the daily water wasted by the world's pipelines equal which percentage?",
+    "options": [
+      "30%",
+      "48%",
+      "70%",
+      "90%"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B12: Both figures in Fig. 11.2 (p. 149) are 30%."
+  },
+  {
+    "id": "c7_science_ch11_12_q25",
+    "qNum": 25,
+    "question": "Which international organizations are cited at the top of page 149 as reporting the water shortage facts?",
+    "options": [
+      "IMF, WTO, and OPEC",
+      "UNESCO, CERN, and Interpol",
+      "WHO, NASA, and FIFA",
+      "World Bank, UNICEF, and United Nations water report"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 149 cites the World Bank, UNICEF, and United Nations water report (plus ASCE, IDA, ICOLD, Global Water Intelligence)."
+  },
+  {
+    "id": "c7_science_ch11_12_q26",
+    "qNum": 26,
+    "question": "What is the purpose of a 'desalination plant' mentioned in Figure 11.2?",
+    "options": [
+      "Pumping sewage into farms",
+      "Adding minerals to river water",
+      "Removing salt from seawater to provide drinking water",
+      "Freezing groundwater into ice"
+    ],
+    "answerIndex": 2,
+    "reason": "Desalination plants remove salt from seawater, supplying drinking water to 300 million people (p. 149)."
+  },
+  {
+    "id": "c7_science_ch11_12_q27",
+    "qNum": 27,
+    "question": "If 48% of the world's dams are used for irrigation, what percentage of dams are used primarily for other purposes (such as power or flood control)?",
+    "options": [
+      "30%",
+      "52%",
+      "70%",
+      "10%"
+    ],
+    "answerIndex": 1,
+    "reason": "100% − 48% = 52% of dams (derived from Fig. 11.2, p. 149)."
+  },
+  {
+    "id": "c7_science_ch11_12_q28",
+    "qNum": 28,
+    "question": "Which statement contradicts Figure 11.2 on page 149?",
+    "options": [
+      "Industry uses more water each year than agriculture",
+      "2.1 billion people lack direct access to drinking water",
+      "30% of water is wasted daily in pipelines",
+      "90% of natural disasters are caused by water"
+    ],
+    "answerIndex": 0,
+    "reason": "Agriculture (not industry) is the main consumer, using 70% of available water each year (p. 149)."
+  },
+  {
+    "id": "c7_science_ch11_12_q29",
+    "qNum": 29,
+    "question": "Comparing 2.1 billion people without direct drinking water to 300 million supplied by desalination, the first number is how many times larger?",
+    "options": [
+      "3 times larger",
+      "2 times larger",
+      "10 times larger",
+      "7 times larger"
+    ],
+    "answerIndex": 3,
+    "reason": "2,100 million ÷ 300 million = 7 times larger (Fig. 11.2, p. 149)."
+  },
+  {
+    "id": "c7_science_ch11_12_q30",
+    "qNum": 30,
+    "question": "Repairing leaking municipal water pipes directly addresses which global statistic from Figure 11.2?",
+    "options": [
+      "48% of dams used for irrigation",
+      "90% of natural disasters",
+      "30% of water wasted each day by pipelines",
+      "300 million served by desalination"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 11.2 (p. 149) reports 30% of water is wasted daily by the world's water pipelines."
+  },
+  {
+    "id": "c7_science_ch11_12_q31",
+    "qNum": 31,
+    "question": "Drip irrigation system is useful for agriculture because it allows water to:",
+    "options": [
+      "Spread equally",
+      "Reach the roots directly",
+      "Sprinkles water",
+      "Evaporates"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q2 (p. 156): Drip irrigation lets water reach the roots directly (Key b)."
+  },
+  {
+    "id": "c7_science_ch11_12_q32",
+    "qNum": 32,
+    "question": "Before constructing a drip irrigation system for a garden, what does page 151 remind students to make first?",
+    "options": [
+      "A blueprint",
+      "A stethoscope",
+      "A chemical fertilizer",
+      "A glass jar"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 151 states: 'Don't forget to make a blue print first.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q33",
+    "qNum": 33,
+    "question": "According to the 'DO YOU KNOW?' box on page 151, drip irrigation can reduce water use by how much compared to a conventional sprinkler?",
+    "options": [
+      "5 to 10 percent",
+      "80 to 95 percent",
+      "1 to 5 percent",
+      "30 to 70 percent"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 151 DO YOU KNOW?: Drip irrigation can reduce water use by 30 to 70 percent as compared to conventional sprinkler."
+  },
+  {
+    "id": "c7_science_ch11_12_q34",
+    "qNum": 34,
+    "question": "Why is water dripped or sprinkled directly near plant roots in modern irrigation?",
+    "options": [
+      "To freeze the roots",
+      "To increase salt concentration",
+      "Otherwise most of the water gets wasted in evaporation",
+      "To wash away all topsoil"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 150 explains water reaches directly to the roots; otherwise, most water gets wasted in evaporation."
+  },
+  {
+    "id": "c7_science_ch11_12_q35",
+    "qNum": 35,
+    "question": "Which set of clues is listed on page 150 to construct a working model of a drip irrigation system?",
+    "options": [
+      "Rubbing alcohol, aloe vera gel, and essential oil",
+      "Water-pipe substitute, water-tank replica, good adhesive, easy house plants, and tool kit",
+      "Vinegar, salt, glass jar, and cabbage",
+      "Two funnels, two balloons, and duct tape"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 150 lists: something like a water pipe, a water tank replica, good adhesive, easy house plants, and a tool kit."
+  },
+  {
+    "id": "c7_science_ch11_12_q36",
+    "qNum": 36,
+    "question": "In Figure 11.6, a simple homemade sprinkler model is demonstrated using:",
+    "options": [
+      "A perforated plastic bottle attached to a hose/pipe",
+      "Two glass funnels joined by a balloon",
+      "A sealed glass jar of vinegar",
+      "A metal spring balance"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 11.6 (p. 151) shows a plastic bottle with small holes spraying water like a sprinkler."
+  },
+  {
+    "id": "c7_science_ch11_12_q37",
+    "qNum": 37,
+    "question": "Between drip irrigation and conventional sprinkler irrigation, which uses LESS water?",
+    "options": [
+      "Both use the exact same amount",
+      "Neither saves any water",
+      "Conventional sprinkler (uses 70% less water)",
+      "Drip irrigation (uses 30%–70% less water)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 151 DO YOU KNOW?: Drip irrigation reduces water use by 30 to 70% compared to conventional sprinkler."
+  },
+  {
+    "id": "c7_science_ch11_12_q38",
+    "qNum": 38,
+    "question": "Which of the following is NOT a benefit of drip irrigation?",
+    "options": [
+      "Reducing water use compared to sprinklers",
+      "Delivering water directly to plant roots",
+      "Maximizing water loss through evaporation",
+      "Saving water in agriculture"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B2: Drip irrigation minimizes—not maximizes— evaporation loss (p. 150)."
+  },
+  {
+    "id": "c7_science_ch11_12_q39",
+    "qNum": 39,
+    "question": "In a classroom drip-irrigation model (Fig. 11.5), why is the water tank replica placed higher than the potted plants?",
+    "options": [
+      "So water evaporates faster",
+      "So gravity allows water to flow down through the pipe to the roots",
+      "To heat the water to boiling",
+      "To block air from entering the soil"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B13: Elevating the tank lets gravity feed water smoothly through the drip tubes (Fig. 11.5, p. 151)."
+  },
+  {
+    "id": "c7_science_ch11_12_q40",
+    "qNum": 40,
+    "question": "A farm uses 1,000 L of water per day with conventional sprinklers. If switching to drip irrigation cuts water use by 50% (within the 30%–70% range), how much water is saved daily?",
+    "options": [
+      "500 L",
+      "800 L",
+      "950 L",
+      "100 L"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B14: 50% of 1,000 L = 500 L saved per day (p. 151)."
+  },
+  {
+    "id": "c7_science_ch11_12_q41",
+    "qNum": 41,
+    "question": "How does the textbook suggest students infer the meanings of 'sprinkle' and 'drip' on page 150?",
+    "options": [
+      "By measuring boiling points",
+      "By memorizing a chemical equation",
+      "By weighing soil on a beam balance",
+      "By using a dictionary or looking at the photographs (Figs. 11.3 & 11.4)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 150 box instructs: 'Use a dictionary to find the meanings of sprinkle and drip or look at the photographs below to infer the meaning.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q42",
+    "qNum": 42,
+    "question": "How does Figure 11.3 (Sprinklers) differ visually from Figure 11.4 (Drip Irrigation)?",
+    "options": [
+      "Sprinklers bury pipes underground; drip irrigation sprays water into the sky",
+      "Both flood the entire field ankle-deep",
+      "Sprinklers spray fine jets of water through the air; drip irrigation delivers drops along ground tubes right at plant stems",
+      "Sprinklers use no water pipes"
+    ],
+    "answerIndex": 2,
+    "reason": "Figs. 11.3 & 11.4 (p. 150) contrast airborne sprinkler sprays with ground-level drip tubes beside plant roots."
+  },
+  {
+    "id": "c7_science_ch11_12_q43",
+    "qNum": 43,
+    "question": "In an arid region of Pakistan with high daytime temperatures and water shortage, which irrigation method best minimizes evaporation?",
+    "options": [
+      "High-pressure overhead spraying at noon",
+      "Drip irrigation",
+      "Unlined dirt canals",
+      "Open flood irrigation"
+    ],
+    "answerIndex": 1,
+    "reason": "Drip irrigation delivers water directly to roots and cuts evaporation and water use by 30–70% (pp. 150–151)."
+  },
+  {
+    "id": "c7_science_ch11_12_q44",
+    "qNum": 44,
+    "question": "What role does a 'good adhesive' play when building a classroom drip-irrigation model?",
+    "options": [
+      "Sealing joints between the tank replica and tubing to prevent leaks",
+      "Increasing water evaporation",
+      "Dissolving fertilizer in soil",
+      "Stopping plant growth"
+    ],
+    "answerIndex": 0,
+    "reason": "Adhesive seals pipe-to-tank joints so water drips only at the intended holes near roots (p. 150)."
+  },
+  {
+    "id": "c7_science_ch11_12_q45",
+    "qNum": 45,
+    "question": "Which statement about drip and sprinkler irrigation is TRUE?",
+    "options": [
+      "Drip irrigation wastes more water than conventional sprinklers",
+      "Neither system uses pipes",
+      "Sprinklers prevent water from touching plants",
+      "Both systems are designed to save water compared to wasteful flooding"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 150 states both sprinkle and drip irrigation systems are ways to save water without wastage."
+  },
+  {
+    "id": "c7_science_ch11_12_q46",
+    "qNum": 46,
+    "question": "Which one is not a way to preserve food?",
+    "options": [
+      "Freezing",
+      "Pickling",
+      "Curing",
+      "Garnishing"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q3 (p. 157): Garnishing is decorating food, not preserving it (Key d)."
+  },
+  {
+    "id": "c7_science_ch11_12_q47",
+    "qNum": 47,
+    "question": "Preserving food means:",
+    "options": [
+      "Heating food until it burns",
+      "Preventing food from spoilage",
+      "Decorating food for serving",
+      "Removing all nutrients from food"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 151: 'Preserving food means preventing it from spoilage, which can be achieved by many methods.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q48",
+    "qNum": 48,
+    "question": "Which three methods are listed on page 152 as the MOST COMMON methods of preserving food at home today?",
+    "options": [
+      "Curing, dry salting, and smoking",
+      "Radiation, electrolysis, and boiling",
+      "Canning, freezing, and drying",
+      "Garnishing, frying, and baking"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 152: 'The most common methods of preserving food at home today are canning, freezing and drying.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q49",
+    "qNum": 49,
+    "question": "To preserve food properly by freezing, foods must be chilled to at least what temperature?",
+    "options": [
+      "-4°C",
+      "4°C",
+      "0°C",
+      "-18°C"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 152: 'foods must be chilled to at least -18 Celsius.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q50",
+    "qNum": 50,
+    "question": "In the canning method, food is first heated at a specified temperature for a certain time (pasteurising) and then:",
+    "options": [
+      "Chilled to -18°C",
+      "Left uncovered in sunlight",
+      "Vacuum sealed in special glass jars",
+      "Soaked in brine for 10 days"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 152: Canning heats (pasteurises) food and then vacuum seals it in special glass jars."
+  },
+  {
+    "id": "c7_science_ch11_12_q51",
+    "qNum": 51,
+    "question": "The process of dehydrating (removing moisture from) foods until there is not enough moisture to support the growth of microorganisms is called:",
+    "options": [
+      "Canning",
+      "Drying",
+      "Freezing",
+      "Fermenting"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 152 verbatim (also PET Malakand Phase 2 2025 #9!)."
+  },
+  {
+    "id": "c7_science_ch11_12_q52",
+    "qNum": 52,
+    "question": "Which of the following is NOT a food preservation method taught in Unit 11?",
+    "options": [
+      "Seasoning with spices for taste only",
+      "Canning",
+      "Fermenting",
+      "Drying"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B3: Seasoning/garnishing does not preserve food; drying, canning, and fermenting do (pp. 152–153)."
+  },
+  {
+    "id": "c7_science_ch11_12_q53",
+    "qNum": 53,
+    "question": "According to page 151, mastering food preservation helped early humans transition from:",
+    "options": [
+      "Sailors into miners",
+      "Farmers into hunters",
+      "Factory workers into nomads",
+      "Nomadic wanderers into settled farmers"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 151: Mastering food preservation 'led mankind settle down from nomadic wanderers into farmers.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q54",
+    "qNum": 54,
+    "question": "Which foods are specifically mentioned on page 152 as suitable for canning?",
+    "options": [
+      "Only dry grains and nuts",
+      "Only eggs and dairy",
+      "Fruits, vegetables, meats, and seafood",
+      "Only salt and sugar"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 152: Canning works for most foods including fruits, vegetables, meats, and seafood."
+  },
+  {
+    "id": "c7_science_ch11_12_q55",
+    "qNum": 55,
+    "question": "According to page 152, which of the following lists of foods can be preserved by freezing?",
+    "options": [
+      "Only fruits and juices",
+      "Fruits, vegetables, meats, seafood, nuts, grains, dairy, and eggs",
+      "Only grains and legumes",
+      "Only meats and fish"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 152 lists fruits, vegetables, meats, seafood, nuts, grains, dairy, and eggs as freezable."
+  },
+  {
+    "id": "c7_science_ch11_12_q56",
+    "qNum": 56,
+    "question": "Which group of foods is listed on page 152 as suitable for preservation by drying?",
+    "options": [
+      "Fruits, vegetables, meats, seafood, grains, legumes, and nuts",
+      "Only carbonated drinks",
+      "Only liquid milk and yogurt",
+      "Only fresh eggs and butter"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 152: Fruits, vegetables, meats, seafood, grains, legumes, and nuts can be dried."
+  },
+  {
+    "id": "c7_science_ch11_12_q57",
+    "qNum": 57,
+    "question": "Why does drying prevent food from spoiling?",
+    "options": [
+      "Drying freezes bacteria at -18°C",
+      "Drying adds nitrates to food",
+      "Drying seals food in vacuum jars",
+      "Microorganisms cannot grow without sufficient moisture"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 152: Dehydrating removes moisture until there is not enough to support microorganism growth."
+  },
+  {
+    "id": "c7_science_ch11_12_q58",
+    "qNum": 58,
+    "question": "Why is vacuum sealing used after heating food in the canning process?",
+    "options": [
+      "To lower the temperature to -18°C",
+      "To dehydrate the food completely",
+      "To keep air and new microorganisms out of the jar",
+      "To let oxygen enter and ferment the food"
+    ],
+    "answerIndex": 2,
+    "reason": "Vacuum sealing in special glass jars prevents recontamination by microbes after pasteurising (p. 152)."
+  },
+  {
+    "id": "c7_science_ch11_12_q59",
+    "qNum": 59,
+    "question": "Which statement about freezing food is TRUE according to page 152?",
+    "options": [
+      "Freezing removes all moisture from food",
+      "Food must be chilled to at least -18°C",
+      "Chilling to +5°C is sufficient for freezing",
+      "Nuts and grains can never be frozen"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 152 specifies chilling to at least -18°C for freezing."
+  },
+  {
+    "id": "c7_science_ch11_12_q60",
+    "qNum": 60,
+    "question": "Some historians believe food preservation started as far back as:",
+    "options": [
+      "The caveman era (thousands of years ago)",
+      "The 20th century",
+      "The year 1950",
+      "The Industrial Revolution only"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 151: Humans have preserved food for thousands of years; some historians believe it started with the caveman."
+  },
+  {
+    "id": "c7_science_ch11_12_q61",
+    "qNum": 61,
+    "question": "The best way to preserve vegetables is:",
+    "options": [
+      "Salting",
+      "Drying",
+      "Curing",
+      "Pickling"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q4 (p. 157) & p. 153 table: Pickling is the best way to preserve vegetables (Key d)."
+  },
+  {
+    "id": "c7_science_ch11_12_q62",
+    "qNum": 62,
+    "question": "In Pickling food is soaked in:",
+    "options": [
+      "Water",
+      "Oil",
+      "Solution of salt and acid",
+      "Solution of sugar and acid"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q8 (p. 157) & p. 152: In pickling, food is soaked in a solution of salt and acid (Key c)."
+  },
+  {
+    "id": "c7_science_ch11_12_q63",
+    "qNum": 63,
+    "question": "The process of food preservation in which bacteria is allowed to grow against the harmful bacteria is called:",
+    "options": [
+      "Fermentation",
+      "Dry salting",
+      "Pickling",
+      "Canning"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q9 (p. 157) & p. 152: Fermentation encourages good bacteria to grow against bad bacteria (Key a)."
+  },
+  {
+    "id": "c7_science_ch11_12_q64",
+    "qNum": 64,
+    "question": "Which three fermented food products are given as examples on page 152?",
+    "options": [
+      "Sauerkraut (from cabbage), cured sausage, and yogurt (from milk)",
+      "Dried nuts, frozen eggs, and canned beans",
+      "Plain water, vinegar, and salt",
+      "Apple jam, orange juice, and honey"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 152 verbatim: sauerkraut (from cabbage), cured sausage, and yogurt (from milk)."
+  },
+  {
+    "id": "c7_science_ch11_12_q65",
+    "qNum": 65,
+    "question": "Which acids are specifically named on page 152 as being used with salt in pickling?",
+    "options": [
+      "Boric acid or phosphoric acid",
+      "Sulphuric acid or nitric acid",
+      "Hydrochloric acid or carbonic acid",
+      "Vinegar or lemon juice"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 152: In pickling, food is soaked in a solution containing salt and acid (vinegar or lemon juice)."
+  },
+  {
+    "id": "c7_science_ch11_12_q66",
+    "qNum": 66,
+    "question": "Which old-fashioned preservation method was used in the early twentieth century as an alternative to canning?",
+    "options": [
+      "Freezing at -18°C",
+      "Pasteurization",
+      "Dry salting",
+      "Sanitizing"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 153: Dry salting is an old-fashioned method used in the early twentieth century as an alternative to canning."
+  },
+  {
+    "id": "c7_science_ch11_12_q67",
+    "qNum": 67,
+    "question": "Curing is similar to pickling except that it uses which three substances?",
+    "options": [
+      "Alcohol, aloe vera, and vinegar",
+      "Salt, acid, and nitrates",
+      "Ice, salt, and baking soda",
+      "Sugar, oil, and water"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 153: Curing uses salt, acid, and nitrates."
+  },
+  {
+    "id": "c7_science_ch11_12_q68",
+    "qNum": 68,
+    "question": "Curing is used specifically for preserving which types of food?",
+    "options": [
+      "Meat and fish",
+      "Milk and yogurt",
+      "Fruits and juices",
+      "Grains and legumes"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 153: 'It [curing] is used specifically for meat and fish.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q69",
+    "qNum": 69,
+    "question": "If curing is used specifically for meat and fish, which method is highlighted in the textbook table for preserving mixed vegetables?",
+    "options": [
+      "Dry salting only",
+      "Freezing at 0°C",
+      "Garnishing",
+      "Pickling"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B4: Pickling is used for preserving vegetables (pp. 153, 157)."
+  },
+  {
+    "id": "c7_science_ch11_12_q70",
+    "qNum": 70,
+    "question": "Which ingredient combination correctly matches the preservation method?",
+    "options": [
+      "Drying — vinegar + nitrates",
+      "Freezing — salt + sugar",
+      "Pickling — salt + vinegar/lemon juice",
+      "Curing — pure water only"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B8: Pickling uses salt + acid (vinegar or lemon juice) (p. 152)."
+  },
+  {
+    "id": "c7_science_ch11_12_q71",
+    "qNum": 71,
+    "question": "In fermentation, how do 'good bacteria' help preserve food?",
+    "options": [
+      "By sealing the jar under vacuum",
+      "By growing against harmful (bad) bacteria",
+      "By freezing the food below -18°C",
+      "By removing all water from the food"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B9: Good bacteria are encouraged to grow against bad bacteria (p. 152)."
+  },
+  {
+    "id": "c7_science_ch11_12_q72",
+    "qNum": 72,
+    "question": "The fermented product sauerkraut is prepared from which vegetable?",
+    "options": [
+      "Cabbage",
+      "Spinach",
+      "Carrot",
+      "Potato"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 152 verbatim (also DM Mardan 08-07-2025 #34!): sauerkraut is made from cabbage."
+  },
+  {
+    "id": "c7_science_ch11_12_q73",
+    "qNum": 73,
+    "question": "Yogurt is a fermented food product obtained from:",
+    "options": [
+      "Meat",
+      "Wheat",
+      "Cabbage",
+      "Milk"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 152: yogurt is a fermented product made from milk."
+  },
+  {
+    "id": "c7_science_ch11_12_q74",
+    "qNum": 74,
+    "question": "What key ingredient is added in curing that is NOT normally added in simple vegetable pickling?",
+    "options": [
+      "Salt",
+      "Water",
+      "Nitrates",
+      "Vinegar"
+    ],
+    "answerIndex": 2,
+    "reason": "Both use salt and acid, but curing also uses nitrates (p. 153)."
+  },
+  {
+    "id": "c7_science_ch11_12_q75",
+    "qNum": 75,
+    "question": "Which statement about curing is CORRECT?",
+    "options": [
+      "It is the simplest home method for orange juice",
+      "It is a complex preservation method requiring a special technique for meat and fish",
+      "It uses only cold water",
+      "It was invented by Louis Pasteur for milk"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 153: Curing is a complex method requiring a special technique, specifically for meat and fish."
+  },
+  {
+    "id": "c7_science_ch11_12_q76",
+    "qNum": 76,
+    "question": "Pasteurization means:",
+    "options": [
+      "Freezing at a certain temperature to keep food microbe free",
+      "Heating at a certain temperature to keep food microbe free",
+      "Drying at a certain temperature to keep food microbe free",
+      "Heating to change the colour of the food"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q10 (p. 157) & p. 153: Pasteurization means heating at a certain temperature to keep food microbe free (Key b)."
+  },
+  {
+    "id": "c7_science_ch11_12_q77",
+    "qNum": 77,
+    "question": "Who was the French chemist and microbiologist after whom the technique of pasteurization was named?",
+    "options": [
+      "Dmitri Mendeleev",
+      "Sir Isaac Newton",
+      "Robert Hooke",
+      "Louis Pasteur"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 153 DO YOU KNOW?: Louis Pasteur, French chemist and microbiologist."
+  },
+  {
+    "id": "c7_science_ch11_12_q78",
+    "qNum": 78,
+    "question": "According to the pickling method in the page 153 table, for how many days should the airtight jar of vegetables and vinegar be left in a dry place?",
+    "options": [
+      "2 days",
+      "30 days",
+      "10 days",
+      "1 day"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 153 table: 'Leave it for 10 days in a dry place.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q79",
+    "qNum": 79,
+    "question": "What was Louis Pasteur's nationality and scientific profession?",
+    "options": [
+      "German botanist and geologist",
+      "French chemist and microbiologist",
+      "Italian physician and mathematician",
+      "British physicist and astronomer"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 153 DO YOU KNOW?: 'Louis Pasteur, French chemist and microbiologist.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q80",
+    "qNum": 80,
+    "question": "In the food preservation table on page 153, which preservation method is listed for Apple jam?",
+    "options": [
+      "Pasteurization",
+      "Freezing",
+      "Dry salting",
+      "Curing"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 153 table prints Apple jam → Pasteurization."
+  },
+  {
+    "id": "c7_science_ch11_12_q81",
+    "qNum": 81,
+    "question": "In the food preservation table on page 153, what is printed in the Preservation Method column for Orange juice?",
+    "options": [
+      "Dry salting",
+      "Curing with nitrates",
+      "Freezing at -18°C",
+      "Sugar 55% by weight"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 153 table prints Orange juice → Sugar 55% by weight."
+  },
+  {
+    "id": "c7_science_ch11_12_q82",
+    "qNum": 82,
+    "question": "What three results are listed in the page 153 table after pickling vegetables for 10 days?",
+    "options": [
+      "Turning into gas, losing all salt, and spoiling quickly",
+      "Growing mold, turning sweet, and melting",
+      "Decolouration in vegetables, change of taste and flavour, and lasting for months",
+      "Freezing solid, no taste change, and lasting 2 days"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 153 table Results: Decolouration in the vegetables; Change of taste and flavour; It will last for months."
+  },
+  {
+    "id": "c7_science_ch11_12_q83",
+    "qNum": 83,
+    "question": "Which of the following is NOT true about pasteurization?",
+    "options": [
+      "It is named after Louis Pasteur",
+      "It relies on freezing food below -18°C",
+      "It heats food at a certain temperature",
+      "It makes food microbe-free"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B10: Pasteurization uses controlled heating, not freezing (pp. 153, 157)."
+  },
+  {
+    "id": "c7_science_ch11_12_q84",
+    "qNum": 84,
+    "question": "Which scientist first discovered that heating food at a certain temperature makes it microbe-free?",
+    "options": [
+      "Louis Pasteur",
+      "Robert Brown",
+      "Wilhelm Röntgen",
+      "Edwin Hubble"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B16: Louis Pasteur made this discovery (p. 153)."
+  },
+  {
+    "id": "c7_science_ch11_12_q85",
+    "qNum": 85,
+    "question": "What is the correct sequence of steps for making vegetable pickles in the page 153 table?",
+    "options": [
+      "Boil in sugar → Add nitrates → Leave open 10 days",
+      "Place wet vegetables in open bowl → Add oil → Freeze",
+      "Seal jar → Wash vegetables → Add water → Freeze 10 days",
+      "Wash & cut → Dry → Place in jar → Add vinegar till soaked → Seal airtight → Leave 10 days"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B15: Exact 6-step sequence from the p. 153 Pickles table."
+  },
+  {
+    "id": "c7_science_ch11_12_q86",
+    "qNum": 86,
+    "question": "What equipment is specified in the page 153 table for making pickles?",
+    "options": [
+      "A freezer set to -18°C",
+      "A plastic bottle with holes",
+      "Clean and dried jar with a lid",
+      "Two small funnels and tape"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 153 table Equipment: 'Clean and dried jar with a lid.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q87",
+    "qNum": 87,
+    "question": "Why must the jar be clean and dried and the vegetables dried before adding vinegar in pickling?",
+    "options": [
+      "Vinegar cannot dissolve salt in a dry jar",
+      "Extra moisture or dirt can introduce spoilage microbes",
+      "Wet jars explode immediately",
+      "Vegetables only change colour when dirty"
+    ],
+    "answerIndex": 1,
+    "reason": "Clean, dry equipment and dried vegetables prevent unwanted microbial spoilage (p. 153)."
+  },
+  {
+    "id": "c7_science_ch11_12_q88",
+    "qNum": 88,
+    "question": "Which three ingredients are listed for making pickles in the page 153 table?",
+    "options": [
+      "Vegetables of your choice, vinegar or lemon juice, and salt",
+      "Milk, good bacteria, and oil",
+      "Rubbing alcohol, aloe vera, and vinegar",
+      "Apples, sugar, and nitrates"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 153 table Ingredients: Vegetables of your choice, Vinegar / lemon juice, Salt."
+  },
+  {
+    "id": "c7_science_ch11_12_q89",
+    "qNum": 89,
+    "question": "How much vinegar must be added to the jar when pickling vegetables?",
+    "options": [
+      "No vinegar is needed",
+      "Only 5 to 10 drops",
+      "Half a teaspoon",
+      "Until all the vegetables are completely soaked"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 153 table: 'Add vinegar in the jar till all the vegetables are completely soaked.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q90",
+    "qNum": 90,
+    "question": "Which home preservation method on page 152 explicitly includes pasteurising before vacuum sealing?",
+    "options": [
+      "Dry salting",
+      "Freezing",
+      "Canning",
+      "Drying"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 152: In canning, food is heated at a specified temperature for a certain time (pasteurising) and vacuum sealed."
+  },
+  {
+    "id": "c7_science_ch11_12_q91",
+    "qNum": 91,
+    "question": "The instrument used by doctors for listening to heart beats is called:",
+    "options": [
+      "Stethoscope",
+      "Microscope",
+      "Periscope",
+      "Ophthalmoscope"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q5 (p. 157) & p. 154: Stethoscope is used by doctors to listen to heart beats (Key a)."
+  },
+  {
+    "id": "c7_science_ch11_12_q92",
+    "qNum": 92,
+    "question": "Which of the following is used for making a working model of a stethoscope?",
+    "options": [
+      "Funnels, plastic tube, balloons and duct tape",
+      "Funnels and duct tape only",
+      "Tubing and duct tape only",
+      "Balloons and duct tape only"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q6 (p. 157) & p. 154: Funnels, plastic tube, balloons, and duct tape are all required (Key a)."
+  },
+  {
+    "id": "c7_science_ch11_12_q93",
+    "qNum": 93,
+    "question": "When making a simple stethoscope in school, how are the balloons attached to the funnels?",
+    "options": [
+      "Cut the necks off the balloons and stretch the balloon membranes tightly across the wide openings of the funnels, securing with tape",
+      "Inflate the balloons fully and tie them to the tube",
+      "Stuff whole balloons inside the narrow plastic tube",
+      "Melt the balloons onto the scissors"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. B Q3 & p. 154 Fig. 11.12 model: Stretched balloon membranes act as diaphragms on the funnel mouths, secured with duct/electrical tape."
+  },
+  {
+    "id": "c7_science_ch11_12_q94",
+    "qNum": 94,
+    "question": "How many small funnels and how many medium-sized balloons are listed on page 154 to make a simple stethoscope?",
+    "options": [
+      "Four funnels and one balloon",
+      "Two small funnels and two medium-sized balloons",
+      "Three funnels and three balloons",
+      "One funnel and four balloons"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 154 MATERIALS NEEDED: Two small funnels and two medium-sized balloons."
+  },
+  {
+    "id": "c7_science_ch11_12_q95",
+    "qNum": 95,
+    "question": "What length and type of tubing is listed on page 154 for making a simple stethoscope?",
+    "options": [
+      "One glass capillary tube",
+      "One two feet-long plastic tube (colorless)",
+      "One ten feet-long iron pipe",
+      "Two short wooden straws"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 154 MATERIALS NEEDED: 'One two feet-long plastic tube (colorless).'"
+  },
+  {
+    "id": "c7_science_ch11_12_q96",
+    "qNum": 96,
+    "question": "Which type of tape is listed on page 154 for securing the parts of a homemade stethoscope?",
+    "options": [
+      "Electrical tape or regular duct tape",
+      "Paper glue only",
+      "Waterproof cement",
+      "No tape is needed"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 154 MATERIALS NEEDED: 'Electrical tape or regular duct tape.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q97",
+    "qNum": 97,
+    "question": "Which cutting tool is listed among the five materials needed on page 154 to make a simple stethoscope?",
+    "options": [
+      "A surgical scalpel",
+      "A wire stripper",
+      "A metal saw",
+      "A pair of scissors"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 154 MATERIALS NEEDED: 'A pair of scissors.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q98",
+    "qNum": 98,
+    "question": "Which instrument is CORRECTLY matched with its function?",
+    "options": [
+      "Ophthalmoscope — measuring temperature",
+      "Microscope — listening to heartbeats",
+      "Stethoscope — listening to heartbeats",
+      "Periscope — measuring mass"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B5: Stethoscope listens to heartbeats; microscope magnifies tiny objects, periscope views over obstacles, ophthalmoscope examines eyes (p. 157)."
+  },
+  {
+    "id": "c7_science_ch11_12_q99",
+    "qNum": 99,
+    "question": "Which item is NOT needed to build the classroom stethoscope model on page 154?",
+    "options": [
+      "Two small funnels",
+      "Vinegar",
+      "Colorless plastic tube",
+      "Duct tape"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B6: Vinegar is for pickling, not for making a stethoscope (p. 154)."
+  },
+  {
+    "id": "c7_science_ch11_12_q100",
+    "qNum": 100,
+    "question": "In the homemade stethoscope model, how are the two funnels connected to each other?",
+    "options": [
+      "By inserting the narrow stem of each funnel into opposite ends of the 2-foot plastic tube and taping firmly",
+      "By tying them with a wet thread",
+      "By submerging them in water",
+      "By gluing the wide mouths together directly"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B21: Each funnel's stem fits into an end of the 2-foot plastic tube and is sealed with tape (p. 154)."
+  },
+  {
+    "id": "c7_science_ch11_12_q101",
+    "qNum": 101,
+    "question": "What two design variables does page 154 invite students to experiment with when creating their own stethoscope?",
+    "options": [
+      "Different temperatures below -18°C",
+      "Different colours of vinegar and salt",
+      "Different brands of aloe vera gel",
+      "Different sizes of funnels and varying the length of the tubing"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 154: 'You can experiment with different sizes of funnels and vary the length of the tubing to create your own stethoscope.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q102",
+    "qNum": 102,
+    "question": "In a homemade stethoscope, what is the acoustic role of the stretched balloon membrane on the funnel?",
+    "options": [
+      "It blocks all sound from entering the funnel",
+      "It cools the patient's chest",
+      "It vibrates with heartbeat sounds and amplifies/ transmits them into the air column inside the tube",
+      "It measures blood pressure in Pascals"
+    ],
+    "answerIndex": 2,
+    "reason": "The stretched balloon acts as a vibrating diaphragm transmitting sound waves into the tube (p. 154)."
+  },
+  {
+    "id": "c7_science_ch11_12_q103",
+    "qNum": 103,
+    "question": "What is the role of the plastic tube in the homemade stethoscope?",
+    "options": [
+      "It generates electrical energy",
+      "It guides sound waves cleanly from the chest funnel to the listener's ear without dispersing them",
+      "It cools the air to -18°C",
+      "It stores liquid ethanol"
+    ],
+    "answerIndex": 1,
+    "reason": "The hollow tube channels sound vibrations directly to the ear (p. 154)."
+  },
+  {
+    "id": "c7_science_ch11_12_q104",
+    "qNum": 104,
+    "question": "How many total distinct material items are illustrated under 'MATERIALS NEEDED' on page 154?",
+    "options": [
+      "5 items (funnels, plastic tube, balloons, tape, scissors)",
+      "10 items",
+      "2 items",
+      "8 items"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 154 displays 5 material icons: two small funnels, 2-ft plastic tube, two medium balloons, electrical/duct tape, and scissors."
+  },
+  {
+    "id": "c7_science_ch11_12_q105",
+    "qNum": 105,
+    "question": "Which medical instrument listed as a distractor in Exercise A Q5 is actually used by doctors to examine the inside of the eye?",
+    "options": [
+      "Stethoscope",
+      "Periscope",
+      "Microscope",
+      "Ophthalmoscope"
+    ],
+    "answerIndex": 3,
+    "reason": "An ophthalmoscope examines the eye; a stethoscope listens to heartbeats (p. 157)."
+  },
+  {
+    "id": "c7_science_ch11_12_q106",
+    "qNum": 106,
+    "question": "After constructing the simple stethoscope, how does page 154–155 ask students to record the steps they followed?",
+    "options": [
+      "As a pie chart of Earth's water",
+      "As a temperature conversion table",
+      "In the form of a flow chart",
+      "As a balanced chemical equation"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 154–155: 'After your construction write down the steps you followed in the form of a flow chart.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q107",
+    "qNum": 107,
+    "question": "What is common between making a simple stethoscope and making a string telephone (Ex. C Q2a)?",
+    "options": [
+      "Both preserve food by pasteurization",
+      "Both collect sound vibrations with a diaphragm/ cup and transmit sound waves along a connecting medium (tube or taut string) to the ear",
+      "Both use ethanol and aloe vera gel",
+      "Both conserve agricultural water"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. C Q2a (p. 158): Both devices transmit sound vibrations from a receiver to the listener's ear."
+  },
+  {
+    "id": "c7_science_ch11_12_q108",
+    "qNum": 108,
+    "question": "How do flow charts help us understand a scientific or engineering process?",
+    "options": [
+      "By showing steps in a clear, logical, sequential order using connected boxes and arrows",
+      "By hiding the order of steps",
+      "By replacing all laboratory equipment",
+      "By measuring heartbeats automatically"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 155 presents a 4-box sequential arrow flowchart to organize construction steps."
+  },
+  {
+    "id": "c7_science_ch11_12_q109",
+    "qNum": 109,
+    "question": "According to page 155, what biological fact can students learn using a self-made stethoscope?",
+    "options": [
+      "How vinegar preserves vegetables",
+      "How gravity causes ocean tides",
+      "How plants absorb water through roots",
+      "How heart rates are different for different people"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 155: 'A self-made stethoscope is a way to learn about how heart rates are different for different people.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q110",
+    "qNum": 110,
+    "question": "How does page 155 instruct students to measure and compare heart rate with friends?",
+    "options": [
+      "Measure body temperature in Kelvin",
+      "Count heartbeats for 1 second and divide by 10",
+      "Count the number of times your heart beats in one minute and compare with friends",
+      "Weigh your heart on a spring balance"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 155: 'count the number of times your heart beats in one minute and compare it with your friends.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q111",
+    "qNum": 111,
+    "question": "Besides heartbeats, what other internal body sounds can be listened to with a stethoscope?",
+    "options": [
+      "Light waves from the eyes",
+      "Breathing (lung) sounds and stomach/bowel sounds",
+      "Magnetic fields in bones",
+      "Static electricity in hair"
+    ],
+    "answerIndex": 1,
+    "reason": "A stethoscope picks up internal body sounds such as heartbeat, breathing/lungs, and digestive sounds (p. 155)."
+  },
+  {
+    "id": "c7_science_ch11_12_q112",
+    "qNum": 112,
+    "question": "Using the same sound-collection and transmission technique as a stethoscope and string telephone, what else can you make (Ex. C Q2b)?",
+    "options": [
+      "A simple megaphone, ear trumpet, or speaking tube",
+      "A drip irrigation valve",
+      "A freezer",
+      "A hand sanitizer bottle"
+    ],
+    "answerIndex": 0,
+    "reason": "A megaphone, ear trumpet, or speaking tube uses the same funnel/tube sound-channeling principle (p. 158)."
+  },
+  {
+    "id": "c7_science_ch11_12_q113",
+    "qNum": 113,
+    "question": "How many empty step boxes connected by downward arrows appear in the flowchart template on page 155?",
+    "options": [
+      "10 boxes",
+      "2 boxes",
+      "8 boxes",
+      "4 boxes"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B17: The flowchart template on page 155 has 4 sequential boxes connected by 3 downward arrows."
+  },
+  {
+    "id": "c7_science_ch11_12_q114",
+    "qNum": 114,
+    "question": "For a string telephone to transmit sound clearly between two cups, the connecting string must be:",
+    "options": [
+      "Completely loose and slack",
+      "Cut in the middle",
+      "Pulled tight (taut)",
+      "Soaked in vinegar"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B23: A taut string conducts mechanical sound vibrations from one cup base to the other."
+  },
+  {
+    "id": "c7_science_ch11_12_q115",
+    "qNum": 115,
+    "question": "If a student counts 18 heartbeats in 15 seconds using their homemade stethoscope, what is their heart rate in beats per minute?",
+    "options": [
+      "90 beats/minute",
+      "72 beats/minute",
+      "54 beats/minute",
+      "36 beats/minute"
+    ],
+    "answerIndex": 1,
+    "reason": "18 beats × (60 s / 15 s) = 18 × 4 = 72 beats/minute (application of p. 155 activity)."
+  },
+  {
+    "id": "c7_science_ch11_12_q116",
+    "qNum": 116,
+    "question": "Why might one student's heart rate measured with a stethoscope be higher than a classmate's?",
+    "options": [
+      "Heart rate varies with physical activity, fitness, age, and excitement",
+      "Plastic tubes change the speed of blood",
+      "Stethoscopes always double the beat count",
+      "Every human has an identical fixed heart rate"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 155 highlights that heart rates differ for different people (and rise after exercise)."
+  },
+  {
+    "id": "c7_science_ch11_12_q117",
+    "qNum": 117,
+    "question": "What type of wave carries heartbeat sounds through the plastic tube of a stethoscope?",
+    "options": [
+      "Radio wave",
+      "X-ray",
+      "Ultraviolet wave",
+      "Sound wave (longitudinal mechanical wave)"
+    ],
+    "answerIndex": 3,
+    "reason": "Heartbeat sounds travel as mechanical sound waves through the air inside the tube (cross-unit link to Unit 9)."
+  },
+  {
+    "id": "c7_science_ch11_12_q118",
+    "qNum": 118,
+    "question": "If a student cannot hear any heartbeat with their homemade stethoscope, what is the MOST likely cause?",
+    "options": [
+      "Scissors were used to cut the balloon",
+      "The room has too much light",
+      "The balloon diaphragm is loose or there is an air gap at the funnel-tube joint",
+      "The plastic tube is colorless"
+    ],
+    "answerIndex": 2,
+    "reason": "A loose balloon or untaped air leak prevents sound vibrations from channeling cleanly down the tube (p. 154)."
+  },
+  {
+    "id": "c7_science_ch11_12_q119",
+    "qNum": 119,
+    "question": "In a flow chart, what do the arrows between boxes indicate?",
+    "options": [
+      "The cost of materials",
+      "The direction and sequence from one step to the next",
+      "The weight of the apparatus",
+      "The temperature of the room"
+    ],
+    "answerIndex": 1,
+    "reason": "Flowchart arrows indicate the exact sequential flow of steps in a process (p. 155)."
+  },
+  {
+    "id": "c7_science_ch11_12_q120",
+    "qNum": 120,
+    "question": "Which statement about a stethoscope and a string telephone is FALSE?",
+    "options": [
+      "Both require electricity to work",
+      "Both transmit sound vibrations",
+      "Both can be built from simple everyday materials",
+      "Both allow a listener to hear faint sounds more clearly"
+    ],
+    "answerIndex": 0,
+    "reason": "Neither a simple mechanical stethoscope nor a string telephone requires electricity (pp. 154, 158)."
+  },
+  {
+    "id": "c7_science_ch11_12_q121",
+    "qNum": 121,
+    "question": "Use of hand sanitizer helps in:",
+    "options": [
+      "Killing germs from the skin and keeping it safe",
+      "Removing germs",
+      "Keeping skin safe",
+      "Keeping skin moisturized"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q7 (p. 157) & p. 156: Sanitizer kills germs from the skin and keeps it safe (Key a)."
+  },
+  {
+    "id": "c7_science_ch11_12_q122",
+    "qNum": 122,
+    "question": "According to page 156, what is the key difference between washing hands with soap and water versus using a hand sanitizer?",
+    "options": [
+      "There is no difference in how they act",
+      "Soap kills germs instantly, whereas sanitizer only rinses them off",
+      "Soap and water help to remove germs, whereas a sanitizer kills germs from our skin without damaging it",
+      "Sanitizer requires running water, whereas soap does not"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 156 verbatim & Ex. C Q3a (p. 158): Soaps and water remove germs; sanitizer kills germs without damaging skin."
+  },
+  {
+    "id": "c7_science_ch11_12_q123",
+    "qNum": 123,
+    "question": "Page 156 states that people nowadays use hand sanitizers to prevent germs and stay protected from which virus?",
+    "options": [
+      "Tobacco mosaic virus",
+      "Bacteriophage",
+      "Polio virus",
+      "Corona virus"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 156: 'in order to prevent themselves from germs and stay protected from corona virus.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q124",
+    "qNum": 124,
+    "question": "A hand sanitizer contains how many essential ingredients according to page 156?",
+    "options": [
+      "Two essential ingredients (one that kills germs and one good for skin)",
+      "Five essential ingredients",
+      "Four acids and one salt",
+      "One ingredient only"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 156: 'it contains two essential ingredients one that kills germs and the other which is good for skin.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q125",
+    "qNum": 125,
+    "question": "Which verb does the textbook use for the action of SOAP AND WATER on germs?",
+    "options": [
+      "Pasteurize germs",
+      "Kill germs without damaging skin",
+      "Ferment germs",
+      "Remove germs"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 156: 'Soaps and water help to remove germs.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q126",
+    "qNum": 126,
+    "question": "Which phrase does the textbook use for the action of HAND SANITIZER on germs?",
+    "options": [
+      "Washes germs down the drain",
+      "Freezes germs to -18°C",
+      "Kills the germs from our skin without damaging it",
+      "Feeds good bacteria on skin"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 156: 'whereas a sanitizer kills the germs from our skin without damaging it.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q127",
+    "qNum": 127,
+    "question": "What practical reason does page 156 give for making our own hand sanitizer?",
+    "options": [
+      "Because soap cannot be used with water",
+      "Instead of buying an expensive sanitizer from the market",
+      "To replace drinking water",
+      "Because commercial sanitizers do not exist"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 156: 'Can we make our own sanitizer instead of buying an expensive sanitizer from the market? Yes we can.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q128",
+    "qNum": 128,
+    "question": "Which statement about hand sanitizer is INCORRECT?",
+    "options": [
+      "It damages the skin in order to kill germs",
+      "It contains a germ-killing ingredient and a skin-friendly ingredient",
+      "It helps protect against coronavirus",
+      "It kills germs on the skin"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B7: Page 156 emphasizes that sanitizer kills germs WITHOUT damaging the skin."
+  },
+  {
+    "id": "c7_science_ch11_12_q129",
+    "qNum": 129,
+    "question": "When running water and soap are unavailable while travelling, what is the best alternative to kill germs on hands?",
+    "options": [
+      "Wiping hands on dry cloth only",
+      "Rinsing hands with vinegar",
+      "Blowing air on hands",
+      "Using an alcohol-based hand sanitizer"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B24: Alcohol-based hand sanitizer kills germs without needing water (pp. 156, 158)."
+  },
+  {
+    "id": "c7_science_ch11_12_q130",
+    "qNum": 130,
+    "question": "Exercise C Q3b asks students to design a poster promoting:",
+    "options": [
+      "Food spoilage",
+      "Deforestation",
+      "Self-hygiene and cleanliness",
+      "Excessive water usage"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 158 Ex. C Q3b: 'Make a poster to promote self-hygiene and cleanliness.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q131",
+    "qNum": 131,
+    "question": "Why is a skin-protecting ingredient necessary alongside alcohol in hand sanitizer?",
+    "options": [
+      "Alcohol turns into solid ice without gel",
+      "Rubbing alcohol alone can dry out or irritate skin, so aloe vera gel keeps skin safe",
+      "Alcohol cannot kill germs without fragrance",
+      "Aloe vera gel is the only germ-killer"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 156 specifies one essential ingredient kills germs and the other is good for skin."
+  },
+  {
+    "id": "c7_science_ch11_12_q132",
+    "qNum": 132,
+    "question": "Which of the following is TRUE regarding soap/water and hand sanitizer?",
+    "options": [
+      "Both help protect against germs, though soap removes them while sanitizer kills them",
+      "Neither has any effect on germs",
+      "Soap kills germs without water",
+      "Sanitizer only removes dirt and never kills germs"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 156 contrasts soap and water (removes germs) with sanitizer (kills germs on skin)."
+  },
+  {
+    "id": "c7_science_ch11_12_q133",
+    "qNum": 133,
+    "question": "Why is hand hygiene especially important in preventing infectious diseases like COVID-19?",
+    "options": [
+      "Washing hands changes body temperature",
+      "Sanitizer acts as a vaccine inside blood",
+      "Germs only live on fingernails",
+      "Hands frequently touch contaminated surfaces and then transfer germs to the mouth, nose, or eyes"
+    ],
+    "answerIndex": 3,
+    "reason": "Regular handwashing or sanitizing breaks germ transmission via hands (p. 156)."
+  },
+  {
+    "id": "c7_science_ch11_12_q134",
+    "qNum": 134,
+    "question": "The term 'germs' on page 156 refers broadly to:",
+    "options": [
+      "Plant roots",
+      "Beneficial vitamins",
+      "Harmful microorganisms such as bacteria and viruses",
+      "Minerals in drinking water"
+    ],
+    "answerIndex": 2,
+    "reason": "Germs are harmful microorganisms (including bacteria and viruses such as coronavirus) (p. 156)."
+  },
+  {
+    "id": "c7_science_ch11_12_q135",
+    "qNum": 135,
+    "question": "If your hands are visibly muddy or greasy, which method is better for physically removing the dirt along with germs?",
+    "options": [
+      "Applying 2 drops of essential oil",
+      "Washing hands with soap and water",
+      "Rubbing dry salt on hands",
+      "Using only aloe vera gel"
+    ],
+    "answerIndex": 1,
+    "reason": "Soap and water physically remove dirt and germs (p. 156)."
+  },
+  {
+    "id": "c7_science_ch11_12_q136",
+    "qNum": 136,
+    "question": "In the textbook recipe 'How to make hand sanitizer?', what quantity of rubbing alcohol is used?",
+    "options": [
+      "2/3 cup",
+      "2 cups",
+      "5–10 drops",
+      "1/3 cup"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 156 recipe: 1. 2/3 cup of rubbing alcohol; 2. 1/3 cup of aloe vera gel; 3. 5–10 drops of essential oil."
+  },
+  {
+    "id": "c7_science_ch11_12_q137",
+    "qNum": 137,
+    "question": "What quantity of aloe vera gel is required in the page 156 hand sanitizer recipe?",
+    "options": [
+      "5–10 drops",
+      "2/3 cup",
+      "1 cup",
+      "1/3 cup"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 156 recipe: 1/3 cup of aloe vera gel."
+  },
+  {
+    "id": "c7_science_ch11_12_q138",
+    "qNum": 138,
+    "question": "How many drops of essential oil (optional) are added in the page 156 hand sanitizer recipe?",
+    "options": [
+      "50–100 drops",
+      "1–2 cups",
+      "5–10 drops",
+      "1/3 cup"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 156 recipe: '5–10 drops of essential oil (optional).'"
+  },
+  {
+    "id": "c7_science_ch11_12_q139",
+    "qNum": 139,
+    "question": "In the page 156 sanitizer table, what is 'Ethanol' (rubbing alcohol) used for?",
+    "options": [
+      "Moisturizing and thickening the gel",
+      "Killing germs (antiseptic/disinfectant agent)",
+      "Colouring the bottle",
+      "Adding pleasant smell only"
+    ],
+    "answerIndex": 1,
+    "reason": "Ethanol (rubbing alcohol) is the active germ-killing ingredient in hand sanitizer (p. 156)."
+  },
+  {
+    "id": "c7_science_ch11_12_q140",
+    "qNum": 140,
+    "question": "What is 'Aloe vera gel' used for in homemade hand sanitizer?",
+    "options": [
+      "Soothing/moisturizing skin and preventing alcohol from drying or damaging it (plus giving gel consistency)",
+      "Making the mixture acidic like vinegar",
+      "Killing 100% of viruses by itself",
+      "Replacing ethanol completely"
+    ],
+    "answerIndex": 0,
+    "reason": "Aloe vera gel is the skin-friendly ingredient that protects skin from drying while giving gel texture (p. 156)."
+  },
+  {
+    "id": "c7_science_ch11_12_q141",
+    "qNum": 141,
+    "question": "What is 'Essential oil' used for in the homemade hand sanitizer recipe?",
+    "options": [
+      "Serving as the main germ-killing solvent",
+      "Thickening water into ice",
+      "Replacing aloe vera gel",
+      "Providing a pleasant fragrance (optional ingredient)"
+    ],
+    "answerIndex": 3,
+    "reason": "Essential oil (5–10 drops, optional) adds pleasant scent to the sanitizer (p. 156)."
+  },
+  {
+    "id": "c7_science_ch11_12_q142",
+    "qNum": 142,
+    "question": "What is the correct order of directions for making hand sanitizer on page 156?",
+    "options": [
+      "Boil aloe vera → Add vinegar → Seal 10 days",
+      "Mix water and salt → Add rubbing alcohol",
+      "Mix ethanol with aloe vera thoroughly in a bowl → Blend in a few drops of essential oil → Pour into a bottle for use",
+      "Pour essential oil into bottle → Freeze → Add ethanol"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 156 Directions: Mix ethanol with aloe vera thoroughly → Blend in essential oil → Pour into a bottle."
+  },
+  {
+    "id": "c7_science_ch11_12_q143",
+    "qNum": 143,
+    "question": "What is the volume ratio of rubbing alcohol (2/3 cup) to aloe vera gel (1/3 cup) in the page 156 sanitizer recipe?",
+    "options": [
+      "3: 1",
+      "2: 1",
+      "1: 2",
+      "1: 1"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B18: (2/3): (1/3) = 2: 1 (two parts rubbing alcohol to one part aloe vera gel)."
+  },
+  {
+    "id": "c7_science_ch11_12_q144",
+    "qNum": 144,
+    "question": "If you want to make 3 cups of homemade hand sanitizer following the textbook proportions, how much rubbing alcohol and aloe vera gel do you need?",
+    "options": [
+      "2 cups rubbing alcohol and 1 cup aloe vera gel",
+      "1 cup rubbing alcohol and 2 cups aloe vera gel",
+      "1.5 cups of each",
+      "2.5 cups rubbing alcohol and 0.5 cup aloe vera gel"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B18: Scaling 2/3 cup + 1/3 cup = 1 cup by 3 gives 2 cups alcohol + 1 cup aloe vera gel (p. 156)."
+  },
+  {
+    "id": "c7_science_ch11_12_q145",
+    "qNum": 145,
+    "question": "Which chemical name is used in the Directions and Table on page 156 for the rubbing alcohol ingredient?",
+    "options": [
+      "Acetone",
+      "Acetic acid",
+      "Methanol",
+      "Ethanol"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 156 Directions & Table refer to the rubbing alcohol ingredient as Ethanol."
+  },
+  {
+    "id": "c7_science_ch11_12_q146",
+    "qNum": 146,
+    "question": "Which ingredient in the page 156 sanitizer recipe is marked '(optional)'?",
+    "options": [
+      "A bottle for storage",
+      "Rubbing alcohol (ethanol)",
+      "Essential oil",
+      "Aloe vera gel"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 156: '3. 5–10 drops of essential oil (optional).'"
+  },
+  {
+    "id": "c7_science_ch11_12_q147",
+    "qNum": 147,
+    "question": "In 1 cup of the textbook hand sanitizer (2/3 cup alcohol + 1/3 cup aloe vera gel), roughly what percentage by volume is rubbing alcohol?",
+    "options": [
+      "About 33%",
+      "About 67%",
+      "About 10%",
+      "About 95%"
+    ],
+    "answerIndex": 1,
+    "reason": "2/3 ≈ 66.7% (~67%) rubbing alcohol by volume (above the 60% minimum needed to kill germs effectively)."
+  },
+  {
+    "id": "c7_science_ch11_12_q148",
+    "qNum": 148,
+    "question": "Why should the finished hand sanitizer be poured into a closed bottle right after mixing?",
+    "options": [
+      "Because ethanol evaporates quickly if left open in a bowl",
+      "Because sunlight turns ethanol into water",
+      "Because essential oil freezes",
+      "Because aloe vera turns into solid rock in air"
+    ],
+    "answerIndex": 0,
+    "reason": "Alcohol (ethanol) is volatile and evaporates rapidly unless stored in a sealed bottle (p. 156)."
+  },
+  {
+    "id": "c7_science_ch11_12_q149",
+    "qNum": 149,
+    "question": "Which statement about the page 156 sanitizer recipe is FALSE?",
+    "options": [
+      "The final mixture is poured into a bottle for use",
+      "Ethanol and aloe vera are mixed thoroughly in a bowl",
+      "5–10 drops of essential oil are optional",
+      "More aloe vera gel than rubbing alcohol is used"
+    ],
+    "answerIndex": 3,
+    "reason": "2/3 cup rubbing alcohol is DOUBLE the 1/3 cup of aloe vera gel (p. 156)."
+  },
+  {
+    "id": "c7_science_ch11_12_q150",
+    "qNum": 150,
+    "question": "Because ethanol (rubbing alcohol) is flammable, what safety precaution applies when preparing or storing homemade sanitizer?",
+    "options": [
+      "Heat it on a stove before bottling",
+      "Mix it with boiling oil",
+      "Keep it away from open flames and heat sources",
+      "Store it inside a hot oven"
+    ],
+    "answerIndex": 2,
+    "reason": "Ethanol is flammable and must be kept away from fire and heat (standard safety for p. 156 activity)."
+  },
+  {
+    "id": "c7_science_ch11_12_q151",
+    "qNum": 151,
+    "question": "Which list contains FIVE valid food preservation methods described in Unit 11 (Ex. B Q1)?",
+    "options": [
+      "Sprinkling, dripping, filtering, pumping, and piping",
+      "Canning, freezing, drying, fermenting, and pickling",
+      "Sanitizing, taping, cutting, listening, and weighing",
+      "Garnishing, boiling, chopping, serving, and tasting"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. B Q1 & pp. 152–153: Valid methods include canning, freezing, drying, fermenting, pickling, dry salting, curing, and pasteurization."
+  },
+  {
+    "id": "c7_science_ch11_12_q152",
+    "qNum": 152,
+    "question": "For a 15- to 30-day camping trip with NO electricity and NO shops (Ex. C Q1), which preservation method is UNSUITABLE?",
+    "options": [
+      "Freezing at -18°C",
+      "Pickling or curing",
+      "Drying (nuts, grains, dried fruits)",
+      "Canning (vacuum-sealed jars)"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. C Q1 (p. 157): Without electricity, freezing is impossible; dried, canned, pickled, and cured foods stay safe."
+  },
+  {
+    "id": "c7_science_ch11_12_q153",
+    "qNum": 153,
+    "question": "Which food set provides balanced nutrition (carbohydrates, proteins, vitamins) AND lasts 15–30 days without electricity on a camping trip?",
+    "options": [
+      "Fresh raw milk and uncooked fresh fish only",
+      "Ice cream and fresh lettuce only",
+      "Plain salt and water only",
+      "Dried grains/legumes, canned/cured meat or fish, dried fruits/nuts, and pickled vegetables"
+    ],
+    "answerIndex": 3,
+    "reason": "Dried, canned, cured, and pickled foods preserve nutrients safely for weeks/months without refrigeration (pp. 152–153, 157)."
+  },
+  {
+    "id": "c7_science_ch11_12_q154",
+    "qNum": 154,
+    "question": "Which food is paired with its MOST appropriate Unit 11 preservation method?",
+    "options": [
+      "Dry nuts and legumes — Pickling in vinegar only",
+      "Milk into yogurt — Dry salting",
+      "Meat and fish — Curing (salt, acid, and nitrates)",
+      "Fresh cabbage into sauerkraut — Freezing at -18°C"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 153: Curing is used specifically for meat and fish; sauerkraut & yogurt use fermentation."
+  },
+  {
+    "id": "c7_science_ch11_12_q155",
+    "qNum": 155,
+    "question": "Which preservation method requires continuous electrical power to maintain -18°C?",
+    "options": [
+      "Dry salting",
+      "Freezing",
+      "Drying",
+      "Pickling"
+    ],
+    "answerIndex": 1,
+    "reason": "Only freezing requires continuous refrigeration at -18°C (p. 152)."
+  },
+  {
+    "id": "c7_science_ch11_12_q156",
+    "qNum": 156,
+    "question": "According to the page 153 table, properly sealed vegetable pickles remain safe to eat for:",
+    "options": [
+      "Months",
+      "Only 10 hours",
+      "Only 2 days",
+      "Only 1 week"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 153 table Results: 'It will last for months.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q157",
+    "qNum": 157,
+    "question": "Which two preservation methods rely on removing moisture or binding water with salt to stop microbial growth?",
+    "options": [
+      "Freezing and sprinkling",
+      "Canning and boiling only",
+      "Pasteurization and garnishing",
+      "Drying and dry salting"
+    ],
+    "answerIndex": 3,
+    "reason": "Drying dehydrates food, and dry salting draws out moisture to inhibit microbes (pp. 152–153)."
+  },
+  {
+    "id": "c7_science_ch11_12_q158",
+    "qNum": 158,
+    "question": "How many named food preservation techniques (including pasteurization) are described in Section 11.2?",
+    "options": [
+      "15",
+      "3 only",
+      "8 (canning, freezing, drying, fermenting, pickling, dry salting, curing, pasteurization)",
+      "2 only"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B19: 7 methods in main text + pasteurization in DO YOU KNOW?/table = 8 techniques (pp. 152–153)."
+  },
+  {
+    "id": "c7_science_ch11_12_q159",
+    "qNum": 159,
+    "question": "Why are dried fruits, nuts, and grains especially practical for long hiking/camping trips without shops?",
+    "options": [
+      "They require a freezer at -18°C",
+      "They are lightweight (water removed), energy-dense, and resist microbial spoilage without refrigeration",
+      "They spoil within 24 hours",
+      "They must be soaked in nitrates"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B22: Drying removes water weight and prevents microbial growth (pp. 152, 157)."
+  },
+  {
+    "id": "c7_science_ch11_12_q160",
+    "qNum": 160,
+    "question": "Which preservation method changes a food's taste and flavour using beneficial bacteria rather than killing all bacteria?",
+    "options": [
+      "Fermenting",
+      "Canning",
+      "Freezing",
+      "Pasteurization"
+    ],
+    "answerIndex": 0,
+    "reason": "Fermenting encourages good bacteria to grow against bad bacteria (p. 152)."
+  },
+  {
+    "id": "c7_science_ch11_12_q161",
+    "qNum": 161,
+    "question": "How do canning and pasteurization BOTH make food safe from microbes?",
+    "options": [
+      "Both add nitrates",
+      "Both chill food to -18°C",
+      "Both soak food in lemon juice for 10 days",
+      "Both heat food at a specified temperature to kill microbes"
+    ],
+    "answerIndex": 3,
+    "reason": "Canning heats (pasteurises) food before vacuum sealing; pasteurization heats food to make it microbe-free (pp. 152–153)."
+  },
+  {
+    "id": "c7_science_ch11_12_q162",
+    "qNum": 162,
+    "question": "Which of the following is NOT preserved by using salt?",
+    "options": [
+      "Pickling",
+      "Dry salting",
+      "Freezing",
+      "Curing"
+    ],
+    "answerIndex": 2,
+    "reason": "Pickling, dry salting, and curing all use salt; freezing relies on low temperature (-18°C) (pp. 152–153)."
+  },
+  {
+    "id": "c7_science_ch11_12_q163",
+    "qNum": 163,
+    "question": "A farmer has a large harvest of summer mangoes and wants to keep them without a freezer. Which two methods from Section 11.2 work best?",
+    "options": [
+      "Curing with nitrates only",
+      "Pickling (raw mangoes) or drying/canning",
+      "Leaving them in open water",
+      "Chilling to -18°C only"
+    ],
+    "answerIndex": 1,
+    "reason": "Fruits can be dried, canned, or pickled without needing electricity (pp. 152–153)."
+  },
+  {
+    "id": "c7_science_ch11_12_q164",
+    "qNum": 164,
+    "question": "Why do dairy and eggs appear under 'Freezing' rather than 'Drying' in the textbook's lists?",
+    "options": [
+      "The textbook lists dairy and eggs under freezing, whereas drying lists fruits, vegetables, meats, seafood, grains, legumes, and nuts",
+      "Grains cannot be dried",
+      "Eggs cannot be cooled",
+      "Dairy contains no water"
+    ],
+    "answerIndex": 0,
+    "reason": "Directly compares the textbook's Freezing and Drying food lists on p. 152."
+  },
+  {
+    "id": "c7_science_ch11_12_q165",
+    "qNum": 165,
+    "question": "When planning food for a 1-month off-grid camp, which factor does Exercise C Q1 explicitly ask you to include in your table?",
+    "options": [
+      "Only the price in rupees",
+      "Only the weight of the tent",
+      "Only the colour of the jars",
+      "Food items (nutritional requirements), preservation method used, and days safe for consumption"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. C Q1 (p. 157) lists parts a (food items/nutrition), b (preservation method), and c (days safe for consumption)."
+  },
+  {
+    "id": "c7_science_ch11_12_q166",
+    "qNum": 166,
+    "question": "Why is water conservation a major challenge in Pakistan (Ex. B Q2 & p. 148)?",
+    "options": [
+      "Salt water makes up only 2% of Earth's water",
+      "Water is not used in agriculture",
+      "Rapidly growing population, limited fresh water (only 2% globally), uneven access to clean water, and agricultural/pipeline wastage",
+      "Pakistan has no rivers or rainfall at all"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 148–149 & Ex. B Q2 (p. 157): Population growth, scarce fresh water, lack of clean water access in many areas, and wastage make conservation vital."
+  },
+  {
+    "id": "c7_science_ch11_12_q167",
+    "qNum": 167,
+    "question": "In Project Work 'My water footprint', what is meant by 'virtual water'?",
+    "options": [
+      "Rainwater that falls into oceans",
+      "Water used indirectly for making food, electricity, and products we use",
+      "Water drunk directly from a glass",
+      "Water used only for brushing teeth"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 158 defines virtual water as 'Water used indirectly for making food, electricity and products used.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q168",
+    "qNum": 168,
+    "question": "Which activities are listed in the 'Table for direct water use' on page 158?",
+    "options": [
+      "Drinking, teeth brushing, face wash, bathing, gardening, washing clothes, and others",
+      "Manufacturing steel and generating hydropower",
+      "Desalinating ocean water",
+      "Building irrigation dams"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 158 table lists: Drinking, Teeth brushing, Face wash, Bathing, Gardening, Washing clothes, Others."
+  },
+  {
+    "id": "c7_science_ch11_12_q169",
+    "qNum": 169,
+    "question": "Over how many days does Project Work D instruct students to collect water-use data to calculate their average water footprint?",
+    "options": [
+      "Ten days",
+      "Thirty days",
+      "Two days",
+      "Five days (Day 1 to Day 5)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 158: 'a. Collect data over five days' (columns Day1– Day5 + Average)."
+  },
+  {
+    "id": "c7_science_ch11_12_q170",
+    "qNum": 170,
+    "question": "Which action is an INDIVIDUAL-level way to conserve water?",
+    "options": [
+      "Replacing city-wide water mains",
+      "Constructing large national storage dams",
+      "Turning off the tap while brushing teeth and fixing household leaks",
+      "Negotiating international water treaties"
+    ],
+    "answerIndex": 2,
+    "reason": "Individual-level conservation includes closing taps while brushing, shorter showers, and fixing home leaks (p. 157 Ex. B Q2)."
+  },
+  {
+    "id": "c7_science_ch11_12_q171",
+    "qNum": 171,
+    "question": "Which action is a COMMUNITY-level way to conserve water?",
+    "options": [
+      "Only drinking less water yourself",
+      "Running school/neighbourhood water awareness drives and repairing local shared pipes",
+      "Stopping all rainfall",
+      "Exporting river water"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 158 Ex. D(d) & Ex. B Q2 highlight community/school awareness drives, posters, and local leak repair."
+  },
+  {
+    "id": "c7_science_ch11_12_q172",
+    "qNum": 172,
+    "question": "Which action is a NATIONAL-level strategy to conserve water in Pakistan?",
+    "options": [
+      "Promoting drip/sprinkler irrigation in agriculture, building water reservoirs, and upgrading municipal pipelines",
+      "Banning drinking water",
+      "Eliminating all farms",
+      "Closing all schools"
+    ],
+    "answerIndex": 0,
+    "reason": "Agriculture uses 70% of water and pipelines waste 30% (p. 149); national-level solutions target irrigation efficiency, storage, and pipe upgrades."
+  },
+  {
+    "id": "c7_science_ch11_12_q173",
+    "qNum": 173,
+    "question": "Why does adopting drip irrigation in Pakistani farms have a huge national impact on water conservation?",
+    "options": [
+      "Because drip irrigation uses salt water",
+      "Because agriculture uses only 1% of water",
+      "Because drip irrigation increases evaporation",
+      "Because agriculture consumes 70% of available water and drip irrigation cuts water use by 30%–70%"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B20: Combines Fig. 11.2 (70% agriculture) and p. 151 (30%–70% drip savings)."
+  },
+  {
+    "id": "c7_science_ch11_12_q174",
+    "qNum": 174,
+    "question": "Which of the following is an example of VIRTUAL water rather than DIRECT water use?",
+    "options": [
+      "Water used to wash your face",
+      "Water used to water garden plants",
+      "Water used by a factory to manufacture a cotton shirt or produce electricity",
+      "Water drunk from a cup"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B25: Virtual water is indirect water embedded in food, electricity, and products (p. 158)."
+  },
+  {
+    "id": "c7_science_ch11_12_q175",
+    "qNum": 175,
+    "question": "A student uses 40 L, 45 L, 50 L, 35 L, and 30 L of direct water over 5 days. What is their 5-day average daily direct water use?",
+    "options": [
+      "200 L/day",
+      "40 L/day",
+      "35 L/day",
+      "50 L/day"
+    ],
+    "answerIndex": 1,
+    "reason": "(40 + 45 + 50 + 35 + 30) / 5 = 200 / 5 = 40 L/day (Ex. D table calculation, p. 158)."
+  },
+  {
+    "id": "c7_science_ch11_12_q176",
+    "qNum": 176,
+    "question": "How does Project Work D(d) suggest students run a water conservation drive in school?",
+    "options": [
+      "By displaying posters or distributing awareness brochures",
+      "By charging students for rain",
+      "By turning off all drinking coolers permanently",
+      "By banning gardening"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 158 Ex. D(d): 'you may display posters or distribute awareness brochures.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q177",
+    "qNum": 177,
+    "question": "How can reducing food waste also lower your total water footprint?",
+    "options": [
+      "Food contains no water at all",
+      "Throwing away food creates fresh groundwater",
+      "Food preservation increases water wastage",
+      "Growing food consumes large amounts of virtual water (agriculture uses 70% of water), so wasting less food saves virtual water"
+    ],
+    "answerIndex": 3,
+    "reason": "Connects virtual water in food (p. 158) with agricultural water consumption (p. 149)."
+  },
+  {
+    "id": "c7_science_ch11_12_q178",
+    "qNum": 178,
+    "question": "Which row is NOT explicitly named in the 'Table for direct water use' on page 158?",
+    "options": [
+      "Gardening",
+      "Washing clothes",
+      "Electricity generation",
+      "Teeth brushing"
+    ],
+    "answerIndex": 2,
+    "reason": "Electricity generation is virtual (indirect) water, not a row in the direct water use table (p. 158)."
+  },
+  {
+    "id": "c7_science_ch11_12_q179",
+    "qNum": 179,
+    "question": "Why does Project Work D(c) ask students to compare their water footprint with classmates?",
+    "options": [
+      "To measure classmates' heart rates",
+      "To identify higher water-use habits and suggest practical ways to save water",
+      "To see who can waste the most water",
+      "To replace science textbooks"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 158 Ex. D(c): 'Compare your water footprint with your class fellows and suggest how you can save water.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q180",
+    "qNum": 180,
+    "question": "Which statement about water conservation is TRUE?",
+    "options": [
+      "Both individual daily habits and efficient irrigation technologies are needed to prevent water shortages",
+      "Only people living in deserts need to conserve water",
+      "Virtual water is irrelevant to a person's water footprint",
+      "Water is an unlimited freshwater resource"
+    ],
+    "answerIndex": 0,
+    "reason": "Unit 11 (pp. 148–158) emphasizes combined individual, community, and technological water conservation."
+  },
+  {
+    "id": "c7_science_ch11_12_q181",
+    "qNum": 181,
+    "question": "How does the Sun hold all the planets of the solar system in their orbits?",
+    "options": [
+      "Because air resistance pushes planets inward",
+      "Because planets have zero inertia",
+      "Because magnetic ropes tie planets to the Sun",
+      "Because of its huge mass, the Sun exerts a strong gravitational pull that keeps planets circling around it"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 160, 171–172 (Ex. C Q8, D Q1): The Sun's huge mass produces strong gravity forcing planets to move in orbits."
+  },
+  {
+    "id": "c7_science_ch11_12_q182",
+    "qNum": 182,
+    "question": "If the force of gravity between the Earth and the Moon suddenly disappears, what will happen to the Moon?",
+    "options": [
+      "The Moon will orbit Earth twice as fast",
+      "The Moon will fall straight down onto Earth",
+      "The Moon will immediately travel straight off into space in the direction of its motion",
+      "The Moon will stop moving instantly"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 160 & Ex. C Q9 (p. 171): Without gravity, an orbiting body immediately moves straight in the direction of its speed."
+  },
+  {
+    "id": "c7_science_ch11_12_q183",
+    "qNum": 183,
+    "question": "What is the force of gravity as defined on page 160?",
+    "options": [
+      "A repulsive force between magnets",
+      "The force of attraction that exists between two material objects",
+      "Friction between solid surfaces",
+      "Thermal energy transferred by radiation"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 160: Gravity is 'the force of attraction that exists between two material objects.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q184",
+    "qNum": 184,
+    "question": "Who gave the famous law of gravitation?",
+    "options": [
+      "Sir Isaac Newton",
+      "Robert Hooke",
+      "Galileo Galilei",
+      "Louis Pasteur"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 160: 'Sir Isaac Newton gave famous Newton's law of gravitation.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q185",
+    "qNum": 185,
+    "question": "The Moon is the of our Earth. ______",
+    "options": [
+      "Inner planet",
+      "Artificial star",
+      "Comet",
+      "Natural satellite"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 161: 'Moon is the natural satellite of our earth.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q186",
+    "qNum": 186,
+    "question": "Why is the Sun's gravitational pull NOT strong enough to pull planets into the Sun, yet sufficient to keep them orbiting?",
+    "options": [
+      "Planets have no mass",
+      "The Sun repels planets at close range",
+      "Planets move forward with high speed/inertia while the Sun's gravity continuously bends their path into orbits",
+      "Space is filled with solid air"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 160: Sun's gravity is enough to move planets around it in orbits while their inertia keeps them circling."
+  },
+  {
+    "id": "c7_science_ch11_12_q187",
+    "qNum": 187,
+    "question": "In Figure 12.2 (Earth and Moon), the arrow of Earth's gravitational pull on the Moon points:",
+    "options": [
+      "Directly backward against the Moon's motion",
+      "Toward the Earth (perpendicular to the Moon's direction of motion)",
+      "Toward the North Star",
+      "Away from the Earth"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 12.2 (p. 161) shows Gravity pulling Moon toward Earth while Direction of motion is tangential."
+  },
+  {
+    "id": "c7_science_ch11_12_q188",
+    "qNum": 188,
+    "question": "Which force is responsible for keeping both planets around the Sun and the Moon around the Earth?",
+    "options": [
+      "Force of gravity",
+      "Upthrust",
+      "Frictional force",
+      "Electrostatic force"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B47: Gravity forces both planets and moons to move in orbits (pp. 160–161, 170)."
+  },
+  {
+    "id": "c7_science_ch11_12_q189",
+    "qNum": 189,
+    "question": "If the Sun's gravity suddenly ceased, the planets of our solar system would:",
+    "options": [
+      "Spiral inward into the Sun",
+      "Freeze in place",
+      "Reverse their orbits",
+      "Immediately travel in a straight line in the direction of their speed"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B48: Page 160 verbatim: 'these planets will immediately travel straight in the direction of speed.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q190",
+    "qNum": 190,
+    "question": "For which kind of objects is the force of gravity most prominent according to page 160?",
+    "options": [
+      "Light waves only",
+      "Empty vacuum",
+      "Massive objects like planets and the Sun",
+      "Single dust particles only"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 160: 'This force of gravity is prominent for massive objects like planets. Sun has huge mass, therefore, it has strong gravity.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q191",
+    "qNum": 191,
+    "question": "How many planets are shown orbiting the Sun in Figure 12.1 (Solar System)?",
+    "options": [
+      "Twelve",
+      "Eight",
+      "Six",
+      "Ten"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 12.1 (p. 160) depicts the 8 planets of our solar system (also CT 20-06-2021 #139!)."
+  },
+  {
+    "id": "c7_science_ch11_12_q192",
+    "qNum": 192,
+    "question": "Just as the Sun applies gravitational force on the planets, the Earth applies gravitational force on the:",
+    "options": [
+      "Moon (and artificial satellites)",
+      "Other galaxies only",
+      "Sun to stop it from shining",
+      "Constellations to move them"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 161: 'Just like sun, earth also applies force of gravity on the moon to revolve it around itself.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q193",
+    "qNum": 193,
+    "question": "Which statement about gravity is INCORRECT?",
+    "options": [
+      "The Sun has strong gravity due to its huge mass",
+      "Gravity keeps planets in their orbits",
+      "Gravity is a force of attraction between material objects",
+      "Gravity is a repulsive force that pushes planets away from the Sun"
+    ],
+    "answerIndex": 3,
+    "reason": "Gravity is always an attractive force, never repulsive (p. 160)."
+  },
+  {
+    "id": "c7_science_ch11_12_q194",
+    "qNum": 194,
+    "question": "Why does the Sun have much stronger gravity than any planet in the solar system?",
+    "options": [
+      "Because the Sun is made of iron",
+      "Because the Sun is colder",
+      "Because the Sun has a much larger mass",
+      "Because the Sun spins faster"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 160: 'Sun has huge mass, therefore, it has strong gravity.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q195",
+    "qNum": 195,
+    "question": "The curved path followed by a planet around the Sun or the Moon around the Earth is called its:",
+    "options": [
+      "Axis",
+      "Orbit",
+      "Equator",
+      "Constellation"
+    ],
+    "answerIndex": 1,
+    "reason": "Planets and moons revolve around their parent bodies in orbits (pp. 160–161)."
+  },
+  {
+    "id": "c7_science_ch11_12_q196",
+    "qNum": 196,
+    "question": "Every object wants to maintain one of two states: rest or uniform motion. This property of an object is called:",
+    "options": [
+      "Inertia",
+      "Friction",
+      "Weight",
+      "Gravity"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 160 DO YOU KNOW? verbatim (also DM Mardan 08-07-2025 #35!)."
+  },
+  {
+    "id": "c7_science_ch11_12_q197",
+    "qNum": 197,
+    "question": "The force which moves a body into a circular path (like a stone tied to a string when whirled) is called:",
+    "options": [
+      "Thermal force",
+      "Frictional force",
+      "Upthrust",
+      "Centripetal force"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 160 INFORMATION box: 'There is a force which moves the body into a circle. It is called centripetal force.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q198",
+    "qNum": 198,
+    "question": "In the cannonball diagram on page 161, when the ball is fired with enough speed (path C or D) that it orbits Earth without falling onto it, the ball is called a:",
+    "options": [
+      "Meteorite",
+      "Constellation",
+      "Satellite",
+      "Comet"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 161 INFORMATION: 'Now this ball is called satellite, as it orbits the earth.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q199",
+    "qNum": 199,
+    "question": "When electric fans are turned off, why do their blades continue to rotate for a long time before stopping?",
+    "options": [
+      "Electricity keeps flowing for hours",
+      "They continue rotating due to inertia, and eventually stop due to air resistance",
+      "Centripetal force stops immediately",
+      "Gravity pulls the blades sideways"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 160 DO YOU KNOW? Example (b) verbatim."
+  },
+  {
+    "id": "c7_science_ch11_12_q200",
+    "qNum": 200,
+    "question": "Why is a large stone difficult to move from rest according to Example (a) on page 160?",
+    "options": [
+      "Because of its large mass, it has greater inertia",
+      "Because stones have zero weight",
+      "Because stones have no gravity",
+      "Because air pushes stones upward"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 160 DO YOU KNOW? Example (a): Because of its mass, a large stone is difficult to move."
+  },
+  {
+    "id": "c7_science_ch11_12_q201",
+    "qNum": 201,
+    "question": "In the top-view diagram on page 160, if the string of a whirled ball is released, which way does the ball fly?",
+    "options": [
+      "Directly inward toward the hand",
+      "Directly outward along radius B",
+      "Straight down immediately",
+      "Straight along tangent path A (not outward toward B)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 160 diagram caption: 'If string released when ball here, ball goes straight toward A not toward B.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q202",
+    "qNum": 202,
+    "question": "In the page 161 cannonball diagram, what happens when a cannonball is fired at LOW speed (path A) vs. slightly higher speed (path B)?",
+    "options": [
+      "At both speeds it orbits forever",
+      "At higher speed it falls closer to the cannon",
+      "At low speed it falls on Earth at point A; at higher speed it travels farther and falls at point B",
+      "At low speed it escapes into space"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 161 INFORMATION: Low speed falls at A; increased speed falls farther at B; further speed orbits at C and D."
+  },
+  {
+    "id": "c7_science_ch11_12_q203",
+    "qNum": 203,
+    "question": "Why do the planets of our solar system keep circling around the Sun instead of stopping?",
+    "options": [
+      "Tides push the planets",
+      "Planets have a lot of inertia (and space lacks air resistance), while Sun's gravity curves their path",
+      "Motors inside planets push them",
+      "Air currents push them"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B31: Page 160 notes our solar system's planets have a lot of inertia, so they keep circling."
+  },
+  {
+    "id": "c7_science_ch11_12_q204",
+    "qNum": 204,
+    "question": "In planetary motion, what provides the centripetal force that corresponds to the string holding a whirled stone?",
+    "options": [
+      "The Sun's gravitational pull",
+      "Atmospheric wind",
+      "Solar light pressure",
+      "Magnetic poles"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B32: Just as string tension acts as centripetal force on a stone, Sun's gravity acts as centripetal force on planets (p. 160)."
+  },
+  {
+    "id": "c7_science_ch11_12_q205",
+    "qNum": 205,
+    "question": "In the page 161 cannonball diagram, comparing orbit C and orbit D, which orbit corresponds to a HIGHER firing speed and HIGHER altitude?",
+    "options": [
+      "Point A",
+      "Point B",
+      "Orbit C",
+      "Orbit D"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B33: Page 161 states 'On further increasing the speed, it orbits at higher altitude as shown in D.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q206",
+    "qNum": 206,
+    "question": "In the page 161 cannonball diagram, what does trajectory 'E' (moving away from Earth into space) represent?",
+    "options": [
+      "Zero speed",
+      "Falling straight back to the cannon",
+      "Escaping Earth's gravity at very high speed (escape velocity)",
+      "A circular low-Earth orbit"
+    ],
+    "answerIndex": 2,
+    "reason": "Trajectory E leaves Earth's orbit completely (also matches PST Malakand 2022 #150 Escape velocity!)."
+  },
+  {
+    "id": "c7_science_ch11_12_q207",
+    "qNum": 207,
+    "question": "Which statement about inertia is FALSE?",
+    "options": [
+      "Inertia is the tendency to stay at rest or in uniform motion",
+      "Lighter objects always have more inertia than massive objects",
+      "A fan continues spinning after switch-off due to inertia",
+      "Planets have large inertia"
+    ],
+    "answerIndex": 1,
+    "reason": "Greater mass means greater inertia—not less (p. 160)."
+  },
+  {
+    "id": "c7_science_ch11_12_q208",
+    "qNum": 208,
+    "question": "When a stone tied to a string is whirled in a circle, the stone naturally 'wants' to:",
+    "options": [
+      "Move in a straight line, while centripetal force pulls it into a circle",
+      "Spiral toward the center immediately",
+      "Move in a square",
+      "Stop moving at the top"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 160 INFORMATION: 'Stone wants to go straight but this force moves it in circle.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q209",
+    "qNum": 209,
+    "question": "Why do passengers lurch forward when a moving bus suddenly applies brakes?",
+    "options": [
+      "Because mass drops to zero",
+      "Because centripetal force pushes them forward",
+      "Because gravity doubles",
+      "Because of inertia of motion—their bodies tend to keep moving forward"
+    ],
+    "answerIndex": 3,
+    "reason": "Classic ETEA inertia application (also DM 2019 #156 & Unit 12 p. 160)."
+  },
+  {
+    "id": "c7_science_ch11_12_q210",
+    "qNum": 210,
+    "question": "What slows down a fan switched off in a room, whereas planets do not slow down in space?",
+    "options": [
+      "Fans have no inertia",
+      "Planets have no gravity",
+      "Air resistance slows the fan, while space is a vacuum without air resistance",
+      "Air pushes planets faster"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 160 DO YOU KNOW?: Fans eventually cease rotating due to air resistance."
+  },
+  {
+    "id": "c7_science_ch11_12_q211",
+    "qNum": 211,
+    "question": "Evaluate the statement from Exercise B Q1: 'Weight is quantity of matter in a body.'",
+    "options": [
+      "True — Weight is measured in kilograms",
+      "False — Mass is the quantity of matter in a body",
+      "False — Density is the quantity of matter",
+      "True — Weight and mass are identical"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. B Q1 (p. 171) & p. 162: False; MASS (not weight) is the quantity of matter in a body."
+  },
+  {
+    "id": "c7_science_ch11_12_q212",
+    "qNum": 212,
+    "question": "The mass of a watermelon is 10 kg on Earth. If it is taken to the Moon, will its mass be different?",
+    "options": [
+      "No — its mass remains 10 kg because changing location does not change the amount of matter",
+      "Yes — its mass becomes 60 kg",
+      "Yes — its mass drops to 1.6 kg",
+      "Yes — its mass becomes zero"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 163 verbatim: 'Answer is NO. Because changing the location of the body, there will be no change in amount of matter in it.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q213",
+    "qNum": 213,
+    "question": "What is the textbook definition of 'mass' on page 162?",
+    "options": [
+      "Force with which Earth attracts a body",
+      "Space occupied by a body",
+      "Speed of a falling body",
+      "Quantity of matter in a body is called its mass"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 162 & p. 170 Key Points: 'Quantity of matter in a body is called its mass.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q214",
+    "qNum": 214,
+    "question": "What is the SI unit of mass?",
+    "options": [
+      "Gram (g)",
+      "Ton",
+      "Kilogram (kg)",
+      "Newton (N)"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 162: 'SI unit of mass is kilogram (kg).'"
+  },
+  {
+    "id": "c7_science_ch11_12_q215",
+    "qNum": 215,
+    "question": "Which units are listed on page 162 as SMALLER units and BIGGER unit of mass relative to kilogram?",
+    "options": [
+      "Smaller: liter; Bigger: pascal",
+      "Smaller: gram (g) and milligram (mg); Bigger: ton",
+      "Smaller: newton (N); Bigger: joule (J)",
+      "Smaller: meter; Bigger: kilometer"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 162: 'Its smaller units are gram (g) and milligram (mg). Its bigger unit is ton.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q216",
+    "qNum": 216,
+    "question": "According to Figure 12.3 (Conversion of Units), how many grams are in 1 kg, and how many kilograms are in 1 ton?",
+    "options": [
+      "1,000 g in 1 kg; 1,000 kg in 1 ton",
+      "100 g in 1 kg; 100 kg in 1 ton",
+      "10 g in 1 kg; 1,000 kg in 1 ton",
+      "1,000 g in 1 kg; 100 kg in 1 ton"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 12.3 (p. 162): Each step ton → kg → g → mg multiplies by 1,000."
+  },
+  {
+    "id": "c7_science_ch11_12_q217",
+    "qNum": 217,
+    "question": "Which five types of balances used to measure mass are illustrated in Figure 12.5?",
+    "options": [
+      "Ammeter, voltmeter, compass, lens, and prism",
+      "Funnel, beaker, test tube, pipette, and flask",
+      "Spring balance, thermometer, barometer, stethoscope, and ruler",
+      "Physical Balance, Electronic Balance, Weigh Scale, Beam Balance, and Weigh Bridge Scale"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 12.5 (p. 163) shows Physical Balance, Electronic Balance, Weigh Scale, Beam Balance, and Weigh Bridge Scale."
+  },
+  {
+    "id": "c7_science_ch11_12_q218",
+    "qNum": 218,
+    "question": "All things in nature are composed of particles (atoms and molecules). The total amount of matter in a body is the measurement of its:",
+    "options": [
+      "Temperature",
+      "Weight",
+      "Mass",
+      "Volume"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B37: Page 162 verbatim definition of mass."
+  },
+  {
+    "id": "c7_science_ch11_12_q219",
+    "qNum": 219,
+    "question": "An astronaut takes a 5 kg toolbox from Earth to deep space where gravity is zero. What is the toolbox's MASS in deep space?",
+    "options": [
+      "0 kg",
+      "5 kg",
+      "50 kg",
+      "0.8 kg"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B34: Mass does not change with location—even in zero gravity it remains 5 kg (p. 163)."
+  },
+  {
+    "id": "c7_science_ch11_12_q220",
+    "qNum": 220,
+    "question": "According to Figure 12.4 ('Imagine masses', p. 162), which unit is matched with vegetables, jewelry, and medicine tablets respectively?",
+    "options": [
+      "Vegetables in kg; Jewelry in grams; Tablets in milligrams",
+      "Vegetables in grams; Jewelry in kg; Tablets in tons",
+      "All three in tons",
+      "Vegetables in mg; Jewelry in tons; Tablets in kg"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 12.4 (p. 162) captions: Vegetable is measured in kg; Jewelry in grams; Tablets in milligram."
+  },
+  {
+    "id": "c7_science_ch11_12_q221",
+    "qNum": 221,
+    "question": "Using Figure 12.3, convert 2.5 kg into grams (g):",
+    "options": [
+      "0.0025 g",
+      "250 g",
+      "25,000 g",
+      "2,500 g"
+    ],
+    "answerIndex": 3,
+    "reason": "2.5 kg × 1,000 = 2,500 g (Fig. 12.3, p. 162)."
+  },
+  {
+    "id": "c7_science_ch11_12_q222",
+    "qNum": 222,
+    "question": "Using Figure 12.3, 1 gram (g) is equal to what fraction of a kilogram (kg)?",
+    "options": [
+      "1/100 kg",
+      "1000 kg",
+      "1/1000 kg",
+      "1/10 kg"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 12.3 (p. 162): g → kg divides by 1,000 (also CT Bannu/ Kohat 2022 #105!)."
+  },
+  {
+    "id": "c7_science_ch11_12_q223",
+    "qNum": 223,
+    "question": "How many milligrams (mg) are there in 1 kilogram (kg)?",
+    "options": [
+      "10,000 mg",
+      "1,000,000 mg (10⁶ mg)",
+      "100,000 mg",
+      "1,000 mg"
+    ],
+    "answerIndex": 1,
+    "reason": "1 kg = 1,000 g = 1,000 × 1,000 mg = 1,000,000 mg (Fig. 12.3, p. 162)."
+  },
+  {
+    "id": "c7_science_ch11_12_q224",
+    "qNum": 224,
+    "question": "Which balance in Figure 12.5 is specifically designed to measure very large masses such as loaded trucks?",
+    "options": [
+      "Weigh Bridge Scale",
+      "Spring balance",
+      "Physical Balance",
+      "Electronic laboratory balance"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 12.5 (p. 163) illustrates a Weigh Bridge Scale for heavy vehicles/trucks."
+  },
+  {
+    "id": "c7_science_ch11_12_q225",
+    "qNum": 225,
+    "question": "Convert 4,500 kg into tons using Figure 12.3:",
+    "options": [
+      "45 tons",
+      "0.45 tons",
+      "450 tons",
+      "4.5 tons"
+    ],
+    "answerIndex": 3,
+    "reason": "4,500 ÷ 1,000 = 4.5 tons (Fig. 12.3, p. 162)."
+  },
+  {
+    "id": "c7_science_ch11_12_q226",
+    "qNum": 226,
+    "question": "SI unit of weight is:",
+    "options": [
+      "Newton",
+      "Kilogram",
+      "Meter per second",
+      "Pascal"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q1 (p. 170) & p. 164: SI unit of weight is Newton (Key a)."
+  },
+  {
+    "id": "c7_science_ch11_12_q227",
+    "qNum": 227,
+    "question": "Evaluate the statement from Exercise B Q3: 'Spring balance is a device to measure weight of a body.'",
+    "options": [
+      "False — it measures wavelength",
+      "True",
+      "False — it measures only mass",
+      "False — it measures temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. B Q3 (p. 171) & p. 164: True; spring balance (or force meter) measures weight."
+  },
+  {
+    "id": "c7_science_ch11_12_q228",
+    "qNum": 228,
+    "question": "Taking g = 10 N/kg on Earth, what is the weight of a 10 kg watermelon on Earth?",
+    "options": [
+      "10 N",
+      "16 N",
+      "100 N",
+      "1,000 N"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 164 worked example: W = m × g = 10 kg × 10 N/kg = 100 N."
+  },
+  {
+    "id": "c7_science_ch11_12_q229",
+    "qNum": 229,
+    "question": "How is 'weight of a body on Earth' defined on page 164?",
+    "options": [
+      "The volume of space a body fills",
+      "The upward push of air",
+      "The total number of atoms in a body",
+      "The force with which Earth attracts anything towards its center"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 164 & p. 170 Key Points verbatim."
+  },
+  {
+    "id": "c7_science_ch11_12_q230",
+    "qNum": 230,
+    "question": "What is another name given on page 164 for a 'spring balance'?",
+    "options": [
+      "Thermometer",
+      "Beam balance",
+      "Force meter",
+      "Physical balance"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 164: 'The device with which weight of a body is measured is called spring balance or force meter.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q231",
+    "qNum": 231,
+    "question": "Which formula relates weight (W), mass (m), and gravitational field strength (g)?",
+    "options": [
+      "W = m / g",
+      "W = m × g",
+      "W = g / m",
+      "W = m + g"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 164: W = m × g."
+  },
+  {
+    "id": "c7_science_ch11_12_q232",
+    "qNum": 232,
+    "question": "On the surface of Earth, the exact value of g stated on page 164 is ______, and for ease of calculation we take it as ______:",
+    "options": [
+      "9.8 N/kg; 10 N/kg",
+      "23.5 N/kg; 25 N/kg",
+      "100 N/kg; 98 N/kg",
+      "1.6 N/kg; 2 N/kg"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 164: 'On surface of earth, value of g is 9.8 newton per kilogram (N/kg). For ease of calculation, we take it 10 N/kg.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q233",
+    "qNum": 233,
+    "question": "Gravitational field strength (g) is defined on page 164 as:",
+    "options": [
+      "The speed of rotation of Earth",
+      "The mass of a 1 N object",
+      "The distance from Earth to Moon",
+      "The gravitational force of Earth on a body of mass 1 kg (also called acceleration due to gravity)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 164 & p. 170 Key Points verbatim."
+  },
+  {
+    "id": "c7_science_ch11_12_q234",
+    "qNum": 234,
+    "question": "The SI unit of weight is named after Sir Isaac Newton and is represented by the symbol:",
+    "options": [
+      "kg",
+      "g",
+      "N",
+      "J"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B26: Page 164 states 'Its SI unit symbol is N.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q235",
+    "qNum": 235,
+    "question": "Which instrument shown in Figure 12.6 uses a stretched spring with a hook to measure a body's weight in newtons?",
+    "options": [
+      "Electronic mass balance",
+      "Spring balance (force meter)",
+      "Weigh bridge scale",
+      "Physical balance"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B39: Fig. 12.6 (p. 164) shows a Spring Balance."
+  },
+  {
+    "id": "c7_science_ch11_12_q236",
+    "qNum": 236,
+    "question": "If Earth attracts a 1 kg body with a force of 10 N, what force is applied by Earth on a 2 kg body at the same place?",
+    "options": [
+      "20 N",
+      "100 N",
+      "5 N",
+      "12 N"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B35: Page 164 worked example: W = mg = (2 kg)(10 N/kg) = 20 N."
+  },
+  {
+    "id": "c7_science_ch11_12_q237",
+    "qNum": 237,
+    "question": "A schoolbag has a mass of 4.5 kg. Using g = 10 N/kg, what is its weight on Earth?",
+    "options": [
+      "4.5 N",
+      "450 N",
+      "0.45 N",
+      "45 N"
+    ],
+    "answerIndex": 3,
+    "reason": "W = m × g = 4.5 kg × 10 N/kg = 45 N (p. 164)."
+  },
+  {
+    "id": "c7_science_ch11_12_q238",
+    "qNum": 238,
+    "question": "If a sack of flour weighs 250 N on Earth (g = 10 N/kg), what is its mass?",
+    "options": [
+      "2.5 kg",
+      "240 kg",
+      "25 kg",
+      "2,500 kg"
+    ],
+    "answerIndex": 2,
+    "reason": "m = W / g = 250 N / 10 N/kg = 25 kg (p. 164)."
+  },
+  {
+    "id": "c7_science_ch11_12_q239",
+    "qNum": 239,
+    "question": "What is the unit of gravitational field strength (g) given on page 164?",
+    "options": [
+      "m/s",
+      "N/kg (newton per kilogram)",
+      "kg/N",
+      "N·kg"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 164 gives g in newton per kilogram (N/kg)."
+  },
+  {
+    "id": "c7_science_ch11_12_q240",
+    "qNum": 240,
+    "question": "Why is weight measured in newtons rather than kilograms?",
+    "options": [
+      "Because weight is a force (gravitational pull), and the SI unit of force is the newton",
+      "Because weight is a temperature",
+      "Because kilograms are only for liquids",
+      "Because newtons measure distance"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 164: 'It is force, so it is measured in newton.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q241",
+    "qNum": 241,
+    "question": "If 20 kg mass is lifted from earth to moon, what is its mass on moon?",
+    "options": [
+      "20 kg",
+      "2 kg",
+      "4 kg",
+      "3.2 kg"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q2 (p. 170): Mass does not change with location, so it stays 20 kg (Key a)."
+  },
+  {
+    "id": "c7_science_ch11_12_q242",
+    "qNum": 242,
+    "question": "If value of g on a planet is 25 N/kg then what is weight of 2 kg body on it?",
+    "options": [
+      "25 N",
+      "50 N",
+      "75 N",
+      "150 N"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q3 (p. 171): W = m × g = 2 kg × 25 N/kg = 50 N (Key b)."
+  },
+  {
+    "id": "c7_science_ch11_12_q243",
+    "qNum": 243,
+    "question": "Which row CORRECTLY contrasts mass and weight (Ex. C Q1 & D Q2)?",
+    "options": [
+      "Mass: force, N, changes with gravity | Weight: matter, kg, constant",
+      "Mass: quantity of matter, kg, constant everywhere | Weight: gravitational pull, N, changes with location",
+      "Mass: measured by spring balance | Weight: measured by beam balance",
+      "Both mass and weight become zero on the Moon"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. C Q1 & D Q2 (pp. 171–172): Mass = matter (kg, constant); Weight = gravitational force (N, varies with g)."
+  },
+  {
+    "id": "c7_science_ch11_12_q244",
+    "qNum": 244,
+    "question": "Which quantity changes when an astronaut travels from Earth to Mars or the Moon?",
+    "options": [
+      "Weight only",
+      "Both mass and weight equally",
+      "Neither mass nor weight",
+      "Mass only"
+    ],
+    "answerIndex": 0,
+    "reason": "Mass stays constant everywhere; weight changes because g differs on each planet/moon (pp. 163–165)."
+  },
+  {
+    "id": "c7_science_ch11_12_q245",
+    "qNum": 245,
+    "question": "A physical balance measures ______, whereas a spring balance measures ______:",
+    "options": [
+      "Gravity; inertia",
+      "Weight; mass",
+      "Volume; temperature",
+      "Mass; weight"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 163–164: Physical balance measures mass; spring balance (force meter) measures weight."
+  },
+  {
+    "id": "c7_science_ch11_12_q246",
+    "qNum": 246,
+    "question": "In deep space far from massive objects, what happens to a 10 kg object's mass and weight?",
+    "options": [
+      "Mass becomes 0 kg, while weight remains 100 N",
+      "Both become 0",
+      "Mass remains 10 kg, while weight becomes 0 N",
+      "Both stay unchanged"
+    ],
+    "answerIndex": 2,
+    "reason": "Mass (amount of matter) never becomes zero, while weight W = m × 0 = 0 N in zero gravity (pp. 163, 165)."
+  },
+  {
+    "id": "c7_science_ch11_12_q247",
+    "qNum": 247,
+    "question": "At the same location on Earth, if you double the mass of an object, its weight:",
+    "options": [
+      "Stays the same",
+      "Doubles",
+      "Becomes zero",
+      "Halves"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 164: '10 N force is applied on 1 kg then double force (20 N) will be applied on double mass (2 kg).'"
+  },
+  {
+    "id": "c7_science_ch11_12_q248",
+    "qNum": 248,
+    "question": "If a 20 kg object is lifted from Earth to the Moon (g = 1.6 N/kg), what is its WEIGHT (not mass) on the Moon?",
+    "options": [
+      "32 N",
+      "3.2 N",
+      "20 N",
+      "200 N"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B27: Mass stays 20 kg, while weight W = 20 × 1.6 = 32 N (pp. 165, 170)."
+  },
+  {
+    "id": "c7_science_ch11_12_q249",
+    "qNum": 249,
+    "question": "If g on a giant planet is 25 N/kg, what is the weight of a 6 kg body on that planet?",
+    "options": [
+      "50 N",
+      "75 N",
+      "25 N",
+      "150 N"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B28: W = 6 kg × 25 N/kg = 150 N."
+  },
+  {
+    "id": "c7_science_ch11_12_q250",
+    "qNum": 250,
+    "question": "Which statement is NOT a valid difference between mass and weight?",
+    "options": [
+      "Mass is quantity of matter while weight is a force",
+      "Mass uses a beam balance while weight uses a spring balance",
+      "Mass is measured in newtons while weight is measured in kilograms",
+      "Mass is constant while weight varies with gravity"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B42: Units are swapped—mass is in kg and weight is in N (pp. 162, 164)."
+  },
+  {
+    "id": "c7_science_ch11_12_q251",
+    "qNum": 251,
+    "question": "A 4 kg rock weighs 100 N on an unknown planet. What is the gravitational field strength (g) on that planet?",
+    "options": [
+      "4 N/kg",
+      "25 N/kg",
+      "400 N/kg",
+      "10 N/kg"
+    ],
+    "answerIndex": 1,
+    "reason": "g = W / m = 100 N / 4 kg = 25 N/kg."
+  },
+  {
+    "id": "c7_science_ch11_12_q252",
+    "qNum": 252,
+    "question": "Can a body have mass without having weight?",
+    "options": [
+      "Yes — in deep space where g = 0, a body still has mass but zero weight",
+      "No — mass and weight are always equal",
+      "No — weight exists without mass",
+      "Only on the Moon"
+    ],
+    "answerIndex": 0,
+    "reason": "Where g = 0 (far from massive objects), W = m × 0 = 0 while m > 0 (pp. 163, 165)."
+  },
+  {
+    "id": "c7_science_ch11_12_q253",
+    "qNum": 253,
+    "question": "In everyday speech people say 'my weight is 60 kg'. Scientifically, 60 kg is actually their:",
+    "options": [
+      "Gravitational field strength",
+      "Density",
+      "Weight in newtons",
+      "Mass (their weight on Earth is about 600 N)"
+    ],
+    "answerIndex": 3,
+    "reason": "Kilogram is the unit of mass; weight is W = 60 × 10 = 600 N (pp. 162, 164)."
+  },
+  {
+    "id": "c7_science_ch11_12_q254",
+    "qNum": 254,
+    "question": "Which statement is TRUE?",
+    "options": [
+      "Mass is measured with a force meter",
+      "Mass is a force directed toward the center of the Earth",
+      "Weight is a force directed toward the center of the Earth",
+      "Weight never changes anywhere in the universe"
+    ],
+    "answerIndex": 2,
+    "reason": "Weight is the gravitational force attracting a body toward Earth's center (p. 164)."
+  },
+  {
+    "id": "c7_science_ch11_12_q255",
+    "qNum": 255,
+    "question": "If Planet X has twice Earth's gravitational field strength (g = 20 N/kg), a 10 kg object on Planet X has:",
+    "options": [
+      "Mass 20 kg and weight 200 N",
+      "Mass 10 kg and weight 200 N",
+      "Mass 10 kg and weight 100 N",
+      "Mass 5 kg and weight 50 N"
+    ],
+    "answerIndex": 1,
+    "reason": "Mass remains 10 kg; W = 10 × 20 = 200 N."
+  },
+  {
+    "id": "c7_science_ch11_12_q256",
+    "qNum": 256,
+    "question": "According to the 'DO YOU KNOW?' box on page 165, in space far from massive objects like the Moon, Earth, or Sun, gravity will be:",
+    "options": [
+      "Zero",
+      "Six times Earth's gravity",
+      "Negative",
+      "Half of Earth's gravity"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 165 DO YOU KNOW? verbatim (also PST Mardan 09-07-2025 #87/#8 WORD-FOR-WORD!)."
+  },
+  {
+    "id": "c7_science_ch11_12_q257",
+    "qNum": 257,
+    "question": "If the mass of a body is 50 kg, what is its weight on Earth (g = 10 N/kg) and on the Moon (g = 1.6 N/kg) (Ex. C Q3)?",
+    "options": [
+      "80 N on Earth and 500 N on the Moon",
+      "50 N on Earth and 8 N on the Moon",
+      "500 N on Earth and 500 N on the Moon",
+      "500 N on Earth and 80 N on the Moon"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. C Q3 (p. 171): W_Earth = 50 × 10 = 500 N; W_Moon = 50 × 1.6 = 80 N."
+  },
+  {
+    "id": "c7_science_ch11_12_q258",
+    "qNum": 258,
+    "question": "How does the gravitational field strength on the Moon's surface compare to that on Earth's surface?",
+    "options": [
+      "It is 6 times greater than on Earth",
+      "It is equal to Earth's",
+      "It is 1/6 (6 times less) than that on Earth",
+      "It is zero"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 165: g_Moon = (1/6) g_Earth."
+  },
+  {
+    "id": "c7_science_ch11_12_q259",
+    "qNum": 259,
+    "question": "What value does the textbook calculate for gravitational field strength on the Moon's surface (g_Moon)?",
+    "options": [
+      "10 N/kg",
+      "1.6 N/kg",
+      "0.6 N/kg",
+      "9.8 N/kg"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 165: g_Moon = (1/6)(10) = 1.6 N/kg."
+  },
+  {
+    "id": "c7_science_ch11_12_q260",
+    "qNum": 260,
+    "question": "What is the weight of the 10 kg watermelon on the Moon as calculated on page 165?",
+    "options": [
+      "16 N",
+      "60 N",
+      "100 N",
+      "10 N"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 165 worked example: W_Moon = 10 kg × 1.6 N/kg = 16 N (compared to 100 N on Earth)."
+  },
+  {
+    "id": "c7_science_ch11_12_q261",
+    "qNum": 261,
+    "question": "If you jump up on the Moon with the same effort as on Earth, how much higher will you rise?",
+    "options": [
+      "2 times more height",
+      "1/6 as high",
+      "The exact same height",
+      "6 times more height than on Earth"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 165 JUMPING ON MOON: 'you will rise 6 times more height than that on earth because of less gravity.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q262",
+    "qNum": 262,
+    "question": "Why is there NOT true weightlessness on the Moon according to page 165?",
+    "options": [
+      "Because the Moon has a thick atmosphere",
+      "Because astronauts wear iron boots",
+      "Because gravity on the Moon is 6 times less than Earth's, NOT zero",
+      "Because the Moon has stronger gravity than Earth"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 165 DO YOU KNOW?: 'gravity on moon is not zero. So, there is not weightlessness on moon.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q263",
+    "qNum": 263,
+    "question": "If an athlete can jump 1.5 m high on Earth, roughly how high could they jump on the Moon (using the textbook 6× rule)?",
+    "options": [
+      "1.5 m",
+      "9 m",
+      "0.25 m",
+      "3 m"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B36: 1.5 m × 6 = 9 m (p. 165)."
+  },
+  {
+    "id": "c7_science_ch11_12_q264",
+    "qNum": 264,
+    "question": "What is the difference between Earth's g (10 N/kg) and the Moon's g (1.6 N/kg)?",
+    "options": [
+      "8.4 N/kg",
+      "11.6 N/kg",
+      "6.0 N/kg",
+      "1.6 N/kg"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B43: 10 − 1.6 = 8.4 N/kg (Ex. C Q2, p. 171)."
+  },
+  {
+    "id": "c7_science_ch11_12_q265",
+    "qNum": 265,
+    "question": "With what force does the Moon attract a 1 kg mass on its surface?",
+    "options": [
+      "6 N",
+      "0 N",
+      "10 N",
+      "1.6 N"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 165 verbatim: 'It means, moon attracts 1 kg mass with the force of only 1.6 N.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q266",
+    "qNum": 266,
+    "question": "An astronaut has a mass of 75 kg. What is their weight on the Moon (g_Moon = 1.6 N/kg)?",
+    "options": [
+      "450 N",
+      "750 N",
+      "120 N",
+      "75 N"
+    ],
+    "answerIndex": 2,
+    "reason": "W_Moon = 75 kg × 1.6 N/kg = 120 N."
+  },
+  {
+    "id": "c7_science_ch11_12_q267",
+    "qNum": 267,
+    "question": "An object weighs 32 N on the Moon (g = 1.6 N/kg). What is its mass?",
+    "options": [
+      "51.2 kg",
+      "20 kg",
+      "3.2 kg",
+      "320 kg"
+    ],
+    "answerIndex": 1,
+    "reason": "m = W / g_Moon = 32 / 1.6 = 20 kg."
+  },
+  {
+    "id": "c7_science_ch11_12_q268",
+    "qNum": 268,
+    "question": "A rock weighs 600 N on Earth. Using the 1/6 gravity ratio, approximately what will it weigh on the Moon?",
+    "options": [
+      "100 N (or 96 N using 1.6 N/kg)",
+      "600 N",
+      "60 N",
+      "3,600 N"
+    ],
+    "answerIndex": 0,
+    "reason": "600 N ÷ 6 = 100 N (or m = 60 kg → 60 × 1.6 = 96 N)."
+  },
+  {
+    "id": "c7_science_ch11_12_q269",
+    "qNum": 269,
+    "question": "Which statement about the Moon's gravity is TRUE according to page 165?",
+    "options": [
+      "A 10 kg watermelon weighs 100 N on the Moon",
+      "The Moon has zero gravity",
+      "Objects fall upward on the Moon",
+      "The Moon pulls objects toward its center, just 6 times more weakly than Earth"
+    ],
+    "answerIndex": 3,
+    "reason": "Moon's gravity is 1/6 of Earth's, not zero (p. 165)."
+  },
+  {
+    "id": "c7_science_ch11_12_q270",
+    "qNum": 270,
+    "question": "Why does the textbook say a watermelon feels much lighter on the Moon (16 N) than on Earth (100 N)?",
+    "options": [
+      "Because the watermelon loses water on the Moon",
+      "Because the watermelon's mass drops to 1.6 kg",
+      "Because the Moon's gravitational field strength is 6 times weaker than Earth's",
+      "Because the Moon has no mass"
+    ],
+    "answerIndex": 2,
+    "reason": "Lower gravitational field strength reduces weight while mass stays 10 kg (p. 165)."
+  },
+  {
+    "id": "c7_science_ch11_12_q271",
+    "qNum": 271,
+    "question": "Which of following is involved in producing tides in ocean?",
+    "options": [
+      "Gravitational pull of moon on earth",
+      "Gravitational pull of sun on Earth",
+      "Rotation of earth",
+      "All of these"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q5 (p. 171): Moon's pull, Sun's pull, and Earth's rotation are all involved (Key d)."
+  },
+  {
+    "id": "c7_science_ch11_12_q272",
+    "qNum": 272,
+    "question": "How are 'tides' defined on page 165 and in the Key Points?",
+    "options": [
+      "The rise and fall of water level in the oceans, rivers, lakes, etc.",
+      "Seasonal change from summer to winter",
+      "Strong winds blowing over deserts",
+      "Melting of polar ice caps"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 165 & 170 verbatim: 'Tides are the rise and fall of water level in the oceans, rivers, lakes etc.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q273",
+    "qNum": 273,
+    "question": "When the sea level rises to its maximum level in the ocean, it is known as a:",
+    "options": [
+      "Low tide",
+      "Equinox",
+      "Solstice",
+      "High tide"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 165: High tides occur when sea level rises to its maximum level."
+  },
+  {
+    "id": "c7_science_ch11_12_q274",
+    "qNum": 274,
+    "question": "When the water level falls to its lowest point, it is known as a:",
+    "options": [
+      "Spring tide",
+      "Tidal wave",
+      "Low tide",
+      "High tide"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 165: 'Low tides: When water level falls to its lowest point, it is known as low tide.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q275",
+    "qNum": 275,
+    "question": "What causes a high tide on the side of Earth CLOSEST to the Moon?",
+    "options": [
+      "Constellations pull the water",
+      "Ocean water is drawn toward the Moon's gravitational pull",
+      "Water freezes into ice",
+      "Earth stops spinning"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 166: 'The oceans are drawn toward the Moon's gravity, resulting in high tide on the Earth's side closest to the Moon.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q276",
+    "qNum": 276,
+    "question": "What causes a high tide on the FAR end of the Earth (opposite the Moon) according to page 166?",
+    "options": [
+      "Flow of water against the weak gravitational pull of the Moon because of inertia",
+      "Stronger pull of the Moon on the far side",
+      "Heat from the Earth's core",
+      "Evaporation of sea water"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 166 verbatim: 'High tides on the far end of the earth is due to flow of water against the weak gravitational pull of moon because of inertia.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q277",
+    "qNum": 277,
+    "question": "Why are lifeboats often needed at beaches during high tides?",
+    "options": [
+      "Because low tides flood mountains",
+      "Because lifeboats measure gravity",
+      "Because high tides freeze the water",
+      "Because high tides can cover the whole area of the beach and trap people"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 166: 'High tides can cover the whole area of the beach. Lifeboats are often needed to rescue people because high tides can trap the people on the beach.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q278",
+    "qNum": 278,
+    "question": "Which of the following is NOT involved in producing ocean tides?",
+    "options": [
+      "Rotation of the Earth",
+      "Gravitational pull of the Moon",
+      "Constellations in the night sky",
+      "Gravitational pull of the Sun"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B30: Distant constellations do not cause Earth's tides; Moon, Sun, and Earth's rotation do (pp. 166, 171)."
+  },
+  {
+    "id": "c7_science_ch11_12_q279",
+    "qNum": 279,
+    "question": "In Figure 12.9 (Earth's Tides), where do the TWO low tides occur relative to the Earth-Moon line?",
+    "options": [
+      "Directly facing the Moon",
+      "At right angles (90°) to the Earth-Moon line (top and bottom of the diagram)",
+      "Directly opposite the Moon",
+      "Only at the North Pole"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 12.9 (p. 166) shows High tides aligned with the Moon (near & far sides) and Low tides at the two perpendicular sides."
+  },
+  {
+    "id": "c7_science_ch11_12_q280",
+    "qNum": 280,
+    "question": "How many high-tide bulges exist on Earth at any given moment in Figure 12.9?",
+    "options": [
+      "Two (one facing the Moon, one on the far side)",
+      "Four",
+      "Six",
+      "One only"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 12.9 (p. 166) shows two high-tide bulges and two low-tide zones."
+  },
+  {
+    "id": "c7_science_ch11_12_q281",
+    "qNum": 281,
+    "question": "Does the Moon's gravitational field attract ONLY ocean water, or everything on Earth?",
+    "options": [
+      "It attracts only boats",
+      "It attracts only salt water",
+      "It attracts only metal objects",
+      "It attracts everything on Earth (oceans, land, structures, people), with a major visible impact on ocean water"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 166: Moon's gravitational field 'attracts everything on Earth, including oceans, land, structures, and people.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q282",
+    "qNum": 282,
+    "question": "Why is the Moon's gravitational pull much more visible on ocean water than on solid land?",
+    "options": [
+      "Because gravity does not act on rocks",
+      "Because water has zero mass",
+      "Because liquid water can flow freely to form tidal bulges, whereas solid land is rigid",
+      "Because land is farther from the Moon"
+    ],
+    "answerIndex": 2,
+    "reason": "Fluid water flows in response to tidal pull, creating noticeable high and low tides (p. 166)."
+  },
+  {
+    "id": "c7_science_ch11_12_q283",
+    "qNum": 283,
+    "question": "Which statement about tides is INCORRECT?",
+    "options": [
+      "High tides can be dangerous on beaches",
+      "Tides occur only once every year",
+      "Both the Moon's gravity and Earth's rotation are involved",
+      "Tides are the rise and fall of water level in oceans, rivers, and lakes"
+    ],
+    "answerIndex": 1,
+    "reason": "Earth's daily spinning carries coastlines through high and low tides every day, not once a year (p. 166)."
+  },
+  {
+    "id": "c7_science_ch11_12_q284",
+    "qNum": 284,
+    "question": "In Figure 12.8 ('Compare the High and Low Tides'), how does a coastal pier look at low tide compared to high tide?",
+    "options": [
+      "Much more of the sandy beach/seabed and pier posts are exposed at low tide",
+      "The water freezes at low tide",
+      "The pier is completely submerged at low tide",
+      "There is no visible difference"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 12.8 (p. 165) contrasts submerged shoreline at High Tide with exposed beach at Low Tide."
+  },
+  {
+    "id": "c7_science_ch11_12_q285",
+    "qNum": 285,
+    "question": "If the Moon did not exist, what would happen to Earth's ocean tides?",
+    "options": [
+      "Tides would become 10 times higher",
+      "Oceans would evaporate",
+      "Earth would stop spinning",
+      "Tides would become much weaker (only the Sun's smaller tidal pull would remain)"
+    ],
+    "answerIndex": 3,
+    "reason": "The Moon is the primary driver of Earth's tides, though the Sun also contributes (pp. 166, 171)."
+  },
+  {
+    "id": "c7_science_ch11_12_q286",
+    "qNum": 286,
+    "question": "Evaluate the statement from Exercise B Q2: 'Seasons on earth are related to spinning motion of earth.'",
+    "options": [
+      "True — revolution causes day and night",
+      "False — tides cause seasons",
+      "False — spinning causes day and night; revolution around the Sun with axial tilt causes seasons",
+      "True — spinning causes summer and winter"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. B Q2 (p. 171) & p. 166: False; spinning involves day and night, while revolution involves seasons."
+  },
+  {
+    "id": "c7_science_ch11_12_q287",
+    "qNum": 287,
+    "question": "Evaluate the statement from Exercise B Q4: 'Axial tilt of earth is about 23.5°.'",
+    "options": [
+      "False — it is 45°",
+      "True",
+      "False — it is 90°",
+      "False — it is 0°"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. B Q4 (p. 171) & p. 167: True; Earth's axial tilt is 23.5°."
+  },
+  {
+    "id": "c7_science_ch11_12_q288",
+    "qNum": 288,
+    "question": "An equator is an imaginary line around the middle of a planet halfway between the North Pole and South Pole at:",
+    "options": [
+      "0 degree latitude",
+      "90 degree latitude",
+      "23.5 degree latitude",
+      "0 degree longitude"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 167 verbatim & Ex. C Q4 (p. 171) (also PST Malakand Phase 2 2025 #36 WORD-FOR-WORD!)."
+  },
+  {
+    "id": "c7_science_ch11_12_q289",
+    "qNum": 289,
+    "question": "Spinning motion (rotation) of Earth around its axis causes ______, while revolution of Earth around the Sun involves ______:",
+    "options": [
+      "Ocean tides; gravity",
+      "Constellations; weight",
+      "Change in seasons; day and night",
+      "Day and night; change in seasons"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 166 verbatim: 'Spinning motion of earth involves day and night while revolution of earth around sun involves change in seasons.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q290",
+    "qNum": 290,
+    "question": "What is the 'axis' of the Earth as defined on page 167?",
+    "options": [
+      "A group of stars",
+      "The line around the middle of Earth at 0° latitude",
+      "The imaginary line around which Earth spins",
+      "The path of Earth around the Sun"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 167: 'Axis is the line around which earth spins.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q291",
+    "qNum": 291,
+    "question": "How is 'axial tilt' defined on page 167?",
+    "options": [
+      "The angle between the equator and longitude",
+      "The angle between the direction of the North Pole (axis) and the perpendicular to the orbital plane",
+      "The distance between Earth and Sun",
+      "The height of high tide"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 167 verbatim: 'The axial tilt is defined as the angle between the direction of the north pole and the perpendicular to the orbital plane.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q292",
+    "qNum": 292,
+    "question": "Earth has two poles called:",
+    "options": [
+      "North Pole and South Pole",
+      "Summer Pole and Winter Pole",
+      "Upper Pole and Lower Pole",
+      "East Pole and West Pole"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 167: 'Earth has two poles; North Pole and South Pole.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q293",
+    "qNum": 293,
+    "question": "Which motion of the Earth is directly responsible for the daily cycle of day and night?",
+    "options": [
+      "Movement of constellations",
+      "Annual revolution around the Sun",
+      "Gravitational pull of the Moon",
+      "Spinning (rotation) around its tilted axis"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B38: Spinning motion causes day and night (p. 166)."
+  },
+  {
+    "id": "c7_science_ch11_12_q294",
+    "qNum": 294,
+    "question": "If Earth's axis is tilted 23.5° from the perpendicular (90°) to the orbital plane, what angle does Earth's axis make with the orbital plane itself?",
+    "options": [
+      "23.5°",
+      "90°",
+      "66.5°",
+      "45°"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B40: 90° − 23.5° = 66.5° (derived from Fig. 12.11, p. 167)."
+  },
+  {
+    "id": "c7_science_ch11_12_q295",
+    "qNum": 295,
+    "question": "Which term from Exercise C Q4 is CORRECTLY matched with its definition?",
+    "options": [
+      "Axis — path of Earth around the Sun",
+      "Hemisphere — one half of the Earth (Northern or Southern) divided by the equator",
+      "Axial tilt — 90° angle",
+      "Equator — line passing through both poles"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B44: Equator divides Earth into Northern and Southern Hemispheres (pp. 167, 169)."
+  },
+  {
+    "id": "c7_science_ch11_12_q296",
+    "qNum": 296,
+    "question": "In the 'DO YOU KNOW?' globe diagram on page 167, horizontal lines parallel to the equator are and vertical pole-to-pole lines are ______: ______",
+    "options": [
+      "Latitude; Longitude",
+      "Solstices; Equinoxes",
+      "Longitude; Latitude",
+      "Axes; Orbits"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 167 DO YOU KNOW? diagram labels horizontal circles as Latitude and vertical lines as Longitude."
+  },
+  {
+    "id": "c7_science_ch11_12_q297",
+    "qNum": 297,
+    "question": "Why does Figure 12.12 ('Correct Orientation of Earth') put a green checkmark on the tilted globe and a red X on the vertical-axis globe?",
+    "options": [
+      "Because Earth has no equator",
+      "Because Earth has only one pole",
+      "Because Earth does not spin",
+      "Because Earth's real spinning axis is tilted at 23.5°, not straight upright"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 12.12 (p. 167) contrasts Earth's true 23.5° axial tilt (✓) against an incorrect upright axis (✗)."
+  },
+  {
+    "id": "c7_science_ch11_12_q298",
+    "qNum": 298,
+    "question": "In which direction does the Earth rotate (spin) about its axis?",
+    "options": [
+      "North to south",
+      "South to north",
+      "West to east",
+      "East to west"
+    ],
+    "answerIndex": 2,
+    "reason": "Earth rotates west to east (also PET Malakand Phase 2 2025 #13!)."
+  },
+  {
+    "id": "c7_science_ch11_12_q299",
+    "qNum": 299,
+    "question": "Which imaginary line divides the Earth equally into the Northern Hemisphere and the Southern Hemisphere?",
+    "options": [
+      "The orbital plane",
+      "The Equator",
+      "The spinning axis",
+      "A line of longitude"
+    ],
+    "answerIndex": 1,
+    "reason": "The equator lies halfway between North and South Poles, separating the two hemispheres (pp. 167, 169)."
+  },
+  {
+    "id": "c7_science_ch11_12_q300",
+    "qNum": 300,
+    "question": "Which statement about Earth's orientation is TRUE?",
+    "options": [
+      "Earth's axis is tilted 23.5° relative to the perpendicular to its orbital plane",
+      "The equator is at 90° latitude",
+      "Earth's axis is horizontal along the equator",
+      "Earth has four geographic poles"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 167 & 170: Axial tilt is 23.5° from the perpendicular to the orbital plane."
+  },
+  {
+    "id": "c7_science_ch11_12_q301",
+    "qNum": 301,
+    "question": "What is the REAL primary cause of seasons on Earth according to page 168?",
+    "options": [
+      "Changes in the Moon's gravity",
+      "Changes in Earth's spinning speed",
+      "Earth being much closer to the Sun in summer",
+      "Earth's tilted axis (23.5°) as it revolves around the Sun"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 168 & Ex. C Q6 (p. 171): Earth's tilted axis as it revolves around the Sun causes seasons; distance change is not significant."
+  },
+  {
+    "id": "c7_science_ch11_12_q302",
+    "qNum": 302,
+    "question": "In Figure 12.13, sitting at the SAME distance from an electric heater, why does your face feel much hotter when facing the heater than when turned away?",
+    "options": [
+      "Because air stops moving",
+      "Because the heater moves closer when you turn",
+      "Because direct exposure (angle/orientation) matters far more than small distance changes—just like Earth's tilted axis",
+      "Because your back absorbs zero heat"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 168 Fig. 12.13 explains seasons via facing vs. turning away from a heat source at constant distance."
+  },
+  {
+    "id": "c7_science_ch11_12_q303",
+    "qNum": 303,
+    "question": "On which date does the Summer Solstice occur in the Northern Hemisphere (longest day, shortest night)?",
+    "options": [
+      "22 December",
+      "21 June",
+      "21 March",
+      "23 September"
+    ],
+    "answerIndex": 1,
+    "reason": "Figs. 12.14 & 12.18 (pp. 168, 170): Summer Solstice = 21 June (longest day, shortest night in Northern Hemisphere)."
+  },
+  {
+    "id": "c7_science_ch11_12_q304",
+    "qNum": 304,
+    "question": "On which date does the Winter Solstice occur in the Northern Hemisphere (shortest day, longest night)?",
+    "options": [
+      "22 December",
+      "21 March",
+      "23 September",
+      "21 June"
+    ],
+    "answerIndex": 0,
+    "reason": "Figs. 12.14 & 12.18 (pp. 168, 170): Winter Solstice = 22 December (shortest day, longest night in Northern Hemisphere)."
+  },
+  {
+    "id": "c7_science_ch11_12_q305",
+    "qNum": 305,
+    "question": "On which two dates do the Vernal (Spring) Equinox and Autumnal Equinox occur, when day and night are of the same length?",
+    "options": [
+      "15 February and 15 August",
+      "21 June and 22 December",
+      "1 January and 1 July",
+      "21 March and 23 September"
+    ],
+    "answerIndex": 3,
+    "reason": "Figs. 12.14 & 12.18 (pp. 168, 170): Vernal Equinox = 21 March; Autumnal Equinox = 23 September (equal day and night)."
+  },
+  {
+    "id": "c7_science_ch11_12_q306",
+    "qNum": 306,
+    "question": "During Earth's orbital motion, when the axis of a hemisphere is tilted TOWARD the Sun, that hemisphere experiences ______, and when tilted AWAY, it experiences ______:",
+    "options": [
+      "Winter; summer",
+      "Spring; autumn",
+      "Summer; winter",
+      "Equal day and night; eclipse"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 168 verbatim: Tilted toward Sun → summer; tilted away from Sun → winter; in between → spring and autumn."
+  },
+  {
+    "id": "c7_science_ch11_12_q307",
+    "qNum": 307,
+    "question": "Why is the common belief 'summer occurs because Earth is nearest to the Sun' incorrect according to page 168?",
+    "options": [
+      "The Sun changes temperature every month",
+      "Earth's changing distance from the Sun has no significant effect compared to the tilt of Earth's axis",
+      "Earth is always at the exact same distance",
+      "Earth never moves around the Sun"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B46: Page 168 states distance from Sun affects Earth's temperature but is not significant; axial tilt causes seasons."
+  },
+  {
+    "id": "c7_science_ch11_12_q308",
+    "qNum": 308,
+    "question": "What does 'equinox' mean in Figure 12.14?",
+    "options": [
+      "Day and night of the same (equal) length",
+      "No sunlight at the equator",
+      "Longest day of the year",
+      "Shortest day of the year"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 12.14 (p. 168) labels both spring equinox and autumnal equinox as '(day and night of same length).'"
+  },
+  {
+    "id": "c7_science_ch11_12_q309",
+    "qNum": 309,
+    "question": "According to Figure 12.18, on 21 June (Summer Solstice) which pole receives NO sunlight?",
+    "options": [
+      "North Pole",
+      "Both poles",
+      "Neither pole",
+      "South Pole"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 12.18 (p. 170): On 21 June, 'No Sunlight on South Pole; Winter in South Hemisphere.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q310",
+    "qNum": 310,
+    "question": "According to Figure 12.18, on 22 December (Winter Solstice) which pole receives NO sunlight?",
+    "options": [
+      "Both poles",
+      "The Equator",
+      "North Pole",
+      "South Pole"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 12.18 (p. 170): On 22 Dec, 'No Sunlight on North pole; Winter in North Hemisphere.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q311",
+    "qNum": 311,
+    "question": "What is the chronological order of the four astronomical markers in a calendar year starting in March?",
+    "options": [
+      "Vernal Equinox → Autumnal Equinox → Summer Solstice → Winter Solstice",
+      "Vernal Equinox (21 Mar) → Summer Solstice (21 Jun) → Autumnal Equinox (23 Sept) → Winter Solstice (22 Dec)",
+      "Summer Solstice → Vernal Equinox → Winter Solstice → Autumnal Equinox",
+      "Winter Solstice → Autumnal Equinox → Summer Solstice → Vernal Equinox"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 12.18 (p. 170) shows the exact annual progression: Mar 21 → Jun 21 → Sept 23 → Dec 22."
+  },
+  {
+    "id": "c7_science_ch11_12_q312",
+    "qNum": 312,
+    "question": "In Figure 12.18, 'Vernal Equinox' is another name for:",
+    "options": [
+      "Spring Equinox (21 March)",
+      "Autumnal Equinox (23 September)",
+      "Summer Solstice (21 June)",
+      "Winter Solstice (22 December)"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 12.14 calls it 'spring equinox' and Fig. 12.18 calls it 'Vernal Equinox 21 March.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q313",
+    "qNum": 313,
+    "question": "In the Northern Hemisphere, which day of the year has the SHORTEST daylight and LONGEST night?",
+    "options": [
+      "Vernal Equinox (21 March)",
+      "Autumnal Equinox (23 September)",
+      "Summer Solstice (21 June)",
+      "Winter Solstice (22 December)"
+    ],
+    "answerIndex": 3,
+    "reason": "Figs. 12.14 & 12.18: Winter solstice (22 Dec) has shortest day and longest night in the Northern Hemisphere."
+  },
+  {
+    "id": "c7_science_ch11_12_q314",
+    "qNum": 314,
+    "question": "How long does Earth take to complete one full revolution around the Sun (one cycle of all four seasons)?",
+    "options": [
+      "One week",
+      "One day (24 hours)",
+      "One year (annual revolution)",
+      "One month"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 159, 169: Seasons are driven by Earth's annual (1-year) revolution around the Sun."
+  },
+  {
+    "id": "c7_science_ch11_12_q315",
+    "qNum": 315,
+    "question": "Which statement about solstices and equinoxes is FALSE?",
+    "options": [
+      "21 June is the Summer Solstice in the Northern Hemisphere",
+      "Day and night are unequal on the equinoxes",
+      "22 December is the Winter Solstice in the Northern Hemisphere",
+      "Between summer and winter occur spring and autumn"
+    ],
+    "answerIndex": 1,
+    "reason": "Day and night are of equal length on both equinoxes (Fig. 12.14, p. 168)."
+  },
+  {
+    "id": "c7_science_ch11_12_q316",
+    "qNum": 316,
+    "question": "What is a 'constellation' as defined on page 168 and in the Key Points?",
+    "options": [
+      "A group of stars that appears to form a pattern or picture",
+      "A rising and falling ocean tide",
+      "A spinning axis of Earth",
+      "A planet with rings around it"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 168, 170 & Ex. C Q5 verbatim."
+  },
+  {
+    "id": "c7_science_ch11_12_q317",
+    "qNum": 317,
+    "question": "Why do constellations appear at different positions in the night sky in different months of the year (Ex. C Q5)?",
+    "options": [
+      "Because oceans reflect stars differently",
+      "Because stars orbit the Earth every 30 days",
+      "Because the Moon pushes stars westward",
+      "Because of Earth's revolution around the Sun and Earth's axial tilt, which change our viewing direction and angle in space"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 169 & Ex. C Q5 (p. 171): Earth's motion around the Sun + axial tilt change our viewing direction and angle to each constellation."
+  },
+  {
+    "id": "c7_science_ch11_12_q318",
+    "qNum": 318,
+    "question": "Which three constellations are specifically named as examples on page 168?",
+    "options": [
+      "Mercury, Venus, and Mars",
+      "Halley, Sputnik, and Telstar",
+      "Orion the Great Hunter, Leo the Lion, and Taurus the Bull",
+      "North Pole, South Pole, and Equator"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 168 verbatim: 'Orion the Great Hunter, Leo the Lion, or Taurus the Bull.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q319",
+    "qNum": 319,
+    "question": "If observed throughout the year, in which direction do constellations appear to shift gradually?",
+    "options": [
+      "Straight upward",
+      "To the west",
+      "To the south only",
+      "To the east"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 169 verbatim: 'If observed through the year, the constellations shift gradually to the west.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q320",
+    "qNum": 320,
+    "question": "How do easily recognizable constellation patterns help people according to page 168?",
+    "options": [
+      "They help people locate or position themselves using the night sky",
+      "They warm Earth in winter",
+      "They predict ocean tides",
+      "They measure gravitational field strength"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 168: 'Constellations are easily recognizable patterns that help people locate or position themselves using the night sky.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q321",
+    "qNum": 321,
+    "question": "Which two constellations are illustrated in Figure 12.15 on page 169?",
+    "options": [
+      "Taurus the Bull and Scorpio",
+      "Ursa Major and Cassiopeia",
+      "Earth and Moon",
+      "Orion the Great Hunter and Leo the Lion"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 12.15 caption (p. 169): 'Constellation (Orion the Great Hunter, Leo the Lion).'"
+  },
+  {
+    "id": "c7_science_ch11_12_q322",
+    "qNum": 322,
+    "question": "Why do viewers see different constellations in summer nights compared to winter nights?",
+    "options": [
+      "The Sun turns off during summer nights",
+      "Clouds permanently cover Orion in winter",
+      "In summer, Earth is on the opposite side of the Sun, so nighttime viewers look in a different direction in space than in winter",
+      "Stars disappear completely in winter"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 169: 'In the summer, viewers are looking in a different direction in space at night than they are during the winter.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q323",
+    "qNum": 323,
+    "question": "Which constellation name is CORRECTLY matched with its figure/title from page 168?",
+    "options": [
+      "Orion — the Lion",
+      "Orion — the Great Hunter",
+      "Leo — the Bull",
+      "Taurus — the Lion"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B45: Orion = Great Hunter, Leo = Lion, Taurus = Bull (p. 168)."
+  },
+  {
+    "id": "c7_science_ch11_12_q324",
+    "qNum": 324,
+    "question": "Which of the following is NOT one of the three constellations named on page 168?",
+    "options": [
+      "Mars",
+      "Orion",
+      "Leo",
+      "Taurus"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B45: Mars is a planet, whereas Orion, Leo, and Taurus are constellations (p. 168)."
+  },
+  {
+    "id": "c7_science_ch11_12_q325",
+    "qNum": 325,
+    "question": "Which constellation represents 'the Bull' in the page 168 examples?",
+    "options": [
+      "Orion",
+      "Polaris",
+      "Leo",
+      "Taurus"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 168: 'Taurus the Bull.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q326",
+    "qNum": 326,
+    "question": "Which constellation represents 'the Lion' in Figure 12.15?",
+    "options": [
+      "Sirius",
+      "Orion",
+      "Leo",
+      "Taurus"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 168–169: 'Leo the Lion.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q327",
+    "qNum": 327,
+    "question": "Which statement about constellations is FALSE?",
+    "options": [
+      "Constellations are groups of stars forming recognizable patterns",
+      "The exact same constellations stay fixed in the same spot every month of the year",
+      "Constellations shift gradually westward over the year",
+      "Constellations help people orient themselves at night"
+    ],
+    "answerIndex": 1,
+    "reason": "Constellations shift gradually westward and appear at different positions in different months (p. 169)."
+  },
+  {
+    "id": "c7_science_ch11_12_q328",
+    "qNum": 328,
+    "question": "According to SLO 4, seeing different constellations at different times of the year is an effect of:",
+    "options": [
+      "Earth's annual revolution around the Sun (and axial tilt)",
+      "Earth's mass remaining constant",
+      "Centripetal force on a string",
+      "The Moon's gravitational pull on oceans"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 159 SLO 4 links different seasons and different seasonal constellations to Earth's annual revolution and tilt."
+  },
+  {
+    "id": "c7_science_ch11_12_q329",
+    "qNum": 329,
+    "question": "Do the stars in a constellation actually revolve around Earth once a year to cause their westward shift?",
+    "options": [
+      "No — they only move during eclipses",
+      "Yes — stars circle Earth monthly",
+      "Yes — the Moon drags them west",
+      "No — the apparent shift is caused by Earth's own orbital motion around the Sun"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 169: 'This is caused by motion of Earth around our Sun.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q330",
+    "qNum": 330,
+    "question": "A sailor at sea on a clear night uses recognizable star patterns to find direction. What are these star patterns called?",
+    "options": [
+      "Satellites",
+      "Equinoxes",
+      "Constellations",
+      "Hemispheres"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 168: Constellations help people locate or position themselves using the night sky."
+  },
+  {
+    "id": "c7_science_ch11_12_q331",
+    "qNum": 331,
+    "question": "If it is spring in southern hemisphere of earth then which weather is in northern hemisphere?",
+    "options": [
+      "Summer",
+      "Winter",
+      "Spring",
+      "Autumn"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q4 (p. 171): Spring in Southern Hemisphere corresponds to Autumn in Northern Hemisphere (Key d)."
+  },
+  {
+    "id": "c7_science_ch11_12_q332",
+    "qNum": 332,
+    "question": "Evaluate the statement from Exercise B Q5: 'When it is summer in northern hemisphere then it is spring in southern hemisphere.'",
+    "options": [
+      "False — it is autumn in the Southern Hemisphere",
+      "False — it is winter in the Southern Hemisphere",
+      "True — summer and spring always pair",
+      "False — it is also summer in the Southern Hemisphere"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. B Q5 (p. 171) & p. 170 Key Points: False; when it is summer in Northern Hemisphere, it is WINTER in Southern Hemisphere."
+  },
+  {
+    "id": "c7_science_ch11_12_q333",
+    "qNum": 333,
+    "question": "Why are seasons always opposite in the Northern and Southern Hemispheres (Ex. D Q4)?",
+    "options": [
+      "Because the Northern Hemisphere is closer to the Moon",
+      "Because the two hemispheres rotate in opposite directions",
+      "Because only one hemisphere revolves around the Sun",
+      "Because of Earth's 23.5° axial tilt, whenever one hemisphere tilts toward the Sun for maximum direct rays, the opposite hemisphere tilts away"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 169 & Ex. D Q4 (p. 172): When one pole tilts toward the Sun, that hemisphere gets maximum direct sunlight (summer) while the other gets less (winter)."
+  },
+  {
+    "id": "c7_science_ch11_12_q334",
+    "qNum": 334,
+    "question": "What are the two main hemispheres of the Earth?",
+    "options": [
+      "Solar Hemisphere and Lunar Hemisphere",
+      "Polar Hemisphere and Tidal Hemisphere",
+      "Northern Hemisphere and Southern Hemisphere",
+      "Upper Hemisphere and Inner Hemisphere"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 169–170: Northern Hemisphere and Southern Hemisphere."
+  },
+  {
+    "id": "c7_science_ch11_12_q335",
+    "qNum": 335,
+    "question": "According to page 170, when it is WINTER in Pakistan (Northern Hemisphere), what season is it in Australia (Southern Hemisphere)?",
+    "options": [
+      "Autumn",
+      "Summer",
+      "Winter",
+      "Spring"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 170 verbatim: 'when it is winter in Pakistan (Country in Northern Hemisphere) then it is summer in Australia (Southern Hemisphere).'"
+  },
+  {
+    "id": "c7_science_ch11_12_q336",
+    "qNum": 336,
+    "question": "When the South Pole tilts toward the Sun (tilted axis away from the Sun in the north), which hemisphere receives maximum direct sunlight?",
+    "options": [
+      "Southern Hemisphere (summer in South, winter in North)",
+      "Northern Hemisphere (summer in North, winter in South)",
+      "Both poles equally",
+      "Neither hemisphere"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 169 verbatim: When South Pole tilts toward Sun, Southern Hemisphere gets maximum direct sunlight → summer in South, winter in North."
+  },
+  {
+    "id": "c7_science_ch11_12_q337",
+    "qNum": 337,
+    "question": "In Figure 12.16 (Earth's Seasons, p. 169), when the North Pole is tilted toward the Sun, the North Pole experiences while the South Pole experiences ______: ______",
+    "options": [
+      "Equinox; Eclipse",
+      "Winter; Summer",
+      "Polar night; Polar day",
+      "Polar day; Polar night"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 12.16 (p. 169) labels Polar day at the Sun-facing pole and Polar night at the pole tilted away."
+  },
+  {
+    "id": "c7_science_ch11_12_q338",
+    "qNum": 338,
+    "question": "If it is AUTUMN (fall) in the Southern Hemisphere, what season is it in the Northern Hemisphere?",
+    "options": [
+      "Autumn",
+      "Winter",
+      "Spring",
+      "Summer"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B29: Autumn in South pairs with Spring in North (Fig. 12.18, p. 170)."
+  },
+  {
+    "id": "c7_science_ch11_12_q339",
+    "qNum": 339,
+    "question": "When it is SUMMER in Australia (Southern Hemisphere), what season is it in Pakistan (Northern Hemisphere)?",
+    "options": [
+      "Summer",
+      "Winter",
+      "Spring",
+      "Autumn"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B41: Australia (South) summer = Pakistan (North) winter (p. 170)."
+  },
+  {
+    "id": "c7_science_ch11_12_q340",
+    "qNum": 340,
+    "question": "Which hemisphere-and-country pairing from page 170 is CORRECT?",
+    "options": [
+      "Pakistan — Northern Hemisphere; Australia — Southern Hemisphere",
+      "Both Pakistan and Australia — Northern Hemisphere",
+      "Both Pakistan and Australia — Southern Hemisphere",
+      "Pakistan — Southern Hemisphere; Australia — Northern Hemisphere"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B49: Page 170 explicitly names Pakistan in the Northern Hemisphere and Australia in the Southern Hemisphere."
+  },
+  {
+    "id": "c7_science_ch11_12_q341",
+    "qNum": 341,
+    "question": "What is another word used on page 170 (text and Fig. 12.18) for 'autumn'?",
+    "options": [
+      "Polar",
+      "Vernal",
+      "Solstice",
+      "Fall"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 170: 'it is fall or autumn in Northern Hemisphere as shown.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q342",
+    "qNum": 342,
+    "question": "On 21 June, what season is occurring in the Southern Hemisphere (Australia)?",
+    "options": [
+      "Summer",
+      "Spring",
+      "Winter",
+      "Autumn"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 12.18 (p. 170): 21 June is Summer in North and Winter in South."
+  },
+  {
+    "id": "c7_science_ch11_12_q343",
+    "qNum": 343,
+    "question": "On 22 December, what season is occurring in the Southern Hemisphere (Australia)?",
+    "options": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 12.18 (p. 170): 22 Dec is Winter in North and Summer in South."
+  },
+  {
+    "id": "c7_science_ch11_12_q344",
+    "qNum": 344,
+    "question": "On 21 March (Vernal Equinox), the Northern Hemisphere begins Spring. What season begins in the Southern Hemisphere on 21 March?",
+    "options": [
+      "Autumn (Fall)",
+      "Winter",
+      "Spring",
+      "Summer"
+    ],
+    "answerIndex": 0,
+    "reason": "Opposite hemispheres have opposite transitional seasons: Spring N = Autumn S (pp. 170–171)."
+  },
+  {
+    "id": "c7_science_ch11_12_q345",
+    "qNum": 345,
+    "question": "In Figure 12.17 (Earth's Hemisphere), the Northern Hemisphere lies the ______ equator and the Southern Hemisphere lies the equator: ______",
+    "options": [
+      "East of; West of",
+      "South of; North of",
+      "Inside; Outside",
+      "North of (above); South of (below)"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 12.17 (p. 169) shows the equator dividing Northern Hemisphere (top) and Southern Hemisphere (bottom)."
+  },
+  {
+    "id": "c7_science_ch11_12_q346",
+    "qNum": 346,
+    "question": "Evaluate the statement in Exercise C Q7: 'If there was no axial tilt then there would have been no change in seasons on earth.'",
+    "options": [
+      "Oppose — Moon's tides would still create summer and winter",
+      "Oppose — Earth's distance from Sun creates extreme seasons alone",
+      "Support — without the 23.5° axial tilt, direct sunlight would stay nearly constant at every latitude all year, so seasons would not change",
+      "Oppose — seasons are caused solely by Earth's spinning"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. C Q7 (p. 171) & p. 168: Support; axial tilt during revolution is what causes changing seasons."
+  },
+  {
+    "id": "c7_science_ch11_12_q347",
+    "qNum": 347,
+    "question": "In Exercise E Q2, Earth's North Pole tilts to the RIGHT (23.5°). At position (C) on the LEFT of the Sun (North Pole tilted toward Sun), what season is it in the SOUTHERN Hemisphere?",
+    "options": [
+      "Autumn",
+      "Winter",
+      "Summer",
+      "Spring"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. E Q2 (p. 172): At (C), North Pole leans toward Sun (Summer N) → Southern Hemisphere is tilted away = Winter."
+  },
+  {
+    "id": "c7_science_ch11_12_q348",
+    "qNum": 348,
+    "question": "In Exercise E Q2, at position (A) on the RIGHT of the Sun (North Pole tilted away from Sun, South Pole toward Sun), what season is it in the SOUTHERN Hemisphere?",
+    "options": [
+      "Summer",
+      "Winter",
+      "Spring",
+      "Autumn"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. E Q2 (p. 172): At (A), South Pole leans toward Sun → Summer in Southern Hemisphere."
+  },
+  {
+    "id": "c7_science_ch11_12_q349",
+    "qNum": 349,
+    "question": "In Exercise E Q2, following the counterclockwise orbit from Summer at (A) to Winter at (C), what season is in the SOUTHERN Hemisphere at top position (B)?",
+    "options": [
+      "Summer",
+      "Winter",
+      "Spring",
+      "Autumn (Fall)"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. E Q2 (p. 172): Moving counterclockwise from Southern Summer (A, Dec 22) → Southern Autumn (B, Mar 21) → Southern Winter (C, Jun 21)."
+  },
+  {
+    "id": "c7_science_ch11_12_q350",
+    "qNum": 350,
+    "question": "In Exercise E Q2, moving counterclockwise from Southern Winter at (C) toward Southern Summer at (A), what season is in the SOUTHERN Hemisphere at bottom position (D)?",
+    "options": [
+      "Summer",
+      "Autumn",
+      "Spring",
+      "Winter"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. E Q2 (p. 172): Between Southern Winter (C, Jun 21) and Southern Summer (A, Dec 22) is Southern Spring (D, Sept 23)."
+  },
+  {
+    "id": "c7_science_ch11_12_q351",
+    "qNum": 351,
+    "question": "Which six geographic features does Exercise E Q1 ask students to label on the globe diagram?",
+    "options": [
+      "Tides, constellations, Moon, and Sun",
+      "Equator, axial tilt, spinning axis, longitude and latitude, and Southern and Northern Hemispheres",
+      "Spring balance, physical balance, and weigh bridge",
+      "Canning, drying, and pickling"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. E Q1 (p. 172) verbatim list of 6 features to draw/label."
+  },
+  {
+    "id": "c7_science_ch11_12_q352",
+    "qNum": 352,
+    "question": "What does Project Work F ask students to build to explain seasons in different parts of the world during a year?",
+    "options": [
+      "A working model of a tilted Earth rotating/ revolving around the Sun",
+      "A simple stethoscope from funnels",
+      "A bottle of homemade hand sanitizer",
+      "A model of a drip irrigation pipe"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. F (p. 172): 'Make a working model of tilted earth rotating around Sun which would be helpful in explaining the season in different parts of the world during a year.'"
+  },
+  {
+    "id": "c7_science_ch11_12_q353",
+    "qNum": 353,
+    "question": "In Exercise E Q2, if the question asked for NORTHERN Hemisphere seasons instead of Southern Hemisphere, what would positions (A) and (C) be?",
+    "options": [
+      "Autumn and (C) Spring",
+      "Summer and (C) Winter",
+      "Spring and (C) Autumn",
+      "Winter and (C) Summer"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B50: Northern Hemisphere seasons are opposite to Southern Hemisphere (A = Winter N, C = Summer N)."
+  },
+  {
+    "id": "c7_science_ch11_12_q354",
+    "qNum": 354,
+    "question": "How does Earth's 23.5° axial tilt affect the LENGTH of day and night over the year (Ex. D Q3)?",
+    "options": [
+      "It keeps day and night exactly 12 hours everywhere every day",
+      "It stops Earth from spinning in winter",
+      "It makes summer days longer than nights and winter days shorter than nights (with 24-hour polar day/night near poles)",
+      "It makes nights disappear at the equator"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. D Q3 & Figs. 12.14, 12.16 (pp. 168–169, 172): Axial tilt creates unequal day/night lengths across seasons and polar day/night."
+  },
+  {
+    "id": "c7_science_ch11_12_q355",
+    "qNum": 355,
+    "question": "If Earth had ZERO axial tilt (0°), how would the lengths of day and night compare everywhere on Earth throughout the year?",
+    "options": [
+      "Nights would last 6 months at the equator",
+      "Every day and night would be roughly equal (12 hours each) all year round",
+      "Earth would stop orbiting the Sun",
+      "Days would be 24 hours everywhere"
+    ],
+    "answerIndex": 1,
+    "reason": "With 0° tilt, every day would resemble an equinox with equal day and night (extension of Ex. C Q7, p. 171)."
+  },
+  {
+    "id": "c7_science_ch11_12_q356",
+    "qNum": 356,
+    "question": "Look at the small arrows along Earth's orbital path in Exercise E Q2. In which direction does Earth revolve around the Sun as viewed from above the North Pole?",
+    "options": [
+      "Counterclockwise (anti-clockwise)",
+      "Up and down vertically",
+      "Clockwise",
+      "Back and forth in a straight line"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. E Q2 & Fig. 12.18 arrows show Earth orbiting counterclockwise around the Sun."
+  },
+  {
+    "id": "c7_science_ch11_12_q357",
+    "qNum": 357,
+    "question": "In the tilted Earth-Sun working model (Project Work F, p. 172), what must remain constant as you move the tilted globe around the central lamp (Sun)?",
+    "options": [
+      "The tilt must flip upside down every month",
+      "The globe must stay vertical (0° tilt)",
+      "The lamp must move around the globe",
+      "The 23.5° axis must stay pointed in the SAME fixed direction in space throughout the entire orbit"
+    ],
+    "answerIndex": 3,
+    "reason": "Keeping Earth's 23.5° tilt fixed in direction as it orbits the Sun is what makes North tilt toward the Sun in June and away in December (pp. 168–172)."
+  },
+  {
+    "id": "c7_science_ch11_12_q358",
+    "qNum": 358,
+    "question": "When drawing latitude and longitude on the globe in Exercise E Q1, which lines run East–West (parallel to the equator) and which run North–South (pole to pole)?",
+    "options": [
+      "Both run North–South",
+      "Both run East–West",
+      "Latitude runs East–West; Longitude runs North– South",
+      "Longitude runs East–West; Latitude runs North– South"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 167 DO YOU KNOW? diagram & Ex. E Q1 (p. 172)."
+  },
+  {
+    "id": "c7_science_ch11_12_q359",
+    "qNum": 359,
+    "question": "Which pair of motions explains BOTH the daily alternation of day/night AND the annual cycle of four seasons?",
+    "options": [
+      "Inertia + air resistance",
+      "Rotation on a 23.5° tilted axis + revolution around the Sun",
+      "High tide + low tide",
+      "Mass + weight"
+    ],
+    "answerIndex": 1,
+    "reason": "Rotation produces day/night; revolution with 23.5° axial tilt produces seasons (pp. 166–170)."
+  },
+  {
+    "id": "c7_science_ch11_12_q360",
+    "qNum": 360,
+    "question": "Which statement summarizing Unit 12 is INCORRECT?",
+    "options": [
+      "If Earth had no axial tilt, Pakistan and Australia would still experience extreme summer and winter changes",
+      "Gravity keeps planets and moons in orbit",
+      "Mass stays constant while weight depends on g",
+      "Tides result from gravitational pulls of Moon and Sun plus Earth's rotation"
+    ],
+    "answerIndex": 0,
+    "reason": "Without axial tilt, there would be no seasonal changes (Ex. C Q7, p. 171)."
+  }
+]
