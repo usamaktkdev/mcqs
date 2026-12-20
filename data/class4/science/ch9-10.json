@@ -1,0 +1,4331 @@
+[
+  {
+    "id": "c4_science_ch9_10_q1",
+    "qNum": 1,
+    "question": "The gravity of which body keeps the planets and other celestial bodies together in the Solar System?",
+    "options": [
+      "Jupiter",
+      "Earth",
+      "Sun",
+      "Moon"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Q1.i verbatim: the Sun's gravity holds all planets and celestial bodies in the Solar System."
+  },
+  {
+    "id": "c4_science_ch9_10_q2",
+    "qNum": 2,
+    "question": "Where do the stars go during daytime?",
+    "options": [
+      "They stop emitting light during the day",
+      "They disappear into space until sunset",
+      "They move behind the Moon",
+      "They remain in the sky but are hidden by the Sun's bright light"
+    ],
+    "answerIndex": 3,
+    "reason": "Stars stay in the sky during daytime, but the Sun's intense brightness makes them invisible."
+  },
+  {
+    "id": "c4_science_ch9_10_q3",
+    "qNum": 3,
+    "question": "Why does the Sun look bigger than the other stars?",
+    "options": [
+      "Because the Sun is very near to the Earth compared to other stars",
+      "Because the Sun is the largest star in the entire universe",
+      "Because Earth's atmosphere magnifies the Sun",
+      "Because other stars have no gases"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 101 Do you know?: Sun looks bigger only because it is much closer to Earth than other stars."
+  },
+  {
+    "id": "c4_science_ch9_10_q4",
+    "qNum": 4,
+    "question": "Have you ever thought why we cannot see stars in the day time?",
+    "options": [
+      "Bright sunlight scatters in the sky and outshines the fainter light of distant stars",
+      "The Moon blocks all starlight during daytime",
+      "Stars burn only at night",
+      "Stars revolve to the other side of the universe"
+    ],
+    "answerIndex": 0,
+    "reason": "Sunlight is so bright during daytime that distant stars cannot be seen against the bright sky."
+  },
+  {
+    "id": "c4_science_ch9_10_q5",
+    "qNum": 5,
+    "question": "Which statement is TRUE about stars during the daytime?",
+    "options": [
+      "Stars sink below the oceans every morning",
+      "Stars turn off their heat and light at sunrise",
+      "Only the Moon remains in the sky during the day",
+      "Stars are still present in the sky and shining, though invisible due to sunlight"
+    ],
+    "answerIndex": 3,
+    "reason": "Stars shine continuously day and night; bright sunlight merely hides them from view."
+  },
+  {
+    "id": "c4_science_ch9_10_q6",
+    "qNum": 6,
+    "question": "Although the Sun is a medium-sized star, it appears far larger than night-time stars mainly because of its:",
+    "options": [
+      "Higher surface gravity than galaxies",
+      "Solid rocky surface",
+      "Proximity (nearness) to Earth",
+      "Fast rotation around the Moon"
+    ],
+    "answerIndex": 2,
+    "reason": "Nearness to Earth makes the medium-sized Sun appear much larger than distant stars (p. 101)."
+  },
+  {
+    "id": "c4_science_ch9_10_q7",
+    "qNum": 7,
+    "question": "During a clear night sky we see many stars, but during daytime we see only one star, which is the:",
+    "options": [
+      "Venus",
+      "Sun",
+      "Moon",
+      "North Star"
+    ],
+    "answerIndex": 1,
+    "reason": "The Sun is the only star visible during daytime because it is closest to Earth (p. 101)."
+  },
+  {
+    "id": "c4_science_ch9_10_q8",
+    "qNum": 8,
+    "question": "What force of the Sun prevents the planets, asteroids, and comets from flying off into deep space?",
+    "options": [
+      "Gravitational force (gravity) of the Sun",
+      "Air pressure of space",
+      "Frictional force of the atmosphere",
+      "Magnetic force of the Moon"
+    ],
+    "answerIndex": 0,
+    "reason": "Sun's gravity keeps planets, comets, and asteroids revolving around it (p. 101)."
+  },
+  {
+    "id": "c4_science_ch9_10_q9",
+    "qNum": 9,
+    "question": "According to the textbook, the Sun is best described as a:",
+    "options": [
+      "Solid ball of glowing rock",
+      "Giant planet with a liquid core",
+      "Luminous satellite of Earth",
+      "Huge sphere of burning gases that emits light and heat"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 101: 'The Sun is a huge sphere of burning gases that emits light and heat.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q10",
+    "qNum": 10,
+    "question": "In terms of size among stars in the universe, the Sun is classified as a:",
+    "options": [
+      "Largest star",
+      "Dwarf planet",
+      "Medium-sized star",
+      "Smallest star"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 101: 'The Sun is one of these medium-sized stars.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q11",
+    "qNum": 11,
+    "question": "Which star is the closest star to the Earth?",
+    "options": [
+      "Alpha Centauri",
+      "The Sun",
+      "Sirius",
+      "Pole Star"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 101: 'The closest star to Earth is the Sun.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q12",
+    "qNum": 12,
+    "question": "The Sun is the primary source of heat and light for:",
+    "options": [
+      "The entire Solar System, not just Earth",
+      "Only the Earth and Moon",
+      "Only the four inner planets",
+      "Only the daytime side of Jupiter"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 108 Key Point 2: Sun is the source of light and heat for Earth and the entire Solar System."
+  },
+  {
+    "id": "c4_science_ch9_10_q13",
+    "qNum": 13,
+    "question": "If the Sun suddenly stopped providing heat and light, what would happen to Earth?",
+    "options": [
+      "Plants would grow faster in darkness",
+      "Only oceans would dry up",
+      "Earth would stay warm from moonlight",
+      "Earth would become dark and frozen, and life would not be possible"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 101 & p. 111 Q4: Life on Earth exists due to the Sun's heat and light."
+  },
+  {
+    "id": "c4_science_ch9_10_q14",
+    "qNum": 14,
+    "question": "Which of the following is NOT true about the Sun?",
+    "options": [
+      "Its gravity holds the planets in orbit",
+      "It is a medium-sized star",
+      "It is smaller than the Earth",
+      "It is the centre of the Solar System"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 101: The Sun is much larger than the Earth."
+  },
+  {
+    "id": "c4_science_ch9_10_q15",
+    "qNum": 15,
+    "question": "Why can an observer see stars during a total solar eclipse even though it is daytime?",
+    "options": [
+      "Stars move closer to Earth during an eclipse",
+      "The Moon blocks the bright sunlight so stars become visible again",
+      "The Sun disappears permanently",
+      "Earth stops rotating"
+    ],
+    "answerIndex": 1,
+    "reason": "Blocking bright sunlight reveals the stars that are always present in the daytime sky."
+  },
+  {
+    "id": "c4_science_ch9_10_q16",
+    "qNum": 16,
+    "question": "A star that is actually 10 times larger than the Sun still looks like a tiny pinpoint of light from Earth because:",
+    "options": [
+      "It is vastly farther away from Earth than the Sun",
+      "It is hidden behind Mars",
+      "It is made of ice",
+      "It does not produce heat"
+    ],
+    "answerIndex": 0,
+    "reason": "Apparent size depends on distance; the Sun looks huge only because it is closest to Earth (p. 101)."
+  },
+  {
+    "id": "c4_science_ch9_10_q17",
+    "qNum": 17,
+    "question": "Which misconception about daytime stars is FALSE?",
+    "options": [
+      "Stars emit their own light",
+      "Stars remain in the sky during daytime",
+      "Bright sunlight prevents us from seeing stars",
+      "Stars disappear or travel away from the sky during the day"
+    ],
+    "answerIndex": 3,
+    "reason": "Stars do not leave the sky during the day; sunlight outshines them."
+  },
+  {
+    "id": "c4_science_ch9_10_q18",
+    "qNum": 18,
+    "question": "Which celestial body sits at the centre of the Solar System and exerts the gravitational pull that keeps comets and asteroids revolving around it?",
+    "options": [
+      "Saturn",
+      "Jupiter",
+      "Sun",
+      "Earth"
+    ],
+    "answerIndex": 2,
+    "reason": "Sun is at the centre and its gravity holds planets, comets, and asteroids in orbit (p. 101)."
+  },
+  {
+    "id": "c4_science_ch9_10_q19",
+    "qNum": 19,
+    "question": "Which planet is closest to the Sun?",
+    "options": [
+      "Earth",
+      "Mercury",
+      "Mars",
+      "Venus"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 101 & p. 110 Q2.iv: Mercury is the first planet closest to the Sun."
+  },
+  {
+    "id": "c4_science_ch9_10_q20",
+    "qNum": 20,
+    "question": "Starting from the Sun, Mercury is the first planet; which planet is second and which is third?",
+    "options": [
+      "Venus is second and Earth is third",
+      "Venus is second and Mars is third",
+      "Mars is second and Earth is third",
+      "Earth is second and Venus is third"
+    ],
+    "answerIndex": 0,
+    "reason": "Order from Sun: Mercury (1), Venus (2), Earth (3), Mars (4) (p. 101)."
+  },
+  {
+    "id": "c4_science_ch9_10_q21",
+    "qNum": 21,
+    "question": "What is the correct order of the eight planets from closest to farthest from the Sun?",
+    "options": [
+      "Mercury, Mars, Venus, Earth, Jupiter, Saturn, Uranus, Neptune",
+      "Venus, Mercury, Earth, Mars, Saturn, Jupiter, Uranus, Neptune",
+      "Mercury, Venus, Earth, Mars, Jupiter, Uranus, Saturn, Neptune",
+      "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 101 exact order: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune."
+  },
+  {
+    "id": "c4_science_ch9_10_q22",
+    "qNum": 22,
+    "question": "The circular path of a planet around the Sun is called an:",
+    "options": [
+      "Equator",
+      "Eclipse",
+      "Orbit",
+      "Axis"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 101 Do you know?: 'The circular path of a planet around the Sun is called an orbit.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q23",
+    "qNum": 23,
+    "question": "The time taken by a planet to complete one orbit around the Sun is called its:",
+    "options": [
+      "Solar eclipse",
+      "Orbital period",
+      "Axial period",
+      "Lunar month"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 101 Do you know?: 'The time taken by a planet to complete one orbit, is called an orbital period.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q24",
+    "qNum": 24,
+    "question": "According to the textbook, in addition to the eight planets, how many dwarf planets (including Pluto) move around the Sun?",
+    "options": [
+      "Five",
+      "Two",
+      "Three",
+      "Eight"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 102 Do you know?: 'five dwarf planets, including Pluto' (also tested in ETEA CBT 2025!)."
+  },
+  {
+    "id": "c4_science_ch9_10_q25",
+    "qNum": 25,
+    "question": "Besides the Sun and eight planets, which other objects are explicitly listed as part of our Solar System?",
+    "options": [
+      "Only artificial satellites",
+      "Only constellations",
+      "Only other stars",
+      "Dwarf planets, millions of asteroids, and comets"
+    ],
+    "answerIndex": 3,
+    "reason": "pp. 101–102, 108: Solar System includes Sun, 8 planets, 5 dwarf planets, asteroids, and comets."
+  },
+  {
+    "id": "c4_science_ch9_10_q26",
+    "qNum": 26,
+    "question": "Which of the following is NOT one of the eight major planets of our Solar System?",
+    "options": [
+      "Neptune",
+      "Mercury",
+      "Pluto",
+      "Uranus"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 102 Do you know?: Pluto is classified as one of the five dwarf planets."
+  },
+  {
+    "id": "c4_science_ch9_10_q27",
+    "qNum": 27,
+    "question": "Which planet revolves farthest from the Sun in our Solar System?",
+    "options": [
+      "Uranus",
+      "Neptune",
+      "Saturn",
+      "Mercury"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 101–102: Neptune is the 8th and farthest planet (4,497 million km from Sun)."
+  },
+  {
+    "id": "c4_science_ch9_10_q28",
+    "qNum": 28,
+    "question": "In the textbook Glossary, 'Solar system' is defined as:",
+    "options": [
+      "The Sun and the eight planets which revolve around it",
+      "All galaxies in the universe",
+      "The stars visible at night",
+      "Only the Earth and its Moon"
+    ],
+    "answerIndex": 0,
+    "reason": "Glossary p. 129: 'Solar system: The Sun and the eight planets which revolve around it.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q29",
+    "qNum": 29,
+    "question": "Which two planets lie immediately on either side of Earth in the Solar System?",
+    "options": [
+      "Mercury and Venus",
+      "Mercury and Mars",
+      "Mars and Jupiter",
+      "Venus and Mars"
+    ],
+    "answerIndex": 3,
+    "reason": "Earth is 3rd from Sun, between Venus (2nd) and Mars (4th) (p. 101)."
+  },
+  {
+    "id": "c4_science_ch9_10_q30",
+    "qNum": 30,
+    "question": "Mercury, Venus, Earth, and Mars are collectively known as the:",
+    "options": [
+      "Outer gas giants",
+      "Dwarf planets",
+      "Inner (terrestrial) planets",
+      "Natural satellites"
+    ],
+    "answerIndex": 2,
+    "reason": "The four planets closest to the Sun—Mercury, Venus, Earth, and Mars—are the inner (rocky/terrestrial) planets (ETEA PST/DM 2025)."
+  },
+  {
+    "id": "c4_science_ch9_10_q31",
+    "qNum": 31,
+    "question": "The four outer planets (Jupiter, Saturn, Uranus, and Neptune) are composed mostly of:",
+    "options": [
+      "Liquid water",
+      "Gases",
+      "Molten lava",
+      "Solid iron only"
+    ],
+    "answerIndex": 1,
+    "reason": "Outer planets are gas/ice giants composed mainly of gases rather than solid rock (ETEA CT 2025)."
+  },
+  {
+    "id": "c4_science_ch9_10_q32",
+    "qNum": 32,
+    "question": "Write the names of the planets in this picture. Which option correctly names planets 5, 6, 7, and 8?",
+    "options": [
+      "Jupiter, Saturn, Uranus, Neptune",
+      "Earth, Mars, Jupiter, Saturn",
+      "Mars, Jupiter, Saturn, Uranus",
+      "Saturn, Jupiter, Neptune, Uranus"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 103 Quick Quiz: 5 = Jupiter, 6 = Saturn (ringed), 7 = Uranus, 8 = Neptune."
+  },
+  {
+    "id": "c4_science_ch9_10_q33",
+    "qNum": 33,
+    "question": "In the p. 103 Quick Quiz diagram of the Solar System, planet number 6 is easily recognized by its prominent:",
+    "options": [
+      "Red desert surface (Mars)",
+      "Smallest size (Mercury)",
+      "Blue-green oceans (Earth)",
+      "Rings (Saturn)"
+    ],
+    "answerIndex": 3,
+    "reason": "Planet 6 is Saturn, clearly shown with rings on pp. 101– 103 (also ETEA DM 2021 #6)."
+  },
+  {
+    "id": "c4_science_ch9_10_q34",
+    "qNum": 34,
+    "question": "According to the p. 102 planet table, what is the approximate distance of Earth from the Sun?",
+    "options": [
+      "110 million kilometres",
+      "228 million kilometres",
+      "150 million kilometres",
+      "50 million kilometres"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 102 table: Earth's distance from the Sun = 150 million kilometres."
+  },
+  {
+    "id": "c4_science_ch9_10_q35",
+    "qNum": 35,
+    "question": "According to the p. 102 planet table, what is the approximate diameter of Earth?",
+    "options": [
+      "120,800 kilometres",
+      "12,800 kilometres",
+      "4,900 kilometres",
+      "6,780 kilometres"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 102 table: Earth's diameter = 12,800 km (Venus = 12,100 km; Mars = 6,780 km)."
+  },
+  {
+    "id": "c4_science_ch9_10_q36",
+    "qNum": 36,
+    "question": "Which planet is the third brightest object in the sky after the Sun and the Moon?",
+    "options": [
+      "Venus",
+      "Jupiter",
+      "Mars",
+      "Saturn"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 102 Interesting Information: 'Venus is the third brightest thing in the sky after Sun and Moon.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q37",
+    "qNum": 37,
+    "question": "Which is the largest planet in the Solar System, and what is its approximate diameter in the p. 102 table?",
+    "options": [
+      "Uranus — 51,800 km",
+      "Neptune — 49,400 km",
+      "Saturn — 120,800 km",
+      "Jupiter — 142,800 km"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 102: Jupiter is the largest planet with diameter 142,800 km."
+  },
+  {
+    "id": "c4_science_ch9_10_q38",
+    "qNum": 38,
+    "question": "Which is the smallest planet in the Solar System according to the p. 102 table?",
+    "options": [
+      "Neptune (49,400 km)",
+      "Mars (6,780 km)",
+      "Mercury (4,900 km)",
+      "Venus (12,100 km)"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 102 table: Mercury has the smallest diameter (4,900 km)."
+  },
+  {
+    "id": "c4_science_ch9_10_q39",
+    "qNum": 39,
+    "question": "In Activity 9.1 (Solar System model), which objects represent Mercury, Mars, and Jupiter respectively?",
+    "options": [
+      "Tennis ball, walnut, football",
+      "Grain of gram, playing marble, basketball",
+      "Grapefruit, marble, football",
+      "Big walnut, little walnut, tennis ball"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 103 Activity 9.1: Mercury = grain of gram, Mars = playing marble, Jupiter = basketball."
+  },
+  {
+    "id": "c4_science_ch9_10_q40",
+    "qNum": 40,
+    "question": "In the p. 103 Quick Quiz diagram, planets 1, 2, 3, and 4 from the Sun are respectively:",
+    "options": [
+      "Mercury, Venus, Earth, Mars",
+      "Venus, Mercury, Mars, Earth",
+      "Mars, Earth, Venus, Mercury",
+      "Mercury, Earth, Venus, Mars"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 103 Quick Quiz: 1 = Mercury, 2 = Venus, 3 = Earth, 4 = Mars."
+  },
+  {
+    "id": "c4_science_ch9_10_q41",
+    "qNum": 41,
+    "question": "Arrange the four outer planets in decreasing order of diameter using the p. 102 table:",
+    "options": [
+      "Neptune > Uranus > Saturn > Jupiter",
+      "Saturn > Jupiter > Neptune > Uranus",
+      "Jupiter > Uranus > Saturn > Neptune",
+      "Jupiter > Saturn > Uranus > Neptune"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 102 diameters: Jupiter (142,800) > Saturn (120,800) > Uranus (51,800) > Neptune (49,400 km)."
+  },
+  {
+    "id": "c4_science_ch9_10_q42",
+    "qNum": 42,
+    "question": "In Activity 9.1, which two planets are represented by a 'little walnut' and a 'big walnut' because of their similar sizes?",
+    "options": [
+      "Mercury and Mars",
+      "Uranus and Neptune",
+      "Venus and Earth",
+      "Jupiter and Saturn"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 103: little walnut = Venus (12,100 km); big walnut = Earth (12,800 km)."
+  },
+  {
+    "id": "c4_science_ch9_10_q43",
+    "qNum": 43,
+    "question": "Which planet in the Solar System is famous for its prominent ring system?",
+    "options": [
+      "Venus",
+      "Saturn",
+      "Mars",
+      "Mercury"
+    ],
+    "answerIndex": 1,
+    "reason": "Saturn is famously surrounded by bright rings (ETEA DM 2021)."
+  },
+  {
+    "id": "c4_science_ch9_10_q44",
+    "qNum": 44,
+    "question": "All planets in the Solar System have natural moons EXCEPT:",
+    "options": [
+      "Mercury and Venus",
+      "Uranus and Neptune",
+      "Mars and Jupiter",
+      "Earth and Mars"
+    ],
+    "answerIndex": 0,
+    "reason": "Mercury and Venus have zero natural moons (ETEA PET 2025)."
+  },
+  {
+    "id": "c4_science_ch9_10_q45",
+    "qNum": 45,
+    "question": "We can only see one side of the Moon. Explain why.",
+    "options": [
+      "The Moon does not rotate on its own axis at all",
+      "Sunlight never falls on the other side of the Moon",
+      "Earth's shadow permanently hides the far side",
+      "The Moon takes the same time to rotate once on its axis as to complete one revolution around Earth"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 103 Interesting Information: Moon's axial rotation period equals its orbital trip around Earth."
+  },
+  {
+    "id": "c4_science_ch9_10_q46",
+    "qNum": 46,
+    "question": "Which statement is INCORRECT about the Moon's motion?",
+    "options": [
+      "The Moon revolves around the Earth",
+      "We always see the same one half of the Moon's surface",
+      "The Moon does not rotate on its own axis",
+      "The Moon rotates on its own axis"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 103: The Moon DOES rotate on its own axis in the same time it revolves around Earth."
+  },
+  {
+    "id": "c4_science_ch9_10_q47",
+    "qNum": 47,
+    "question": "What is the approximate distance of the Moon from the Earth?",
+    "options": [
+      "38,400 kilometres",
+      "384,000 kilometres",
+      "3,500 kilometres",
+      "150,000,000 kilometres"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 103: Moon is the closest celestial body at about 384,000 km from Earth."
+  },
+  {
+    "id": "c4_science_ch9_10_q48",
+    "qNum": 48,
+    "question": "What is the approximate diameter of the Moon?",
+    "options": [
+      "3,500 kilometres",
+      "350 kilometres",
+      "12,800 kilometres",
+      "35,000 kilometres"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 103: 'Its diameter is about 3,500 kilometres' (tested verbatim in ETEA CT Hazara 2025 #26!)."
+  },
+  {
+    "id": "c4_science_ch9_10_q49",
+    "qNum": 49,
+    "question": "The Moon completes one round around the Earth in ______ days, while a complete round of phases for us on moving Earth takes ______ days.",
+    "options": [
+      "24 days; 365 days",
+      "14 days; 28 days",
+      "29.5 days; 27.3 days",
+      "27.3 days; 29.5 days"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 103 Do you know?: 27.3 days for one round around Earth; 29.5 days as seen from moving Earth."
+  },
+  {
+    "id": "c4_science_ch9_10_q50",
+    "qNum": 50,
+    "question": "The Moon is the ______ of the Earth and the ______ object in the sky after the Sun.",
+    "options": [
+      "Inner planet; farthest",
+      "Artificial satellite; hottest",
+      "Natural satellite; brightest",
+      "Dwarf planet; largest"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 103: Moon is Earth's natural satellite and brightest object in the sky after the Sun."
+  },
+  {
+    "id": "c4_science_ch9_10_q51",
+    "qNum": 51,
+    "question": "Why does NO life exist on the Moon according to the textbook?",
+    "options": [
+      "The Moon is too close to the Sun",
+      "The Moon has no atmosphere and no water",
+      "The Moon rotates too fast",
+      "The Moon has too much carbon dioxide"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 104 Do you know?: 'The Moon has no atmosphere. Moreover, there is no water on the Moon.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q52",
+    "qNum": 52,
+    "question": "Among all celestial bodies, which one is the closest to the Earth?",
+    "options": [
+      "Moon",
+      "Venus",
+      "Mars",
+      "Sun"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 103: 'Among all celestial bodies, Moon is the closest to the Earth.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q53",
+    "qNum": 53,
+    "question": "Why can humans on Earth never view the far half of the Moon's surface from the ground?",
+    "options": [
+      "Because the Moon is flat",
+      "Because the far half never receives sunlight",
+      "Because Earth blocks light from the far half every day",
+      "Because the Moon completes one axial rotation in the exact duration of one orbit around Earth"
+    ],
+    "answerIndex": 3,
+    "reason": "Synchronous rotation keeps the same lunar face pointed toward Earth (p. 103)."
+  },
+  {
+    "id": "c4_science_ch9_10_q54",
+    "qNum": 54,
+    "question": "How does the Moon's diameter (~3,500 km) compare with Earth's diameter (~12,800 km)?",
+    "options": [
+      "The Moon is nearly equal in size to Earth",
+      "The Moon is twice as large as Earth",
+      "The Moon is much smaller than Earth (roughly one-quarter of Earth's diameter)",
+      "The Moon is larger than Mercury"
+    ],
+    "answerIndex": 2,
+    "reason": "3,500 km is roughly 1/4 of 12,800 km (p. 102–103)."
+  },
+  {
+    "id": "c4_science_ch9_10_q55",
+    "qNum": 55,
+    "question": "Why is the Moon classified as a non-luminous object?",
+    "options": [
+      "It blocks all light from reaching Earth",
+      "It does not produce its own light and only reflects sunlight",
+      "It burns hydrogen like the Sun",
+      "It produces heat without light"
+    ],
+    "answerIndex": 1,
+    "reason": "The Moon has no light of its own; it shines by reflecting sunlight (ETEA PST 2022)."
+  },
+  {
+    "id": "c4_science_ch9_10_q56",
+    "qNum": 56,
+    "question": "Approximately how long does the Moon take to complete one revolution around the Earth?",
+    "options": [
+      "27.3 days (about 29.5 days for a lunar month)",
+      "7 days",
+      "24 hours",
+      "365 days"
+    ],
+    "answerIndex": 0,
+    "reason": "The Moon completes one orbit around Earth in ~27.3 days (sidereal) / ~29.5 days (synodic lunar month) (ETEA PET 2025)."
+  },
+  {
+    "id": "c4_science_ch9_10_q57",
+    "qNum": 57,
+    "question": "Which planet of the Solar System does not have any Moon?",
+    "options": [
+      "Jupiter",
+      "Venus",
+      "Mars",
+      "Saturn"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Q1.v verbatim: Venus (along with Mercury) has no moon."
+  },
+  {
+    "id": "c4_science_ch9_10_q58",
+    "qNum": 58,
+    "question": "Why does the Moon change its shapes?",
+    "options": [
+      "Because clouds cover parts of the Moon",
+      "Because Earth's shadow covers the Moon every night",
+      "Because as the Moon revolves around Earth, we see different fractions of its sunlit side",
+      "Because the Moon physically shrinks and grows each month"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 104: The ebb and flow of the Moon is due to its motion around Earth showing changing sunlit portions."
+  },
+  {
+    "id": "c4_science_ch9_10_q59",
+    "qNum": 59,
+    "question": "How does the Moon on Eid-ul-Fitar look like, and on that day what is the date of lunar month?",
+    "options": [
+      "Completely dark; 29th day of the lunar month",
+      "Complete Full Moon (badar); 14th day of the lunar month",
+      "Half Moon; 7th day of the lunar month",
+      "Very thin crescent; 1st day of the lunar month"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 104: On the 1st day of the lunar month (Eid-ul-Fitr), we see a very thin crescent."
+  },
+  {
+    "id": "c4_science_ch9_10_q60",
+    "qNum": 60,
+    "question": "We see the Moon shining in the night sky because it:",
+    "options": [
+      "Reflects sunlight towards the Earth",
+      "Burns gases like the Sun",
+      "Produces nuclear energy inside",
+      "Reflects light from Jupiter"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 104: 'We see the side of moon which reflects sunlight to Earth.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q61",
+    "qNum": 61,
+    "question": "Does the Moon appear to have the same shape every night of the month?",
+    "options": [
+      "Yes — except during eclipses",
+      "No — it changes shape only once a year",
+      "Yes — it always looks like a full circle",
+      "No — its visible sunlit shape changes almost every day from crescent to full moon and back"
+    ],
+    "answerIndex": 3,
+    "reason": "pp. 103–104: We see the Moon in almost a new shape every day."
+  },
+  {
+    "id": "c4_science_ch9_10_q62",
+    "qNum": 62,
+    "question": "Which pair of planets in the Solar System has NO moons at all?",
+    "options": [
+      "Uranus and Neptune",
+      "Mercury and Mars",
+      "Mercury and Venus",
+      "Venus and Earth"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 104 Interesting Information: 'All planets of Solar System have Moons except Mercury and Venus.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q63",
+    "qNum": 63,
+    "question": "On the first day of a lunar month, the very narrow sunlit edge of the Moon is called a:",
+    "options": [
+      "Badar",
+      "Crescent",
+      "Umbra",
+      "Quarter"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 104: Very narrow sunlight on the edge on day 1 = crescent (position 1)."
+  },
+  {
+    "id": "c4_science_ch9_10_q64",
+    "qNum": 64,
+    "question": "A complete, fully illuminated Moon visible in the sky is also called:",
+    "options": [
+      "Badar (Full Moon)",
+      "New Moon",
+      "Penumbra",
+      "Crescent"
+    ],
+    "answerIndex": 0,
+    "reason": "pp. 103–104: 'complete Moon which is called Full Moon (badar)' (tested in ETEA CT Kohat 2025 #43!)."
+  },
+  {
+    "id": "c4_science_ch9_10_q65",
+    "qNum": 65,
+    "question": "In the p. 104 Moon phases diagram (positions 1 to 8), at which position is the Moon a crescent and at which position is it a Full Moon (badar)?",
+    "options": [
+      "Crescent at position 8; Full Moon at position 4",
+      "Crescent at position 5; Full Moon at position 1",
+      "Crescent at position 3; Full Moon at position 7",
+      "Crescent at position 1; Full Moon at position 5"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 104 text & figure: position 1 = crescent; positions 2 → 5 increase to Full Moon at position 5."
+  },
+  {
+    "id": "c4_science_ch9_10_q66",
+    "qNum": 66,
+    "question": "After reaching Full Moon at position 5 in the p. 104 diagram, what happens to the bright part of the Moon through positions 6, 7, and 8?",
+    "options": [
+      "It continues to grow larger",
+      "It stays completely full for 15 days",
+      "It gradually decreases and eventually disappears",
+      "It turns into a solar eclipse"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 104: 'After this its bright part gradually decreases and eventually it disappears.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q67",
+    "qNum": 67,
+    "question": "Which two planets have the maximum number of moons in the Solar System?",
+    "options": [
+      "Mercury and Venus",
+      "Jupiter and Saturn",
+      "Uranus and Neptune",
+      "Earth and Mars"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 104 Interesting Information: 'Jupiter and Saturn have the maximum number of Moons.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q68",
+    "qNum": 68,
+    "question": "The side of the Moon that does NOT reflect sunlight towards Earth is called the:",
+    "options": [
+      "Dark side",
+      "Equator",
+      "Bright side",
+      "Umbra"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 104: 'The other side of the moon is called dark side.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q69",
+    "qNum": 69,
+    "question": "The gradual waxing and waning ('ebb and flow') of the Moon's visible shape each month is caused by:",
+    "options": [
+      "Earth's daily axial rotation",
+      "The Moon moving inside Earth's atmosphere",
+      "Changes in the Sun's temperature",
+      "The Moon's revolution around the Earth"
+    ],
+    "answerIndex": 3,
+    "reason": "Moon's orbital motion around Earth changes the sunlit angle we observe (p. 104)."
+  },
+  {
+    "id": "c4_science_ch9_10_q70",
+    "qNum": 70,
+    "question": "If you look at the night sky on the 14th night of a lunar month, which shape of the Moon do you expect to see?",
+    "options": [
+      "No Moon at all",
+      "Only a tiny dot",
+      "A complete round Full Moon (badar)",
+      "A very thin crescent"
+    ],
+    "answerIndex": 2,
+    "reason": "Full Moon (badar) occurs midway through the ~29.5-day lunar month (~14th–15th night)."
+  },
+  {
+    "id": "c4_science_ch9_10_q71",
+    "qNum": 71,
+    "question": "All of the following planets have at least one moon EXCEPT:",
+    "options": [
+      "Neptune",
+      "Mercury",
+      "Earth",
+      "Mars"
+    ],
+    "answerIndex": 1,
+    "reason": "Only Mercury and Venus lack moons (p. 104)."
+  },
+  {
+    "id": "c4_science_ch9_10_q72",
+    "qNum": 72,
+    "question": "Sunlight takes about 8 minutes to reach Earth, whereas reflected moonlight reaches Earth in about:",
+    "options": [
+      "1.5 seconds",
+      "8 minutes",
+      "24 hours",
+      "15 minutes"
+    ],
+    "answerIndex": 0,
+    "reason": "Because the Moon is much closer to Earth than the Sun, moonlight reaches Earth in ~1.5 seconds (ETEA CT 2022/2025)."
+  },
+  {
+    "id": "c4_science_ch9_10_q73",
+    "qNum": 73,
+    "question": "In Activity 9.2 (shining a torch on one side of a globe): Is the entire surface of the globe lighted, or only one half?",
+    "options": [
+      "Only the North Pole is lighted",
+      "Neither half is lighted",
+      "The entire surface of the globe is lighted equally",
+      "Only one half of the globe facing the torch is lighted; the opposite half is dark"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 105 Activity 9.2: half facing torch = lighted (day); opposite half = dark (night)."
+  },
+  {
+    "id": "c4_science_ch9_10_q74",
+    "qNum": 74,
+    "question": "In Activity 9.2, what do the globe and the lighted torch represent respectively?",
+    "options": [
+      "Globe = Mars; Torch = Star",
+      "Globe = Moon; Torch = Earth",
+      "Globe = Earth; Torch = Sun",
+      "Globe = Sun; Torch = Moon"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 105 Activity 9.2 Step 1: 'globe represent the Earth and torch represents the Sun.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q75",
+    "qNum": 75,
+    "question": "The imaginary line passing through the North and South poles of the Earth is called its:",
+    "options": [
+      "Orbit",
+      "Axis",
+      "Equator",
+      "Horizon"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 104: 'The axis is an imaginary line that passes through the north and south poles of the Earth.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q76",
+    "qNum": 76,
+    "question": "How long does the Earth take to complete one full rotation around its own axis?",
+    "options": [
+      "24 hours",
+      "29.5 days",
+      "12 hours",
+      "365 days"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 104: 'The Earth completes one rotation around its axis in 24 hours.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q77",
+    "qNum": 77,
+    "question": "In which direction does the Earth rotate on its axis?",
+    "options": [
+      "South to north",
+      "East to west",
+      "North to south",
+      "West to east"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 105 Interesting Information: 'The Earth rotates from west to east' (verbatim ETEA PET 2025!)."
+  },
+  {
+    "id": "c4_science_ch9_10_q78",
+    "qNum": 78,
+    "question": "Why does the Sun appear to rise in the east and set in the west every day?",
+    "options": [
+      "Because the Sun revolves around the Earth from east to west",
+      "Because the Earth rotates from east to west",
+      "Because the Earth rotates on its axis from west to east",
+      "Because of the Moon's gravity"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 105: Earth's west-to-east rotation makes the Sun appear to rise in east and set in west."
+  },
+  {
+    "id": "c4_science_ch9_10_q79",
+    "qNum": 79,
+    "question": "Day and night on Earth are caused by:",
+    "options": [
+      "The Moon revolving around Earth",
+      "Earth's daily rotation around its own axis (axial motion)",
+      "Clouds blocking the Sun",
+      "Earth's annual revolution around the Sun"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 105, 108 & Glossary p. 128: Axial rotation causes day and night."
+  },
+  {
+    "id": "c4_science_ch9_10_q80",
+    "qNum": 80,
+    "question": "Which statement about day and night is FALSE?",
+    "options": [
+      "Both halves of Earth experience daytime at the exact same moment",
+      "Rotation takes 24 hours",
+      "It is day on the half of Earth facing the Sun",
+      "It is night on the half of Earth opposite the Sun"
+    ],
+    "answerIndex": 0,
+    "reason": "Only the half facing the Sun has day while the opposite half has night (pp. 104–105)."
+  },
+  {
+    "id": "c4_science_ch9_10_q81",
+    "qNum": 81,
+    "question": "In Activity 9.2, if you stop rotating the globe in front of the lighted torch, what would happen on that model Earth?",
+    "options": [
+      "Day and night would still alternate every 24 hours",
+      "Both halves would become dark",
+      "Seasons would occur every hour",
+      "One half would stay in permanent day and the other half in permanent night"
+    ],
+    "answerIndex": 3,
+    "reason": "Rotation brings each side alternately into and out of sunlight (p. 105)."
+  },
+  {
+    "id": "c4_science_ch9_10_q82",
+    "qNum": 82,
+    "question": "According to the p. 105 'Do you know?' box, is the duration of a day the same on all planets of the Solar System?",
+    "options": [
+      "Yes — only outer planets have 24-hour days",
+      "No — only Earth has a day",
+      "No — the duration of day is different on different planets",
+      "Yes — every planet has a 24-hour day"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 105 Do you know?: duration of day differs across planets (: due to different axial rotation speeds)."
+  },
+  {
+    "id": "c4_science_ch9_10_q83",
+    "qNum": 83,
+    "question": "In which direction does the Earth spin (rotate) about its axis?",
+    "options": [
+      "South to North",
+      "West to East",
+      "East to West",
+      "North to South"
+    ],
+    "answerIndex": 1,
+    "reason": "Earth rotates from West to East, which makes the Sun appear to rise in the East and set in the West (ETEA PET 2025)."
+  },
+  {
+    "id": "c4_science_ch9_10_q84",
+    "qNum": 84,
+    "question": "In Activity 9.3 (marking a stick's shadow at 08:00 am, 10:00 am, 12:00 noon, and 02:00 pm): Did you observe the difference in the length of shadows?",
+    "options": [
+      "Yes — the shadow changes from long to short (smallest at noon) and then from short to long",
+      "No — the shadow stays the exact same length all day",
+      "Yes — the shadow is longest at 12:00 noon",
+      "Yes — the shadow disappears at 08:00 am"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 105 Activity 9.3: 'The size of shadows changes from long to short and then from short to long.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q85",
+    "qNum": 85,
+    "question": "The changing length and direction of a stick's shadow from 8:00 am to 2:00 pm provides direct evidence of:",
+    "options": [
+      "Earth's distance from Mars",
+      "Moon's phases",
+      "Lunar eclipse",
+      "Earth's axial rotation"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 100 SLO 5 & p. 105: Changing shadows during the day provide evidence of Earth's rotation."
+  },
+  {
+    "id": "c4_science_ch9_10_q86",
+    "qNum": 86,
+    "question": "Which sequence correctly describes the length of a tree's shadow from sunrise to sunset?",
+    "options": [
+      "Shortest at sunrise → longest at noon → shortest at sunset",
+      "Short → longest at noon → short at sunset",
+      "Long → gradually shorter → smallest at noon → gradually longer → long at sunset",
+      "Long all morning → zero all afternoon"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 105: Long in morning, decreases to smallest at noon, then increases in opposite direction to sunset."
+  },
+  {
+    "id": "c4_science_ch9_10_q87",
+    "qNum": 87,
+    "question": "At what time of the day is the shadow of any vertical object the SMALLEST in size?",
+    "options": [
+      "At sunrise (morning)",
+      "At noon (12:00 noon)",
+      "Just before sunset",
+      "At 08:00 am"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 105: 'At the noon, the shadow of any object is the smallest in size.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q88",
+    "qNum": 88,
+    "question": "How does the direction of an afternoon shadow compare with a morning shadow?",
+    "options": [
+      "It points in the opposite direction",
+      "It always points straight upward",
+      "Shadows have no direction",
+      "It points in the exact same direction"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 105: After noon, 'the size of shadows gradually increase in opposite direction.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q89",
+    "qNum": 89,
+    "question": "When are shadows of trees and poles LONGEST during the day?",
+    "options": [
+      "Only at 02:00 pm",
+      "At 12:00 noon",
+      "Only at 10:00 am",
+      "In the morning (sunrise) and just before sunset"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 105: Shadows are long in the morning and again just before sunset."
+  },
+  {
+    "id": "c4_science_ch9_10_q90",
+    "qNum": 90,
+    "question": "Which statement about daytime shadows is INCORRECT?",
+    "options": [
+      "Shadows shorten from 8:00 am to 12:00 noon",
+      "Shadows lengthen after 12:00 noon",
+      "A stick's shadow is longest at 12:00 noon",
+      "Changing shadows result from Earth's axial rotation"
+    ],
+    "answerIndex": 2,
+    "reason": "At 12:00 noon the shadow is smallest, NOT longest (p. 105)."
+  },
+  {
+    "id": "c4_science_ch9_10_q91",
+    "qNum": 91,
+    "question": "A student fixes a vertical stick in a sunny playground and measures its shadow at 8:00 am, 10:00 am, 12:00 noon, and 4:00 pm. At which two times will the shadow be longest?",
+    "options": [
+      "12:00 noon and 4:00 pm",
+      "8:00 am and 4:00 pm",
+      "8:00 am and 12:00 noon",
+      "10:00 am and 12:00 noon"
+    ],
+    "answerIndex": 1,
+    "reason": "Shadows are longest early in the morning and late in the afternoon/sunset (p. 105)."
+  },
+  {
+    "id": "c4_science_ch9_10_q92",
+    "qNum": 92,
+    "question": "When a part of the Earth turns away from the Sun during rotation, what does that region experience?",
+    "options": [
+      "Night",
+      "Solar eclipse",
+      "Noon",
+      "Summer"
+    ],
+    "answerIndex": 0,
+    "reason": "The hemisphere facing away from the Sun receives no sunlight and experiences night."
+  },
+  {
+    "id": "c4_science_ch9_10_q93",
+    "qNum": 93,
+    "question": "The Earth completes its rotation around the Sun in 365 days. This period is called:",
+    "options": [
+      "solar year.",
+      "solar month.",
+      "lunar month.",
+      "lunar year."
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Q1.ii verbatim: 365 days = solar year (: scientifically 'revolution')."
+  },
+  {
+    "id": "c4_science_ch9_10_q94",
+    "qNum": 94,
+    "question": "In how many days, the Moon completes its one revolution around the Earth? In how many days, the Earth completes its one revolution around the Sun?",
+    "options": [
+      "Moon: 24 hours; Earth: 29.5 days",
+      "Moon: 7 days; Earth: 180 days",
+      "Moon: ~29.5 days (or 27.3 days sidereal); Earth: ~365 days",
+      "Moon: 365 days; Earth: 29.5 days"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 103, 106 & p. 110 Q3.ii: Moon ~27.3/29.5 days; Earth ~365 days."
+  },
+  {
+    "id": "c4_science_ch9_10_q95",
+    "qNum": 95,
+    "question": "How does one solar year (~365 days) differ from one Earth day (24 hours)?",
+    "options": [
+      "A solar year lasts 29.5 days",
+      "A solar year is one revolution around the Sun; a day is one rotation on Earth's axis",
+      "A solar year is one rotation on Earth's axis; a day is one revolution around the Sun",
+      "Both are caused by the Moon"
+    ],
+    "answerIndex": 1,
+    "reason": "Rotation on axis = 24 h (day); revolution around Sun = 365 days (solar year) (pp. 104, 106, 109)."
+  },
+  {
+    "id": "c4_science_ch9_10_q96",
+    "qNum": 96,
+    "question": "In the p. 110 Q3.ii diagram, a small curved arrow circling the Earth's own body shows ______, whereas a large arrow along the dotted ring around the Sun shows ______.",
+    "options": [
+      "Orbital movement; axial movement",
+      "Solar eclipse; lunar eclipse",
+      "Tides; wind",
+      "Axial movement (rotation); orbital movement (revolution)"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 110 Q3.ii & Glossary pp. 128–129: spinning on axis = axial movement; circling Sun = orbital movement."
+  },
+  {
+    "id": "c4_science_ch9_10_q97",
+    "qNum": 97,
+    "question": "The revolution of the Earth around the Sun is called:",
+    "options": [
+      "Vibrational motion",
+      "Linear motion",
+      "Axial motion",
+      "Orbital motion"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 106: 'The revolution of the Earth around the Sun is called orbital motion.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q98",
+    "qNum": 98,
+    "question": "What is the shape of the path of Earth's revolution around the Sun as stated in the textbook?",
+    "options": [
+      "Straight line",
+      "Square",
+      "Almost circular",
+      "Triangular"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 106: 'The path of Earth's revolution around the Sun is almost circular.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q99",
+    "qNum": 99,
+    "question": "Which statement accurately summarizes the two simultaneous motions of the Earth?",
+    "options": [
+      "Earth revolves at its axis and rotates around the Moon",
+      "Earth rotates at its axis and revolves around the Sun",
+      "Earth only rotates and never moves in space",
+      "Earth only revolves and does not spin"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 108 Interesting Information: 'Earth rotates at its axis and revolves around the sun.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q100",
+    "qNum": 100,
+    "question": "Match the two Glossary terms: 'Axial motion' vs. 'Orbital motion'.",
+    "options": [
+      "Axial = movement of Earth around its own axis; Orbital = Earth's annual movement around the Sun",
+      "Axial = Moon's phase; Orbital = shadow length",
+      "Both mean the exact same motion",
+      "Axial = movement around Sun; Orbital = movement on own axis"
+    ],
+    "answerIndex": 0,
+    "reason": "Glossary pp. 128–129: Axial motion = around own axis; Orbital motion = around the Sun."
+  },
+  {
+    "id": "c4_science_ch9_10_q101",
+    "qNum": 101,
+    "question": "Approximately how many days make up one complete revolution of Earth around the Sun?",
+    "options": [
+      "100 days",
+      "29.5 days",
+      "27.3 days",
+      "365 days"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 106: Earth completes one revolution around the Sun in about 365 days (one year)."
+  },
+  {
+    "id": "c4_science_ch9_10_q102",
+    "qNum": 102,
+    "question": "One complete orbital period of the Earth around the Sun equals:",
+    "options": [
+      "One lunar month (29.5 days)",
+      "One solar day (24 hours)",
+      "One solar year (about 365 days)",
+      "One week (7 days)"
+    ],
+    "answerIndex": 2,
+    "reason": "Earth's orbital period = 365 days = one solar year (pp. 101, 106, 109)."
+  },
+  {
+    "id": "c4_science_ch9_10_q103",
+    "qNum": 103,
+    "question": "In Q3.ii, the dotted circle of the Moon moving around the Earth represents:",
+    "options": [
+      "Axial movement of Earth",
+      "Orbital movement of the Moon",
+      "A solar eclipse",
+      "Axial movement of the Sun"
+    ],
+    "answerIndex": 1,
+    "reason": "The Moon moving along its orbit around Earth is orbital movement (revolution)."
+  },
+  {
+    "id": "c4_science_ch9_10_q104",
+    "qNum": 104,
+    "question": "If the Earth's axis were completely upright (0° tilt) instead of tilted, what would happen to the seasons?",
+    "options": [
+      "There would be no regular change of seasons during the year",
+      "The Moon would disappear",
+      "Day and night would stop occurring",
+      "Earth would stop orbiting the Sun"
+    ],
+    "answerIndex": 0,
+    "reason": "Earth's axial tilt combined with its annual revolution around the Sun causes the four seasons."
+  },
+  {
+    "id": "c4_science_ch9_10_q105",
+    "qNum": 105,
+    "question": "Due to the annual revolution of Earth and tilt of its axis:",
+    "options": [
+      "day and night are formed.",
+      "seasons change.",
+      "eclipses are formed.",
+      "shadows are formed."
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Q1.iii verbatim: annual revolution + axial tilt cause seasons to change."
+  },
+  {
+    "id": "c4_science_ch9_10_q106",
+    "qNum": 106,
+    "question": "On the globe, in which part of the Earth is Pakistan situated?",
+    "options": [
+      "Northern hemisphere",
+      "Southern hemisphere",
+      "Equator",
+      "Half in northern and half in southern hemisphere"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Q1.iv verbatim: Pakistan lies in the Northern Hemisphere."
+  },
+  {
+    "id": "c4_science_ch9_10_q107",
+    "qNum": 107,
+    "question": "How do change of seasons take place?",
+    "options": [
+      "Due to changes in ocean currents alone",
+      "Due to Earth's annual revolution around the Sun and the tilt of its axis",
+      "Due to Earth's 24-hour axial rotation alone",
+      "Due to the Moon blocking sunlight"
+    ],
+    "answerIndex": 1,
+    "reason": "pp. 106, 108: Annual revolution + tilt of Earth's axis cause seasons to change."
+  },
+  {
+    "id": "c4_science_ch9_10_q108",
+    "qNum": 108,
+    "question": "In Activity 9.4 (tilted rubber ball around an electric bulb): What will be the season in the part of Earth (ball) which receives vertical light, and what in the part receiving slanting light?",
+    "options": [
+      "Vertical light = summer; slanting light = winter",
+      "Vertical light = winter; slanting light = summer",
+      "Both parts have summer",
+      "Both parts have winter"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 106: Vertical rays → longer days, summer; slanting rays → shorter days, winter."
+  },
+  {
+    "id": "c4_science_ch9_10_q109",
+    "qNum": 109,
+    "question": "If there were no tilt in the Earth's axis, how would have it affected the seasons?",
+    "options": [
+      "Day and night would stop occurring",
+      "Winter would last 365 days everywhere",
+      "Summer would happen twice every week",
+      "There would be no change of seasons throughout the year"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 106 & p. 110 Q2.ii: Without axial tilt, sunlight angles would not change across the orbit, so seasons would not occur."
+  },
+  {
+    "id": "c4_science_ch9_10_q110",
+    "qNum": 110,
+    "question": "When it is winter in the northern hemisphere then what will be the season in southern hemisphere?",
+    "options": [
+      "Autumn",
+      "Winter",
+      "Summer",
+      "Spring"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 108 Key Point 6 & p. 110 Q2.iii: Winter in Northern Hemisphere = Summer in Southern Hemisphere."
+  },
+  {
+    "id": "c4_science_ch9_10_q111",
+    "qNum": 111,
+    "question": "Identify the season in the southern hemisphere as per the p. 111 Q3.iii figure for 21 March, 22 June, 23 September, and 22 December respectively:",
+    "options": [
+      "Spring, Summer, Autumn, Winter",
+      "Autumn, Winter, Spring, Summer",
+      "Summer, Autumn, Winter, Spring",
+      "Winter, Spring, Summer, Autumn"
+    ],
+    "answerIndex": 1,
+    "reason": "Opposite of Northern Hemisphere (p. 106): S. Hemisphere = 21 Mar Autumn, 22 Jun Winter, 23 Sep Spring, 22 Dec Summer."
+  },
+  {
+    "id": "c4_science_ch9_10_q112",
+    "qNum": 112,
+    "question": "Which pair of factors is essential for the change of seasons during the year?",
+    "options": [
+      "Annual revolution of Earth AND tilt of Earth's axis",
+      "Solar eclipse AND lunar eclipse",
+      "Wind direction AND air pressure",
+      "Axial rotation AND Moon's phases"
+    ],
+    "answerIndex": 0,
+    "reason": "Both annual revolution and axial tilt are needed for seasons (pp. 106, 108)."
+  },
+  {
+    "id": "c4_science_ch9_10_q113",
+    "qNum": 113,
+    "question": "In Activity 9.4, why is the long needle passed through the rubber ball bent slightly towards the right?",
+    "options": [
+      "To make the ball spin faster",
+      "To represent Earth's orbit",
+      "To represent the Moon's shadow",
+      "To represent the tilt of Earth's axis"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 106 Activity 9.4 Step 4: tilting the needle models Earth's tilted axis."
+  },
+  {
+    "id": "c4_science_ch9_10_q114",
+    "qNum": 114,
+    "question": "Which phenomenon is NOT caused by Earth's annual revolution and axial tilt?",
+    "options": [
+      "Summer and winter in opposite hemispheres",
+      "Longest day on 22 June in Northern Hemisphere",
+      "Daily alternation of day and night",
+      "Equal day and night on 21 March"
+    ],
+    "answerIndex": 2,
+    "reason": "Day and night are caused by axial rotation (24 h), not annual revolution (pp. 104–106)."
+  },
+  {
+    "id": "c4_science_ch9_10_q115",
+    "qNum": 115,
+    "question": "Since Pakistan is located in the Northern Hemisphere, which season does Pakistan experience around 22 June?",
+    "options": [
+      "Autumn",
+      "Summer (with the longest day)",
+      "Spring",
+      "Winter (with the longest night)"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 106 & p. 109 Q1.iv: Northern Hemisphere has summer and longest day on 22 June."
+  },
+  {
+    "id": "c4_science_ch9_10_q116",
+    "qNum": 116,
+    "question": "Why is the tilt of Earth's axis essential for seasons?",
+    "options": [
+      "It causes Northern and Southern hemispheres to alternately receive vertical and slanting Sun rays",
+      "It slows down Earth's rotation",
+      "It makes Earth move closer to Mars",
+      "It creates Earth's gravity"
+    ],
+    "answerIndex": 0,
+    "reason": "Axial tilt changes whether a hemisphere receives vertical (summer) or slanting (winter) rays (p. 106)."
+  },
+  {
+    "id": "c4_science_ch9_10_q117",
+    "qNum": 117,
+    "question": "When the Northern Hemisphere receives vertical Sun rays and has longer days, the Southern Hemisphere simultaneously receives:",
+    "options": [
+      "Vertical Sun rays and longer days (summer)",
+      "No sunlight at all for 6 months",
+      "Equal day and night",
+      "Slanting Sun rays and shorter days (winter)"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 106: When N gets vertical rays (summer), S gets slanting rays (winter)."
+  },
+  {
+    "id": "c4_science_ch9_10_q118",
+    "qNum": 118,
+    "question": "In the p. 106 Northern Hemisphere seasons diagram, which date marks the longest night and winter?",
+    "options": [
+      "21 March",
+      "23 September",
+      "22 December",
+      "22 June"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 106 diagram: 22 December = Longest night / Winter in Northern Hemisphere."
+  },
+  {
+    "id": "c4_science_ch9_10_q119",
+    "qNum": 119,
+    "question": "According to the p. 106 diagram, on which two dates are day and night EQUAL in length?",
+    "options": [
+      "23 September and 22 December",
+      "21 March and 23 September",
+      "22 June and 22 December",
+      "21 March and 22 June"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 106 diagram: 21 March (Spring) and 23 September (Autumn) have equal day and night."
+  },
+  {
+    "id": "c4_science_ch9_10_q120",
+    "qNum": 120,
+    "question": "According to the p. 106 diagram, when does the Northern Hemisphere experience its LONGEST day?",
+    "options": [
+      "22 June",
+      "22 December",
+      "21 March",
+      "23 September"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 106 diagram: 22 June = Longest day in Northern Hemisphere."
+  },
+  {
+    "id": "c4_science_ch9_10_q121",
+    "qNum": 121,
+    "question": "When a hemisphere receives vertical Sun rays, how do day length and night length change?",
+    "options": [
+      "Both day and night become 12 hours",
+      "Night becomes 24 hours",
+      "Duration of day decreases and duration of night increases (winter)",
+      "Duration of day increases and duration of night decreases (summer)"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 106: Vertical rays → longer day, shorter night → summer."
+  },
+  {
+    "id": "c4_science_ch9_10_q122",
+    "qNum": 122,
+    "question": "When a hemisphere receives slanting Sun rays, how do day length and night length change?",
+    "options": [
+      "Temperature rises sharply",
+      "Duration of day increases and duration of night decreases (summer)",
+      "Duration of day decreases and duration of night increases (winter)",
+      "Day and night remain equal"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 106: Slanting rays → shorter day, longer night → winter."
+  },
+  {
+    "id": "c4_science_ch9_10_q123",
+    "qNum": 123,
+    "question": "The imaginary line that divides the Earth into Northern and Southern hemispheres (two equal parts) is the:",
+    "options": [
+      "Axis",
+      "Equator",
+      "Orbit",
+      "Meridian"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 111 diagram & Glossary p. 128: 'Equator: Line which divides the Earth into two equal parts.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q124",
+    "qNum": 124,
+    "question": "Which movement of Earth, combined with its tilted axis, produces Spring, Summer, Autumn, and Winter?",
+    "options": [
+      "Annual revolution around the Sun",
+      "Wobble of the Moon",
+      "Movement of asteroids",
+      "Daily spin on its axis"
+    ],
+    "answerIndex": 0,
+    "reason": "Annual revolution + axial tilt produce the four seasons (p. 106)."
+  },
+  {
+    "id": "c4_science_ch9_10_q125",
+    "qNum": 125,
+    "question": "In Activity 9.4, why must you keep the tilt direction of the needle unchanged as you move the ball to points 1, 2, 3, and 4?",
+    "options": [
+      "Because Earth's tilt reverses every week",
+      "So the electric bulb stays off",
+      "So the ball never casts a shadow",
+      "Because Earth's axis stays tilted in the same direction as it orbits the Sun"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 106 Activity 9.4 Step 5: 'so that the tilt does not change.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q126",
+    "qNum": 126,
+    "question": "Match the motion to its effect: Axial rotation causes ______, whereas annual revolution with axial tilt causes ______.",
+    "options": [
+      "Change of seasons; day and night",
+      "Solar eclipse; lunar eclipse",
+      "Day and night; change of seasons",
+      "Moon phases; gravity"
+    ],
+    "answerIndex": 2,
+    "reason": "Rotation → day & night; revolution + tilt → seasons (p. 108 Key Points 4–5)."
+  },
+  {
+    "id": "c4_science_ch9_10_q127",
+    "qNum": 127,
+    "question": "In December, people in Pakistan (Northern Hemisphere) wear warm winter clothes while people in Australia (Southern Hemisphere) experience:",
+    "options": [
+      "Autumn",
+      "Summer",
+      "Spring",
+      "Winter"
+    ],
+    "answerIndex": 1,
+    "reason": "Hemispheres have opposite seasons: December = winter in N (Pakistan), summer in S (Australia)."
+  },
+  {
+    "id": "c4_science_ch9_10_q128",
+    "qNum": 128,
+    "question": "Suppose Earth still revolved around the Sun in 365 days, but its axis stood completely upright (0° tilt). What would be true?",
+    "options": [
+      "Day and night would still occur, but seasons would not change",
+      "A year would become 24 hours",
+      "Neither day/night nor seasons would occur",
+      "Seasons would become more extreme"
+    ],
+    "answerIndex": 0,
+    "reason": "Rotation still makes day/night, but without tilt there is no seasonal variation (p. 110 Q2.ii)."
+  },
+  {
+    "id": "c4_science_ch9_10_q129",
+    "qNum": 129,
+    "question": "When it is summer in the Northern Hemisphere (22 June), what season is occurring in the Southern Hemisphere?",
+    "options": [
+      "Summer",
+      "Spring",
+      "Autumn",
+      "Winter"
+    ],
+    "answerIndex": 3,
+    "reason": "Opposite hemispheres always have opposite seasons (pp. 106, 108, 111)."
+  },
+  {
+    "id": "c4_science_ch9_10_q130",
+    "qNum": 130,
+    "question": "On 22 December, the Southern Hemisphere receives vertical Sun rays and experiences:",
+    "options": [
+      "Autumn",
+      "Spring",
+      "Summer",
+      "Winter"
+    ],
+    "answerIndex": 2,
+    "reason": "22 December is winter in the North and summer in the South (p. 111 Q3.iii)."
+  },
+  {
+    "id": "c4_science_ch9_10_q131",
+    "qNum": 131,
+    "question": "According to the textbook, on which date is the longest day in the Northern Hemisphere?",
+    "options": [
+      "23 September",
+      "22 June",
+      "22 December",
+      "21 March"
+    ],
+    "answerIndex": 1,
+    "reason": "Textbook p. 106 & p. 111 state 22 June as the longest day in the Northern Hemisphere (and 22 December as the shortest)."
+  },
+  {
+    "id": "c4_science_ch9_10_q132",
+    "qNum": 132,
+    "question": "In Activity 9.5 (torch, football, and tennis ball in one line): If you consider the tennis ball as Moon, football as Earth and torch as Sun, does this model show a lunar eclipse?",
+    "options": [
+      "Yes — the football (Earth) blocks the torch light and casts its shadow on the tennis ball (Moon)",
+      "No — it shows a solar eclipse",
+      "No — it shows phases of the Moon",
+      "No — the tennis ball must be in the middle for a lunar eclipse"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 107 Activity 9.5: Torch (Sun) – Football (Earth) – Tennis ball (Moon) models a lunar eclipse."
+  },
+  {
+    "id": "c4_science_ch9_10_q133",
+    "qNum": 133,
+    "question": "Which phenomena are shown in the p. 110 Q3.i figure (left: Sun–Moon–Earth; right: Moon–Earth– Sun)?",
+    "options": [
+      "Both show Solar eclipse",
+      "Both show Lunar eclipse",
+      "Left = Lunar eclipse; Right = Solar eclipse",
+      "Left = Solar eclipse; Right = Lunar eclipse"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 110 Q3.i: Moon between Sun & Earth = Solar eclipse (left); Earth between Sun & Moon = Lunar eclipse (right)."
+  },
+  {
+    "id": "c4_science_ch9_10_q134",
+    "qNum": 134,
+    "question": "In Activity 9.5 modeling a lunar eclipse, which object is placed in the MIDDLE between the other two?",
+    "options": [
+      "Any object in any order",
+      "The tennis ball (representing Moon)",
+      "The football (representing Earth)",
+      "The torch (representing Sun)"
+    ],
+    "answerIndex": 2,
+    "reason": "In a lunar eclipse, Earth (football) is between Sun (torch) and Moon (tennis ball) (p. 107)."
+  },
+  {
+    "id": "c4_science_ch9_10_q135",
+    "qNum": 135,
+    "question": "Which linear alignment of celestial bodies produces a lunar eclipse?",
+    "options": [
+      "Sun — Moon — Earth",
+      "Sun — Earth — Moon",
+      "Earth — Sun — Moon",
+      "Moon — Sun — Earth"
+    ],
+    "answerIndex": 1,
+    "reason": "Lunar eclipse requires Earth between Sun and Moon: Sun–Earth–Moon (pp. 107–108)."
+  },
+  {
+    "id": "c4_science_ch9_10_q136",
+    "qNum": 136,
+    "question": "A lunar eclipse occurs when:",
+    "options": [
+      "The Earth comes between the Sun and the Moon, casting Earth's shadow on the Moon",
+      "The Sun comes between Earth and Moon",
+      "Clouds hide the Moon",
+      "The Moon comes between the Sun and the Earth, casting Moon's shadow on Earth"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 107 & p. 108 Key Point 8: Earth between Sun & Moon → Earth's shadow falls on Moon."
+  },
+  {
+    "id": "c4_science_ch9_10_q137",
+    "qNum": 137,
+    "question": "During a lunar eclipse, why does the Moon look dark?",
+    "options": [
+      "The Moon moves behind Mars",
+      "The Moon stops producing its own light",
+      "The Sun turns off briefly",
+      "Earth blocks sunlight from reaching the Moon so Earth's shadow falls on it"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 107: Sunlight does not reach the Moon; shadow of Earth is formed on the Moon."
+  },
+  {
+    "id": "c4_science_ch9_10_q138",
+    "qNum": 138,
+    "question": "In a lunar eclipse, whose shadow falls on which body?",
+    "options": [
+      "Shadow of Moon falls on the Earth",
+      "Shadow of Sun falls on the Moon",
+      "Shadow of Earth falls on the Moon",
+      "Shadow of Moon falls on the Sun"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 108 Key Point 8: 'In this condition, shadow of the Earth falls on the Moon.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q139",
+    "qNum": 139,
+    "question": "During which phase of the Moon can a lunar eclipse occur (when Earth is directly between Sun and Moon)?",
+    "options": [
+      "Crescent Moon",
+      "Full Moon",
+      "Quarter Moon",
+      "New Moon"
+    ],
+    "answerIndex": 1,
+    "reason": "Earth is between Sun and Moon only at Full Moon (position 5 on p. 104)."
+  },
+  {
+    "id": "c4_science_ch9_10_q140",
+    "qNum": 140,
+    "question": "Which statement about a lunar eclipse is FALSE?",
+    "options": [
+      "The Moon lies between the Sun and Earth",
+      "Sunlight is blocked from reaching the Moon",
+      "The Earth lies between the Sun and Moon",
+      "Earth's shadow falls on the Moon"
+    ],
+    "answerIndex": 0,
+    "reason": "Moon between Sun & Earth is a solar eclipse, not a lunar eclipse (p. 107)."
+  },
+  {
+    "id": "c4_science_ch9_10_q141",
+    "qNum": 141,
+    "question": "In a classroom eclipse project, Group A wants to demonstrate a lunar eclipse using a lamp, a big ball (Earth), and a small ball (Moon). How should they arrange them?",
+    "options": [
+      "Lamp — Small ball — Big ball",
+      "Big ball — Lamp — Small ball",
+      "Small ball — Lamp — Big ball",
+      "Lamp — Big ball — Small ball"
+    ],
+    "answerIndex": 3,
+    "reason": "Lunar eclipse order = Sun (lamp) – Earth (big ball) – Moon (small ball) (p. 107)."
+  },
+  {
+    "id": "c4_science_ch9_10_q142",
+    "qNum": 142,
+    "question": "What is the key difference between the two diagrams in Q3.i?",
+    "options": [
+      "In lunar eclipse the Moon is in the middle",
+      "Neither diagram involves shadows",
+      "In solar eclipse the Moon is in the middle; in lunar eclipse the Earth is in the middle",
+      "In both eclipses the Sun is in the middle"
+    ],
+    "answerIndex": 2,
+    "reason": "Solar eclipse = S–M–E; Lunar eclipse = S–E–M (pp. 107, 110)."
+  },
+  {
+    "id": "c4_science_ch9_10_q143",
+    "qNum": 143,
+    "question": "Which straight-line alignment produces a solar eclipse?",
+    "options": [
+      "Earth — Sun — Moon",
+      "Sun — Moon — Earth",
+      "Sun — Earth — Moon",
+      "Moon — Sun — Earth"
+    ],
+    "answerIndex": 1,
+    "reason": "During a solar eclipse, the Moon comes directly between the Sun and the Earth, casting its shadow on Earth."
+  },
+  {
+    "id": "c4_science_ch9_10_q144",
+    "qNum": 144,
+    "question": "In Activity 9.6 (torch, tennis ball nearer to football): Does the shadow of the tennis ball fall only on some part of the football, and does this model show a solar eclipse?",
+    "options": [
+      "Yes — the smaller tennis ball casts a shadow on only part of the football, modeling a solar eclipse",
+      "No — it covers the entire football and models a lunar eclipse",
+      "No — no shadow forms at all",
+      "Yes — it models day and night"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 108 Activity 9.6: Torch (Sun) – Tennis ball (Moon) – Football (Earth) models a solar eclipse."
+  },
+  {
+    "id": "c4_science_ch9_10_q145",
+    "qNum": 145,
+    "question": "Why is the solar eclipse usually partial?",
+    "options": [
+      "Because the Sun moves behind the Earth",
+      "Because Earth has no atmosphere",
+      "Because the Earth is smaller than the Moon",
+      "Because the Moon is much smaller than Earth, so its shadow falls on only a small part of Earth"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 107: Moon is much smaller than Earth, so its shadow falls only on a small part of Earth."
+  },
+  {
+    "id": "c4_science_ch9_10_q146",
+    "qNum": 146,
+    "question": "In Activity 9.6, what is the exact order of objects from the light source to model a solar eclipse?",
+    "options": [
+      "Tennis ball (Moon) — Torch (Sun) — Football (Earth)",
+      "Torch (Sun) — Football (Earth) — Tennis ball (Moon)",
+      "Torch (Sun) — Tennis ball (Moon) — Football (Earth)",
+      "Football (Earth) — Torch (Sun) — Tennis ball (Moon)"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 108 Activity 9.6 figure: Torch → Tennis ball (nearer football) → Football."
+  },
+  {
+    "id": "c4_science_ch9_10_q147",
+    "qNum": 147,
+    "question": "Which type of solar eclipse is very rare to observe from any given location on Earth?",
+    "options": [
+      "Partial solar eclipse",
+      "Complete (total) solar eclipse",
+      "Crescent eclipse",
+      "Daily eclipse"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 107: 'The complete solar eclipse is very rare. Usually, we see partial solar eclipses.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q148",
+    "qNum": 148,
+    "question": "A solar eclipse occurs when:",
+    "options": [
+      "The Moon comes between the Earth and the Sun, casting the Moon's shadow on Earth",
+      "The Sun comes between Earth and Moon",
+      "Jupiter passes behind the Moon",
+      "The Earth comes between the Sun and the Moon"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 107 & p. 108 Key Point 7: Moon between Earth & Sun → Moon's shadow falls on Earth."
+  },
+  {
+    "id": "c4_science_ch9_10_q149",
+    "qNum": 149,
+    "question": "In the p. 107 Solar Eclipse diagram, what are the two labeled parts of the Moon's shadow cast on Earth?",
+    "options": [
+      "Crescent and Badar",
+      "Axis and Orbit",
+      "Equator and Pole",
+      "Umbra and Penumbra"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 107 diagram labels: UMBRA (dark inner cone → total eclipse) and PENUMBRA (outer cone → partial eclipse)."
+  },
+  {
+    "id": "c4_science_ch9_10_q150",
+    "qNum": 150,
+    "question": "According to the p. 107 diagram, an observer standing inside the Moon's UMBRA sees a ______, whereas one in the PENUMBRA sees a ______.",
+    "options": [
+      "Partial solar eclipse; total solar eclipse",
+      "Lunar eclipse; full moon",
+      "Total solar eclipse; partial solar eclipse",
+      "Midnight sky; sunrise"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 107 diagram: Umbra → Total Eclipse; Penumbra → Partial Eclipse."
+  },
+  {
+    "id": "c4_science_ch9_10_q151",
+    "qNum": 151,
+    "question": "During a solar eclipse, why can the eclipse be seen ONLY in certain parts of the Earth?",
+    "options": [
+      "Because Earth is smaller than the Moon",
+      "Because the Moon is much smaller than Earth, so its shadow covers only a small portion of Earth's surface",
+      "Because clouds cover the rest of Earth",
+      "Because the Sun only shines on one country"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 107: Moon's small shadow falls only on a small part of Earth."
+  },
+  {
+    "id": "c4_science_ch9_10_q152",
+    "qNum": 152,
+    "question": "Which statement about a solar eclipse is INCORRECT?",
+    "options": [
+      "The shadow of the Earth falls on the Moon",
+      "The shadow of the Moon falls on the Earth",
+      "The Moon comes between the Earth and the Sun",
+      "The Sun is hidden behind the Moon"
+    ],
+    "answerIndex": 0,
+    "reason": "Earth's shadow on the Moon is a lunar eclipse, not a solar eclipse (p. 107)."
+  },
+  {
+    "id": "c4_science_ch9_10_q153",
+    "qNum": 153,
+    "question": "How do you convert the Activity 9.5 lunar eclipse setup into the Activity 9.6 solar eclipse setup?",
+    "options": [
+      "Turn off the torch",
+      "Replace the football with a second torch",
+      "Move the torch to the middle",
+      "Swap the positions of the football (Earth) and tennis ball (Moon) so the tennis ball is in the middle"
+    ],
+    "answerIndex": 3,
+    "reason": "Lunar = Torch–Football–Tennis ball; Solar = Torch– Tennis ball–Football (pp. 107–108)."
+  },
+  {
+    "id": "c4_science_ch9_10_q154",
+    "qNum": 154,
+    "question": "If the Moon were larger than the Earth, how would solar eclipses be different?",
+    "options": [
+      "Lunar eclipses would happen every hour",
+      "The Sun would disappear",
+      "Total solar eclipses would cover the entire Earth instead of only a small part",
+      "Solar eclipses would never occur"
+    ],
+    "answerIndex": 2,
+    "reason": "Partiality occurs because the Moon is much smaller than Earth (p. 107)."
+  },
+  {
+    "id": "c4_science_ch9_10_q155",
+    "qNum": 155,
+    "question": "Which straight-line alignment produces a lunar eclipse?",
+    "options": [
+      "Moon — Sun — Earth",
+      "Sun — Earth — Moon",
+      "Sun — Moon — Earth",
+      "Earth — Sun — Moon"
+    ],
+    "answerIndex": 1,
+    "reason": "During a lunar eclipse, the Earth comes directly between the Sun and the Moon, casting Earth's shadow onto the Moon."
+  },
+  {
+    "id": "c4_science_ch9_10_q156",
+    "qNum": 156,
+    "question": "Can any planet come between Sun and Earth, during its rotation (revolution)?",
+    "options": [
+      "Yes — Mercury and Venus orbit closer to the Sun than Earth and can pass between Sun and Earth",
+      "No — no planet orbits closer to the Sun than Earth",
+      "Yes — Jupiter and Saturn pass between Sun and Earth",
+      "Yes — Mars and Neptune pass between Sun and Earth"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 101 & p. 108 Point to Ponder! #1: Mercury (1st) and Venus (2nd) lie between Sun and Earth (3rd)."
+  },
+  {
+    "id": "c4_science_ch9_10_q157",
+    "qNum": 157,
+    "question": "Which force is responsible for the movement of Moon around Earth? Does the force of Sun also act on Moon?",
+    "options": [
+      "Magnetic force; no",
+      "Air pressure; yes",
+      "Friction; no, the Sun has no effect on the Moon",
+      "Earth's gravity; yes, the Sun's gravity also acts on the Moon"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 101 & p. 108 Point to Ponder! #2: Earth's gravity keeps Moon orbiting Earth; Sun's gravity also pulls the Earth–Moon system."
+  },
+  {
+    "id": "c4_science_ch9_10_q158",
+    "qNum": 158,
+    "question": "Which two planets have orbits inside Earth's orbit around the Sun?",
+    "options": [
+      "Venus and Mars",
+      "Mars and Jupiter",
+      "Mercury and Venus",
+      "Saturn and Uranus"
+    ],
+    "answerIndex": 2,
+    "reason": "Mercury (50 M km) and Venus (110 M km) orbit closer to Sun than Earth (150 M km) (p. 102)."
+  },
+  {
+    "id": "c4_science_ch9_10_q159",
+    "qNum": 159,
+    "question": "What keeps the Moon revolving continuously around the Earth instead of drifting away in a straight line?",
+    "options": [
+      "Friction of Earth's clouds",
+      "Gravitational pull of the Earth",
+      "Light pressure from stars",
+      "Spin of Jupiter"
+    ],
+    "answerIndex": 1,
+    "reason": "Earth's gravity holds the Moon in its orbit around Earth (p. 108)."
+  },
+  {
+    "id": "c4_science_ch9_10_q160",
+    "qNum": 160,
+    "question": "Which four planets are called the inner (rocky/terrestrial) planets of the Solar System?",
+    "options": [
+      "Mercury, Venus, Earth, Mars",
+      "Earth, Mars, Jupiter, Saturn",
+      "Mercury, Venus, Uranus, Neptune",
+      "Jupiter, Saturn, Uranus, Neptune"
+    ],
+    "answerIndex": 0,
+    "reason": "Inner rocky planets closest to Sun = Mercury, Venus, Earth, Mars (also ETEA PST/DM 2025!)."
+  },
+  {
+    "id": "c4_science_ch9_10_q161",
+    "qNum": 161,
+    "question": "Which four planets are the outer planets (far from the Sun and mostly made of gas/ice)?",
+    "options": [
+      "Venus, Earth, Uranus, Neptune",
+      "Mercury, Venus, Earth, Mars",
+      "Mars, Jupiter, Saturn, Earth",
+      "Jupiter, Saturn, Uranus, Neptune"
+    ],
+    "answerIndex": 3,
+    "reason": "Outer planets = Jupiter, Saturn, Uranus, Neptune (ETEA CT Peshawar 2025 #69!)."
+  },
+  {
+    "id": "c4_science_ch9_10_q162",
+    "qNum": 162,
+    "question": "Which of the following planets can NEVER pass between the Sun and the Earth?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Both Mercury and Venus"
+    ],
+    "answerIndex": 2,
+    "reason": "Mars (228 M km) orbits farther from the Sun than Earth (150 M km), so it cannot come between Sun and Earth."
+  },
+  {
+    "id": "c4_science_ch9_10_q163",
+    "qNum": 163,
+    "question": "Why does the Moon also revolve around the Sun along with the Earth?",
+    "options": [
+      "Because Venus pushes the Moon",
+      "Because the Sun's gravitational force acts on the Earth–Moon system",
+      "Because Earth has no gravity",
+      "Because the Moon has rockets"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 101: Due to Sun's gravity, planets including Earth and the Moon revolve around the Sun."
+  },
+  {
+    "id": "c4_science_ch9_10_q164",
+    "qNum": 164,
+    "question": "How many inner planets and how many outer planets are there in our Solar System?",
+    "options": [
+      "4 inner planets and 4 outer planets",
+      "2 inner planets and 6 outer planets",
+      "3 inner planets and 5 outer planets",
+      "5 inner planets and 3 outer planets"
+    ],
+    "answerIndex": 0,
+    "reason": "4 inner (Mercury–Mars) + 4 outer (Jupiter–Neptune) = 8 planets (ETEA CBT 2025 #39)."
+  },
+  {
+    "id": "c4_science_ch9_10_q165",
+    "qNum": 165,
+    "question": "Which planet pair includes ONE planet that can pass between Sun and Earth and ONE that cannot?",
+    "options": [
+      "Mercury and Venus",
+      "Jupiter and Saturn",
+      "Uranus and Neptune",
+      "Venus and Mars"
+    ],
+    "answerIndex": 3,
+    "reason": "Venus orbits inside Earth's orbit; Mars orbits outside Earth's orbit (p. 102)."
+  },
+  {
+    "id": "c4_science_ch9_10_q166",
+    "qNum": 166,
+    "question": "Compare the primary gravitational pulls acting on the Moon:",
+    "options": [
+      "Only the Sun's gravity acts on the Moon",
+      "Neither Earth nor Sun pulls the Moon",
+      "Earth's gravity keeps the Moon orbiting Earth, while the Sun's gravity keeps the Earth–Moon system orbiting the Sun",
+      "Only Earth's gravity acts on the Moon"
+    ],
+    "answerIndex": 2,
+    "reason": "Both Earth's gravity and the Sun's gravity act on the Moon (pp. 101, 108)."
+  },
+  {
+    "id": "c4_science_ch9_10_q167",
+    "qNum": 167,
+    "question": "Light from the Sun takes about 8.3 minutes to reach Earth, whereas light reflected from the Moon takes about:",
+    "options": [
+      "29.5 days",
+      "1.5 seconds (approx. 1.3 seconds)",
+      "8.3 minutes",
+      "24 hours"
+    ],
+    "answerIndex": 1,
+    "reason": "High-yield ETEA repeat (CT Malakand 2025 #53 & CT Dir 2022): Moon is ~384,000 km away, light speed ~300,000 km/s → ~1.3–1.5 s."
+  },
+  {
+    "id": "c4_science_ch9_10_q168",
+    "qNum": 168,
+    "question": "When does a comet develop a bright glowing tail?",
+    "options": [
+      "Every time it moves close to the Sun",
+      "Only during a lunar eclipse",
+      "Only when it collides with Mars",
+      "Never; comets have no tails"
+    ],
+    "answerIndex": 0,
+    "reason": "A comet's ice vaporizes and forms a bright tail each time its orbit brings it close to the Sun (ETEA PST 2025)."
+  },
+  {
+    "id": "c4_science_ch9_10_q169",
+    "qNum": 169,
+    "question": "Which type of clothing should NOT be worn while working near fire during technical activities?",
+    "options": [
+      "Thick woollen jacket",
+      "Linen lab coat",
+      "Cotton apron",
+      "Polyester or nylon clothes"
+    ],
+    "answerIndex": 3,
+    "reason": "Textbook p. 113 warns against wearing polyester or nylon clothes near fire because they catch fire instantly."
+  },
+  {
+    "id": "c4_science_ch9_10_q170",
+    "qNum": 170,
+    "question": "Why is it dangerous to wear polyester or nylon clothes while working near fire?",
+    "options": [
+      "They conduct electric current",
+      "They absorb too much water",
+      "They catch fire instantly",
+      "They make hands slippery"
+    ],
+    "answerIndex": 2,
+    "reason": "Polyester and nylon are synthetic fabrics that catch fire instantly when exposed to flames (p. 113)."
+  },
+  {
+    "id": "c4_science_ch9_10_q171",
+    "qNum": 171,
+    "question": "Instead of using spit on fingers while folding or turning paper pages, what should be used?",
+    "options": [
+      "Cooking oil on fingertips",
+      "A piece of foam soaked in clean water",
+      "Dry sand",
+      "Alcohol swab"
+    ],
+    "answerIndex": 1,
+    "reason": "Safety Measure #6 (p. 113) advises using a piece of foam soaked in clean water rather than spit."
+  },
+  {
+    "id": "c4_science_ch9_10_q172",
+    "qNum": 172,
+    "question": "Why must the workplace floor NOT be wet during craft or technical activities?",
+    "options": [
+      "To avoid slipping and falling",
+      "To speed up glue drying",
+      "To prevent rust on cardboard",
+      "To keep paper warm"
+    ],
+    "answerIndex": 0,
+    "reason": "A wet workplace creates a slipping hazard (p. 113, Safety Measure #2)."
+  },
+  {
+    "id": "c4_science_ch9_10_q173",
+    "qNum": 173,
+    "question": "What should you do with sharp tools like scissors and paper cutters immediately after using them?",
+    "options": [
+      "Hide them inside paper scraps",
+      "Leave them open on the floor",
+      "Hand them blade-first to a friend",
+      "Put them back at their proper place"
+    ],
+    "answerIndex": 3,
+    "reason": "Safety Measure #3 (p. 113) states to handle sharp tools carefully and put them at their proper place after use."
+  },
+  {
+    "id": "c4_science_ch9_10_q174",
+    "qNum": 174,
+    "question": "What should students do regarding electricity-operated tools and devices during class activities?",
+    "options": [
+      "Connect them with wet hands",
+      "Repair loose wires themselves",
+      "Avoid using them alone and seek the teacher's help",
+      "Use them without permission"
+    ],
+    "answerIndex": 2,
+    "reason": "Safety Measure #5 (p. 113) instructs students to avoid electricity-operated tools/devices and seek teacher help."
+  },
+  {
+    "id": "c4_science_ch9_10_q175",
+    "qNum": 175,
+    "question": "Before starting any craft activity, you should remove unnecessary objects and always perform the activity:",
+    "options": [
+      "Without any instructions",
+      "Under the supervision of a teacher",
+      "Near an open flame",
+      "In a dark closed room"
+    ],
+    "answerIndex": 1,
+    "reason": "Safety Measures #1 and #7 (p. 113) require a clean workspace and performing all activities under teacher supervision."
+  },
+  {
+    "id": "c4_science_ch9_10_q176",
+    "qNum": 176,
+    "question": "Which of the following is NOT a recommended safety measure on page 113 of the textbook?",
+    "options": [
+      "Using spit on fingers to turn paper pages faster",
+      "Keeping the workplace dry",
+      "Keeping the working area clean",
+      "Putting sharp tools at their proper place"
+    ],
+    "answerIndex": 0,
+    "reason": "Using spit to fold or turn pages is explicitly forbidden; a water-soaked foam should be used instead (p. 113)."
+  },
+  {
+    "id": "c4_science_ch9_10_q177",
+    "qNum": 177,
+    "question": "Why is combining a wet workplace with electricity-operated tools especially dangerous?",
+    "options": [
+      "Water turns paper into cardboard",
+      "Wet floors make scissors sharper",
+      "Electricity dries water harmlessly",
+      "Water conducts electricity and increases both slipping and electric shock hazards"
+    ],
+    "answerIndex": 3,
+    "reason": "Safety Measures #2 and #5 (p. 113) warn against wet floors and handling electric tools without teacher help."
+  },
+  {
+    "id": "c4_science_ch9_10_q178",
+    "qNum": 178,
+    "question": "Why does Safety Measure #6 forbid using spit to turn or fold paper pages?",
+    "options": [
+      "Spit makes paper catch fire",
+      "Foam is made of glue",
+      "It is unhygienic and can spread germs; a clean water-soaked foam is safer",
+      "Spit melts cardboard instantly"
+    ],
+    "answerIndex": 2,
+    "reason": "Using clean water-soaked foam instead of spit prevents spreading germs while folding/turning pages (p. 113)."
+  },
+  {
+    "id": "c4_science_ch9_10_q179",
+    "qNum": 179,
+    "question": "What protective garment should be worn while working in a science laboratory?",
+    "options": [
+      "A paper mask only",
+      "An apron",
+      "A nylon scarf",
+      "A polyester sweater"
+    ],
+    "answerIndex": 1,
+    "reason": "Lab Principle #1 (p. 113) states that you must wear an apron in the laboratory."
+  },
+  {
+    "id": "c4_science_ch9_10_q180",
+    "qNum": 180,
+    "question": "According to laboratory safety principles, where should safety equipment be placed in a laboratory?",
+    "options": [
+      "Near the entrance of the laboratory",
+      "Locked in a back storeroom",
+      "Inside the chemical cabinet",
+      "On the roof of the building"
+    ],
+    "answerIndex": 0,
+    "reason": "Lab Principle #3 (p. 113) specifies keeping safety equipment near the entrance of the lab for quick access."
+  },
+  {
+    "id": "c4_science_ch9_10_q181",
+    "qNum": 181,
+    "question": "Which set lists the laboratory safety equipment mentioned in Lab Principle #2?",
+    "options": [
+      "Globe, torch, and compass",
+      "Mobile phone, charger, and clock",
+      "Scissors, glue, and crayons",
+      "Firefighting tools, water storage, and first aid box"
+    ],
+    "answerIndex": 3,
+    "reason": "Lab Principle #2 (p. 113) highlights fire tools, water storage, and the first aid box."
+  },
+  {
+    "id": "c4_science_ch9_10_q182",
+    "qNum": 182,
+    "question": "What rule applies to chemical bottles in a science laboratory?",
+    "options": [
+      "Mix unlabelled liquids with water first",
+      "Taste a small drop to identify unlabelled bottles",
+      "All bottles are labelled; never use an unlabelled chemical bottle",
+      "Remove labels to keep bottles clean"
+    ],
+    "answerIndex": 2,
+    "reason": "Lab Principle #4 (p. 113) warns that chemical bottles are all labelled and unlabelled ones must never be used."
+  },
+  {
+    "id": "c4_science_ch9_10_q183",
+    "qNum": 183,
+    "question": "If any mishap or accident occurs in the science laboratory, what must a student do immediately?",
+    "options": [
+      "Leave the lab quietly without telling anyone",
+      "Inform the teacher or laboratory attendant",
+      "Hide the broken equipment",
+      "Wait until the next day to report it"
+    ],
+    "answerIndex": 1,
+    "reason": "Lab Principle #5 (p. 113) requires informing the teacher or lab attendant of any mishap."
+  },
+  {
+    "id": "c4_science_ch9_10_q184",
+    "qNum": 184,
+    "question": "All of the following follow science laboratory principles EXCEPT:",
+    "options": [
+      "Using an unlabelled chemical bottle if it looks like water",
+      "Knowing where the fire tools and first aid box are",
+      "Reporting any mishap to the teacher",
+      "Wearing an apron"
+    ],
+    "answerIndex": 0,
+    "reason": "Unlabelled chemical bottles must never be used because their contents could be hazardous (p. 113)."
+  },
+  {
+    "id": "c4_science_ch9_10_q185",
+    "qNum": 185,
+    "question": "Why is it important to keep firefighting tools, water storage, and the first aid box near the laboratory entrance?",
+    "options": [
+      "To keep them hidden from students",
+      "So visitors can borrow them easily",
+      "Because they do not fit inside the lab",
+      "So students and teachers can reach them immediately during an emergency without walking deeper into danger"
+    ],
+    "answerIndex": 3,
+    "reason": "Lab Principles #2–#3 (p. 113) place safety equipment near the entrance for rapid emergency access."
+  },
+  {
+    "id": "c4_science_ch9_10_q186",
+    "qNum": 186,
+    "question": "What is the main reason for wearing an apron in a science laboratory?",
+    "options": [
+      "To keep warm in summer",
+      "To hold scissors in the sleeves",
+      "To protect your clothes and skin from accidental spills or splashes",
+      "To replace the need for teacher supervision"
+    ],
+    "answerIndex": 2,
+    "reason": "Lab Principle #1 (p. 113) requires wearing an apron to shield clothing and skin during lab work."
+  },
+  {
+    "id": "c4_science_ch9_10_q187",
+    "qNum": 187,
+    "question": "Which model items can we make using paper?",
+    "options": [
+      "Glass lens and copper wire",
+      "Paper boat, aeroplane, windmill, bus, bag, envelope, and greeting card",
+      "Clinical thermometer and blood pressure cuff",
+      "Iron hammer and steel gear"
+    ],
+    "answerIndex": 1,
+    "reason": "Book p. 114 & pp. 117–119 list boat, aeroplane, windmill, bus, paper bag, envelope, greeting card, and mask."
+  },
+  {
+    "id": "c4_science_ch9_10_q188",
+    "qNum": 188,
+    "question": "Why is use of paper cutter better than the scissors?",
+    "options": [
+      "It gives a straighter, cleaner, and faster cut along a folded edge",
+      "It can cut thick steel rods",
+      "It never has a sharp blade",
+      "It glues paper automatically"
+    ],
+    "answerIndex": 0,
+    "reason": "Inserting a paper cutter inside a folded edge produces a straight, neat, and rapid cut compared to scissors (p. 115)."
+  },
+  {
+    "id": "c4_science_ch9_10_q189",
+    "qNum": 189,
+    "question": "Why a line is drawn on a paper before cutting it with a scissors?",
+    "options": [
+      "To make the paper heavier",
+      "To soften the paper fibres",
+      "To prevent glue from sticking",
+      "To guide the scissors so the cut stays straight and accurate"
+    ],
+    "answerIndex": 3,
+    "reason": "Drawing a line before cutting with scissors acts as a visual guide for a neat, straight cut (pp. 115, 126)."
+  },
+  {
+    "id": "c4_science_ch9_10_q190",
+    "qNum": 190,
+    "question": "Which paper model items are specifically named on page 114 under Basic Craft Making?",
+    "options": [
+      "Prism, cone, cube, and sphere",
+      "Thermometer, stethoscope, and syringe",
+      "Boat, aeroplane, windmill, and bus",
+      "Hammer, gear, wheel, and roller"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 114 names boat, aeroplane, windmill, and bus as examples of objects made from paper."
+  },
+  {
+    "id": "c4_science_ch9_10_q191",
+    "qNum": 191,
+    "question": "When cutting paper with a paper cutter in Activity 10.2, where is the blade inserted?",
+    "options": [
+      "Across the glued back side",
+      "Inside the folded crease, then pushed forward",
+      "Directly through the middle without folding",
+      "Underneath a wet sponge"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.2 (p. 115) instructs folding along the line, inserting the cutter blade inside the fold, and pushing forward."
+  },
+  {
+    "id": "c4_science_ch9_10_q192",
+    "qNum": 192,
+    "question": "What is likely to happen if you cut a large sheet of paper with scissors without drawing a guiding line first?",
+    "options": [
+      "The cut edge may become crooked or uneven",
+      "The paper will turn into cardboard",
+      "The scissors will stop cutting",
+      "The paper will fold itself"
+    ],
+    "answerIndex": 0,
+    "reason": "Without a guiding line, freehand scissor cutting easily drifts off course and yields an uneven edge (pp. 115, 126)."
+  },
+  {
+    "id": "c4_science_ch9_10_q193",
+    "qNum": 193,
+    "question": "What are the four basic skills of paper craft making taught in Chapter 10?",
+    "options": [
+      "Sawing, drilling, nailing, and painting",
+      "Weaving, knitting, dyeing, and ironing",
+      "Heating, melting, casting, and welding",
+      "Folding, cutting, tearing, and pasting"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 114 and SLO 1 list folding, cutting, tearing, and pasting as the four basic craft-making skills."
+  },
+  {
+    "id": "c4_science_ch9_10_q194",
+    "qNum": 194,
+    "question": "Which material is recommended on page 114 for practising basic folding, cutting, tearing, and pasting before making final models?",
+    "options": [
+      "Aluminium foil",
+      "Expensive glossy photo paper",
+      "Old newspapers",
+      "Polythene bags"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 114 recommends practising folding, cutting, tearing, and pasting using old newspapers."
+  },
+  {
+    "id": "c4_science_ch9_10_q195",
+    "qNum": 195,
+    "question": "What are the two most common materials used in basic craft making?",
+    "options": [
+      "Glass and steel",
+      "Paper (white and coloured) and cardboard",
+      "Cement and bricks",
+      "Plastic pipes and rubber"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 114 identifies paper (white, coloured) and cardboard as the most common craft-making materials."
+  },
+  {
+    "id": "c4_science_ch9_10_q196",
+    "qNum": 196,
+    "question": "In Activity 10.1 (Folding), what kind of surface should the paper be placed on, and how is the fold creased?",
+    "options": [
+      "A flat smooth surface (table top); rub with a finger or ruler edge",
+      "A wet floor; press with a foot",
+      "In mid-air; pull both ends hard",
+      "A soft pillow; press with a sponge"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.1 (p. 115) uses a flat smooth surface/table top and rubs a finger or ruler edge along the fold to crease it."
+  },
+  {
+    "id": "c4_science_ch9_10_q197",
+    "qNum": 197,
+    "question": "In Activity 10.3 (Tearing), after folding, creasing, and making a tiny starter tear at the edge, what do you do next?",
+    "options": [
+      "Fold it ten more times",
+      "Crumple the paper into a ball",
+      "Dip the crease in glue",
+      "Spread the paper flat, press one side of the crease, and pull the other side away"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 10.3 (p. 116) describes spreading the sheet flat, pressing one side of the crease, and pulling the other away."
+  },
+  {
+    "id": "c4_science_ch9_10_q198",
+    "qNum": 198,
+    "question": "In Activity 10.4 (Pasting), on which side of the paper should gum or glue be applied evenly?",
+    "options": [
+      "On the front printed side",
+      "Only on one tiny corner",
+      "On the back side (with the front facing downward)",
+      "On the table top only"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 10.4 (p. 116) states to place the front facing downward, apply glue evenly on the back side, and rub down with a finger."
+  },
+  {
+    "id": "c4_science_ch9_10_q199",
+    "qNum": 199,
+    "question": "Which of the following is NOT listed as a paper-craft model in Chapter 10?",
+    "options": [
+      "Paper windmill",
+      "Clay gear",
+      "Paper aeroplane",
+      "Paper boat"
+    ],
+    "answerIndex": 1,
+    "reason": "Gear is made from clay/play dough in Activity 10.11 (p. 120), whereas boat, windmill, and aeroplane are paper crafts (p. 114)."
+  },
+  {
+    "id": "c4_science_ch9_10_q200",
+    "qNum": 200,
+    "question": "Compared with scissors, a paper cutter is preferred for long straight cuts mainly because it:",
+    "options": [
+      "Follows the fold cleanly without jagged notches",
+      "Works only on circular shapes",
+      "Requires no folding or line",
+      "Is safe for toddlers without supervision"
+    ],
+    "answerIndex": 0,
+    "reason": "Scissors can leave slight notches between snips, whereas a paper cutter glides smoothly along the fold (p. 115)."
+  },
+  {
+    "id": "c4_science_ch9_10_q201",
+    "qNum": 201,
+    "question": "Which step must come FIRST when cutting paper with scissors in Activity 10.2?",
+    "options": [
+      "Apply glue to the edges",
+      "Soak the paper in water",
+      "Tear the paper randomly",
+      "Draw a line on the paper"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 10.2 (p. 115) specifies drawing a line first, then cutting carefully along it with scissors."
+  },
+  {
+    "id": "c4_science_ch9_10_q202",
+    "qNum": 202,
+    "question": "Why does Activity 10.1 instruct pressing a finger or ruler edge along the fold on a flat table top?",
+    "options": [
+      "To apply glue evenly",
+      "To wet the paper",
+      "To make a sharp, neat crease",
+      "To tear the paper into pieces"
+    ],
+    "answerIndex": 2,
+    "reason": "Rubbing a finger or ruler edge on a flat surface creates a crisp, straight crease (p. 115)."
+  },
+  {
+    "id": "c4_science_ch9_10_q203",
+    "qNum": 203,
+    "question": "Why should glue be spread EVENLY on the back side and rubbed gently with a finger after placing the paper down?",
+    "options": [
+      "To increase the weight of the paper",
+      "So the paper sticks smoothly without lumps, wrinkles, or loose corners",
+      "So the glue leaks onto the front design",
+      "To make the paper tear easily"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.4 (p. 116) spreads glue evenly on the back side and rubs with a finger for smooth adhesion."
+  },
+  {
+    "id": "c4_science_ch9_10_q204",
+    "qNum": 204,
+    "question": "Can an envelope be made from a square shape paper?",
+    "options": [
+      "Yes; by folding it vertically and horizontally in half and folding the four corners toward the centre",
+      "No; envelopes can only be made from circles",
+      "No; only triangular paper works",
+      "Yes; only if cut into six separate strips"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.6 (pp. 117–118) & Q2.ii (p. 126) demonstrate making an envelope from a square-shaped paper."
+  },
+  {
+    "id": "c4_science_ch9_10_q205",
+    "qNum": 205,
+    "question": "In Activity 10.6 (Making an Envelope from square paper), how is the top flap formed?",
+    "options": [
+      "By rolling the paper into a cylinder",
+      "By gluing all four corners shut permanently",
+      "By cutting off the top half completely",
+      "By folding the top corner slightly below the centre"
+    ],
+    "answerIndex": 3,
+    "reason": "In Activity 10.6 (pp. 117–118), left/right corners fold to centre, bottom corner slightly above centre (glued), and top corner slightly below centre forms the top flap."
+  },
+  {
+    "id": "c4_science_ch9_10_q206",
+    "qNum": 206,
+    "question": "Why does the textbook advise using paper bags instead of polythene shoppers?",
+    "options": [
+      "Polythene shoppers cannot hold light items",
+      "Polythene shoppers dissolve instantly in dry air",
+      "Polythene shoppers cause trash, block sewage, and release harmful gases when burnt",
+      "Paper bags are made of metal"
+    ],
+    "answerIndex": 2,
+    "reason": "Do you know? (p. 117) warns that polythene shoppers cause trash/sewage blockage and emit harmful gases when burnt."
+  },
+  {
+    "id": "c4_science_ch9_10_q207",
+    "qNum": 207,
+    "question": "Polythene shopping bags are harmful to the environment because they are:",
+    "options": [
+      "Biodegradable plant food",
+      "Non-biodegradable and block drains/sewage",
+      "Easily dissolved in rainwater",
+      "Sources of fresh oxygen when burnt"
+    ],
+    "answerIndex": 1,
+    "reason": "Polythene bags are non-biodegradable (ETEA CT 2022) and cause trash and sewage blockage (p. 117)."
+  },
+  {
+    "id": "c4_science_ch9_10_q208",
+    "qNum": 208,
+    "question": "What is the final step in making a paper bag in Activity 10.5?",
+    "options": [
+      "Attaching two paper strips at the top as handles",
+      "Cutting holes in the bottom base",
+      "Soaking the bag in water",
+      "Sealing the top opening shut with glue"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.5 (p. 117) finishes the paper bag by attaching two top strips as handles."
+  },
+  {
+    "id": "c4_science_ch9_10_q209",
+    "qNum": 209,
+    "question": "In Activity 10.5 (Making a Paper Bag), how is the main tube of the bag formed first?",
+    "options": [
+      "By kneading wet paper into clay",
+      "By folding the paper into a cone",
+      "By cutting the paper into a circle",
+      "By overlapping two sides of the paper and gluing them together"
+    ],
+    "answerIndex": 3,
+    "reason": "The first step of Activity 10.5 (p. 117) overlaps two sides of the paper and glues them to form the bag body."
+  },
+  {
+    "id": "c4_science_ch9_10_q210",
+    "qNum": 210,
+    "question": "Which corner of the square paper is folded slightly ABOVE the centre and glued along its edges when making an envelope?",
+    "options": [
+      "The top corner",
+      "The left corner",
+      "The bottom corner",
+      "None of the corners"
+    ],
+    "answerIndex": 2,
+    "reason": "The bottom corner is folded slightly above the centre and glued so the pocket closes, leaving the top corner as the flap (pp. 117–118)."
+  },
+  {
+    "id": "c4_science_ch9_10_q211",
+    "qNum": 211,
+    "question": "What happens when discarded polythene bags are burnt in the open?",
+    "options": [
+      "They purify nearby drinking water",
+      "They release harmful gases that pollute the air",
+      "They produce cool clean steam only",
+      "They turn into fertile compost"
+    ],
+    "answerIndex": 1,
+    "reason": "Burning polythene shoppers releases harmful gases into the atmosphere (p. 117)."
+  },
+  {
+    "id": "c4_science_ch9_10_q212",
+    "qNum": 212,
+    "question": "In Activity 10.5 (Paper Bag), after folding the bottom inward and pulling the flap apart, what is done to seal the bottom base?",
+    "options": [
+      "Fold the lower and upper flaps inward and paste them together",
+      "Leave the bottom completely open",
+      "Cut off the entire bottom",
+      "Tie it with a metal wire"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.5 (p. 117) seals the paper bag base by folding the lower and upper flaps and pasting them."
+  },
+  {
+    "id": "c4_science_ch9_10_q213",
+    "qNum": 213,
+    "question": "In Activity 10.6, why is the square paper folded vertically and horizontally in half and then opened first?",
+    "options": [
+      "To cut the paper into four small squares",
+      "To glue the centre shut",
+      "To make a circular sheet",
+      "To create centre creases that guide folding the four corners accurately"
+    ],
+    "answerIndex": 3,
+    "reason": "The vertical and horizontal half-folds mark the centre point and guide lines for folding the envelope corners (pp. 117–118)."
+  },
+  {
+    "id": "c4_science_ch9_10_q214",
+    "qNum": 214,
+    "question": "When making a greeting card for your teacher or parents (Activity 10.7), what is written on the INNER side of the folded card?",
+    "options": [
+      "A list of lab safety rules",
+      "The price tag",
+      "The greeting salutation such as 'Dear'",
+      "Only 'From' and the sender's name"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 10.7 (p. 118) shows 'Dear' on the inner side and 'Eid Greeting' / 'From' on the outer sides."
+  },
+  {
+    "id": "c4_science_ch9_10_q215",
+    "qNum": 215,
+    "question": "In Activity 10.7 (Making a Greeting Card), which decorative shapes are drawn or traced with a pencil before colouring with markers?",
+    "options": [
+      "Planets and eclipses",
+      "Balloons and ribbons",
+      "Gears and hammers",
+      "Thermometers and cuffs"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.7 (p. 118) instructs drawing/tracing balloons and ribbons with a pencil and colouring them with markers."
+  },
+  {
+    "id": "c4_science_ch9_10_q216",
+    "qNum": 216,
+    "question": "Which materials are used in Activity 10.8 to make a craft face mask?",
+    "options": [
+      "Cardboard or chart paper",
+      "Polythene bags and oil",
+      "Wet clay and sand",
+      "Glass and metal wire"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.8 (p. 119) uses cardboard or chart paper to make a face mask."
+  },
+  {
+    "id": "c4_science_ch9_10_q217",
+    "qNum": 217,
+    "question": "According to 'Interesting Information' on page 119, why are cloth face masks worn during a pandemic?",
+    "options": [
+      "They block sunlight from our eyes",
+      "They replace first aid bandages",
+      "They measure body temperature",
+      "They protect us from germs and infectious diseases"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 119 notes that cloth face masks protect people from germs and infectious diseases during a pandemic."
+  },
+  {
+    "id": "c4_science_ch9_10_q218",
+    "qNum": 218,
+    "question": "A face mask used for health protection against germs during a pandemic is made of:",
+    "options": [
+      "Hard plastic foil",
+      "Cardboard",
+      "Cloth",
+      "Thick clay"
+    ],
+    "answerIndex": 2,
+    "reason": "While Activity 10.8 crafts a model mask from cardboard/chart paper, health-protective masks during a pandemic are cloth masks (p. 119)."
+  },
+  {
+    "id": "c4_science_ch9_10_q219",
+    "qNum": 219,
+    "question": "In Activity 10.7, what tools are used first to outline the design and then to colour the greeting card?",
+    "options": [
+      "Scissors first, then water",
+      "Pencil first to draw/trace, then markers to colour",
+      "Glue first, then clay",
+      "Knife first, then alcohol"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.7 (p. 118) draws/traces balloons and ribbons with a pencil and colours them with markers."
+  },
+  {
+    "id": "c4_science_ch9_10_q220",
+    "qNum": 220,
+    "question": "On the Eid Greeting card shown in Activity 10.7, where are 'Eid Greeting' and 'From' written?",
+    "options": [
+      "On the outer surfaces (front and back) of the card",
+      "On the inner left page only",
+      "On the back of a face mask",
+      "Hidden inside the envelope flap only"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 118 labels 'Eid Greeting' and 'From' on the outer side, and 'Dear' on the inner side."
+  },
+  {
+    "id": "c4_science_ch9_10_q221",
+    "qNum": 221,
+    "question": "Which pair correctly matches the craft item in Chapter 10 with its primary material?",
+    "options": [
+      "Bird nest — glass jar",
+      "Envelope — wet clay",
+      "Paper bag — polythene sheet",
+      "Greeting card / face mask — chart paper or cardboard"
+    ],
+    "answerIndex": 3,
+    "reason": "Greeting cards and craft face masks are made from chart paper or cardboard (pp. 118–119)."
+  },
+  {
+    "id": "c4_science_ch9_10_q222",
+    "qNum": 222,
+    "question": "What must be cut out of a cardboard or chart-paper face mask (Activity 10.8) so the wearer can see clearly?",
+    "options": [
+      "A handle strip",
+      "Six prism corners",
+      "Two eye holes",
+      "A thermal strip slot"
+    ],
+    "answerIndex": 2,
+    "reason": "A wearable craft mask made from cardboard/chart paper needs eye openings cut carefully (p. 119)."
+  },
+  {
+    "id": "c4_science_ch9_10_q223",
+    "qNum": 223,
+    "question": "The number of corners of a prism are:",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Exercise Q1.ii (p. 125): a triangular prism has 6 corners (vertices), 9 edges, and 5 surfaces."
+  },
+  {
+    "id": "c4_science_ch9_10_q224",
+    "qNum": 224,
+    "question": "The surfaces of a cube are:",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Exercise Q1.iii (p. 125): a cube has 6 flat square surfaces (faces), 8 corners, and 12 edges."
+  },
+  {
+    "id": "c4_science_ch9_10_q225",
+    "qNum": 225,
+    "question": "Can you make any 3D shape from clay other than prism, cone, cylinder, cube, and sphere?",
+    "options": [
+      "No, clay can only form spheres",
+      "No, only 2D shapes can be made from clay",
+      "Yes, only hollow glass tubes",
+      "Yes, such as a square pyramid or cuboid"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 10.10 (p. 119) & Exercise Q3.iii (p. 127) show other 3D shapes like a square pyramid can also be modelled."
+  },
+  {
+    "id": "c4_science_ch9_10_q226",
+    "qNum": 226,
+    "question": "What is the key difference between a cone and a triangular prism?",
+    "options": [
+      "A cone has 6 flat surfaces; a prism has 1 curved surface",
+      "Both have exactly 12 straight edges",
+      "A cone has 1 corner, 1 curved edge, and 2 surfaces; a triangular prism has 6 corners, 9 edges, and 5 surfaces",
+      "A cone has 8 corners; a prism has 0 corners"
+    ],
+    "answerIndex": 2,
+    "reason": "Cone = (1 corner, 1 edge, 2 surfaces); Triangular prism = (6 corners, 9 edges, 5 surfaces) (pp. 119, 126–127)."
+  },
+  {
+    "id": "c4_science_ch9_10_q227",
+    "qNum": 227,
+    "question": "Why any soil cannot be used to make a clay model?",
+    "options": [
+      "Only sand can hold water tightly",
+      "Sandy or ordinary dry soil lacks plasticity/stickiness and crumbles instead of holding a shape",
+      "Ordinary soil is always liquid",
+      "Ordinary soil catches fire when kneaded"
+    ],
+    "answerIndex": 1,
+    "reason": "Only fine, sticky clay kneaded with a little water holds a moulded shape; coarse/sandy soil crumbles (pp. 119, 126)."
+  },
+  {
+    "id": "c4_science_ch9_10_q228",
+    "qNum": 228,
+    "question": "How many edges and surfaces does a triangular prism have in addition to its 6 corners?",
+    "options": [
+      "9 edges and 5 surfaces",
+      "12 edges and 6 surfaces",
+      "8 edges and 5 surfaces",
+      "2 edges and 3 surfaces"
+    ],
+    "answerIndex": 0,
+    "reason": "A triangular prism has 6 corners, 9 edges, and 5 surfaces (p. 127 Q3.iii)."
+  },
+  {
+    "id": "c4_science_ch9_10_q229",
+    "qNum": 229,
+    "question": "Along with its 6 surfaces, how many corners and edges does a cube have?",
+    "options": [
+      "5 corners and 8 edges",
+      "4 corners and 6 edges",
+      "6 corners and 9 edges",
+      "8 corners and 12 edges"
+    ],
+    "answerIndex": 3,
+    "reason": "A cube has 8 corners, 12 edges, and 6 surfaces (p. 127 Q3.iii)."
+  },
+  {
+    "id": "c4_science_ch9_10_q230",
+    "qNum": 230,
+    "question": "How many corners, edges, and surfaces does a square pyramid have?",
+    "options": [
+      "1 corner, 1 edge, and 2 surfaces",
+      "6 corners, 9 edges, and 5 surfaces",
+      "5 corners, 8 edges, and 5 surfaces",
+      "8 corners, 12 edges, and 6 surfaces"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise Q3.iii (p. 127) includes a square pyramid: 5 corners, 8 edges, and 5 surfaces."
+  },
+  {
+    "id": "c4_science_ch9_10_q231",
+    "qNum": 231,
+    "question": "How many corners, edges, and surfaces does a cone have?",
+    "options": [
+      "0 corners, 2 edges, and 3 surfaces",
+      "1 corner, 1 curved edge, and 2 surfaces",
+      "6 corners, 9 edges, and 5 surfaces",
+      "0 corners, 0 edges, and 1 surface"
+    ],
+    "answerIndex": 1,
+    "reason": "A cone has 1 corner (apex), 1 circular edge, and 2 surfaces (1 flat base + 1 curved surface) (pp. 119, 127)."
+  },
+  {
+    "id": "c4_science_ch9_10_q232",
+    "qNum": 232,
+    "question": "How is kneaded clay prepared in Activity 10.9?",
+    "options": [
+      "Add a little water to clay, then stretch and compress it like flour dough for chappati",
+      "Mix gravel with alcohol",
+      "Soak cardboard in glue",
+      "Heat dry sand over a burner"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.9 (p. 119) mixes clay with a little water and stretches/compresses it like flour dough for chappati."
+  },
+  {
+    "id": "c4_science_ch9_10_q233",
+    "qNum": 233,
+    "question": "Which 3D geometric shape has 0 corners, 0 edges, and 1 curved surface?",
+    "options": [
+      "Cube",
+      "Cylinder",
+      "Cone",
+      "Sphere"
+    ],
+    "answerIndex": 3,
+    "reason": "A sphere is completely round with 0 corners, 0 edges, and 1 curved surface (p. 127 Q3.iii)."
+  },
+  {
+    "id": "c4_science_ch9_10_q234",
+    "qNum": 234,
+    "question": "How many corners, edges, and surfaces does a cylinder have?",
+    "options": [
+      "1 corner, 1 edge, and 2 surfaces",
+      "8 corners, 12 edges, and 6 surfaces",
+      "0 corners, 2 curved edges, and 3 surfaces",
+      "6 corners, 9 edges, and 5 surfaces"
+    ],
+    "answerIndex": 2,
+    "reason": "A cylinder has 0 corners, 2 circular edges, and 3 surfaces (2 flat circular ends + 1 curved side) (p. 119)."
+  },
+  {
+    "id": "c4_science_ch9_10_q235",
+    "qNum": 235,
+    "question": "Clay that has been mixed with a little water, stretched, and compressed until smooth and mouldable is called:",
+    "options": [
+      "Dry silt",
+      "Kneaded clay",
+      "Glazed pottery",
+      "Baked brick"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.9 (p. 119) calls this prepared modelling clay 'kneaded clay'."
+  },
+  {
+    "id": "c4_science_ch9_10_q236",
+    "qNum": 236,
+    "question": "Which 3D shape has MORE corners than a triangular prism (6 corners)?",
+    "options": [
+      "Cube (8 corners)",
+      "Cylinder (0 corners)",
+      "Square pyramid (5 corners)",
+      "Cone (1 corner)"
+    ],
+    "answerIndex": 0,
+    "reason": "A cube has 8 corners, which is more than a triangular prism's 6 corners (p. 127)."
+  },
+  {
+    "id": "c4_science_ch9_10_q237",
+    "qNum": 237,
+    "question": "Which 3D shape has the SAME number of surfaces (5) as a triangular prism?",
+    "options": [
+      "Cube",
+      "Cylinder",
+      "Sphere",
+      "Square pyramid"
+    ],
+    "answerIndex": 3,
+    "reason": "Both a triangular prism and a square pyramid have 5 surfaces (p. 127)."
+  },
+  {
+    "id": "c4_science_ch9_10_q238",
+    "qNum": 238,
+    "question": "Which five 3D geometric shapes are modelled from clay in Activity 10.10?",
+    "options": [
+      "Gear, hammer, wheel, roller, and nail",
+      "Envelope, bag, card, mask, and nest",
+      "Prism, cone, cylinder, cube, and sphere",
+      "Triangle, square, oval, star, and line"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 10.10 (p. 119) lists prism, cone, cylinder, cube, and sphere."
+  },
+  {
+    "id": "c4_science_ch9_10_q239",
+    "qNum": 239,
+    "question": "Unlike a prism, which has only flat surfaces, a cone has:",
+    "options": [
+      "Two flat triangular bases",
+      "One flat circular base and one curved surface",
+      "Six flat square surfaces",
+      "Zero surfaces"
+    ],
+    "answerIndex": 1,
+    "reason": "A cone has 1 flat circular base and 1 curved surface meeting at 1 corner (pp. 119, 126)."
+  },
+  {
+    "id": "c4_science_ch9_10_q240",
+    "qNum": 240,
+    "question": "If clay is mixed with TOO MUCH water instead of a little water, what happens?",
+    "options": [
+      "It becomes runny mud and cannot hold a firm 3D shape",
+      "It turns into hard stone instantly",
+      "It becomes dry powder",
+      "It turns into play dough automatically"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.9 (p. 119) specifically calls for adding a LITTLE water so the kneaded clay stays mouldable like dough."
+  },
+  {
+    "id": "c4_science_ch9_10_q241",
+    "qNum": 241,
+    "question": "Which pair of everyday objects best represents a CYLINDER and a CONE respectively?",
+    "options": [
+      "A coin and a book",
+      "A brick and a ruler",
+      "A football and a dice",
+      "A tin can (cylinder) and an ice-cream cone / birthday cap (cone)"
+    ],
+    "answerIndex": 3,
+    "reason": "Tin cans/pipes are cylindrical, while ice-cream cones and party hats are conical (Q3.ii, p. 126)."
+  },
+  {
+    "id": "c4_science_ch9_10_q242",
+    "qNum": 242,
+    "question": "A playing dice or a Rubik's cube is an everyday example of which 3D shape?",
+    "options": [
+      "Cylinder",
+      "Sphere",
+      "Cube",
+      "Cone"
+    ],
+    "answerIndex": 2,
+    "reason": "A dice has 6 equal square faces, 8 corners, and 12 edges—making it a cube (p. 126)."
+  },
+  {
+    "id": "c4_science_ch9_10_q243",
+    "qNum": 243,
+    "question": "Which TWO 3D shapes from Chapter 10 have ZERO corners?",
+    "options": [
+      "Cube and prism",
+      "Sphere and cylinder",
+      "Cone and pyramid",
+      "Cube and cylinder"
+    ],
+    "answerIndex": 1,
+    "reason": "Both a sphere (0 corners, 0 edges, 1 surface) and a cylinder (0 corners, 2 edges, 3 surfaces) have zero corners (pp. 119, 127)."
+  },
+  {
+    "id": "c4_science_ch9_10_q244",
+    "qNum": 244,
+    "question": "Which 3D shape in Exercise Q3.iii has the HIGHEST number of edges (12 edges)?",
+    "options": [
+      "Cube",
+      "Square pyramid",
+      "Cylinder",
+      "Triangular prism"
+    ],
+    "answerIndex": 0,
+    "reason": "Cube = 12 edges > Triangular prism = 9 edges > Square pyramid = 8 edges > Cylinder = 2 edges > Cone = 1 > Sphere = 0 (p. 127)."
+  },
+  {
+    "id": "c4_science_ch9_10_q245",
+    "qNum": 245,
+    "question": "If a paper circle is cut into 2, 3, 4, 5, and 6 equal parts, what fractions represent one part from each circle?",
+    "options": [
+      "1/3, 1/5, 1/7, 1/9, and 1/11",
+      "2/1, 3/1, 4/1, 5/1, and 6/1",
+      "1/1, 1/2, 2/3, 3/4, and 4/5",
+      "1/2, 1/3, 1/4, 1/5, and 1/6"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise Q3.i (p. 126): cutting a whole circle into n equal parts makes each part 1/n (1/2, 1/3, 1/4, 1/5, 1/6)."
+  },
+  {
+    "id": "c4_science_ch9_10_q246",
+    "qNum": 246,
+    "question": "Which materials are used in the Chapter 10 Project (Q5) to make a hanging bird nest?",
+    "options": [
+      "Glass jar, nails, cement, and sand",
+      "Polythene bag, alcohol, and thermometer",
+      "Empty juice or milk pack, cotton/cloth, wire, colour ribbon, and cardboard",
+      "Clay sphere, scissors, and cold pack"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise Q5 (p. 127) lists an empty juice/milk pack, cotton/cloth, wire, colour ribbon, and cardboard to hang on a tree."
+  },
+  {
+    "id": "c4_science_ch9_10_q247",
+    "qNum": 247,
+    "question": "When a circular sheet of paper is divided into 6 equal slices, what fraction of the whole circle is ONE slice?",
+    "options": [
+      "1/3",
+      "1/6",
+      "1/2",
+      "1/4"
+    ],
+    "answerIndex": 1,
+    "reason": "One of 6 equal parts of a circle equals 1/6 (Q3.i, p. 126)."
+  },
+  {
+    "id": "c4_science_ch9_10_q248",
+    "qNum": 248,
+    "question": "Where should the completed recycled bird nest from Exercise Q5 be placed?",
+    "options": [
+      "Hung on a tree",
+      "Sealed inside a cupboard",
+      "Buried underground",
+      "Submerged in water"
+    ],
+    "answerIndex": 0,
+    "reason": "Project Q5 (p. 127) instructs hanging the handmade bird nest on a tree."
+  },
+  {
+    "id": "c4_science_ch9_10_q249",
+    "qNum": 249,
+    "question": "Which four tool/simple-machine models are made from clay or play dough in Activity 10.11?",
+    "options": [
+      "Boat, aeroplane, windmill, and bus",
+      "Prism, cone, cylinder, and sphere",
+      "Tweezers, scissors, tape, and gauze",
+      "Gear, hammer, wheel, and roller"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 10.11 (p. 120) & SLO 4 list hammer, wheels, rollers, and gears."
+  },
+  {
+    "id": "c4_science_ch9_10_q250",
+    "qNum": 250,
+    "question": "Which Activity 10.11 clay model is a circular toothed wheel used to transmit motion?",
+    "options": [
+      "Roller",
+      "Prism",
+      "Gear",
+      "Hammer"
+    ],
+    "answerIndex": 2,
+    "reason": "A gear is a toothed circular wheel modelled from clay/play dough in Activity 10.11 (p. 120)."
+  },
+  {
+    "id": "c4_science_ch9_10_q251",
+    "qNum": 251,
+    "question": "Besides kneaded clay, what other ready-made soft material is suggested in SLO 3–4 and Activity 10.11 for modelling shapes and tools?",
+    "options": [
+      "Liquid glue",
+      "Play dough",
+      "Dry gravel",
+      "Metal foil"
+    ],
+    "answerIndex": 1,
+    "reason": "SLOs 3–4 (p. 112) and Activity 10.11 (p. 120) specify clay or play dough."
+  },
+  {
+    "id": "c4_science_ch9_10_q252",
+    "qNum": 252,
+    "question": "Which geometric shape from Activity 10.10 most closely resembles the body of a clay ROLLER made in Activity 10.11?",
+    "options": [
+      "Cylinder",
+      "Cone",
+      "Triangular prism",
+      "Square pyramid"
+    ],
+    "answerIndex": 0,
+    "reason": "A roller has a cylindrical rolling body (pp. 119–120)."
+  },
+  {
+    "id": "c4_science_ch9_10_q253",
+    "qNum": 253,
+    "question": "Which single piece is LARGEST when identical paper circles are cut into 2, 3, 4, 5, or 6 equal parts?",
+    "options": [
+      "1/5 (from 5 equal parts)",
+      "1/4 (from 4 equal parts)",
+      "1/6 (from 6 equal parts)",
+      "1/2 (from 2 equal parts)"
+    ],
+    "answerIndex": 3,
+    "reason": "Fewer equal cuts yield larger pieces, so 1/2 > 1/3 > 1/4 > 1/5 > 1/6 (p. 126)."
+  },
+  {
+    "id": "c4_science_ch9_10_q254",
+    "qNum": 254,
+    "question": "Why is cotton or soft cloth placed inside the empty juice/milk pack when making the bird nest in Q5?",
+    "options": [
+      "To replace the hanging wire",
+      "To make the pack heavier so it sinks",
+      "To make a soft, warm lining for birds",
+      "To block birds from entering"
+    ],
+    "answerIndex": 2,
+    "reason": "Cotton or cloth provides soft cushioning inside the recycled carton nest (p. 127)."
+  },
+  {
+    "id": "c4_science_ch9_10_q255",
+    "qNum": 255,
+    "question": "Using an empty juice or milk pack to make a bird nest is a practical example of:",
+    "options": [
+      "Burning polythene",
+      "Reusing / recycling waste material",
+      "Measuring blood pressure",
+      "Checking body temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Turning an empty milk/juice carton into a bird nest reuses packaging waste constructively (p. 127)."
+  },
+  {
+    "id": "c4_science_ch9_10_q256",
+    "qNum": 256,
+    "question": "A bicycle wheel, a coin, and a wall clock face are everyday examples of which 2D shape listed in Exercise Q3.ii?",
+    "options": [
+      "Circle",
+      "Cone",
+      "Cube",
+      "Triangular prism"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise Q3.ii (p. 126) asks for everyday objects matching circle, cube, cylinder, cone, and prism."
+  },
+  {
+    "id": "c4_science_ch9_10_q257",
+    "qNum": 257,
+    "question": "Taking photographs of oneself is known as:",
+    "options": [
+      "portrait",
+      "selfie",
+      "landscape",
+      "oneself"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.iv (p. 125): taking a photograph of oneself is known as a selfie."
+  },
+  {
+    "id": "c4_science_ch9_10_q258",
+    "qNum": 258,
+    "question": "What is the role of a mobile phone in our life?",
+    "options": [
+      "It can only be used as a ruler",
+      "It replaces a first aid box and medicines",
+      "It keeps us in touch via calls and provides built-in tools like calculator, alarm clock, calendar, and camera",
+      "It only works inside a science laboratory"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 114 & 120–121 explain that mobile phones keep people in touch and serve as calculator, clock, calendar, and camera."
+  },
+  {
+    "id": "c4_science_ch9_10_q259",
+    "qNum": 259,
+    "question": "In Activity 10.12 (Calculator), what is the exact product of 129 × 27?",
+    "options": [
+      "2,483",
+      "3,483",
+      "3,583",
+      "3,283"
+    ],
+    "answerIndex": 1,
+    "reason": "129 × 27 = 129 × 20 (2,580) + 129 × 7 (903) = 3,483; the mobile calculator gives the result much faster than manual multiplication (p. 120)."
+  },
+  {
+    "id": "c4_science_ch9_10_q260",
+    "qNum": 260,
+    "question": "When setting an alarm on a mobile phone clock app, can you change the alarm tone?",
+    "options": [
+      "Yes, by selecting a different ringtone/sound in the alarm settings",
+      "Only if the phone is switched off",
+      "No, mobile phones have no alarm sound",
+      "Only by uninstalling the calculator"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.12 (p. 120) asks about changing the alarm tone; smartphone clock apps allow selecting/customizing alarm tones."
+  },
+  {
+    "id": "c4_science_ch9_10_q261",
+    "qNum": 261,
+    "question": "Does a mobile phone calendar indicate the important days and holidays of the year?",
+    "options": [
+      "No, it only shows a single day",
+      "No, it only works for multiplication",
+      "Only when connected to a thermometer",
+      "Yes, it displays dates, months, and important national/religious days and lets users mark events like birthdays"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 10.12 (p. 121) uses the mobile calendar to find birthdays and view important days of the year."
+  },
+  {
+    "id": "c4_science_ch9_10_q262",
+    "qNum": 262,
+    "question": "How can you take your own picture with a mobile phone, what is it called, and can you also record video?",
+    "options": [
+      "Use the alarm app; it is called a landscape; no video is possible",
+      "Use the calendar app; it is called a snapshot; no video is possible",
+      "Switch to the front camera; it is called a selfie; yes, the camera app can also record videos",
+      "Use the calculator app; it is called a portrait; no video is possible"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 10.12 (p. 121) highlights taking a selfie with the front camera and recording video via the camera app."
+  },
+  {
+    "id": "c4_science_ch9_10_q263",
+    "qNum": 263,
+    "question": "If you do not see a needed application in the menu of your mobile phone, what can you do?",
+    "options": [
+      "Restart the blood pressure monitor",
+      "Search the app drawer/settings or download and install it from an app store (e.g., Play Store)",
+      "Throw the phone away",
+      "Cut the screen with scissors"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 121 box prompt: missing smartphone apps can be found via search/app drawer or downloaded from an app store."
+  },
+  {
+    "id": "c4_science_ch9_10_q264",
+    "qNum": 264,
+    "question": "Why is mobile phone technology progressing so rapidly?",
+    "options": [
+      "High global demand for faster communication, internet access, compact computing, and multi-purpose apps drives continuous innovation",
+      "Mobile phones are made only of paper",
+      "People no longer use phones for calls",
+      "Electricity is no longer needed for phones"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise Q4 (p. 127): rapid demand for faster, smarter, multi-functional communication drives rapid mobile tech progress."
+  },
+  {
+    "id": "c4_science_ch9_10_q265",
+    "qNum": 265,
+    "question": "Which mobile phone camera is typically used to take a selfie?",
+    "options": [
+      "The SIM card tray",
+      "The charging port",
+      "The flash LED only",
+      "The front-facing camera"
+    ],
+    "answerIndex": 3,
+    "reason": "Switching to the front camera lets you see yourself on screen to take a selfie (pp. 121, 125)."
+  },
+  {
+    "id": "c4_science_ch9_10_q266",
+    "qNum": 266,
+    "question": "According to page 120, what is a mobile phone MAINLY used for?",
+    "options": [
+      "Sterilizing thermometers",
+      "Measuring blood pressure directly",
+      "Making calls",
+      "Cutting cardboard"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 120 states that a mobile phone is mainly used for making calls, alongside apps like calculator, alarm, calendar, and camera."
+  },
+  {
+    "id": "c4_science_ch9_10_q267",
+    "qNum": 267,
+    "question": "In Activity 10.12, what advantage does the mobile calculator show over manual multiplication of 129 × 27?",
+    "options": [
+      "It gives a different numerical answer",
+      "It gives the exact answer (3,483) much faster and reduces arithmetic errors",
+      "It requires paper and pencil",
+      "It takes longer than doing it by hand"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.12 (p. 120) compares time and accuracy between manual calculation and the mobile calculator."
+  },
+  {
+    "id": "c4_science_ch9_10_q268",
+    "qNum": 268,
+    "question": "In Activity 10.12, how many minutes ahead of the current time does the textbook ask students to set the mobile alarm to test it?",
+    "options": [
+      "10 minutes after the current time",
+      "24 hours after the current time",
+      "1 minute before the current time",
+      "10 hours after the current time"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.12 (p. 120) instructs setting the clock alarm 10 minutes after the current time."
+  },
+  {
+    "id": "c4_science_ch9_10_q269",
+    "qNum": 269,
+    "question": "Which personal date does Activity 10.12 ask students to locate using the mobile phone calendar?",
+    "options": [
+      "The invention date of paper",
+      "The date of the next lunar eclipse",
+      "The date of World War I",
+      "Their birthday"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 10.12 (p. 121) directs students to open the calendar app and find their birthday."
+  },
+  {
+    "id": "c4_science_ch9_10_q270",
+    "qNum": 270,
+    "question": "Besides taking still snapshots and selfies, what else can a smartphone camera app capture?",
+    "options": [
+      "Blood pressure readings",
+      "Temperature in °F",
+      "Videos",
+      "Paper folds"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 10.12 (p. 121) confirms the mobile camera can capture both still photos (including selfies) and videos."
+  },
+  {
+    "id": "c4_science_ch9_10_q271",
+    "qNum": 271,
+    "question": "The small software programs on a smartphone—such as Calculator, Clock, Calendar, and Camera— are called:",
+    "options": [
+      "Prisms",
+      "Applications (Apps)",
+      "Thermal strips",
+      "First aid items"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 120–121 calls these smartphone programs applications (Apps)."
+  },
+  {
+    "id": "c4_science_ch9_10_q272",
+    "qNum": 272,
+    "question": "Which feature is most likely to characterize mobile phones of the future?",
+    "options": [
+      "Faster processing, stronger AI/voice features, foldable/flexible displays, and longer battery life",
+      "Being larger than a classroom desk",
+      "Removing screens and cameras completely",
+      "Running only on coal fuel"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise Q4 (p. 127) invites students to investigate rapid mobile progress and smarter, more compact future phones."
+  },
+  {
+    "id": "c4_science_ch9_10_q273",
+    "qNum": 273,
+    "question": "Which term refers to a photograph of wide scenery rather than a photograph of oneself?",
+    "options": [
+      "Selfie",
+      "Alarm",
+      "Calendar",
+      "Landscape"
+    ],
+    "answerIndex": 3,
+    "reason": "A selfie is a photo of oneself; a landscape is a wide photograph of scenery (p. 125 Q1.iv options)."
+  },
+  {
+    "id": "c4_science_ch9_10_q274",
+    "qNum": 274,
+    "question": "Page 114 describes the modern era as the 'information age' in which people stay in touch mainly through:",
+    "options": [
+      "Mercury thermometers",
+      "Cardboard masks",
+      "Computers and mobile phones",
+      "Clay models and paper boats"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 114 states we live in the information age and stay in touch via computers and mobile phones."
+  },
+  {
+    "id": "c4_science_ch9_10_q275",
+    "qNum": 275,
+    "question": "Which smartphone app would you open to quickly verify the result of 456 × 18?",
+    "options": [
+      "Clock alarm",
+      "Calculator",
+      "Calendar",
+      "Camera"
+    ],
+    "answerIndex": 1,
+    "reason": "The Calculator app performs arithmetic operations like multiplication quickly and accurately (p. 120)."
+  },
+  {
+    "id": "c4_science_ch9_10_q276",
+    "qNum": 276,
+    "question": "Which mobile phone app should you use to wake up at 6:00 AM every morning?",
+    "options": [
+      "Clock (Alarm)",
+      "Calculator",
+      "Camera",
+      "Gallery"
+    ],
+    "answerIndex": 0,
+    "reason": "The Clock app's alarm feature alerts the user at a chosen time (p. 120)."
+  },
+  {
+    "id": "c4_science_ch9_10_q277",
+    "qNum": 277,
+    "question": "To check which day of the week Eid or your birthday falls on next year, which smartphone app is best?",
+    "options": [
+      "Clock stopwatch",
+      "Camera",
+      "Calculator",
+      "Calendar"
+    ],
+    "answerIndex": 3,
+    "reason": "The Calendar app shows days, dates, months, and important days of the year (p. 121)."
+  },
+  {
+    "id": "c4_science_ch9_10_q278",
+    "qNum": 278,
+    "question": "Capturing a quick still image of a school science model using a mobile phone is called taking a:",
+    "options": [
+      "Crease",
+      "Fever reading",
+      "Snapshot (photograph)",
+      "Blood pressure check"
+    ],
+    "answerIndex": 2,
+    "reason": "SLO 6 (p. 112) and p. 121 refer to taking snapshots/photographs with a mobile phone camera."
+  },
+  {
+    "id": "c4_science_ch9_10_q279",
+    "qNum": 279,
+    "question": "Before downloading a new app because you do not see it on the home screen, what should you check first?",
+    "options": [
+      "The battery cover",
+      "The full applications menu / app drawer (it may already be installed)",
+      "The SIM pin",
+      "The headphone jack"
+    ],
+    "answerIndex": 1,
+    "reason": "Checking the app menu/search confirms whether the app is already installed before downloading it (p. 121)."
+  },
+  {
+    "id": "c4_science_ch9_10_q280",
+    "qNum": 280,
+    "question": "Which health concern from excessive mobile phone radio-wave exposure has appeared in ETEA General Science past papers?",
+    "options": [
+      "Sleep disorder and increased stress levels",
+      "Loss of all sense of smell",
+      "Instant freezing of blood",
+      "Instant bone fractures"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA PST Mardan (09-07-2025) #18 tests that excessive mobile phone radio waves can cause sleep disorders and increased stress levels."
+  },
+  {
+    "id": "c4_science_ch9_10_q281",
+    "qNum": 281,
+    "question": "According to SLO 5, students should be able to operate a tablet or mobile phone to use which three built-in utility apps?",
+    "options": [
+      "Anemometer, barometer, and compass",
+      "Sphygmomanometer, thermometer, and tweezers",
+      "Scissors, glue, and paper cutter",
+      "Calculator, alarm clock, and calendar"
+    ],
+    "answerIndex": 3,
+    "reason": "SLO 5 (p. 112) specifies operating a tablet/mobile phone for calculator, alarm clock, and calendar."
+  },
+  {
+    "id": "c4_science_ch9_10_q282",
+    "qNum": 282,
+    "question": "What are the benefits of first aid?",
+    "options": [
+      "It replaces hospitals permanently",
+      "It is used only for repairing mobile phones",
+      "It provides immediate temporary emergency care to an injured or sick person, preventing the condition from worsening before medical help arrives",
+      "It is used only to fold paper envelopes"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 112 & 121 explain that first aid gives temporary emergency care for immediate relief to an injured or sick person."
+  },
+  {
+    "id": "c4_science_ch9_10_q283",
+    "qNum": 283,
+    "question": "Temporary and emergency care given to an injured or sick person for immediate relief is called:",
+    "options": [
+      "Vaccination",
+      "First aid",
+      "Blood pressure",
+      "Surgery"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 121 defines First Aid as temporary and emergency care given to an injured or sick person for immediate relief."
+  },
+  {
+    "id": "c4_science_ch9_10_q284",
+    "qNum": 284,
+    "question": "Which First Aid Box item provides step-by-step guidance on measuring temperature, dressing wounds, and handling blood loss?",
+    "options": [
+      "Handbook of First Aid Box",
+      "Instant cold pack",
+      "Tweezers",
+      "Medical tape"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 121 explains that the Handbook of First Aid Box guides users on measuring temperature, dressing wounds, and managing blood loss."
+  },
+  {
+    "id": "c4_science_ch9_10_q285",
+    "qNum": 285,
+    "question": "What is the specific function of TWEEZERS inside a First Aid Box?",
+    "options": [
+      "Cutting thick bandages",
+      "Measuring body temperature",
+      "Measuring blood pressure",
+      "Picking out pieces of glass, thorns, or gravel from a wound"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 122 specifies that tweezers are used to pick pieces of glass, thorns, and gravel."
+  },
+  {
+    "id": "c4_science_ch9_10_q286",
+    "qNum": 286,
+    "question": "What is the main use of SCISSORS kept inside a First Aid Box?",
+    "options": [
+      "Measuring fever",
+      "Applying antiseptic cream",
+      "Cutting bandages and medical tape",
+      "Picking out tiny thorns"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 122 states that scissors in a First Aid Box are used to cut bandages."
+  },
+  {
+    "id": "c4_science_ch9_10_q287",
+    "qNum": 287,
+    "question": "Why are COTTON and ALCOHOL included in a First Aid Box?",
+    "options": [
+      "To stick envelopes",
+      "To clean a wound before bandaging it",
+      "To cool a sprained ankle by shaking",
+      "To measure body temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 122 notes that cotton and alcohol are used to clean a wound before bandaging."
+  },
+  {
+    "id": "c4_science_ch9_10_q288",
+    "qNum": 288,
+    "question": "Which First Aid Box item is used to cover wounds and absorb seeping blood?",
+    "options": [
+      "Gauzes",
+      "Tweezers",
+      "Thermometer",
+      "Handbook"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 122 states that gauzes cover wounds and absorb blood seeping from the wound."
+  },
+  {
+    "id": "c4_science_ch9_10_q289",
+    "qNum": 289,
+    "question": "What are sticking tapes / bandages in a First Aid Box mainly used for?",
+    "options": [
+      "Checking blood pressure",
+      "Lowering mercury in a thermometer",
+      "Picking out glass splinters",
+      "Covering and protecting small wounds"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 122 describes bandages (sticking tapes/bandages) as being used for small wounds."
+  },
+  {
+    "id": "c4_science_ch9_10_q290",
+    "qNum": 290,
+    "question": "Which First Aid Box item is used to dress up and hold bandages or gauze firmly in place?",
+    "options": [
+      "Cotton ball alone",
+      "Tweezers",
+      "Medical tape",
+      "Instant cold pack"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 122 explains that medical tape (printed 'Medical tap') is used to dress up and secure bandages."
+  },
+  {
+    "id": "c4_science_ch9_10_q291",
+    "qNum": 291,
+    "question": "Where can a ready-made First Aid Box be purchased?",
+    "options": [
+      "From a bakery",
+      "From a pharmacy or medical store",
+      "From a shoe shop",
+      "From a petrol pump only"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 122 states that a First Aid Box is available at a pharmacy or medical store (and can also be made at home in Activity 10.13)."
+  },
+  {
+    "id": "c4_science_ch9_10_q292",
+    "qNum": 292,
+    "question": "In hospital/ETEA first-aid practice, 'normal saline' used for cleaning wounds is a solution of:",
+    "options": [
+      "Water and salt",
+      "Sugar and milk",
+      "Clay and vinegar",
+      "Alcohol and oil"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA DM Hazara (20-07-2025) #18 tests that normal saline used for cleaning wounds is water and salt."
+  },
+  {
+    "id": "c4_science_ch9_10_q293",
+    "qNum": 293,
+    "question": "When giving first aid to a minor bleeding cut, which order of steps is safest?",
+    "options": [
+      "Use tweezers to cut the bandage → leave wound dirty",
+      "Seal with glue → wipe with dry sand → apply cold pack",
+      "Apply medical tape first → clean with alcohol on top",
+      "Clean the wound with cotton & alcohol → cover with gauze/bandage → secure with medical tape"
+    ],
+    "answerIndex": 3,
+    "reason": "Wounds must always be cleaned first (cotton & alcohol), then covered (gauze/bandage) and secured (medical tape) (p. 122)."
+  },
+  {
+    "id": "c4_science_ch9_10_q294",
+    "qNum": 294,
+    "question": "A child gets a tiny thorn stuck in a finger while gardening. Which First Aid Box tool is specifically designed to remove it?",
+    "options": [
+      "Scissors",
+      "Gauze",
+      "Tweezers",
+      "Instant cold pack"
+    ],
+    "answerIndex": 2,
+    "reason": "Tweezers are included in the First Aid Box specifically to pick out pieces of glass, thorns, and gravel (p. 122)."
+  },
+  {
+    "id": "c4_science_ch9_10_q295",
+    "qNum": 295,
+    "question": "Which item is used to reduce inflamation as a first aid?",
+    "options": [
+      "medical tape",
+      "tweezer",
+      "thermometer",
+      "instant cold pack"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Exercise Q1.v (p. 125): an instant cold pack reduces inflammation and pain as first aid."
+  },
+  {
+    "id": "c4_science_ch9_10_q296",
+    "qNum": 296,
+    "question": "How is an instant cold pack activated so that it cools down like ice?",
+    "options": [
+      "By shaking it",
+      "By cutting it with scissors",
+      "By heating it over a flame",
+      "By soaking it in alcohol"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 122 explains that an instant cold pack cools like ice on shaking, reducing inflammation and pain."
+  },
+  {
+    "id": "c4_science_ch9_10_q297",
+    "qNum": 297,
+    "question": "What is the purpose of medicines and antiseptic cream in a First Aid Box?",
+    "options": [
+      "To cut cloth bandages",
+      "To hold gauze strips onto skin",
+      "To measure blood pressure",
+      "To relieve pain, reduce inflammation, and treat minor injuries"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 122 states that medicines and antiseptic creams relieve pain, inflammation, and minor injuries."
+  },
+  {
+    "id": "c4_science_ch9_10_q298",
+    "qNum": 298,
+    "question": "Why is a thermometer kept inside a First Aid Box?",
+    "options": [
+      "To stop bleeding directly",
+      "To measure a patient's body temperature",
+      "To cool an injured joint",
+      "To pick thorns from skin"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 122 includes a thermometer in the First Aid Box for measuring body temperature."
+  },
+  {
+    "id": "c4_science_ch9_10_q299",
+    "qNum": 299,
+    "question": "Which of the following is NOT one of the nine standard First Aid Box items listed on pages 121– 122?",
+    "options": [
+      "Gauzes",
+      "Paper cutter",
+      "Instant cold pack",
+      "Antiseptic cream"
+    ],
+    "answerIndex": 1,
+    "reason": "A paper cutter is a craft tool (p. 115), not a First Aid Box item (pp. 121–122)."
+  },
+  {
+    "id": "c4_science_ch9_10_q300",
+    "qNum": 300,
+    "question": "In addition to the 9 written items, which wound-cleaning item is shown in the First Aid Box diagram on page 122?",
+    "options": [
+      "Swabs",
+      "Hammer",
+      "Roller",
+      "Envelope"
+    ],
+    "answerIndex": 0,
+    "reason": "The First Aid Box illustration on page 122 also depicts swabs alongside cotton, alcohol, gauzes, and bandages."
+  },
+  {
+    "id": "c4_science_ch9_10_q301",
+    "qNum": 301,
+    "question": "Which TWO First Aid Box items listed on page 122 help relieve pain and inflammation?",
+    "options": [
+      "Medical tape and handbook",
+      "Thermometer and cotton",
+      "Tweezers and scissors",
+      "Instant cold pack and medicines/antiseptic creams"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 122 lists both medicines/antiseptic creams (relieve pain, inflammation, minor injuries) and instant cold pack (reduces inflammation and pain)."
+  },
+  {
+    "id": "c4_science_ch9_10_q302",
+    "qNum": 302,
+    "question": "A student twists an ankle on the playground and it starts swelling painfully. Which First Aid Box item should be applied immediately?",
+    "options": [
+      "Alcohol swab",
+      "Tweezers",
+      "Instant cold pack",
+      "Medical tape alone"
+    ],
+    "answerIndex": 2,
+    "reason": "An instant cold pack cools like ice when shaken and immediately reduces swelling (inflammation) and pain (p. 122)."
+  },
+  {
+    "id": "c4_science_ch9_10_q303",
+    "qNum": 303,
+    "question": "Activity 10.13 encourages students to assemble a First Aid Box at home so that:",
+    "options": [
+      "No one ever needs to visit a hospital",
+      "Basic emergency care items are immediately available for minor injuries before reaching a doctor",
+      "It can be used as a craft box for paper boats",
+      "It replaces drinking water"
+    ],
+    "answerIndex": 1,
+    "reason": "Having a stocked First Aid Box at home provides immediate temporary relief for minor injuries (pp. 121– 122)."
+  },
+  {
+    "id": "c4_science_ch9_10_q304",
+    "qNum": 304,
+    "question": "Clinical thermometer is used to:",
+    "options": [
+      "make shapes",
+      "measure inflamation in the body",
+      "check fever",
+      "measure blood pressure"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Exercise Q1.i (p. 125): a clinical thermometer is used to check fever (measure body temperature)."
+  },
+  {
+    "id": "c4_science_ch9_10_q305",
+    "qNum": 305,
+    "question": "When a doctor says that a person has 100°F fever, what does it mean?",
+    "options": [
+      "The person has zero fever",
+      "The person's blood pressure is 100",
+      "The person's body temperature is below normal",
+      "The person's body temperature is 100°F, which is 1.4°F above the normal 98.6°F"
+    ],
+    "answerIndex": 3,
+    "reason": "Normal body temperature is 98.6°F; a reading of 100°F is 1.4°F above normal, meaning the person has a fever (p. 123)."
+  },
+  {
+    "id": "c4_science_ch9_10_q306",
+    "qNum": 306,
+    "question": "Why a clinical thermometer is given jerks for a few times before using it?",
+    "options": [
+      "To warm up the glass tube",
+      "To sterilize the thermometer",
+      "To bring the mercury or alcohol thread down back into the bulb before taking a new reading",
+      "To switch on the digital screen"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 10.15 (p. 123) & Q2.iv (p. 126): giving a few jerks lowers the mercury/alcohol column back into the bulb."
+  },
+  {
+    "id": "c4_science_ch9_10_q307",
+    "qNum": 307,
+    "question": "Which two devices are mentioned on page 123 for measuring human body temperature?",
+    "options": [
+      "Clinical/digital thermometer and thermal strips",
+      "Ruler and compass",
+      "Anemometer and wind vane",
+      "Blood pressure cuff and tweezers"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 123 teaches measuring body temperature using thermal strips (Activity 10.14) and clinical/digital thermometers (Activity 10.15)."
+  },
+  {
+    "id": "c4_science_ch9_10_q308",
+    "qNum": 308,
+    "question": "What is the normal human body temperature according to 'Do you know?' and the Glossary?",
+    "options": [
+      "98.6°F",
+      "120°F",
+      "100°F",
+      "96.8°F"
+    ],
+    "answerIndex": 0,
+    "reason": "Normal human body temperature is 98.6°F; a temperature above 98.6°F is called fever (pp. 123, 128)."
+  },
+  {
+    "id": "c4_science_ch9_10_q309",
+    "qNum": 309,
+    "question": "For which type of clinical thermometer is giving jerks before use NOT needed?",
+    "options": [
+      "Mercury clinical thermometer",
+      "Alcohol clinical thermometer",
+      "Glass liquid-in-tube thermometer",
+      "Digital thermometer"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 10.15 (p. 123) notes that jerking lowers mercury/alcohol into the bulb and is NOT needed for a digital thermometer."
+  },
+  {
+    "id": "c4_science_ch9_10_q310",
+    "qNum": 310,
+    "question": "In Activity 10.14, where is a thermal strip placed and for how long?",
+    "options": [
+      "Wrapped around the upper arm for 5 minutes",
+      "Held in the hand for 5 seconds",
+      "Pressed on the forehead for 1 minute",
+      "Placed under the tongue for 10 minutes"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 10.14 (p. 123) instructs pressing the thermal strip on the forehead for 1 minute, then reading the scale."
+  },
+  {
+    "id": "c4_science_ch9_10_q311",
+    "qNum": 311,
+    "question": "In Activity 10.15, how long should a clinical thermometer be kept under the armpit before reading?",
+    "options": [
+      "1 hour",
+      "1 minute",
+      "10 seconds",
+      "15 minutes"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.15 (p. 123) specifies keeping the thermometer under the armpit for 1 minute."
+  },
+  {
+    "id": "c4_science_ch9_10_q312",
+    "qNum": 312,
+    "question": "Besides the armpit, where else can a doctor place a clinical thermometer to measure body temperature directly?",
+    "options": [
+      "Under the tongue",
+      "On the knee",
+      "Behind the ear only",
+      "On top of the shoe"
+    ],
+    "answerIndex": 0,
+    "reason": "Interesting Information (p. 123) notes that a doctor can measure temperature by putting the thermometer under the tongue."
+  },
+  {
+    "id": "c4_science_ch9_10_q313",
+    "qNum": 313,
+    "question": "How much is added to an armpit thermometer reading to find the internal body temperature?",
+    "options": [
+      "10°F",
+      "0.1°F",
+      "5°F",
+      "1°F"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 10.15 (p. 123) states to add 1 (°F) to the armpit reading to get internal body temperature."
+  },
+  {
+    "id": "c4_science_ch9_10_q314",
+    "qNum": 314,
+    "question": "In ETEA General Science past papers, how is 'fever' medically classified?",
+    "options": [
+      "A type of bandage",
+      "A geometric shape",
+      "A symptom",
+      "A blood pressure unit"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA CT Mardan (08-07-2025) #48 tests that fever is classified as a symptom."
+  },
+  {
+    "id": "c4_science_ch9_10_q315",
+    "qNum": 315,
+    "question": "If a clinical thermometer placed under a child's armpit reads 99°F, what is the child's estimated internal body temperature?",
+    "options": [
+      "98°F (subtract 1°F)",
+      "100°F (add 1°F to the armpit reading)",
+      "99°F (no change)",
+      "102°F (add 3°F)"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.15 (p. 123) states to add 1°F to an armpit reading to obtain internal body temperature (99 + 1 = 100°F)."
+  },
+  {
+    "id": "c4_science_ch9_10_q316",
+    "qNum": 316,
+    "question": "What must be done to the bulb of a clinical thermometer BEFORE placing it on a patient?",
+    "options": [
+      "Sterilize (clean) the bulb",
+      "Dip the bulb in glue",
+      "Shake it for 10 minutes",
+      "Wrap the bulb in cardboard"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.15 (p. 123) begins by sterilizing the thermometer bulb before use."
+  },
+  {
+    "id": "c4_science_ch9_10_q317",
+    "qNum": 317,
+    "question": "A student's armpit thermometer reads 97.6°F. After adding 1°F for internal temperature, does the student have a fever?",
+    "options": [
+      "No; normal temperature is 105°F",
+      "Yes; 98.6°F is a high fever",
+      "Yes; it is 100°F",
+      "No; 97.6°F + 1°F = 98.6°F, which is normal body temperature"
+    ],
+    "answerIndex": 3,
+    "reason": "97.6°F + 1°F = 98.6°F, which equals normal human body temperature (no fever) (p. 123)."
+  },
+  {
+    "id": "c4_science_ch9_10_q318",
+    "qNum": 318,
+    "question": "According to the textbook Glossary, what is fever?",
+    "options": [
+      "Blood pressure equal to 120/80 mm Hg",
+      "Normal body temperature of 98.6°F",
+      "Human body temperature above the normal 98.6°F",
+      "Any temperature below 95°F"
+    ],
+    "answerIndex": 2,
+    "reason": "The Glossary (p. 128) & p. 123 define fever as body temperature rising above normal (98.6°F)."
+  },
+  {
+    "id": "c4_science_ch9_10_q319",
+    "qNum": 319,
+    "question": "Why is a digital clinical thermometer often easier and safer for children to use than a glass mercury thermometer?",
+    "options": [
+      "It never touches the skin",
+      "It gives a direct numeric readout, requires no jerking, and contains no breakable glass or toxic mercury",
+      "It does not need batteries",
+      "It measures blood pressure at the same time"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.15 (p. 123) notes digital thermometers do not need jerking and display readings directly."
+  },
+  {
+    "id": "c4_science_ch9_10_q320",
+    "qNum": 320,
+    "question": "What time duration is common to BOTH Activity 10.14 (forehead thermal strip) and Activity 10.15 (armpit clinical thermometer)?",
+    "options": [
+      "1 minute",
+      "10 minutes",
+      "10 seconds",
+      "5 minutes"
+    ],
+    "answerIndex": 0,
+    "reason": "Both the forehead thermal strip (Activity 10.14) and the armpit clinical thermometer (Activity 10.15) are held in place for 1 minute (p. 123)."
+  },
+  {
+    "id": "c4_science_ch9_10_q321",
+    "qNum": 321,
+    "question": "The blood pressure 160/100 is:",
+    "options": [
+      "low blood pressure",
+      "high blood pressure",
+      "normal blood pressure",
+      "not possible"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.vi (p. 125): since normal BP is 120/80 mm Hg, 160/100 is high blood pressure."
+  },
+  {
+    "id": "c4_science_ch9_10_q322",
+    "qNum": 322,
+    "question": "What is the normal human blood pressure limit stated on page 124?",
+    "options": [
+      "98.6/70 mm Hg",
+      "80/120 mm Hg",
+      "120/80 mm Hg",
+      "160/100 mm Hg"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 124 gives 120/80 mm Hg as the normal human blood pressure limit."
+  },
+  {
+    "id": "c4_science_ch9_10_q323",
+    "qNum": 323,
+    "question": "According to 'Do you know?' on page 124, what is blood pressure?",
+    "options": [
+      "The speed of breathing per minute",
+      "The pressure of blood on our blood vessels",
+      "The temperature of blood in °F",
+      "The weight of the heart in grams"
+    ],
+    "answerIndex": 1,
+    "reason": "Do you know? (p. 124) verbatim: 'Pressure of blood on our vessels is called blood pressure.'"
+  },
+  {
+    "id": "c4_science_ch9_10_q324",
+    "qNum": 324,
+    "question": "Which instrument is used to measure human blood pressure?",
+    "options": [
+      "Clinical thermometer",
+      "Thermal strip",
+      "Anemometer",
+      "Blood pressure apparatus (sphygmomanometer) or digital blood pressure monitor"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 124 teaches measuring blood pressure with a blood pressure apparatus (sphygmomanometer) or digital blood pressure monitor."
+  },
+  {
+    "id": "c4_science_ch9_10_q325",
+    "qNum": 325,
+    "question": "What is the FIRST step when measuring blood pressure with a digital blood pressure monitor?",
+    "options": [
+      "Shake the monitor like a thermometer",
+      "Record the reading before turning it ON",
+      "Press the exhaust button immediately",
+      "Put (wrap) the cuff around the patient's arm"
+    ],
+    "answerIndex": 3,
+    "reason": "Step 1 (p. 124): put the cuff on the arm, then push the ON button."
+  },
+  {
+    "id": "c4_science_ch9_10_q326",
+    "qNum": 326,
+    "question": "After wrapping the cuff on the arm and pushing the ON button on a digital blood pressure monitor, what happens next?",
+    "options": [
+      "An alarm rings 10 minutes later",
+      "The cuff tears open",
+      "The cuff inflates automatically and the blood pressure reading appears on the display",
+      "Mercury rises in a glass tube"
+    ],
+    "answerIndex": 2,
+    "reason": "Steps 2–3 (p. 124): pushing ON inflates the cuff and displays the blood pressure reading."
+  },
+  {
+    "id": "c4_science_ch9_10_q327",
+    "qNum": 327,
+    "question": "What is the function of the EXHAUST button on a digital blood pressure monitor after reading the display?",
+    "options": [
+      "It turns the monitor ON",
+      "It releases air from the cuff so the cuff can be removed",
+      "It increases pressure in the cuff",
+      "It deletes the patient's medical history"
+    ],
+    "answerIndex": 1,
+    "reason": "Step 5 (p. 124): push the exhaust button to release air from the cuff and remove it, then record the patient's BP."
+  },
+  {
+    "id": "c4_science_ch9_10_q328",
+    "qNum": 328,
+    "question": "What is the FINAL step (Step 6) in the textbook's digital blood pressure measurement procedure?",
+    "options": [
+      "Record the patient's blood pressure",
+      "Sterilize the arm with glue",
+      "Shake the cuff",
+      "Wrap the cuff tighter"
+    ],
+    "answerIndex": 0,
+    "reason": "Step 6 (p. 124) concludes the procedure by recording the patient's blood pressure."
+  },
+  {
+    "id": "c4_science_ch9_10_q329",
+    "qNum": 329,
+    "question": "In what unit is normal human blood pressure (120/80) expressed on page 124?",
+    "options": [
+      "grams",
+      "°F (degrees Fahrenheit)",
+      "km/h",
+      "mm Hg (millimetres of mercury)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 124 expresses normal blood pressure as 120/80 mm Hg."
+  },
+  {
+    "id": "c4_science_ch9_10_q330",
+    "qNum": 330,
+    "question": "If a person's blood pressure reads 90/60 mm Hg (well below the normal 120/80 mm Hg), how is it classified?",
+    "options": [
+      "High blood pressure",
+      "Normal blood pressure",
+      "Low blood pressure",
+      "Fever"
+    ],
+    "answerIndex": 2,
+    "reason": "Readings well below 120/80 mm Hg indicate low blood pressure, whereas readings like 160/100 indicate high blood pressure (pp. 124–125)."
+  },
+  {
+    "id": "c4_science_ch9_10_q331",
+    "qNum": 331,
+    "question": "Besides systolic and diastolic blood pressure (e.g., 120/80), what extra measurement is shown on the digital blood pressure monitor screens on page 124?",
+    "options": [
+      "Wind speed",
+      "Pulse rate (e.g., 70 or 85)",
+      "Number of corners",
+      "Body temperature in °F"
+    ],
+    "answerIndex": 1,
+    "reason": "Both digital BP monitor images on page 124 display systolic, diastolic, and pulse readings (120/80 pulse 70; 130/89 pulse 85)."
+  },
+  {
+    "id": "c4_science_ch9_10_q332",
+    "qNum": 332,
+    "question": "Which pair correctly matches the medical instrument with what it measures?",
+    "options": [
+      "Clinical thermometer → body temperature; Digital BP monitor → blood pressure",
+      "Instant cold pack → body temperature; Gauze → blood pressure",
+      "Clinical thermometer → blood pressure; Thermal strip → pulse",
+      "Digital BP monitor → fever; Tweezers → blood pressure"
+    ],
+    "answerIndex": 0,
+    "reason": "Clinical thermometers/thermal strips measure body temperature (p. 123), while BP monitors measure blood pressure (p. 124)."
+  },
+  {
+    "id": "c4_science_ch9_10_q333",
+    "qNum": 333,
+    "question": "The bottom photograph on page 124 shows a digital monitor reading of 130/89 mm Hg (pulse 85). Compared with the normal limit of 120/80 mm Hg, 130/89 is:",
+    "options": [
+      "Far below normal",
+      "Equal to normal body temperature",
+      "An impossible reading",
+      "Slightly above the normal blood pressure limit"
+    ],
+    "answerIndex": 3,
+    "reason": "130/89 mm Hg exceeds the normal 120/80 mm Hg limit stated on page 124."
+  }
+]

@@ -91,6 +91,12 @@
               "title": "Chapter 7: Earth and its Resources & Chapter 8: Earth’s Weather and Climate",
               "file": "data/class4/science/ch7-8.json",
               "count": 198
+            },
+            {
+              "id": "c4_science_ch9_10",
+              "title": "Chapter 9: Earth in the Solar System & Chapter 10: Technology in Everyday Life",
+              "file": "data/class4/science/ch9-10.json",
+              "count": 333
             }
           ]
         }
