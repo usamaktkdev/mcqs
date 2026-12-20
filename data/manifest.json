@@ -133,6 +133,12 @@
               "title": "Chapter 7: Electricity and Magnetism & Chapter 8: Structure of the Earth",
               "file": "data/class5/science/ch7-8.json",
               "count": 349
+            },
+            {
+              "id": "c5_science_ch9_10",
+              "title": "Chapter 9: Space and Satellites & Chapter 10: Technology in Everyday Life",
+              "file": "data/class5/science/ch9-10.json",
+              "count": 350
             }
           ]
         }

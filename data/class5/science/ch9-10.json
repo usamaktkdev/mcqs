@@ -1,0 +1,4552 @@
+[
+  {
+    "id": "c5_science_ch9_10_q1",
+    "qNum": 1,
+    "question": "Countless shining lights seen at night on the sky are:",
+    "options": [
+      "stars",
+      "moons",
+      "planets",
+      "different heavenly bodies"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Exercise Q1.i (p. 132) & p. 124: Night-sky lights include galaxies, stars, planets, Moon, and other heavenly bodies."
+  },
+  {
+    "id": "c5_science_ch9_10_q2",
+    "qNum": 2,
+    "question": "What is the significance of a space suit for astronauts?",
+    "options": [
+      "It transmits TV channels directly",
+      "It makes astronauts heavier than a rocket",
+      "It helps astronauts swim in oceans",
+      "It supplies oxygen, maintains air pressure, and protects against extreme space temperatures and radiation"
+    ],
+    "answerIndex": 3,
+    "reason": "A space suit provides breathable oxygen, air pressure, thermal regulation, and protection in vacuum (pp. 123, 132)."
+  },
+  {
+    "id": "c5_science_ch9_10_q3",
+    "qNum": 3,
+    "question": "Why do the stars appear to twinkle when viewed from the Earth's surface?",
+    "options": [
+      "Because starlight bends continuously as it passes through moving layers of Earth's atmosphere",
+      "Because stars turn on and off every second",
+      "Because stars orbit the Moon",
+      "Because satellites block them"
+    ],
+    "answerIndex": 0,
+    "reason": "Refraction of starlight through moving layers of Earth's atmosphere causes stars to appear to twinkle (p. 123)."
+  },
+  {
+    "id": "c5_science_ch9_10_q4",
+    "qNum": 4,
+    "question": "Why and how is a spacewalk performed by astronauts?",
+    "options": [
+      "Astronauts go outside the spacecraft wearing tethered pressurized space suits to repair equipment or conduct space experiments",
+      "Astronauts jump from Earth into orbit",
+      "Astronauts float freely without oxygen",
+      "Astronauts walk on clouds without helmets"
+    ],
+    "answerIndex": 0,
+    "reason": "Spacewalks (EVAs) allow astronauts in tethered space suits to repair spacecraft/ISS and perform experiments outside (p. 123)."
+  },
+  {
+    "id": "c5_science_ch9_10_q5",
+    "qNum": 5,
+    "question": "In the space scene photograph on page 124, which group of objects is shown?",
+    "options": [
+      "Only clay, sand, and silt",
+      "Only rivers, deserts, and forests",
+      "Only submarines and ships",
+      "Earth/Moon, a galaxy/stars, a space shuttle, the International Space Station, and an artificial satellite"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 124 depicts heavenly bodies (planet/Moon, galaxy/stars) alongside a space shuttle, space station, and artificial satellite."
+  },
+  {
+    "id": "c5_science_ch9_10_q6",
+    "qNum": 6,
+    "question": "Why would an astronaut NOT survive outside a spacecraft without a space suit?",
+    "options": [
+      "Space has too much rain",
+      "Space has too much oxygen",
+      "Space has no breathable air/pressure and has extreme heat and cold",
+      "Space has strong ocean waves"
+    ],
+    "answerIndex": 2,
+    "reason": "Space is a vacuum with no air/pressure and extreme temperatures, requiring a protective space suit (pp. 123, 132)."
+  },
+  {
+    "id": "c5_science_ch9_10_q7",
+    "qNum": 7,
+    "question": "If an astronaut looks at stars from outer space (above Earth's atmosphere), how do the stars appear?",
+    "options": [
+      "They are completely invisible",
+      "They shine steadily without twinkling",
+      "They look green",
+      "They twinkle ten times faster"
+    ],
+    "answerIndex": 1,
+    "reason": "Without Earth's turbulent atmosphere to refract their light, stars shine steadily in space (p. 123)."
+  },
+  {
+    "id": "c5_science_ch9_10_q8",
+    "qNum": 8,
+    "question": "Why are astronauts secured by a safety tether during a spacewalk?",
+    "options": [
+      "To stop them from drifting away into space in the gravity-free environment",
+      "To measure Earth's diameter",
+      "To pull the Moon closer",
+      "To charge the space shuttle battery"
+    ],
+    "answerIndex": 0,
+    "reason": "A tether keeps spacewalking astronauts attached to the spacecraft so they do not drift away (p. 123)."
+  },
+  {
+    "id": "c5_science_ch9_10_q9",
+    "qNum": 9,
+    "question": "Which of the objects shown in the page 124 space scene is a HUMAN-MADE object rather than a natural heavenly body?",
+    "options": [
+      "Galaxy",
+      "Star",
+      "Moon",
+      "Space shuttle"
+    ],
+    "answerIndex": 3,
+    "reason": "A space shuttle is human-made, whereas galaxies, stars, and the Moon are natural heavenly bodies (p. 124)."
+  },
+  {
+    "id": "c5_science_ch9_10_q10",
+    "qNum": 10,
+    "question": "All heavenly bodies — galaxies, stars, planets, and moons — together with the vast space around us are collectively known as the:",
+    "options": [
+      "Geostationary orbit",
+      "Solar wind",
+      "Universe",
+      "Atmosphere"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 124 states that all heavenly bodies are part of the vast space collectively known as the universe."
+  },
+  {
+    "id": "c5_science_ch9_10_q11",
+    "qNum": 11,
+    "question": "According to Key Point 1, what is 'space'?",
+    "options": [
+      "Only the interior of the Sun",
+      "The unlimited expanse in which all heavenly bodies such as Moon, Earth, Sun, stars, and galaxies are located",
+      "Only the thin layer of air around Earth",
+      "The distance between two continents"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 1 (p. 131) defines space as the unlimited expanse containing all heavenly bodies."
+  },
+  {
+    "id": "c5_science_ch9_10_q12",
+    "qNum": 12,
+    "question": "Which of the following is NOT a function of an astronaut's space suit?",
+    "options": [
+      "Generating gravity inside the helmet",
+      "Supplying oxygen for breathing",
+      "Maintaining safe air pressure",
+      "Protecting from extreme temperatures"
+    ],
+    "answerIndex": 0,
+    "reason": "Space suits provide oxygen, pressure, and temperature/radiation protection, not gravity (pp. 123, 132)."
+  },
+  {
+    "id": "c5_science_ch9_10_q13",
+    "qNum": 13,
+    "question": "Why do distant stars twinkle noticeably from Earth while the Moon does not?",
+    "options": [
+      "Stars are closer than the Moon",
+      "The Moon is inside Earth's crust",
+      "The Moon has no light at all",
+      "Stars act as tiny point sources easily disturbed by Earth's atmosphere, unlike the much closer, wider Moon"
+    ],
+    "answerIndex": 3,
+    "reason": "Atmospheric turbulence strongly bends light from point-like distant stars, making them twinkle (p. 123)."
+  },
+  {
+    "id": "c5_science_ch9_10_q14",
+    "qNum": 14,
+    "question": "When a solar panel or external camera on the ISS needs repair, how do astronauts fix it?",
+    "options": [
+      "By using a plumb line from Earth",
+      "By bringing the ISS down to Earth's ocean",
+      "By performing a spacewalk outside the station in space suits",
+      "By sending a bird into orbit"
+    ],
+    "answerIndex": 2,
+    "reason": "Astronauts perform spacewalks to repair external spacecraft or station components (p. 123)."
+  },
+  {
+    "id": "c5_science_ch9_10_q15",
+    "qNum": 15,
+    "question": "Scientifically, the countless tiny lights seen on a clear night sky include all of the following EXCEPT:",
+    "options": [
+      "Galaxies and stars",
+      "Underground rocks",
+      "Planets and the Moon",
+      "Other heavenly bodies"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 124 states night-sky lights include galaxies, stars, planets, Moon, and other heavenly bodies."
+  },
+  {
+    "id": "c5_science_ch9_10_q16",
+    "qNum": 16,
+    "question": "The first artificial satellite was sent into space in:",
+    "options": [
+      "1945",
+      "1957",
+      "1969",
+      "1973"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.v (p. 132) & p. 124: Sputnik-1 was launched on October 4, 1957."
+  },
+  {
+    "id": "c5_science_ch9_10_q17",
+    "qNum": 17,
+    "question": "What was the name of the first artificial satellite ever launched into Earth's orbit?",
+    "options": [
+      "Curiosity",
+      "Explorer-1",
+      "Apollo-11",
+      "Sputnik-1"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 124 & p. 130: The Soviet Union launched the first artificial satellite, Sputnik-1, on October 4, 1957."
+  },
+  {
+    "id": "c5_science_ch9_10_q18",
+    "qNum": 18,
+    "question": "Which invention made it possible for humans to travel beyond Earth's atmosphere into vast space?",
+    "options": [
+      "Spirit level",
+      "Magnetic compass",
+      "Rocket",
+      "Steam engine"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 124 states: 'The invention of rocket made it possible to travel beyond our atmosphere into the vast space.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q19",
+    "qNum": 19,
+    "question": "On what exact date did the space age begin with the launch of Sputnik-1?",
+    "options": [
+      "April 12, 1961",
+      "October 4, 1957",
+      "July 20, 1969",
+      "November 3, 1957"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 124 & Milestone #1 (p. 130): The space age began on October 4, 1957."
+  },
+  {
+    "id": "c5_science_ch9_10_q20",
+    "qNum": 20,
+    "question": "Which one of the following statements is correct regarding Sputnik-1?",
+    "options": [
+      "It was the first artificial satellite launched into Earth's orbit",
+      "It was a Russian space station orbiting for 15 years",
+      "It was a manned rocket that landed on the Moon",
+      "It was a Mars robotic rover"
+    ],
+    "answerIndex": 0,
+    "reason": "Past paper PST Bannu/DIK (10-05-2025) #35 & p. 124: Sputnik-1 was the first satellite launched into Earth's orbit."
+  },
+  {
+    "id": "c5_science_ch9_10_q21",
+    "qNum": 21,
+    "question": "Which country launched Sputnik-1 into Earth's orbit in 1957?",
+    "options": [
+      "United States",
+      "Japan",
+      "Canada",
+      "Soviet Union"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 124 states the Soviet Union launched Sputnik-1 on October 4, 1957."
+  },
+  {
+    "id": "c5_science_ch9_10_q22",
+    "qNum": 22,
+    "question": "Why was the invention of the rocket essential for space exploration?",
+    "options": [
+      "It replaced the Moon's orbit",
+      "It generated oxygen inside space",
+      "It provided enough thrust to overcome Earth's gravity and enter space",
+      "It cooled the outer atmosphere"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 124: Rockets enabled spacecraft to overcome Earth's gravitational pull and reach outer space."
+  },
+  {
+    "id": "c5_science_ch9_10_q23",
+    "qNum": 23,
+    "question": "How many years elapsed between the launch of Sputnik-1 (1957) and the first human Moon landing (1969)?",
+    "options": [
+      "41 years",
+      "12 years",
+      "4 years",
+      "20 years"
+    ],
+    "answerIndex": 1,
+    "reason": "1969 − 1957 = 12 years (pp. 124–125, 130)."
+  },
+  {
+    "id": "c5_science_ch9_10_q24",
+    "qNum": 24,
+    "question": "According to page 124, what major tasks do spacecraft launched since 1957 perform?",
+    "options": [
+      "Monitoring weather, long-range radio/TV transmission, precise navigation, and exploring Earth resources",
+      "Only making bricks and glass",
+      "Stopping Earth's rotation",
+      "Changing ocean water into fresh water"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 124 lists weather monitoring, radio/TV transmission, precise navigation, and Earth resource exploration."
+  },
+  {
+    "id": "c5_science_ch9_10_q25",
+    "qNum": 25,
+    "question": "Through space exploration, scientists also learned how our ___ and ___ came into existence.",
+    "options": [
+      "Glass and pottery",
+      "Switches and fuses",
+      "Oceans and bricks",
+      "Earth and solar system"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 124 states space exploration helped us know how our Earth and solar system came into existence."
+  },
+  {
+    "id": "c5_science_ch9_10_q26",
+    "qNum": 26,
+    "question": "Which spacecraft was launched by the United States on January 31, 1958 to explore the Van Allen radiation belt?",
+    "options": [
+      "MIR",
+      "Sputnik-1",
+      "Explorer-1",
+      "Apollo-11"
+    ],
+    "answerIndex": 2,
+    "reason": "Milestone #2 (p. 130): On January 31, 1958, the United States launched Explorer-1 to explore the Van Allen radiation belt."
+  },
+  {
+    "id": "c5_science_ch9_10_q27",
+    "qNum": 27,
+    "question": "Which country launched Sputnik-1, marking the start of the Space Age on 4th October 1957?",
+    "options": [
+      "United States of America",
+      "Soviet Union (Russia)",
+      "Japan",
+      "Canada"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 124 & 130: The Soviet Union launched Sputnik-1 on 4th October 1957."
+  },
+  {
+    "id": "c5_science_ch9_10_q28",
+    "qNum": 28,
+    "question": "First man to step on the Moon?",
+    "options": [
+      "Edwin Aldrin",
+      "Neil Armstrong",
+      "Yuri Gagrin",
+      "Alan Shapard"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.iii (p. 132): Neil Armstrong stepped onto the Moon on 20th July, 1969 (printed spelling 'Gagrin'/'Shapard' preserved verbatim)."
+  },
+  {
+    "id": "c5_science_ch9_10_q29",
+    "qNum": 29,
+    "question": "MIR, the Russian Space Station, orbited the Earth for how many years?",
+    "options": [
+      "15 years",
+      "25 years",
+      "5 years",
+      "10 years"
+    ],
+    "answerIndex": 0,
+    "reason": "Past paper PST Malakand Ph. 2 (2025) #81 & p. 125: MIR orbited the Earth for 15 years."
+  },
+  {
+    "id": "c5_science_ch9_10_q30",
+    "qNum": 30,
+    "question": "At what approximate height above the Earth did the Russian space station MIR orbit?",
+    "options": [
+      "100 km",
+      "400 km",
+      "300 km",
+      "36,000 km"
+    ],
+    "answerIndex": 2,
+    "reason": "For your information! (p. 125): MIR orbited Earth for 15 years at a height of 300 km."
+  },
+  {
+    "id": "c5_science_ch9_10_q31",
+    "qNum": 31,
+    "question": "What does NASA stand for?",
+    "options": [
+      "North American Satellite Agency",
+      "National Aeronautics and Space Administration",
+      "National Aviation and Solar Authority",
+      "National Association of Space Astronomers"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 123 & 125: NASA = National Aeronautics and Space Administration."
+  },
+  {
+    "id": "c5_science_ch9_10_q32",
+    "qNum": 32,
+    "question": "NASA is an agency of which country, and what are its two main responsibilities?",
+    "options": [
+      "America (USA); space exploration and aviation",
+      "China; railway transport",
+      "Russia; weather and farming",
+      "Japan; ocean exploration only"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 125 & 131 state NASA is an American agency responsible for space exploration and aviation."
+  },
+  {
+    "id": "c5_science_ch9_10_q33",
+    "qNum": 33,
+    "question": "On what exact date did humans first step onto the Moon?",
+    "options": [
+      "October 4, 1957",
+      "April 12, 1961",
+      "November 20, 1998",
+      "20th July, 1969"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 125 & Milestone #4 (p. 130): Man stepped onto the Moon on 20th July, 1969 (Apollo-11)."
+  },
+  {
+    "id": "c5_science_ch9_10_q34",
+    "qNum": 34,
+    "question": "Which NASA space mission carried Neil Armstrong to the Moon on July 20, 1969?",
+    "options": [
+      "Explorer-1",
+      "Curiosity",
+      "Apollo-11",
+      "Sputnik-1"
+    ],
+    "answerIndex": 2,
+    "reason": "Milestone #4 (p. 130): Neil Armstrong walked on the Moon in the Apollo-11 mission."
+  },
+  {
+    "id": "c5_science_ch9_10_q35",
+    "qNum": 35,
+    "question": "What does the acronym NASA stand for?",
+    "options": [
+      "National Aviation and Science Authority",
+      "National Aeronautics and Space Administration",
+      "National Astronomy and Satellite Agency",
+      "North American Space Association"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 125: NASA stands for National Aeronautics and Space Administration (USA)."
+  },
+  {
+    "id": "c5_science_ch9_10_q36",
+    "qNum": 36,
+    "question": "Which country operated the MIR space station where scientists performed many fascinating experiments?",
+    "options": [
+      "Russia",
+      "Japan",
+      "Canada",
+      "Germany"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 125 identifies MIR as the Russian Space Station (also ETEA CT Malakand Ph. 1 2025 #46: first idea of space station by Russians)."
+  },
+  {
+    "id": "c5_science_ch9_10_q37",
+    "qNum": 37,
+    "question": "Who was the first human to enter space (1961) as opposed to the first man to walk on the Moon (1969)?",
+    "options": [
+      "Edwin Aldrin (first in space); Alan Shepard (first on Moon)",
+      "Both were Yuri Gagarin",
+      "Neil Armstrong (first in space); Yuri Gagarin (first on Moon)",
+      "Yuri Gagarin (first in space); Neil Armstrong (first on Moon)"
+    ],
+    "answerIndex": 3,
+    "reason": "Yuri Gagarin entered space on April 12, 1961; Neil Armstrong walked on the Moon on July 20, 1969 (p. 130)."
+  },
+  {
+    "id": "c5_science_ch9_10_q38",
+    "qNum": 38,
+    "question": "Besides the Moon landing and ISS, how does NASA investigate other planets of the solar system?",
+    "options": [
+      "By launching wooden gliders",
+      "By using a spirit level from Earth",
+      "By sending spacecraft equipped with instruments and devices that send back environmental information",
+      "By drilling through Earth's core"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 125 explains NASA sends spacecraft with instruments to other planets to send back information about their environment."
+  },
+  {
+    "id": "c5_science_ch9_10_q39",
+    "qNum": 39,
+    "question": "At approximately what height above Earth did the Russian space station MIR orbit for 15 years?",
+    "options": [
+      "36,000 km",
+      "300 km",
+      "20,200 km",
+      "1,470 km"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 125: MIR, the Russian space station, orbited Earth at a height of about 300 km for 15 years."
+  },
+  {
+    "id": "c5_science_ch9_10_q40",
+    "qNum": 40,
+    "question": "Which living creature was carried into space aboard Sputnik-2 on 3rd November 1957?",
+    "options": [
+      "A dog",
+      "A mouse",
+      "A cat",
+      "A monkey"
+    ],
+    "answerIndex": 0,
+    "reason": "Interesting information (p. 126): Soviet Union sent Sputnik-2 on 3rd November 1957 carrying the first living thing, a dog."
+  },
+  {
+    "id": "c5_science_ch9_10_q41",
+    "qNum": 41,
+    "question": "On what date did the Soviet Union launch Sputnik-2 carrying the first living thing into space?",
+    "options": [
+      "April 12, 1961",
+      "October 4, 1957",
+      "January 31, 1958",
+      "3rd November, 1957"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 126 states Sputnik-2 was launched on 3rd November 1957 (ETEA PST Mardan 09-07-2025 #20 also tests its ~508 kg mass)."
+  },
+  {
+    "id": "c5_science_ch9_10_q42",
+    "qNum": 42,
+    "question": "The International Space Station (ISS) was built by NASA in collaboration with the space centres of:",
+    "options": [
+      "China, Brazil, India, and Australia",
+      "Pakistan, Egypt, Turkey, and Iran",
+      "Russia, Japan, Canada, and Europe",
+      "Mexico, Chile, Peru, and Spain"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 126 lists NASA's ISS partners as Russia, Japan, Canada, and Europe."
+  },
+  {
+    "id": "c5_science_ch9_10_q43",
+    "qNum": 43,
+    "question": "At what approximate height above Earth does the International Space Station (ISS) orbit?",
+    "options": [
+      "300 km",
+      "400 km",
+      "36,000 km",
+      "100 km"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 126 states the ISS has been orbiting Earth at a height of approximately 400 km."
+  },
+  {
+    "id": "c5_science_ch9_10_q44",
+    "qNum": 44,
+    "question": "How long does the International Space Station (ISS) take to complete ONE revolution around the Earth?",
+    "options": [
+      "90 minutes",
+      "24 hours",
+      "30 minutes",
+      "12 hours"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 126 states the ISS completes one revolution around the Earth in 90 minutes."
+  },
+  {
+    "id": "c5_science_ch9_10_q45",
+    "qNum": 45,
+    "question": "How does the textbook describe the size of the International Space Station (ISS)?",
+    "options": [
+      "Smaller than a car",
+      "As big as the Moon",
+      "Equal to a classroom desk",
+      "Greater than a football ground"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 126 states: 'Its size is greater than a football ground.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q46",
+    "qNum": 46,
+    "question": "According to page 126, approximately how many scientists have benefited from research work in the ISS's gravity-free environment?",
+    "options": [
+      "Exactly 10",
+      "More than 25,000",
+      "More than 250",
+      "More than 25"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 126 states: 'More than 250 scientists have benefitted for their research work in its specific and gravity free environment.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q47",
+    "qNum": 47,
+    "question": "Approximately how high above Earth's surface does the International Space Station (ISS) orbit?",
+    "options": [
+      "36,000 km",
+      "400 km",
+      "300 km",
+      "3,600 km"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 126: The International Space Station (ISS) orbits Earth at a height of about 400 km."
+  },
+  {
+    "id": "c5_science_ch9_10_q48",
+    "qNum": 48,
+    "question": "What was the key difference between Sputnik-1 (Oct 4, 1957) and Sputnik-2 (Nov 3, 1957)?",
+    "options": [
+      "Sputnik-1 was the first artificial satellite; Sputnik-2 carried the first living thing (a dog) into space",
+      "Sputnik-1 landed on Mars; Sputnik-2 landed on the Moon",
+      "Sputnik-1 was American; Sputnik-2 was Japanese",
+      "Both carried human astronauts"
+    ],
+    "answerIndex": 0,
+    "reason": "Sputnik-1 (Oct 4, 1957) was the first satellite; Sputnik-2 (Nov 3, 1957) carried the first living thing, a dog (pp. 124, 126)."
+  },
+  {
+    "id": "c5_science_ch9_10_q49",
+    "qNum": 49,
+    "question": "Which vehicles are mentioned on page 126 as being used to travel to and return from the International Space Station?",
+    "options": [
+      "Hot-air balloons",
+      "Jetliners",
+      "Submarines",
+      "Space shuttles"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 126 states: 'Space shuttles is used to go and come back from this station.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q50",
+    "qNum": 50,
+    "question": "If the ISS completes one revolution around Earth in 90 minutes, approximately how many revolutions does it complete in one 24-hour day?",
+    "options": [
+      "24 revolutions",
+      "4 revolutions",
+      "16 revolutions",
+      "8 revolutions"
+    ],
+    "answerIndex": 2,
+    "reason": "24 hours = 1,440 minutes; 1,440 ÷ 90 = 16 revolutions per day (p. 126)."
+  },
+  {
+    "id": "c5_science_ch9_10_q51",
+    "qNum": 51,
+    "question": "How does Key Point 7 summarize the International Space Station (ISS)?",
+    "options": [
+      "A natural moon of Mars",
+      "A human-made huge laboratory orbiting in space around the Earth",
+      "A weather balloon",
+      "An underground bunker"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 7 (p. 131): 'International Space Station is a human made huge laboratory orbiting in space around the Earth.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q52",
+    "qNum": 52,
+    "question": "Compare the orbital heights of MIR and the International Space Station (ISS):",
+    "options": [
+      "MIR: 300 km; ISS: ~400 km",
+      "Both at 36,000 km",
+      "MIR: 100 km; ISS: 1,000 km",
+      "MIR: 400 km; ISS: 300 km"
+    ],
+    "answerIndex": 0,
+    "reason": "MIR orbited at 300 km (p. 125); ISS orbits at ~400 km (p. 126)."
+  },
+  {
+    "id": "c5_science_ch9_10_q53",
+    "qNum": 53,
+    "question": "Which living creature was sent into space aboard Sputnik-2 on 3rd November 1957?",
+    "options": [
+      "A pigeon",
+      "A monkey",
+      "A cat",
+      "A dog (Laika)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 126: On 3rd November 1957, the Soviet Union sent the first living thing—a dog—into space in Sputnik-2."
+  },
+  {
+    "id": "c5_science_ch9_10_q54",
+    "qNum": 54,
+    "question": "According to 'Try it out', the moons of which two giant planets can be seen using even a moderate-power handy telescope?",
+    "options": [
+      "Mercury and Venus",
+      "Earth and Mars",
+      "Jupiter and Saturn",
+      "Uranus and Neptune"
+    ],
+    "answerIndex": 2,
+    "reason": "Try it out (p. 127): Fascinating moons of Jupiter and Saturn can be seen with a moderate-power handy telescope."
+  },
+  {
+    "id": "c5_science_ch9_10_q55",
+    "qNum": 55,
+    "question": "In Activity 9.1, students research the names of moons of planets. Which of the following is a famous moon of Jupiter or Saturn?",
+    "options": [
+      "Apollo-11",
+      "Europa (Jupiter) or Titan (Saturn)",
+      "Curiosity",
+      "Sputnik-1"
+    ],
+    "answerIndex": 1,
+    "reason": "Standard astronomy for Activity 9.1 (p. 127): Europa/Io/Ganymede/Callisto orbit Jupiter; Titan orbits Saturn."
+  },
+  {
+    "id": "c5_science_ch9_10_q56",
+    "qNum": 56,
+    "question": "The Moon is a natural satellite of the Earth. Is the Earth also a satellite of some bigger object, and what is that object?",
+    "options": [
+      "Yes — the Earth revolves around the Sun due to the Sun's gravity",
+      "Yes — the Earth is a satellite of the Moon",
+      "No — the Earth stands still in space",
+      "Yes — the Earth is a satellite of Mars"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise Q2.ii (p. 132) & p. 126 diagram: Earth revolves around the much bigger Sun due to the Sun's gravity."
+  },
+  {
+    "id": "c5_science_ch9_10_q57",
+    "qNum": 57,
+    "question": "What provides the force needed to keep artificial satellites moving around the Earth, and in which direction does it act?",
+    "options": [
+      "Wind force, directed away from Earth",
+      "Magnetic repulsion, directed toward the Moon",
+      "Friction, directed upward",
+      "Earth's gravity, directed inward toward the centre of the Earth"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise Q3.i (p. 133) & p. 126: Gravity pulls satellites inward toward the centre of the Earth."
+  },
+  {
+    "id": "c5_science_ch9_10_q58",
+    "qNum": 58,
+    "question": "Which optical instrument is recommended in 'Try it out' to view the moons of Jupiter and Saturn?",
+    "options": [
+      "A spirit level",
+      "A magnetic compass",
+      "A moderate-power handy telescope",
+      "A microscope"
+    ],
+    "answerIndex": 2,
+    "reason": "A moderate-power handy telescope can reveal moons of Jupiter and Saturn (p. 127)."
+  },
+  {
+    "id": "c5_science_ch9_10_q59",
+    "qNum": 59,
+    "question": "How many natural satellites (moons) does the Earth have?",
+    "options": [
+      "Fourteen",
+      "One (the Moon)",
+      "Zero",
+      "Two"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 127 states: 'The Moon is the only natural satellite of the Earth.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q60",
+    "qNum": 60,
+    "question": "In the Sun–Earth–Moon diagram on page 126, the Moon orbits Earth while Earth orbits:",
+    "options": [
+      "The Sun",
+      "Jupiter",
+      "Saturn",
+      "Venus"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 126 diagram shows the Moon orbiting Earth and Earth orbiting the Sun."
+  },
+  {
+    "id": "c5_science_ch9_10_q61",
+    "qNum": 61,
+    "question": "What would happen to an orbiting satellite if Earth's gravitational pull suddenly vanished?",
+    "options": [
+      "It would stop moving completely",
+      "It would turn into a star",
+      "It would fall straight into Earth's core",
+      "It would fly off in a straight line into space instead of staying in orbit"
+    ],
+    "answerIndex": 3,
+    "reason": "Earth's gravity continuously pulls satellites into curved orbit; without it they would move off in a straight line (p. 133)."
+  },
+  {
+    "id": "c5_science_ch9_10_q62",
+    "qNum": 62,
+    "question": "According to the table on page 127, Saturn has how many moons?",
+    "options": [
+      "14",
+      "27",
+      "82",
+      "79"
+    ],
+    "answerIndex": 2,
+    "reason": "Past paper CT D.I. Khan (23-04-2022) #30 & p. 127 table: Saturn has 82 moons."
+  },
+  {
+    "id": "c5_science_ch9_10_q63",
+    "qNum": 63,
+    "question": "According to the table on page 127, Mars has how many moons?",
+    "options": [
+      "14",
+      "2",
+      "27",
+      "79"
+    ],
+    "answerIndex": 1,
+    "reason": "Past paper CT Hazara (17-04-2022) #22 & p. 127 table: Mars has 2 moons."
+  },
+  {
+    "id": "c5_science_ch9_10_q64",
+    "qNum": 64,
+    "question": "According to the table on page 127, how many moons do Jupiter, Uranus, and Neptune have respectively?",
+    "options": [
+      "79, 27, and 14",
+      "2, 79, and 82",
+      "14, 27, and 79",
+      "82, 14, and 27"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 127 table: Jupiter = 79, Uranus = 27, Neptune = 14."
+  },
+  {
+    "id": "c5_science_ch9_10_q65",
+    "qNum": 65,
+    "question": "All planets of the solar system have natural moons EXCEPT:",
+    "options": [
+      "Earth and Saturn",
+      "Mars and Jupiter",
+      "Uranus and Neptune",
+      "Mercury and Venus"
+    ],
+    "answerIndex": 3,
+    "reason": "Past paper PET (27-04-2025) #47 & p. 127: Mercury and Venus have no moons."
+  },
+  {
+    "id": "c5_science_ch9_10_q66",
+    "qNum": 66,
+    "question": "An object that moves around a very big heavenly body due to its gravity is called a:",
+    "options": [
+      "Galaxy",
+      "Rocket",
+      "Satellite",
+      "Spacewalk"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 126, 131 & Glossary p. 148 define a satellite as an object moving around a bigger heavenly body due to its gravity."
+  },
+  {
+    "id": "c5_science_ch9_10_q67",
+    "qNum": 67,
+    "question": "What force keeps a natural satellite revolving in orbit around a planet?",
+    "options": [
+      "Frictional force",
+      "Gravity (gravitational force)",
+      "Electrostatic force",
+      "Magnetic force"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 126–127 & Glossary p. 148: A satellite revolves around a bigger heavenly body due to its gravity."
+  },
+  {
+    "id": "c5_science_ch9_10_q68",
+    "qNum": 68,
+    "question": "Arrange these planets from MOST moons to FEWEST moons using the page 127 table:",
+    "options": [
+      "Saturn (82) → Jupiter (79) → Uranus (27) → Neptune (14) → Mars (2)",
+      "Mars (2) → Neptune (14) → Uranus (27) → Jupiter (79) → Saturn (82)",
+      "Jupiter (79) → Saturn (82) → Neptune (14) → Uranus (27) → Mars (2)",
+      "Uranus (27) → Saturn (82) → Jupiter (79) → Mars (2) → Neptune (14)"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 127 table descending order: Saturn (82) > Jupiter (79) > Uranus (27) > Neptune (14) > Mars (2)."
+  },
+  {
+    "id": "c5_science_ch9_10_q69",
+    "qNum": 69,
+    "question": "How many planets in our solar system have moons (including Earth)?",
+    "options": [
+      "4 planets",
+      "8 planets",
+      "2 planets",
+      "6 planets"
+    ],
+    "answerIndex": 3,
+    "reason": "Of the 8 solar-system planets, 6 have moons (Earth, Mars, Jupiter, Saturn, Uranus, Neptune); Mercury & Venus have none (p. 127)."
+  },
+  {
+    "id": "c5_science_ch9_10_q70",
+    "qNum": 70,
+    "question": "The Moon is classified as a ___ satellite of the Earth, whereas Sputnik-1 is an ___ satellite.",
+    "options": [
+      "Geostationary; polar",
+      "Polar; natural",
+      "Natural; artificial",
+      "Artificial; natural"
+    ],
+    "answerIndex": 2,
+    "reason": "The Moon is Earth's natural satellite; Sputnik-1 is human-made (artificial) (pp. 124, 126–127)."
+  },
+  {
+    "id": "c5_science_ch9_10_q71",
+    "qNum": 71,
+    "question": "In Exercise Q3.i, arrows showing the gravitational force on two orbiting satellites must point:",
+    "options": [
+      "Toward the North Star",
+      "Toward the centre of the Earth",
+      "Away from the Earth",
+      "Parallel to the equator only"
+    ],
+    "answerIndex": 1,
+    "reason": "Gravity always attracts orbiting satellites toward the centre of the Earth (p. 133)."
+  },
+  {
+    "id": "c5_science_ch9_10_q72",
+    "qNum": 72,
+    "question": "According to the Grade 5 textbook moons table, which planet has the second-largest number of moons after Saturn?",
+    "options": [
+      "Jupiter (79 moons)",
+      "Uranus (27 moons)",
+      "Neptune (14 moons)",
+      "Mars (2 moons)"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 127 table: Saturn has 82 moons and Jupiter has 79 moons (second-largest)."
+  },
+  {
+    "id": "c5_science_ch9_10_q73",
+    "qNum": 73,
+    "question": "The bright object seen on the horizon just before sunrise or after sunset is the planet ___, also called the ___:",
+    "options": [
+      "Jupiter; evening moon",
+      "Saturn; ring star",
+      "Mars; red star",
+      "Venus; morning star"
+    ],
+    "answerIndex": 3,
+    "reason": "Do you know? (p. 127): The bright object seen before sunrise/after sunset is planet Venus, also called the morning star."
+  },
+  {
+    "id": "c5_science_ch9_10_q74",
+    "qNum": 74,
+    "question": "The Earth rotates about its axis in which direction?",
+    "options": [
+      "South to north",
+      "East to west",
+      "West to east",
+      "North to south"
+    ],
+    "answerIndex": 2,
+    "reason": "Past paper PET Malakand Ph. 2 (2025) #53 & p. 127: Earth rotates about its axis from west to east."
+  },
+  {
+    "id": "c5_science_ch9_10_q75",
+    "qNum": 75,
+    "question": "According to 'Interesting Information' on page 128, at what speed does the Earth rotate about its axis over the equator?",
+    "options": [
+      "400 km/h",
+      "1,470 km/h",
+      "3,900 km/h",
+      "36,000 km/h"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 128 states: 'The Earth rotates about its axis with a speed of 1470 kilometer per hour over the equator.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q76",
+    "qNum": 76,
+    "question": "Although Venus is popularly called the 'Morning Star', scientifically it is a:",
+    "options": [
+      "Planet",
+      "Natural satellite",
+      "Comet",
+      "Star"
+    ],
+    "answerIndex": 0,
+    "reason": "Venus is a planet, not a star, even though it is called the morning star (p. 127)."
+  },
+  {
+    "id": "c5_science_ch9_10_q77",
+    "qNum": 77,
+    "question": "Because the Earth rotates from west to east, in which direction do the Sun, Moon, and stars APPEAR to move across the sky?",
+    "options": [
+      "They appear fixed in one spot",
+      "From west to east",
+      "From north to south",
+      "From east to west"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 127: Earth rotates west to east, so the Sun, Moon, and stars appear to move from east to west."
+  },
+  {
+    "id": "c5_science_ch9_10_q78",
+    "qNum": 78,
+    "question": "At which line on the Earth does its rotational speed equal 1,470 kilometres per hour?",
+    "options": [
+      "At the North Pole",
+      "At the South Pole",
+      "Over the Equator",
+      "Inside the core"
+    ],
+    "answerIndex": 2,
+    "reason": "Earth's rotational speed of 1,470 km/h is measured over the equator (p. 128)."
+  },
+  {
+    "id": "c5_science_ch9_10_q79",
+    "qNum": 79,
+    "question": "When is the planet Venus most clearly visible on the horizon according to page 127?",
+    "options": [
+      "Only during a solar eclipse",
+      "Just before sunrise or after sunset",
+      "Only at midnight",
+      "Only at midday"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 127 states Venus is seen on the horizon just before sunrise or after sunset."
+  },
+  {
+    "id": "c5_science_ch9_10_q80",
+    "qNum": 80,
+    "question": "Why does the Sun appear to rise in the east and set in the west every day?",
+    "options": [
+      "Because the Earth rotates on its axis from west to east",
+      "Because of the Moon's gravity",
+      "Because the Sun orbits the Earth daily",
+      "Because the Earth rotates from east to west"
+    ],
+    "answerIndex": 0,
+    "reason": "Earth's west-to-east rotation makes the Sun appear to move from east to west (p. 127)."
+  },
+  {
+    "id": "c5_science_ch9_10_q81",
+    "qNum": 81,
+    "question": "Why is Venus called the 'Morning Star' or 'Evening Star' even though it is a planet?",
+    "options": [
+      "It produces its own nuclear light like the Sun",
+      "It orbits Earth once every morning",
+      "It has more moons than Saturn",
+      "It shines very brightly in the sky just before sunrise and just after sunset"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 127: Venus appears as a bright object before sunrise and after sunset, so it is called the Morning Star."
+  },
+  {
+    "id": "c5_science_ch9_10_q82",
+    "qNum": 82,
+    "question": "Because Earth rotates from west to east on its axis, in which direction does the Sun appear to rise?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 127–128: Earth's west-to-east rotation makes the Sun appear to rise in the east and set in the west."
+  },
+  {
+    "id": "c5_science_ch9_10_q83",
+    "qNum": 83,
+    "question": "Which planet is known as the 'Morning Star' AND has zero moons?",
+    "options": [
+      "Jupiter",
+      "Venus",
+      "Mars",
+      "Saturn"
+    ],
+    "answerIndex": 1,
+    "reason": "Venus is called the morning star and has no moons (p. 127)."
+  },
+  {
+    "id": "c5_science_ch9_10_q84",
+    "qNum": 84,
+    "question": "If you view the Earth's rotation diagram on page 127, the curved arrow across Earth points from:",
+    "options": [
+      "West toward East",
+      "East toward West",
+      "North Pole to South Pole",
+      "South Pole to North Pole"
+    ],
+    "answerIndex": 0,
+    "reason": "The p. 127 diagram illustrates Earth's axis between North and South Poles with rotation arrow from West to East."
+  },
+  {
+    "id": "c5_science_ch9_10_q85",
+    "qNum": 85,
+    "question": "In 2 hours, a point on Earth's equator moves approximately how far due to Earth's rotation (at 1,470 km/h)?",
+    "options": [
+      "1,470 km",
+      "36,000 km",
+      "735 km",
+      "2,940 km"
+    ],
+    "answerIndex": 3,
+    "reason": "1,470 km/h × 2 h = 2,940 km (p. 128)."
+  },
+  {
+    "id": "c5_science_ch9_10_q86",
+    "qNum": 86,
+    "question": "Hundreds of artificial satellites have been sent into space. How do some of them appear to us on a clear night sky?",
+    "options": [
+      "Like shooting lava",
+      "Like giant clouds",
+      "Like moving stars",
+      "Like rainbows"
+    ],
+    "answerIndex": 2,
+    "reason": "Do you know? (p. 127): We can see some orbiting satellites like moving stars on a clear night sky."
+  },
+  {
+    "id": "c5_science_ch9_10_q87",
+    "qNum": 87,
+    "question": "Which famous space telescope is carried by an orbiting satellite to explore space and send information back to Earth?",
+    "options": [
+      "Compound microscope",
+      "Hubble Space Telescope",
+      "Periscope",
+      "Spirit level"
+    ],
+    "answerIndex": 1,
+    "reason": "Past paper CT Bannu (10-05-2025) #78 & p. 128: Hubble Space Telescope is a research satellite."
+  },
+  {
+    "id": "c5_science_ch9_10_q88",
+    "qNum": 88,
+    "question": "Which of the following is a major benefit we get from artificial satellites?",
+    "options": [
+      "Global radio/TV/internet, telephone contact, accurate location, and early weather/disaster prediction",
+      "Making clay soil",
+      "Producing ocean salt",
+      "Creating earthquakes"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 128 lists radio/TV/internet, telephone, accurate location, and early prediction of weather, floods, storms, and forest fires."
+  },
+  {
+    "id": "c5_science_ch9_10_q89",
+    "qNum": 89,
+    "question": "For a satellite to stay in a particular orbit, how does its required speed relate to its height?",
+    "options": [
+      "All satellites move at zero speed",
+      "The lower the height, the slower it must move",
+      "Speed does not depend on height",
+      "The lower the height, the faster it must be moving"
+    ],
+    "answerIndex": 3,
+    "reason": "For your information! (p. 129): Lower height requires faster speed; higher height means slower speed and longer orbit time (p. 127)."
+  },
+  {
+    "id": "c5_science_ch9_10_q90",
+    "qNum": 90,
+    "question": "Which list gives FIVE real benefits of artificial satellites mentioned in Chapter 9?",
+    "options": [
+      "Plastering walls, making glass, making bricks, ploughing fields, and cooking",
+      "Making magnets, lighting bulbs, melting fuses, filtering rain, and weathering rocks",
+      "TV/radio transmission, internet/telephone, GPS navigation, weather/disaster forecasting, and Earth resource survey",
+      "None of these"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise Q2.i (p. 132) & pp. 124, 128, 131: Communication, TV/radio, internet, navigation, weather/disasters, and survey."
+  },
+  {
+    "id": "c5_science_ch9_10_q91",
+    "qNum": 91,
+    "question": "Why can a telescope installed on a satellite take clearer photographs of space than a telescope on Earth's surface?",
+    "options": [
+      "Because it is closer to Earth's core",
+      "Because it is above Earth's atmosphere, avoiding air turbulence, clouds, dust, and light distortion",
+      "Because space has thicker air",
+      "Because it is made of clay"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise Q2.v (p. 132): Above Earth's atmosphere there are no clouds, dust, or atmospheric distortion."
+  },
+  {
+    "id": "c5_science_ch9_10_q92",
+    "qNum": 92,
+    "question": "How are artificial satellites sent into orbit around the Earth?",
+    "options": [
+      "By a rocket and given the right speed for their height",
+      "By volcanic eruptions",
+      "By hot-air balloons",
+      "By wind currents"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 127 states artificial satellites are sent into space by a rocket and given the right speed for their height."
+  },
+  {
+    "id": "c5_science_ch9_10_q93",
+    "qNum": 93,
+    "question": "According to page 128, how does the satellite carrying the Hubble Space Telescope send information back to us on Earth?",
+    "options": [
+      "Using sound waves through vacuum",
+      "Using copper wires",
+      "Using postal rockets",
+      "Using radio signals"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 128 states it uses radio signals to send space exploration information back to Earth."
+  },
+  {
+    "id": "c5_science_ch9_10_q94",
+    "qNum": 94,
+    "question": "Which three natural disasters are specifically named on page 128 that artificial satellites help us deal with effectively through early weather prediction?",
+    "options": [
+      "Only eclipses",
+      "Only tides",
+      "Floods, storms, and forest fires",
+      "Only volcanic eruptions"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 128 names floods, storms, and forest fires as disasters that satellites help predict and manage."
+  },
+  {
+    "id": "c5_science_ch9_10_q95",
+    "qNum": 95,
+    "question": "As the orbital height of an artificial satellite INCREASES, what happens to its speed and the time required for one complete orbit?",
+    "options": [
+      "Speed becomes zero",
+      "Its speed becomes SLOWER and its orbital time becomes LONGER",
+      "Its speed becomes FASTER and its orbital time becomes SHORTER",
+      "Both speed and time stay constant"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 127: 'The higher the satellite, the slower is its speed and longer is the time required to complete its one orbit.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q96",
+    "qNum": 96,
+    "question": "Which additional use of satellites appears in Key Point 6 alongside communication, navigation, TV, survey, and weather monitoring?",
+    "options": [
+      "Spying (intelligence/reconnaissance)",
+      "Brick making",
+      "Pottery",
+      "Soil ploughing"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Point 6 (p. 131) explicitly lists: 'Communication, Navigation, TV display the world over, Survey, Weather monitoring and spying, etc.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q97",
+    "qNum": 97,
+    "question": "Which factor on Earth's surface reduces the clarity of ground-based telescopes compared to satellite telescopes?",
+    "options": [
+      "Ocean salt",
+      "Gravity alone",
+      "Earth's iron core",
+      "Earth's atmosphere (air movement, clouds, and dust)"
+    ],
+    "answerIndex": 3,
+    "reason": "Earth's atmosphere scatters and distorts starlight; satellite telescopes orbit above it (p. 132)."
+  },
+  {
+    "id": "c5_science_ch9_10_q98",
+    "qNum": 98,
+    "question": "Satellite X orbits at 400 km (like ISS) while Satellite Y orbits at 36,000 km (geostationary). Which satellite moves faster?",
+    "options": [
+      "Neither moves",
+      "Satellite Y (at 36,000 km)",
+      "Satellite X (at 400 km)",
+      "Both move at identical speed"
+    ],
+    "answerIndex": 2,
+    "reason": "Lower height = faster speed (pp. 127, 129); Satellite X at 400 km moves much faster than Satellite Y at 36,000 km."
+  },
+  {
+    "id": "c5_science_ch9_10_q99",
+    "qNum": 99,
+    "question": "How does the orbital speed of an artificial satellite change if it is placed in a HIGHER orbit?",
+    "options": [
+      "Its speed increases and its orbital period becomes shorter",
+      "Its speed decreases and its orbital period becomes longer",
+      "Its speed remains constant at all heights",
+      "It stops revolving around Earth"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 128: The higher a satellite is above Earth, the slower it moves and the longer it takes to complete one orbit."
+  },
+  {
+    "id": "c5_science_ch9_10_q100",
+    "qNum": 100,
+    "question": "Compared to a high-altitude satellite, a satellite in a LOWER orbit moves:",
+    "options": [
+      "Faster and completes one orbit in less time",
+      "At the exact same speed as Earth's rotation",
+      "Only over the Equator",
+      "Slower and takes more time to complete one orbit"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 128: Lower altitude means stronger gravitational pull, higher orbital speed, and shorter orbital time."
+  },
+  {
+    "id": "c5_science_ch9_10_q101",
+    "qNum": 101,
+    "question": "A bright point of light moves steadily across a clear night sky in a straight path without twinkling. It is most likely:",
+    "options": [
+      "A cloud",
+      "A fixed galaxy",
+      "The Earth's core",
+      "An orbiting artificial satellite"
+    ],
+    "answerIndex": 3,
+    "reason": "Artificial satellites can be seen moving steadily like moving stars across a clear night sky (p. 127)."
+  },
+  {
+    "id": "c5_science_ch9_10_q102",
+    "qNum": 102,
+    "question": "The Hubble Space Telescope is best classified as which type of artificial satellite?",
+    "options": [
+      "GPS navigation satellite",
+      "Weather balloon",
+      "Space research / astronomical observation satellite",
+      "Natural moon"
+    ],
+    "answerIndex": 2,
+    "reason": "Hubble is an orbiting research/space-exploration telescope satellite (p. 128; CT Bannu 2025 #78)."
+  },
+  {
+    "id": "c5_science_ch9_10_q103",
+    "qNum": 103,
+    "question": "Which of the following is NOT a function of artificial satellites?",
+    "options": [
+      "Transmitting TV and internet globally",
+      "Producing humus in farmland",
+      "Locating exact position on Earth",
+      "Predicting storms and floods early"
+    ],
+    "answerIndex": 1,
+    "reason": "Humus is formed by decay of organic matter in soil, not by artificial satellites (p. 128)."
+  },
+  {
+    "id": "c5_science_ch9_10_q104",
+    "qNum": 104,
+    "question": "Why does a geostationary satellite at 36,000 km take 24 hours per orbit, whereas the ISS at 400 km takes only 90 minutes?",
+    "options": [
+      "Because the higher satellite moves slower and travels a much longer orbital path",
+      "Because the ISS orbits the Moon",
+      "Because the ISS has no gravity acting on it",
+      "Because geostationary satellites stop at night"
+    ],
+    "answerIndex": 0,
+    "reason": "Higher altitude means slower orbital speed and a much longer period (pp. 126–129)."
+  },
+  {
+    "id": "c5_science_ch9_10_q105",
+    "qNum": 105,
+    "question": "How do artificial satellites help communities prepare before a severe cyclone or flood strikes?",
+    "options": [
+      "By blocking rain clouds physically",
+      "By stopping rivers from flowing",
+      "By absorbing ocean water",
+      "By monitoring weather changes and providing early warnings"
+    ],
+    "answerIndex": 3,
+    "reason": "Early weather prediction via satellites helps deal with floods, storms, and forest fires effectively (p. 128)."
+  },
+  {
+    "id": "c5_science_ch9_10_q106",
+    "qNum": 106,
+    "question": "Placing a telescope in orbit above the atmosphere eliminates which major obstacle to deep-space photography?",
+    "options": [
+      "Radio signals",
+      "Electricity",
+      "Atmospheric interference and cloud cover",
+      "Sunlight"
+    ],
+    "answerIndex": 2,
+    "reason": "Orbiting above the atmosphere removes clouds, dust, and air distortion (p. 132)."
+  },
+  {
+    "id": "c5_science_ch9_10_q107",
+    "qNum": 107,
+    "question": "How long does it take for a geo-stationary satellite to complete one orbit?",
+    "options": [
+      "One day",
+      "One week",
+      "One month",
+      "One year"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Exercise Q1.ii (p. 132) & PST Mardan (29-05-2022) #54: Geostationary satellites complete one orbit in one day (24 hours)."
+  },
+  {
+    "id": "c5_science_ch9_10_q108",
+    "qNum": 108,
+    "question": "How many geostationary satellites are enough to cover the whole Earth for global transmission of radio and TV programmes?",
+    "options": [
+      "Just 3",
+      "Just 1",
+      "12",
+      "24"
+    ],
+    "answerIndex": 0,
+    "reason": "Do you know? (p. 129): The whole Earth can be covered by just three geostationary satellites."
+  },
+  {
+    "id": "c5_science_ch9_10_q109",
+    "qNum": 109,
+    "question": "Why does a geo-stationary satellite appear to be stationary when viewed from the Earth?",
+    "options": [
+      "Because it is tied to Earth by a steel cable",
+      "Because it sits on the Moon",
+      "Because it does not move at all in space",
+      "Because it revolves around Earth at the same speed as Earth's rotation (1 orbit per day) directly above the equator"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise Q2.iii (p. 132) & p. 128: Matching Earth's rotational speed makes it stay over the same spot on Earth."
+  },
+  {
+    "id": "c5_science_ch9_10_q110",
+    "qNum": 110,
+    "question": "In the diagram on page 129 showing 3 geostationary satellites spaced around the equator, what global service do they enable?",
+    "options": [
+      "Mining iron",
+      "Global transmission of radio and TV programmes",
+      "Measuring soil humus",
+      "Plastering walls"
+    ],
+    "answerIndex": 1,
+    "reason": "Three geostationary satellites provide global coverage for radio and TV transmission (p. 129)."
+  },
+  {
+    "id": "c5_science_ch9_10_q111",
+    "qNum": 111,
+    "question": "Is a geostationary satellite actually motionless in space?",
+    "options": [
+      "Yes — its speed is 0 km/h",
+      "No — it orbits rapidly around Earth at the exact same angular rate as Earth rotates",
+      "Yes — it rests on the North Pole",
+      "No — it orbits from pole to pole"
+    ],
+    "answerIndex": 1,
+    "reason": "It is revolving in orbit at 36,000 km; it only APPEARS stationary because it keeps pace with Earth's rotation (pp. 128, 131)."
+  },
+  {
+    "id": "c5_science_ch9_10_q112",
+    "qNum": 112,
+    "question": "Geostationary satellites are positioned directly above the:",
+    "options": [
+      "Equator",
+      "Arctic Circle",
+      "Tropic of Cancer",
+      "North Pole"
+    ],
+    "answerIndex": 0,
+    "reason": "Past papers PST Bannu/DIK (10-05-2025) #34 & PST CBT (06-12-2025) C10 & p. 128: Positioned directly above the Equator."
+  },
+  {
+    "id": "c5_science_ch9_10_q113",
+    "qNum": 113,
+    "question": "At what approximate height above the Earth do geostationary satellites orbit?",
+    "options": [
+      "3,900 km",
+      "300 km",
+      "400 km",
+      "36,000 km"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 128 states geostationary satellites orbit at a height of about 36,000 km."
+  },
+  {
+    "id": "c5_science_ch9_10_q114",
+    "qNum": 114,
+    "question": "What is the primary everyday use of geostationary satellites according to page 128?",
+    "options": [
+      "Mining rocks on Mars",
+      "Filtering rainwater",
+      "Communication purposes and transmitting TV signals across the world",
+      "Testing spirit levels"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 128 states geostationary satellites are commonly used for communication and transmitting TV signals worldwide."
+  },
+  {
+    "id": "c5_science_ch9_10_q115",
+    "qNum": 115,
+    "question": "How many geostationary satellites are sufficient to provide communication coverage for the entire Earth?",
+    "options": [
+      "Six (6)",
+      "Three (3)",
+      "Twenty-four (24)",
+      "Two (2)"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 128–129: Three geostationary satellites placed equally around the Equator can cover the whole Earth."
+  },
+  {
+    "id": "c5_science_ch9_10_q116",
+    "qNum": 116,
+    "question": "How many geostationary satellites cover the whole Earth for TV/radio compared to the 24 satellites used in GPS?",
+    "options": [
+      "3 geostationary satellites vs. 24 GPS satellites",
+      "Both use 24 satellites",
+      "24 geostationary satellites vs. 3 GPS satellites",
+      "Both use 3 satellites"
+    ],
+    "answerIndex": 0,
+    "reason": "Global TV/radio needs 3 geostationary satellites (p. 129); GPS uses 24 satellites (p. 130)."
+  },
+  {
+    "id": "c5_science_ch9_10_q117",
+    "qNum": 117,
+    "question": "Because a geostationary satellite keeps pace with Earth's rotation, its orbital period is:",
+    "options": [
+      "90 minutes",
+      "12 hours",
+      "365 days",
+      "24 hours (one day)"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Point 5 (p. 131) & Q1.ii (p. 132): Geostationary satellites complete one orbit in one day (24 hours)."
+  },
+  {
+    "id": "c5_science_ch9_10_q118",
+    "qNum": 118,
+    "question": "Why do home TV dish antennas point continuously toward one fixed direction in the sky?",
+    "options": [
+      "Because they point at polar orbiting satellites",
+      "Because they point at the ISS",
+      "Because they receive signals from a geostationary satellite that appears fixed above the equator",
+      "Because they point at the Moon"
+    ],
+    "answerIndex": 2,
+    "reason": "Geostationary satellites remain fixed over one spot in the sky, so fixed dish antennas stay locked onto them (pp. 128–129)."
+  },
+  {
+    "id": "c5_science_ch9_10_q119",
+    "qNum": 119,
+    "question": "Why does a geostationary satellite appear stationary when viewed from a point on Earth?",
+    "options": [
+      "It orbits only above the North Pole",
+      "It completes one orbit in 24 hours (one day), matching Earth's rotation from west to east",
+      "It does not move in space at all",
+      "It is attached to Earth by an invisible cable"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 128–129 & 131: Geostationary satellites orbit above the Equator in 1 day, matching Earth's rotation."
+  },
+  {
+    "id": "c5_science_ch9_10_q120",
+    "qNum": 120,
+    "question": "What is the study of the Earth from orbiting satellites called?",
+    "options": [
+      "Remote sensing",
+      "Spacewalking",
+      "Weathering",
+      "Condensation"
+    ],
+    "answerIndex": 0,
+    "reason": "Do you know? (p. 129): 'The study of the Earth from orbiting satellites is known as remote sensing.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q121",
+    "qNum": 121,
+    "question": "Which process uses orbiting satellites to observe and study Earth's surface, weather, forests, and resources from space?",
+    "options": [
+      "Fermentation",
+      "Filtration",
+      "Electroplating",
+      "Remote sensing"
+    ],
+    "answerIndex": 3,
+    "reason": "Remote sensing is the study of Earth from orbiting satellites (p. 129)."
+  },
+  {
+    "id": "c5_science_ch9_10_q122",
+    "qNum": 122,
+    "question": "Polar orbiting satellites are primarily used for:",
+    "options": [
+      "Making bricks",
+      "Only home TV dishes",
+      "Weather information",
+      "Earthquakes inside the core"
+    ],
+    "answerIndex": 2,
+    "reason": "Past paper PST Mardan (09-07-2025) #28 & p. 129: Polar orbiting satellites are used for weather information."
+  },
+  {
+    "id": "c5_science_ch9_10_q123",
+    "qNum": 123,
+    "question": "Along which path do polar orbiting satellites pass over the Earth?",
+    "options": [
+      "Strictly along the Equator",
+      "From North Pole to South Pole",
+      "From Earth to Mars",
+      "From Earth to the Moon"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 129 states polar orbiting satellites pass the Earth from North Pole to South Pole."
+  },
+  {
+    "id": "c5_science_ch9_10_q124",
+    "qNum": 124,
+    "question": "How can a polar orbiting satellite scan and see the ENTIRE Earth even though it flies north-to-south?",
+    "options": [
+      "Because the Earth spins beneath its orbit, exposing every region in turn",
+      "Because it stops Earth from spinning",
+      "Because it bounces off the Moon",
+      "Because it stays fixed at 36,000 km"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 129: 'As the Earth spins under their orbits, the whole Earth can be seen through them.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q125",
+    "qNum": 125,
+    "question": "In addition to weather information, polar orbiting satellites are also used for:",
+    "options": [
+      "Measuring voltage",
+      "Only broadcasting local FM radio",
+      "Plastering houses",
+      "Survey of the Earth, navigation, and observing other satellites"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 129 lists weather conditions, Earth survey, navigation, and observing other satellites."
+  },
+  {
+    "id": "c5_science_ch9_10_q126",
+    "qNum": 126,
+    "question": "In which orbital direction do polar orbiting satellites travel around the Earth?",
+    "options": [
+      "Strictly along the Equator from west to east",
+      "From east to west above the Tropic of Cancer",
+      "From the North Pole to the South Pole",
+      "In a stationary hover over one city"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 129: Polar orbiting satellites pass over the North and South Poles as Earth rotates beneath them."
+  },
+  {
+    "id": "c5_science_ch9_10_q127",
+    "qNum": 127,
+    "question": "Mapping forest fires, flood zones, and crop areas using images taken from orbiting satellites is an example of:",
+    "options": [
+      "Magnetization",
+      "Remote sensing",
+      "Weathering",
+      "Static electricity"
+    ],
+    "answerIndex": 1,
+    "reason": "Studying Earth's surface and disasters from orbiting satellites is remote sensing (pp. 128–129)."
+  },
+  {
+    "id": "c5_science_ch9_10_q128",
+    "qNum": 128,
+    "question": "How does the orbit of a polar orbiting satellite differ from that of a geostationary satellite?",
+    "options": [
+      "Polar satellites pass from North Pole to South Pole; geostationary satellites orbit directly above the Equator",
+      "Geostationary satellites cross both poles",
+      "Both orbit strictly above the Equator",
+      "Polar satellites stay fixed over one city"
+    ],
+    "answerIndex": 0,
+    "reason": "Polar satellites travel pole-to-pole; geostationary satellites orbit above the equator (pp. 128–129)."
+  },
+  {
+    "id": "c5_science_ch9_10_q129",
+    "qNum": 129,
+    "question": "Which process uses satellites to gather information about Earth's surface, crops, forests, and oceans from a distance?",
+    "options": [
+      "Electroplating",
+      "Distillation",
+      "Filtration",
+      "Remote sensing"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 129: Remote sensing uses satellites to survey and collect data about Earth's surface from space."
+  },
+  {
+    "id": "c5_science_ch9_10_q130",
+    "qNum": 130,
+    "question": "The Moon is a natural satellite of the Earth. Why is it NOT used for telecommunication?",
+    "options": [
+      "It is made of iron wires",
+      "It orbits in 90 minutes",
+      "It is too far away, does not stay stationary over one spot, and lacks radio transmitters/receivers",
+      "It is closer than the ISS"
+    ],
+    "answerIndex": 2,
+    "reason": "Point to Ponder! (p. 129): The Moon is far away, not geostationary, and has no electronic transponders to relay signals."
+  },
+  {
+    "id": "c5_science_ch9_10_q131",
+    "qNum": 131,
+    "question": "What advantage does an artificial communication satellite have over the natural Moon for relaying TV and phone signals?",
+    "options": [
+      "It produces sunlight",
+      "It carries electronic transmitters/receivers and can stay fixed in geostationary orbit above the equator",
+      "It is larger than the Moon",
+      "It has its own ocean water"
+    ],
+    "answerIndex": 1,
+    "reason": "Artificial communication satellites carry active transponders and can remain geostationary (pp. 128– 129)."
+  },
+  {
+    "id": "c5_science_ch9_10_q132",
+    "qNum": 132,
+    "question": "Which three types of signals are transmitted from one place to another by communications satellites?",
+    "options": [
+      "Radio, TV, and mobile phone signals",
+      "Only seismic waves",
+      "Only sound waves in vacuum",
+      "Only laser heat"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 129 states communications satellites transmit signals of radio, TV, and mobile phones."
+  },
+  {
+    "id": "c5_science_ch9_10_q133",
+    "qNum": 133,
+    "question": "According to page 129, approximately how many Earth-based stations transmit and receive information through communication satellites?",
+    "options": [
+      "Exactly 3",
+      "Exactly 24",
+      "About 20",
+      "Over 200"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 129 states: 'There are over 200 Earth based stations for transmitting and receiving information through these satellites.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q134",
+    "qNum": 134,
+    "question": "How can users pick up signals directly from communication satellites at home?",
+    "options": [
+      "Through a bar magnet",
+      "Through a plumb line",
+      "Through dish antennas",
+      "Through a graduated cylinder"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 129 states: 'You can also pick up the signals directly from these satellites through dish antennas.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q135",
+    "qNum": 135,
+    "question": "Approximately how many Earth stations around the world are linked via communication satellites according to Chapter 9?",
+    "options": [
+      "Exactly 24",
+      "More than 200",
+      "Only 16",
+      "Fewer than 10"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 129: Communication satellites link more than 200 Earth stations worldwide using dish antennas."
+  },
+  {
+    "id": "c5_science_ch9_10_q136",
+    "qNum": 136,
+    "question": "A student suggests using the Moon instead of artificial satellites for mobile phone networks. Why is this impractical?",
+    "options": [
+      "The Moon is too distant (causing huge delay), moves across the sky, and cannot amplify or relay signals",
+      "The Moon orbits at 400 km",
+      "The Moon only exists at night",
+      "The Moon has too many dish antennas"
+    ],
+    "answerIndex": 0,
+    "reason": "The Moon lacks electronic relays, is not fixed over one region, and is far too distant (p. 129)."
+  },
+  {
+    "id": "c5_science_ch9_10_q137",
+    "qNum": 137,
+    "question": "What role do the over 200 Earth-based stations play in satellite communication?",
+    "options": [
+      "They stop lightning",
+      "They launch rockets to Mars",
+      "They measure soil texture",
+      "They transmit signals up to and receive information back from communication satellites"
+    ],
+    "answerIndex": 3,
+    "reason": "Over 200 ground stations transmit and receive data through communication satellites (p. 129)."
+  },
+  {
+    "id": "c5_science_ch9_10_q138",
+    "qNum": 138,
+    "question": "Why can the Moon NOT be used as a reliable communication satellite for continuous global broadcasts?",
+    "options": [
+      "It is made of liquid water",
+      "It orbits faster than every artificial satellite",
+      "It is too far away, does not stay fixed over one spot, and takes ~27–29 days per orbit",
+      "It blocks all sunlight from reaching Earth"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 129: Unlike geostationary satellites, the Moon is too distant and does not remain stationary over a region."
+  },
+  {
+    "id": "c5_science_ch9_10_q139",
+    "qNum": 139,
+    "question": "The system locates the position of an object on the Earth surface is:",
+    "options": [
+      "GRS",
+      "GMS",
+      "GPS",
+      "PGS"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Exercise Q1.iv (p. 132) & p. 130: GPS (Global Positioning System) locates exact position on Earth."
+  },
+  {
+    "id": "c5_science_ch9_10_q140",
+    "qNum": 140,
+    "question": "According to 'Do you know?' on page 130, an aeroplane pilot, sailor, or desert hiker can use a pocket GPS device or cell phone to find their position within what accuracy?",
+    "options": [
+      "Within 10 metres",
+      "Within 400 kilometres",
+      "Within 100 metres",
+      "Within 10 kilometres"
+    ],
+    "answerIndex": 0,
+    "reason": "Do you know? (p. 130): Pocket-size GPS or cell phone finds position on Earth within 10 metre accuracy."
+  },
+  {
+    "id": "c5_science_ch9_10_q141",
+    "qNum": 141,
+    "question": "Which three types of travellers are specifically named in the 'Do you know?' box on page 130 as using pocket GPS receivers?",
+    "options": [
+      "Farmer, potter, and mason",
+      "Teacher, doctor, and chef",
+      "Miner, diver, and carpenter",
+      "Aeroplane pilot, sailor, and desert hiker"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 130 names an aeroplane pilot, sailor, and desert hiker using GPS within 10 m accuracy."
+  },
+  {
+    "id": "c5_science_ch9_10_q142",
+    "qNum": 142,
+    "question": "How many satellites establish the Global Positioning System (GPS), and in how many sets of orbits do they revolve?",
+    "options": [
+      "12 satellites in 2 orbits",
+      "100 satellites in 10 orbits",
+      "24 satellites in 6 sets of orbits",
+      "3 satellites in 1 orbit"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 130 states GPS is established by twenty-four (24) satellites orbiting the Earth in six (6) sets of orbits."
+  },
+  {
+    "id": "c5_science_ch9_10_q143",
+    "qNum": 143,
+    "question": "At any moment, how many satellite signals are received by a GPS receiver or cell phone to work out its exact location?",
+    "options": [
+      "24 signals",
+      "4 signals",
+      "1 signal",
+      "2 signals"
+    ],
+    "answerIndex": 1,
+    "reason": "Past paper CT CBT (29-06-2025) C12 & p. 130: Four signals are received at any moment from satellites at different places."
+  },
+  {
+    "id": "c5_science_ch9_10_q144",
+    "qNum": 144,
+    "question": "In real-world space science (and ETEA PST Peshawar 31-05-2025 #67), at what height do GPS satellites actually orbit Earth?",
+    "options": [
+      "20,200 km",
+      "400 km",
+      "36,000 km",
+      "220,200 km"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA PST Peshawar (31-05-2025) #67 key = 20,200 km (standard GPS orbit); Grade 5 textbook p. 130 mistakenly prints 400 km."
+  },
+  {
+    "id": "c5_science_ch9_10_q145",
+    "qNum": 145,
+    "question": "According to Milestone #5, in which month and year was the Global Positioning System (GPS) completed?",
+    "options": [
+      "July 1969",
+      "August 2012",
+      "October 1957",
+      "March 1994"
+    ],
+    "answerIndex": 3,
+    "reason": "Milestone #5 (p. 130): March 1994 — Completion of Global Positioning System (GPS)."
+  },
+  {
+    "id": "c5_science_ch9_10_q146",
+    "qNum": 146,
+    "question": "Within approximately how many metres can the Global Positioning System (GPS) determine an object's exact location on Earth?",
+    "options": [
+      "1,000 metres",
+      "10 kilometres",
+      "10 metres",
+      "400 metres"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 130: GPS can pinpoint a location on Earth to within about 10 metres."
+  },
+  {
+    "id": "c5_science_ch9_10_q147",
+    "qNum": 147,
+    "question": "Besides telling motorists where they currently are, what second help does GPS provide on page 130?",
+    "options": [
+      "Refuelling the car",
+      "Selecting the best route to their destination",
+      "Measuring tyre air pressure",
+      "Changing engine oil"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 130 states motorists use GPS both to tell where they are and to select the best route to their destination."
+  },
+  {
+    "id": "c5_science_ch9_10_q148",
+    "qNum": 148,
+    "question": "What does GPS stand for?",
+    "options": [
+      "Global Positioning System",
+      "Geostationary Power Station",
+      "Gravity Protection System",
+      "General Planetary Satellite"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 130: GPS = Global Positioning System."
+  },
+  {
+    "id": "c5_science_ch9_10_q149",
+    "qNum": 149,
+    "question": "If 24 GPS satellites are divided evenly across 6 sets of orbits, how many satellites are in each orbital set?",
+    "options": [
+      "8",
+      "2",
+      "6",
+      "4"
+    ],
+    "answerIndex": 3,
+    "reason": "24 satellites ÷ 6 orbits = 4 satellites per orbital plane (p. 130)."
+  },
+  {
+    "id": "c5_science_ch9_10_q150",
+    "qNum": 150,
+    "question": "In how many orbital planes are the 24 GPS satellites arranged around the Earth?",
+    "options": [
+      "3 orbits",
+      "12 orbits",
+      "6 orbits",
+      "24 orbits"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 130: The Global Positioning System consists of 24 satellites arranged in 6 orbits around the Earth."
+  },
+  {
+    "id": "c5_science_ch9_10_q151",
+    "qNum": 151,
+    "question": "According to Milestone #3, who became the first human to enter space and return safely on April 12, 1961?",
+    "options": [
+      "Edwin Aldrin",
+      "Soviet Cosmonaut Yuri Gagarin",
+      "Alan Shepard",
+      "Neil Armstrong"
+    ],
+    "answerIndex": 1,
+    "reason": "Milestone #3 (p. 130): April 12, 1961 — Soviet Cosmonaut Yuri Gagarin became the first human in space."
+  },
+  {
+    "id": "c5_science_ch9_10_q152",
+    "qNum": 152,
+    "question": "Why do astronauts wear a special space dress (space suit), and what are its benefits?",
+    "options": [
+      "It supplies oxygen, maintains body pressure, and shields against extreme space temperatures and radiation",
+      "It filters river water",
+      "It is worn only for photographs",
+      "It makes them float faster"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise Q2.iv (p. 132): Space suits supply oxygen, maintain pressure, and protect against extreme heat/cold and radiation."
+  },
+  {
+    "id": "c5_science_ch9_10_q153",
+    "qNum": 153,
+    "question": "Which set lists real problems faced by astronauts in space?",
+    "options": [
+      "Heavy rainfall and mudslides",
+      "Too much atmospheric pressure",
+      "Mosquito bites",
+      "Weightlessness (zero gravity), lack of air/oxygen, extreme temperatures, and difficulty pouring liquids"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise Q3.ii (p. 133): Astronauts face microgravity/weightlessness, vacuum (no oxygen), radiation, and extreme temperatures."
+  },
+  {
+    "id": "c5_science_ch9_10_q154",
+    "qNum": 154,
+    "question": "How do astronauts respire (breathe) in outer space where there is no air?",
+    "options": [
+      "By breathing carbon dioxide from space",
+      "Astronauts do not need to respire",
+      "By breathing oxygen supplied from pressurized tanks/cylinders inside their spacecraft and space suits",
+      "By opening spacecraft windows"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise Q3.iii (p. 133): Spacecraft and space suits carry stored oxygen supplies for astronaut respiration."
+  },
+  {
+    "id": "c5_science_ch9_10_q155",
+    "qNum": 155,
+    "question": "Why can you NOT pour water into a glass in space?",
+    "options": [
+      "Because water turns into sand",
+      "Because in a gravity-free (weightless) environment, water floats as spherical droplets instead of falling downward",
+      "Because water freezes instantly inside the spacecraft",
+      "Because glasses melt in space"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise Q3.iv (p. 133) & p. 126: Pouring relies on gravity; in zero/micro-gravity water floats freely."
+  },
+  {
+    "id": "c5_science_ch9_10_q156",
+    "qNum": 156,
+    "question": "What makes experiments on the International Space Station unique compared to laboratories on Earth's surface?",
+    "options": [
+      "They are performed in a continuous gravity-free (microgravity) environment",
+      "They use ocean salt water",
+      "They have double Earth's gravity",
+      "They are done underground"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise Q4 (p. 133) & p. 126: Scientists study biology, materials, and fluids in the ISS's gravity-free environment."
+  },
+  {
+    "id": "c5_science_ch9_10_q157",
+    "qNum": 157,
+    "question": "In Project Q5, researching the earliest astronauts in space reveals that the very first human in space (1961) was from which country?",
+    "options": [
+      "Japan",
+      "Canada",
+      "United States",
+      "Soviet Union (Yuri Gagarin)"
+    ],
+    "answerIndex": 3,
+    "reason": "Yuri Gagarin (Soviet Union) was the first human in space on April 12, 1961 (p. 130)."
+  },
+  {
+    "id": "c5_science_ch9_10_q158",
+    "qNum": 158,
+    "question": "According to Milestone #6, when was the first piece of the International Space Station (ISS) launched?",
+    "options": [
+      "August 6, 2012",
+      "March 1994",
+      "November 20, 1998",
+      "July 20, 1969"
+    ],
+    "answerIndex": 2,
+    "reason": "Milestone #6 (p. 130): November 20, 1998 — First piece of the International Space Station was launched."
+  },
+  {
+    "id": "c5_science_ch9_10_q159",
+    "qNum": 159,
+    "question": "Which essential gas must an astronaut's space suit continuously supply inside the helmet?",
+    "options": [
+      "Nitrogen only",
+      "Oxygen",
+      "Carbon dioxide",
+      "Chlorine"
+    ],
+    "answerIndex": 1,
+    "reason": "Space suits supply breathable oxygen for astronaut respiration (pp. 123, 132–133)."
+  },
+  {
+    "id": "c5_science_ch9_10_q160",
+    "qNum": 160,
+    "question": "Why do astronauts' muscles and bones weaken during long stays in space unless they exercise?",
+    "options": [
+      "Because in a gravity-free environment they do not have to support their body weight",
+      "Because gravity is ten times stronger",
+      "Because air is too thick",
+      "Because they eat too much humus"
+    ],
+    "answerIndex": 0,
+    "reason": "Extended weightlessness reduces load on muscles and bones, a key challenge in space (p. 133)."
+  },
+  {
+    "id": "c5_science_ch9_10_q161",
+    "qNum": 161,
+    "question": "Why cannot astronauts breathe directly outside the ISS without oxygen equipment?",
+    "options": [
+      "Because clouds block oxygen",
+      "Because space air is too humid",
+      "Because space only has nitrogen",
+      "Because space is a vacuum with no air or oxygen"
+    ],
+    "answerIndex": 3,
+    "reason": "Outer space has no atmosphere/oxygen, requiring stored oxygen systems (p. 133)."
+  },
+  {
+    "id": "c5_science_ch9_10_q162",
+    "qNum": 162,
+    "question": "Since water cannot be poured into an open glass in space, how do astronauts drink liquids aboard the ISS?",
+    "options": [
+      "From wide open bowls",
+      "By throwing water in the air",
+      "Through sealed pouches with straws",
+      "By boiling ice on open pans"
+    ],
+    "answerIndex": 2,
+    "reason": "In microgravity, astronauts sip drinks from sealed pouches with straws so liquid does not float away (p. 133)."
+  },
+  {
+    "id": "c5_science_ch9_10_q163",
+    "qNum": 163,
+    "question": "In space, far from massive objects like the Moon, Earth, or Sun, gravity is effectively:",
+    "options": [
+      "Negative",
+      "Zero",
+      "Ten times Earth's gravity",
+      "Double Earth's gravity"
+    ],
+    "answerIndex": 1,
+    "reason": "Past paper PST Mardan (09-07-2025) #25 & p. 126: Far from massive bodies (or in free-fall orbit), gravity is effectively zero."
+  },
+  {
+    "id": "c5_science_ch9_10_q164",
+    "qNum": 164,
+    "question": "Who was the first American astronaut to enter space (shortly after Yuri Gagarin in 1961)?",
+    "options": [
+      "Alan Shepard",
+      "Hubble",
+      "Neil Armstrong",
+      "Edwin Aldrin"
+    ],
+    "answerIndex": 0,
+    "reason": "Standard space history (and named on p. 132 Q1.iii): Alan Shepard was the first American in space (May 1961)."
+  },
+  {
+    "id": "c5_science_ch9_10_q165",
+    "qNum": 165,
+    "question": "According to Milestone #7, the robotic rover 'Curiosity' was launched on ___ and landed on Mars on ___:",
+    "options": [
+      "August 6, 2012; Nov. 26, 2011",
+      "July 20, 1969; March 1994",
+      "Oct. 4, 1957; Jan. 31, 1958",
+      "Nov. 26, 2011; August 6, 2012"
+    ],
+    "answerIndex": 3,
+    "reason": "Milestone #7 (p. 130): Curiosity was launched on Nov. 26, 2011 and landed on Mars on August 6, 2012."
+  },
+  {
+    "id": "c5_science_ch9_10_q166",
+    "qNum": 166,
+    "question": "What was the mission of the unmanned robotic rover 'Curiosity'?",
+    "options": [
+      "To carry a dog into orbit",
+      "To study the Van Allen radiation belt",
+      "To explore the environment of Mars",
+      "To orbit Venus"
+    ],
+    "answerIndex": 2,
+    "reason": "Milestone #7 (p. 130): Curiosity landed on Mars to explore the environment of Mars."
+  },
+  {
+    "id": "c5_science_ch9_10_q167",
+    "qNum": 167,
+    "question": "Which sequence places four space milestones in correct chronological order?",
+    "options": [
+      "ISS (1998) → GPS (1994) → Apollo-11 (1969) → Sputnik-1 (1957)",
+      "Sputnik-1 (1957) → Yuri Gagarin (1961) → Apollo-11 (1969) → ISS first piece (1998)",
+      "Apollo-11 (1969) → Sputnik-1 (1957) → Yuri Gagarin (1961) → ISS (1998)",
+      "Yuri Gagarin (1961) → Sputnik-1 (1957) → ISS (1998) → Apollo-11 (1969)"
+    ],
+    "answerIndex": 1,
+    "reason": "Chronological order from p. 130: 1957 → 1961 → 1969 → 1994 → 1998 → 2012."
+  },
+  {
+    "id": "c5_science_ch9_10_q168",
+    "qNum": 168,
+    "question": "Why must a space suit protect astronauts from BOTH extreme heat and extreme cold?",
+    "options": [
+      "Because in space, sunlit sides become extremely hot while shaded sides become freezing cold with no air to moderate temperature",
+      "Because space is always boiling",
+      "Because space is always 25°C",
+      "Because space suits are made of glass"
+    ],
+    "answerIndex": 0,
+    "reason": "Without an atmosphere, space has extreme temperature swings between sunlight and shadow (pp. 123, 132)."
+  },
+  {
+    "id": "c5_science_ch9_10_q169",
+    "qNum": 169,
+    "question": "Why do astronauts strap themselves into sleeping bags attached to cabin walls on the ISS?",
+    "options": [
+      "To avoid strong wind",
+      "To increase air pressure",
+      "To stay warm from snow",
+      "So they do not float around and bump into equipment while sleeping in zero gravity"
+    ],
+    "answerIndex": 3,
+    "reason": "In microgravity, astronauts must strap in while sleeping so they do not drift around (p. 133)."
+  },
+  {
+    "id": "c5_science_ch9_10_q170",
+    "qNum": 170,
+    "question": "Inside the ISS laboratory, astronauts can work without bulky space suits because:",
+    "options": [
+      "The ISS has trees growing on the outside",
+      "Space around the ISS has plenty of air",
+      "The station cabin is sealed, pressurized, and supplied with breathable oxygen",
+      "The ISS is underwater"
+    ],
+    "answerIndex": 2,
+    "reason": "The ISS provides a pressurized, oxygen-supplied cabin; space suits are worn outside (pp. 126, 133)."
+  },
+  {
+    "id": "c5_science_ch9_10_q171",
+    "qNum": 171,
+    "question": "Which force on Earth normally allows water to flow downward from a jug into a glass, but is absent in the ISS's weightless environment?",
+    "options": [
+      "Magnetism",
+      "Gravity",
+      "Static electricity",
+      "Sound"
+    ],
+    "answerIndex": 1,
+    "reason": "Gravity pulls water down into a glass on Earth; in microgravity water floats (p. 133)."
+  },
+  {
+    "id": "c5_science_ch9_10_q172",
+    "qNum": 172,
+    "question": "Why do over 250 scientists from around the world travel to stay for several months aboard the ISS?",
+    "options": [
+      "To conduct scientific research in its unique gravity-free environment",
+      "To repair ocean cables",
+      "To measure mountain heights",
+      "To mine gold from the Moon"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 126 & Q4 (p. 133): Scientists conduct microgravity experiments on the ISS that cannot be replicated on Earth."
+  },
+  {
+    "id": "c5_science_ch9_10_q173",
+    "qNum": 173,
+    "question": "What is the Russian term used on page 130 for a space traveller like Yuri Gagarin?",
+    "options": [
+      "Geologist",
+      "Aquanaut",
+      "Pilot",
+      "Cosmonaut"
+    ],
+    "answerIndex": 3,
+    "reason": "Milestone #3 (p. 130) refers to Yuri Gagarin as 'Soviet Cosmonaut Yuri Gagarin'."
+  },
+  {
+    "id": "c5_science_ch9_10_q174",
+    "qNum": 174,
+    "question": "What radiation region around Earth did Explorer-1 discover/explore in January 1958?",
+    "options": [
+      "Ozone hole",
+      "Equator belt",
+      "Van Allen radiation belt",
+      "Asteroid belt"
+    ],
+    "answerIndex": 2,
+    "reason": "Milestone #2 (p. 130): Explorer-1 explored the Van Allen radiation belt."
+  },
+  {
+    "id": "c5_science_ch9_10_q175",
+    "qNum": 175,
+    "question": "Was the Mars rover 'Curiosity' a manned or unmanned spacecraft?",
+    "options": [
+      "Geostationary TV satellite",
+      "Unmanned robotic rover",
+      "Space station",
+      "Manned space shuttle"
+    ],
+    "answerIndex": 1,
+    "reason": "Milestone #7 (p. 130): 'Unmanned spacecraft, a robotic rover Curiosity landed on Mars.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q176",
+    "qNum": 176,
+    "question": "How will you check the level of the horizontal surface of a table?",
+    "options": [
+      "By placing a spirit level on it and checking if the bubble is centred",
+      "By using a fire extinguisher",
+      "By hanging a plumb line on it",
+      "By pouring saline water on it"
+    ],
+    "answerIndex": 0,
+    "reason": "Opening Bubble 1 (p. 134) & p. 137: A spirit level checks whether a table surface is horizontal."
+  },
+  {
+    "id": "c5_science_ch9_10_q177",
+    "qNum": 177,
+    "question": "What will you use to keep a wall straight up (vertically straight)?",
+    "options": [
+      "A metre rule alone",
+      "A shoe box",
+      "A compass",
+      "A plumb line"
+    ],
+    "answerIndex": 3,
+    "reason": "Opening Bubble 2 (p. 134) & p. 138: A plumb line keeps a wall vertically straight."
+  },
+  {
+    "id": "c5_science_ch9_10_q178",
+    "qNum": 178,
+    "question": "What is the significance of First Aid?",
+    "options": [
+      "It is used to build wooden bridges",
+      "It measures horizontal surfaces",
+      "It provides immediate temporary care to save life, reduce bleeding/pain, and prevent infection until medical help arrives",
+      "It replaces all hospitals permanently"
+    ],
+    "answerIndex": 2,
+    "reason": "Opening Bubble 3 (p. 134) & pp. 142, 145: First aid saves lives and prevents worsening of injuries before hospital care."
+  },
+  {
+    "id": "c5_science_ch9_10_q179",
+    "qNum": 179,
+    "question": "Why should you NOT wear polyester or nylon clothes while working with fire?",
+    "options": [
+      "Because they dissolve in water",
+      "Because they catch fire instantly",
+      "Because they are too heavy",
+      "Because they attract magnets"
+    ],
+    "answerIndex": 1,
+    "reason": "Safety Measure 4 (p. 135): 'You should not wear polyester or nylon clothes as they catch fire instantly.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q180",
+    "qNum": 180,
+    "question": "Which artisan commonly uses a spirit level together with a planer to level a wooden table top?",
+    "options": [
+      "Carpenter",
+      "Astronaut",
+      "Doctor",
+      "Sailor"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 137: 'Have you ever seen a carpenter who levels the surface of a table top using a spirit level and a planer.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q181",
+    "qNum": 181,
+    "question": "Which worker uses a plumb line while constructing a brick wall to verify it is vertical?",
+    "options": [
+      "Pharmacist",
+      "Fisherman",
+      "Pilot",
+      "Mason"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 138 & Key Point 3 (p. 145): Masons use a plumb line to keep a brick wall vertically straight."
+  },
+  {
+    "id": "c5_science_ch9_10_q182",
+    "qNum": 182,
+    "question": "According to Key Point 5, knowledge of first aid and natural disaster management can save:",
+    "options": [
+      "Nothing at all",
+      "Only electricity bills",
+      "Substantial financial and life losses",
+      "Only paper"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point 5 (p. 145): First aid and disaster management save substantial financial and life losses."
+  },
+  {
+    "id": "c5_science_ch9_10_q183",
+    "qNum": 183,
+    "question": "According to Safety Measure 6, instead of using spit to fold or turn pages, what should you use?",
+    "options": [
+      "Saline water from a first-aid box",
+      "A piece of foam soaked in clean water",
+      "Pyodine drops",
+      "Coloured spirit"
+    ],
+    "answerIndex": 1,
+    "reason": "Safety Measure 6 (p. 135): 'Do not use spit for folding or turning pages. Use a piece of foam soaked in clean water.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q184",
+    "qNum": 184,
+    "question": "Why should a workplace NOT be wet while carrying out science or technical activities?",
+    "options": [
+      "To avoid slipping",
+      "To stop magnets from working",
+      "To increase room temperature",
+      "To keep paper dry only"
+    ],
+    "answerIndex": 0,
+    "reason": "Safety Measure 2 (p. 135): 'Workplace should not be wet to avoid slipping.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q185",
+    "qNum": 185,
+    "question": "Under whose supervision should all classroom technical activities be performed (Safety Measure 7)?",
+    "options": [
+      "Only at night",
+      "Completely alone at home",
+      "Without any guidance",
+      "Under the supervision of the teacher"
+    ],
+    "answerIndex": 3,
+    "reason": "Safety Measure 7 (p. 135): All activities should be performed under the supervision of a teacher."
+  },
+  {
+    "id": "c5_science_ch9_10_q186",
+    "qNum": 186,
+    "question": "What should you do with sharp tools immediately after using them (Safety Measure 3)?",
+    "options": [
+      "Leave them scattered on the floor",
+      "Hide them in pockets",
+      "Put them back at their proper place",
+      "Throw them in water"
+    ],
+    "answerIndex": 2,
+    "reason": "Safety Measure 3 (p. 135): Be careful with sharp tools and put them at their proper place after use."
+  },
+  {
+    "id": "c5_science_ch9_10_q187",
+    "qNum": 187,
+    "question": "Why should polyester or nylon clothes NOT be worn while working near heat or flames in a workshop or lab?",
+    "options": [
+      "They conduct high-voltage electricity",
+      "They catch fire easily and melt onto the skin, causing severe burns",
+      "They absorb too much water",
+      "They are too heavy to move in"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 135 (General Safety): Avoid polyester/nylon clothing near fire or heat because synthetic fabrics melt and stick to skin."
+  },
+  {
+    "id": "c5_science_ch9_10_q188",
+    "qNum": 188,
+    "question": "Why must the floor and workbench be kept clean and dry during technical activities?",
+    "options": [
+      "To prevent slipping accidents and electrical short circuits",
+      "To slow down the work",
+      "To make wooden tools heavier",
+      "To increase static electricity"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 135: Keeping the workplace clean and dry prevents slips, falls, and electrical hazards."
+  },
+  {
+    "id": "c5_science_ch9_10_q189",
+    "qNum": 189,
+    "question": "To check a flat horizontal table you use a ___; to check an upright vertical wall you use a ___.",
+    "options": [
+      "Plumb line; spirit level",
+      "Metre rule; thermometer",
+      "Compass; LED",
+      "Spirit level; plumb line"
+    ],
+    "answerIndex": 3,
+    "reason": "Spirit level checks horizontal surfaces; plumb line checks vertical walls (pp. 137–138)."
+  },
+  {
+    "id": "c5_science_ch9_10_q190",
+    "qNum": 190,
+    "question": "If a mason builds a tall wall without checking vertical alignment with a plumb line, what is the risk?",
+    "options": [
+      "The wall will glow",
+      "The wall will evaporate",
+      "The wall may lean and collapse",
+      "The wall will become magnetic"
+    ],
+    "answerIndex": 2,
+    "reason": "A plumb line ensures vertical straightness so walls remain structurally safe (p. 138)."
+  },
+  {
+    "id": "c5_science_ch9_10_q191",
+    "qNum": 191,
+    "question": "Why is timely first aid critical right after a road accident?",
+    "options": [
+      "It replaces hospital doctors",
+      "Stopping bleeding and protecting the injury immediately can prevent shock, infection, or death",
+      "It eliminates the need for an ambulance",
+      "It repairs the vehicle"
+    ],
+    "answerIndex": 1,
+    "reason": "Immediate first aid stabilizes the injured person until hospital treatment (pp. 142–143)."
+  },
+  {
+    "id": "c5_science_ch9_10_q192",
+    "qNum": 192,
+    "question": "Which of the following VIOLATES the General Safety Measures on page 135?",
+    "options": [
+      "Wearing nylon clothes while working near an open flame",
+      "Keeping the work area clean",
+      "Seeking teacher help for electric tools",
+      "Using damp foam to turn pages"
+    ],
+    "answerIndex": 0,
+    "reason": "Polyester and nylon catch fire instantly and must never be worn near fire (p. 135)."
+  },
+  {
+    "id": "c5_science_ch9_10_q193",
+    "qNum": 193,
+    "question": "How should sharp tools like scissors, cutters, and blades be stored after finishing an activity?",
+    "options": [
+      "Inside a pocket without a cover",
+      "Left open on a crowded desk",
+      "Scattered on the floor",
+      "Safely in their proper covers or toolbox, out of careless reach"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 135: Sharp tools must be stored safely after use to prevent accidental cuts and injuries."
+  },
+  {
+    "id": "c5_science_ch9_10_q194",
+    "qNum": 194,
+    "question": "What should you do if you see a chemical bottle in the laboratory WITHOUT a label?",
+    "options": [
+      "Mix it with water",
+      "Taste a drop to identify it",
+      "Do NOT try to use it",
+      "Smell it deeply"
+    ],
+    "answerIndex": 2,
+    "reason": "Lab Principle 4 (p. 135): 'The chemical bottles are all labelled. If there is any without label, do not try to use it.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q195",
+    "qNum": 195,
+    "question": "According to Laboratory Principle 3, where should safety equipment (fire tools, water storage, first aid box) be placed in a laboratory?",
+    "options": [
+      "Locked in a basement",
+      "Near the entrance of the lab",
+      "On the roof",
+      "Outside the school gate"
+    ],
+    "answerIndex": 1,
+    "reason": "Lab Principle 3 (p. 135): 'The safety equipment should be near the entrance of the lab.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q196",
+    "qNum": 196,
+    "question": "What protective garment should students wear BEFORE working in a laboratory (Lab Principle 1)?",
+    "options": [
+      "An apron",
+      "A polyester scarf",
+      "A space suit",
+      "A nylon jacket"
+    ],
+    "answerIndex": 0,
+    "reason": "Lab Principle 1 (p. 135): 'Wear apron before working in a laboratory.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q197",
+    "qNum": 197,
+    "question": "Which three examples of laboratory safety equipment are listed in Lab Principle 2?",
+    "options": [
+      "Plumb lines, nails, and pliers",
+      "Skewers, glue, and shoe boxes",
+      "Rubber bands, pencils, and wheels",
+      "Fire tools, water storage, and first aid box shelf"
+    ],
+    "answerIndex": 3,
+    "reason": "Lab Principle 2 (p. 135) names fire tools, water storage, and the first aid box shelf."
+  },
+  {
+    "id": "c5_science_ch9_10_q198",
+    "qNum": 198,
+    "question": "Whom should you immediately inform in case of any mishap in a laboratory (Lab Principle 5)?",
+    "options": [
+      "A passerby on the street",
+      "Nobody",
+      "The lab attendant",
+      "Only classmates"
+    ],
+    "answerIndex": 2,
+    "reason": "Lab Principle 5 (p. 135): 'Inform the lab attendant in case of any mishap.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q199",
+    "qNum": 199,
+    "question": "What protective garment should students wear inside a science laboratory to protect their clothes and body from spills?",
+    "options": [
+      "A loose woollen shawl",
+      "A laboratory apron (lab coat)",
+      "Slippers",
+      "A nylon scarf"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 135 (Lab Safety Principles): Always wear an apron when working in the science laboratory."
+  },
+  {
+    "id": "c5_science_ch9_10_q200",
+    "qNum": 200,
+    "question": "Which essential safety items should be placed near the entrance of a science laboratory for quick emergency access?",
+    "options": [
+      "Firefighting tools, water supply, and a first-aid box",
+      "Drinking snacks and lunch boxes",
+      "Musical instruments and speakers",
+      "Bookshelves and trophies"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 135: Know the location of fire extinguishers/tools, water, and the first-aid box near the lab entrance."
+  },
+  {
+    "id": "c5_science_ch9_10_q201",
+    "qNum": 201,
+    "question": "Why is safety equipment placed near the entrance of a laboratory?",
+    "options": [
+      "To decorate the doorway",
+      "To block the door",
+      "To hide it from students",
+      "So anyone entering or exiting during an emergency can reach it quickly and safely"
+    ],
+    "answerIndex": 3,
+    "reason": "Placing safety equipment near the lab entrance ensures immediate access during an emergency (p. 135)."
+  },
+  {
+    "id": "c5_science_ch9_10_q202",
+    "qNum": 202,
+    "question": "Which of the following is NOT one of the five Laboratory Principles on page 135?",
+    "options": [
+      "Never use unlabelled chemical bottles",
+      "Inform the lab attendant of any mishap",
+      "Connect 12 V LEDs to 220 V AC sockets",
+      "Wear an apron before working"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 135's 5 lab principles cover apron, safety equipment awareness, entrance placement, labelled bottles, and reporting mishaps."
+  },
+  {
+    "id": "c5_science_ch9_10_q203",
+    "qNum": 203,
+    "question": "Why should students avoid electricity-operated tools unless assisted by a teacher (Safety Measure 5)?",
+    "options": [
+      "Because they only work on 2 V",
+      "To prevent electric shock or injury from improper handling",
+      "Because electricity tools do not work in schools",
+      "Because they are made of cardboard"
+    ],
+    "answerIndex": 1,
+    "reason": "Safety Measure 5 (p. 135): Avoid electric tools; if necessary, seek the teacher's help."
+  },
+  {
+    "id": "c5_science_ch9_10_q204",
+    "qNum": 204,
+    "question": "What must a student do BEFORE using any chemical bottle in the science laboratory?",
+    "options": [
+      "Read its label carefully and follow the teacher's instructions",
+      "Taste a small drop to identify it",
+      "Mix it with another unknown bottle",
+      "Remove its label"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 135: Always read chemical labels carefully before use and never handle chemicals without guidance."
+  },
+  {
+    "id": "c5_science_ch9_10_q205",
+    "qNum": 205,
+    "question": "Why should a student NEVER leave a lit burner or ongoing experiment unattended in the laboratory?",
+    "options": [
+      "It makes the reaction stop automatically",
+      "It cleans the workbench",
+      "It saves fuel",
+      "It can cause fire, chemical spills, or equipment damage"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 135: Never leave a heating apparatus or active experiment unattended in the lab."
+  },
+  {
+    "id": "c5_science_ch9_10_q206",
+    "qNum": 206,
+    "question": "In Activity 10.1, how are the two side walls of the foot bridge model strengthened?",
+    "options": [
+      "By pouring water on cardboard",
+      "By folding wet paper alone",
+      "By placing small skewers between upper and lower supports to form triangles at alternating angles",
+      "By attaching rubber bands"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 10.1 Step 3 (p. 136): Small skewers form triangles at alternating angles between upper and lower supports."
+  },
+  {
+    "id": "c5_science_ch9_10_q207",
+    "qNum": 207,
+    "question": "In Activity 10.2, which materials are used to build a model of a bookshelf?",
+    "options": [
+      "Skewers and rubber bands",
+      "Glue and cardboard pieces",
+      "Saline water and gauze",
+      "LEDs and a 12 V battery"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.2 (p. 137): 'Make a model of a bookshelf using glue and card board pieces as shown in figure.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q208",
+    "qNum": 208,
+    "question": "What materials do you need to make a model of a foot bridge (Activity 10.1 / Exercise Q2.i)?",
+    "options": [
+      "Skewers, ice-cream sticks, paper, thread, and glue",
+      "32 LEDs, steel nail, and 12 V battery",
+      "Saline water, pyodine, and sterile gloves",
+      "Cardboard tube, shoe box, and rubber bands"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise Q2.i (p. 146) & p. 136: Skewers, ice-cream sticks, paper, thread, and glue."
+  },
+  {
+    "id": "c5_science_ch9_10_q209",
+    "qNum": 209,
+    "question": "What sort of tools and equipment are required to make a wooden model?",
+    "options": [
+      "Graduated cylinder and funnel",
+      "Pyodine, saline water, and gauze",
+      "Telescope and compass",
+      "Saw, hammer, measuring scale/ruler, pencil, spirit level, glue/nails, and sandpaper"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise Q3.i (p. 146): Cutting, measuring, fastening, and smoothing woodworking tools (saw, hammer, ruler, glue/nails, sandpaper)."
+  },
+  {
+    "id": "c5_science_ch9_10_q210",
+    "qNum": 210,
+    "question": "How does Activity 10.1 define a 'skewer'?",
+    "options": [
+      "A round cardboard wheel",
+      "A bottle of coloured spirit",
+      "A long thin pointed piece of wood or metal",
+      "A glass tube with a bubble"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 136 explicitly defines: 'A skewer is a long thin pointed piece of wood or metal.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q211",
+    "qNum": 211,
+    "question": "According to page 136 and Key Point 1, why is model making considered a useful skill?",
+    "options": [
+      "It stops earthquakes",
+      "It promotes working with hands and practical technical understanding",
+      "It generates electricity",
+      "It replaces reading books"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 136: 'Model making is very useful skill. It promotes working with hands.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q212",
+    "qNum": 212,
+    "question": "In Activity 10.1, how is the DECK (walking floor) of the foot bridge model constructed?",
+    "options": [
+      "By pasting ice-cream sticks onto a strip of paper using glue",
+      "By melting clay",
+      "By twisting copper wire",
+      "By tying plastic bottles"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.1 Step 4 (p. 136): Construct the deck by pasting ice-cream sticks on a strip of paper using glue."
+  },
+  {
+    "id": "c5_science_ch9_10_q213",
+    "qNum": 213,
+    "question": "Why is sketching your design on paper the VERY FIRST step in making a foot bridge model (Activity 10.1)?",
+    "options": [
+      "It makes the glue dry faster",
+      "It replaces the wooden beams",
+      "It turns paper into wood",
+      "It helps assess how many skewers you will need and their exact lengths"
+    ],
+    "answerIndex": 3,
+    "reason": "Step 1 (p. 136): 'Sketch out your design on paper. It will help you to assess that how many skewers you will need.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q214",
+    "qNum": 214,
+    "question": "In Activity 10.1 Step 5, at least how many horizontal skewers (beams) are laid out to support the two vertical side walls?",
+    "options": [
+      "Zero beams",
+      "Only 1 vertical skewer",
+      "At least 2 horizontal skewers",
+      "At least 20 skewers"
+    ],
+    "answerIndex": 2,
+    "reason": "Step 5 (p. 136): Lay out at least two horizontal skewers (beams) on which the two side walls stand vertically."
+  },
+  {
+    "id": "c5_science_ch9_10_q215",
+    "qNum": 215,
+    "question": "What is a 'skewer' as used in Activity 10.1 (making a model foot bridge)?",
+    "options": [
+      "A circular glass lens",
+      "A long, thin, pointed piece of wood or metal",
+      "A curved plastic bottle cap",
+      "A heavy iron hammer"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 136: Skewers are long, thin, pointed pieces of wood or metal used to build the foot bridge frame."
+  },
+  {
+    "id": "c5_science_ch9_10_q216",
+    "qNum": 216,
+    "question": "Why are alternating triangles used in the side walls of the model foot bridge in Activity 10.1?",
+    "options": [
+      "Triangles distribute weight evenly and give the bridge high structural strength",
+      "Triangles use less glue than straight lines",
+      "Triangles make the bridge float on water",
+      "Triangles are easier to melt"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 136: Alternating triangular trusses give strength and stability to the foot bridge walls."
+  },
+  {
+    "id": "c5_science_ch9_10_q217",
+    "qNum": 217,
+    "question": "After gluing the deck onto the beams in Activity 10.1, what is the final step before testing the foot bridge model?",
+    "options": [
+      "Cut the beams off",
+      "Burn the paper strip",
+      "Soak it in water immediately",
+      "Let it dry for a few hours, then place the foot bridge across two books"
+    ],
+    "answerIndex": 3,
+    "reason": "Step 6 (p. 136): Let it dry for a few hours and place the foot bridge on two books."
+  },
+  {
+    "id": "c5_science_ch9_10_q218",
+    "qNum": 218,
+    "question": "To make sure the shelves inside a real wooden bookshelf are perfectly flat horizontally, which tool from Chapter 10 should be used?",
+    "options": [
+      "Pliers",
+      "Fire extinguisher",
+      "Spirit level",
+      "Saline water"
+    ],
+    "answerIndex": 2,
+    "reason": "A spirit level checks horizontal surfaces like shelves and table tops (p. 137)."
+  },
+  {
+    "id": "c5_science_ch9_10_q219",
+    "qNum": 219,
+    "question": "Real-life pedestrian foot bridges across rivers or canals are often built using:",
+    "options": [
+      "Glass and sand",
+      "Rope and wooden planks",
+      "Rubber bands and pencils",
+      "Cardboard and tape"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 136 notes pedestrian bridges made of rope and wooden planks across rivers or canals."
+  },
+  {
+    "id": "c5_science_ch9_10_q220",
+    "qNum": 220,
+    "question": "When using sharp woodworking tools like a saw or cutter to build a model, which safety rule applies?",
+    "options": [
+      "Handle carefully under teacher supervision and return tools to their proper place after use",
+      "Work without supervision",
+      "Wear loose nylon sleeves near heat",
+      "Leave them on a wet floor"
+    ],
+    "answerIndex": 0,
+    "reason": "Safety Measures 3 & 7 (p. 135) require careful handling, proper storage, and teacher supervision."
+  },
+  {
+    "id": "c5_science_ch9_10_q221",
+    "qNum": 221,
+    "question": "What everyday recyclable material is primarily used to construct the model bookshelf in Activity 10.2?",
+    "options": [
+      "Rubber tubes",
+      "Glass bottles",
+      "Iron rods",
+      "Cardboard boxes / thick cardboard sheets"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 136 (Activity 10.2): Thick cardboard sheets/boxes are cut, measured, and glued to make a model bookshelf."
+  },
+  {
+    "id": "c5_science_ch9_10_q222",
+    "qNum": 222,
+    "question": "In Activity 10.2, why is measuring and marking straight lines before cutting essential?",
+    "options": [
+      "To make the cardboard softer",
+      "To change the colour of the wood",
+      "So all shelves and sides fit accurately and stand balanced without wobbling",
+      "To increase the weight of the glue"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 136–137: Accurate measurement and marking ensure neat joins and a level, stable model."
+  },
+  {
+    "id": "c5_science_ch9_10_q223",
+    "qNum": 223,
+    "question": "We check the horizontal surface level:",
+    "options": [
+      "plumb line",
+      "metre rule",
+      "spirit level",
+      "triangle"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Exercise Q1.i (p. 145) & p. 137: A spirit level checks whether a surface is horizontal."
+  },
+  {
+    "id": "c5_science_ch9_10_q224",
+    "qNum": 224,
+    "question": "In Activity 10.3, when you place a spirit level on a table top, how do you know the surface is PERFECTLY horizontal?",
+    "options": [
+      "The liquid drains out",
+      "The air bubble is exactly in the middle of the two marked lines on the tube",
+      "The bubble touches the far left edge",
+      "The bubble disappears completely"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.3 Step 2 (p. 137): If the bubble is exactly in the middle of the two marked lines, the surface is perfectly horizontal."
+  },
+  {
+    "id": "c5_science_ch9_10_q225",
+    "qNum": 225,
+    "question": "Which one of the following is the function of the bubble tube aligned at a 45° angle in a three-tube spirit level?",
+    "options": [
+      "Checking circular levels",
+      "Checking vertical surfaces",
+      "Checking horizontal surfaces",
+      "Checking inclined surfaces"
+    ],
+    "answerIndex": 3,
+    "reason": "Past papers PST Peshawar (31-05-2025) #68 & PET CBT (2025) C2 & p. 138: The 45° tube checks inclined surfaces."
+  },
+  {
+    "id": "c5_science_ch9_10_q226",
+    "qNum": 226,
+    "question": "What is the main difference between the functions of a spirit level and a plumb line?",
+    "options": [
+      "Both measure temperature",
+      "Both measure electric current",
+      "A spirit level checks horizontal surfaces; a plumb line checks vertical straightness",
+      "A spirit level checks vertical walls only; a plumb line checks horizontal tables only"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise Q2.ii (p. 146) & pp. 137–138: Spirit level = horizontal level; plumb line = vertical alignment."
+  },
+  {
+    "id": "c5_science_ch9_10_q227",
+    "qNum": 227,
+    "question": "You have to install a picture frame on a wall. How can it be kept straight BOTH horizontally and vertically?",
+    "options": [
+      "Guess by eye without tools",
+      "Use a spirit level on the top edge (horizontal) and a plumb line or vertical spirit-level tube along the side edge (vertical)",
+      "Use only a rubber band",
+      "Use saline water"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise Q2.iv (p. 146): Use a spirit level for horizontal straightness and a plumb line (or vertical tube) for vertical straightness."
+  },
+  {
+    "id": "c5_science_ch9_10_q228",
+    "qNum": 228,
+    "question": "In Activity 10.3, if the bubble in the spirit level moves to ONE SIDE and is not at the centre, what does this indicate?",
+    "options": [
+      "The surface is NOT horizontal (it is tilted)",
+      "The surface is perfectly horizontal",
+      "The table is vertical",
+      "The spirit level is magnetic"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.3 Step 3 (p. 137): If the bubble is off-centre on either side, the surface is not horizontal."
+  },
+  {
+    "id": "c5_science_ch9_10_q229",
+    "qNum": 229,
+    "question": "In a three-tube spirit level, at what angle is the bubble tube set to check an inclined surface?",
+    "options": [
+      "60°",
+      "90°",
+      "30°",
+      "45°"
+    ],
+    "answerIndex": 3,
+    "reason": "Past paper PET CBT (2025) C2 & p. 138: The inclined-surface tube is set at an angle of 45°."
+  },
+  {
+    "id": "c5_science_ch9_10_q230",
+    "qNum": 230,
+    "question": "What liquid is usually filled inside the bubble tube of a spirit level?",
+    "options": [
+      "Molten iron",
+      "Saline water",
+      "Coloured spirit",
+      "Pyodine"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 137 states the bubble tube is filled with a liquid, usually coloured spirit, leaving an air bubble."
+  },
+  {
+    "id": "c5_science_ch9_10_q231",
+    "qNum": 231,
+    "question": "Which group of professional workers is listed on page 137 as using spirit levels?",
+    "options": [
+      "Only doctors and nurses",
+      "Carpenters, masons, frame makers, electricians, and plumbers",
+      "Only astronauts and sailors",
+      "Only fishermen"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 137 lists carpenters, masons, frame makers, electricians, and plumbers."
+  },
+  {
+    "id": "c5_science_ch9_10_q232",
+    "qNum": 232,
+    "question": "How many bubble tubes are installed in the multi-purpose spirit level shown on page 138, and what three orientations do they check?",
+    "options": [
+      "Three tubes: horizontal, vertical, and 45° inclined",
+      "Four tubes: hot, cold, wet, dry",
+      "One tube: 45° only",
+      "Two tubes: north and south"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 138: Three bubble tubes check horizontal, vertical, and 45° inclined surfaces."
+  },
+  {
+    "id": "c5_science_ch9_10_q233",
+    "qNum": 233,
+    "question": "When a spirit level is placed on a perfectly horizontal surface, where does the air bubble inside the horizontal tube settle?",
+    "options": [
+      "It disappears completely",
+      "At the extreme left end",
+      "At the extreme right end",
+      "Exactly in the centre between the two marked lines"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 137–138: On a perfectly level horizontal surface, the air bubble stays centred between the reference marks."
+  },
+  {
+    "id": "c5_science_ch9_10_q234",
+    "qNum": 234,
+    "question": "How many glass bubble tubes are commonly fitted in a standard modern mason's/carpenter's spirit level shown on page 138?",
+    "options": [
+      "One tube only",
+      "Five circular tubes",
+      "Three tubes (horizontal, vertical, and 45° inclined)",
+      "Two parallel tubes only"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 138: A spirit level typically has three bubble tubes —horizontal, vertical, and one set at 45° for inclined surfaces."
+  },
+  {
+    "id": "c5_science_ch9_10_q235",
+    "qNum": 235,
+    "question": "Why is a small air bubble intentionally left inside the liquid-filled glass tube of a spirit level?",
+    "options": [
+      "To make the tool lighter",
+      "Because the bubble floats to the highest point, centring between the two marks only when perfectly level",
+      "To measure air pressure",
+      "Because the tube leaked"
+    ],
+    "answerIndex": 1,
+    "reason": "The air bubble moves to the centre between two marked lines when the surface is perfectly horizontal (p. 137)."
+  },
+  {
+    "id": "c5_science_ch9_10_q236",
+    "qNum": 236,
+    "question": "A carpenter wants to install a wooden ramp inclined at 45°. Which part of a three-tube spirit level should they watch?",
+    "options": [
+      "The 45° inclined bubble tube",
+      "The metal handle",
+      "The horizontal tube",
+      "The vertical tube"
+    ],
+    "answerIndex": 0,
+    "reason": "The 45° bubble tube checks inclined surfaces at 45° (p. 138)."
+  },
+  {
+    "id": "c5_science_ch9_10_q237",
+    "qNum": 237,
+    "question": "In the Glossary, 'A device to check the level of a horizontal surface' is the exact definition of:",
+    "options": [
+      "Plumbline",
+      "Magnetic compass",
+      "Microscope",
+      "Spirit level"
+    ],
+    "answerIndex": 3,
+    "reason": "Glossary (p. 148): Spirit level = 'A device to check the level of a horizontal surface.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q238",
+    "qNum": 238,
+    "question": "Which single modern tool from page 138 can check BOTH the horizontal top and vertical side of a picture frame?",
+    "options": [
+      "A shoe box",
+      "A pyodine bottle",
+      "A three-tube spirit level (having both horizontal and vertical bubble tubes)",
+      "A single-tube ruler"
+    ],
+    "answerIndex": 2,
+    "reason": "A 3-tube spirit level includes separate tubes for horizontal, vertical, and 45° surfaces (p. 138)."
+  },
+  {
+    "id": "c5_science_ch9_10_q239",
+    "qNum": 239,
+    "question": "Why is coloured spirit (alcohol) used inside a spirit level tube instead of plain water?",
+    "options": [
+      "Spirit glows in the dark",
+      "Coloured spirit is easy to see and does not freeze easily in cold weather",
+      "Spirit is heavier than mercury",
+      "Water cannot form an air bubble"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 137: Coloured spirit makes the bubble clearly visible and resists freezing at low temperatures."
+  },
+  {
+    "id": "c5_science_ch9_10_q240",
+    "qNum": 240,
+    "question": "What does a mason use to keep a wall vertical?",
+    "options": [
+      "Metre rule",
+      "Spirit level",
+      "Triangle",
+      "Plumb line"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Exercise Q1.ii (p. 145) & CT Mardan (28-05-2022) #86: A mason uses a plumb line to keep a wall vertical."
+  },
+  {
+    "id": "c5_science_ch9_10_q241",
+    "qNum": 241,
+    "question": "In Activity 10.4, when using a plumb line to install a flag pole vertically, how do you know the pole is EXACTLY vertical?",
+    "options": [
+      "When the hanging plumb bob just touches the pole",
+      "When the string breaks",
+      "When the square plate is held vertically",
+      "When the bob stays 10 cm away from the pole"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.4 (p. 138): 'The pole will be exactly vertical, when the bob just touches the pole as shown in Figure.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q242",
+    "qNum": 242,
+    "question": "In Activity 10.4, how must the square plate of the plumb line be held against the flag pole?",
+    "options": [
+      "Tied to the flag",
+      "Buried under the ground",
+      "Horizontally in contact with any side of the pole",
+      "At a 45° tilt away from the pole"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 10.4 Step 2 (p. 138): Hold the square plate horizontally in contact with any side of the pole."
+  },
+  {
+    "id": "c5_science_ch9_10_q243",
+    "qNum": 243,
+    "question": "What is a 'plumb bob' according to page 138?",
+    "options": [
+      "A glass tube filled with spirit",
+      "A weight with a pointed tip at the bottom tied to one end of a string",
+      "A wooden skewer",
+      "A 12-volt battery"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 138: 'A plumb bob is a weight with a pointed tip at the bottom. One end of a string is tied to it.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q244",
+    "qNum": 244,
+    "question": "In a plumb line, the free end of the string passes through a hole in the centre of a square plate. What is the length of each side of that square plate?",
+    "options": [
+      "Equal to the diameter of the plumb bob",
+      "Half the length of the string",
+      "1 metre",
+      "Ten times the height of the wall"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 138 states each side of the square plate is equal to the diameter of the plumb bob."
+  },
+  {
+    "id": "c5_science_ch9_10_q245",
+    "qNum": 245,
+    "question": "Which natural force pulls the plumb bob straight downward so the string forms a true vertical reference line?",
+    "options": [
+      "Static electricity",
+      "Magnetism",
+      "Wind pressure",
+      "Earth's gravity"
+    ],
+    "answerIndex": 3,
+    "reason": "Gravity pulls the heavy plumb bob straight downward toward Earth's centre, giving a true vertical line (p. 138)."
+  },
+  {
+    "id": "c5_science_ch9_10_q246",
+    "qNum": 246,
+    "question": "What is the pointed metallic weight hanging at the lower end of a plumb line called?",
+    "options": [
+      "Spirit tube",
+      "Fulcrum",
+      "Plumb bob",
+      "Compass needle"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 138 & 148: A plumb bob is the heavy pointed metal weight suspended from a string in a plumb line."
+  },
+  {
+    "id": "c5_science_ch9_10_q247",
+    "qNum": 247,
+    "question": "Which natural force pulls the plumb bob straight downward so the string shows a true vertical line?",
+    "options": [
+      "Air resistance",
+      "Earth's gravity",
+      "Friction",
+      "Magnetic attraction"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 138: Gravity pulls the heavy plumb bob directly toward Earth's centre, forming a true vertical line."
+  },
+  {
+    "id": "c5_science_ch9_10_q248",
+    "qNum": 248,
+    "question": "During Activity 10.4, if the hanging plumb bob stays noticeably away from the flag pole with a gap, what does that mean?",
+    "options": [
+      "The flag pole is leaning and NOT vertically straight",
+      "Gravity is absent",
+      "The flag pole is perfectly vertical",
+      "The string is too short"
+    ],
+    "answerIndex": 0,
+    "reason": "If the bob stays away from the pole (or presses hard into it), the pole is tilted rather than vertical (p. 138)."
+  },
+  {
+    "id": "c5_science_ch9_10_q249",
+    "qNum": 249,
+    "question": "In the Glossary, 'A device used to construct a wall vertically straight' defines:",
+    "options": [
+      "Spirit level",
+      "Compass",
+      "Fuse",
+      "Plumbline"
+    ],
+    "answerIndex": 3,
+    "reason": "Glossary (p. 148): Plumbline = 'A device used to construct a wall vertically straight.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q250",
+    "qNum": 250,
+    "question": "Why does the square plate of a plumb line have its side equal to the diameter of the bob?",
+    "options": [
+      "To measure 45° angles",
+      "To hold coloured spirit",
+      "So when the plate touches a vertical wall/pole, the centre-hung bob's outer edge just touches the wall/pole",
+      "To make the bob heavier"
+    ],
+    "answerIndex": 2,
+    "reason": "Because the string is at the plate's centre (distance = radius from wall), the bob (radius = half-diameter) just touches a true vertical wall (p. 138)."
+  },
+  {
+    "id": "c5_science_ch9_10_q251",
+    "qNum": 251,
+    "question": "In a mason's plumb line, what is the purpose of the small square plate at the top of the string?",
+    "options": [
+      "It mixes cement and sand",
+      "Its width matches the plumb bob's radius so the bob hangs just touching or parallel to a truly vertical wall",
+      "It measures the wall's temperature",
+      "It cuts bricks into equal halves"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 138: The square plate holds the string away from the wall by the bob's radius to verify true vertical alignment."
+  },
+  {
+    "id": "c5_science_ch9_10_q252",
+    "qNum": 252,
+    "question": "Besides brick walls, what schoolyard structure is checked for vertical straightness in Activity 10.4 using a plumb line?",
+    "options": [
+      "A flag pole",
+      "A football pitch",
+      "A water tank lid",
+      "A flat tabletop"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 138 (Activity 10.4): A plumb line is used to check whether a flag pole stands straight vertically."
+  },
+  {
+    "id": "c5_science_ch9_10_q253",
+    "qNum": 253,
+    "question": "In Activity 10.5, how are the 32 blue LEDs arranged on the 1 m × 5 cm cardboard strip to run safely on a 12 V battery?",
+    "options": [
+      "All 32 LEDs directly across 220 V AC",
+      "In 2 sets of 4 LEDs",
+      "All 32 LEDs in one single series line",
+      "In 4 sets of 8 LEDs (parallel within each set, and the 4 sets connected in series)"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 10.5 (pp. 139–140): 32 LEDs are grouped into 4 sets of 8 (each set wired in parallel, then sets 1 → 2 → 3 → 4 joined in series)."
+  },
+  {
+    "id": "c5_science_ch9_10_q254",
+    "qNum": 254,
+    "question": "According to Precautions!, what must you NEVER connect your 12 V LED light string to?",
+    "options": [
+      "A cardboard strip",
+      "A 12 V battery",
+      "220 V A.C. mains supply",
+      "Connecting wires"
+    ],
+    "answerIndex": 2,
+    "reason": "Precautions! #2 (p. 140): 'Never connect this LED lights string to 220 V A.C.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q255",
+    "qNum": 255,
+    "question": "What is an LED according to page 139?",
+    "options": [
+      "A vertical reference weight",
+      "A tiny light-emitting bulb (Light Emitting Diode) that glows when 2 to 3 volts is applied across it",
+      "A sterile bandage",
+      "A satellite antenna"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 139: 'LEDs are the tiny light emitting bulbs. When a small voltage of 2 to 3 volts is applied across an LED, it starts glowing.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q256",
+    "qNum": 256,
+    "question": "Why is it necessary to join all long wires of LEDs together and all short wires together within each set when preparing a light string?",
+    "options": [
+      "Because LEDs only glow when connected with matching polarity (long = positive +, short = negative −)",
+      "To make the cardboard heavier",
+      "To allow 220 V AC operation",
+      "Because long wires are made of plastic"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise Q3.iii (p. 146) & pp. 139–140: Long leg is (+) and short leg is (−); matching polarities ensures every LED in the set glows."
+  },
+  {
+    "id": "c5_science_ch9_10_q257",
+    "qNum": 257,
+    "question": "You are provided a 6 V battery, a cardboard strip, and 12 blue LEDs (each needing ~3 V). How should you group them to make a decorating light?",
+    "options": [
+      "Make 6 sets of 2 LEDs in series",
+      "Connect all 12 LEDs in one series chain",
+      "Connect them to 220 V AC",
+      "Make 2 sets of 6 LEDs (parallel within each set), then connect the 2 sets in series across the 6 V battery"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise Q4 (p. 146): 6 V ÷ 3 V per set = 2 sets in series, with 12 ÷ 2 = 6 LEDs in parallel in each set."
+  },
+  {
+    "id": "c5_science_ch9_10_q258",
+    "qNum": 258,
+    "question": "What are the exact dimensions of the cardboard strip used in Activity 10.5 to mount the 32 LEDs?",
+    "options": [
+      "10 cm long and 1 cm wide",
+      "2 metres long and 50 cm wide",
+      "1 metre long and 5 cm wide",
+      "50 cm long and 10 cm wide"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 10.5 (p. 139): '1 metre long and 5cm wide cardboard strip.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q259",
+    "qNum": 259,
+    "question": "In Activity 10.5, if one LED in your string does NOT glow when the 12 V battery is connected, what should you try FIRST?",
+    "options": [
+      "Throw away the whole strip",
+      "Reverse (change) its leg sides and check again; if still off, replace the faulty LED",
+      "Cut off both legs",
+      "Plug it into 220 V AC"
+    ],
+    "answerIndex": 1,
+    "reason": "Precautions! #1 (p. 140): Change its leg sides and check again; if still not glowing, it is faulty — replace it."
+  },
+  {
+    "id": "c5_science_ch9_10_q260",
+    "qNum": 260,
+    "question": "What small voltage applied across a single LED makes it start glowing?",
+    "options": [
+      "2 to 3 volts",
+      "220 volts",
+      "12 volts",
+      "110 volts"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 139 states an LED starts glowing when a small voltage of 2 to 3 volts is applied."
+  },
+  {
+    "id": "c5_science_ch9_10_q261",
+    "qNum": 261,
+    "question": "On an LED, the LONGER leg (wire) is ___ and the SHORTER leg is ___:",
+    "options": [
+      "Negative (−); positive (+)",
+      "Neutral; positive (+)",
+      "Both are negative (−)",
+      "Positive (+); negative (−)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 139: 'The longer leg (wire) of an LED is positive (+) and the shorter one is negative (−).'"
+  },
+  {
+    "id": "c5_science_ch9_10_q262",
+    "qNum": 262,
+    "question": "In a 12 V string of 4 series sets (Activity 10.5), how much voltage drops across EACH set of 8 LEDs?",
+    "options": [
+      "32 volts",
+      "0.5 volts",
+      "3 volts (12 V ÷ 4 sets)",
+      "12 volts"
+    ],
+    "answerIndex": 2,
+    "reason": "12 V shared equally across 4 series sets gives 3 V per set, matching the 2–3 V rating of each LED (p. 139)."
+  },
+  {
+    "id": "c5_science_ch9_10_q263",
+    "qNum": 263,
+    "question": "In Activity 10.5 Step 4, how are Set 1, Set 2, Set 3, and Set 4 connected to each other and to the 12 V battery?",
+    "options": [
+      "All sets left disconnected",
+      "Negative of Set 1 → positive of Set 2 → ... → negative of Set 4 to (−) battery, and positive of Set 1 to (+) battery",
+      "All positive sides connected to negative of battery",
+      "Only Set 1 connected to battery"
+    ],
+    "answerIndex": 1,
+    "reason": "Step 4 (p. 140): Connect − of Set 1 to + of Set 2, − of Set 2 to + of Set 3, − of Set 3 to + of Set 4; + of Set 1 to +12 V, − of Set 4 to −12 V."
+  },
+  {
+    "id": "c5_science_ch9_10_q264",
+    "qNum": 264,
+    "question": "What does the abbreviation LED stand for?",
+    "options": [
+      "Light Emitting Diode",
+      "Low Energy Device",
+      "Linear Electric Detector",
+      "Lamp Emission Driver"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 138–139: LED stands for Light Emitting Diode."
+  },
+  {
+    "id": "c5_science_ch9_10_q265",
+    "qNum": 265,
+    "question": "How can you identify the positive (+) and negative (−) terminals of a standard LED?",
+    "options": [
+      "Both legs are always equal in length and polarity does not matter",
+      "Only the plastic cover indicates polarity",
+      "The shorter leg is positive (+) and the longer leg is negative (−)",
+      "The longer leg is positive (+) and the shorter leg is negative (−)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 139: On an LED, the longer lead is the positive (+) terminal and the shorter lead is the negative (−) terminal."
+  },
+  {
+    "id": "c5_science_ch9_10_q266",
+    "qNum": 266,
+    "question": "Which tool is used in Activity 10.5 Step 1 to make 32 pairs of holes at equal distances in the cardboard strip?",
+    "options": [
+      "A spirit level",
+      "A plumb bob",
+      "A steel nail",
+      "A wooden skewer"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 10.5 Step 1 (p. 139): Make 32 pairs of holes at equal distances with a steel nail."
+  },
+  {
+    "id": "c5_science_ch9_10_q267",
+    "qNum": 267,
+    "question": "Why does Precautions! #2 warn against connecting the classroom LED string to 220 V AC?",
+    "options": [
+      "220 V AC is too weak to light LEDs",
+      "220 V AC circuits require completely different designs and connecting a 12 V DC string directly is dangerous and burns out the LEDs",
+      "LEDs only work in sunlight",
+      "Cardboard conducts 220 V"
+    ],
+    "answerIndex": 1,
+    "reason": "Precautions! #2 (p. 140): Circuits for 220 V AC are different; 220 V AC would destroy the 12 V string and pose shock danger."
+  },
+  {
+    "id": "c5_science_ch9_10_q268",
+    "qNum": 268,
+    "question": "Can LEDs emit light of different colours?",
+    "options": [
+      "Yes — lights of different colours are emitted by different LEDs (e.g. blue, red, green, yellow)",
+      "No — LEDs emit sound only",
+      "Only when dipped in saline water",
+      "No — LEDs only emit white light"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 139 Figure 1 & 2 show LEDs emitting different colours (blue, red, green, yellow)."
+  },
+  {
+    "id": "c5_science_ch9_10_q269",
+    "qNum": 269,
+    "question": "If you have a 9 V battery and blue LEDs rated at 3 V each, how many sets should be wired in series?",
+    "options": [
+      "12 sets",
+      "1 set",
+      "9 sets",
+      "3 sets (9 V ÷ 3 V = 3)"
+    ],
+    "answerIndex": 3,
+    "reason": "9 V ÷ 3 V per set = 3 series sets, following the same principle as Activity 10.5 & Q4 (pp. 139, 146)."
+  },
+  {
+    "id": "c5_science_ch9_10_q270",
+    "qNum": 270,
+    "question": "What happens if an LED is connected directly to a 12 V battery in reverse polarity or without proper voltage division?",
+    "options": [
+      "It glows twice as brightly in reverse polarity",
+      "It recharges the battery",
+      "In reverse polarity it will not glow; excessive voltage without proper arrangement can burn out the LED",
+      "It turns into a magnet"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 139–140: LEDs are polarity-sensitive (2–3 V each); reversing connections prevents lighting, and excess voltage damages them."
+  },
+  {
+    "id": "c5_science_ch9_10_q271",
+    "qNum": 271,
+    "question": "In Activity 10.6 (making a simple guitar), what is the diameter of the round hole cut on top of the empty shoe box?",
+    "options": [
+      "About 50 cm",
+      "About 10 cm",
+      "About 1 metre",
+      "About 1 cm"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.6 Step 1 (p. 140): Cut a round hole of about 10 cm diameter on top of the empty shoe box."
+  },
+  {
+    "id": "c5_science_ch9_10_q272",
+    "qNum": 272,
+    "question": "How does a musical instrument (such as the shoe-box guitar in Activity 10.6) produce sound?",
+    "options": [
+      "By vibrations of stretched strings/rubber bands (or air columns), which produce sound waves",
+      "By evaporating spirit",
+      "By chemical burning",
+      "By magnetic attraction"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise Q3.ii (p. 146) & pp. 140–141: Plucking stretched rubber bands makes them vibrate, producing sound."
+  },
+  {
+    "id": "c5_science_ch9_10_q273",
+    "qNum": 273,
+    "question": "In Activity 10.6 Step 4, why is one of the two pencils inserted under the rubber bands TILTED slightly?",
+    "options": [
+      "To break the rubber bands",
+      "To glue the box shut",
+      "To make the box heavier",
+      "To make the effective vibrating lengths of the rubber bands different, producing different tones"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 10.6 Step 4–5 (pp. 140–141): Tilting one pencil varies effective rubber-band lengths to produce different tones."
+  },
+  {
+    "id": "c5_science_ch9_10_q274",
+    "qNum": 274,
+    "question": "Which materials are needed to make the simple guitar in Activity 10.6?",
+    "options": [
+      "32 LEDs and a 12 V battery",
+      "Plumb bob and square plate",
+      "Empty shoe box, cardboard tube/pipe, scissors, rubber bands, glue (and 2 pencils)",
+      "Skewers, ice-cream sticks, and thread"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 10.6 (p. 140): Empty shoe box, cardboard tube/pipe, scissors, rubber bands, glue, plus 2 pencils."
+  },
+  {
+    "id": "c5_science_ch9_10_q275",
+    "qNum": 275,
+    "question": "How many rubber bands are stretched over the shoe box in Activity 10.6 Step 3?",
+    "options": [
+      "Thirty-two rubber bands",
+      "Four rubber bands (two on one side of the tube and two on the other)",
+      "One rubber band only",
+      "Twelve rubber bands"
+    ],
+    "answerIndex": 1,
+    "reason": "Step 3 (p. 140): Stretch two rubber bands on one side and two more on the other side of the tube (total = 4)."
+  },
+  {
+    "id": "c5_science_ch9_10_q276",
+    "qNum": 276,
+    "question": "In Activity 10.6 (making a simple shoe-box guitar), approximately what diameter hole is cut in the lid of the shoe box?",
+    "options": [
+      "10 cm",
+      "1 cm",
+      "50 cm",
+      "2 mm"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 140 (Activity 10.6): Cut a circular hole of about 10 cm diameter in the top of the shoe box."
+  },
+  {
+    "id": "c5_science_ch9_10_q277",
+    "qNum": 277,
+    "question": "How does the model shoe-box guitar produce sound when the stretched rubber bands are plucked?",
+    "options": [
+      "The cardboard tube generates electric current",
+      "Air stops moving inside the box",
+      "Friction heats the cardboard until it whistles",
+      "Plucking causes the rubber bands to vibrate, and the hollow shoe box amplifies the sound"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 140–141: Vibrating rubber bands produce sound waves, which resonate and are amplified by the hollow box."
+  },
+  {
+    "id": "c5_science_ch9_10_q278",
+    "qNum": 278,
+    "question": "What role does the hollow shoe box with the 10 cm hole play in the simple guitar?",
+    "options": [
+      "It holds water",
+      "It stops the bands from vibrating",
+      "It acts as a sound box (resonator) to amplify the sound of the vibrating rubber bands",
+      "It generates electricity"
+    ],
+    "answerIndex": 2,
+    "reason": "The hollow box with its 10 cm sound hole amplifies vibrations of the plucked rubber bands (p. 140)."
+  },
+  {
+    "id": "c5_science_ch9_10_q279",
+    "qNum": 279,
+    "question": "When you pluck a SHORTER vibrating length of a rubber band compared to a LONGER length, how does the sound change?",
+    "options": [
+      "The shorter length produces no sound",
+      "The shorter vibrating length vibrates faster and produces a higher-pitched tone",
+      "Both produce identical sound",
+      "The longer length vibrates faster"
+    ],
+    "answerIndex": 1,
+    "reason": "Different effective lengths created by the tilted pencil produce distinct tones/pitches (pp. 140–141)."
+  },
+  {
+    "id": "c5_science_ch9_10_q280",
+    "qNum": 280,
+    "question": "Why are rubber bands of DIFFERENT thicknesses or tensions used on the model shoe-box guitar?",
+    "options": [
+      "To produce sounds of different pitches (higher and lower notes)",
+      "To make the box heavier",
+      "To prevent any vibration",
+      "To hold the lid shut permanently"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 140–141: Different thicknesses and tensions of rubber bands vibrate at different frequencies, giving different pitches."
+  },
+  {
+    "id": "c5_science_ch9_10_q281",
+    "qNum": 281,
+    "question": "What part of a real guitar is represented by the cardboard tube attached to the side of the shoe box in Activity 10.6?",
+    "options": [
+      "The tuning battery",
+      "The sound hole",
+      "The strings",
+      "The neck of the guitar"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 140: The cardboard tube serves as the neck of the model guitar."
+  },
+  {
+    "id": "c5_science_ch9_10_q282",
+    "qNum": 282,
+    "question": "In Activity 10.7 (making a movable wagon), along which coloured lines on the cardboard template do you CUT and FOLD?",
+    "options": [
+      "Cut along the red line; fold along the blue line",
+      "Cut along both lines",
+      "Cut along the blue line; fold along the red line",
+      "Fold along both lines without cutting"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 10.7 Steps 2–3 (p. 141): Cut the cardboard along the blue line; fold along the red line."
+  },
+  {
+    "id": "c5_science_ch9_10_q283",
+    "qNum": 283,
+    "question": "In Activity 10.8, which two movable vehicle models are students asked to make using instructions similar to Activity 10.7?",
+    "options": [
+      "Submarine and boat",
+      "Movable bus and trolley",
+      "Aeroplane and glider",
+      "Rocket and space station"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.8 (p. 141): 'Make model of movable bus and trolley yourself as per similar instructions given in the activity 10.7.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q284",
+    "qNum": 284,
+    "question": "In Activity 10.7, what acts as the AXLES under the movable wagon body to hold the four cardboard wheels?",
+    "options": [
+      "Two thin wooden sticks or reeds fixed with packing tape or glue",
+      "A plumb line",
+      "Two steel nails connected to a battery",
+      "Four rubber bands"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.7 Step 5 (p. 141): Fix two thin wooden sticks or reeds under the wagon body using packing tape or glue."
+  },
+  {
+    "id": "c5_science_ch9_10_q285",
+    "qNum": 285,
+    "question": "Which simple-machine principle enables the wagon, bus, and trolley models (Activities 10.7–10.8) to roll smoothly forward when pushed?",
+    "options": [
+      "Plumb line",
+      "Spirit level",
+      "Electromagnet",
+      "Wheel and axle"
+    ],
+    "answerIndex": 3,
+    "reason": "Four round cardboard wheels mounted on two wooden stick axles allow rolling motion (p. 141)."
+  },
+  {
+    "id": "c5_science_ch9_10_q286",
+    "qNum": 286,
+    "question": "How is the curved roof of the movable wagon constructed in Activity 10.7 Step 7?",
+    "options": [
+      "By nailing metal sheets",
+      "By wrapping sterile gauze",
+      "By cutting a piece of paper the size of the wagon, folding/curving it, and fixing it over the wagon body",
+      "By gluing ice-cream sticks"
+    ],
+    "answerIndex": 2,
+    "reason": "Step 7 (p. 141): Cut paper to wagon size, fold it, and fix it over the wagon as the roof."
+  },
+  {
+    "id": "c5_science_ch9_10_q287",
+    "qNum": 287,
+    "question": "What must be drilled in the centre of each of the four round cardboard wheels in Activity 10.7 Step 4?",
+    "options": [
+      "A 10 cm hole",
+      "A hole in the centre so the wheel fits onto the wooden stick/reed axle",
+      "Four holes at the rim",
+      "No holes at all"
+    ],
+    "answerIndex": 1,
+    "reason": "Step 4 (p. 141): Cut four round cardboard wheels and drill a hole in their centres."
+  },
+  {
+    "id": "c5_science_ch9_10_q288",
+    "qNum": 288,
+    "question": "In Activity 10.7 (making a movable wagon model), what do the blue lines and red lines on the template signify?",
+    "options": [
+      "Cut along the blue lines and fold along the red lines",
+      "Fold along the blue lines and cut along the red lines",
+      "Glue both blue and red lines without cutting",
+      "Erase all lines before starting"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 141 (Activity 10.7): Cut along the blue lines and fold along the red lines to shape the wagon body."
+  },
+  {
+    "id": "c5_science_ch9_10_q289",
+    "qNum": 289,
+    "question": "Why are straws/axles and circular cardboard wheels fitted underneath the wagon model in Activity 10.7?",
+    "options": [
+      "To glue the wagon to the desk",
+      "To generate electric sparks",
+      "To make the wagon completely stationary",
+      "To allow the wheels to rotate freely and reduce friction so the wagon moves smoothly"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 141: Rotating wheels mounted on axles let the wagon/bus/trolley roll smoothly."
+  },
+  {
+    "id": "c5_science_ch9_10_q290",
+    "qNum": 290,
+    "question": "Which material is NOT listed in Activity 10.7 for making the movable wagon?",
+    "options": [
+      "Coloured paper and white chart paper",
+      "Cardboard carton and packing tape",
+      "12 V battery and LEDs",
+      "Two thin wooden sticks or reeds"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 10.7 uses cardboard, 2 sticks/reeds, scissors, packing tape, coloured & white chart paper — no battery/LEDs (p. 141)."
+  },
+  {
+    "id": "c5_science_ch9_10_q291",
+    "qNum": 291,
+    "question": "If a student's cardboard wagon drags instead of rolling when pushed, what is the most likely assembly error?",
+    "options": [
+      "The paper roof is white",
+      "The wheels are glued tightly to the wagon body so they cannot rotate freely on the axles",
+      "The wagon has 4 wheels",
+      "The cardboard was folded along the red line"
+    ],
+    "answerIndex": 1,
+    "reason": "Wheels must turn freely on the wooden stick/reed axles for the wagon to roll smoothly (p. 141)."
+  },
+  {
+    "id": "c5_science_ch9_10_q292",
+    "qNum": 292,
+    "question": "Which movable models are students guided to build in Activities 10.7 and 10.8?",
+    "options": [
+      "A movable wagon, bus, and trolley",
+      "A solar water heater and wind turbine",
+      "A submarine and rocket",
+      "A real petrol engine and aircraft"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 141: Activities 10.7–10.8 guide students to build movable models of a wagon, bus, and trolley."
+  },
+  {
+    "id": "c5_science_ch9_10_q293",
+    "qNum": 293,
+    "question": "What happens if the wheels of the model wagon are glued tightly to the wagon body instead of rotating on axles?",
+    "options": [
+      "The axles spin without wheels",
+      "The wagon moves twice as fast",
+      "The wagon floats in the air",
+      "The wheels cannot turn, so the wagon drags instead of rolling smoothly"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 141: Wheels must rotate freely around the axle for the model wagon to move smoothly."
+  },
+  {
+    "id": "c5_science_ch9_10_q294",
+    "qNum": 294,
+    "question": "Saline water is used for:",
+    "options": [
+      "cleaning wounds",
+      "drinking by patients",
+      "washing hands",
+      "taking a bath"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Exercise Q1.iii (p. 145) & p. 142 Step 2: Saline water is used for cleaning wounds."
+  },
+  {
+    "id": "c5_science_ch9_10_q295",
+    "qNum": 295,
+    "question": "Sterile gauze is used:",
+    "options": [
+      "for checking blood pressure",
+      "as bandage on wound",
+      "for finding the body temperature",
+      "for cleaning workplace"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.iv (p. 146) & p. 142 Step 6: Sterile gauze is used as a swab/bandage on a wound."
+  },
+  {
+    "id": "c5_science_ch9_10_q296",
+    "qNum": 296,
+    "question": "In Activity 10.9 (Dressing a Wound), what are the FIRST TWO steps before placing a sterile bandage on a wound?",
+    "options": [
+      "(1) Put on sterile gloves from the First Aid Box; (2) Clean the wound with saline water",
+      "(1) Press with cardboard; (2) Dry in the sun",
+      "(1) Apply pyodine directly with bare hands; (2) Wash with soap",
+      "(1) Wrap with packing tape; (2) Call 1122"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.9 Steps 1–2 (p. 142): Put on sterile gloves, then clean the wound with saline water."
+  },
+  {
+    "id": "c5_science_ch9_10_q297",
+    "qNum": 297,
+    "question": "What is meant by 'First Aid'?",
+    "options": [
+      "Long-term hospital surgery",
+      "Building a foot bridge",
+      "Testing soil drainage",
+      "Temporary / instant care given to a person who has got a sudden illness or injury"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise Q2.v (p. 146), p. 142 & Glossary p. 147: Temporary/instant care given to a person with sudden illness or injury."
+  },
+  {
+    "id": "c5_science_ch9_10_q298",
+    "qNum": 298,
+    "question": "According to Activity 10.9 Step 5, what should you do if bleeding SEEPS THROUGH the first sterile bandage?",
+    "options": [
+      "Stop pressing and leave it open",
+      "Pour cold spirit on it",
+      "Add another bandage on top of it and keep pressing",
+      "Pull off the first bandage immediately"
+    ],
+    "answerIndex": 2,
+    "reason": "Step 5 (p. 142): 'If the bleeding seeps through the bandage, add another bandage on it and keep it pressing.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q299",
+    "qNum": 299,
+    "question": "The normal saline solution used for cleaning wounds is composed of:",
+    "options": [
+      "Water and iodine",
+      "Water and salt",
+      "Alcohol and iodine",
+      "Alcohol and water"
+    ],
+    "answerIndex": 1,
+    "reason": "Past paper DM Hazara (20-07-2025) #18 & p. 142: Normal saline water is a solution of water and salt."
+  },
+  {
+    "id": "c5_science_ch9_10_q300",
+    "qNum": 300,
+    "question": "The management of resources for dealing with emergency situations during earthquakes, fires, or floods is called:",
+    "options": [
+      "Disaster management",
+      "Remote sensing",
+      "Model making",
+      "Weathering"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 142 defines disaster management as managing resources for emergencies during earthquakes, fires, floods, etc."
+  },
+  {
+    "id": "c5_science_ch9_10_q301",
+    "qNum": 301,
+    "question": "Why must a wound be dressed properly according to Activity 10.9?",
+    "options": [
+      "To measure its length",
+      "To cool the room",
+      "To make it bleed faster",
+      "To prevent it from infection"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 142: 'If a person gets some injury or a wound on any part of the body, it must be dressed to prevent it from infection.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q302",
+    "qNum": 302,
+    "question": "In Activity 10.9 Step 7, a few drops of which antiseptic solution are added onto the second gauze swab before placing it over the first swab?",
+    "options": [
+      "Vinegar",
+      "Coloured spirit",
+      "Pyodine",
+      "Petrol"
+    ],
+    "answerIndex": 2,
+    "reason": "Step 7 (p. 142): Add a few drops of pyodine on another gauze swab and place it over the swab already on the wound."
+  },
+  {
+    "id": "c5_science_ch9_10_q303",
+    "qNum": 303,
+    "question": "Why is putting on a pair of STERILE GLOVES the very first step in dressing a wound (Activity 10.9)?",
+    "options": [
+      "To keep hands warm",
+      "To prevent transferring germs/infection between the helper's hands and the patient's wound",
+      "To press harder",
+      "To hold scissors better"
+    ],
+    "answerIndex": 1,
+    "reason": "Sterile gloves protect both the wound and the caregiver from contamination and infection (p. 142)."
+  },
+  {
+    "id": "c5_science_ch9_10_q304",
+    "qNum": 304,
+    "question": "What is 'First Aid' as defined in Chapter 10 and the Glossary?",
+    "options": [
+      "Temporary and immediate care given to a suddenly ill or injured person before professional medical help arrives",
+      "Long-term hospital physiotherapy",
+      "Prescribing antibiotics without a doctor",
+      "Major surgery performed at home"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 142 & 147: First aid is the temporary, instant help provided to an injured or suddenly ill person before full medical treatment."
+  },
+  {
+    "id": "c5_science_ch9_10_q305",
+    "qNum": 305,
+    "question": "What does 'disaster management' involve according to Chapter 10?",
+    "options": [
+      "Avoiding all safety drills",
+      "Ignoring emergency alarms until help arrives",
+      "Building only tall wooden towers",
+      "Preparing for, responding to, and reducing harm during natural or human-made emergencies"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 142: Disaster management covers organized preparedness, response, and safety steps to minimize loss during emergencies."
+  },
+  {
+    "id": "c5_science_ch9_10_q306",
+    "qNum": 306,
+    "question": "In Activity 10.9, at which point do you place a clean gauze swab and pyodine swab on the wound?",
+    "options": [
+      "BEFORE cleaning with saline water",
+      "BEFORE putting on gloves",
+      "AFTER bleeding has stopped",
+      "Only if there is no wound"
+    ],
+    "answerIndex": 2,
+    "reason": "Steps 6–7 (p. 142): Once bleeding stops, place a gauze swab, then a second gauze swab with drops of pyodine."
+  },
+  {
+    "id": "c5_science_ch9_10_q307",
+    "qNum": 307,
+    "question": "Which matching correctly pairs each First Aid item with its role in Activity 10.9?",
+    "options": [
+      "Sterile gauze = check blood pressure; Saline water = bath",
+      "Saline water = clean wound; Sterile bandage = stop bleeding; Pyodine = antiseptic on gauze swab",
+      "None of these",
+      "Saline water = antiseptic; Pyodine = clean floor; Sterile gloves = drink water"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.9 (p. 142): Saline water cleans wound; sterile bandage/pressure stops bleeding; pyodine on gauze prevents infection."
+  },
+  {
+    "id": "c5_science_ch9_10_q308",
+    "qNum": 308,
+    "question": "How many total steps are listed in Activity 10.9 for properly dressing a wound?",
+    "options": [
+      "8 steps",
+      "12 steps",
+      "3 steps",
+      "5 steps"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 10.9 (p. 142) lists 8 numbered steps from wearing sterile gloves to applying the final bandage."
+  },
+  {
+    "id": "c5_science_ch9_10_q309",
+    "qNum": 309,
+    "question": "Why is the first step in Activity 10.9 (dressing a wound) to wash hands or wear disposable gloves?",
+    "options": [
+      "To make the bandage stick tighter",
+      "To cool down the saline solution",
+      "To measure the depth of the cut",
+      "To prevent germs and infection from transferring between the helper and the open wound"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 142 (Activity 10.9): Clean hands/gloves prevent infection and protect both the patient and the first-aider."
+  },
+  {
+    "id": "c5_science_ch9_10_q310",
+    "qNum": 310,
+    "question": "If blood soaks through the first sterile bandage on a bleeding wound, what should you do according to Activity 10.9?",
+    "options": [
+      "Leave the wound uncovered to dry",
+      "Wash the wound with dirty tap water",
+      "Place an additional clean bandage on top without removing the first one and continue applying pressure",
+      "Rip off the first bandage immediately"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 142: Never pull off a soaked dressing (which disturbs clotting); add another clean pad on top and keep pressing."
+  },
+  {
+    "id": "c5_science_ch9_10_q311",
+    "qNum": 311,
+    "question": "The emergency phone call number is:",
+    "options": [
+      "2211",
+      "1133",
+      "1122",
+      "0911"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Exercise Q1.v (p. 146) & pp. 134, 143–144: Emergency rescue/ambulance number is 1122."
+  },
+  {
+    "id": "c5_science_ch9_10_q312",
+    "qNum": 312,
+    "question": "How should you shift a person injured in a road accident to the hospital?",
+    "options": [
+      "(1) Inform relatives first → (2) Leave patient on road → (3) Call 1122 later",
+      "(1) Shift to safe place → (2) Check bleeding/fracture & bandage → (3) Call 1122 with location & hospital → (4) Load into ambulance → (5) Inform relatives",
+      "(1) Pull patient quickly without checking fractures → (2) Wash with tap water",
+      "(1) Give food → (2) Walk home"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 143 lists the exact 5-step sequence for shifting an injured person safely to hospital."
+  },
+  {
+    "id": "c5_science_ch9_10_q313",
+    "qNum": 313,
+    "question": "What is the purpose of Activity 10.10 on page 143?",
+    "options": [
+      "Students test soil drainage",
+      "Students wire an LED string",
+      "Students build a bookshelf",
+      "Teacher conducts a demonstration and rehearsal so students learn and practise shifting an injured person to hospital"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 10.10 (p. 143): Teacher provides training and rehearsal for shifting an injured person to hospital."
+  },
+  {
+    "id": "c5_science_ch9_10_q314",
+    "qNum": 314,
+    "question": "In Project Q5, students make a model of a stretcher with low-cost material. Which simple materials best make a model stretcher?",
+    "options": [
+      "One plumb bob and a nail",
+      "Two LEDs and a 6 V battery",
+      "Two sturdy sticks/poles and a strong piece of cloth/fabric attached between them",
+      "One glass jar and sand"
+    ],
+    "answerIndex": 2,
+    "reason": "Project Q5 (p. 146): Two parallel poles/sticks with strong cloth between them form a simple low-cost stretcher."
+  },
+  {
+    "id": "c5_science_ch9_10_q315",
+    "qNum": 315,
+    "question": "When calling emergency ambulance 1122 (Step 3, p. 143), which two pieces of information must you tell them?",
+    "options": [
+      "Only your favourite colour",
+      "The exact pickup location of the injured person AND the nearby hospital for emergency treatment",
+      "Only the weather forecast",
+      "Only the date of birth"
+    ],
+    "answerIndex": 1,
+    "reason": "Step 3 (p. 143): Tell the ambulance service the pickup location and the nearby hospital for emergency treatment."
+  },
+  {
+    "id": "c5_science_ch9_10_q316",
+    "qNum": 316,
+    "question": "Why is rehearsing emergency hospital-transfer steps in school (Activity 10.10) important?",
+    "options": [
+      "So students stay calm and follow the right life-saving steps quickly during a real accident",
+      "To build roads",
+      "To measure distance",
+      "To replace ambulances"
+    ],
+    "answerIndex": 0,
+    "reason": "Rehearsals train students to act correctly and calmly during real emergencies (p. 143)."
+  },
+  {
+    "id": "c5_science_ch9_10_q317",
+    "qNum": 317,
+    "question": "Why is a stretcher useful when moving a person who may have a fracture or severe injury?",
+    "options": [
+      "It checks horizontal levels",
+      "It is faster than an ambulance",
+      "It cleans wounds automatically",
+      "It supports the body evenly and prevents worsening bone or spinal injuries during lifting"
+    ],
+    "answerIndex": 3,
+    "reason": "A stretcher keeps an injured person supported and immobilized during safe transfer (pp. 143, 146)."
+  },
+  {
+    "id": "c5_science_ch9_10_q318",
+    "qNum": 318,
+    "question": "What is the VERY FIRST step when helping someone injured in a roadside accident?",
+    "options": [
+      "Inform relatives before moving them from danger",
+      "Leave them in the middle of the road",
+      "Support and shift the injured person to a safe place (away from traffic)",
+      "Wait for rain"
+    ],
+    "answerIndex": 2,
+    "reason": "Step 1 (p. 143): Support and shift the injured person to some safe place."
+  },
+  {
+    "id": "c5_science_ch9_10_q319",
+    "qNum": 319,
+    "question": "In Step 2 of shifting an injured person, what two injuries must you check for before the ambulance arrives?",
+    "options": [
+      "Hunger or thirst",
+      "Bleeding or fracture",
+      "Hair colour",
+      "Cough or sneeze"
+    ],
+    "answerIndex": 1,
+    "reason": "Step 2 (p. 143): Check if there is bleeding or fracture; if bleeding, apply a cloth bandage to stop/reduce bleeding."
+  },
+  {
+    "id": "c5_science_ch9_10_q320",
+    "qNum": 320,
+    "question": "What is Step 5 (the final step) after shifting the injured person into the ambulance?",
+    "options": [
+      "Inform the relatives of the injured person at home and tell them which hospital he/she is being shifted to",
+      "Turn off the phone",
+      "Close the hospital",
+      "Throw away the bandage"
+    ],
+    "answerIndex": 0,
+    "reason": "Step 5 (p. 143): Inform the relatives at home and tell them the hospital where the injured person is being shifted."
+  },
+  {
+    "id": "c5_science_ch9_10_q321",
+    "qNum": 321,
+    "question": "Which emergency helpline number in Khyber Pakhtunkhwa / Pakistan is cited in Chapter 10 for shifting an injured person to hospital?",
+    "options": [
+      "911 only",
+      "1000",
+      "5555",
+      "Rescue 1122"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 143: Call Rescue 1122 for professional ambulance and emergency shifting of injured persons."
+  },
+  {
+    "id": "c5_science_ch9_10_q322",
+    "qNum": 322,
+    "question": "Before moving a seriously injured person onto a stretcher, what must rescuers check and support carefully?",
+    "options": [
+      "Lifting the person by one arm only",
+      "Giving large amounts of cold water immediately",
+      "Breathing, bleeding control, and keeping the head, neck, and spine steady without jerky movement",
+      "Asking the person to run to the ambulance"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 143: Stabilize the injured person and support the head, neck, and back carefully before shifting."
+  },
+  {
+    "id": "c5_science_ch9_10_q323",
+    "qNum": 323,
+    "question": "If a clean bandage from a first-aid box is not immediately available at a roadside accident, what does Step 2 say to use to reduce bleeding?",
+    "options": [
+      "Cardboard",
+      "Some piece of cloth applied at the injured part",
+      "Dry sand",
+      "Paper glue"
+    ],
+    "answerIndex": 1,
+    "reason": "Step 2 (p. 143): 'If there is bleeding, apply a bandage using some piece of cloth at the injured part to stop/reduce bleeding.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q324",
+    "qNum": 324,
+    "question": "According to page 143, which emergency service in Pakistan is pictured with the number 1122 on the mobile screen and ambulance?",
+    "options": [
+      "Rescue 1122 emergency ambulance service",
+      "Fireworks club",
+      "Postal service",
+      "Weather bureau"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 134, 143–144 depict Rescue 1122 emergency ambulance service."
+  },
+  {
+    "id": "c5_science_ch9_10_q325",
+    "qNum": 325,
+    "question": "When making a low-cost stretcher model in class, which material property is most important for the cloth?",
+    "options": [
+      "Magnetism",
+      "Flammability",
+      "Transparency",
+      "Strength/durability so it can support weight without tearing"
+    ],
+    "answerIndex": 3,
+    "reason": "Strong fabric and sturdy poles ensure a stretcher safely supports an injured person (p. 146)."
+  },
+  {
+    "id": "c5_science_ch9_10_q326",
+    "qNum": 326,
+    "question": "In Activity 10.10, how can a makeshift stretcher be made if a standard hospital stretcher is unavailable?",
+    "options": [
+      "Using cardboard skewers",
+      "Using thin newspaper sheets",
+      "Using two strong poles and a sturdy blanket, sheet, or coats",
+      "Using a single rubber band"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 143 (Activity 10.10): A temporary stretcher can be improvised with two strong poles and a sturdy cloth/blanket."
+  },
+  {
+    "id": "c5_science_ch9_10_q327",
+    "qNum": 327,
+    "question": "During an earthquake, what three-step safety sequence must you follow immediately?",
+    "options": [
+      "Run → Jump → Shout",
+      "Drop → Cover → Hold on",
+      "Stand up → Exit → Drop",
+      "Sit → Sleep → Wait"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 144 diagrams: During an earthquake, follow Drop → Cover → Hold on."
+  },
+  {
+    "id": "c5_science_ch9_10_q328",
+    "qNum": 328,
+    "question": "According to page 144, what three-step sequence should you follow WHEN YOU ARE OUT OF DANGER after an earthquake stops?",
+    "options": [
+      "Hold on → Stand up → Exit",
+      "Run → Push → Climb",
+      "Hide → Lock doors → Stay",
+      "Drop → Cover → Sleep"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 144 diagrams ('When you are out of danger'): Hold on → Stand up → Exit."
+  },
+  {
+    "id": "c5_science_ch9_10_q329",
+    "qNum": 329,
+    "question": "If an earthquake strikes while you are inside a CLASSROOM, what should you do?",
+    "options": [
+      "Push others in the doorway",
+      "Run toward glass windows",
+      "Stand on top of the desk",
+      "Drop down and take cover under a sturdy desk/table while protecting your head and holding on"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 144 ('If you are in classroom'): Students drop under desks and shield their heads."
+  },
+  {
+    "id": "c5_science_ch9_10_q330",
+    "qNum": 330,
+    "question": "If an earthquake strikes while you are outside in an open LAWN, what should you do?",
+    "options": [
+      "Run inside the nearest brick building",
+      "Stand directly under a tall wall",
+      "Stay in the open away from buildings, crouch/sit low, and protect your head with your hands",
+      "Climb a flagpole"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 144 ('If you are in the lawn'): Students crouch in the open lawn shielding their heads with their hands."
+  },
+  {
+    "id": "c5_science_ch9_10_q331",
+    "qNum": 331,
+    "question": "With which rescue organization does Activity 10.11 Step 2 recommend schools coordinate to arrange an earthquake training session?",
+    "options": [
+      "SUPARCO",
+      "Rescue 1122 unit",
+      "Local market",
+      "NASA"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 10.11 Step 2 (p. 144): 'Coordinate with rescue 1122 unit to arrange a training session by them.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q332",
+    "qNum": 332,
+    "question": "What is the correct three-word action sequence to follow DURING an earthquake (Activity 10.11)?",
+    "options": [
+      "Drop, Cover, Hold on",
+      "Switch on lights, Pack bags, Climb stairs",
+      "Run, Jump, Shout",
+      "Stand, Open windows, Wait"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 144: During an earthquake, immediately Drop to hands/knees, Cover head/neck under a sturdy desk, and Hold on."
+  },
+  {
+    "id": "c5_science_ch9_10_q333",
+    "qNum": 333,
+    "question": "After earthquake shaking stops and it is safe to leave the classroom, what is the three-step sequence listed on page 144?",
+    "options": [
+      "Drop, Sleep, Wait",
+      "Use the elevator, Run fast, Push others",
+      "Stay under the desk all day",
+      "Hold on, Stand up, Exit calmly to an open area"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 144: Once out of immediate danger, follow Hold on → Stand up → Exit orderly to a safe open space."
+  },
+  {
+    "id": "c5_science_ch9_10_q334",
+    "qNum": 334,
+    "question": "Why should you NOT immediately run out of a multi-storey classroom while earthquake shaking is still intense?",
+    "options": [
+      "Because earthquakes only happen outside",
+      "Because desks cannot protect anyone",
+      "Falling ceiling plaster, bricks, or panic on stairs can cause severe injury — first Drop, Cover, and Hold on until shaking stops",
+      "Because doors disappear"
+    ],
+    "answerIndex": 2,
+    "reason": "Drop–Cover–Hold on protects you from falling debris during shaking; exit only once out of danger (p. 144)."
+  },
+  {
+    "id": "c5_science_ch9_10_q335",
+    "qNum": 335,
+    "question": "Which part of the body is especially shielded with hands/arms in BOTH the classroom and lawn earthquake-drill photos on page 144?",
+    "options": [
+      "Only the knees",
+      "The head and neck",
+      "Only the shoes",
+      "Only the elbows"
+    ],
+    "answerIndex": 1,
+    "reason": "Both p. 144 photos show students shielding their heads from potential falling objects."
+  },
+  {
+    "id": "c5_science_ch9_10_q336",
+    "qNum": 336,
+    "question": "During an earthquake, why should students stay away from glass windows, mirrors, and heavy hanging objects?",
+    "options": [
+      "They can shatter or fall and cause serious head or cut injuries",
+      "They block radio signals",
+      "They make the floor slippery",
+      "They attract lightning"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 144: Staying away from glass and heavy overhead fixtures prevents falling-debris injuries during shaking."
+  },
+  {
+    "id": "c5_science_ch9_10_q337",
+    "qNum": 337,
+    "question": "Which organization is mentioned on page 144 for conducting school emergency and disaster-response training drills?",
+    "options": [
+      "WAPDA",
+      "PIA",
+      "NASA",
+      "Rescue 1122"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 144: Rescue 1122 conducts earthquake, fire, and first-aid training drills in schools."
+  },
+  {
+    "id": "c5_science_ch9_10_q338",
+    "qNum": 338,
+    "question": "In Activity 10.12 (Fire Drill), what is the correct order of the four emergency procedures upon hearing a fire alarm?",
+    "options": [
+      "(1) Ignore the alarm → (2) Finish homework",
+      "(1) Pack your bag slowly → (2) Hide under desk → (3) Close all exits → (4) Run alone",
+      "(1) Stop what you are doing → (2) Make a line behind the teacher and exit → (3) Stand away outside the building → (4) Ask staff if you need help",
+      "(1) Stand near the fire → (2) Pour polyester cloth on it → (3) Sit inside"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 10.12 (p. 144) lists those exact four fire-drill steps in sequence."
+  },
+  {
+    "id": "c5_science_ch9_10_q339",
+    "qNum": 339,
+    "question": "According to 'For Your Information' on page 145, what should you do if there is a fire extinguisher in your school?",
+    "options": [
+      "Spray it for fun during break",
+      "Read the printed instructions on it beforehand and use it carefully in case of emergency",
+      "Hide it in a locked drawer",
+      "Pour water inside it"
+    ],
+    "answerIndex": 1,
+    "reason": "For Your Information (p. 145): 'If there is a fire extinguisher in your school then read the printed instructions on it. Use it carefully in case of emergency.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q340",
+    "qNum": 340,
+    "question": "During a school fire drill (Activity 10.12), after exiting the building behind the teacher, where should students stand?",
+    "options": [
+      "Stand away outside the building/classroom at a safe distance",
+      "Back inside the classroom",
+      "In the laboratory entrance",
+      "Right against the burning wall"
+    ],
+    "answerIndex": 0,
+    "reason": "Step 3 (p. 144): 'Stand away outside the building/classroom.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q341",
+    "qNum": 341,
+    "question": "Which safety device pictured on page 145 is mounted in schools and buildings to put out small fires in an emergency?",
+    "options": [
+      "Telescope",
+      "Spirit level",
+      "Plumb line",
+      "Fire extinguisher"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 145 illustrates and explains the school fire extinguisher."
+  },
+  {
+    "id": "c5_science_ch9_10_q342",
+    "qNum": 342,
+    "question": "What is the VERY FIRST action you must take upon hearing a fire alarm in school (Activity 10.12 Step 1)?",
+    "options": [
+      "Finish writing your notes first",
+      "Hide under your desk",
+      "Stop what you are doing immediately",
+      "Search for your lunchbox"
+    ],
+    "answerIndex": 2,
+    "reason": "Step 1 (p. 144): 'On hearing the fire alarm, we should stop what we are doing.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q343",
+    "qNum": 343,
+    "question": "During a fire evacuation (Activity 10.12 Step 2), how should students leave the building?",
+    "options": [
+      "Stay seated inside",
+      "Make a line behind the teacher and exit the building orderly",
+      "Wait for the fire to go out",
+      "Run in all directions pushing each other"
+    ],
+    "answerIndex": 1,
+    "reason": "Step 2 (p. 144): 'Make line behind the teacher and exit the building.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q344",
+    "qNum": 344,
+    "question": "According to Key Point 4, what is essential before assembling and operating machines and technical tools?",
+    "options": [
+      "Knowing the correct operating method and various precautions",
+      "Ignoring instructions",
+      "Guessing by trial and error only",
+      "Working in the dark"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Point 4 (p. 145): It is essential to know the correct operating method and various precautions."
+  },
+  {
+    "id": "c5_science_ch9_10_q345",
+    "qNum": 345,
+    "question": "What is Step 1 of a school fire drill (Activity 10.12) as soon as the fire alarm rings?",
+    "options": [
+      "Finish writing your homework first",
+      "Hide inside a cupboard",
+      "Pack all books and benches",
+      "Stop all work immediately"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 144 (Activity 10.12 Step 1): Stop all work immediately upon hearing the fire alarm."
+  },
+  {
+    "id": "c5_science_ch9_10_q346",
+    "qNum": 346,
+    "question": "During a fire drill (Activity 10.12), how should students exit the building?",
+    "options": [
+      "Use the elevator to reach the roof",
+      "Return inside to collect school bags",
+      "Form a calm line behind the teacher and exit to a safe distance away from the building",
+      "Run and push through the doorway without the teacher"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 144 (Activity 10.12 Steps 2–3): Line up behind the teacher, exit calmly, and stand well away from the building."
+  },
+  {
+    "id": "c5_science_ch9_10_q347",
+    "qNum": 347,
+    "question": "How does the immediate classroom response to a FIRE ALARM differ from the immediate response during an EARTHQUAKE?",
+    "options": [
+      "There is no difference",
+      "Fire alarm: stop, line up behind teacher & EXIT immediately; Earthquake: first DROP, COVER, HOLD ON until shaking stops, then exit",
+      "Both require hiding under a desk permanently",
+      "Fire alarm requires dropping under a desk"
+    ],
+    "answerIndex": 1,
+    "reason": "Fire requires immediate orderly evacuation (Activity 10.12); earthquake requires Drop–Cover–Hold on first (Activity 10.11, p. 144)."
+  },
+  {
+    "id": "c5_science_ch9_10_q348",
+    "qNum": 348,
+    "question": "Why should students and teachers read the printed instructions on a fire extinguisher BEFORE an actual fire happens?",
+    "options": [
+      "So they know how to operate it properly and quickly without wasting precious seconds in an emergency",
+      "To change its colour",
+      "To check its weight",
+      "To use it as a plumb bob"
+    ],
+    "answerIndex": 0,
+    "reason": "Reading instructions beforehand ensures safe, rapid operation during a real fire emergency (p. 145)."
+  },
+  {
+    "id": "c5_science_ch9_10_q349",
+    "qNum": 349,
+    "question": "Whom should a student ask if they need help after evacuating during a fire drill (Activity 10.12 Step 4)?",
+    "options": [
+      "Nobody",
+      "A passerby",
+      "Strangers outside the gate",
+      "The school staff / teacher"
+    ],
+    "answerIndex": 3,
+    "reason": "Step 4 (p. 144): 'Ask the staff if you need help.'"
+  },
+  {
+    "id": "c5_science_ch9_10_q350",
+    "qNum": 350,
+    "question": "Why must students stand at a safe distance AWAY from the building after evacuating during a fire?",
+    "options": [
+      "To keep the fire alarm ringing",
+      "To get a closer view of the fire",
+      "To stay clear of smoke, flames, collapsing structures, and emergency firefighting vehicles",
+      "To block the main entrance"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 144–145: Standing well away protects students from heat/smoke and keeps access clear for firefighters."
+  }
+]
