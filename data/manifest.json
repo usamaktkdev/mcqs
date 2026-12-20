@@ -233,6 +233,24 @@
           ]
         }
       ]
+    },
+    {
+      "id": "class8",
+      "name": "Class 8",
+      "subjects": [
+        {
+          "id": "science",
+          "name": "Science",
+          "chapters": [
+            {
+              "id": "c8_science_ch1_2",
+              "title": "Unit 1: Ecology & Unit 2: Human Nervous System",
+              "file": "data/class8/science/ch1-2.json",
+              "count": 360
+            }
+          ]
+        }
+      ]
     }
   ]
 }

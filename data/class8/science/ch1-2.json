@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "c8_science_ch1_2_q1",
+    "qNum": 1,
+    "question": "The process which consumes carbon dioxide and produces oxygen is",
+    "options": [
+      "respiration.",
+      "combustion.",
+      "photosynthesis.",
+      "fossilization."
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q1 (p. 14): Photosynthesis consumes CO₂ and water to produce glucose and O₂."
+  },
+  {
+    "id": "c8_science_ch1_2_q2",
+    "qNum": 2,
+    "question": "According to the STOP AND CHECK box on page 3, what will happen if the level of carbon dioxide in the atmosphere continues to increase?",
+    "options": [
+      "Global temperature will rise (global warming), posing a serious threat to life",
+      "Photosynthesis will stop completely worldwide",
+      "Earth will enter an immediate ice age",
+      "Oxygen levels will double overnight"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 3 STOP AND CHECK & p. 4: Rising CO₂ traps more heat, causing global warming and threatening life."
+  },
+  {
+    "id": "c8_science_ch1_2_q3",
+    "qNum": 3,
+    "question": "Which pair of human activities is the main reason for the gradual increase of carbon dioxide in the atmosphere?",
+    "options": [
+      "Reforestation and ocean uptake",
+      "Excessive burning of fossil fuels and large-scale deforestation",
+      "Solar harvesting and wind energy",
+      "Photosynthesis and sewage treatment"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 3–4 & Ex. C Q1 (p. 15): Burning fossil fuels adds CO₂ while deforestation removes CO₂-absorbing trees."
+  },
+  {
+    "id": "c8_science_ch1_2_q4",
+    "qNum": 4,
+    "question": "In the reversible equation 6CO₂ + 6H₂O ⇌ C₆H₁₂O₆ + 6O₂ printed on page 3, the forward arrow (left to right) represents:",
+    "options": [
+      "Photosynthesis",
+      "Combustion",
+      "Decomposition",
+      "Respiration"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 3: Forward reaction converts 6CO₂ + 6H₂O into glucose (C₆H₁₂O₆) + 6O₂ via photosynthesis."
+  },
+  {
+    "id": "c8_science_ch1_2_q5",
+    "qNum": 5,
+    "question": "In the reversible equation 6CO₂ + 6H₂O ⇌ C₆H₁₂O₆ + 6O₂, the reverse arrow (right to left) represents:",
+    "options": [
+      "Fossilization",
+      "Respiration",
+      "Photosynthesis",
+      "Transpiration"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 3: Respiration breaks down glucose with O₂ to release CO₂ and H₂O."
+  },
+  {
+    "id": "c8_science_ch1_2_q6",
+    "qNum": 6,
+    "question": "Carbon is constantly removed from and released into the environment mainly in the form of:",
+    "options": [
+      "Carbon monoxide (CO)",
+      "Ozone (O₃)",
+      "Carbon dioxide (CO₂)",
+      "Nitrogen gas (N₂)"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 3 Fig. 1.2: CO₂ in air is the central atmospheric reservoir of the carbon cycle."
+  },
+  {
+    "id": "c8_science_ch1_2_q7",
+    "qNum": 7,
+    "question": "Which two biological processes run in opposite ways to keep oxygen and carbon dioxide in balance in nature?",
+    "options": [
+      "Evaporation and condensation",
+      "Photosynthesis and respiration",
+      "Migration and hunting",
+      "Combustion and fossilization"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 3 & 14 Key Point 2: Photosynthesis and respiration run in opposite directions to keep O₂ and CO₂ balanced."
+  },
+  {
+    "id": "c8_science_ch1_2_q8",
+    "qNum": 8,
+    "question": "Which of the following processes is NOT shown as part of the carbon cycle in Figure 1.2?",
+    "options": [
+      "Transpiration",
+      "Auto and factory emissions",
+      "Photosynthesis",
+      "Plant and animal respiration"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 1.2 (p. 3) shows photosynthesis, respiration, dead organisms/fossils, emissions, and ocean uptake — not transpiration."
+  },
+  {
+    "id": "c8_science_ch1_2_q9",
+    "qNum": 9,
+    "question": "Which process consumes oxygen and releases carbon dioxide into the atmosphere?",
+    "options": [
+      "Photosynthesis",
+      "Ocean uptake",
+      "Respiration",
+      "Afforestation"
+    ],
+    "answerIndex": 2,
+    "reason": "Reverse of B1 (p. 3): Respiration consumes O₂ and releases CO₂."
+  },
+  {
+    "id": "c8_science_ch1_2_q10",
+    "qNum": 10,
+    "question": "Which statement is TRUE about a drastic change in the level of either oxygen or carbon dioxide?",
+    "options": [
+      "It has no effect on animals or plants",
+      "It immediately stops the water cycle",
+      "It represents a serious threat to life on Earth",
+      "It only affects non-living rocks"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 3 STOP AND CHECK: A drastic change in either gas represents a serious threat to life."
+  },
+  {
+    "id": "c8_science_ch1_2_q11",
+    "qNum": 11,
+    "question": "In Figure 1.2, what happens to dead organisms and waste products over millions of years underground?",
+    "options": [
+      "They become plastic bags",
+      "They form fossils and fossil fuels",
+      "They turn directly into pure oxygen",
+      "They evaporate into clouds"
+    ],
+    "answerIndex": 1,
+    "reason": "Figure 1.2 (p. 3): Dead organisms and waste products form fossils and fossil fuels."
+  },
+  {
+    "id": "c8_science_ch1_2_q12",
+    "qNum": 12,
+    "question": "Besides plants performing photosynthesis, what large natural reservoir in Figure 1.2 absorbs carbon dioxide from the air?",
+    "options": [
+      "Oceans (ocean uptake)",
+      "Desert sand",
+      "Concrete roads",
+      "Factory chimneys"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 1.2 (p. 3): Arrow labeled 'Ocean uptake' removes CO₂ from the air."
+  },
+  {
+    "id": "c8_science_ch1_2_q13",
+    "qNum": 13,
+    "question": "Why is the oxygen cycle described as interconnected with the carbon cycle on page 3?",
+    "options": [
+      "Because both are produced only by factories",
+      "Because neither gas dissolves in ocean water",
+      "Because oxygen and carbon have the same atomic mass",
+      "Because photosynthesis produces O₂ while consuming CO₂, and respiration produces CO₂ while consuming O₂"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 3: Photosynthesis and respiration directly link O₂ and CO₂ levels."
+  },
+  {
+    "id": "c8_science_ch1_2_q14",
+    "qNum": 14,
+    "question": "In the photosynthesis equation on page 3, what is the chemical formula of the sugar (glucose) produced?",
+    "options": [
+      "O₂",
+      "CO₂",
+      "C₆H₁₂O₆",
+      "H₂O"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 3 equation: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂."
+  },
+  {
+    "id": "c8_science_ch1_2_q15",
+    "qNum": 15,
+    "question": "Continuous recycling of which two elements in Earth's environment is called a vital process of nature to sustain life?",
+    "options": [
+      "Iron and copper",
+      "Oxygen and carbon",
+      "Gold and silver",
+      "Plastic and glass"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 14 Key Point 1: Continuous recycling of oxygen and carbon sustains life on Earth."
+  },
+  {
+    "id": "c8_science_ch1_2_q16",
+    "qNum": 16,
+    "question": "Greenhouse gases",
+    "options": [
+      "burn to add heat.",
+      "trap heat.",
+      "help heat to escape.",
+      "do not allow heat to reach earth surface."
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q2 (p. 14): Greenhouse gases such as CO₂ trap heat radiations in the atmosphere."
+  },
+  {
+    "id": "c8_science_ch1_2_q17",
+    "qNum": 17,
+    "question": "The increase in the average temperature of the Earth is called:",
+    "options": [
+      "Commensalism",
+      "Afforestation",
+      "Photosynthesis",
+      "Global warming"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 4: Global warming is defined as the increase in average temperature of the Earth."
+  },
+  {
+    "id": "c8_science_ch1_2_q18",
+    "qNum": 18,
+    "question": "According to page 4, by how much has the global temperature increased in the last 100 years?",
+    "options": [
+      "1°C",
+      "5°C",
+      "10°C",
+      "12°C"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 4: The global temperature has increased by 1°C in the last 100 years."
+  },
+  {
+    "id": "c8_science_ch1_2_q19",
+    "qNum": 19,
+    "question": "According to page 4 and Key Point 3, what is a major underlying contributor to global warming?",
+    "options": [
+      "Using solar and wind power",
+      "Human population growth (overpopulation)",
+      "Protecting endangered species",
+      "Planting too many forests"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 4 & 14: Overpopulation drives massive resource use, waste, fossil fuel burning, and deforestation."
+  },
+  {
+    "id": "c8_science_ch1_2_q20",
+    "qNum": 20,
+    "question": "Which gas is described on page 4 as a 'leading greenhouse gas' because it traps heat radiations?",
+    "options": [
+      "Carbon dioxide",
+      "Hydrogen",
+      "Nitrogen",
+      "Oxygen"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 4: Carbon dioxide is a leading greenhouse gas as it traps heat radiations."
+  },
+  {
+    "id": "c8_science_ch1_2_q21",
+    "qNum": 21,
+    "question": "The unplanned removal of trees on a large scale that converts forest to non-forest land is called:",
+    "options": [
+      "Afforestation",
+      "Reforestation",
+      "Conservation",
+      "Deforestation"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 4: Deforestation converts forest to non-forest land on a large scale."
+  },
+  {
+    "id": "c8_science_ch1_2_q22",
+    "qNum": 22,
+    "question": "Gases in Earth's atmosphere that trap heat radiations and warm the planet are known as:",
+    "options": [
+      "Decomposer gases",
+      "Photosynthetic gases",
+      "Greenhouse gases",
+      "Inert gases"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B2 (p. 4): Heat-trapping atmospheric gases are greenhouse gases."
+  },
+  {
+    "id": "c8_science_ch1_2_q23",
+    "qNum": 23,
+    "question": "Which of the following is NOT listed on page 4 as a major cause of deforestation?",
+    "options": [
+      "Timber, fibre, and wood for fuel",
+      "Solar power harvesting",
+      "Urban development / urbanization",
+      "Infrastructure development (roads, rail tracks, airports)"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 4 lists urbanization, infrastructure, timber/fibre, and fuelwood — not solar power."
+  },
+  {
+    "id": "c8_science_ch1_2_q24",
+    "qNum": 24,
+    "question": "Which phenomenon does NOT lead to global warming?",
+    "options": [
+      "Photosynthesis",
+      "Burning of coal, gas, and oil",
+      "Large-scale deforestation",
+      "Increase in atmospheric CO₂"
+    ],
+    "answerIndex": 0,
+    "reason": "Photosynthesis removes CO₂ from the air rather than causing global warming."
+  },
+  {
+    "id": "c8_science_ch1_2_q25",
+    "qNum": 25,
+    "question": "Which three fossil fuels are specifically named on page 4 as adding carbon dioxide to the atmosphere when burned?",
+    "options": [
+      "Water, wind, and sunlight",
+      "Sand, clay, and limestone",
+      "Wood, paper, and cotton",
+      "Coal, gas, and oil"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 4: Burning of fossil fuels such as coal, gas and oil adds CO₂ to the atmosphere."
+  },
+  {
+    "id": "c8_science_ch1_2_q26",
+    "qNum": 26,
+    "question": "How does rapid human population growth indirectly accelerate global warming?",
+    "options": [
+      "By eliminating all oceans",
+      "By stopping plants from performing photosynthesis",
+      "By massively increasing natural resource utilization, waste generation, fossil fuel use, and deforestation",
+      "By increasing Earth's distance from the Sun"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 4: Higher population increases resource demand, waste, fossil fuels, and deforestation."
+  },
+  {
+    "id": "c8_science_ch1_2_q27",
+    "qNum": 27,
+    "question": "Building roads, rail tracks, and airports by clearing forests is categorized on page 4 as:",
+    "options": [
+      "Afforestation",
+      "Infrastructure development",
+      "Reforestation",
+      "Commensalism"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 4: Roads, rail tracks, and airports are listed under infrastructure development."
+  },
+  {
+    "id": "c8_science_ch1_2_q28",
+    "qNum": 28,
+    "question": "Which statement about global warming is INCORRECT?",
+    "options": [
+      "Global temperature has decreased by 1°C over the last 100 years",
+      "Deforestation is a leading cause of global warming",
+      "Carbon dioxide traps heat radiations",
+      "Excessive use of fossil fuels contributes to global warming"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 4: Global temperature has INCREASED (not decreased) by 1°C in the last 100 years."
+  },
+  {
+    "id": "c8_science_ch1_2_q29",
+    "qNum": 29,
+    "question": "Clearing a forest to supply firewood and building timber directly contributes to global warming because:",
+    "options": [
+      "Timber cools the atmosphere",
+      "Trees produce greenhouse gases only when standing",
+      "Cleared land turns into oceans",
+      "Fewer trees remain to absorb CO₂, and burning wood releases carbon into the air"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 4 & 11: Forests are natural carbon sinks; removing them raises atmospheric CO₂."
+  },
+  {
+    "id": "c8_science_ch1_2_q30",
+    "qNum": 30,
+    "question": "What two leading causes of global warming are paired together in the second paragraph of Section 1.3?",
+    "options": [
+      "Reforestation and afforestation",
+      "Solar energy and wind energy",
+      "Excessive use of fossil fuels and deforestation",
+      "Mutualism and commensalism"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 4: Excessive use of fossil fuels and deforestation are leading causes of global warming."
+  },
+  {
+    "id": "c8_science_ch1_2_q31",
+    "qNum": 31,
+    "question": "Greenhouse traps",
+    "options": [
+      "carbon dioxide.",
+      "heat.",
+      "light.",
+      "water."
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q9 (p. 15) & p. 4 DO YOU KNOW?: Glass or plastic sheet traps heat energy."
+  },
+  {
+    "id": "c8_science_ch1_2_q32",
+    "qNum": 32,
+    "question": "What materials are greenhouses mostly made of so they can trap heat energy?",
+    "options": [
+      "Glass or plastic sheet",
+      "Opaque iron plates",
+      "Solid brick and concrete",
+      "Thick wooden logs"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 4 DO YOU KNOW?: Greenhouses are huge structures made mostly of glass or plastic sheet."
+  },
+  {
+    "id": "c8_science_ch1_2_q33",
+    "qNum": 33,
+    "question": "In Activity 1.1, after placing one thermometer inside a closed glass jar and another outside in the sun for 20 minutes, which thermometer shows the higher temperature?",
+    "options": [
+      "The thermometer outside the jar",
+      "Both remain at 0°C",
+      "Neither thermometer changes temperature",
+      "The thermometer inside the glass jar"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 1.1 (p. 5): The closed glass jar traps heat (shown reading 101° inside vs. 82° outside)."
+  },
+  {
+    "id": "c8_science_ch1_2_q34",
+    "qNum": 34,
+    "question": "How can you grow plants of a warm area in a region with a low environmental temperature?",
+    "options": [
+      "By keeping them in complete darkness",
+      "By spraying them with cold water",
+      "By growing them inside a glass or plastic greenhouse that traps heat energy",
+      "By planting them in frozen ice"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 4 & 15 Ex. B(vi): Greenhouses trap heat to keep internal temperature higher than the cold surroundings."
+  },
+  {
+    "id": "c8_science_ch1_2_q35",
+    "qNum": 35,
+    "question": "Why are vegetables and fruit plants that cannot withstand cold grown inside a greenhouse?",
+    "options": [
+      "Because greenhouses freeze the soil",
+      "Because the glass or plastic sheet traps heat energy and keeps the inside warmer than the outside",
+      "Because greenhouses block all sunlight",
+      "Because greenhouses eliminate carbon dioxide"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 4 DO YOU KNOW?: Trapped heat keeps the greenhouse warmer than the surrounding environment."
+  },
+  {
+    "id": "c8_science_ch1_2_q36",
+    "qNum": 36,
+    "question": "Which set of materials is required to perform Activity 1.1 (Greenhouse effect) on page 5?",
+    "options": [
+      "Two thermometers, a stopwatch, and a glass jar with a lid",
+      "A microscope, glass slide, and iodine",
+      "Two funnels, plastic tube, and balloons",
+      "A spring balance and 1 kg mass"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 5 Activity 1.1: Needs two thermometers, a stopwatch, and a glass jar with lid."
+  },
+  {
+    "id": "c8_science_ch1_2_q37",
+    "qNum": 37,
+    "question": "In Activity 1.1, why are both thermometers first placed next to each other in the sun for 5 minutes before putting one in the jar?",
+    "options": [
+      "To break the glass jar",
+      "To block sunlight from the jar",
+      "To cool them down below freezing",
+      "To confirm both thermometers start at the same baseline temperature"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 5 Activity 1.1: Checks whether both thermometers show the same initial temperature after 5 minutes."
+  },
+  {
+    "id": "c8_science_ch1_2_q38",
+    "qNum": 38,
+    "question": "For how long are the closed jar (with thermometer inside) and the second thermometer left in the sun in Activity 1.1?",
+    "options": [
+      "About 3 days",
+      "About 20 seconds",
+      "About 20 minutes",
+      "About 5 hours"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 5 Activity 1.1: Place jar next to the other thermometer in the sun for about 20 minutes."
+  },
+  {
+    "id": "c8_science_ch1_2_q39",
+    "qNum": 39,
+    "question": "In the Activity 1.1 model of Earth's greenhouse effect, what does the closed glass jar represent?",
+    "options": [
+      "The ocean floor",
+      "Earth's atmosphere containing greenhouse gases that trap heat",
+      "A desert biome",
+      "A coal power station"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 4–5: Just as the glass jar traps heat inside, greenhouse gases trap heat in Earth's atmosphere."
+  },
+  {
+    "id": "c8_science_ch1_2_q40",
+    "qNum": 40,
+    "question": "Which structure made of glass or plastic sheet traps heat to maintain a warmer interior for plants?",
+    "options": [
+      "Greenhouse",
+      "Aquifer",
+      "Sewage plant",
+      "Wind turbine"
+    ],
+    "answerIndex": 0,
+    "reason": "Reverse of B9 (p. 4): A greenhouse traps heat inside."
+  },
+  {
+    "id": "c8_science_ch1_2_q41",
+    "qNum": 41,
+    "question": "If you visit a greenhouse near your home and measure temperatures as suggested in TRY IT YOURSELF, what will you observe?",
+    "options": [
+      "Inside temperature drops to 0°C",
+      "Temperature outside is always higher than inside",
+      "Inside and outside temperatures are identical on sunny days",
+      "Temperature inside the greenhouse is higher than outside"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 4 TRY IT YOURSELF & DO YOU KNOW?: Trapped heat keeps inside temperature higher than outside."
+  },
+  {
+    "id": "c8_science_ch1_2_q42",
+    "qNum": 42,
+    "question": "In the illustration of Activity 1.1, the thermometer outside reads 82° while the one inside the sealed glass jar reads:",
+    "options": [
+      "60° (lower temperature)",
+      "82° (no change)",
+      "101° (higher temperature due to trapped heat)",
+      "0° (freezing)"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 5 Activity 1.1 diagram shows 82° outside and 101° inside the closed jar."
+  },
+  {
+    "id": "c8_science_ch1_2_q43",
+    "qNum": 43,
+    "question": "A farmer in a cold mountainous region wants to grow warm-season tomatoes in winter. What is the best scientific solution from Unit 1?",
+    "options": [
+      "Release untreated sewage into the soil",
+      "Construct a plastic-sheet or glass greenhouse to trap solar heat",
+      "Keep plants in a dark cellar",
+      "Clear nearby forests to cool the air"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B20 (p. 4 & p. 15): Greenhouses enable warm-climate crops to grow in cold regions."
+  },
+  {
+    "id": "c8_science_ch1_2_q44",
+    "qNum": 44,
+    "question": "What would happen in Activity 1.1 if you forgot to close the lid of the glass jar?",
+    "options": [
+      "Warm air would escape, reducing the temperature difference between the two thermometers",
+      "Sunlight would stop entering the jar",
+      "The jar would freeze",
+      "The thermometer inside would heat up twice as fast"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 5 Activity 1.1: Closing the lid traps the heated air inside the jar."
+  },
+  {
+    "id": "c8_science_ch1_2_q45",
+    "qNum": 45,
+    "question": "Which statement about a greenhouse is TRUE?",
+    "options": [
+      "It prevents sunlight from reaching the plants",
+      "It is built only from thick steel walls",
+      "It lowers the inside temperature below the outside air",
+      "It allows sunlight to enter and traps heat energy inside"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 4 DO YOU KNOW?: Glass/plastic admits light and traps heat energy to keep temperature higher."
+  },
+  {
+    "id": "c8_science_ch1_2_q46",
+    "qNum": 46,
+    "question": "The organism that kills the other for food is called",
+    "options": [
+      "prey.",
+      "parasite.",
+      "pathogen.",
+      "predator."
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q4 (p. 14) & p. 6: One which attacks and kills the other for food is called predator."
+  },
+  {
+    "id": "c8_science_ch1_2_q47",
+    "qNum": 47,
+    "question": "Carnivorous plants feed on insects because these plants grow on marshy places deficient in",
+    "options": [
+      "carbon.",
+      "nitrogen.",
+      "calcium.",
+      "iron."
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q8 (p. 15) & p. 6: Carnivorous plants prey on insects to fulfill their nitrogen deficiency."
+  },
+  {
+    "id": "c8_science_ch1_2_q48",
+    "qNum": 48,
+    "question": "What are the three most common ecological interactions among living organisms listed in Section 1.4?",
+    "options": [
+      "Photosynthesis, respiration, and combustion",
+      "Competition, predation, and symbiosis",
+      "Reforestation, afforestation, and migration",
+      "Conduction, convection, and radiation"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 5: Most common interactions are competition, predation, and symbiosis."
+  },
+  {
+    "id": "c8_science_ch1_2_q49",
+    "qNum": 49,
+    "question": "When living organisms (even members of the same species) must use common limited resources for survival, the interaction is called:",
+    "options": [
+      "Commensalism",
+      "Decompostion",
+      "Competition",
+      "Mutualism"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 5: Competition occurs when organisms use common resources for survival."
+  },
+  {
+    "id": "c8_science_ch1_2_q50",
+    "qNum": 50,
+    "question": "Animals compete for food, water, and space to live, whereas plants compete for:",
+    "options": [
+      "Plastic, glass, and fossil fuels",
+      "Prey, oxygen, and shelter",
+      "Light, water, minerals, and root space",
+      "Nests, mates, and fur"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 5: Plants compete for light, water, minerals, and root space."
+  },
+  {
+    "id": "c8_science_ch1_2_q51",
+    "qNum": 51,
+    "question": "In predation, the animal that is hunted and killed by another organism for food is called the:",
+    "options": [
+      "Predator",
+      "Prey",
+      "Producer",
+      "Decomposer"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 6: Prey is the animal that is hunted and killed by a predator for food."
+  },
+  {
+    "id": "c8_science_ch1_2_q52",
+    "qNum": 52,
+    "question": "Which pair of plants are textbook examples of carnivorous plants that prey on insects?",
+    "options": [
+      "Pitcher plant and Venus fly trap",
+      "Cactus and pine tree",
+      "Algae and epiphyte",
+      "Mustard plant and mango tree"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 6 Figs. 1.9–1.10: Pitcher plant and Venus fly trap are carnivorous plants."
+  },
+  {
+    "id": "c8_science_ch1_2_q53",
+    "qNum": 53,
+    "question": "The interaction between two animals in which one attacks, actively kills, and feeds on the other is called:",
+    "options": [
+      "Parasitism",
+      "Mutualism",
+      "Commensalism",
+      "Predation"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B4 (p. 6): Predation involves attacking, killing, and feeding on another organism."
+  },
+  {
+    "id": "c8_science_ch1_2_q54",
+    "qNum": 54,
+    "question": "In Figures 1.7 and 1.8, which animal is shown as a 'Predator in one case' and 'Prey in another case'?",
+    "options": [
+      "Lion (eating a buffalo)",
+      "Bear (catching a fish)",
+      "Frog (eating an insect, then eaten by a snake)",
+      "Pitcher plant"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 6 Figs. 1.7–1.8: Frog as Predator (eating insect) and Frog as Prey (eaten by snake)."
+  },
+  {
+    "id": "c8_science_ch1_2_q55",
+    "qNum": 55,
+    "question": "Which type of plants fulfill their nitrogen deficiency by trapping and digesting insects?",
+    "options": [
+      "Epiphytes",
+      "Carnivorous plants",
+      "Non-flowering mosses",
+      "Aquatic algae"
+    ],
+    "answerIndex": 1,
+    "reason": "Reverse of B8 (p. 6): Carnivorous plants fulfill nitrogen deficiency by preying on insects."
+  },
+  {
+    "id": "c8_science_ch1_2_q56",
+    "qNum": 56,
+    "question": "In what kind of habitat do carnivorous plants typically grow according to Exercise A Q8?",
+    "options": [
+      "Marshy places deficient in nitrogen",
+      "High snowy peaks",
+      "Dry deserts rich in salt",
+      "Deep ocean trenches"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 15 Ex. A Q8: Carnivorous plants grow on marshy places deficient in nitrogen."
+  },
+  {
+    "id": "c8_science_ch1_2_q57",
+    "qNum": 57,
+    "question": "Can members of the SAME species compete with each other in an ecosystem?",
+    "options": [
+      "No — competition only occurs between different kingdoms",
+      "No — same-species animals always practice mutualism",
+      "Only plants can compete within the same species",
+      "Yes — even members of the same species compete for common resources"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 5: Even members of the same species compete with each other for some resources."
+  },
+  {
+    "id": "c8_science_ch1_2_q58",
+    "qNum": 58,
+    "question": "Which two large mammals are pictured as predators in Figures 1.5 and 1.6?",
+    "options": [
+      "Rabbit and mouse",
+      "Buffalo and deer",
+      "Bear and lion",
+      "Panda and pangolin"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 6 Figs. 1.5–1.6: Bear as Predator and Lion as Predator."
+  },
+  {
+    "id": "c8_science_ch1_2_q59",
+    "qNum": 59,
+    "question": "Figure 1.4 illustrates competition among carnivores (hyena, lioness, cheetah) competing primarily for:",
+    "options": [
+      "Soil minerals",
+      "Food (common prey/resources)",
+      "Sunlight",
+      "Root space"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 5 Fig. 1.4: Animals compete for food, water, and space to live."
+  },
+  {
+    "id": "c8_science_ch1_2_q60",
+    "qNum": 60,
+    "question": "Why is a snake eating a frog classified as predation rather than parasitism?",
+    "options": [
+      "Because the snake actively kills and eats the frog immediately for food",
+      "Because both snake and frog benefit",
+      "Because the frog is unharmed",
+      "Because both are plants"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 6–7: Predation involves actively killing prey for food; parasitism harms a living host."
+  },
+  {
+    "id": "c8_science_ch1_2_q61",
+    "qNum": 61,
+    "question": "The interaction in which both members get benefit from each other is",
+    "options": [
+      "mutualism.",
+      "predation.",
+      "commensalism.",
+      "competition."
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q3 (p. 14) & p. 7: Symbiotic interaction in which both members benefit is mutualism."
+  },
+  {
+    "id": "c8_science_ch1_2_q62",
+    "qNum": 62,
+    "question": "Rhizobium is a group of bacteria which live in the roots of some plants. They fix nitrogen for plant and get food in return. This relationship is",
+    "options": [
+      "parasitism.",
+      "commensalism.",
+      "mutualism.",
+      "competition."
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q5 (p. 14): Both Rhizobium (gets food) and plant (gets fixed nitrogen) benefit → mutualism."
+  },
+  {
+    "id": "c8_science_ch1_2_q63",
+    "qNum": 63,
+    "question": "What is the name of the interaction between honey bees/butterflies and brightly coloured mustard flowers?",
+    "options": [
+      "Parasitism",
+      "Predation",
+      "Commensalism",
+      "Mutualism"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 7 Text Q & Fig. 1.12: Insects get nectar and flowers get pollinated — mutualism."
+  },
+  {
+    "id": "c8_science_ch1_2_q64",
+    "qNum": 64,
+    "question": "Which of the following is a textbook example of mutualism given on page 7?",
+    "options": [
+      "Microorganisms in the gut of herbivores digesting cellulose in return for food and shelter",
+      "A bird building a nest on a tree",
+      "A lion hunting a buffalo",
+      "A leech sucking blood from human skin"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 7 & Ex. B(iii): Herbivore gut microbes digest cellulose and receive food and shelter."
+  },
+  {
+    "id": "c8_science_ch1_2_q65",
+    "qNum": 65,
+    "question": "Symbiosis is a relationship between members of two different species where at least one benefits. How many types of symbiosis are described on page 7?",
+    "options": [
+      "Five",
+      "Two (predation and competition)",
+      "Four",
+      "Three (parasitism, mutualism, commensalism)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 7: Symbiosis has three types — parasitism, mutualism, and commensalism."
+  },
+  {
+    "id": "c8_science_ch1_2_q66",
+    "qNum": 66,
+    "question": "The symbiotic association in which one member gets benefit and causes some harm to the other member is called:",
+    "options": [
+      "Mutualism",
+      "Commensalism",
+      "Parasitism",
+      "Predation"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 7: Parasitism benefits one member while harming the host."
+  },
+  {
+    "id": "c8_science_ch1_2_q67",
+    "qNum": 67,
+    "question": "Which group consists exclusively of parasites listed on page 7?",
+    "options": [
+      "Epiphyte and nesting bird",
+      "Mosquito, liver fluke, leech, and many types of bacteria",
+      "Pitcher plant and Venus fly trap",
+      "Honey bee, butterfly, and Rhizobium"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 7: Mosquito, liver fluke, leech, and many types of bacteria are examples of parasites."
+  },
+  {
+    "id": "c8_science_ch1_2_q68",
+    "qNum": 68,
+    "question": "The symbiotic interaction in which one partner gets benefit without any benefit or harm to the other organism is called:",
+    "options": [
+      "Commensalism",
+      "Competition",
+      "Mutualism",
+      "Parasitism"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 7: Commensalism benefits one partner while the other is neither helped nor harmed."
+  },
+  {
+    "id": "c8_science_ch1_2_q69",
+    "qNum": 69,
+    "question": "Small plants called epiphytes that grow on large trees for space to get better light (without harming the tree) are an example of:",
+    "options": [
+      "Parasitism",
+      "Mutualism",
+      "Predation",
+      "Commensalism"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 7 Fig. 1.13: Epiphytes on large trees illustrate commensalism."
+  },
+  {
+    "id": "c8_science_ch1_2_q70",
+    "qNum": 70,
+    "question": "Some bacteria live in the human intestine, getting food while providing us with some vitamins in return. This is an example of:",
+    "options": [
+      "Commensalism",
+      "Competition",
+      "Mutualism",
+      "Parasitism"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 7: Human gut bacteria getting food and supplying vitamins is mutualism."
+  },
+  {
+    "id": "c8_science_ch1_2_q71",
+    "qNum": 71,
+    "question": "What useful function do Rhizobium bacteria perform for the host plants in whose roots they live?",
+    "options": [
+      "They block sunlight",
+      "They fix nitrogen for the plant",
+      "They trap insects",
+      "They cause disease"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 14 Ex. A Q5: Rhizobium bacteria fix nitrogen for the plant and get food in return."
+  },
+  {
+    "id": "c8_science_ch1_2_q72",
+    "qNum": 72,
+    "question": "A bird building its nest on a tree branch gains shelter without helping or harming the tree. This relationship is:",
+    "options": [
+      "Commensalism",
+      "Mutualism",
+      "Parasitism",
+      "Predation"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 7: A bird building a nest on a tree is a textbook example of commensalism."
+  },
+  {
+    "id": "c8_science_ch1_2_q73",
+    "qNum": 73,
+    "question": "Which of the following pairs is NOT an example of mutualism?",
+    "options": [
+      "Rhizobium and plant roots",
+      "Cellulose-digesting microbes and herbivores",
+      "Honey bee and mustard flower",
+      "Leech on human skin"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 7: Leech on skin (Fig. 1.11) is parasitism, not mutualism."
+  },
+  {
+    "id": "c8_science_ch1_2_q74",
+    "qNum": 74,
+    "question": "Which statement appears verbatim in the Unit 1 Key Points on page 14?",
+    "options": [
+      "All pathogens are producers",
+      "All parasites are mutualists",
+      "All pathogens are parasites but all parasites are not pathogens",
+      "No parasite can be a pathogen"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 14 Key Point 5: 'All pathogens are parasites but all parasites are not pathogens'."
+  },
+  {
+    "id": "c8_science_ch1_2_q75",
+    "qNum": 75,
+    "question": "How does commensalism differ from mutualism?",
+    "options": [
+      "In commensalism both organisms are harmed",
+      "In commensalism only one partner benefits and the other is unaffected; in mutualism both benefit",
+      "In commensalism the predator kills the prey",
+      "There is no difference between them"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 7: Mutualism = (+, +); Commensalism = (+, 0)."
+  },
+  {
+    "id": "c8_science_ch1_2_q76",
+    "qNum": 76,
+    "question": "In a food chain, which type of organisms utilizes most of the sun energy coming to earth?",
+    "options": [
+      "Producers",
+      "Primary consumers",
+      "Secondary consumers",
+      "Tertiary consumers"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q6 (p. 14) & p. 8: Producers capture light energy directly to make food by photosynthesis."
+  },
+  {
+    "id": "c8_science_ch1_2_q77",
+    "qNum": 77,
+    "question": "What is the key difference between primary consumers and secondary consumers?",
+    "options": [
+      "Both primary and secondary consumers are decomposers",
+      "Primary consumers make food from sunlight, whereas secondary consumers are fungi",
+      "Primary consumers are carnivores, whereas secondary consumers are herbivores",
+      "Primary consumers (herbivores) feed on green plants, whereas secondary consumers (carnivores) feed on other animals"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 8 & 15 Ex. B(ii): Primary consumers are herbivores feeding on plants; secondary consumers are carnivores feeding on animals."
+  },
+  {
+    "id": "c8_science_ch1_2_q78",
+    "qNum": 78,
+    "question": "An ecological system formed by the interaction of living organisms and their non-living environment is called:",
+    "options": [
+      "A food web",
+      "A greenhouse",
+      "An ecosystem",
+      "A symbiosis"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 8: Interaction of living organisms and their non-living environment forms an ecosystem."
+  },
+  {
+    "id": "c8_science_ch1_2_q79",
+    "qNum": 79,
+    "question": "Living organisms in any ecosystem are grouped into which three main categories on page 8?",
+    "options": [
+      "Herbivores, carnivores, and omnivores",
+      "Producers, consumers, and decomposers",
+      "Plants, rocks, and water",
+      "Predators, prey, and parasites"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 8: Living organisms in an ecosystem are producers, consumers, and decomposers."
+  },
+  {
+    "id": "c8_science_ch1_2_q80",
+    "qNum": 80,
+    "question": "Which two groups of organisms are named as producers of an ecosystem on page 8?",
+    "options": [
+      "Plants and algae",
+      "Lions and bears",
+      "Fungi and bacteria",
+      "Mice and snakes"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 8: Plants and algae are producers of an ecosystem."
+  },
+  {
+    "id": "c8_science_ch1_2_q81",
+    "qNum": 81,
+    "question": "Organisms that obtain energy by breaking down dead organisms and excretory products are called:",
+    "options": [
+      "Producers",
+      "Primary consumers",
+      "Tertiary consumers",
+      "Decomposers"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 8: Decomposers break down dead organisms and excretory products."
+  },
+  {
+    "id": "c8_science_ch1_2_q82",
+    "qNum": 82,
+    "question": "Which two groups of organisms are given as examples of decomposers on page 8?",
+    "options": [
+      "Frogs and owls",
+      "Rabbits and foxes",
+      "Fungi and bacteria",
+      "Algae and grass"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 8: Fungi and bacteria are examples of decomposers."
+  },
+  {
+    "id": "c8_science_ch1_2_q83",
+    "qNum": 83,
+    "question": "Organisms that can use light energy to manufacture their own food during photosynthesis are called:",
+    "options": [
+      "Carnivores",
+      "Producers",
+      "Consumers",
+      "Decomposers"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B6 (p. 8): Producers use light energy to make food via photosynthesis."
+  },
+  {
+    "id": "c8_science_ch1_2_q84",
+    "qNum": 84,
+    "question": "Animals that feed directly on green plants are called herbivores, and in a food chain they act as:",
+    "options": [
+      "Primary consumers",
+      "Producers",
+      "Secondary consumers",
+      "Decomposers"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 8: Herbivores are primary consumers because they feed on green plants."
+  },
+  {
+    "id": "c8_science_ch1_2_q85",
+    "qNum": 85,
+    "question": "Secondary and tertiary consumers feed on other animals, so they are classified as:",
+    "options": [
+      "Producers",
+      "Decomposers",
+      "Herbivores",
+      "Carnivores"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 8: Secondary and tertiary consumers feed on other animals so they are carnivores."
+  },
+  {
+    "id": "c8_science_ch1_2_q86",
+    "qNum": 86,
+    "question": "Which of the following is an example of a producer?",
+    "options": [
+      "Owl",
+      "Fox",
+      "Algae",
+      "Mouse"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 8: Plants and algae are producers."
+  },
+  {
+    "id": "c8_science_ch1_2_q87",
+    "qNum": 87,
+    "question": "All animals in an ecosystem are classified as:",
+    "options": [
+      "Producers",
+      "Consumers (depending on plants directly or indirectly)",
+      "Decomposers",
+      "Abiotic factors"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 8 & 14 Key Point 7: All animals are consumers depending on plants directly or indirectly."
+  },
+  {
+    "id": "c8_science_ch1_2_q88",
+    "qNum": 88,
+    "question": "Which of the following is NOT a consumer?",
+    "options": [
+      "Green grass",
+      "Snake",
+      "Owl",
+      "Mouse"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 8: Green grass is a producer, not a consumer."
+  },
+  {
+    "id": "c8_science_ch1_2_q89",
+    "qNum": 89,
+    "question": "What would happen to dead bodies and excretory wastes in an ecosystem if all fungi and bacteria disappeared?",
+    "options": [
+      "Animals would start photosynthesizing",
+      "Producers would turn into carnivores",
+      "Sunlight would stop reaching Earth",
+      "Dead matter and wastes would accumulate without breaking down and recycling nutrients"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 8: Decomposers (fungi and bacteria) break down dead organisms and excretory products."
+  },
+  {
+    "id": "c8_science_ch1_2_q90",
+    "qNum": 90,
+    "question": "In a grassland ecosystem, a rabbit feeding on grass is a primary consumer, while a fox eating the rabbit is a:",
+    "options": [
+      "Producer",
+      "Decomposer",
+      "Secondary consumer (carnivore)",
+      "Herbivore"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 8–9: Herbivore (rabbit) = primary consumer; carnivore eating it (fox) = secondary consumer."
+  },
+  {
+    "id": "c8_science_ch1_2_q91",
+    "qNum": 91,
+    "question": "If you build a food chain model using plastic grass, grasshopper, frog, and snake (as in Ex. E, p. 16), which arrow sequence is correct?",
+    "options": [
+      "Grasshopper → Grass → Snake → Frog",
+      "Grass → Grasshopper → Frog → Snake",
+      "Frog → Grass → Snake → Grasshopper",
+      "Snake → Frog → Grasshopper → Grass"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 8–9 & 16 Ex. E: Energy flows from producer to primary, secondary, and tertiary consumers."
+  },
+  {
+    "id": "c8_science_ch1_2_q92",
+    "qNum": 92,
+    "question": "A series of organisms through which energy is transferred in the form of food is called a:",
+    "options": [
+      "Food chain",
+      "Greenhouse",
+      "Pyramid of mass",
+      "Carbon sink"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 8: A food chain is a series of organisms through which energy is transferred as food."
+  },
+  {
+    "id": "c8_science_ch1_2_q93",
+    "qNum": 93,
+    "question": "What is the exact sequence of organisms in the food chain shown in Figure 1.14?",
+    "options": [
+      "Owl → Snake → Mouse → Plant",
+      "Grass → Rabbit → Fox → Lion",
+      "Algae → Fish → Bear → Eagle",
+      "Plant → Mouse → Snake → Owl"
+    ],
+    "answerIndex": 3,
+    "reason": "Figure 1.14 (p. 8): Plant (producer) → Mouse (primary) → Snake (secondary) → Owl (tertiary)."
+  },
+  {
+    "id": "c8_science_ch1_2_q94",
+    "qNum": 94,
+    "question": "What is the general trophic sequence printed above Figure 1.14 on page 8?",
+    "options": [
+      "Decomposer → tertiary consumer → producer → primary consumer",
+      "Tertiary consumer → secondary consumer → primary consumer → producer",
+      "Producer → primary consumer → secondary consumer → tertiary consumer",
+      "Primary consumer → producer → tertiary consumer → secondary consumer"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 8: Producer → primary consumer → secondary consumer → tertiary consumer."
+  },
+  {
+    "id": "c8_science_ch1_2_q95",
+    "qNum": 95,
+    "question": "In an ecosystem, many food chains are interlinked with one another to form a:",
+    "options": [
+      "Commensal pair",
+      "Food web",
+      "Single chain",
+      "Carbon cycle"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 9: In an ecosystem, food chains are interlinked to form a food web."
+  },
+  {
+    "id": "c8_science_ch1_2_q96",
+    "qNum": 96,
+    "question": "In Figure 1.14, the snake occupies which trophic level?",
+    "options": [
+      "Secondary consumer",
+      "Producer",
+      "Primary consumer",
+      "Tertiary consumer"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 1.14 (p. 8): Plant (producer) → Mouse (primary) → Snake (secondary) → Owl (tertiary)."
+  },
+  {
+    "id": "c8_science_ch1_2_q97",
+    "qNum": 97,
+    "question": "In any food chain, which link is always occupied by herbivores (such as a mouse, rabbit, or grasshopper)?",
+    "options": [
+      "Fourth link (tertiary consumer)",
+      "Outside the food chain",
+      "First link (producer)",
+      "Second link (primary consumer)"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 8–9: Producers occupy the first link; herbivores (primary consumers) occupy the second link."
+  },
+  {
+    "id": "c8_science_ch1_2_q98",
+    "qNum": 98,
+    "question": "In Figure 1.14, the owl feeds on the snake and is therefore labeled as a:",
+    "options": [
+      "Decomposer",
+      "Producer",
+      "Tertiary consumer",
+      "Primary consumer"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 1.14 (p. 8): Owl is the tertiary consumer."
+  },
+  {
+    "id": "c8_science_ch1_2_q99",
+    "qNum": 99,
+    "question": "In Figure 1.15 (Food Web, p. 9), which three primary consumers feed directly on grasses?",
+    "options": [
+      "Fox, hawk, and owl",
+      "Rabbit, mouse, and grasshopper",
+      "Snake, frog, and bird",
+      "Owl, hawk, and snake"
+    ],
+    "answerIndex": 1,
+    "reason": "Figure 1.15 (p. 9): Arrows from grasses point to rabbit, mouse, and grasshopper."
+  },
+  {
+    "id": "c8_science_ch1_2_q100",
+    "qNum": 100,
+    "question": "In Figure 1.15 (Food Web, p. 9), which predator feeds on rabbits, mice, frogs, birds, and snakes?",
+    "options": [
+      "Hawk",
+      "Rabbit",
+      "Grass",
+      "Grasshopper"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 1.15 (p. 9): Arrows from rabbit, mouse, frog, bird, and snake all reach the hawk."
+  },
+  {
+    "id": "c8_science_ch1_2_q101",
+    "qNum": 101,
+    "question": "In Figure 1.15 (Food Web, p. 9), what does the frog eat?",
+    "options": [
+      "Rabbit",
+      "Hawk",
+      "Fox",
+      "Grasshopper"
+    ],
+    "answerIndex": 3,
+    "reason": "Figure 1.15 (p. 9): Arrow runs from grasshopper to frog."
+  },
+  {
+    "id": "c8_science_ch1_2_q102",
+    "qNum": 102,
+    "question": "In Figure 1.15 (Food Web, p. 9), which two organisms eat the mouse?",
+    "options": [
+      "Grass and grasshopper",
+      "Frog and bird",
+      "Fox, hawk, and owl (arrows go from mouse to fox, hawk, and owl)",
+      "Rabbit and grasshopper"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 1.15 (p. 9): Arrows from mouse point to fox, hawk, and owl."
+  },
+  {
+    "id": "c8_science_ch1_2_q103",
+    "qNum": 103,
+    "question": "In a food chain diagram, what do the arrows between organisms represent?",
+    "options": [
+      "The size of the animal",
+      "The direction of energy transfer in the form of food",
+      "The direction of water evaporation",
+      "The direction of wind"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 8: Arrows show energy transferred from eaten organism to consumer."
+  },
+  {
+    "id": "c8_science_ch1_2_q104",
+    "qNum": 104,
+    "question": "Why is a food web a more realistic picture of an ecosystem than a single food chain?",
+    "options": [
+      "Because most organisms eat more than one kind of food and belong to multiple interlinked chains",
+      "Because energy flows backward in a food web",
+      "Because food webs have no producers",
+      "Because food webs contain no carnivores"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 9: Food chains in nature are interlinked to form a food web."
+  },
+  {
+    "id": "c8_science_ch1_2_q105",
+    "qNum": 105,
+    "question": "In the chain Plant → Mouse → Snake → Owl (Fig. 1.14), if all snakes are removed, what is the immediate likely effect on the mouse population?",
+    "options": [
+      "Mouse population will instantly turn into owls",
+      "Plants will stop needing sunlight",
+      "Owls will become producers",
+      "Mouse population will increase due to fewer predators"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 8 & 11: Removing a predator allows its prey population to increase."
+  },
+  {
+    "id": "c8_science_ch1_2_q106",
+    "qNum": 106,
+    "question": "In an ecosystem, the energy flow is always",
+    "options": [
+      "bidirectional.",
+      "random.",
+      "down in a pyramid.",
+      "unidirectional."
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q7 (p. 15): Energy flows in one direction only (unidirectional) from producers up the chain."
+  },
+  {
+    "id": "c8_science_ch1_2_q107",
+    "qNum": 107,
+    "question": "Which waste product excreted by consumers is specifically named on page 9 as an example of energy loss to the environment?",
+    "options": [
+      "Chlorophyll",
+      "Urea",
+      "Oxygen",
+      "Saliva"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 9: Energy is lost through waste products excreted by consumers, for example urea."
+  },
+  {
+    "id": "c8_science_ch1_2_q108",
+    "qNum": 108,
+    "question": "Page 9 lists four ways energy is lost to the environment along a food chain. Which of the following is NOT one of them?",
+    "options": [
+      "Through photosynthesis by producers",
+      "As heat during respiration at each level",
+      "In uneaten body parts and undigested food",
+      "Through excreted waste products like urea"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 9 lists respiration heat, uneaten parts, undigested food, and excreted wastes (urea) — not photosynthesis."
+  },
+  {
+    "id": "c8_science_ch1_2_q109",
+    "qNum": 109,
+    "question": "A graphical representation of the total energy available at various levels of a food chain in pyramid shape is called a:",
+    "options": [
+      "Carbon cycle",
+      "Greenhouse chart",
+      "Pyramid of energy",
+      "Food web"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 10: Total energy in the various levels of a food chain is represented as a pyramid of energy."
+  },
+  {
+    "id": "c8_science_ch1_2_q110",
+    "qNum": 110,
+    "question": "What is ALWAYS the shape of a pyramid of energy according to page 10?",
+    "options": [
+      "Circular",
+      "Narrow at the base and broad at the top",
+      "Broad at the base and narrow toward the top",
+      "Equal width at every level"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 10: A pyramid of energy is always broad at the base and narrow toward the top."
+  },
+  {
+    "id": "c8_science_ch1_2_q111",
+    "qNum": 111,
+    "question": "In a pyramid of energy, at which level is the total energy HIGHEST and at which level is it LOWEST?",
+    "options": [
+      "Highest at tertiary consumers; lowest at producers",
+      "Highest at the producer level; lowest at the last (tertiary consumer) level",
+      "Equal at all levels",
+      "Highest at secondary consumers; zero at producers"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 10: Total energy is highest at the producer level and lowest at the last level."
+  },
+  {
+    "id": "c8_science_ch1_2_q112",
+    "qNum": 112,
+    "question": "Which statement about energy flow in an ecosystem is CORRECT?",
+    "options": [
+      "Energy flows unidirectionally from producers to consumers and is progressively lost at each level",
+      "Energy increases at every higher trophic level",
+      "Energy is never lost during respiration",
+      "Energy cycles back from tertiary consumers to the Sun"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B7 (pp. 9–10): Energy flow is unidirectional and decreases up the pyramid."
+  },
+  {
+    "id": "c8_science_ch1_2_q113",
+    "qNum": 113,
+    "question": "Why does a pyramid of energy narrow toward the top?",
+    "options": [
+      "Because no heat is released in respiration",
+      "Because tertiary consumers perform photosynthesis",
+      "Because producers have the smallest energy",
+      "Because more and more energy is lost to the environment at each transfer from one level to the next"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 9–10 & 14 Key Point 8: Major portion of energy is lost from one level to the next."
+  },
+  {
+    "id": "c8_science_ch1_2_q114",
+    "qNum": 114,
+    "question": "Going from the bottom to the top of Figure 1.16 (Pyramid of Energy, p. 10), what is the correct order of levels?",
+    "options": [
+      "Tertiary consumers → secondary consumers → primary consumers → producers",
+      "Decomposers → producers → tertiary consumers → primary consumers",
+      "Producers → primary consumers → secondary consumers → tertiary consumers",
+      "Primary consumers → producers → secondary consumers → tertiary consumers"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 1.16 (p. 10): Base = producers, then primary, secondary, and top = tertiary consumers."
+  },
+  {
+    "id": "c8_science_ch1_2_q115",
+    "qNum": 115,
+    "question": "During respiration at every trophic level of a food chain, energy is lost to the environment in the form of:",
+    "options": [
+      "Nitrogen gas",
+      "Heat",
+      "Sound waves only",
+      "Solid plastic"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 9: Energy is lost as heat during respiration at each level."
+  },
+  {
+    "id": "c8_science_ch1_2_q116",
+    "qNum": 116,
+    "question": "When a predator leaves behind bones, fur, or feathers of its prey, this represents energy loss through:",
+    "options": [
+      "Uneaten body parts",
+      "Commensalism",
+      "Photosynthesis",
+      "Ocean uptake"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 9: Uneaten body parts are one of the four routes of energy loss."
+  },
+  {
+    "id": "c8_science_ch1_2_q117",
+    "qNum": 117,
+    "question": "Food eaten by a consumer that cannot be digested and passes out represents energy loss through:",
+    "options": [
+      "Respiration heat",
+      "Solar radiation",
+      "Nitrogen fixation",
+      "Food material which remains undigested"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 9: Undigested food material is a direct route of energy loss."
+  },
+  {
+    "id": "c8_science_ch1_2_q118",
+    "qNum": 118,
+    "question": "In Figure 1.16, the curved arrows leaving the left side of each pyramid tier represent:",
+    "options": [
+      "Carbon dioxide turning into fossil fuels",
+      "New species migrating into the pyramid",
+      "Energy lost to the environment at each trophic level",
+      "Water entering the ecosystem"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 1.16 (p. 10): Curved arrows show energy lost at each level as we move up."
+  },
+  {
+    "id": "c8_science_ch1_2_q119",
+    "qNum": 119,
+    "question": "In Figure 1.16, what is the ultimate external source of energy entering the base (producers) of the pyramid?",
+    "options": [
+      "Decomposers",
+      "The Sun",
+      "Volcanoes",
+      "Wind turbines"
+    ],
+    "answerIndex": 1,
+    "reason": "Figure 1.16 (p. 10) depicts the Sun feeding energy to the producer base."
+  },
+  {
+    "id": "c8_science_ch1_2_q120",
+    "qNum": 120,
+    "question": "Which statement matches Unit 1 Key Point 8?",
+    "options": [
+      "A major portion of energy is lost when moving from one level of a food chain to the next",
+      "100% of energy passes unchanged to tertiary consumers",
+      "Energy is highest at the top of the pyramid",
+      "Producers lose all energy before photosynthesis"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 14 Key Point 8: Major portion of energy is lost in one to next level of food chain."
+  },
+  {
+    "id": "c8_science_ch1_2_q121",
+    "qNum": 121,
+    "question": "Why must sewage water be treated before releasing it into streams and rivers?",
+    "options": [
+      "To increase global warming",
+      "To remove all oxygen from the water",
+      "To add more plastic to streams",
+      "To prevent water pollution and protect aquatic organisms and ecosystems"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 10, 13 & 15 Ex. B(v): Treating sewage has a positive effect on ecosystems and keeps water clean."
+  },
+  {
+    "id": "c8_science_ch1_2_q122",
+    "qNum": 122,
+    "question": "According to Section 1.6, what percentage of life on Earth is stated to be aquatic life?",
+    "options": [
+      "50%",
+      "10%",
+      "90%",
+      "25%"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 10: 'Aquatic life on earth is 90%'."
+  },
+  {
+    "id": "c8_science_ch1_2_q123",
+    "qNum": 123,
+    "question": "Which three natural ecosystems are named on page 10 as critical parts of the global water cycle?",
+    "options": [
+      "Deserts, volcanoes, and highways",
+      "Forests, wetlands, and grasslands",
+      "Factories, cities, and airports",
+      "Greenhouses, farms, and mines"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 10: Forests, wetlands, and grasslands are critical parts of the global water cycle."
+  },
+  {
+    "id": "c8_science_ch1_2_q124",
+    "qNum": 124,
+    "question": "New organisms brought into an ecological environment where they did not previously live are called:",
+    "options": [
+      "Introduced species",
+      "Native producers",
+      "Decomposers",
+      "Endemic species"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 10: Introduced species are new organisms brought into an ecological environment."
+  },
+  {
+    "id": "c8_science_ch1_2_q125",
+    "qNum": 125,
+    "question": "If an introduced species survives in a new ecosystem, what can happen to the native species already living there?",
+    "options": [
+      "It eliminates the water cycle",
+      "Native species never experience any change",
+      "It turns all native species into plants",
+      "It may result in the death of one or more native species before the ecosystem reaches a new equilibrium"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 10: Surviving introduced species affect native species and may cause their death until a new equilibrium forms."
+  },
+  {
+    "id": "c8_science_ch1_2_q126",
+    "qNum": 126,
+    "question": "According to page 11, if a predator is hunted by humans, what happens to its prey population?",
+    "options": [
+      "The prey population will immediately go extinct",
+      "The prey will stop eating",
+      "The prey population will increase in number",
+      "Nothing in the ecosystem changes"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 11: If a predator is hunted, its prey will increase in number, disturbing ecosystem balance."
+  },
+  {
+    "id": "c8_science_ch1_2_q127",
+    "qNum": 127,
+    "question": "Why do animals sometimes migrate from one area to another according to page 11?",
+    "options": [
+      "To produce fossil fuels",
+      "To get better food sources",
+      "To build greenhouses",
+      "To avoid sunlight completely"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 11: Animals migrate from one area to another to get better food sources."
+  },
+  {
+    "id": "c8_science_ch1_2_q128",
+    "qNum": 128,
+    "question": "Which two water practices are stated on page 10 to have a POSITIVE effect on an ecosystem?",
+    "options": [
+      "Justified use of water and treatment of sewage water",
+      "Cutting down forests",
+      "Flooding and drought",
+      "Dumping plastics and sewage"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 10: Justified use of water and treatment of sewage water have a positive effect on ecosystems."
+  },
+  {
+    "id": "c8_science_ch1_2_q129",
+    "qNum": 129,
+    "question": "What happens to aquatic animals like fish if untreated sewage contaminates a stream?",
+    "options": [
+      "Fish grow twice as fast",
+      "Water turns into pure rainwater",
+      "Aquifers expand immediately",
+      "Water becomes polluted and dissolved oxygen drops, harming or killing aquatic life"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 10 & 13: Untreated sewage pollutes water and threatens aquatic life."
+  },
+  {
+    "id": "c8_science_ch1_2_q130",
+    "qNum": 130,
+    "question": "What two extreme water-supply events are named on page 10 as affecting ecosystems?",
+    "options": [
+      "Solar eclipses and tides",
+      "Thunder and hail",
+      "Floods and drought",
+      "Earthquakes and volcanoes"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 10: Ecosystems are affected by floods and drought."
+  },
+  {
+    "id": "c8_science_ch1_2_q131",
+    "qNum": 131,
+    "question": "What happens if an introduced species CANNOT adapt to its new environment?",
+    "options": [
+      "It will double in size",
+      "It will not survive",
+      "It will instantly wipe out all native species",
+      "It will become a rock"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 10: If an introduced species cannot adapt to the new environment, it will not survive."
+  },
+  {
+    "id": "c8_science_ch1_2_q132",
+    "qNum": 132,
+    "question": "Human hunting has a strong impact on nature's delicate balance and is described on page 11 as one of the causes of:",
+    "options": [
+      "Species extinction",
+      "Afforestation",
+      "Photosynthesis",
+      "Greenhouse cooling"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 11: Hunting is one of the causes of species extinction."
+  },
+  {
+    "id": "c8_science_ch1_2_q133",
+    "qNum": 133,
+    "question": "How can animal migration affect an ecosystem into which the migrating animals arrive?",
+    "options": [
+      "It stops plants from growing",
+      "It eliminates the carbon cycle",
+      "It has zero effect on settled populations",
+      "It may alter the structure of already settled populations"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 11: Migration may alter the structure of already settled populations."
+  },
+  {
+    "id": "c8_science_ch1_2_q134",
+    "qNum": 134,
+    "question": "Which substance is called 'the medium of life' on page 10 because all forms of life directly depend on its availability?",
+    "options": [
+      "Plastic",
+      "Oil",
+      "Water",
+      "Coal"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 10: Water is the medium of life."
+  },
+  {
+    "id": "c8_science_ch1_2_q135",
+    "qNum": 135,
+    "question": "Why does a decrease in one population and an increase in another change an ecosystem greatly?",
+    "options": [
+      "Because ecosystems have only one species",
+      "Because organisms are interconnected in food webs, so altering one population shifts feeding relationships across the ecosystem",
+      "Because producers depend on predators for sunlight",
+      "Because decomposers stop working"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 11: Decrease in one population and increase in another disturbs the delicate balance of the ecosystem."
+  },
+  {
+    "id": "c8_science_ch1_2_q136",
+    "qNum": 136,
+    "question": "Which group of positive human activities helps restore a damaged ecosystem (Ex. C Q2, p. 15)?",
+    "options": [
+      "Reforestation, afforestation, pollution control, and conserving endangered species",
+      "Burning more coal, oil, and gas",
+      "Releasing untreated urban sewage",
+      "Deforestation, hunting, and plastic dumping"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 11–13 & Ex. C Q2: Reforestation, afforestation, pollution control, and species conservation restore ecosystems."
+  },
+  {
+    "id": "c8_science_ch1_2_q137",
+    "qNum": 137,
+    "question": "The plantation of trees on land where an ALREADY EXISTING forest has been destroyed by some cause is called:",
+    "options": [
+      "Urbanization",
+      "Afforestation",
+      "Deforestation",
+      "Reforestation"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 11: Reforestation is planting trees where an already existing forest was destroyed."
+  },
+  {
+    "id": "c8_science_ch1_2_q138",
+    "qNum": 138,
+    "question": "The plantation of a forest on land where there was NO forest before is called:",
+    "options": [
+      "Reforestation",
+      "Deforestation",
+      "Afforestation",
+      "Migration"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 12: Afforestation is plantation of forest on land where there was no forest before."
+  },
+  {
+    "id": "c8_science_ch1_2_q139",
+    "qNum": 139,
+    "question": "Why are forests described as a 'natural carbon sink' on page 11?",
+    "options": [
+      "Because they trap plastic bags",
+      "Because they absorb and remove greenhouse gases (CO₂) from the air, reducing global warming",
+      "Because they block oxygen production",
+      "Because they release coal and oil into rivers"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 11: Forests are natural carbon sinks that remove greenhouse gases from air to reduce global warming."
+  },
+  {
+    "id": "c8_science_ch1_2_q140",
+    "qNum": 140,
+    "question": "Besides reducing toxic gases and global warming, what land-protection benefit of reforestation is stated on page 11?",
+    "options": [
+      "Stopping soil erosion to maintain land quality",
+      "Melting glaciers",
+      "Increasing floods",
+      "Eliminating groundwater"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 11: Reforestation is a solution for stopping soil erosion to maintain land quality."
+  },
+  {
+    "id": "c8_science_ch1_2_q141",
+    "qNum": 141,
+    "question": "Why is afforestation specifically described as very useful for Pakistan on page 12?",
+    "options": [
+      "Because Pakistan has no agricultural land",
+      "Because Pakistan has too many forests already",
+      "Because trees cannot grow in Pakistan",
+      "Because Pakistan has very low forest coverage"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 12: Afforestation is very useful to increase forest land in Pakistan as we have very low forest coverage."
+  },
+  {
+    "id": "c8_science_ch1_2_q142",
+    "qNum": 142,
+    "question": "What is the exact difference between reforestation and afforestation?",
+    "options": [
+      "Reforestation is only in cities; afforestation is only in oceans",
+      "There is no difference between them",
+      "Reforestation replants a destroyed forest; afforestation creates a forest where none existed before",
+      "Reforestation cuts trees; afforestation burns trees"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 11–12: Reforestation restores destroyed forest; afforestation plants on non-forest land."
+  },
+  {
+    "id": "c8_science_ch1_2_q143",
+    "qNum": 143,
+    "question": "According to Section 1.7, a balanced ecosystem ensures that human beings have access to:",
+    "options": [
+      "More plastic waste",
+      "Clean air, water, and fertile land for agriculture",
+      "More coal and oil only",
+      "Higher global temperatures"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 11: A balanced ecosystem ensures access to clean air, water, and fertile land for agriculture."
+  },
+  {
+    "id": "c8_science_ch1_2_q144",
+    "qNum": 144,
+    "question": "Which Pakistani tree-plantation project from 2019 is pictured with 'Before' and 'After One Year' photos in Figure 1.19?",
+    "options": [
+      "Lahore (Balloki / printed 'Balloku') plantation in 2019",
+      "Karachi Desert Dam in 2010",
+      "Quetta Coal Mine in 2015",
+      "Peshawar Airport in 2020"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 1.19 (p. 12): Captioned 'Lahore (Balloku) Reforestation in 2019' under Afforestation."
+  },
+  {
+    "id": "c8_science_ch1_2_q145",
+    "qNum": 145,
+    "question": "How do planned forests help reduce toxic gases in the surrounding nature?",
+    "options": [
+      "Trees convert oxygen into carbon monoxide",
+      "Trees prevent rain from falling",
+      "Trees emit fossil fuel smoke",
+      "Trees absorb CO₂ and decrease toxic gases from the surrounding air"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 11: Trees decrease toxic gases from surrounding nature and remove greenhouse gases."
+  },
+  {
+    "id": "c8_science_ch1_2_q146",
+    "qNum": 146,
+    "question": "How do forests help maintain overall ecosystem biodiversity?",
+    "options": [
+      "They eliminate decomposers",
+      "They kill all herbivores",
+      "They support other plant and animal species, thus maintaining the ecosystem",
+      "They replace all rivers"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 11: Forests support other plants and animal species, thus maintaining the ecosystem."
+  },
+  {
+    "id": "c8_science_ch1_2_q147",
+    "qNum": 147,
+    "question": "If a wildfire burns down a pine forest in Swat and volunteers replant pine saplings on the same hillside, this is an example of:",
+    "options": [
+      "Afforestation",
+      "Reforestation",
+      "Deforestation",
+      "Pollution"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 11: Replanting where an existing forest was destroyed is reforestation."
+  },
+  {
+    "id": "c8_science_ch1_2_q148",
+    "qNum": 148,
+    "question": "If a barren plain that never had trees is planted with thousands of new trees to create a forest, this is called:",
+    "options": [
+      "Afforestation",
+      "Deforestation",
+      "Commensalism",
+      "Reforestation"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 12: Planting forest on land where there was no forest before is afforestation."
+  },
+  {
+    "id": "c8_science_ch1_2_q149",
+    "qNum": 149,
+    "question": "Which of the following is NOT a benefit of reforestation mentioned on page 11?",
+    "options": [
+      "Supporting other plant and animal species",
+      "Removing greenhouse gases from air",
+      "Decreasing toxic gases",
+      "Increasing soil erosion"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 11: Reforestation STOPS (does not increase) soil erosion."
+  },
+  {
+    "id": "c8_science_ch1_2_q150",
+    "qNum": 150,
+    "question": "What final call to action closes the Unit 1 Key Points on page 14?",
+    "options": [
+      "There is no need to protect forests",
+      "Global warming is impossible to slow",
+      "There is a need to take steps to conserve nature",
+      "Only factories should control ecosystems"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 14 Key Point 9: There is a need to take steps to conserve nature."
+  },
+  {
+    "id": "c8_science_ch1_2_q151",
+    "qNum": 151,
+    "question": "The most common non-biodegradable pollutant is",
+    "options": [
+      "wood.",
+      "leaf litter.",
+      "bodies of dead animals.",
+      "plastic bags."
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q10 (p. 15): Plastic bags are non-biodegradable, whereas wood, leaf litter, and dead bodies decay."
+  },
+  {
+    "id": "c8_science_ch1_2_q152",
+    "qNum": 152,
+    "question": "Which four major pollution-causing substances are listed on page 12?",
+    "options": [
+      "Factory gases/dust, power-station/automobile pollutants, urban sewage, and plastics",
+      "Algae, fungi, rabbits, and owls",
+      "Oxygen, sunlight, rain, and wind",
+      "Solar panels, wind turbines, trees, and soil"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 12 & Ex. B(i): Factory gases/dust, power stations/ automobiles, urban sewage, and plastics."
+  },
+  {
+    "id": "c8_science_ch1_2_q153",
+    "qNum": 153,
+    "question": "Which set of measures is listed on page 12 to control air pollution?",
+    "options": [
+      "Building more coal and oil power stations",
+      "Burning plastic bags in open air",
+      "Cutting down city trees",
+      "Shifting to clean energy (solar and wind power) and using electric vehicles"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 12 & 15 Ex. B(iv): Solar energy, wind power stations replacing coal/oil, and electric vehicles."
+  },
+  {
+    "id": "c8_science_ch1_2_q154",
+    "qNum": 154,
+    "question": "The addition of harmful substances into the environment is called:",
+    "options": [
+      "Symbiosis",
+      "Pollution",
+      "Respiration",
+      "Afforestation"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 12: Pollution is the addition of harmful substances in the environment."
+  },
+  {
+    "id": "c8_science_ch1_2_q155",
+    "qNum": 155,
+    "question": "According to page 12, what two clean energy sources are replacing coal and oil power stations?",
+    "options": [
+      "Sewage and pesticides",
+      "Wind power stations and solar energy",
+      "Plastic burning and diesel generators",
+      "Fuelwood and charcoal"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 12 Figs. 1.20–1.21: Wind power stations and solar energy are replacing coal and oil stations."
+  },
+  {
+    "id": "c8_science_ch1_2_q156",
+    "qNum": 156,
+    "question": "Which three key steps are listed on page 13 to control water pollution?",
+    "options": [
+      "Water conservation, treatment of sewage from homes/industry, and less use of plastic",
+      "Dumping sewage, using more plastics, and deforestation",
+      "Hunting fish, burning coal, and draining wetlands",
+      "Building roads, airports, and factories on rivers"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 13: Water conservation, sewage treatment (homes & industry), and less use of plastic control water pollution."
+  },
+  {
+    "id": "c8_science_ch1_2_q157",
+    "qNum": 157,
+    "question": "According to page 12, controlling air and water pollution will ultimately help to:",
+    "options": [
+      "Accelerate soil erosion",
+      "Stop photosynthesis",
+      "Increase greenhouse gases",
+      "Conserve endangered species"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 12: Controlling pollution will ultimately help to conserve endangered species."
+  },
+  {
+    "id": "c8_science_ch1_2_q158",
+    "qNum": 158,
+    "question": "Which of the following is BIODEGRADABLE (can be broken down naturally by decomposers)?",
+    "options": [
+      "Synthetic plastic foam",
+      "Plastic bags",
+      "Leaf litter",
+      "Polythene bottles"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B10 (p. 15): Leaf litter, wood, and dead bodies are biodegradable; plastic bags are non-biodegradable."
+  },
+  {
+    "id": "c8_science_ch1_2_q159",
+    "qNum": 159,
+    "question": "Which of the following is NOT listed as a major cause of pollution on page 12?",
+    "options": [
+      "Harmful gases and dust from factories",
+      "Harvesting solar and wind energy",
+      "Pollutants from power stations and automobiles",
+      "Sewage from urban areas and use of plastics"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 12: Solar and wind energy REDUCE pollution rather than cause it."
+  },
+  {
+    "id": "c8_science_ch1_2_q160",
+    "qNum": 160,
+    "question": "Why are electric vehicles (EVs) becoming popular day by day according to page 12?",
+    "options": [
+      "They help reduce air pollution compared to fossil-fuel automobiles",
+      "They release more CO₂ into cities",
+      "They require deforestation",
+      "They burn more coal and oil"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 12: Shift to clean energy and electric vehicles helps reduce air pollution."
+  },
+  {
+    "id": "c8_science_ch1_2_q161",
+    "qNum": 161,
+    "question": "Figures 1.20 and 1.21 on page 12 illustrate harvesting which two clean energy sources?",
+    "options": [
+      "Wood and charcoal",
+      "Coal and natural gas",
+      "Nuclear fission and oil",
+      "Solar energy (solar panels) and wind energy (wind turbines)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 12 Figs. 1.20–1.21: Harvesting Solar Energy and Harvesting Wind Energy."
+  },
+  {
+    "id": "c8_science_ch1_2_q162",
+    "qNum": 162,
+    "question": "From which two sources must sewage be treated to control water pollution according to page 13?",
+    "options": [
+      "Forests and grasslands",
+      "Clouds and glaciers",
+      "Homes and industry",
+      "Solar panels and wind turbines"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 13: Treatment of sewage from homes and industry is a key step to control water pollution."
+  },
+  {
+    "id": "c8_science_ch1_2_q163",
+    "qNum": 163,
+    "question": "What has damaged the environment badly according to the opening of 'Control of Pollution' on page 12?",
+    "options": [
+      "Treatment of sewage",
+      "The unjustified use of resources",
+      "Conservation of endangered species",
+      "Reforestation programs"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 12: The unjustified use of resources has damaged the environment badly."
+  },
+  {
+    "id": "c8_science_ch1_2_q164",
+    "qNum": 164,
+    "question": "What is the result of conserving water, treating sewage, and reducing plastic use?",
+    "options": [
+      "More clean water will be available to keep ecosystems flourishing",
+      "Endangered species will vanish",
+      "Oceans will dry up",
+      "Air pollution will double"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 13: More clean water will be available to keep ecosystems flourishing."
+  },
+  {
+    "id": "c8_science_ch1_2_q165",
+    "qNum": 165,
+    "question": "Materials like plastic bags that cannot be broken down naturally by bacteria and fungi are termed:",
+    "options": [
+      "Biodegradable nutrients",
+      "Primary producers",
+      "Natural carbon sinks",
+      "Non-biodegradable pollutants"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 15 Ex. A Q10: Plastic bags are non-biodegradable pollutants."
+  },
+  {
+    "id": "c8_science_ch1_2_q166",
+    "qNum": 166,
+    "question": "The Blind Indus dolphin (Ex. D Q1, p. 15) is endemic to which river and what is its conservation status?",
+    "options": [
+      "Amazon River; it is an invasive fish",
+      "River Indus; it is a common abundant plant",
+      "River Indus; it is an endangered species of water animal in Pakistan",
+      "River Nile; it is an extinct reptile"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 15 Ex. D Q1: Blind Indus dolphin is endemic to River Indus and is an endangered mammal in Pakistan."
+  },
+  {
+    "id": "c8_science_ch1_2_q167",
+    "qNum": 167,
+    "question": "Most of the islands of the Maldives are less than one meter above sea level (Ex. D Q2, p. 16). What could be the effect of global warming on such islands?",
+    "options": [
+      "Global warming has no effect on sea level",
+      "Melting polar ice raises sea levels, risking flooding or complete submergence of low-lying islands",
+      "Global warming will lift the islands higher",
+      "Islands will turn into deserts with zero water"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 16 Ex. D Q2: Rising sea levels from global warming threaten low-lying islands with flooding/submergence."
+  },
+  {
+    "id": "c8_science_ch1_2_q168",
+    "qNum": 168,
+    "question": "When a species becomes endangered, what does this indicate about its ecosystem according to page 13?",
+    "options": [
+      "It is a sign that the ecosystem is out of balance",
+      "It means the ecosystem has too much clean water",
+      "It proves global warming has ended",
+      "It shows the ecosystem is perfectly healthy"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 13: When a species becomes endangered, it is a sign that the ecosystem is out of balance."
+  },
+  {
+    "id": "c8_science_ch1_2_q169",
+    "qNum": 169,
+    "question": "Which two endangered animals are pictured on page 13 under 'Conservation of Endangered Species'?",
+    "options": [
+      "Mouse and Rabbit",
+      "Snake and Owl",
+      "Lion and Bear",
+      "Panda and Pangolin"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 13 Figs. 1.24–1.25: Panda and Pangolin."
+  },
+  {
+    "id": "c8_science_ch1_2_q170",
+    "qNum": 170,
+    "question": "Which four groups must work together to grow the population of endangered species according to page 13?",
+    "options": [
+      "Only hunters and timber merchants",
+      "Only factories and power stations",
+      "Government, NGOs, local communities, and individuals",
+      "Only zoos in foreign countries"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 13: Government, NGOs, local communities, and individuals work together for species conservation."
+  },
+  {
+    "id": "c8_science_ch1_2_q171",
+    "qNum": 171,
+    "question": "What is described on page 13 as a 'very effective way for species conservation'?",
+    "options": [
+      "Banning all tree planting",
+      "Awareness campaigns aimed at getting more people involved in conservation work",
+      "Increasing plastic manufacturing",
+      "Ignoring local communities"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 13: Awareness campaigns getting more people involved are very effective for conservation."
+  },
+  {
+    "id": "c8_science_ch1_2_q172",
+    "qNum": 172,
+    "question": "What biological class of vertebrate is the Blind Indus dolphin identified as in Exercise D Q1(b)?",
+    "options": [
+      "Mammal",
+      "Amphibian",
+      "Reptile",
+      "Fish"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 16 Ex. D Q1(b): 'What is the present status of this mammal?' — dolphin is an aquatic mammal."
+  },
+  {
+    "id": "c8_science_ch1_2_q173",
+    "qNum": 173,
+    "question": "Which factors threaten the Blind Indus dolphin with extinction in the River Indus?",
+    "options": [
+      "Too many clean streams",
+      "Excessive reforestation",
+      "Solar power plants",
+      "Water pollution, habitat loss/barrage fragmentation, reduced river water, and accidental entanglement/hunting"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 10–13 & 15–16 Ex. D Q1(a): Water pollution, habitat disruption, and human interference threaten the Indus dolphin."
+  },
+  {
+    "id": "c8_science_ch1_2_q174",
+    "qNum": 174,
+    "question": "Which steps best help conserve the endangered Blind Indus dolphin (Ex. D Q1c, p. 16)?",
+    "options": [
+      "Dumping factory waste into the Indus",
+      "Building more plastic factories on riverbanks",
+      "Treating sewage, reducing river pollution, banning illegal hunting/nets, and running community awareness campaigns",
+      "Introducing predatory invasive species"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 13 & 16 Ex. D Q1(c): Clean water, legal protection, and awareness help conserve the Indus dolphin."
+  },
+  {
+    "id": "c8_science_ch1_2_q175",
+    "qNum": 175,
+    "question": "Which actions help save coastal cities and low-lying islands from flooding or submergence (Ex. D Q2b, p. 16)?",
+    "options": [
+      "Clearing all mangrove and inland forests",
+      "Reducing greenhouse gas emissions via clean energy/reforestation and building coastal sea walls/ barriers",
+      "Releasing more CO₂ into the air",
+      "Increasing coal and oil combustion"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 11–12 & 16 Ex. D Q2(b): Cutting emissions, planting forests, and coastal defenses reduce sea-level flood risk."
+  },
+  {
+    "id": "c8_science_ch1_2_q176",
+    "qNum": 176,
+    "question": "The Blind Indus dolphin is described as 'endemic to River Indus'. What does 'endemic' mean?",
+    "options": [
+      "Found naturally only in that specific geographic region or habitat",
+      "Artificially created in a greenhouse",
+      "Found in every ocean on Earth",
+      "Already completely extinct worldwide"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 15 Ex. D Q1: Endemic means native and restricted to a particular area (River Indus)."
+  },
+  {
+    "id": "c8_science_ch1_2_q177",
+    "qNum": 177,
+    "question": "Species that are very likely to become extinct in the near future if not protected are called:",
+    "options": [
+      "Introduced species",
+      "Abiotic factors",
+      "Decomposers",
+      "Endangered species"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 13: Endangered species face imminent risk of extinction and need conservation."
+  },
+  {
+    "id": "c8_science_ch1_2_q178",
+    "qNum": 178,
+    "question": "According to the Teaching Point on page 13, a balanced ecosystem is necessary for the survival of:",
+    "options": [
+      "Only non-living rocks",
+      "Only factories",
+      "Both humans and planet Earth",
+      "Only wild animals"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 13 Teaching Point: A balanced ecosystem is necessary for the survival of humans and planet Earth."
+  },
+  {
+    "id": "c8_science_ch1_2_q179",
+    "qNum": 179,
+    "question": "What role do plants and animals play in an ecosystem according to the opening sentence of 'Conservation of Endangered Species'?",
+    "options": [
+      "They stop the carbon cycle",
+      "They maintain the health of an ecosystem",
+      "They cause water pollution",
+      "They produce non-biodegradable plastics"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 13: Plants and animals maintain the health of an ecosystem."
+  },
+  {
+    "id": "c8_science_ch1_2_q180",
+    "qNum": 180,
+    "question": "According to Exercise D Q2, how high above sea level are most of the islands of the Maldives?",
+    "options": [
+      "Less than one meter",
+      "More than 100 meters",
+      "About 50 meters",
+      "Exactly 10 meters"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 16 Ex. D Q2: Most of the islands of Maldives are less than one meter above sea level."
+  },
+  {
+    "id": "c8_science_ch1_2_q181",
+    "qNum": 181,
+    "question": "The basic unit of structure and function of nervous system is",
+    "options": [
+      "nerve.",
+      "brain.",
+      "neuron.",
+      "spinal cord."
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q1 (p. 28): Neuron is the basic structural and functional unit of the nervous system."
+  },
+  {
+    "id": "c8_science_ch1_2_q182",
+    "qNum": 182,
+    "question": "Everything you do is controlled by",
+    "options": [
+      "respiratory system.",
+      "circulatory system.",
+      "digestive system.",
+      "nervous system."
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q4 (p. 28) & p. 18: The nervous system coordinates and regulates all body functions."
+  },
+  {
+    "id": "c8_science_ch1_2_q183",
+    "qNum": 183,
+    "question": "Neuron cell fibres which conduct nerve impulses toward cell body are",
+    "options": [
+      "axons.",
+      "dendrites.",
+      "myelin sheath.",
+      "nerve."
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q6 (p. 28) & p. 18: Dendrites transmit nerve impulses TO the cell body."
+  },
+  {
+    "id": "c8_science_ch1_2_q184",
+    "qNum": 184,
+    "question": "Neurons conduct messages throughout the body in the form of electrical signals called:",
+    "options": [
+      "Enzymes",
+      "Reflex arcs",
+      "Nerve impulses",
+      "Hormones"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 18: Neurons conduct messages in the form of electrical signals called nerve impulses."
+  },
+  {
+    "id": "c8_science_ch1_2_q185",
+    "qNum": 185,
+    "question": "Which thick part of a neuron contains the nucleus and most of the cytoplasm?",
+    "options": [
+      "Myelin sheath",
+      "Axon terminal",
+      "Dendrite tip",
+      "Cell body"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 18: Cell body is the thick part of a neuron having the nucleus and most of the cytoplasm."
+  },
+  {
+    "id": "c8_science_ch1_2_q186",
+    "qNum": 186,
+    "question": "Which neuron fibre transmits nerve impulses AWAY from the cell body?",
+    "options": [
+      "Dendrite",
+      "Nucleus",
+      "Axon",
+      "Cytoplasm"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 18: Axon is the neuron fibre that transmits nerve impulses away from the cell body."
+  },
+  {
+    "id": "c8_science_ch1_2_q187",
+    "qNum": 187,
+    "question": "What is the correct direction of a nerve impulse through a single neuron (Fig. 2.1, p. 18)?",
+    "options": [
+      "Nucleus → Dendrites → Axon terminal → Cell body",
+      "Dendrites → Cell body → Axon → Axon terminal",
+      "Axon → Dendrites → Cell body → Axon terminal",
+      "Axon terminal → Axon → Cell body → Dendrites"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 18 Fig. 2.1: Dendrites carry impulses to cell body; axon carries them away to axon terminal."
+  },
+  {
+    "id": "c8_science_ch1_2_q188",
+    "qNum": 188,
+    "question": "Which example is given on page 18 to show how organs work in harmony under nervous system coordination?",
+    "options": [
+      "Heart rate and breathing increase during exercise to meet muscles' energy requirement",
+      "Digestion stops permanently after running",
+      "Hair grows faster in winter",
+      "Bones turn into muscles during sleep"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 18: Heart rate and breathing increase during exercise to meet muscle energy requirements."
+  },
+  {
+    "id": "c8_science_ch1_2_q189",
+    "qNum": 189,
+    "question": "The nervous system is made up of specialized cells called:",
+    "options": [
+      "Nephrons",
+      "Red blood cells",
+      "Alveoli",
+      "Neurons"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B26 (p. 18): Nervous system is made of cells called neurons."
+  },
+  {
+    "id": "c8_science_ch1_2_q190",
+    "qNum": 190,
+    "question": "Why can human organs not work properly all by themselves according to page 18?",
+    "options": [
+      "They have no cells",
+      "They only work during sleep",
+      "They require signals from the nervous system to coordinate and regulate their functions",
+      "They lack blood supply"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 18: Organs require signals; the nervous system coordinates and regulates all body functions."
+  },
+  {
+    "id": "c8_science_ch1_2_q191",
+    "qNum": 191,
+    "question": "How does an axon differ from dendrites in a neuron?",
+    "options": [
+      "Both carry impulses only inside muscles",
+      "Dendrites bring impulses toward the cell body, whereas the axon carries impulses away from the cell body",
+      "Axons contain the nucleus; dendrites do not exist in humans",
+      "Dendrites carry impulses away from the cell body; axons carry them toward it"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B31 (p. 18): Dendrites = toward cell body; Axon = away from cell body."
+  },
+  {
+    "id": "c8_science_ch1_2_q192",
+    "qNum": 192,
+    "question": "Which branched ending lies at the far end of an axon in Figure 2.1?",
+    "options": [
+      "Axon terminal",
+      "Dendrite",
+      "Nucleus",
+      "Spinal canal"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 2.1 (p. 18) labels the end branches of the axon as 'Axon terminal'."
+  },
+  {
+    "id": "c8_science_ch1_2_q193",
+    "qNum": 193,
+    "question": "Which of the following is NOT one of the labeled parts of Figure 2.1 (Neuron, p. 18)?",
+    "options": [
+      "Nucleus and Cytoplasm",
+      "Axon and Axon terminal",
+      "Dendrites",
+      "Chloroplast"
+    ],
+    "answerIndex": 3,
+    "reason": "Figure 2.1 (p. 18) labels dendrites, nucleus, cytoplasm, axon, and axon terminal — not chloroplast."
+  },
+  {
+    "id": "c8_science_ch1_2_q194",
+    "qNum": 194,
+    "question": "Which body system interlinks different body parts to work according to the body's needs?",
+    "options": [
+      "Integumentary system",
+      "Skeletal system",
+      "Nervous system",
+      "Excretory system"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 28 Key Point 1: Nervous system interlinks different body parts to work according to body needs."
+  },
+  {
+    "id": "c8_science_ch1_2_q195",
+    "qNum": 195,
+    "question": "Which statement about nerve impulses is TRUE?",
+    "options": [
+      "They are solid food particles",
+      "They are electrical signals conducted by neurons",
+      "They travel only through bones",
+      "They move from axon terminal back into dendrites"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 18: Nerve impulses are electrical signals conducted by neurons."
+  },
+  {
+    "id": "c8_science_ch1_2_q196",
+    "qNum": 196,
+    "question": "According to the DO YOU KNOW? box on page 19, any change in the environment that has some influence on a living organism is called a:",
+    "options": [
+      "Stimulus",
+      "Effector",
+      "Neuron",
+      "Response"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 19 DO YOU KNOW?: Stimulus is any change in environment that influences a living organism."
+  },
+  {
+    "id": "c8_science_ch1_2_q197",
+    "qNum": 197,
+    "question": "Which three types of neurons make up the human nervous system?",
+    "options": [
+      "Dendrite, axon, and soma neurons",
+      "Cranial, spinal, and cardiac neurons",
+      "Voluntary, involuntary, and reflex neurons",
+      "Sensory neurons, motor neurons, and interneurons"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 19 & 29 Ex. B(i): Sensory neurons, motor neurons, and interneurons."
+  },
+  {
+    "id": "c8_science_ch1_2_q198",
+    "qNum": 198,
+    "question": "Which type of neurons transmit nerve impulses from receptors to the central nervous system (CNS)?",
+    "options": [
+      "Motor neurons",
+      "Interneurons",
+      "Sensory neurons",
+      "Effector neurons"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 19: Sensory neurons transmit impulses from receptors to the CNS."
+  },
+  {
+    "id": "c8_science_ch1_2_q199",
+    "qNum": 199,
+    "question": "Which type of neurons transmit nerve impulses away from the central nervous system (CNS) to the effectors?",
+    "options": [
+      "Interneurons",
+      "Motor neurons",
+      "Receptor cells",
+      "Sensory neurons"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 19: Motor neurons transmit nerve impulses from the CNS to the effectors."
+  },
+  {
+    "id": "c8_science_ch1_2_q200",
+    "qNum": 200,
+    "question": "Neurons located within the central nervous system that transmit impulses from sensory neurons to motor neurons are called:",
+    "options": [
+      "Interneurons",
+      "Cranial nerves",
+      "Sensory neurons",
+      "Motor neurons"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 19: Interneurons are neurons of the CNS connecting sensory neurons to motor neurons."
+  },
+  {
+    "id": "c8_science_ch1_2_q201",
+    "qNum": 201,
+    "question": "Sense organs or cells that receive a stimulus (such as eyes and nose) are called:",
+    "options": [
+      "Effectors",
+      "Responses",
+      "Motor neurons",
+      "Receptors"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 19 DO YOU KNOW?: Receptors are sense organs or cells receiving a stimulus."
+  },
+  {
+    "id": "c8_science_ch1_2_q202",
+    "qNum": 202,
+    "question": "A muscle, gland, or organ capable of responding to a stimulus is called an:",
+    "options": [
+      "Interneuron",
+      "Stimulus",
+      "Effector",
+      "Receptor"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 19 DO YOU KNOW?: A muscle, gland, or organ responding to a stimulus is an effector."
+  },
+  {
+    "id": "c8_science_ch1_2_q203",
+    "qNum": 203,
+    "question": "What is the exact 6-step pathway printed at the bottom of page 19 for the working of the nervous system?",
+    "options": [
+      "Receptor → Effector → CNS → Stimulus → Response → Neuron",
+      "Stimulus → Sensory neuron → CNS → Motor neuron → Effector → Response",
+      "Response → Effector → Motor neuron → CNS → Sensory neuron → Stimulus",
+      "Stimulus → Motor neuron → CNS → Sensory neuron → Receptor → Response"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 19: Stimulus → Sensory neuron → CNS → Motor neuron → Effector → Response."
+  },
+  {
+    "id": "c8_science_ch1_2_q204",
+    "qNum": 204,
+    "question": "The change in activity of a living organism according to a stimulus is called its:",
+    "options": [
+      "Response",
+      "Receptor",
+      "Stimulus",
+      "Interneuron"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 19 DO YOU KNOW? & p. 28 Key Point 2: Response is the change in activity of an organism."
+  },
+  {
+    "id": "c8_science_ch1_2_q205",
+    "qNum": 205,
+    "question": "How do receptors differ from effectors (Ex. B iv, p. 29)?",
+    "options": [
+      "Receptors only work in plants; effectors only in animals",
+      "Both receptors and effectors are parts of the skull",
+      "Receptors are muscles; effectors are eyes and ears",
+      "Receptors (sense organs) detect stimuli; effectors (muscles/glands) carry out the response"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 19 & 29 Ex. B(iv): Receptors receive stimuli; effectors execute responses."
+  },
+  {
+    "id": "c8_science_ch1_2_q206",
+    "qNum": 206,
+    "question": "What is the significance of interneurons in the nervous system (Ex. B v, p. 29)?",
+    "options": [
+      "They contract like muscles",
+      "They pump blood to the brain",
+      "They process/relay impulses inside the CNS from sensory neurons to motor neurons",
+      "They detect light directly in the eye"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 19 & 29 Ex. B(v): Interneurons in the CNS connect sensory input to motor output."
+  },
+  {
+    "id": "c8_science_ch1_2_q207",
+    "qNum": 207,
+    "question": "In the working of the nervous system, which part analyses the stimulus and takes a decision?",
+    "options": [
+      "Receptor organ",
+      "Central Nervous System (CNS)",
+      "Muscle effector",
+      "Skin surface"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 19: The CNS analyses the stimulus and takes a decision, then orders effectors via motor neurons."
+  },
+  {
+    "id": "c8_science_ch1_2_q208",
+    "qNum": 208,
+    "question": "When you smell delicious food and your salivary glands release saliva, the nose acts as the and the salivary glands act as the ______. ______",
+    "options": [
+      "receptor; effector",
+      "motor neuron; sensory neuron",
+      "interneuron; stimulus",
+      "effector; receptor"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 19: Nose receives the smell stimulus (receptor); salivary glands respond (effector)."
+  },
+  {
+    "id": "c8_science_ch1_2_q209",
+    "qNum": 209,
+    "question": "Which of the following is an effector rather than a receptor?",
+    "options": [
+      "Ear",
+      "Eye",
+      "Nose",
+      "Arm muscle"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 19: Muscles and glands are effectors; eyes, nose, and ears are receptors."
+  },
+  {
+    "id": "c8_science_ch1_2_q210",
+    "qNum": 210,
+    "question": "Where are interneurons located in the human nervous system?",
+    "options": [
+      "Only in the fingertips",
+      "Only in muscles",
+      "Inside the Central Nervous System (brain and spinal cord)",
+      "Outside the body"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 19: Interneurons are neurons of the central nervous system."
+  },
+  {
+    "id": "c8_science_ch1_2_q211",
+    "qNum": 211,
+    "question": "Nervous system is made up of",
+    "options": [
+      "brain, spinal cord and heart.",
+      "brain, spinal cord and blood vessels.",
+      "nerves, arteries and veins.",
+      "brain, spinal cord and nerves."
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q5 (p. 28) & p. 19: Nervous system consists of brain, spinal cord, and nerves."
+  },
+  {
+    "id": "c8_science_ch1_2_q212",
+    "qNum": 212,
+    "question": "The human nervous system is divided into which two main parts?",
+    "options": [
+      "Central Nervous System (CNS) and Peripheral Nervous System (PNS)",
+      "Sensory and Digestive systems",
+      "Forebrain and Hindbrain only",
+      "Voluntary and Reflex systems only"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 19: Divided into CNS (brain + spinal cord) and PNS (nerves from brain & spinal cord)."
+  },
+  {
+    "id": "c8_science_ch1_2_q213",
+    "qNum": 213,
+    "question": "The Central Nervous System (CNS) consists of:",
+    "options": [
+      "Cranial and spinal nerves",
+      "Heart and lungs",
+      "Receptors and effectors",
+      "Brain and spinal cord"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 19 & 28 Key Point 4: CNS consists of brain and spinal cord."
+  },
+  {
+    "id": "c8_science_ch1_2_q214",
+    "qNum": 214,
+    "question": "The Peripheral Nervous System (PNS) consists of:",
+    "options": [
+      "Forebrain and midbrain",
+      "Cranial nerves and spinal nerves",
+      "Grey matter and central canal",
+      "Brain and spinal cord"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 19, 22 & 28 Key Point 5: PNS consists of cranial and spinal nerves."
+  },
+  {
+    "id": "c8_science_ch1_2_q215",
+    "qNum": 215,
+    "question": "Nerves that originate directly from the brain are called cranial nerves. How many pairs of cranial nerves do humans have?",
+    "options": [
+      "10 pairs",
+      "12 pairs",
+      "31 pairs",
+      "24 pairs"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 22: Humans have 12 pairs of cranial nerves originating from the brain."
+  },
+  {
+    "id": "c8_science_ch1_2_q216",
+    "qNum": 216,
+    "question": "Nerves that originate from the spinal cord are called spinal nerves. How many pairs of spinal nerves do humans have?",
+    "options": [
+      "31 pairs",
+      "12 pairs",
+      "23 pairs",
+      "43 pairs"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 22: There are 31 pairs of spinal nerves in humans."
+  },
+  {
+    "id": "c8_science_ch1_2_q217",
+    "qNum": 217,
+    "question": "What is a nerve composed of according to page 22?",
+    "options": [
+      "A bundle of bone cells",
+      "Only white blood cells",
+      "A single blood vessel filled with air",
+      "Many fibres of sensory neurons, motor neurons, or both, protected in a sheath of connective tissue"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 22: A nerve contains sensory/motor fibres (or both) protected in a connective tissue sheath."
+  },
+  {
+    "id": "c8_science_ch1_2_q218",
+    "qNum": 218,
+    "question": "Combining cranial nerves (12 pairs) and spinal nerves (31 pairs), how many total pairs of peripheral nerves exist in humans?",
+    "options": [
+      "62 pairs",
+      "19 pairs",
+      "43 pairs",
+      "24 pairs"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 22 calculation: 12 pairs + 31 pairs = 43 pairs of peripheral nerves."
+  },
+  {
+    "id": "c8_science_ch1_2_q219",
+    "qNum": 219,
+    "question": "What is the main significance of the Peripheral Nervous System (PNS)?",
+    "options": [
+      "It replaces the skull",
+      "It links different body parts with the brain and spinal cord so signals travel to and from the CNS",
+      "It digests food",
+      "It produces oxygen"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 22 & 29 Ex. B(iii): PNS is a system of nerves linking different body parts with the brain."
+  },
+  {
+    "id": "c8_science_ch1_2_q220",
+    "qNum": 220,
+    "question": "Nerves originating from the brain are called:",
+    "options": [
+      "Cranial nerves",
+      "Interneurons",
+      "Afferent blood vessels",
+      "Spinal nerves"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 22: Cranial nerves originate from the brain."
+  },
+  {
+    "id": "c8_science_ch1_2_q221",
+    "qNum": 221,
+    "question": "Nerves originating from the spinal cord are called:",
+    "options": [
+      "Cerebral hemispheres",
+      "Cranial nerves",
+      "Optic nerves",
+      "Spinal nerves"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 22: Spinal nerves originate from the spinal cord."
+  },
+  {
+    "id": "c8_science_ch1_2_q222",
+    "qNum": 222,
+    "question": "In Figure 2.2 (Nervous System, p. 19), which two structures are bracketed together as the Central Nervous System?",
+    "options": [
+      "Nerves and muscles",
+      "Skull and backbone",
+      "Brain and spinal cord",
+      "Heart and brain"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 2.2 (p. 19): Brain + Spinal cord = Central Nervous System; branching nerves = PNS."
+  },
+  {
+    "id": "c8_science_ch1_2_q223",
+    "qNum": 223,
+    "question": "What protective outer covering surrounds the neuron fibres inside a nerve?",
+    "options": [
+      "A bony skull",
+      "A sheath of connective tissue",
+      "A layer of cartilage",
+      "A layer of cellulose"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 22: Nerve fibres are protected in a sheath of connective tissue."
+  },
+  {
+    "id": "c8_science_ch1_2_q224",
+    "qNum": 224,
+    "question": "Why is the human nervous system described on page 19 as a 'very fast and precise method of communication'?",
+    "options": [
+      "Because it transmits rapid electrical nerve impulses between receptors, CNS, and effectors",
+      "Because it uses sound waves",
+      "Because it moves slowly through water",
+      "Because it works only once a day"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 18–19: Electrical nerve impulses provide very fast, precise communication."
+  },
+  {
+    "id": "c8_science_ch1_2_q225",
+    "qNum": 225,
+    "question": "Which statement about cranial and spinal nerves is INCORRECT?",
+    "options": [
+      "Cranial nerves originate from the brain",
+      "Spinal nerves originate from the spinal cord",
+      "Both belong to the Peripheral Nervous System",
+      "Humans have 31 pairs of cranial nerves and 12 pairs of spinal nerves"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 22: Numbers are swapped — humans have 12 pairs of cranial and 31 pairs of spinal nerves."
+  },
+  {
+    "id": "c8_science_ch1_2_q226",
+    "qNum": 226,
+    "question": "Which is the largest part of brain?",
+    "options": [
+      "Brain stem",
+      "Hypothalamus",
+      "Thalamus",
+      "Cerebrum"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q8 (p. 29) & p. 20: Cerebrum is the largest part of the brain."
+  },
+  {
+    "id": "c8_science_ch1_2_q227",
+    "qNum": 227,
+    "question": "According to the DO YOU KNOW? box on page 20, how do the two cerebral hemispheres control the body?",
+    "options": [
+      "Neither hemisphere controls body movement",
+      "The right controls only the right side; left controls only the left side",
+      "The right cerebral hemisphere controls the left side of the body, and the left controls the right side",
+      "Only the left hemisphere controls the entire body"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 20 DO YOU KNOW?: Contralateral control — right controls left side, left controls right side."
+  },
+  {
+    "id": "c8_science_ch1_2_q228",
+    "qNum": 228,
+    "question": "Humans have the largest cerebrum of any animal (Ex. D Q2, p. 30). Why is the human cerebrum so heavily convoluted (folded)?",
+    "options": [
+      "Folding increases surface area to pack vastly more neurons inside the limited space of the skull",
+      "Folding makes the brain smaller and weaker",
+      "Folding reduces the number of neurons",
+      "Folding allows air to pass through the skull"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 20 & 30 Ex. D Q2(a): Convolutions greatly increase surface area for neurons inside the skull."
+  },
+  {
+    "id": "c8_science_ch1_2_q229",
+    "qNum": 229,
+    "question": "The human brain is protected inside the skull and divided into which three main parts?",
+    "options": [
+      "Sensory, motor, and interneuron",
+      "Dendrite, cell body, and axon",
+      "Cranial, spinal, and peripheral",
+      "Forebrain, midbrain, and hindbrain"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 20 & Ex. C Q1: Brain is divided into forebrain, midbrain, and hindbrain."
+  },
+  {
+    "id": "c8_science_ch1_2_q230",
+    "qNum": 230,
+    "question": "The forebrain consists of which three parts?",
+    "options": [
+      "Dendrites, axon, and cell body",
+      "Cerebellum, pons, and medulla oblongata",
+      "Cerebrum, thalamus, and hypothalamus",
+      "Midbrain, pons, and spinal cord"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 20: Forebrain consists of cerebrum, thalamus, and hypothalamus."
+  },
+  {
+    "id": "c8_science_ch1_2_q231",
+    "qNum": 231,
+    "question": "Which part of the brain is the site of consciousness (our sense of self), memory, intelligence, learning, reasoning, personality, emotions, and 'will'?",
+    "options": [
+      "Medulla oblongata",
+      "Cerebrum",
+      "Pons",
+      "Spinal cord"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 20: Cerebrum controls consciousness, memory, intelligence, learning, reasoning, personality, emotions, and will."
+  },
+  {
+    "id": "c8_science_ch1_2_q232",
+    "qNum": 232,
+    "question": "According to INTERESTING FACTS, the human brain is described as the most complex structure in the universe and is far superior to:",
+    "options": [
+      "Any computer yet built",
+      "Any battery",
+      "Any greenhouse",
+      "Any telescope"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 20 INTERESTING FACTS: Human brain is far superior to any computer yet built."
+  },
+  {
+    "id": "c8_science_ch1_2_q233",
+    "qNum": 233,
+    "question": "What bony structure protects the human brain?",
+    "options": [
+      "Patella",
+      "Backbone",
+      "Rib cage",
+      "Skull"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 20: Brain is protected in the human skull."
+  },
+  {
+    "id": "c8_science_ch1_2_q234",
+    "qNum": 234,
+    "question": "Which animal has the largest and most advanced cerebrum according to pages 20 and 30?",
+    "options": [
+      "Cat",
+      "Bear",
+      "Human",
+      "Camel"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 20 & 30 Ex. D Q2: Humans have the largest and most advanced cerebrum."
+  },
+  {
+    "id": "c8_science_ch1_2_q235",
+    "qNum": 235,
+    "question": "If a stroke damages the motor area of a person's LEFT cerebral hemisphere, which side of the body is most likely affected?",
+    "options": [
+      "Neither side",
+      "The right side of the body",
+      "Only the backbone",
+      "The left side of the body"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 20 DO YOU KNOW?: Left cerebral hemisphere controls the right side of the body."
+  },
+  {
+    "id": "c8_science_ch1_2_q236",
+    "qNum": 236,
+    "question": "What is the major advantage of humans having a large cerebrum (Ex. D Q2b, p. 30)?",
+    "options": [
+      "Higher intelligence, complex reasoning, memory, learning, language, and conscious problem-solving",
+      "Elimination of the spinal cord",
+      "Faster heart rate than all birds",
+      "Ability to photosynthesize"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 20 & 30 Ex. D Q2(b): Large cerebrum enables advanced intelligence, memory, learning, and reasoning."
+  },
+  {
+    "id": "c8_science_ch1_2_q237",
+    "qNum": 237,
+    "question": "Which of the following functions is NOT controlled by the cerebrum?",
+    "options": [
+      "Memory and intelligence",
+      "Reasoning and learning",
+      "Personality and conscious 'will'",
+      "Involuntary breathing rate during sleep"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 20–21: Breathing rate is controlled by the medulla oblongata, not the cerebrum."
+  },
+  {
+    "id": "c8_science_ch1_2_q238",
+    "qNum": 238,
+    "question": "Into how many hemispheres is the cerebrum divided?",
+    "options": [
+      "Four",
+      "Six",
+      "Two (right and left hemispheres)",
+      "Three"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 20: Cerebrum is divided into right and left hemispheres."
+  },
+  {
+    "id": "c8_science_ch1_2_q239",
+    "qNum": 239,
+    "question": "When you write with your left hand, which cerebral hemisphere is directly controlling that hand?",
+    "options": [
+      "Pons",
+      "Right cerebral hemisphere",
+      "Left cerebral hemisphere",
+      "Medulla oblongata"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 20 DO YOU KNOW?: Right cerebral hemisphere controls the left side of the body."
+  },
+  {
+    "id": "c8_science_ch1_2_q240",
+    "qNum": 240,
+    "question": "In Figure 2.3 (Brain, p. 20), which large folded upper structure occupies most of the skull cavity?",
+    "options": [
+      "Cerebrum",
+      "Pons",
+      "Medulla oblongata",
+      "Midbrain"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 2.3 (p. 20): Cerebrum is the large upper folded structure."
+  },
+  {
+    "id": "c8_science_ch1_2_q241",
+    "qNum": 241,
+    "question": "According to the STOP AND CHECK box on page 21, what would happen if the pleasure centre (in the hypothalamus) of a person is suppressed?",
+    "options": [
+      "The person would grow taller",
+      "The person's bones would soften",
+      "The person would stop breathing immediately",
+      "The person would lose the ability to feel pleasure/ enjoyment and experience low mood or apathy"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 20–21 STOP AND CHECK: Hypothalamus houses the pleasure centre; suppressing it impairs feelings of pleasure/ mood."
+  },
+  {
+    "id": "c8_science_ch1_2_q242",
+    "qNum": 242,
+    "question": "Which part of the brain receives sensory information from receptor organs and sends it to the specific part of the cerebrum?",
+    "options": [
+      "Medulla oblongata",
+      "Hypothalamus",
+      "Thalamus",
+      "Pons"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 20: Thalamus receives sensory info from receptor organs and sends it to the specific part of cerebrum."
+  },
+  {
+    "id": "c8_science_ch1_2_q243",
+    "qNum": 243,
+    "question": "Which part of the forebrain plays a critical role in the processing of perception?",
+    "options": [
+      "Cerebellum",
+      "Thalamus",
+      "Pons",
+      "Spinal cord"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 20: Thalamus plays a critical role in the processing of perception."
+  },
+  {
+    "id": "c8_science_ch1_2_q244",
+    "qNum": 244,
+    "question": "Which part of the forebrain regulates body temperature, appetite, water balance, and blood pressure?",
+    "options": [
+      "Hypothalamus",
+      "Cerebellum",
+      "Midbrain",
+      "Thalamus"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 20: Hypothalamus regulates body temperature, appetite, water balance, and blood pressure."
+  },
+  {
+    "id": "c8_science_ch1_2_q245",
+    "qNum": 245,
+    "question": "Which four mood/emotion states are explicitly listed as controlled by centres in the hypothalamus on page 20?",
+    "options": [
+      "Photosynthesis, respiration, and digestion",
+      "Reading, writing, cycling, and swimming",
+      "Coughing, sneezing, vomiting, and swallowing",
+      "Aggression, rage, fear, and pleasure"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 20: Hypothalamus has centres for aggression, rage, fear, and pleasure."
+  },
+  {
+    "id": "c8_science_ch1_2_q246",
+    "qNum": 246,
+    "question": "Both the thalamus and hypothalamus belong to which major division of the brain?",
+    "options": [
+      "Midbrain",
+      "Hindbrain",
+      "Forebrain",
+      "Spinal cord"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 20: Forebrain consists of cerebrum, thalamus, and hypothalamus."
+  },
+  {
+    "id": "c8_science_ch1_2_q247",
+    "qNum": 247,
+    "question": "In which part of the brain is the pleasure centre located?",
+    "options": [
+      "Medulla oblongata",
+      "Hypothalamus",
+      "Spinal cord",
+      "Cerebellum"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 20: Hypothalamus has centres for mood and emotions, including pleasure."
+  },
+  {
+    "id": "c8_science_ch1_2_q248",
+    "qNum": 248,
+    "question": "Which of the following is NOT regulated by the hypothalamus according to page 20?",
+    "options": [
+      "Precision of riding a bicycle",
+      "Blood pressure and fear",
+      "Body temperature",
+      "Appetite and water balance"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 20: Bicycle balance/voluntary precision is controlled by the cerebellum, not the hypothalamus."
+  },
+  {
+    "id": "c8_science_ch1_2_q249",
+    "qNum": 249,
+    "question": "When you feel thirsty on a hot summer day and your body adjusts water balance and temperature, which brain part is acting?",
+    "options": [
+      "Pons",
+      "Midbrain",
+      "Cerebellum",
+      "Hypothalamus"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 20: Hypothalamus regulates body temperature and water balance."
+  },
+  {
+    "id": "c8_science_ch1_2_q250",
+    "qNum": 250,
+    "question": "When sound signals from your ear travel to the brain and are relayed to the hearing region of the cerebrum, which structure acts as the relay station?",
+    "options": [
+      "Cerebellum",
+      "Medulla oblongata",
+      "Thalamus",
+      "Hypothalamus"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 20: Thalamus receives sensory information from receptors and sends it to the specific part of the cerebrum."
+  },
+  {
+    "id": "c8_science_ch1_2_q251",
+    "qNum": 251,
+    "question": "Which of the following is NOT a part of the hindbrain?",
+    "options": [
+      "Medulla oblongata",
+      "Thalamus",
+      "Cerebellum",
+      "Pons"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 20: Thalamus belongs to the forebrain, whereas cerebellum, pons, and medulla form the hindbrain."
+  },
+  {
+    "id": "c8_science_ch1_2_q252",
+    "qNum": 252,
+    "question": "Sudden feelings of fear or rage when facing danger involve emotional centres in the:",
+    "options": [
+      "Hypothalamus",
+      "Pons",
+      "Spinal cord",
+      "Axon terminal"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 20: Hypothalamus controls aggression, rage, fear, and pleasure."
+  },
+  {
+    "id": "c8_science_ch1_2_q253",
+    "qNum": 253,
+    "question": "Controlling hunger and appetite so you know when to eat is a function of the:",
+    "options": [
+      "Midbrain",
+      "Cerebellum",
+      "Thalamus",
+      "Hypothalamus"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 20: Hypothalamus regulates appetite."
+  },
+  {
+    "id": "c8_science_ch1_2_q254",
+    "qNum": 254,
+    "question": "How does the thalamus differ from the hypothalamus?",
+    "options": [
+      "They are two names for the spinal cord",
+      "Thalamus is in the hindbrain; hypothalamus is in the spinal cord",
+      "Thalamus relays sensory info for perception to the cerebrum; hypothalamus regulates homeostasis (temperature, appetite, water, BP) and emotions",
+      "Thalamus controls breathing; hypothalamus controls cycling"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 20: Distinct forebrain roles of thalamus vs. hypothalamus."
+  },
+  {
+    "id": "c8_science_ch1_2_q255",
+    "qNum": 255,
+    "question": "Which statement about the hypothalamus is TRUE?",
+    "options": [
+      "It is the largest part of the brain",
+      "It helps regulate blood pressure as well as body temperature",
+      "It is part of the spinal cord",
+      "It connects only to the eyes"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 20: Hypothalamus regulates body temperature, appetite, water balance, and blood pressure."
+  },
+  {
+    "id": "c8_science_ch1_2_q256",
+    "qNum": 256,
+    "question": "Which of the following is not part of forebrain?",
+    "options": [
+      "Cerebellum",
+      "Cerebrum",
+      "Thalamus",
+      "Hypothalamus"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q2 (p. 28) & p. 20: Cerebellum is part of the hindbrain, not the forebrain."
+  },
+  {
+    "id": "c8_science_ch1_2_q257",
+    "qNum": 257,
+    "question": "Brain stem includes all EXCEPT",
+    "options": [
+      "medulla oblongata.",
+      "midbrain.",
+      "cerebellum.",
+      "pons."
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q7 (p. 28) & p. 29 Ex. D Q1: Brain stem = Midbrain + Pons + Medulla oblongata (NOT cerebellum)."
+  },
+  {
+    "id": "c8_science_ch1_2_q258",
+    "qNum": 258,
+    "question": "Which part of the brain keeps you breathing?",
+    "options": [
+      "Cerebrum",
+      "Thalamus",
+      "Hypothalamus",
+      "Medulla oblongata"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q9 (p. 29) & p. 21: Medulla oblongata controls involuntary activities like breathing rate and heart rate."
+  },
+  {
+    "id": "c8_science_ch1_2_q259",
+    "qNum": 259,
+    "question": "Which part of the nervous system will help you to keep balance while riding a bicycle?",
+    "options": [
+      "Spinal cord",
+      "Pons",
+      "Cerebellum",
+      "Cerebrum"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q10 (p. 29) & p. 20: Cerebellum controls balance and precision of voluntary muscle movements."
+  },
+  {
+    "id": "c8_science_ch1_2_q260",
+    "qNum": 260,
+    "question": "Medulla oblongata, pons, and midbrain collectively form the brain stem (Ex. D Q1, p. 29). What will happen if the brain stem dies?",
+    "options": [
+      "Vital involuntary functions like breathing and heartbeat stop, leading to death",
+      "Hair colour changes",
+      "Only memory of names is lost",
+      "The person can still breathe and cycle normally"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 21 & 29 Ex. D Q1(a): Brain stem (especially medulla) controls vital breathing and heart rate; death of brain stem is fatal."
+  },
+  {
+    "id": "c8_science_ch1_2_q261",
+    "qNum": 261,
+    "question": "Which part of the brain is reduced in humans, links the forebrain and hindbrain, and controls reflex movements of eye muscles?",
+    "options": [
+      "Cerebellum",
+      "Hypothalamus",
+      "Medulla oblongata",
+      "Midbrain"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 20: Midbrain is reduced in humans, links forebrain & hindbrain, and controls eye-muscle reflexes."
+  },
+  {
+    "id": "c8_science_ch1_2_q262",
+    "qNum": 262,
+    "question": "The hindbrain consists of which three parts?",
+    "options": [
+      "Midbrain, thalamus, and cerebrum",
+      "Spinal cord, skull, and nerves",
+      "Cerebellum, pons, and medulla oblongata",
+      "Cerebrum, thalamus, and hypothalamus"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 20: Hindbrain consists of cerebellum, pons, and medulla oblongata."
+  },
+  {
+    "id": "c8_science_ch1_2_q263",
+    "qNum": 263,
+    "question": "Which part of the brain acts as a bridge between the cerebellum and other parts of the brain?",
+    "options": [
+      "Hypothalamus",
+      "Pons",
+      "Thalamus",
+      "Midbrain"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 21: Pons is a bridge between cerebellum and other parts of the brain."
+  },
+  {
+    "id": "c8_science_ch1_2_q264",
+    "qNum": 264,
+    "question": "Which involuntary activities are controlled by the medulla oblongata according to page 21?",
+    "options": [
+      "Heart rate, breathing rate, swallowing, vomiting, salivation, coughing, and sneezing",
+      "Learning, reasoning, and memory",
+      "Body temperature and appetite",
+      "Voluntary cycling and swimming"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 21: Medulla oblongata controls heart rate, breathing, swallowing, vomiting, salivation, coughing, sneezing."
+  },
+  {
+    "id": "c8_science_ch1_2_q265",
+    "qNum": 265,
+    "question": "Which part of the hindbrain is concerned with the control and precision of all movements involving voluntary muscles?",
+    "options": [
+      "Medulla oblongata",
+      "Thalamus",
+      "Pons",
+      "Cerebellum"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 20: Cerebellum controls precision of all movements involving voluntary muscles."
+  },
+  {
+    "id": "c8_science_ch1_2_q266",
+    "qNum": 266,
+    "question": "In the brain stem diagram on page 29, which part forms the MIDDLE section of the brain stem (between midbrain and medulla)?",
+    "options": [
+      "Cerebrum",
+      "Cerebellum",
+      "Pons",
+      "Thalamus"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 29 diagram: Top = Midbrain, Middle = Pons, Bottom = Medulla (connecting to spinal cord)."
+  },
+  {
+    "id": "c8_science_ch1_2_q267",
+    "qNum": 267,
+    "question": "Which part of the brain stem is directly connected to the spinal cord (Fig. 2.3, p. 20 & p. 29)?",
+    "options": [
+      "Midbrain",
+      "Medulla oblongata",
+      "Thalamus",
+      "Cerebrum"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 20 & 29 diagrams: Medulla oblongata is the lowest part of the brain stem joining the spinal cord."
+  },
+  {
+    "id": "c8_science_ch1_2_q268",
+    "qNum": 268,
+    "question": "A gymnast walking smoothly along a narrow balance beam relies heavily on which part of the hindbrain?",
+    "options": [
+      "Cerebellum",
+      "Midbrain",
+      "Medulla oblongata",
+      "Hypothalamus"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B35 (p. 20): Cerebellum coordinates voluntary muscle precision and balance."
+  },
+  {
+    "id": "c8_science_ch1_2_q269",
+    "qNum": 269,
+    "question": "What will happen if the connection between the cerebellum and the brain stem is damaged in an accident (Ex. D Q1b, p. 29)?",
+    "options": [
+      "Complete loss of skin colour",
+      "Immediate blindness only",
+      "Increased memory power",
+      "Loss of balance, poor posture, and uncoordinated/ imprecise voluntary movements"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 20 & 29 Ex. D Q1(b): Disconnecting cerebellum disrupts balance and precision of voluntary movements."
+  },
+  {
+    "id": "c8_science_ch1_2_q270",
+    "qNum": 270,
+    "question": "Which of the following is NOT controlled by the medulla oblongata?",
+    "options": [
+      "Heart rate and breathing rate",
+      "Swallowing and vomiting",
+      "Reflex movements of eye muscles",
+      "Coughing and sneezing"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 20–21: Reflex movements of eye muscles are controlled by the midbrain, not medulla oblongata."
+  },
+  {
+    "id": "c8_science_ch1_2_q271",
+    "qNum": 271,
+    "question": "The cylinder of nervous tissue running from the base of the brain down to the back is called the:",
+    "options": [
+      "Brain stem",
+      "Spinal cord",
+      "Axon terminal",
+      "Cerebellum"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 21: Spinal cord is a cylinder of nervous tissue running from brain base down the back."
+  },
+  {
+    "id": "c8_science_ch1_2_q272",
+    "qNum": 272,
+    "question": "What bony structure protects the spinal cord?",
+    "options": [
+      "Backbone (vertebral column)",
+      "Patella",
+      "Skull",
+      "Rib cage"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 21: Spinal cord is protected by the backbone."
+  },
+  {
+    "id": "c8_science_ch1_2_q273",
+    "qNum": 273,
+    "question": "Which part of the Central Nervous System controls many reflex actions such as withdrawing the hand on touching a hot object?",
+    "options": [
+      "Cerebrum",
+      "Thalamus",
+      "Hypothalamus",
+      "Spinal cord"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 21: Many reflex actions are controlled by the spinal cord (e.g., withdrawal of hand)."
+  },
+  {
+    "id": "c8_science_ch1_2_q274",
+    "qNum": 274,
+    "question": "In a cross-section of the spinal cord (Fig. 2.5, p. 21), what is the shape and position of the grey matter?",
+    "options": [
+      "A solid sphere at the top",
+      "Only present in muscles",
+      "A central butterfly-shaped area surrounded by outer white matter",
+      "An outer ring surrounding central white matter"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 21 Fig. 2.5: Spinal cord has a central butterfly-shaped grey matter and outer white matter."
+  },
+  {
+    "id": "c8_science_ch1_2_q275",
+    "qNum": 275,
+    "question": "How does the arrangement of grey matter and white matter in the BRAIN compare to the spinal cord?",
+    "options": [
+      "The spinal cord has no grey matter",
+      "The brain has OUTER grey matter and INNER (central) white matter — the opposite of the spinal cord",
+      "Both have central grey matter and outer white matter",
+      "The brain has no white matter"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 21: Brain has outer grey matter and white matter to its centre (opposite to spinal cord)."
+  },
+  {
+    "id": "c8_science_ch1_2_q276",
+    "qNum": 276,
+    "question": "What does GREY matter consist of according to page 21?",
+    "options": [
+      "Cell bodies of neurons and non-myelinated fibres",
+      "Only myelinated fibres",
+      "Red blood cells and plasma",
+      "Bone and cartilage"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 21: Grey matter has cell bodies of neurons and non-myelinated fibres."
+  },
+  {
+    "id": "c8_science_ch1_2_q277",
+    "qNum": 277,
+    "question": "What does WHITE matter consist of according to page 21?",
+    "options": [
+      "Muscle fibres",
+      "Connective bone tissue",
+      "Cell bodies and non-myelinated fibres",
+      "Myelinated fibres"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 21: White matter has myelinated fibres."
+  },
+  {
+    "id": "c8_science_ch1_2_q278",
+    "qNum": 278,
+    "question": "What small opening lies right in the center of the butterfly-shaped grey matter in Figure 2.5?",
+    "options": [
+      "Pons",
+      "Optic nerve",
+      "Central canal",
+      "Axon terminal"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 2.5 (p. 21) labels the central opening as 'Central canal'."
+  },
+  {
+    "id": "c8_science_ch1_2_q279",
+    "qNum": 279,
+    "question": "How does the brain link to most parts of the body according to page 21?",
+    "options": [
+      "Through the digestive tract",
+      "Through the spinal cord",
+      "Through the lungs",
+      "Through the kneecap"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 21: Brain links to most of the body parts through the spinal cord."
+  },
+  {
+    "id": "c8_science_ch1_2_q280",
+    "qNum": 280,
+    "question": "Skull protects the ______, while the backbone protects the ______.",
+    "options": [
+      "brain; spinal cord",
+      "heart; brain",
+      "nerves; muscles",
+      "spinal cord; brain"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 20–21: Skull protects brain; backbone protects spinal cord."
+  },
+  {
+    "id": "c8_science_ch1_2_q281",
+    "qNum": 281,
+    "question": "Which statement about the spinal cord is INCORRECT?",
+    "options": [
+      "It controls many reflex actions",
+      "It runs from the base of the brain down the back",
+      "It is protected by the backbone",
+      "It has outer grey matter and inner white matter"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 21: Spinal cord has CENTRAL grey matter and OUTER white matter (brain is the reverse)."
+  },
+  {
+    "id": "c8_science_ch1_2_q282",
+    "qNum": 282,
+    "question": "Why can a severe backbone injury cause paralysis below the injury site?",
+    "options": [
+      "Because the backbone makes red blood cells only",
+      "Because the cerebellum is inside the knee",
+      "Because damaging the spinal cord interrupts nerve impulses between the brain and lower body",
+      "Because cranial nerves are in the foot"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 21 & 27: Spinal cord links brain to body; severing nerve connections stops signals."
+  },
+  {
+    "id": "c8_science_ch1_2_q283",
+    "qNum": 283,
+    "question": "Non-myelinated neuron fibres and cell bodies are found in which tissue of the CNS?",
+    "options": [
+      "Connective sheath",
+      "Grey matter",
+      "Skull bone",
+      "White matter"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 21: Grey matter contains cell bodies and non-myelinated fibres."
+  },
+  {
+    "id": "c8_science_ch1_2_q284",
+    "qNum": 284,
+    "question": "Myelinated neuron fibres make up which region of the brain and spinal cord?",
+    "options": [
+      "White matter",
+      "Patellar tendon",
+      "Grey matter",
+      "Central canal"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 21: White matter has myelinated fibres."
+  },
+  {
+    "id": "c8_science_ch1_2_q285",
+    "qNum": 285,
+    "question": "Which three labels appear on Figure 2.5 (Section of Spinal Cord, p. 21)?",
+    "options": [
+      "Cerebrum, Pons, and Midbrain",
+      "Dendrite, Nucleus, and Axon",
+      "Patella, Quadriceps, and Hamstring",
+      "White matter, Gray matter, and Central canal"
+    ],
+    "answerIndex": 3,
+    "reason": "Figure 2.5 (p. 21): Labels are White matter, Gray matter, and Central canal."
+  },
+  {
+    "id": "c8_science_ch1_2_q286",
+    "qNum": 286,
+    "question": "In Activity 2.1, five termites are placed in the bright half and five in the dark half of a petri dish. After half an hour, what is the expected distribution?",
+    "options": [
+      "All termites fly away",
+      "Termites stop moving permanently",
+      "Most or all of the termites move into the dark half of the petri dish",
+      "All termites gather in the bright half"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 2.1 (p. 22): Termites avoid light and move to the dark side covered by black paper."
+  },
+  {
+    "id": "c8_science_ch1_2_q287",
+    "qNum": 287,
+    "question": "In Activity 2.1, if all the termites move to the dark side of the petri dish, what is the stimulus that they responded to?",
+    "options": [
+      "Temperature only",
+      "Light",
+      "Sound",
+      "Gravity"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 2.1(b) (p. 22): Light (bright vs. dark half) is the environmental stimulus."
+  },
+  {
+    "id": "c8_science_ch1_2_q288",
+    "qNum": 288,
+    "question": "In Activity 2.1(c), when all termites move AWAY from the bright side toward the dark side, what type of response to light is this?",
+    "options": [
+      "Negative response (moving away from the light stimulus)",
+      "Positive response to light",
+      "No response",
+      "Voluntary cycling"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 2.1(c) (p. 22): Moving away from light is a negative response (negative phototaxis)."
+  },
+  {
+    "id": "c8_science_ch1_2_q289",
+    "qNum": 289,
+    "question": "Why are animals able to respond to stimuli as demonstrated in Activity 2.1?",
+    "options": [
+      "Because they have glass shells",
+      "Because they live in petri dishes",
+      "Because they have chloroplasts",
+      "Because they have nervous systems"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 22 Activity 2.1: Animals respond to stimuli as they have nervous systems."
+  },
+  {
+    "id": "c8_science_ch1_2_q290",
+    "qNum": 290,
+    "question": "Which materials are listed for Activity 2.1?",
+    "options": [
+      "Play dough and plastic grass",
+      "Two thermometers, stopwatch, and glass jar",
+      "Petri dish with lid, black paper, watch, and 10 termites",
+      "Ruler, stool, and table"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 22 Activity 2.1: Petri dish with lid, black paper, watch, and termites (10 animals)."
+  },
+  {
+    "id": "c8_science_ch1_2_q291",
+    "qNum": 291,
+    "question": "For how long are the termites observed in Activity 2.1?",
+    "options": [
+      "5 seconds",
+      "Half an hour (30 minutes)",
+      "24 hours",
+      "1 week"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 22 Activity 2.1: Observe the behaviour of termites after half an hour."
+  },
+  {
+    "id": "c8_science_ch1_2_q292",
+    "qNum": 292,
+    "question": "How many termites are placed initially in each half of the petri dish in Activity 2.1?",
+    "options": [
+      "Five in the bright side and five in the dark side (10 total)",
+      "One in the bright side and nine in the dark side",
+      "Twenty in each side",
+      "Ten in the bright side and zero in the dark side"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 22 Activity 2.1: Put five termites into the bright side and five into the dark side."
+  },
+  {
+    "id": "c8_science_ch1_2_q293",
+    "qNum": 293,
+    "question": "What is the purpose of covering one half of the petri dish with black paper in Activity 2.1?",
+    "options": [
+      "To block air from entering",
+      "To heat up the termites",
+      "To feed the termites",
+      "To make that half dark while leaving the other half uncovered and bright"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 22 Activity 2.1: Black paper creates a dark half contrasting with the bright uncovered half."
+  },
+  {
+    "id": "c8_science_ch1_2_q294",
+    "qNum": 294,
+    "question": "Why is the petri dish covered with a CLEAR lid in Activity 2.1?",
+    "options": [
+      "To make both halves completely dark",
+      "To block all oxygen",
+      "To keep the termites inside while still letting light enter the uncovered half",
+      "To freeze the dish"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 22 Activity 2.1: Clear lid contains the termites without blocking light on the bright side."
+  },
+  {
+    "id": "c8_science_ch1_2_q295",
+    "qNum": 295,
+    "question": "In stimulus–response terms, moving TOWARD a stimulus is a response, ______ whereas moving AWAY from a stimulus is a response. ______",
+    "options": [
+      "voluntary; cranial",
+      "positive; negative",
+      "cranial; spinal",
+      "negative; positive"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 2.1(c) (p. 22): Toward stimulus = positive response; away from stimulus = negative response."
+  },
+  {
+    "id": "c8_science_ch1_2_q296",
+    "qNum": 296,
+    "question": "Why are termites started evenly (5 bright, 5 dark) instead of putting all 10 on one side?",
+    "options": [
+      "To ensure a fair test so their final preference for dark is due to the light stimulus, not starting position",
+      "Because termites cannot cross the middle",
+      "Because 10 termites cannot fit on one side",
+      "Because black paper repels 5 termites"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 22 Activity 2.1: Equal starting placement makes the light-choice experiment fair."
+  },
+  {
+    "id": "c8_science_ch1_2_q297",
+    "qNum": 297,
+    "question": "Termites normally live inside dark soil or wood tunnels. Their movement to the dark half in Activity 2.1 helps them:",
+    "options": [
+      "Perform photosynthesis",
+      "Fly toward the sun",
+      "Generate electricity",
+      "Avoid bright light and predators/drying, matching their natural dark habitat"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 22 Activity 2.1: Moving away from light is an adaptive nervous response."
+  },
+  {
+    "id": "c8_science_ch1_2_q298",
+    "qNum": 298,
+    "question": "If you switched the black paper to the opposite half of the petri dish, what would the termites likely do after another 30 minutes?",
+    "options": [
+      "Stop responding to light forever",
+      "Turn green",
+      "Move to the newly darkened half",
+      "Stay permanently on the newly bright half"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 22 Activity 2.1: Termites respond to the light stimulus by relocating to the dark side."
+  },
+  {
+    "id": "c8_science_ch1_2_q299",
+    "qNum": 299,
+    "question": "What role does the watch play in Activity 2.1?",
+    "options": [
+      "To reflect light onto the paper",
+      "To time the half-hour observation interval",
+      "To weigh the termites",
+      "To measure temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 22 Activity 2.1: Note the time on your watch and observe after half an hour."
+  },
+  {
+    "id": "c8_science_ch1_2_q300",
+    "qNum": 300,
+    "question": "If a moth flies directly toward a bright lamp at night, how does its response to light compare with the termites in Activity 2.1?",
+    "options": [
+      "The moth shows a positive response to light, whereas termites show a negative response to light",
+      "Both show a negative response to light",
+      "Neither responds to light",
+      "Both are performing voluntary reading"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 2.1(c) (p. 22): Moving toward light = positive; moving away (termites) = negative."
+  },
+  {
+    "id": "c8_science_ch1_2_q301",
+    "qNum": 301,
+    "question": "From the routine list in 'Try it yourself', which group contains ONLY VOLUNTARY activities?",
+    "options": [
+      "Walking, heartbeat, breathing, salivation",
+      "Sneezing, running, blinking, heartbeat",
+      "Heartbeat, breathing, sneezing, blinking, salivation",
+      "Walking, running, riding a bicycle, eating, reading, swimming"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 23 Try it yourself(a): Walking, running, cycling, eating, reading, swimming are voluntary."
+  },
+  {
+    "id": "c8_science_ch1_2_q302",
+    "qNum": 302,
+    "question": "From the routine list in 'Try it yourself', which group contains ONLY INVOLUNTARY activities?",
+    "options": [
+      "Reading, swimming, and salivation",
+      "Walking, running, reading, and swimming",
+      "Sneezing, breathing, heartbeat, blinking of eyes, and salivation",
+      "Riding a bicycle, eating, and breathing"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 23 Try it yourself(b): Sneezing, breathing, heartbeat, blinking, and salivation are involuntary."
+  },
+  {
+    "id": "c8_science_ch1_2_q303",
+    "qNum": 303,
+    "question": "Activities that are performed willingly and consciously are called:",
+    "options": [
+      "Involuntary actions",
+      "Voluntary actions",
+      "Reflex actions",
+      "Stimuli"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 23 & 28 Key Point 6: Activities performed willingly/ consciously are voluntary actions."
+  },
+  {
+    "id": "c8_science_ch1_2_q304",
+    "qNum": 304,
+    "question": "Activities that are NOT under our conscious control are called:",
+    "options": [
+      "Involuntary actions",
+      "Conscious habits",
+      "Brain exercises",
+      "Voluntary actions"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 23 & 28 Key Point 7: Involuntary actions are not under conscious control."
+  },
+  {
+    "id": "c8_science_ch1_2_q305",
+    "qNum": 305,
+    "question": "Which of the following is NOT an example of a voluntary action?",
+    "options": [
+      "Eating",
+      "Walking",
+      "Reading",
+      "Breathing"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 23: Breathing is an involuntary action (medulla oblongata), while walking, reading, eating are voluntary."
+  },
+  {
+    "id": "c8_science_ch1_2_q306",
+    "qNum": 306,
+    "question": "Which of the following is NOT an example of an involuntary action?",
+    "options": [
+      "Heartbeat",
+      "Sneezing",
+      "Riding a bicycle",
+      "Salivation"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 23: Riding a bicycle is a voluntary action."
+  },
+  {
+    "id": "c8_science_ch1_2_q307",
+    "qNum": 307,
+    "question": "Voluntary movements are consciously directed by the cerebrum (with cerebellum precision), whereas involuntary activities like heartbeat and breathing are controlled by the:",
+    "options": [
+      "Axon terminal",
+      "Medulla oblongata",
+      "Epiphyte",
+      "Cerebrum only"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 20–21 & 23: Medulla oblongata controls involuntary heartbeat, breathing, sneezing, salivation."
+  },
+  {
+    "id": "c8_science_ch1_2_q308",
+    "qNum": 308,
+    "question": "Talking, writing, and swimming are all classified as:",
+    "options": [
+      "Voluntary actions",
+      "Cranial stimuli",
+      "Involuntary actions",
+      "Reflex arcs"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B40 (p. 23): Performed willingly under conscious control → voluntary actions."
+  },
+  {
+    "id": "c8_science_ch1_2_q309",
+    "qNum": 309,
+    "question": "Coughing, vomiting, and digestion of food in the stomach are classified as:",
+    "options": [
+      "Voluntary actions",
+      "Conscious decisions",
+      "Motor-only reflexes",
+      "Involuntary actions"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 21 & 23: Performed without conscious control → involuntary actions."
+  },
+  {
+    "id": "c8_science_ch1_2_q310",
+    "qNum": 310,
+    "question": "Why is it vital that heartbeat and breathing are involuntary actions?",
+    "options": [
+      "Because muscles have no nerves",
+      "Because the cerebrum sleeps only during the day",
+      "So they continue automatically even while we are asleep or not thinking about them",
+      "So we can turn off our heart whenever we want"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 21 & 23: Involuntary control keeps vital survival functions running continuously without conscious effort."
+  },
+  {
+    "id": "c8_science_ch1_2_q311",
+    "qNum": 311,
+    "question": "Among the illustrations on page 23 (boy running, thorn pricking finger, hot pot, girl cycling, children sneezing), which two show VOLUNTARY actions?",
+    "options": [
+      "Heartbeat and sneezing",
+      "Running and riding a bicycle",
+      "Thorn prick withdrawal and hot pot withdrawal",
+      "Sneezing and touching a hot pot"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 23 illustrations: Running and cycling are voluntary; sneezing and hot-pot/thorn withdrawal are involuntary/ reflex."
+  },
+  {
+    "id": "c8_science_ch1_2_q312",
+    "qNum": 312,
+    "question": "Which statement is TRUE about blinking of eyes and salivation?",
+    "options": [
+      "They are listed on page 23 as involuntary activities",
+      "They are voluntary activities only",
+      "They are controlled by the patellar tendon",
+      "They require no nervous system"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 23: Blinking of eyes and salivation are involuntary actions."
+  },
+  {
+    "id": "c8_science_ch1_2_q313",
+    "qNum": 313,
+    "question": "How does a reflex action relate to involuntary actions?",
+    "options": [
+      "A reflex action requires long conscious thinking",
+      "There is no relation between them",
+      "A reflex action is always a slow voluntary action",
+      "A reflex action is a sudden, rapid involuntary response to a specific stimulus"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 23–24 & 28 Key Point 9: Reflex actions are sudden involuntary responses."
+  },
+  {
+    "id": "c8_science_ch1_2_q314",
+    "qNum": 314,
+    "question": "Choosing to pick up a textbook and read a chapter is an example of a:",
+    "options": [
+      "Negative phototaxis",
+      "Reflex action",
+      "Voluntary action",
+      "Involuntary action"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 23: Reading is performed willingly → voluntary action."
+  },
+  {
+    "id": "c8_science_ch1_2_q315",
+    "qNum": 315,
+    "question": "Sneezing automatically when dust irritates the nose is an example of an:",
+    "options": [
+      "Voluntary action",
+      "Involuntary action",
+      "Learned hobby",
+      "Brain exercise"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 21 & 23: Sneezing is an involuntary protective action controlled by the medulla oblongata."
+  },
+  {
+    "id": "c8_science_ch1_2_q316",
+    "qNum": 316,
+    "question": "Withdrawal of hand on touching hot object is an example of",
+    "options": [
+      "reflex action.",
+      "reflex arc.",
+      "voluntary action.",
+      "conscious activity."
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q3 (p. 28) & p. 24: Sudden hand withdrawal from a hot object is a reflex action."
+  },
+  {
+    "id": "c8_science_ch1_2_q317",
+    "qNum": 317,
+    "question": "According to Section 2.4, what happens to the size of the inner dark region (pupil) of your eyes when you suddenly go into bright light?",
+    "options": [
+      "It changes colour to blue",
+      "It widens to maximum size",
+      "It disappears completely",
+      "It constricts (becomes smaller) automatically as a reflex action"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 24 Text Q: Pupil constricts involuntarily in bright light to protect the retina."
+  },
+  {
+    "id": "c8_science_ch1_2_q318",
+    "qNum": 318,
+    "question": "In the reflex action 'withdrawal of hand on touching a hot object' (Ex. B ii-b, p. 29), what are the receptor and the effector?",
+    "options": [
+      "Receptor = eye; Effector = salivary gland",
+      "Receptor = ear; Effector = leg bone",
+      "Receptor = heat/pain receptors in skin of hand; Effector = arm/hand muscles",
+      "Receptor = heart; Effector = lungs"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 24 & 29 Ex. B(ii-b): Skin receptors detect heat; arm muscles contract to pull the hand back."
+  },
+  {
+    "id": "c8_science_ch1_2_q319",
+    "qNum": 319,
+    "question": "What is the exact difference between a reflex action and a reflex arc (Ex. C Q2, p. 29)?",
+    "options": [
+      "Both terms mean voluntary walking",
+      "Reflex action is the sudden involuntary response; reflex arc is the neural pathway along which the impulse travels",
+      "Reflex arc occurs only in plants",
+      "Reflex arc is the response; reflex action is the bone"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 24, 28 & 29 Ex. C Q2: Reflex action = sudden involuntary response; Reflex arc = pathway from receptor to effector."
+  },
+  {
+    "id": "c8_science_ch1_2_q320",
+    "qNum": 320,
+    "question": "A sudden response to a specific stimulus without conscious control is called a:",
+    "options": [
+      "Reflex action",
+      "Cranial nerve",
+      "Voluntary action",
+      "Reflex arc"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 24: A sudden response to a specific stimulus without conscious control is a reflex action."
+  },
+  {
+    "id": "c8_science_ch1_2_q321",
+    "qNum": 321,
+    "question": "The pathway on which a nerve impulse travels from receptor to effector during a reflex is called a:",
+    "options": [
+      "Reflex action",
+      "Food chain",
+      "Central canal",
+      "Reflex arc"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 24 & 28 Key Point 8: Pathway of nerve impulse from receptor to effector is a reflex arc."
+  },
+  {
+    "id": "c8_science_ch1_2_q322",
+    "qNum": 322,
+    "question": "What is the exact 5-step sequence of the reflex arc printed on page 24?",
+    "options": [
+      "1. Receptor → 2. Motor neuron → 3. Interneuron → 4. Sensory neuron → 5. Effector",
+      "1. Interneuron → 2. Receptor → 3. Sensory neuron → 4. Effector → 5. Motor neuron",
+      "1. Sense organ (receptor) → 2. Sensory neuron → 3. Interneuron (in CNS) → 4. Motor neuron → 5. Effector (muscle or gland)",
+      "1. Effector → 2. Motor neuron → 3. Interneuron → 4. Sensory neuron → 5. Receptor"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 24 Fig. 2.6: Receptor → Sensory neuron → Interneuron (CNS) → Motor neuron → Effector."
+  },
+  {
+    "id": "c8_science_ch1_2_q323",
+    "qNum": 323,
+    "question": "Which of the following is a reflex action mentioned in Section 2.4?",
+    "options": [
+      "Riding a bicycle",
+      "Mouth watering (salivation) when you smell, see, or think of delicious food on an empty stomach",
+      "Solving a math equation",
+      "Painting a wall"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 24: Mouth watering at delicious food on an empty stomach is a reflex action."
+  },
+  {
+    "id": "c8_science_ch1_2_q324",
+    "qNum": 324,
+    "question": "Why are reflex actions like withdrawing your hand from a hot stove so important (Teaching Point, p. 24)?",
+    "options": [
+      "They happen instantaneously without waiting for conscious thought, protecting the body from injury",
+      "They make muscles grow bigger",
+      "They save oxygen during sleep",
+      "They help us memorize textbooks"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 24: Fast involuntary reflexes protect the body from immediate harm/burns."
+  },
+  {
+    "id": "c8_science_ch1_2_q325",
+    "qNum": 325,
+    "question": "Noticing the shape and size of the inner dark region (pupil) of a cat's eye changing in different light levels is an example of:",
+    "options": [
+      "Competition",
+      "Commensalism",
+      "Voluntary action",
+      "Reflex action"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 24 Text Q: Pupil size adjustment in bright/dim light is a reflex action."
+  },
+  {
+    "id": "c8_science_ch1_2_q326",
+    "qNum": 326,
+    "question": "In the reflex action 'blinking of eyes in a sudden light spark' (Ex. B ii-a, p. 29), what are the receptor and effector?",
+    "options": [
+      "Receptor = ears; Effector = heart",
+      "Receptor = nose; Effector = leg muscles",
+      "Receptor = eyes (photoreceptors); Effector = eyelid muscles",
+      "Receptor = skin of foot; Effector = salivary glands"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 29 Ex. B(ii-a): Eyes detect the bright spark; eyelid muscles contract to blink."
+  },
+  {
+    "id": "c8_science_ch1_2_q327",
+    "qNum": 327,
+    "question": "In Figure 2.6 (Reflex ARC, p. 24), which numbered component is labeled '3'?",
+    "options": [
+      "Receptor",
+      "Interneuron",
+      "Sensory neuron",
+      "Effector"
+    ],
+    "answerIndex": 1,
+    "reason": "Figure 2.6 (p. 24): 1 = Receptor, 2 = Sensory Neuron, 3 = Interneuron, 4 = Motor Neuron, 5 = Effector."
+  },
+  {
+    "id": "c8_science_ch1_2_q328",
+    "qNum": 328,
+    "question": "In Figure 2.6, which numbered component is labeled '4' and carries impulses from the interneuron to the effector?",
+    "options": [
+      "Motor neuron",
+      "Receptor",
+      "Dendrite",
+      "Sensory neuron"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 2.6 (p. 24): Component 4 is the Motor Neuron."
+  },
+  {
+    "id": "c8_science_ch1_2_q329",
+    "qNum": 329,
+    "question": "In Figure 2.6, which two types of organs can serve as component '5' (Effector)?",
+    "options": [
+      "Bone or cartilage",
+      "Eye or ear",
+      "Brain or skull",
+      "Muscle or gland"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 24: Step 5 is Effector (muscle or gland)."
+  },
+  {
+    "id": "c8_science_ch1_2_q330",
+    "qNum": 330,
+    "question": "In a reflex arc, if the sensory neuron is cut, what happens when the receptor is stimulated?",
+    "options": [
+      "The effector contracts twice as fast",
+      "The interneuron becomes a muscle",
+      "The impulse never reaches the CNS, so no reflex response occurs",
+      "The stimulus disappears"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 24 & 27: Cutting any link in the reflex arc stops impulse transmission and prevents the response."
+  },
+  {
+    "id": "c8_science_ch1_2_q331",
+    "qNum": 331,
+    "question": "In Activity 2.2 (Knee jerk reflex, p. 25), when you tap just below the kneecap, is the kicking of your leg automatic and can you consciously control it?",
+    "options": [
+      "Yes, it is automatic, and it is controlled by the lungs",
+      "Yes, it is an automatic reflex reaction, and you cannot consciously stop it",
+      "No, the leg never moves when tapped",
+      "No, it is a slow voluntary kick that you choose to do"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 2.2(b, c) (p. 25): The knee-jerk kick is an automatic spinal reflex beyond conscious control."
+  },
+  {
+    "id": "c8_science_ch1_2_q332",
+    "qNum": 332,
+    "question": "In Activity 2.3 (Reflex action time, p. 26), a ruler is dropped and caught by a student. How does the distance covered by the ruler relate to reaction time?",
+    "options": [
+      "Shortest distance covered = shortest (fastest) reaction time; longest distance = slowest reaction time",
+      "Every student catches the ruler at 0 cm",
+      "Longest distance covered = fastest reaction time",
+      "Distance has no relation to reaction time"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 2.3 (p. 26): Faster reflex catches the falling ruler sooner, so it travels a shorter distance."
+  },
+  {
+    "id": "c8_science_ch1_2_q333",
+    "qNum": 333,
+    "question": "In Activity 2.2, exactly where do you give a sharp tap with the edge of your hand to trigger the knee-jerk reflex?",
+    "options": [
+      "On the ankle bone",
+      "On the shoulder blade",
+      "On the top of the head",
+      "On the patellar tendon, just below the kneecap (patella)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 25 Activity 2.2: Give a sharp tap just below the kneecap (patellar tendon)."
+  },
+  {
+    "id": "c8_science_ch1_2_q334",
+    "qNum": 334,
+    "question": "In the knee-jerk reflex diagram, which thigh muscle contracts to kick the lower leg forward?",
+    "options": [
+      "Heart muscle",
+      "Diaphragm",
+      "Quadriceps muscle",
+      "Hamstring muscle"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 25 Activity 2.2 diagram: Quadriceps muscle contracts while hamstring relaxes."
+  },
+  {
+    "id": "c8_science_ch1_2_q335",
+    "qNum": 335,
+    "question": "In the knee-jerk reflex diagram, what is the role of the 'Interneuron (inhibitory)' in the spinal cord?",
+    "options": [
+      "It sends the tap to the eye",
+      "It inhibits (relaxes) the opposing hamstring muscle so the leg can kick forward smoothly",
+      "It causes the heart to stop",
+      "It contracts both thigh muscles equally"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 25 Activity 2.2 diagram: Inhibitory interneuron relaxes the hamstring muscle while motor neurons contract quadriceps."
+  },
+  {
+    "id": "c8_science_ch1_2_q336",
+    "qNum": 336,
+    "question": "Which four materials are required to perform Activity 2.3 (Reflex action time) on page 26?",
+    "options": [
+      "Table, stool, ruler, and stopwatch",
+      "Petri dish, black paper, watch, and termites",
+      "Two funnels, plastic tube, and balloons",
+      "Glass jar and two thermometers"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 26 Activity 2.3: Materials required — Table, Stool, Ruler, Stop watch."
+  },
+  {
+    "id": "c8_science_ch1_2_q337",
+    "qNum": 337,
+    "question": "In Activity 2.3, how many students' reflex action times should be recorded at minimum to find the class average?",
+    "options": [
+      "Exactly two students",
+      "One hundred students",
+      "Only one student",
+      "At least ten students"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 26 Activity 2.3: Record the reflex action time of at least ten students."
+  },
+  {
+    "id": "c8_science_ch1_2_q338",
+    "qNum": 338,
+    "question": "In Activity 2.2(a), what feeling do you get in your thigh muscle when the patellar tendon is tapped?",
+    "options": [
+      "Immediate numbness in the arm",
+      "A burning pain in the elbow",
+      "A sudden brief contraction/jerk (tightening) in the front thigh (quadriceps) muscle",
+      "No feeling at all"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 2.2(a) (p. 25): Tapping the patellar tendon causes a sudden contraction/jerk in the thigh muscle."
+  },
+  {
+    "id": "c8_science_ch1_2_q339",
+    "qNum": 339,
+    "question": "In Activity 2.3, what is the role of Student A, Student B, and Student C?",
+    "options": [
+      "All three drop rulers at once",
+      "Student A catches the ruler, Student B drops the ruler, Student C records catching time with a stopwatch",
+      "Student A uses the stopwatch, Student B sits on the floor, Student C walks away",
+      "Only one student performs all three roles"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 26 Activity 2.3: Student A catches, Student B holds/ drops, Student C times with stopwatch."
+  },
+  {
+    "id": "c8_science_ch1_2_q340",
+    "qNum": 340,
+    "question": "What is the scientific name of the kneecap labeled in the Activity 2.2 diagram?",
+    "options": [
+      "Patella",
+      "Cranium",
+      "Pons",
+      "Femur"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 25 Activity 2.2 diagram labels the kneecap as 'Patella'."
+  },
+  {
+    "id": "c8_science_ch1_2_q341",
+    "qNum": 341,
+    "question": "Which CNS structure processes the knee-jerk reflex shown in Activity 2.2?",
+    "options": [
+      "Hypothalamus",
+      "Cerebrum",
+      "Thalamus",
+      "Spinal cord"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 25 Activity 2.2 diagram: Sensory and motor neurons connect directly in the spinal cord."
+  },
+  {
+    "id": "c8_science_ch1_2_q342",
+    "qNum": 342,
+    "question": "Why must you cross your legs so the shin of your upper leg can swing freely in Activity 2.2?",
+    "options": [
+      "So the kneecap stays hidden",
+      "To stop blood flow to the thigh",
+      "So the lower leg can kick forward freely without touching the floor",
+      "To prevent the spinal cord from working"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 25 Activity 2.2: Free-hanging shin allows the knee-jerk kick to be clearly observed."
+  },
+  {
+    "id": "c8_science_ch1_2_q343",
+    "qNum": 343,
+    "question": "In Activity 2.3, where should Student B hold the bottom of the ruler before dropping it?",
+    "options": [
+      "Touching the floor",
+      "Level with the thumb of Student A",
+      "Behind Student A's back",
+      "One meter above Student A's head"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 26 Activity 2.3: Hold bottom of ruler level with the thumb of the first student."
+  },
+  {
+    "id": "c8_science_ch1_2_q344",
+    "qNum": 344,
+    "question": "If 10 students in Activity 2.3 have a sum of reflex times equal to 2.5 seconds, what is the average reflex time of the ten students?",
+    "options": [
+      "0.25 seconds",
+      "0.025 seconds",
+      "25 seconds",
+      "2.5 seconds"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 2.3(c) (p. 26): Average = 2.5 s ÷ 10 = 0.25 s."
+  },
+  {
+    "id": "c8_science_ch1_2_q345",
+    "qNum": 345,
+    "question": "If Student X catches the ruler after 12 cm and Student Y catches it after 24 cm, who has the shorter (faster) reaction time?",
+    "options": [
+      "Student Y (24 cm)",
+      "Both have identical reaction times",
+      "Cannot be compared",
+      "Student X (12 cm)"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 2.3 (p. 26): Smaller distance fallen means shorter/ faster reaction time."
+  },
+  {
+    "id": "c8_science_ch1_2_q346",
+    "qNum": 346,
+    "question": "According to the DO YOU KNOW? box on page 27, by which three physical causes can neurons be damaged?",
+    "options": [
+      "Walking, cycling, or swimming",
+      "Painting, hiking, or redecorating",
+      "Pressure, stretching, or cutting",
+      "Reading, debating, or praying"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 27 DO YOU KNOW?: Neurons can be damaged by pressure, stretching, or cutting."
+  },
+  {
+    "id": "c8_science_ch1_2_q347",
+    "qNum": 347,
+    "question": "Which four symptoms of nerve damage are listed in the DO YOU KNOW? box on page 27?",
+    "options": [
+      "Increased appetite, thirst, and sweating only",
+      "Loss of movement, loss of sensation, pain or stinging sensation, and difficult breathing",
+      "Fever, cough, sneezing, and salivation",
+      "Hair growth, taller height, stronger memory, and faster running"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 27 DO YOU KNOW?: Lists loss of movement, loss of sensation, pain/stinging, difficult breathing."
+  },
+  {
+    "id": "c8_science_ch1_2_q348",
+    "qNum": 348,
+    "question": "In Exercise E Project work, what three main components should your play-dough model of the human nervous system show?",
+    "options": [
+      "Brain, spinal cord, and some nerves originating from the brain and spinal cord",
+      "Heart, lungs, and stomach",
+      "Roots, stem, and leaves",
+      "Sun, Earth, and Moon"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 30 Ex. E: Model shows brain, spinal cord, and nerves originating from brain and spinal cord."
+  },
+  {
+    "id": "c8_science_ch1_2_q349",
+    "qNum": 349,
+    "question": "Why does the brain need regular mental and physical activity according to Section 2.6?",
+    "options": [
+      "To stop blood flow to the head",
+      "To eliminate all involuntary actions",
+      "To shrink the cerebrum",
+      "To stay healthy, sharp, and preserve memory"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 27: Your brain needs activity to stay healthy and preserve memory."
+  },
+  {
+    "id": "c8_science_ch1_2_q350",
+    "qNum": 350,
+    "question": "How does physical EXERCISE benefit the brain according to Section 2.6?",
+    "options": [
+      "Exercise only affects leg bones",
+      "Exercise stops nerve impulses",
+      "Any form of exercise increases blood flow to the brain and makes it more efficient",
+      "Exercise reduces oxygen in the brain"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 27: Any form of exercise increases blood flow to the brain and makes it more efficient."
+  },
+  {
+    "id": "c8_science_ch1_2_q351",
+    "qNum": 351,
+    "question": "Which stress-relieving activities are specifically listed under 'Reduce stress' on page 27?",
+    "options": [
+      "Arguing angrily and skipping sleep",
+      "Painting, offering prayer, yoga, mountain hiking, and field games",
+      "Sitting motionless all day",
+      "Watching loud advertisements"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 27: Painting, offering prayer, yoga, mountain hiking, field games reduce stress."
+  },
+  {
+    "id": "c8_science_ch1_2_q352",
+    "qNum": 352,
+    "question": "According to 'Debate' on page 27, how should you debate to keep your brain sharp?",
+    "options": [
+      "Debate without getting angry — a healthy debate forces you to think",
+      "Avoid thinking about other viewpoints",
+      "Never answer any questions",
+      "Shout as loudly as possible"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 27: Debate without getting angry; a healthy debate forces you to think."
+  },
+  {
+    "id": "c8_science_ch1_2_q353",
+    "qNum": 353,
+    "question": "What happens when a neuron is injured or a nerve connection breaks?",
+    "options": [
+      "It has no effect on movement or sensation",
+      "It doubles the speed of nerve impulses",
+      "It turns the nerve into a bone",
+      "It can stop signals transmitted to and from the brain"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 27 DO YOU KNOW?: Injury to a neuron can stop signals transmitted to and from the brain."
+  },
+  {
+    "id": "c8_science_ch1_2_q354",
+    "qNum": 354,
+    "question": "Which of the following is NOT listed as a symptom of nerve damage on page 27?",
+    "options": [
+      "Loss of movement",
+      "Loss of sensation",
+      "Improved eyesight",
+      "Pain/stinging sensation and difficult breathing"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B44 (p. 27): Improved eyesight is not a symptom of nerve damage."
+  },
+  {
+    "id": "c8_science_ch1_2_q355",
+    "qNum": 355,
+    "question": "Which of the following is NOT one of the 8 brain-healthy activities listed in Section 2.6?",
+    "options": [
+      "Try something new & Debate calmly",
+      "Avoiding all new learning",
+      "Exercise, Reduce stress, Notice details, Redecorate",
+      "Learn & Answer questions"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 27: Section 2.6 advises 'Never stop learning', not avoiding learning."
+  },
+  {
+    "id": "c8_science_ch1_2_q356",
+    "qNum": 356,
+    "question": "What does 'Notice the details' on page 27 recommend doing to sharpen the brain?",
+    "options": [
+      "Take time to observe sights and sounds around you, and then tell others about them",
+      "Memorize only blank pages",
+      "Close your eyes all day",
+      "Ignore everything in your room"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 27: Observe sights and sounds around you and tell others about them."
+  },
+  {
+    "id": "c8_science_ch1_2_q357",
+    "qNum": 357,
+    "question": "Which examples are given under 'Redecorate' on page 27 to stimulate the brain?",
+    "options": [
+      "Demolish your house",
+      "Remove all lights from the room",
+      "Stop exercising",
+      "Paint a wall in your home, rearrange your furniture, and hang new pictures"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 27: Paint a wall, rearrange furniture, and hang new pictures."
+  },
+  {
+    "id": "c8_science_ch1_2_q358",
+    "qNum": 358,
+    "question": "Why does Section 2.6 recommend 'Answer questions' as a brain-healthy habit?",
+    "options": [
+      "It replaces sleep",
+      "It stops reflex actions",
+      "Putting yourself in situations where you must think on your feet keeps the brain sharp",
+      "It reduces blood flow to the brain"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 27: Answer questions — put yourself in situations requiring you to think on your feet."
+  },
+  {
+    "id": "c8_science_ch1_2_q359",
+    "qNum": 359,
+    "question": "Why does Section 2.6 advise 'Try something new'?",
+    "options": [
+      "It prevents involuntary breathing",
+      "Trying new things requires your brain to learn and grow",
+      "New things stop memory",
+      "Routine repetition is the only way to think"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 27: Try new things that require your brain to learn and grow."
+  },
+  {
+    "id": "c8_science_ch1_2_q360",
+    "qNum": 360,
+    "question": "Why might severe damage to nerves serving the chest/diaphragm cause 'difficult breathing'?",
+    "options": [
+      "Because interrupted nerve signals from the brain stem/spinal cord prevent breathing muscles from working properly",
+      "Because neurons store oxygen",
+      "Because the cerebrum stops producing air",
+      "Because skin blocks the nose"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 21 & 27: Nerve injury stops signals from the CNS to breathing muscles."
+  }
+]
