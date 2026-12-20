@@ -570,8 +570,14 @@ _QUESTION_START_RE = re.compile(
     re.IGNORECASE,
 )
 
+_MCQ_BANK_HEADING_RE = re.compile(
+    r"^\s*(?:(?:section\s*)?(?:\d+|[IVX]+)\s*[\.\):\-–—]\s*)?"
+    r"(?:complete\s+|full\s+|combined\s+)?(?:etea\s+)?(?:mcqs?\s*bank|multiple\s+choice\s+questions?)\b",
+    re.IGNORECASE,
+)
+
 _ANSWER_TABLE_HEADER_RE = re.compile(
-    r"\b(?:Q\.?\s*#(?=\s|$)|Q\.?\s*No\.?\b|No\.?\b).*\b(?:Key|Correct|Ans(?:wer)?)\b",
+    r"^\s*(?:Q\.?\s*#(?=\s|$)|Q\.?\s*No\.?\b|Sr\.?\s*No\.?\b|No\.(?=\s|$)).*\b(?:Key|Correct|Ans(?:wer)?)\b",
     re.IGNORECASE,
 )
 
@@ -662,24 +668,62 @@ def is_running_footer_or_header(line: LineBox, repeated_sigs: Optional[Set[str]]
     return False
 
 
-def find_answer_key_boundary(
+def find_mcq_bank_start_boundary(
     lines_per_page: List[List[LineBox]],
     repeated_sigs: Optional[Set[str]] = None,
 ) -> Optional[Tuple[int, float]]:
     """
-    Find (page_idx, top_y) where the Answer Key section starts.
-    Requires having seen at least one question first (avoids Table-of-Contents matches).
+    Find (page_idx, bottom_y) of the explicit MCQ Bank section heading (e.g.,
+    '5. Complete ETEA MCQ Bank (Q1–Q353)'), skipping Table-of-Contents entries on Page 1.
+    Prevents earlier short-answer 'Quick Test' Q1:/Q2: items in Mastery Checklists from
+    polluting the MCQ Bank.
     """
-    seen_question = False
+    page0_candidate: Optional[Tuple[int, float]] = None
     for p_idx, lines in enumerate(lines_per_page):
         for ln in lines:
+            if is_running_footer_or_header(ln, repeated_sigs):
+                continue
+            txt = ln.text.strip()
+            if not _MCQ_BANK_HEADING_RE.match(txt):
+                continue
+            # Skip TOC summary bullets (e.g., "5. Complete MCQ Bank (Q1–Q353) — Grouped by C#..." or ".... 20")
+            if re.search(r"—\s*\S.{10,}|\.{3,}\s*\d+\s*$", txt):
+                continue
+            if p_idx >= 1:
+                return (p_idx, ln.bottom)
+            if page0_candidate is None:
+                page0_candidate = (p_idx, ln.bottom)
+    return page0_candidate
+
+
+def find_answer_key_boundary(
+    lines_per_page: List[List[LineBox]],
+    repeated_sigs: Optional[Set[str]] = None,
+    start_boundary: Optional[Tuple[int, float]] = None,
+) -> Optional[Tuple[int, float]]:
+    """
+    Find (page_idx, top_y) where the Answer Key section starts.
+    Requires having seen at least one real MCQ (Q# plus option marker) first so
+    Table-of-Contents entries and pre-bank Quick Tests never trigger false matches.
+    """
+    seen_question = False
+    seen_option = False
+    for p_idx, lines in enumerate(lines_per_page):
+        if start_boundary and p_idx < start_boundary[0]:
+            continue
+        for ln in lines:
+            if start_boundary and p_idx == start_boundary[0] and ln.top < start_boundary[1] - 2.0:
+                continue
             if is_running_footer_or_header(ln, repeated_sigs):
                 continue
             txt = ln.text.strip()
             if _QUESTION_START_RE.match(txt) and ln.x0 < ln.page_width * 0.25:
                 seen_question = True
                 continue
-            if seen_question:
+            if seen_question and not seen_option:
+                if re.search(r"(?:^|\s)\(?[A-D]\)\s*\S", txt):
+                    seen_option = True
+            if seen_question and seen_option:
                 if _ANSWER_KEY_HEADING_RE.match(txt):
                     return (p_idx, ln.top)
                 if _ANSWER_TABLE_HEADER_RE.search(txt):
@@ -957,16 +1001,21 @@ def extract_questions_from_lines(
     lines_per_page: List[List[LineBox]],
     boundary: Optional[Tuple[int, float]],
     repeated_sigs: Optional[Set[str]] = None,
+    start_boundary: Optional[Tuple[int, float]] = None,
 ) -> List[RawQuestion]:
     questions: List[RawQuestion] = []
     current_q_num: Optional[int] = None
     current_words: List[WordBox] = []
 
     for p_idx, lines in enumerate(lines_per_page):
+        if start_boundary and p_idx < start_boundary[0]:
+            continue
         if boundary and p_idx > boundary[0]:
             break
 
         for ln in lines:
+            if start_boundary and p_idx == start_boundary[0] and ln.top < start_boundary[1] - 2.0:
+                continue
             if boundary and p_idx == boundary[0] and ln.top >= boundary[1] - 2.0:
                 break
             if is_running_footer_or_header(ln, repeated_sigs):
@@ -1874,9 +1923,12 @@ def convert_pdf(
 
     lines_per_page = [group_words_into_lines(ws) for ws in words_per_page]
     repeated_sigs = detect_running_headers_footers(lines_per_page)
-    boundary = find_answer_key_boundary(lines_per_page, repeated_sigs)
+    mcq_start = find_mcq_bank_start_boundary(lines_per_page, repeated_sigs)
+    boundary = find_answer_key_boundary(lines_per_page, repeated_sigs, start_boundary=mcq_start)
 
-    questions = extract_questions_from_lines(lines_per_page, boundary, repeated_sigs)
+    questions = extract_questions_from_lines(
+        lines_per_page, boundary, repeated_sigs, start_boundary=mcq_start
+    )
 
     # Extract Answer Key (tables first, then merge any borderless/line entries)
     answers: Dict[int, AnswerEntry] = {}

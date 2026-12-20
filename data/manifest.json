@@ -121,6 +121,12 @@
               "title": "Chapter 3: Flowers and Seeds & Chapter 4: Environmental Pollution",
               "file": "data/class5/science/ch3-4.json",
               "count": 352
+            },
+            {
+              "id": "c5_science_ch5_6",
+              "title": "Chapter 5: Physical and Chemical Changes of Matter & Chapter 6: Light and Sound",
+              "file": "data/class5/science/ch5-6.json",
+              "count": 353
             }
           ]
         }

@@ -1,0 +1,4591 @@
+[
+  {
+    "id": "c5_science_ch5_6_q1",
+    "qNum": 1,
+    "question": "How can the changes that occur in matter be identified as physical or chemical?",
+    "options": [
+      "By weighing only the container",
+      "By checking whether the object is made of metal",
+      "By checking only the temperature of the room",
+      "By checking whether only appearance/state changed (physical) or a new substance with different composition/properties formed (chemical)"
+    ],
+    "answerIndex": 3,
+    "reason": "Physical changes alter only appearance/state; chemical changes alter composition to form new matter (pp. 59–60, 66)."
+  },
+  {
+    "id": "c5_science_ch5_6_q2",
+    "qNum": 2,
+    "question": "In Activity 5.1, after 2–3 spoons of salt are stirred in half a cup of warm water until completely dissolved, can you still see the solid salt particles, and what remains when all water is evaporated?",
+    "options": [
+      "Yes, the salt turns into aluminum",
+      "Yes, salt stays in lumps, and nothing remains after evaporation",
+      "No, the salt turns permanently into ash",
+      "No, the salt disappears into solution, and solid leftover salt remains in the dish after evaporation"
+    ],
+    "answerIndex": 3,
+    "reason": "Dissolved salt disappears uniformly in water and reappears as leftover salt after evaporation (p. 60)."
+  },
+  {
+    "id": "c5_science_ch5_6_q3",
+    "qNum": 3,
+    "question": "In Activity 5.2, when an aluminum can is crushed with a hammer, what type of change occurs and has the aluminum changed into a new matter?",
+    "options": [
+      "Chemical change; yes, it turned into iron",
+      "Physical change; no, it has only changed shape and is still aluminum",
+      "Chemical change; yes, it turned into ash",
+      "Biological change; yes, it decayed"
+    ],
+    "answerIndex": 1,
+    "reason": "Crushing an aluminum can changes only its shape; it remains aluminum (physical change, p. 60)."
+  },
+  {
+    "id": "c5_science_ch5_6_q4",
+    "qNum": 4,
+    "question": "Which observation confirms that a change in matter is ONLY a physical change?",
+    "options": [
+      "No new substance is formed and the original substance can be recovered",
+      "A brown rust layer forms on iron",
+      "Microorganisms decompose the material into soil",
+      "Ash and smoke are produced permanently"
+    ],
+    "answerIndex": 0,
+    "reason": "Physical changes form no new material and are reversible (pp. 60, 68)."
+  },
+  {
+    "id": "c5_science_ch5_6_q5",
+    "qNum": 5,
+    "question": "The dissolving of salt in water (Activity 5.1) is classified as a:",
+    "options": [
+      "Irreversible combustion",
+      "Chemical change",
+      "Biological change",
+      "Physical change"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact ETEA match (PST Hazara 2022 #81): dissolving salt in water is a reversible physical change (p. 60)."
+  },
+  {
+    "id": "c5_science_ch5_6_q6",
+    "qNum": 6,
+    "question": "Which property of the aluminum can changes in Activity 5.2 when struck with a hammer?",
+    "options": [
+      "Its chemical composition",
+      "Its elemental identity",
+      "Its biodegradability",
+      "Its shape (appearance)"
+    ],
+    "answerIndex": 3,
+    "reason": "Only the shape/appearance of the aluminum can changes (p. 60)."
+  },
+  {
+    "id": "c5_science_ch5_6_q7",
+    "qNum": 7,
+    "question": "Matter is anything that has ____ and occupies ____.",
+    "options": [
+      "Heat; colour",
+      "Mass; space",
+      "Taste; smell",
+      "Light; sound"
+    ],
+    "answerIndex": 1,
+    "reason": "Matter has mass and occupies space (p. 60)."
+  },
+  {
+    "id": "c5_science_ch5_6_q8",
+    "qNum": 8,
+    "question": "In the three physical states of matter (solid, liquid, and gas), what differs among them?",
+    "options": [
+      "The arrangement and movement of particles",
+      "Whether they exist on Earth",
+      "Whether they have mass",
+      "Whether they are made of matter"
+    ],
+    "answerIndex": 0,
+    "reason": "The three physical states differ in the arrangement of particles (p. 60)."
+  },
+  {
+    "id": "c5_science_ch5_6_q9",
+    "qNum": 9,
+    "question": "In a physical change, which aspect of matter changes while chemical composition remains the same?",
+    "options": [
+      "Its chemical formula",
+      "Its elemental composition",
+      "Its ability to burn",
+      "Only its appearance or physical state"
+    ],
+    "answerIndex": 3,
+    "reason": "In physical change, only appearance/state changes while chemical composition remains the same (p. 60)."
+  },
+  {
+    "id": "c5_science_ch5_6_q10",
+    "qNum": 10,
+    "question": "Tearing a sheet of paper into tiny pieces is classified as a physical change because:",
+    "options": [
+      "Only its shape and size change; no new substance is formed",
+      "It releases carbon dioxide gas",
+      "Its chemical identity changes into plastic",
+      "The paper turns into ash and smoke"
+    ],
+    "answerIndex": 0,
+    "reason": "Changing size or shape without forming a new substance is a physical change (p. 60)."
+  },
+  {
+    "id": "c5_science_ch5_6_q11",
+    "qNum": 11,
+    "question": "Which of the following is NOT a characteristic of a physical change?",
+    "options": [
+      "Usually reversible by physical means",
+      "Formation of a completely new substance with different properties",
+      "Change in shape or size",
+      "Change in physical state (solid, liquid, gas)"
+    ],
+    "answerIndex": 1,
+    "reason": "Forming a new substance is the hallmark of a chemical change, not a physical change (pp. 60, 68)."
+  },
+  {
+    "id": "c5_science_ch5_6_q12",
+    "qNum": 12,
+    "question": "When both the appearance AND chemical composition of a substance change to produce a totally new material, it is identified as a:",
+    "options": [
+      "Chemical change",
+      "Physical change",
+      "State change only",
+      "Evaporation"
+    ],
+    "answerIndex": 0,
+    "reason": "Chemical change alters both appearance and chemical composition (p. 66)."
+  },
+  {
+    "id": "c5_science_ch5_6_q13",
+    "qNum": 13,
+    "question": "Which method is used in Activity 5.1 to reverse the dissolving of salt in water and recover the leftover salt?",
+    "options": [
+      "Hammering the dish",
+      "Adding vegetable oil",
+      "Freezing the salt water in a freezer",
+      "Heating the dish until all the water evaporates as vapours"
+    ],
+    "answerIndex": 3,
+    "reason": "Heating evaporates the water as vapours, leaving the original salt behind (p. 60)."
+  },
+  {
+    "id": "c5_science_ch5_6_q14",
+    "qNum": 14,
+    "question": "Crushing an aluminum can (Activity 5.2) is similar to making a paper boat because BOTH are:",
+    "options": [
+      "Examples of solutions",
+      "Physical changes in which only shape changes and no new substance forms",
+      "Chemical changes releasing CO₂ gas",
+      "Examples of rusting"
+    ],
+    "answerIndex": 1,
+    "reason": "Both alter only shape without forming any new material (pp. 60, 70)."
+  },
+  {
+    "id": "c5_science_ch5_6_q15",
+    "qNum": 15,
+    "question": "Which of the following is NOT a chemical change?",
+    "options": [
+      "Burning of coal",
+      "Dissolving sugar in water",
+      "Milk turning into yogurt",
+      "Rusting of an iron lock"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact ETEA match (PST D.I. Khan 2022 #47): dissolving sugar in water is a physical change (pp. 60, 63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q16",
+    "qNum": 16,
+    "question": "Stretching a rubber band and then releasing it back to its original length illustrates:",
+    "options": [
+      "A reversible physical change",
+      "Rusting",
+      "Combustion",
+      "An irreversible chemical change"
+    ],
+    "answerIndex": 0,
+    "reason": "Temporary change of shape with no new substance is a reversible physical change (p. 60)."
+  },
+  {
+    "id": "c5_science_ch5_6_q17",
+    "qNum": 17,
+    "question": "In Activity 5.3, when solid candle wax is heated in a beaker and then poured into a dish to cool, what happens?",
+    "options": [
+      "It changes into a new chemical compound",
+      "It turns permanently into ash on heating",
+      "It dissolves into salt on cooling",
+      "It melts into liquid wax on heating and freezes back into solid wax on cooling"
+    ],
+    "answerIndex": 3,
+    "reason": "Heating melts solid wax to liquid; cooling freezes liquid wax back to solid (physical state change, p. 61)."
+  },
+  {
+    "id": "c5_science_ch5_6_q18",
+    "qNum": 18,
+    "question": "Which sequence correctly shows the interconversion of the three states of matter upon HEATING and COOLING?",
+    "options": [
+      "Heating: Gas → Solid → Liquid; Cooling: Solid → Liquid → Gas",
+      "Heating: Liquid → Solid → Gas; Cooling: Gas → Solid → Liquid",
+      "Heating: Solid → (melting) → Liquid → (boiling/evaporation) → Gas; Cooling: Gas → (condensation) → Liquid → (freezing) → Solid",
+      "States of matter cannot interconvert"
+    ],
+    "answerIndex": 2,
+    "reason": "Heating drives melting and boiling/evaporation; cooling drives condensation and freezing (pp. 61–62, 70)."
+  },
+  {
+    "id": "c5_science_ch5_6_q19",
+    "qNum": 19,
+    "question": "The melting and freezing of candle wax in Activity 5.3 proves that:",
+    "options": [
+      "Solids cannot turn into liquids",
+      "Physical states of matter can be changed reversibly by heating or cooling",
+      "Freezing requires absorption of heat",
+      "Wax undergoes a chemical change whenever warmed"
+    ],
+    "answerIndex": 1,
+    "reason": "Physical states change reversibly on heating or cooling (p. 61)."
+  },
+  {
+    "id": "c5_science_ch5_6_q20",
+    "qNum": 20,
+    "question": "Which pair of state-change processes BOTH require the ABSORPTION of heat?",
+    "options": [
+      "Melting and boiling",
+      "Boiling and condensation",
+      "Freezing and condensation",
+      "Melting and freezing"
+    ],
+    "answerIndex": 0,
+    "reason": "Melting (solid → liquid) and boiling/evaporation (liquid → gas) absorb heat (pp. 61–62)."
+  },
+  {
+    "id": "c5_science_ch5_6_q21",
+    "qNum": 21,
+    "question": "The process of change of solid state into liquid state by absorption of heat is called:",
+    "options": [
+      "Freezing",
+      "Condensation",
+      "Evaporation",
+      "Melting"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact ETEA match (PST Lower Dir/Swat 2022 #54): solid → liquid by absorbing heat = melting (p. 61)."
+  },
+  {
+    "id": "c5_science_ch5_6_q22",
+    "qNum": 22,
+    "question": "What happens to the particles of water during freezing?",
+    "options": [
+      "They gain energy and move faster",
+      "They stay completely unchanged",
+      "They lose heat energy, move slower, and come closer together",
+      "They absorb heat and move apart"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact ETEA match (PET Malakand Ph. 1 2025 #91): freezing releases heat so particles slow down and come closer (p. 61)."
+  },
+  {
+    "id": "c5_science_ch5_6_q23",
+    "qNum": 23,
+    "question": "When a solid absorbs heat during melting, what happens to the forces of attraction between its particles?",
+    "options": [
+      "They freeze the particles in place",
+      "They become weaker and the particles move away from each other",
+      "They become stronger and lock particles tighter",
+      "They disappear instantly turning solid to rock"
+    ],
+    "answerIndex": 1,
+    "reason": "On heating, solid particles vibrate faster, forces of attraction weaken, and particles move apart into liquid (p. 61)."
+  },
+  {
+    "id": "c5_science_ch5_6_q24",
+    "qNum": 24,
+    "question": "How do particles behave inside a solid BEFORE it is heated?",
+    "options": [
+      "They keep vibrating at their fixed positions",
+      "They fly freely in all directions",
+      "They slide far apart with zero attraction",
+      "They do not move at all"
+    ],
+    "answerIndex": 0,
+    "reason": "In a solid, particles keep vibrating at their fixed positions (p. 61)."
+  },
+  {
+    "id": "c5_science_ch5_6_q25",
+    "qNum": 25,
+    "question": "When liquid water is placed in a freezer, heat is lost and the force of attraction between particles becomes:",
+    "options": [
+      "Zero",
+      "Unchanged",
+      "Weaker",
+      "Stronger"
+    ],
+    "answerIndex": 3,
+    "reason": "During freezing, heat is released, particles move closer, and attraction forces become stronger (p. 61)."
+  },
+  {
+    "id": "c5_science_ch5_6_q26",
+    "qNum": 26,
+    "question": "When liquid water absorbs heat and changes into water vapour (gas), the process is called:",
+    "options": [
+      "Rusting",
+      "Freezing",
+      "Evaporation / Boiling",
+      "Condensation"
+    ],
+    "answerIndex": 2,
+    "reason": "Liquid changing to gas by absorbing heat is evaporation/boiling (p. 61)."
+  },
+  {
+    "id": "c5_science_ch5_6_q27",
+    "qNum": 27,
+    "question": "Which pair of state changes BOTH occur when a substance LOSES (releases) heat energy?",
+    "options": [
+      "Melting and Boiling",
+      "Condensation and Freezing",
+      "Melting and Evaporation",
+      "Boiling and Dissolving"
+    ],
+    "answerIndex": 1,
+    "reason": "Gas → liquid (condensation) and liquid → solid (freezing) both require cooling/heat loss (p. 61)."
+  },
+  {
+    "id": "c5_science_ch5_6_q28",
+    "qNum": 28,
+    "question": "Why is melting solid wax into liquid wax a physical change rather than a chemical change?",
+    "options": [
+      "Because liquid wax remains wax and returns to solid wax on cooling",
+      "Because wax cannot be cooled again",
+      "Because wax changes into water",
+      "Because wax releases carbon dioxide"
+    ],
+    "answerIndex": 0,
+    "reason": "On heating wax becomes liquid wax, and on cooling becomes solid wax again — no new substance forms (pp. 61, 68)."
+  },
+  {
+    "id": "c5_science_ch5_6_q29",
+    "qNum": 29,
+    "question": "Which pair of state-change processes BOTH occur by the RELEASE (loss) of heat?",
+    "options": [
+      "Evaporation and freezing",
+      "Melting and evaporation",
+      "Boiling and melting",
+      "Freezing and condensation"
+    ],
+    "answerIndex": 3,
+    "reason": "Freezing (liquid → solid) and condensation (gas→ liquid) release heat (pp. 61–62)."
+  },
+  {
+    "id": "c5_science_ch5_6_q30",
+    "qNum": 30,
+    "question": "The process of changing a liquid state into a solid state by release of heat is called:",
+    "options": [
+      "Melting",
+      "Boiling",
+      "Freezing",
+      "Evaporation"
+    ],
+    "answerIndex": 2,
+    "reason": "Liquid → solid by releasing heat is freezing (p. 61)."
+  },
+  {
+    "id": "c5_science_ch5_6_q31",
+    "qNum": 31,
+    "question": "Water droplets forming on the outside of a cold glass of ice water demonstrate:",
+    "options": [
+      "Boiling of ice",
+      "Condensation of water vapour from air onto the cold surface",
+      "Chemical reaction of glass with oxygen",
+      "Melting of the glass"
+    ],
+    "answerIndex": 1,
+    "reason": "Warm water vapour cools on the cold glass and condenses into liquid droplets (p. 61)."
+  },
+  {
+    "id": "c5_science_ch5_6_q32",
+    "qNum": 32,
+    "question": "If water falls on a floor, the floor becomes dry after some time. Why does this happen?",
+    "options": [
+      "Water continuously changes into water vapours and escapes into the surrounding air by evaporation",
+      "Water condenses into solid salt",
+      "The floor chemically reacts with water to make iron",
+      "Water freezes into invisible ice"
+    ],
+    "answerIndex": 0,
+    "reason": "Water evaporates continuously as water vapours from wet surfaces into surrounding air (p. 62)."
+  },
+  {
+    "id": "c5_science_ch5_6_q33",
+    "qNum": 33,
+    "question": "When you drink cold water in a glass, water drops appear on the external surface of the glass. From where do these drops come?",
+    "options": [
+      "Water leaks through tiny holes in the glass wall",
+      "Ice jumps over the rim of the glass",
+      "The glass melts into water",
+      "Water vapours present in the air collide with the cold glass, release heat, and condense into liquid drops"
+    ],
+    "answerIndex": 3,
+    "reason": "Air water vapours release heat upon hitting the cold glass and condense into liquid drops (p. 62)."
+  },
+  {
+    "id": "c5_science_ch5_6_q34",
+    "qNum": 34,
+    "question": "According to the 'Do you know?' box on p. 63, why do we feel cold when our sweat dries up?",
+    "options": [
+      "Owing to condensation on skin",
+      "Owing to boiling of sweat",
+      "Owing to the process of evaporation",
+      "Owing to freezing of sweat"
+    ],
+    "answerIndex": 2,
+    "reason": "Box point 4 (p. 63): When our sweat dries up, we feel cold owing to the process of evaporation."
+  },
+  {
+    "id": "c5_science_ch5_6_q35",
+    "qNum": 35,
+    "question": "Which pair gives TWO everyday examples of evaporation from Chapter 5?",
+    "options": [
+      "Rusting of iron and burning of coal",
+      "Drying of wet clothes and drying of a wet floor (or sweat drying on skin)",
+      "Water droplets forming on a cold glass and freezing ice cubes",
+      "Melting candle wax and crushing an aluminum can"
+    ],
+    "answerIndex": 1,
+    "reason": "Wet floor drying, wet clothes drying, and sweat drying are textbook examples of evaporation (pp. 62–63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q36",
+    "qNum": 36,
+    "question": "How does Chapter 5 define condensation?",
+    "options": [
+      "The change of gas (water vapours) into liquid on cooling / release of heat",
+      "The change of solid into liquid on heating",
+      "The change of liquid into solid in a freezer",
+      "The dissolving of sugar in hot water"
+    ],
+    "answerIndex": 0,
+    "reason": "Condensation is the change of gas into liquid when heat is released (pp. 62, 69)."
+  },
+  {
+    "id": "c5_science_ch5_6_q37",
+    "qNum": 37,
+    "question": "Besides canals, lakes, rivers, and oceans, from which two other surfaces does evaporation take place according to p. 62?",
+    "options": [
+      "Only from boiling metal pots",
+      "Only from dry rocks",
+      "Only inside sealed glass jars",
+      "Snow surfaces and leaves of plants"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 62 explicitly notes evaporation also takes place from snow surfaces and leaves of plants."
+  },
+  {
+    "id": "c5_science_ch5_6_q38",
+    "qNum": 38,
+    "question": "When clouds pass through a colder region and water vapours change into liquid rain droplets, the process is called:",
+    "options": [
+      "Boiling",
+      "Evaporation",
+      "Condensation",
+      "Melting"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact ETEA match (PST Peshawar 2022 #42): cooling gas/vapour into liquid = condensation (p. 62)."
+  },
+  {
+    "id": "c5_science_ch5_6_q39",
+    "qNum": 39,
+    "question": "Which statement from the 'Do you know?' box about evaporation and boiling is TRUE?",
+    "options": [
+      "Evaporation takes place only at 100°C",
+      "Evaporation can take place at any temperature and becomes rapid at high temperature, whereas boiling requires high temperature",
+      "Boiling takes place at any low temperature",
+      "Wet clothes dry due to condensation"
+    ],
+    "answerIndex": 1,
+    "reason": "Points 1–3 on p. 63 distinguish evaporation (any temp, faster when hot, dries clothes) from boiling (requires high temp)."
+  },
+  {
+    "id": "c5_science_ch5_6_q40",
+    "qNum": 40,
+    "question": "In which state change does liquid water turn into gas WITHOUT necessarily reaching boiling point?",
+    "options": [
+      "Evaporation",
+      "Freezing",
+      "Melting",
+      "Condensation"
+    ],
+    "answerIndex": 0,
+    "reason": "Evaporation turns water into vapours at any temperature (pp. 62–63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q41",
+    "qNum": 41,
+    "question": "Condensation is the exact reverse process of:",
+    "options": [
+      "Rusting",
+      "Melting (solid to liquid)",
+      "Freezing (liquid to solid)",
+      "Evaporation / boiling (liquid to gas)"
+    ],
+    "answerIndex": 3,
+    "reason": "Evaporation/boiling turns liquid → gas; condensation turns gas → liquid (p. 62)."
+  },
+  {
+    "id": "c5_science_ch5_6_q42",
+    "qNum": 42,
+    "question": "When a liquid is heated continuously during boiling, what happens to the movement and spacing of its particles?",
+    "options": [
+      "Movement slows down and space decreases",
+      "Particles stop moving completely",
+      "Movement becomes faster and space between particles increases",
+      "Particles shrink into solid cubes"
+    ],
+    "answerIndex": 2,
+    "reason": "Continuous heating speeds up liquid particles and increases space between them, changing liquid into gas/vapours (p. 62)."
+  },
+  {
+    "id": "c5_science_ch5_6_q43",
+    "qNum": 43,
+    "question": "A homogeneous mixture of two or more substances is scientifically called a: (ETEA CT Hazara 2022 #93)",
+    "options": [
+      "Suspension",
+      "Solution",
+      "Precipitate",
+      "Compound"
+    ],
+    "answerIndex": 1,
+    "reason": "A solution is a homogeneous mixture of solute and solvent (p. 62)."
+  },
+  {
+    "id": "c5_science_ch5_6_q44",
+    "qNum": 44,
+    "question": "In a saltwater solution, which substance is the SOLUTE and which is the SOLVENT?",
+    "options": [
+      "Salt is the solute; water is the solvent",
+      "Both salt and water are insoluble",
+      "Water is the solute; salt is the solvent",
+      "Both salt and water are solutes"
+    ],
+    "answerIndex": 0,
+    "reason": "The dissolved substance (salt) is the solute; the dissolving liquid (water) is the solvent (p. 62)."
+  },
+  {
+    "id": "c5_science_ch5_6_q45",
+    "qNum": 45,
+    "question": "The continuous change of liquid water into water vapours at the surface is called:",
+    "options": [
+      "Condensation",
+      "Freezing",
+      "Melting",
+      "Evaporation"
+    ],
+    "answerIndex": 3,
+    "reason": "Change of water into water vapours is evaporation (p. 62)."
+  },
+  {
+    "id": "c5_science_ch5_6_q46",
+    "qNum": 46,
+    "question": "During condensation of water vapours on the outside of a cold glass, what happens to the heat of the vapour particles?",
+    "options": [
+      "Particles gain speed and spread farther apart",
+      "No heat exchange takes place",
+      "Heat is released by the vapour particles",
+      "Heat is absorbed from the ice"
+    ],
+    "answerIndex": 2,
+    "reason": "Water vapour particles release heat on touching the cold glass and turn into liquid (p. 62)."
+  },
+  {
+    "id": "c5_science_ch5_6_q47",
+    "qNum": 47,
+    "question": "Wet clothes hung outdoors on a clothesline dry faster on a hot sunny day than on a cool day because:",
+    "options": [
+      "Clothes absorb more liquid",
+      "Evaporation becomes rapid at higher temperatures",
+      "Condensation increases in hot sun",
+      "Freezing removes water"
+    ],
+    "answerIndex": 1,
+    "reason": "Evaporation dries wet clothes and becomes rapid at high temperature (p. 63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q48",
+    "qNum": 48,
+    "question": "Which of the following is NOT an example of evaporation?",
+    "options": [
+      "Water droplets forming on the outside of a cold glass",
+      "Wet clothes drying in air",
+      "Water disappearing from a wet floor",
+      "Water vapour rising from lakes and rivers"
+    ],
+    "answerIndex": 0,
+    "reason": "Water drops on a cold glass result from condensation, not evaporation (p. 62)."
+  },
+  {
+    "id": "c5_science_ch5_6_q49",
+    "qNum": 49,
+    "question": "Morning dew drops forming on cool grass blades when humid air cools overnight are an example of:",
+    "options": [
+      "Boiling",
+      "Combustion",
+      "Melting",
+      "Condensation"
+    ],
+    "answerIndex": 3,
+    "reason": "Cooling water vapour in air turns into liquid droplets by condensation (p. 62)."
+  },
+  {
+    "id": "c5_science_ch5_6_q50",
+    "qNum": 50,
+    "question": "If you leave a dish of saltwater in bright sunlight until all the water evaporates, what remains in the dish?",
+    "options": [
+      "Nothing, because salt disappears permanently",
+      "Pure liquid wax",
+      "White solid salt crystals, proving dissolving is a physical change",
+      "Reddish-brown rust"
+    ],
+    "answerIndex": 2,
+    "reason": "Evaporation recovers the original salt, proving dissolving salt is a physical change (p. 62 Activity 5.1)."
+  },
+  {
+    "id": "c5_science_ch5_6_q51",
+    "qNum": 51,
+    "question": "In Activity 5.4, sand pebbles are stirred in Glass A, sugar in Glass B, and vegetable oil in Glass C of water. What is the correct result?",
+    "options": [
+      "All three dissolve completely to form solutions",
+      "A: sand does not dissolve; B: sugar dissolves completely; C: oil stays as a separate layer",
+      "A: sand dissolves; B: sugar floats; C: oil dissolves",
+      "None of the three dissolves in water"
+    ],
+    "answerIndex": 1,
+    "reason": "Sand does not dissolve; sugar dissolves completely; oil forms a separate layer (p. 63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q52",
+    "qNum": 52,
+    "question": "Which glass in Activity 5.4 forms a TRUE homogeneous solution?",
+    "options": [
+      "Glass B (sugar and water)",
+      "Glass C (vegetable oil and water)",
+      "Both Glass A and Glass C",
+      "Glass A (sand and water)"
+    ],
+    "answerIndex": 0,
+    "reason": "Sugar dissolves uniformly in water to form a homogeneous solution (p. 63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q53",
+    "qNum": 53,
+    "question": "Two or more substances mixed together in any proportion, where constituents retain their original properties, form a:",
+    "options": [
+      "Pure element",
+      "Chemical compound",
+      "Rust layer",
+      "Mixture"
+    ],
+    "answerIndex": 3,
+    "reason": "A mixture has 2+ substances in any proportion retaining their original properties (p. 63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q54",
+    "qNum": 54,
+    "question": "A homogeneous mixture of two or more substances is commonly called a:",
+    "options": [
+      "Suspension",
+      "Heterogeneous heap",
+      "Solution",
+      "Precipitate"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact ETEA match (CT Hazara 2022 #93): most homogeneous mixtures are known as solutions (p. 63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q55",
+    "qNum": 55,
+    "question": "Which group contains ONLY textbook examples of HOMOGENEOUS mixtures (solutions) from p. 63?",
+    "options": [
+      "Sand in water, salad, and soil",
+      "Air, carbonated drinks, and metal alloys",
+      "Stones, clay, and decaying leaves",
+      "Salad, soil, and oil in water"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 63 lists air, carbonated drinks (sugar, water, CO₂), and metal alloys as homogeneous mixtures/solutions."
+  },
+  {
+    "id": "c5_science_ch5_6_q56",
+    "qNum": 56,
+    "question": "Which pair consists ONLY of textbook examples of HETEROGENEOUS mixtures from p. 63?",
+    "options": [
+      "Salad and soil",
+      "Sugar water and air",
+      "Air and metal alloys",
+      "Carbonated drinks and salt water"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 63 gives salad and soil as examples of heterogeneous mixtures."
+  },
+  {
+    "id": "c5_science_ch5_6_q57",
+    "qNum": 57,
+    "question": "Which three components are mixed together in carbonated soft drinks according to p. 63?",
+    "options": [
+      "Sand, oil, and oxygen",
+      "Salt, clay, and nitrogen",
+      "Wax, vinegar, and iron",
+      "Sugar, water, and carbon dioxide (CO₂)"
+    ],
+    "answerIndex": 3,
+    "reason": "In carbonated drinks, sugar, water, and CO₂ are mixed together (p. 63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q58",
+    "qNum": 58,
+    "question": "In Activity 5.4, which two substances did NOT dissolve in water?",
+    "options": [
+      "Salt and glucose",
+      "Sugar and food colour",
+      "Sand and cooking oil",
+      "Sugar and salt"
+    ],
+    "answerIndex": 2,
+    "reason": "Sand settles at the bottom and oil floats on top; both are insoluble in water (p. 63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q59",
+    "qNum": 59,
+    "question": "Substances that do NOT dissolve in a given solvent (like sand in water) are called:",
+    "options": [
+      "Universal solvents",
+      "Insoluble substances",
+      "Soluble substances",
+      "Concentrated solutions"
+    ],
+    "answerIndex": 1,
+    "reason": "Substances that fail to dissolve in a solvent are called insoluble (p. 63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q60",
+    "qNum": 60,
+    "question": "Why do Glass A (sand + water) and Glass C (oil + water) in Activity 5.4 represent heterogeneous mixtures?",
+    "options": [
+      "Their components do not mix uniformly and remain visibly separate",
+      "They undergo a chemical reaction",
+      "They cannot be separated by physical methods",
+      "They contain dissolved CO₂"
+    ],
+    "answerIndex": 0,
+    "reason": "Heterogeneous mixtures have non-uniform components that can be separated physically (p. 63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q61",
+    "qNum": 61,
+    "question": "How can the components of a heterogeneous mixture such as salad or sand-and-water be separated?",
+    "options": [
+      "Only by chemical decay",
+      "They can never be separated",
+      "Only by burning them",
+      "By physical methods"
+    ],
+    "answerIndex": 3,
+    "reason": "A heterogeneous mixture can be separated by physical methods (p. 63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q62",
+    "qNum": 62,
+    "question": "Why is soil classified as a heterogeneous mixture on p. 63?",
+    "options": [
+      "All its particles are invisible gases",
+      "It is made of only pure water",
+      "It combines non-uniform components such as stone, clay, decaying plant material, and living things",
+      "It is a single chemical element"
+    ],
+    "answerIndex": 2,
+    "reason": "Soil combines non-uniform components: stone, clay, decaying plant material, and living things (p. 63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q63",
+    "qNum": 63,
+    "question": "Find the odd one out based on whether it is a homogeneous or heterogeneous mixture:",
+    "options": [
+      "Air",
+      "Salad",
+      "Carbonated drink",
+      "Metal alloy"
+    ],
+    "answerIndex": 1,
+    "reason": "Salad is a heterogeneous mixture; air, carbonated drink, and metal alloy are homogeneous mixtures (p. 63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q64",
+    "qNum": 64,
+    "question": "When cooking oil is stirred vigorously into a glass of water and left to stand, the oil:",
+    "options": [
+      "Separates and forms a layer floating on top of the water",
+      "Reacts chemically to make yogurt",
+      "Freezes into salt crystals",
+      "Dissolves completely to form a clear solution"
+    ],
+    "answerIndex": 0,
+    "reason": "Oil is insoluble in water and separates into a floating layer (p. 63)."
+  },
+  {
+    "id": "c5_science_ch5_6_q65",
+    "qNum": 65,
+    "question": "What can we do to dissolve sugar faster in water?",
+    "options": [
+      "Leave a large sugar cube undisturbed in ice water",
+      "Freeze the water and keep it still",
+      "Add pebbles of sand and oil",
+      "Stir it, heat the water (increase temperature), and grind/powder the sugar (decrease particle size)"
+    ],
+    "answerIndex": 3,
+    "reason": "Stirring, heating, and decreasing particle size all speed up dissolving sugar in water (pp. 59, 64–65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q66",
+    "qNum": 66,
+    "question": "In Activity 5.5, equal sugar and water are placed in Beakers A and B; Beaker A is stirred with a glass rod while Beaker B is not stirred. What is observed?",
+    "options": [
+      "Sugar dissolves faster in unstirred Beaker B",
+      "Sugar never dissolves in Beaker A",
+      "Sugar dissolves soon in Beaker A, whereas in Beaker B it takes much more time to dissolve",
+      "Both dissolve at the exact same instant"
+    ],
+    "answerIndex": 2,
+    "reason": "Stirring speeds up dissolving in Beaker A; unstirred sugar in B takes longer (p. 64)."
+  },
+  {
+    "id": "c5_science_ch5_6_q67",
+    "qNum": 67,
+    "question": "Which combination will dissolve sugar in water in the SHORTEST possible time?",
+    "options": [
+      "Sugar cube left unstirred in hot water",
+      "Powdered sugar stirred in hot water",
+      "Powdered sugar left unstirred in cold water",
+      "Sugar cube left unstirred in cold water"
+    ],
+    "answerIndex": 1,
+    "reason": "Combining small particle size + stirring + hot water maximizes dissolving rate (pp. 64–65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q68",
+    "qNum": 68,
+    "question": "What happens to the unstirred sugar in Beaker B of Activity 5.5 if left for a longer time?",
+    "options": [
+      "It will still dissolve, but it takes more time than when stirred",
+      "It turns into a sugar cube",
+      "It turns permanently into sand",
+      "It evaporates into air"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 64 notes: 'If the sugar is not stirred even then it will dissolve but it will take more time.'"
+  },
+  {
+    "id": "c5_science_ch5_6_q69",
+    "qNum": 69,
+    "question": "The substance that dissolves in a liquid and is present in LESS (minor) quantity in a solution is called the:",
+    "options": [
+      "Solvent",
+      "Residue",
+      "Alloy",
+      "Solute"
+    ],
+    "answerIndex": 3,
+    "reason": "Solute dissolves in liquid and is in less/minor quantity (pp. 64, 69)."
+  },
+  {
+    "id": "c5_science_ch5_6_q70",
+    "qNum": 70,
+    "question": "The substance that dissolves a solute and is present in MORE (major) quantity in a solution is called the:",
+    "options": [
+      "Precipitate",
+      "Vapour",
+      "Solvent",
+      "Solute"
+    ],
+    "answerIndex": 2,
+    "reason": "Solvent dissolves the solute and is in more quantity, e.g., water (p. 64)."
+  },
+  {
+    "id": "c5_science_ch5_6_q71",
+    "qNum": 71,
+    "question": "In a cup of sweet tea made by dissolving 1 spoon of sugar in 1 cup of water, water acts as the:",
+    "options": [
+      "Combustion fuel",
+      "Solvent",
+      "Solute",
+      "Heterogeneous layer"
+    ],
+    "answerIndex": 1,
+    "reason": "Water is in greater quantity and dissolves the sugar, so water is the solvent (p. 64)."
+  },
+  {
+    "id": "c5_science_ch5_6_q72",
+    "qNum": 72,
+    "question": "How many main components make up a simple solution?",
+    "options": [
+      "Two (solute and solvent)",
+      "Three (solid, liquid, and gas always)",
+      "Four",
+      "Only one"
+    ],
+    "answerIndex": 0,
+    "reason": "There are two important components of a solution: solute and solvent (p. 64)."
+  },
+  {
+    "id": "c5_science_ch5_6_q73",
+    "qNum": 73,
+    "question": "Which three factors speed up the dissolving of a solid solute like sugar in water?",
+    "options": [
+      "Adding sand, cooling the water, and covering the beaker",
+      "Adding salt, turning off the light, and using oil",
+      "Freezing the water, keeping it still, and using larger lumps",
+      "Stirring, heating the water, and crushing the solute into smaller particles"
+    ],
+    "answerIndex": 3,
+    "reason": "Stirring (5.5), higher temperature (5.6), and smaller particle size (5.7) all speed up dissolving (pp. 63–64)."
+  },
+  {
+    "id": "c5_science_ch5_6_q74",
+    "qNum": 74,
+    "question": "Decreasing the size of solute particles (e.g., powdered sugar vs. sugar cube) causes the rate of dissolving to: (ETEA PST Lower Dir/Swat 2022 #28)",
+    "options": [
+      "Stay exactly the same",
+      "Decrease",
+      "Increase",
+      "Drop to zero"
+    ],
+    "answerIndex": 2,
+    "reason": "Smaller solute particles expose more surface area to water, increasing dissolving speed (p. 64 Activity 5.7)."
+  },
+  {
+    "id": "c5_science_ch5_6_q75",
+    "qNum": 75,
+    "question": "Why does sugar dissolve faster in hot water than in cold water (Activity 5.6)?",
+    "options": [
+      "Hot water has fewer particles",
+      "Hot water particles move faster and collide more frequently with sugar particles",
+      "Cold water turns sugar into sand",
+      "Sugar melts into oil in hot water"
+    ],
+    "answerIndex": 1,
+    "reason": "Higher temperature speeds up water particle motion, dissolving sugar faster (p. 64)."
+  },
+  {
+    "id": "c5_science_ch5_6_q76",
+    "qNum": 76,
+    "question": "Which action will SLOW DOWN the dissolving of sugar in water?",
+    "options": [
+      "Using cold water without stirring and using a large solid cube",
+      "Warming the water first",
+      "Grinding the sugar into fine powder",
+      "Stirring briskly with a glass rod"
+    ],
+    "answerIndex": 0,
+    "reason": "Cold temperature, no stirring, and large crystal size all slow dissolving (pp. 64–65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q77",
+    "qNum": 77,
+    "question": "In Activity 5.5, what are the solute and solvent respectively?",
+    "options": [
+      "Solute = air; Solvent = sugar",
+      "Solute = water; Solvent = sugar",
+      "Solute = glass rod; Solvent = beaker",
+      "Solute = sugar; Solvent = water"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 5.5 explicitly labels sugar as solute and water as solvent (p. 64)."
+  },
+  {
+    "id": "c5_science_ch5_6_q78",
+    "qNum": 78,
+    "question": "Which pairing of term and quantity in a solution is CORRECT?",
+    "options": [
+      "Solute — more quantity; Solvent — less quantity",
+      "Solute — always gas; Solvent — always solid",
+      "Solute — less quantity; Solvent — more quantity",
+      "Both must always be equal in mass"
+    ],
+    "answerIndex": 2,
+    "reason": "Solute is the minor (less) component; solvent is the major (more) component (pp. 64, 69)."
+  },
+  {
+    "id": "c5_science_ch5_6_q79",
+    "qNum": 79,
+    "question": "To make iced tea sweet as quickly as possible, a cook should:",
+    "options": [
+      "Add salt to cold tea",
+      "Stir powdered sugar into warm tea before adding ice",
+      "Float cooking oil on top of the tea",
+      "Drop a whole sugar cube into ice-cold tea without stirring"
+    ],
+    "answerIndex": 1,
+    "reason": "Combining warm liquid, fine/powdered solute, and stirring maximizes dissolving rate (pp. 63–64)."
+  },
+  {
+    "id": "c5_science_ch5_6_q80",
+    "qNum": 80,
+    "question": "Which factor will NOT affect the dissolving of sugar in water?",
+    "options": [
+      "To add salt in water.",
+      "To make sugar powder by grinding.",
+      "To heat water and sugar",
+      "To stir water and sugar"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Exercise Q1.iii: adding salt does not speed up sugar dissolving; grinding, heating, and stirring do (pp. 64–65, 70)."
+  },
+  {
+    "id": "c5_science_ch5_6_q81",
+    "qNum": 81,
+    "question": "In Activity 5.6, equal sugar is added simultaneously to Beaker A (hot water) and Beaker B (cold water). In which beaker does the sugar dissolve more quickly?",
+    "options": [
+      "Beaker B (cold water)",
+      "Both dissolve at the exact same speed",
+      "Neither dissolves",
+      "Beaker A (hot water)"
+    ],
+    "answerIndex": 3,
+    "reason": "Increasing temperature speeds up dissolving, so sugar dissolves faster in hot water (pp. 64–65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q82",
+    "qNum": 82,
+    "question": "In Activity 5.7, powdered/grains of sugar are put in Glass A and a sugar cube in Glass B with equal water. Which dissolves sooner?",
+    "options": [
+      "Both dissolve at the exact same time",
+      "Neither dissolves in water",
+      "Glass A (powdered/grains of sugar) dissolves quickly, while Glass B (sugar cube) dissolves slowly",
+      "Glass B (sugar cube) dissolves faster"
+    ],
+    "answerIndex": 2,
+    "reason": "Smaller particle size (powdered/grains) dissolves faster than a large sugar cube (p. 65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q83",
+    "qNum": 83,
+    "question": "What variable is being tested in Activity 5.6 when comparing Beaker A (hot water) and Beaker B (cold water)?",
+    "options": [
+      "Effect of increasing temperature on the rate of dissolving",
+      "Effect of freezing on mass",
+      "Effect of stirring with a rod",
+      "Effect of oil on rusting"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 5.6 demonstrates 'Increasing Temperature' on dissolving rate (pp. 64–65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q84",
+    "qNum": 84,
+    "question": "By decreasing the size of solid solute particles (such as grinding a sugar cube into powder), the rate of dissolving in liquid will:",
+    "options": [
+      "Increase",
+      "Decrease",
+      "Remain unchanged",
+      "Drop to zero"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact ETEA match (PST Lower Dir/Swat 2022 #28): smaller solute particles dissolve faster (p. 65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q85",
+    "qNum": 85,
+    "question": "Which three methods are taught in Chapter 5 to accelerate the dissolving of a solid in water?",
+    "options": [
+      "Boiling, rusting, and decaying",
+      "Cooling, compressing, and sealing",
+      "Freezing, filtering, and painting",
+      "Stirring, increasing temperature, and decreasing particle size"
+    ],
+    "answerIndex": 3,
+    "reason": "Stirring, increasing temperature, and decreasing particle size increase dissolving rate (pp. 59, 64–65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q86",
+    "qNum": 86,
+    "question": "A solution containing a relatively LARGE amount of dissolved solute in a given amount of solvent is called a: (ETEA PET 2025 #48 & PST 2022 #29)",
+    "options": [
+      "Pure solvent",
+      "Dilute solution",
+      "Concentrated solution",
+      "Insoluble mixture"
+    ],
+    "answerIndex": 2,
+    "reason": "High solute-to-solvent ratio defines a concentrated solution (p. 65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q87",
+    "qNum": 87,
+    "question": "A solution containing a relatively SMALL amount of dissolved solute in a given amount of solvent is called a: (ETEA CT Kohat/Karak 2025 #84)",
+    "options": [
+      "Concentrated solution",
+      "Dilute solution",
+      "Saturated solid",
+      "Chemical compound"
+    ],
+    "answerIndex": 1,
+    "reason": "Low solute-to-solvent ratio defines a dilute solution (p. 65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q88",
+    "qNum": 88,
+    "question": "Why does sugar dissolve much faster in a cup of hot tea than in a glass of iced tea?",
+    "options": [
+      "Higher temperature increases the rate of dissolving of the solute in the solvent",
+      "Hot tea turns sugar into salt",
+      "Cold water cannot dissolve any sugar",
+      "Iced tea has no water"
+    ],
+    "answerIndex": 0,
+    "reason": "Increasing water temperature accelerates dissolving (pp. 64–65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q89",
+    "qNum": 89,
+    "question": "A chef crushes rock salt into fine powder before adding it to soup. Which dissolving factor from Chapter 5 is the chef using?",
+    "options": [
+      "Rust prevention",
+      "Cooling the solvent",
+      "Condensation",
+      "Decreasing the size of particles"
+    ],
+    "answerIndex": 3,
+    "reason": "Breaking/crushing a solid into smaller pieces accelerates dissolving (pp. 59, 65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q90",
+    "qNum": 90,
+    "question": "According to p. 65, the smaller the size of solute particles, the ____ they dissolve in a solvent.",
+    "options": [
+      "Slower",
+      "Colder",
+      "Faster",
+      "Heavier"
+    ],
+    "answerIndex": 2,
+    "reason": "Smaller solute particles dissolve faster in the solvent (p. 65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q91",
+    "qNum": 91,
+    "question": "How can you turn a concentrated glass of orange drink into a more dilute solution?",
+    "options": [
+      "By evaporating half the water",
+      "By adding more water (solvent)",
+      "By stirring it faster without adding anything",
+      "By adding more orange drink powder (solute)"
+    ],
+    "answerIndex": 1,
+    "reason": "Adding more solvent decreases solute concentration, making the solution more dilute (p. 65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q92",
+    "qNum": 92,
+    "question": "What is the difference between sweet juice and the sweetest juice made in equal glasses of water?",
+    "options": [
+      "Sweet juice has less dissolved sugar (more dilute), whereas the sweetest juice has more dissolved sugar (more concentrated)",
+      "Both contain the exact same amount of sugar",
+      "Sweetest juice has no water at all",
+      "Sweet juice is a chemical change while sweetest juice is physical"
+    ],
+    "answerIndex": 0,
+    "reason": "Concentration depends on the quantity of dissolved solute (sugar) in the solvent (pp. 59, 65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q93",
+    "qNum": 93,
+    "question": "In Activity 5.8, equal water is put in 5 glasses (Glass 1: nothing; Glass 2: 1 spoon coloured drink; Glass 3: 2 spoons; Glass 4: 3 spoons; Glass 5: 4 spoons). Which glass has the lightest coloured solution and which has the darkest?",
+    "options": [
+      "Glass 1 is darkest and Glass 5 is lightest",
+      "Glass 3 is darkest and Glass 4 is lightest",
+      "All five glasses have the exact same colour",
+      "Glass 2 is lightest (most dilute solution) and Glass 5 is darkest (most concentrated solution)"
+    ],
+    "answerIndex": 3,
+    "reason": "Glass 1 is plain water; among the coloured solutions, Glass 2 (1 spoon) is lightest and Glass 5 (4 spoons) is darkest (p. 65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q94",
+    "qNum": 94,
+    "question": "In terms of solution concentration, the 'sweetest juice' with a large quantity of dissolved sugar is called a:",
+    "options": [
+      "Heterogeneous mixture",
+      "Pure solvent",
+      "Concentrated (strong) solution",
+      "Dilute (weak) solution"
+    ],
+    "answerIndex": 2,
+    "reason": "A solution with a large/major quantity of dissolved solute is concentrated (p. 65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q95",
+    "qNum": 95,
+    "question": "In Activity 5.8, what is inside Glass 1?",
+    "options": [
+      "Salt and oil",
+      "Plain water (pure solvent, zero spoons of coloured drink)",
+      "1 spoon of coloured drink",
+      "4 spoons of coloured drink"
+    ],
+    "answerIndex": 1,
+    "reason": "Step 2 of Activity 5.8 specifies: 'Do not pour anything in the first glass' (p. 65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q96",
+    "qNum": 96,
+    "question": "A solution having a relatively small (minor) quantity of dissolved solute is called a:",
+    "options": [
+      "Dilute solution",
+      "Concentrated solution",
+      "Heterogeneous mixture",
+      "Pure solid"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact ETEA match (CT Kohat/Karak 2025 #84): minor/small quantity of solute = dilute solution (pp. 65, 69)."
+  },
+  {
+    "id": "c5_science_ch5_6_q97",
+    "qNum": 97,
+    "question": "A solution having a relatively large (major) quantity of dissolved solute is called a:",
+    "options": [
+      "Pure solvent",
+      "Insoluble suspension",
+      "Dilute solution",
+      "Concentrated solution"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact ETEA match (PET 2025 #48; PST Lower Dir 2022 #29): major/large solute quantity = concentrated solution (pp. 65, 69)."
+  },
+  {
+    "id": "c5_science_ch5_6_q98",
+    "qNum": 98,
+    "question": "Which everyday drinks are explicitly listed on p. 65 as examples of solutions?",
+    "options": [
+      "Wax, paper, and aluminum",
+      "Sand, stone, and clay",
+      "Milk, tea, and soft drinks",
+      "Wood, coal, and iron"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 65 states: 'Drinks such as milk, tea and soft drinks are all solutions.'"
+  },
+  {
+    "id": "c5_science_ch5_6_q99",
+    "qNum": 99,
+    "question": "A change in which one or more NEW substances with entirely different properties are formed is called a: (ETEA PST Malakand 2022 #58)",
+    "options": [
+      "Physical change",
+      "Chemical change",
+      "Change of state",
+      "Evaporation"
+    ],
+    "answerIndex": 1,
+    "reason": "Formation of a new substance defines a chemical change (p. 66)."
+  },
+  {
+    "id": "c5_science_ch5_6_q100",
+    "qNum": 100,
+    "question": "Most chemical changes differ from physical changes because chemical changes are usually:",
+    "options": [
+      "Permanent and irreversible",
+      "Only changes in shape",
+      "Without any new substance",
+      "Temporary and easily reversed by cooling"
+    ],
+    "answerIndex": 0,
+    "reason": "Chemical changes form new substances and are generally permanent/irreversible (pp. 66, 68)."
+  },
+  {
+    "id": "c5_science_ch5_6_q101",
+    "qNum": 101,
+    "question": "How can you make a concentrated (too sweet) glass of juice more dilute?",
+    "options": [
+      "Freeze the glass",
+      "Add more sugar (solute)",
+      "Evaporate half the water",
+      "Add more water (solvent)"
+    ],
+    "answerIndex": 3,
+    "reason": "Adding more solvent reduces the solute concentration, making the solution more dilute (p. 65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q102",
+    "qNum": 102,
+    "question": "Comparing Glass 2 (1 spoon) and Glass 4 (3 spoons) in Activity 5.8, Glass 4 is:",
+    "options": [
+      "More dilute and lighter than Glass 2",
+      "Identical in concentration to Glass 2",
+      "More concentrated and darker in colour than Glass 2",
+      "A heterogeneous mixture"
+    ],
+    "answerIndex": 2,
+    "reason": "More solute in equal solvent makes a darker, more concentrated solution (p. 65)."
+  },
+  {
+    "id": "c5_science_ch5_6_q103",
+    "qNum": 103,
+    "question": "Which of the following sugar-water mixtures is the MOST concentrated? (ETEA style)",
+    "options": [
+      "400 g of sugar in 4 litres of water (100 g/L)",
+      "30 g of sugar in 0.1 litre of water (300 g/L)",
+      "50 g of sugar in 0.5 litre of water (100 g/L)",
+      "120 g of sugar in 1 litre of water (120 g/L)"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA numerical pattern (PET 2025 #48): 30 g / 0.1 L = 300 g/L is highest concentration."
+  },
+  {
+    "id": "c5_science_ch5_6_q104",
+    "qNum": 104,
+    "question": "Cooking a raw egg into a boiled egg is a chemical change because:",
+    "options": [
+      "New substances form and the boiled egg cannot be turned back into a raw egg",
+      "Water dissolves the egg completely",
+      "Only the shell changes shape",
+      "It is a reversible change of state like melting ice"
+    ],
+    "answerIndex": 0,
+    "reason": "Cooking permanently alters proteins into new substances — an irreversible chemical change (p. 66)."
+  },
+  {
+    "id": "c5_science_ch5_6_q105",
+    "qNum": 105,
+    "question": "Why do fallen leaves, fruits, vegetables, and wood gradually decompose, and why do iron gates and windows rust over time?",
+    "options": [
+      "Because they undergo reversible melting",
+      "Because they are mixed into homogeneous solutions",
+      "Because they only change shape like a crushed can",
+      "Because they undergo chemical changes that form new substances with different composition and properties"
+    ],
+    "answerIndex": 3,
+    "reason": "Decaying and rusting are chemical changes that alter both appearance and composition (pp. 66–67)."
+  },
+  {
+    "id": "c5_science_ch5_6_q106",
+    "qNum": 106,
+    "question": "The gradual decomposition of fallen leaves, fruits, vegetables, paper, and wood into simple components is called:",
+    "options": [
+      "Condensation",
+      "Evaporation",
+      "Decaying",
+      "Melting"
+    ],
+    "answerIndex": 2,
+    "reason": "Decomposition of dead/waste matter into simple components by bacteria and fungi is decaying (p. 66)."
+  },
+  {
+    "id": "c5_science_ch5_6_q107",
+    "qNum": 107,
+    "question": "Chemical changes are those changes in which:",
+    "options": [
+      "Chemical properties remain completely unchanged",
+      "Both appearance and composition change and a totally new substance is formed",
+      "No new substance is formed",
+      "Only shape changes reversibly"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact ETEA match (PST Malakand 2022 #58): chemical change forms a new substance with new properties (pp. 66, 68)."
+  },
+  {
+    "id": "c5_science_ch5_6_q108",
+    "qNum": 108,
+    "question": "Which microorganisms obtain their food by decomposing dead bodies and waste matter during decaying?",
+    "options": [
+      "Bacteria and fungi",
+      "Viruses and algae",
+      "Fish and birds",
+      "Insects only"
+    ],
+    "answerIndex": 0,
+    "reason": "Bacteria and fungi decompose dead bodies into simple components (decaying, p. 66)."
+  },
+  {
+    "id": "c5_science_ch5_6_q109",
+    "qNum": 109,
+    "question": "During burning, a flame develops as part of a heat-releasing chemical process called:",
+    "options": [
+      "Evaporation",
+      "Freezing",
+      "Condensation",
+      "Combustion reaction"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact ETEA match (CT Peshawar 2022 #3): a flame develops during a combustion reaction (burning, p. 66)."
+  },
+  {
+    "id": "c5_science_ch5_6_q110",
+    "qNum": 110,
+    "question": "Which group lists textbook examples of burning (combustion) given on p. 66?",
+    "options": [
+      "Crushing of cans and folding paper",
+      "Melting of ice, wax, and butter",
+      "Burning of coal, wood, paper, and a match stick",
+      "Dissolving of salt, sugar, and tea"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 66 lists burning of coal, wood, paper, and match stick."
+  },
+  {
+    "id": "c5_science_ch5_6_q111",
+    "qNum": 111,
+    "question": "What role do microorganisms (bacteria and fungi) play in the decaying of dead plants and food?",
+    "options": [
+      "They freeze the food into ice",
+      "They break down organic matter into new substances in a chemical change",
+      "They turn leaves into pure iron",
+      "They reverse burning back into wood"
+    ],
+    "answerIndex": 1,
+    "reason": "Microorganisms drive decaying, which is a chemical change (p. 66)."
+  },
+  {
+    "id": "c5_science_ch5_6_q112",
+    "qNum": 112,
+    "question": "Burning a matchstick produces light, heat, smoke, and black char. This is an example of:",
+    "options": [
+      "Combustion — an irreversible chemical change",
+      "Condensation — a physical state change",
+      "Dissolving — a physical mixture",
+      "Melting — a reversible physical change"
+    ],
+    "answerIndex": 0,
+    "reason": "Burning/combustion forms new substances (ash, smoke, gases) and is a chemical change (p. 66)."
+  },
+  {
+    "id": "c5_science_ch5_6_q113",
+    "qNum": 113,
+    "question": "Which of the following is NOT one of the three main chemical changes highlighted with dedicated headings in Chapter 5?",
+    "options": [
+      "Rusting",
+      "Decaying",
+      "Burning",
+      "Evaporation"
+    ],
+    "answerIndex": 3,
+    "reason": "Chapter 5 highlights decaying, burning, and rusting as chemical changes; evaporation is physical (pp. 62, 66– 67)."
+  },
+  {
+    "id": "c5_science_ch5_6_q114",
+    "qNum": 114,
+    "question": "When paper is burned in a chemical change, what new solid material is left behind?",
+    "options": [
+      "Liquid paper",
+      "Pure salt",
+      "Ash",
+      "Iron rust"
+    ],
+    "answerIndex": 2,
+    "reason": "Burning of paper is an irreversible chemical change producing ash (p. 68)."
+  },
+  {
+    "id": "c5_science_ch5_6_q115",
+    "qNum": 115,
+    "question": "Which two rotting objects are pictured under 'Decaying' on p. 66?",
+    "options": [
+      "A rusted lock and a nail",
+      "A decaying apple and a decaying leaf",
+      "A sugar cube and a beaker",
+      "A melting ice cube and a candle"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 66 displays photographs of a decaying apple and a decaying leaf."
+  },
+  {
+    "id": "c5_science_ch5_6_q116",
+    "qNum": 116,
+    "question": "Why is decaying of fallen leaves useful in nature even though decaying of leftover food is unwanted?",
+    "options": [
+      "Decayed leaves form nutrient-rich natural fertilizer (compost) for soil",
+      "Decayed leaves are a physical change",
+      "Decayed leaves turn into plastic",
+      "Decayed leaves stop plants from growing"
+    ],
+    "answerIndex": 0,
+    "reason": "Dead leaves decay into natural fertilizer that enriches soil (pp. 66, 71 Q3)."
+  },
+  {
+    "id": "c5_science_ch5_6_q117",
+    "qNum": 117,
+    "question": "Why a person painted his iron gate? 1) To save from rusting 2) To save from sunlight 3) To make it beautiful 4) To save from water. Out of these which answer is more suitable?",
+    "options": [
+      "1 and 2",
+      "1 and 3",
+      "2 and 3",
+      "1 and 4"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise Q1.ii: standard KPK board key is (b) 1 and 3 (prevents rusting and makes gate beautiful) (p. 70)."
+  },
+  {
+    "id": "c5_science_ch5_6_q118",
+    "qNum": 118,
+    "question": "In Activity 5.9 (three corked test tubes with iron nails: A = water + air; B = boiled water + oil drops; C = dry air), in which test tube does the iron nail become brown (rusted)?",
+    "options": [
+      "Test Tube C only",
+      "All three test tubes A, B, and C",
+      "Test Tube A only",
+      "Test Tube B only"
+    ],
+    "answerIndex": 2,
+    "reason": "Only Test Tube A has both oxygen (air) and water, so only nail A rusts brown (p. 67)."
+  },
+  {
+    "id": "c5_science_ch5_6_q119",
+    "qNum": 119,
+    "question": "According to the 'Do you know?' box on p. 67, what are iron surfaces painted or coated with to prevent rusting?",
+    "options": [
+      "Ash or clay",
+      "Oil or chromium",
+      "Salt or sugar",
+      "Vinegar or water"
+    ],
+    "answerIndex": 1,
+    "reason": "'Do you know?' (p. 67): To prevent iron from rusting, its surface is painted with oil or chromium."
+  },
+  {
+    "id": "c5_science_ch5_6_q120",
+    "qNum": 120,
+    "question": "What is rusting, and which type of change is it?",
+    "options": [
+      "The melting of iron on heating; it is a physical change",
+      "The dissolving of iron in water; it is a physical change",
+      "The freezing of iron in winter; it is reversible",
+      "The brown change on iron due to the action of oxygen and water; it is a chemical change"
+    ],
+    "answerIndex": 3,
+    "reason": "Rusting = Iron + Oxygen + Water, forming a new substance (chemical change, pp. 67, 70)."
+  },
+  {
+    "id": "c5_science_ch5_6_q121",
+    "qNum": 121,
+    "question": "In Activity 5.9, why is BOILED water used and OIL drops added on top in Test Tube B?",
+    "options": [
+      "Boiled water adds extra salt",
+      "Oil freezes the iron nail",
+      "Oil makes the nail rust faster",
+      "Boiling removes dissolved oxygen from water and oil prevents air from entering"
+    ],
+    "answerIndex": 3,
+    "reason": "Boiled water + oil seal excludes oxygen so nail B cannot rust (p. 67)."
+  },
+  {
+    "id": "c5_science_ch5_6_q122",
+    "qNum": 122,
+    "question": "How does coating an iron lock or gate with oil, paint, or chromium prevent rusting?",
+    "options": [
+      "It attracts bacteria to clean the iron",
+      "It turns iron into aluminum",
+      "It forms a barrier that keeps oxygen and water from contacting the iron surface",
+      "It cools the iron below freezing"
+    ],
+    "answerIndex": 2,
+    "reason": "Blocking contact with oxygen and water stops the rusting reaction (p. 67)."
+  },
+  {
+    "id": "c5_science_ch5_6_q123",
+    "qNum": 123,
+    "question": "Complete the textbook word equation for rusting: Iron + ____ + ____ = Rusting.",
+    "options": [
+      "Nitrogen; Oil",
+      "Oxygen; Water",
+      "Carbon dioxide; Salt",
+      "Chromium; Sugar"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact ETEA match (PST CBT 2025 C11): Iron + Oxygen + Water = Rusting (p. 67)."
+  },
+  {
+    "id": "c5_science_ch5_6_q124",
+    "qNum": 124,
+    "question": "What colour does the iron nail turn when it rusts in Test Tube A of Activity 5.9?",
+    "options": [
+      "Brown (reddish-brown)",
+      "Pure white",
+      "Blue",
+      "Bright green"
+    ],
+    "answerIndex": 0,
+    "reason": "The rusted iron nail becomes brown in colour (p. 67; PST CBT 2025 C13)."
+  },
+  {
+    "id": "c5_science_ch5_6_q125",
+    "qNum": 125,
+    "question": "Which TWO conditions are BOTH strictly necessary for an iron nail to rust?",
+    "options": [
+      "Presence of dry air and freezing cold",
+      "Presence of sunlight and sand",
+      "Presence of oil and chromium",
+      "Presence of oxygen (air) and water (moisture)"
+    ],
+    "answerIndex": 3,
+    "reason": "Rusting requires both oxygen and water; removing either stops rusting (p. 67 Activity 5.9)."
+  },
+  {
+    "id": "c5_science_ch5_6_q126",
+    "qNum": 126,
+    "question": "Why do iron objects rust much faster in coastal or rainy regions than in dry deserts?",
+    "options": [
+      "Because coastal air contains no oxygen",
+      "Because desert sand coats iron with chromium",
+      "Because humid/rainy air supplies abundant moisture (water) along with oxygen",
+      "Because rain washes away oxygen"
+    ],
+    "answerIndex": 2,
+    "reason": "Abundant moisture plus oxygen accelerates the rusting chemical reaction (p. 67)."
+  },
+  {
+    "id": "c5_science_ch5_6_q127",
+    "qNum": 127,
+    "question": "Bicycle chains are regularly oiled primarily to:",
+    "options": [
+      "Turn the chain reddish-brown",
+      "Keep air and moisture away from the iron/steel to prevent rusting",
+      "Increase chemical decay of the metal",
+      "Make the chain dissolve in rainwater"
+    ],
+    "answerIndex": 1,
+    "reason": "Oiling blocks oxygen and water contact, preventing rusting (p. 67 Do you know?)."
+  },
+  {
+    "id": "c5_science_ch5_6_q128",
+    "qNum": 128,
+    "question": "Why is a change of colour (rusting) of the iron nail NOT possible in Test Tube C (properly dried test tube with dry air) in Activity 5.9?",
+    "options": [
+      "Because water (moisture) is absent, and rusting requires both oxygen and water",
+      "Because cork prevents light from entering",
+      "Because oxygen is absent in dry air",
+      "Because iron cannot react with oxygen at all"
+    ],
+    "answerIndex": 0,
+    "reason": "Test Tube C has dry air (oxygen) but lacks water, so rusting cannot occur (p. 67)."
+  },
+  {
+    "id": "c5_science_ch5_6_q129",
+    "qNum": 129,
+    "question": "Which of the following will INCREASE rusting of an iron nail rather than prevent it?",
+    "options": [
+      "Coating iron with oil",
+      "Electroplating/coating iron with chromium",
+      "Painting the iron surface",
+      "Exposing bare iron to both water and air"
+    ],
+    "answerIndex": 3,
+    "reason": "Bare iron exposed to both oxygen (air) and water undergoes rusting (p. 67)."
+  },
+  {
+    "id": "c5_science_ch5_6_q130",
+    "qNum": 130,
+    "question": "Which of the following is a chemical reaction (change)?",
+    "options": [
+      "Evaporation of water",
+      "Condensation of vapours",
+      "Rusting of iron",
+      "Melting of ice"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact ETEA match (DM Malakand Ph. 2 2025 #71): rusting of iron is a chemical change (p. 67)."
+  },
+  {
+    "id": "c5_science_ch5_6_q131",
+    "qNum": 131,
+    "question": "Match Activity 5.9 Test Tubes A, B, and C to their conditions:",
+    "options": [
+      "All three contain water and oil",
+      "A = water + air; B = boiled water + oil (no air); C = dry air (no water)",
+      "A = dry air; B = water + air; C = oil only",
+      "A = boiled water; B = dry air; C = water + air"
+    ],
+    "answerIndex": 1,
+    "reason": "Tube A has water+air; B has boiled water+oil; C has dry air (p. 67)."
+  },
+  {
+    "id": "c5_science_ch5_6_q132",
+    "qNum": 132,
+    "question": "If a student forgets to add oil drops on top of the boiled water in Test Tube B of Activity 5.9 and leaves the cork loose, what will eventually happen?",
+    "options": [
+      "Air (oxygen) will re-enter the water and the nail will begin to rust",
+      "The water will freeze solid",
+      "The nail will dissolve completely",
+      "No rust can ever form in water"
+    ],
+    "answerIndex": 0,
+    "reason": "Without the oil seal, oxygen dissolves back into the water, restoring both rusting conditions (p. 67)."
+  },
+  {
+    "id": "c5_science_ch5_6_q133",
+    "qNum": 133,
+    "question": "The change of milk into yogurt is",
+    "options": [
+      "physical change",
+      "climate change",
+      "chemical change",
+      "change of colour"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Exercise Q1.i: changing milk into yogurt produces a new substance and is a chemical change (pp. 68, 70)."
+  },
+  {
+    "id": "c5_science_ch5_6_q134",
+    "qNum": 134,
+    "question": "Which one is NOT a chemical change?",
+    "options": [
+      "Seed germination",
+      "Making paper boat",
+      "Burning of wood",
+      "Cooking food"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise Q1.iv: making a paper boat alters only shape (physical change), while the others are chemical (p. 70)."
+  },
+  {
+    "id": "c5_science_ch5_6_q135",
+    "qNum": 135,
+    "question": "What type of change is it when metal expands on heating?",
+    "options": [
+      "Permanent",
+      "Chemical",
+      "Physical",
+      "Irrversible"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Exercise Q1.v & ETEA match (CT Hazara 2022 #76): metal expanding on heating is a physical change (p. 70; typo 'Irrversible' preserved verbatim)."
+  },
+  {
+    "id": "c5_science_ch5_6_q136",
+    "qNum": 136,
+    "question": "In Activity 5.10, four groups perform experiments: (1) burn steel wool, (2) dip blue litmus in vinegar then limewater, (3) burn paper, (4) mix lukewarm milk with yogurt. What do ALL four experiments have in common?",
+    "options": [
+      "They all demonstrate chemical changes",
+      "They are all easily reversed by cooling",
+      "They all involve dissolving salt",
+      "They all demonstrate physical state changes"
+    ],
+    "answerIndex": 0,
+    "reason": "All four Activity 5.10 tasks show chemical changes/reactions (p. 68)."
+  },
+  {
+    "id": "c5_science_ch5_6_q137",
+    "qNum": 137,
+    "question": "In Activity 5.10 Group 2, what colour change occurs when blue litmus paper is dipped in vinegar (an acid) and then in limewater (alkaline)?",
+    "options": [
+      "Blue litmus turns green in both",
+      "Blue litmus stays blue in vinegar and turns yellow in limewater",
+      "Blue litmus dissolves completely in vinegar",
+      "Blue litmus turns red in vinegar, then turns back to blue in limewater"
+    ],
+    "answerIndex": 3,
+    "reason": "Acids (vinegar) turn blue litmus red; bases/alkalis (limewater) turn red litmus blue (p. 68; DM 2022 #61)."
+  },
+  {
+    "id": "c5_science_ch5_6_q138",
+    "qNum": 138,
+    "question": "Which comparison between physical change and chemical change is COMPLETELY CORRECT?",
+    "options": [
+      "Physical: new material, irreversible; Chemical: no new material, reversible",
+      "Both form totally new materials",
+      "Physical: no new material, reversible; Chemical: totally new material, cannot be reversed",
+      "Both are always irreversible"
+    ],
+    "answerIndex": 2,
+    "reason": "Physical changes form no new material and are reversible; chemical changes form new material and cannot be reversed (p. 68)."
+  },
+  {
+    "id": "c5_science_ch5_6_q139",
+    "qNum": 139,
+    "question": "Which group contains ONLY chemical changes?",
+    "options": [
+      "Evaporation, condensation, freezing, and crushing a can",
+      "Seed germination, burning of wood, cooking food, and milk into yogurt",
+      "Stirring sugar, grinding sugar, and boiling water",
+      "Making paper boat, melting wax, dissolving salt, and metal expansion"
+    ],
+    "answerIndex": 1,
+    "reason": "Seed germination, burning wood, cooking food, and milk→yogurt are all chemical changes (pp. 68, 70)."
+  },
+  {
+    "id": "c5_science_ch5_6_q140",
+    "qNum": 140,
+    "question": "In Activity 5.10 (Group 2), dipping blue litmus paper into vinegar causes it to turn:",
+    "options": [
+      "Red (indicating an acidic chemical property)",
+      "Unchanged blue",
+      "Black",
+      "Transparent"
+    ],
+    "answerIndex": 0,
+    "reason": "Vinegar is acidic and turns blue litmus paper red (p. 68 Activity 5.10)."
+  },
+  {
+    "id": "c5_science_ch5_6_q141",
+    "qNum": 141,
+    "question": "In Activity 5.10 (Group 4), adding a spoonful of yogurt to lukewarm milk and leaving it warm produces yogurt. This is a:",
+    "options": [
+      "Physical change of melting",
+      "Reversible evaporation",
+      "Simple solution like salt in water",
+      "Chemical change (fermentation by bacteria forming a new substance)"
+    ],
+    "answerIndex": 3,
+    "reason": "Milk→yogurt forms a new substance with new taste/properties and cannot be reversed (pp. 68, 70)."
+  },
+  {
+    "id": "c5_science_ch5_6_q142",
+    "qNum": 142,
+    "question": "Which of the following pairs consists of ONE physical change and ONE chemical change?",
+    "options": [
+      "Rusting of iron and decaying of apple",
+      "Crushing a can and folding paper",
+      "Melting of wax (physical) and burning of paper (chemical)",
+      "Melting of ice and freezing of water"
+    ],
+    "answerIndex": 2,
+    "reason": "Melting wax is physical (no new substance); burning paper is chemical (forms ash/gases) (pp. 60–68)."
+  },
+  {
+    "id": "c5_science_ch5_6_q143",
+    "qNum": 143,
+    "question": "In Activity 5.10 Group 4, why is LUKEWARM milk mixed with a spoon of yogurt instead of boiling or frozen milk?",
+    "options": [
+      "Yogurt only dissolves in cold water",
+      "Warm temperature allows yogurt bacteria to convert milk into yogurt by a chemical change",
+      "Boiling milk turns yogurt into salt",
+      "Frozen milk melts faster"
+    ],
+    "answerIndex": 1,
+    "reason": "Group 4 mixes lukewarm milk with a spoon of yogurt to make yoghurt (chemical change, p. 68)."
+  },
+  {
+    "id": "c5_science_ch5_6_q144",
+    "qNum": 144,
+    "question": "In Activity 5.10 Group 1, burning steel wool (dishwashing net) over a spirit lamp produces a new iron oxide substance, showing a:",
+    "options": [
+      "Chemical change",
+      "Physical change",
+      "Condensation",
+      "Dilute solution"
+    ],
+    "answerIndex": 0,
+    "reason": "Burning steel wool is a combustion/chemical change (p. 68)."
+  },
+  {
+    "id": "c5_science_ch5_6_q145",
+    "qNum": 145,
+    "question": "When a wax candle burns, BOTH physical and chemical changes occur simultaneously because:",
+    "options": [
+      "Both melting and burning are purely physical",
+      "Neither involves heat",
+      "Wax turns into iron rust",
+      "Melting wax is a physical change while burning wax vapour/wick into smoke and gases is a chemical change"
+    ],
+    "answerIndex": 3,
+    "reason": "Melting wax is reversible (physical, p. 61) while burning/combustion is irreversible (chemical, p. 66)."
+  },
+  {
+    "id": "c5_science_ch5_6_q146",
+    "qNum": 146,
+    "question": "Which of the following is an example of a chemical change in which carbon dioxide (CO₂) gas is produced?",
+    "options": [
+      "Dissolving table salt in warm water",
+      "Melting an ice cube",
+      "Mixing vinegar with baking soda (or burning coal/wood)",
+      "Crushing an aluminum can"
+    ],
+    "answerIndex": 2,
+    "reason": "Vinegar + baking soda and burning carbon fuels (coal/wood) are chemical changes producing CO₂ (pp. 66, 70–71)."
+  },
+  {
+    "id": "c5_science_ch5_6_q147",
+    "qNum": 147,
+    "question": "Why is the formation of organic fertilizer (compost) from dead leaves a chemical change?",
+    "options": [
+      "Because leaves only change their shape when torn",
+      "Because bacteria and fungi decompose the leaves into totally new dark nutrient-rich substances that cannot turn back into leaves",
+      "Because leaves dissolve in water and return on evaporation",
+      "Because leaves freeze into solid ice"
+    ],
+    "answerIndex": 1,
+    "reason": "Decomposition/decaying by bacteria and fungi forms new substances irreversibly (pp. 66, 70)."
+  },
+  {
+    "id": "c5_science_ch5_6_q148",
+    "qNum": 148,
+    "question": "Which of the following is a PHYSICAL change rather than a chemical change?",
+    "options": [
+      "Metal expanding when heated",
+      "Wood burning in a stove",
+      "Food being cooked",
+      "Milk turning into yogurt"
+    ],
+    "answerIndex": 0,
+    "reason": "Thermal expansion of metal is a reversible physical change (p. 70 Q1.v)."
+  },
+  {
+    "id": "c5_science_ch5_6_q149",
+    "qNum": 149,
+    "question": "When baking soda reacts with vinegar, what gas forms the visible fizzing bubbles?",
+    "options": [
+      "Hydrogen sulphide",
+      "Pure oxygen",
+      "Pure nitrogen",
+      "Carbon dioxide (CO₂)"
+    ],
+    "answerIndex": 3,
+    "reason": "Vinegar + baking soda produces carbon dioxide gas bubbles (pp. 70–71)."
+  },
+  {
+    "id": "c5_science_ch5_6_q150",
+    "qNum": 150,
+    "question": "Which process from p. 66 turns fallen leaves into fertilizer (Exercise Q3, p. 70)?",
+    "options": [
+      "Evaporation",
+      "Melting",
+      "Decaying (decomposition by bacteria and fungi)",
+      "Condensation"
+    ],
+    "answerIndex": 2,
+    "reason": "Decaying breaks dead leaves into simple nutrient components (pp. 66, 70)."
+  },
+  {
+    "id": "c5_science_ch5_6_q151",
+    "qNum": 151,
+    "question": "When vinegar is mixed with baking soda in an open beaker (CRQ Q4.i), gas bubbles form and the total weight on the balance decreases because:",
+    "options": [
+      "Gravity stops acting on vinegar",
+      "Carbon dioxide gas produced in the chemical reaction escapes into the air",
+      "The beaker loses its own glass mass",
+      "Baking soda evaporates as water"
+    ],
+    "answerIndex": 1,
+    "reason": "Escaping CO₂ gas from the vinegar + baking soda chemical reaction lowers the open-beaker mass (p. 71 Q4.i)."
+  },
+  {
+    "id": "c5_science_ch5_6_q152",
+    "qNum": 152,
+    "question": "How do bubbles in boiling water differ from bubbles formed when vinegar reacts with baking soda (CRQ Q4.ii)?",
+    "options": [
+      "Boiling bubbles are a physical change (water vapour); vinegar + baking soda bubbles are a chemical change (new CO₂ gas)",
+      "Boiling water produces oxygen rust",
+      "Both are chemical changes forming ash",
+      "Both are physical changes forming ice"
+    ],
+    "answerIndex": 0,
+    "reason": "Boiling only changes liquid water to water vapour (physical); vinegar+baking soda forms a new gas (chemical) (p. 71)."
+  },
+  {
+    "id": "c5_science_ch5_6_q153",
+    "qNum": 153,
+    "question": "If 50 g of ice cubes melt completely inside a closed cup (CRQ Q4.iii), what will be the mass of the liquid water?",
+    "options": [
+      "25 g",
+      "100 g",
+      "0 g",
+      "Exactly 50 g (mass is conserved during a physical change of state)"
+    ],
+    "answerIndex": 3,
+    "reason": "Melting is a physical change that rearranges particles without gaining or losing matter (p. 71 Q4.iii)."
+  },
+  {
+    "id": "c5_science_ch5_6_q154",
+    "qNum": 154,
+    "question": "Which of the following changes is REVERSIBLE?",
+    "options": [
+      "Turning milk into yogurt",
+      "Decaying of a fallen apple",
+      "Expansion of a metal rod on heating (it contracts on cooling)",
+      "Burning of a match stick"
+    ],
+    "answerIndex": 2,
+    "reason": "Physical changes like thermal expansion of metal are reversible on cooling (pp. 68, 70)."
+  },
+  {
+    "id": "c5_science_ch5_6_q155",
+    "qNum": 155,
+    "question": "Burning coal or wood in a stove releases carbon dioxide gas and leaves ash. This proves burning is a:",
+    "options": [
+      "Dilute solution",
+      "Chemical change",
+      "Physical change",
+      "Condensation process"
+    ],
+    "answerIndex": 1,
+    "reason": "Burning produces new substances (CO₂ gas and ash) and cannot be reversed (pp. 66, 68, 70)."
+  },
+  {
+    "id": "c5_science_ch5_6_q156",
+    "qNum": 156,
+    "question": "Tearing a green leaf into small pieces is a ____ change, whereas rotting leaves into fertilizer is a ____ change.",
+    "options": [
+      "Physical; chemical",
+      "Chemical; physical",
+      "Physical; physical",
+      "Chemical; chemical"
+    ],
+    "answerIndex": 0,
+    "reason": "Tearing alters only size/shape (physical); decaying into fertilizer forms new matter (chemical) (pp. 60, 66, 70)."
+  },
+  {
+    "id": "c5_science_ch5_6_q157",
+    "qNum": 157,
+    "question": "If vinegar and baking soda were reacted inside a tightly SEALED balloon-covered flask instead of an open beaker, the total mass would:",
+    "options": [
+      "Double immediately",
+      "Turn the glass into metal",
+      "Drop to zero",
+      "Remain the same because the carbon dioxide gas cannot escape"
+    ],
+    "answerIndex": 3,
+    "reason": "Trapping the produced CO₂ gas keeps the total mass constant (p. 71 Q4.i extension)."
+  },
+  {
+    "id": "c5_science_ch5_6_q158",
+    "qNum": 158,
+    "question": "In Exercise Q4.i, 1/4 glass of vinegar and a teaspoon of baking soda are weighed, then mixed together; bubbles form and the weight becomes LESS than before. Why did the weight decrease?",
+    "options": [
+      "Because vinegar froze",
+      "Because the glass became lighter",
+      "Because a chemical reaction produced carbon dioxide (CO₂) gas bubbles that escaped into the air",
+      "Because matter was completely destroyed into nothing"
+    ],
+    "answerIndex": 2,
+    "reason": "Escaping CO₂ gas leaves the open beaker, so the remaining liquid/solid weighs less (p. 71)."
+  },
+  {
+    "id": "c5_science_ch5_6_q159",
+    "qNum": 159,
+    "question": "On mixing vinegar (with baking soda) and boiling water, bubbles are produced in BOTH. Which one is a chemical change and which is a physical change?",
+    "options": [
+      "Mixing vinegar = physical change; Boiling water = chemical change",
+      "Mixing vinegar with baking soda = chemical change (new CO₂ gas); Boiling water = physical change (water vapour/steam)",
+      "Both are physical changes",
+      "Both are chemical changes"
+    ],
+    "answerIndex": 1,
+    "reason": "Boiling water only changes liquid water to steam (physical); vinegar+baking soda forms new CO₂ gas (chemical) (p. 71)."
+  },
+  {
+    "id": "c5_science_ch5_6_q160",
+    "qNum": 160,
+    "question": "A student weighs a piece of ice and then allows it to melt completely into water. What will be the weight of the water and why?",
+    "options": [
+      "Exactly the same as the ice, because melting is a physical change and no matter is gained or lost",
+      "More than the ice, because water absorbs air",
+      "Zero, because ice disappears",
+      "Less than the ice, because liquid is lighter than solid"
+    ],
+    "answerIndex": 0,
+    "reason": "Melting changes only state (solid → liquid) while conserving mass (p. 71)."
+  },
+  {
+    "id": "c5_science_ch5_6_q161",
+    "qNum": 161,
+    "question": "In Exercise Q5 (Removal of Eggshell by Chemical Process, p. 72), what happens when an egg is immersed in vinegar for 12 hours and washed gently?",
+    "options": [
+      "Nothing happens to the eggshell",
+      "The eggshell becomes thicker and harder",
+      "The egg turns into a rock",
+      "Bubbles form on the egg surface and the hard eggshell completely disappears by a chemical process"
+    ],
+    "answerIndex": 3,
+    "reason": "Vinegar chemically reacts with the eggshell, forming bubbles and dissolving the shell in 12 hours (p. 72)."
+  },
+  {
+    "id": "c5_science_ch5_6_q162",
+    "qNum": 162,
+    "question": "If the vinegar and baking soda in Exercise Q4.i were mixed inside a completely SEALED airtight bottle so no gas could escape, the total weight would:",
+    "options": [
+      "Become zero",
+      "Drop by half",
+      "Remain the same as before mixing",
+      "Double immediately"
+    ],
+    "answerIndex": 2,
+    "reason": "In a closed container, the produced CO₂ stays inside so total mass is conserved (pp. 69, 71)."
+  },
+  {
+    "id": "c5_science_ch5_6_q163",
+    "qNum": 163,
+    "question": "What gas is inside the bubbles formed when pure water is boiled in a pot?",
+    "options": [
+      "Hydrogen gas",
+      "Water vapours (steam — still water)",
+      "Nitrogen gas",
+      "Carbon dioxide"
+    ],
+    "answerIndex": 1,
+    "reason": "Boiling changes liquid water into water vapours (physical state change, pp. 62, 71)."
+  },
+  {
+    "id": "c5_science_ch5_6_q164",
+    "qNum": 164,
+    "question": "If a student weighs an ice cube at 45 g and melts it in a covered cup, the mass of the melted water will be:",
+    "options": [
+      "45 g",
+      "0 g",
+      "22.5 g",
+      "90 g"
+    ],
+    "answerIndex": 0,
+    "reason": "Mass remains conserved during physical melting: 45 g ice → 45 g liquid water (p. 71)."
+  },
+  {
+    "id": "c5_science_ch5_6_q165",
+    "qNum": 165,
+    "question": "In Project Q5, for how many hours is the egg left immersed in vinegar?",
+    "options": [
+      "12 minutes",
+      "1 hour",
+      "7 days",
+      "12 hours"
+    ],
+    "answerIndex": 3,
+    "reason": "Step (ii) of Project Q5 specifies: 'Leave it for 12 hours' (p. 72)."
+  },
+  {
+    "id": "c5_science_ch5_6_q166",
+    "qNum": 166,
+    "question": "Why is the removal of an eggshell by vinegar in Project Q5 classified as a CHEMICAL process?",
+    "options": [
+      "Because the shell is peeled with a knife",
+      "Because vinegar freezes the egg",
+      "Because vinegar reacts with the shell to produce gas bubbles and new substances, and the shell cannot be restored",
+      "Because the shell merely melts from heat"
+    ],
+    "answerIndex": 2,
+    "reason": "New gas bubbles form and the hard shell is chemically broken down irreversibly (p. 72)."
+  },
+  {
+    "id": "c5_science_ch5_6_q167",
+    "qNum": 167,
+    "question": "After the hard shell disappears in Project Q5, what holds the raw egg together as shown in the photos?",
+    "options": [
+      "An aluminum coating",
+      "The thin flexible inner membrane of the egg",
+      "A layer of solid vinegar",
+      "A layer of salt crystals"
+    ],
+    "answerIndex": 1,
+    "reason": "Only the hard outer shell dissolves, leaving the soft rubbery inner membrane intact (p. 72 photos)."
+  },
+  {
+    "id": "c5_science_ch5_6_q168",
+    "qNum": 168,
+    "question": "In Exercise Q5 (Project), for how many hours is a raw egg soaked in vinegar to observe the chemical reaction on the eggshell?",
+    "options": [
+      "12 hours",
+      "1 hour",
+      "30 minutes",
+      "7 days"
+    ],
+    "answerIndex": 0,
+    "reason": "Project Q5 (p. 72) specifies soaking the egg in vinegar for 12 hours."
+  },
+  {
+    "id": "c5_science_ch5_6_q169",
+    "qNum": 169,
+    "question": "What happens to the hard eggshell after soaking in vinegar for 12 hours (Project Q5)?",
+    "options": [
+      "Nothing happens because vinegar is pure water",
+      "The eggshell turns into sugar crystals",
+      "The eggshell freezes into solid iron",
+      "Vinegar reacts chemically with the eggshell, producing gas bubbles and dissolving the hard shell"
+    ],
+    "answerIndex": 3,
+    "reason": "Acidic vinegar chemically reacts with the calcium carbonate eggshell, dissolving it with bubbles (p. 72)."
+  },
+  {
+    "id": "c5_science_ch5_6_q170",
+    "qNum": 170,
+    "question": "The vigorous foaming and bubbling observed when baking soda is poured into vinegar is evidence of a:",
+    "options": [
+      "Dilution",
+      "Physical freezing",
+      "Chemical change (formation of a new gas)",
+      "Condensation"
+    ],
+    "answerIndex": 2,
+    "reason": "Gas formation from reacting two substances indicates a chemical change (p. 71)."
+  },
+  {
+    "id": "c5_science_ch5_6_q171",
+    "qNum": 171,
+    "question": "Why is observing 'bubbles' alone NOT enough to prove a chemical change has occurred?",
+    "options": [
+      "Because chemical changes never produce bubbles",
+      "Because boiling a liquid also produces vapour bubbles, which is only a physical change",
+      "Because bubbles are always solid",
+      "Because bubbles only appear during freezing"
+    ],
+    "answerIndex": 1,
+    "reason": "Bubbles occur in both boiling (physical) and vinegar+baking soda (chemical) (p. 71)."
+  },
+  {
+    "id": "c5_science_ch5_6_q172",
+    "qNum": 172,
+    "question": "Unlike an open cup of vinegar + baking soda (which loses weight as CO₂ escapes), a cup of melting ice keeps its weight constant because:",
+    "options": [
+      "No new gas escapes; solid water simply turns into liquid water",
+      "Melting is a chemical reaction",
+      "Liquid water cannot evaporate",
+      "Ice absorbs salt from the table"
+    ],
+    "answerIndex": 0,
+    "reason": "Melting is a physical state change with no gas produced (p. 71)."
+  },
+  {
+    "id": "c5_science_ch5_6_q173",
+    "qNum": 173,
+    "question": "What three required materials are listed for Project Q5?",
+    "options": [
+      "Iron nail, oil, and cork",
+      "Ice, salt, and a hammer",
+      "Candle wax, beaker, and spirit lamp",
+      "Egg, vinegar, and a vessel to keep the egg"
+    ],
+    "answerIndex": 3,
+    "reason": "Required materials on p. 72: (i) Egg, (ii) Vinegar, (iii) Vessel to keep egg."
+  },
+  {
+    "id": "c5_science_ch5_6_q174",
+    "qNum": 174,
+    "question": "What common household acid is used in BOTH Exercise Q4.i (with baking soda) AND Project Q5 (with eggshell) to produce gas bubbles?",
+    "options": [
+      "Vegetable oil",
+      "Plain water",
+      "Vinegar",
+      "Limewater"
+    ],
+    "answerIndex": 2,
+    "reason": "Vinegar reacts with both baking soda (p. 71) and eggshell (p. 72) to release CO₂ bubbles."
+  },
+  {
+    "id": "c5_science_ch5_6_q175",
+    "qNum": 175,
+    "question": "Which statement accurately matches the Key Points of Chapter 5?",
+    "options": [
+      "Melting releases heat while freezing absorbs heat",
+      "A solute is the minor dissolved component, a solvent dissolves it, rusting needs oxygen and water, and chemical change forms new material",
+      "Physical change always forms a new substance",
+      "A solute is always in greater quantity than solvent"
+    ],
+    "answerIndex": 1,
+    "reason": "Matches Key Points 1–11 on p. 69 verbatim."
+  },
+  {
+    "id": "c5_science_ch5_6_q176",
+    "qNum": 176,
+    "question": "Which of the following is a PHYSICAL change? (ETEA PST Hazara 2022 #81 & D.I. Khan 2022 #47)",
+    "options": [
+      "Dissolving salt or sugar in water",
+      "Burning a wooden log",
+      "Rusting of an iron gate",
+      "Changing milk into yogurt"
+    ],
+    "answerIndex": 0,
+    "reason": "Dissolving salt or sugar is a physical change; rusting, yogurt-making, and burning are chemical changes (pp. 62, 66–70)."
+  },
+  {
+    "id": "c5_science_ch5_6_q177",
+    "qNum": 177,
+    "question": "Why is the moonlight not hot like the sunlight?",
+    "options": [
+      "Because the Moon is made entirely of ice",
+      "Because moonlight travels faster than sunlight",
+      "Because the Moon absorbs all sunlight and emits cold air",
+      "Because the Moon only reflects a small fraction of sunlight and does not produce its own heat and light"
+    ],
+    "answerIndex": 3,
+    "reason": "The Moon is non-luminous and only reflects sunlight; it does not produce heat like the Sun (pp. 73–74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q178",
+    "qNum": 178,
+    "question": "When electricity is disrupted at night, which of the following are artificial sources of light used at home?",
+    "options": [
+      "Moon, mirror, and white paper",
+      "Firefly, sea fish, and glow-worm",
+      "Candle, oil lamp, and battery torch",
+      "Sun, stars, and lightning"
+    ],
+    "answerIndex": 2,
+    "reason": "Candle, oil lamp, and torch are artificial (man-made) light sources used when electricity fails (p. 74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q179",
+    "qNum": 179,
+    "question": "According to the 'Do you know?' box on page 74, light is a form of:",
+    "options": [
+      "Solid substance stored in green leaves",
+      "Energy, which plants also use to prepare their food",
+      "Matter, which occupies space and has mass",
+      "Sound wave that needs air to travel"
+    ],
+    "answerIndex": 1,
+    "reason": "Light is a form of energy; plants prepare their food using sunlight (p. 74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q180",
+    "qNum": 180,
+    "question": "What is the speed of light in air or vacuum? (ETEA PST Bannu/Kohat 2022 #66)",
+    "options": [
+      "300,000 km per second",
+      "30,000 km per second",
+      "3,000 km per second",
+      "340 m per second"
+    ],
+    "answerIndex": 0,
+    "reason": "Light travels at 300,000 km in one second in air or vacuum — the fastest speed in the universe (p. 74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q181",
+    "qNum": 181,
+    "question": "In Activity 6.1, which of the following groups contains ONLY natural sources of light?",
+    "options": [
+      "Lightning, firefly, bulb, and torch",
+      "Candle, oil lamp, energy saver, and Sun",
+      "Sun, candle, bulb, and stars",
+      "Sun, stars, lightning, and firefly"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 6.1 classifies Sun, stars, lightning, and firefly as natural sources, and candle/bulb as artificial (p. 74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q182",
+    "qNum": 182,
+    "question": "Sunlight feels warm on our skin whereas moonlight does not because:",
+    "options": [
+      "Earth's atmosphere blocks all heat from the Sun",
+      "The Moon is closer to Earth than the Sun",
+      "The Sun is a huge burning luminous star emitting intense heat and light, while the Moon only reflects weak sunlight",
+      "Moonlight travels in curved lines"
+    ],
+    "answerIndex": 2,
+    "reason": "Only the Sun generates intense heat and light; the Moon merely reflects a small part of sunlight (pp. 73– 74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q183",
+    "qNum": 183,
+    "question": "Which of the following is an artificial source of light?",
+    "options": [
+      "Stars",
+      "Electric bulb",
+      "Lightning",
+      "Firefly"
+    ],
+    "answerIndex": 1,
+    "reason": "An electric bulb is a man-made (artificial) source of light (p. 74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q184",
+    "qNum": 184,
+    "question": "Which of the following is NOT a form of energy? (ETEA PST Malakand 2022 #34)",
+    "options": [
+      "Lamp",
+      "Sound",
+      "Heat",
+      "Light"
+    ],
+    "answerIndex": 0,
+    "reason": "Light, sound, and heat are forms of energy; a lamp is an object/source, not a form of energy (pp. 74, 84)."
+  },
+  {
+    "id": "c5_science_ch5_6_q185",
+    "qNum": 185,
+    "question": "Which of the following has the fastest speed in the universe?",
+    "options": [
+      "Thunder",
+      "Sound in iron",
+      "Fighter jet",
+      "Light"
+    ],
+    "answerIndex": 3,
+    "reason": "The speed of light (300,000 km/s) is the fastest in the universe (p. 74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q186",
+    "qNum": 186,
+    "question": "From the six pictures in Activity 6.1, which two are artificial sources of light?",
+    "options": [
+      "Sun and stars",
+      "Lightning and firefly",
+      "Candle and electric bulb",
+      "Firefly and candle"
+    ],
+    "answerIndex": 2,
+    "reason": "Candle and electric bulb are the two artificial sources pictured in Activity 6.1 (p. 74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q187",
+    "qNum": 187,
+    "question": "What is the biggest natural source of light for the Earth?",
+    "options": [
+      "Stars",
+      "The Sun",
+      "Lightning",
+      "The Moon"
+    ],
+    "answerIndex": 1,
+    "reason": "The Sun is the main and biggest natural source of light on Earth (p. 74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q188",
+    "qNum": 188,
+    "question": "Green plants use sunlight primarily to:",
+    "options": [
+      "Prepare their food (photosynthesis)",
+      "Create artificial light",
+      "Produce sound vibrations",
+      "Increase soil rusting"
+    ],
+    "answerIndex": 0,
+    "reason": "Plants prepare their food using sunlight energy (p. 74 Do you know?)."
+  },
+  {
+    "id": "c5_science_ch5_6_q189",
+    "qNum": 189,
+    "question": "Compared to sunlight, moonlight is cooler because:",
+    "options": [
+      "The Moon emits ultraviolet cold rays",
+      "Light loses heat when passing through vacuum",
+      "Stars absorb the Moon's heat",
+      "The Moon is a non-luminous reflector rather than a heat-generating star"
+    ],
+    "answerIndex": 3,
+    "reason": "Moonlight is merely reflected sunlight, so it carries negligible heat (pp. 73–74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q190",
+    "qNum": 190,
+    "question": "Find the odd one out among these light sources:",
+    "options": [
+      "Candle",
+      "Energy saver",
+      "Lightning",
+      "Oil lamp"
+    ],
+    "answerIndex": 2,
+    "reason": "Lightning is a natural source of light, whereas oil lamp, candle, and energy saver are artificial (p. 74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q191",
+    "qNum": 191,
+    "question": "Without light energy from the Sun, which biological process in plants would stop first?",
+    "options": [
+      "Water freezing",
+      "Food preparation",
+      "Seed coat hardening",
+      "Root gravity pull"
+    ],
+    "answerIndex": 1,
+    "reason": "Plants depend directly on sunlight energy to prepare food (p. 74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q192",
+    "qNum": 192,
+    "question": "At 300,000 km/s, how far does light travel in 2 seconds in vacuum?",
+    "options": [
+      "600,000 km",
+      "150,000 km",
+      "300,000 km",
+      "900,000 km"
+    ],
+    "answerIndex": 0,
+    "reason": "Distance = 300,000 km/s × 2 s = 600,000 km (p. 74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q193",
+    "qNum": 193,
+    "question": "Which of the following is NOT a natural source of light?",
+    "options": [
+      "Lightning",
+      "Stars",
+      "Firefly",
+      "Burning candle"
+    ],
+    "answerIndex": 3,
+    "reason": "A burning candle is an artificial (man-made) light source (p. 74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q194",
+    "qNum": 194,
+    "question": "The Moon is not a natural source of light. Why does it look bright?",
+    "options": [
+      "Because Earth's city lights illuminate it",
+      "Because it burns hydrogen gas like the Sun",
+      "Because it reflects sunlight towards the Earth",
+      "Because of chemical reactions inside Moon rocks"
+    ],
+    "answerIndex": 2,
+    "reason": "The Moon looks bright because it reflects light falling on it from the Sun (p. 74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q195",
+    "qNum": 195,
+    "question": "Why do a firefly and a few sea fish emit light?",
+    "options": [
+      "Because they reflect moonlight",
+      "Due to some chemical reaction inside their bodies",
+      "Because they store electricity from lightning",
+      "Because they vibrate their wings rapidly"
+    ],
+    "answerIndex": 1,
+    "reason": "A firefly and a few sea fish emit light due to a chemical reaction (p. 75)."
+  },
+  {
+    "id": "c5_science_ch5_6_q196",
+    "qNum": 196,
+    "question": "In Activity 6.2, which of the following groups contains ONLY non-luminous objects?",
+    "options": [
+      "Chair, Moon, human body, and book page",
+      "Oil lamp, energy saver, Moon, and chair",
+      "Book page, firefly, human body, and stars",
+      "Sun, stars, firefly, and candle"
+    ],
+    "answerIndex": 0,
+    "reason": "Chair, Moon, human body, and book page do not emit their own light, so they are non-luminous (p. 75)."
+  },
+  {
+    "id": "c5_science_ch5_6_q197",
+    "qNum": 197,
+    "question": "Light from the Sun reaches Earth after ___ and light reflected from the Moon reaches us in ___. (ETEA CT 2022/2025 & DM 2019/2022)",
+    "options": [
+      "8 hours; 1.5 minutes",
+      "1.5 minutes; 8 seconds",
+      "8 seconds; 1.5 minutes",
+      "8 minutes; 1.5 seconds"
+    ],
+    "answerIndex": 3,
+    "reason": "Sunlight takes 8 minutes to reach Earth; reflected moonlight takes 1.5 seconds (p. 75)."
+  },
+  {
+    "id": "c5_science_ch5_6_q198",
+    "qNum": 198,
+    "question": "Which of the following is a non-luminous object? (ETEA PST Malakand 2022 #35)",
+    "options": [
+      "Sun",
+      "Firefly",
+      "Moon",
+      "Lighted candle"
+    ],
+    "answerIndex": 2,
+    "reason": "The Moon has no light of its own and is non-luminous (pp. 74–75)."
+  },
+  {
+    "id": "c5_science_ch5_6_q199",
+    "qNum": 199,
+    "question": "Which pair of living organisms emits natural light through a chemical reaction?",
+    "options": [
+      "Mosquito and housefly",
+      "Firefly and a few sea fish",
+      "Sheep and cow",
+      "Sparrow and cat"
+    ],
+    "answerIndex": 1,
+    "reason": "Firefly and a few sea fish emit light via a chemical reaction (p. 75)."
+  },
+  {
+    "id": "c5_science_ch5_6_q200",
+    "qNum": 200,
+    "question": "In Activity 6.2, which of the following is a luminous object?",
+    "options": [
+      "Lighted oil lamp",
+      "Human body",
+      "Wooden chair",
+      "Book page"
+    ],
+    "answerIndex": 0,
+    "reason": "A lighted oil lamp emits its own light and is therefore luminous (p. 75)."
+  },
+  {
+    "id": "c5_science_ch5_6_q201",
+    "qNum": 201,
+    "question": "How much time does light reflected from the Moon take to reach the Earth? (ETEA CT Malakand Ph. 2 2025 #53)",
+    "options": [
+      "8 minutes",
+      "15 seconds",
+      "8 seconds",
+      "1.5 seconds"
+    ],
+    "answerIndex": 3,
+    "reason": "Reflected light from the Moon reaches Earth in 1.5 seconds (p. 75)."
+  },
+  {
+    "id": "c5_science_ch5_6_q202",
+    "qNum": 202,
+    "question": "Objects that emit their own light are called:",
+    "options": [
+      "Opaque objects",
+      "Translucent objects",
+      "Luminous objects",
+      "Non-luminous objects"
+    ],
+    "answerIndex": 2,
+    "reason": "Objects that emit their own light are called luminous objects (p. 75)."
+  },
+  {
+    "id": "c5_science_ch5_6_q203",
+    "qNum": 203,
+    "question": "How are we able to see non-luminous objects such as a chair or a book?",
+    "options": [
+      "Sound waves bounce off them into our eyes",
+      "Light from a luminous source strikes them and reflects into our eyes",
+      "They emit faint chemical light in the dark",
+      "Our eyes send out light beams onto them"
+    ],
+    "answerIndex": 1,
+    "reason": "Non-luminous objects become visible when light reflected from them reaches our eyes (p. 75)."
+  },
+  {
+    "id": "c5_science_ch5_6_q204",
+    "qNum": 204,
+    "question": "Sunlight takes approximately how many minutes to reach the Earth? (ETEA DM 2019 #94 & 2022 #53)",
+    "options": [
+      "8 minutes",
+      "1.5 minutes",
+      "80 minutes",
+      "4 minutes"
+    ],
+    "answerIndex": 0,
+    "reason": "Light from the Sun reaches Earth after 8 minutes (p. 75)."
+  },
+  {
+    "id": "c5_science_ch5_6_q205",
+    "qNum": 205,
+    "question": "If the Sun suddenly stopped shining, what would happen to the brightness of the Moon?",
+    "options": [
+      "The Moon would glow for 8 hours on its own",
+      "The Moon would turn into a star",
+      "The Moon would shine even brighter",
+      "The Moon would become dark because it has no light of its own to emit"
+    ],
+    "answerIndex": 3,
+    "reason": "Because the Moon only reflects sunlight, it cannot shine without the Sun (p. 74)."
+  },
+  {
+    "id": "c5_science_ch5_6_q206",
+    "qNum": 206,
+    "question": "The glow of a firefly is an example of a:",
+    "options": [
+      "Translucent mirror effect",
+      "Non-luminous insect reflecting torchlight",
+      "Natural luminous object producing light via chemical reaction",
+      "Artificial electric light source"
+    ],
+    "answerIndex": 2,
+    "reason": "Fireflies are natural luminous organisms that emit light through a chemical reaction (pp. 74–75)."
+  },
+  {
+    "id": "c5_science_ch5_6_q207",
+    "qNum": 207,
+    "question": "Which of the following is NOT a luminous object?",
+    "options": [
+      "Lighted energy saver",
+      "Book page",
+      "Stars",
+      "Burning candle"
+    ],
+    "answerIndex": 1,
+    "reason": "A book page does not emit its own light; it is non-luminous (p. 75)."
+  },
+  {
+    "id": "c5_science_ch5_6_q208",
+    "qNum": 208,
+    "question": "Why does moonlight reach Earth in just 1.5 seconds whereas sunlight takes 8 minutes?",
+    "options": [
+      "Because the Moon is much closer to Earth than the Sun is",
+      "Because sunlight slows down in space",
+      "Because the Moon is bigger than the Sun",
+      "Because moonlight travels faster than sunlight"
+    ],
+    "answerIndex": 0,
+    "reason": "Both travel at 300,000 km/s, so the much shorter distance to the Moon takes only 1.5 seconds (pp. 74– 75)."
+  },
+  {
+    "id": "c5_science_ch5_6_q209",
+    "qNum": 209,
+    "question": "Why can you NOT see a chair inside a completely dark, windowless room?",
+    "options": [
+      "Because air turns opaque without electricity",
+      "Because the chair becomes transparent in the dark",
+      "Because light travels in circles in dark rooms",
+      "Because the chair is non-luminous and there is no light to reflect from it into your eyes"
+    ],
+    "answerIndex": 3,
+    "reason": "Non-luminous objects cannot be seen unless light falls on them and reflects to our eyes (p. 75)."
+  },
+  {
+    "id": "c5_science_ch5_6_q210",
+    "qNum": 210,
+    "question": "In Activity 6.3, when torchlight is shone in a dark room on a glass of water, a glass of milk, and a piece of cardboard, which order correctly matches them?",
+    "options": [
+      "Water = translucent, Milk = opaque, Cardboard = transparent",
+      "Water = opaque, Milk = transparent, Cardboard = translucent",
+      "Water = transparent, Milk = translucent, Cardboard = opaque",
+      "Water = transparent, Milk = opaque, Cardboard = translucent"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 6.3 shows all light passes through water (transparent), partial light through milk (translucent), and none through cardboard (opaque) (p. 76)."
+  },
+  {
+    "id": "c5_science_ch5_6_q211",
+    "qNum": 211,
+    "question": "In Activity 6.4, which group contains ONLY opaque objects?",
+    "options": [
+      "Net curtain, tissue paper, and frosted plastic",
+      "Wooden door, brick wall, and iron sheet",
+      "Glasses, clean plastic bottle, and clear plastic sheet",
+      "Window pane, magnifying glass, and packing tape"
+    ],
+    "answerIndex": 1,
+    "reason": "Wooden door, brick wall, and iron sheet block all light and are opaque (p. 77)."
+  },
+  {
+    "id": "c5_science_ch5_6_q212",
+    "qNum": 212,
+    "question": "Before the invention of the telephone or radio, how did sailors communicate across distances at sea?",
+    "options": [
+      "By using light signals",
+      "By sending paper boats",
+      "By using underwater bells only",
+      "By shouting through cardboard tubes"
+    ],
+    "answerIndex": 0,
+    "reason": "Sailors used light signals for communication before telephone or radio were invented (p. 77)."
+  },
+  {
+    "id": "c5_science_ch5_6_q213",
+    "qNum": 213,
+    "question": "The air atmosphere around us is an example of a:",
+    "options": [
+      "Translucent medium",
+      "Opaque medium",
+      "Luminous object",
+      "Transparent medium"
+    ],
+    "answerIndex": 3,
+    "reason": "Air allows light to pass through completely so we see clearly through it — it is transparent (p. 77)."
+  },
+  {
+    "id": "c5_science_ch5_6_q214",
+    "qNum": 214,
+    "question": "In Exercise Q4.ii (torch test on 9 objects), which three objects are translucent?",
+    "options": [
+      "Geometry box, wooden door, and cardboard",
+      "Clean water, window pane, and cardboard",
+      "Wax paper, kite paper, and tissue paper",
+      "Window pane, clean water, and wooden door"
+    ],
+    "answerIndex": 2,
+    "reason": "Wax paper, kite paper, tissue paper (and thin white cloth/dupatta) allow partial light and are translucent (p. 90)."
+  },
+  {
+    "id": "c5_science_ch5_6_q215",
+    "qNum": 215,
+    "question": "Objects through which light can pass only partially, giving a faint view, are called:",
+    "options": [
+      "Luminous objects",
+      "Translucent objects",
+      "Transparent objects",
+      "Opaque objects"
+    ],
+    "answerIndex": 1,
+    "reason": "Translucent objects allow only some light to pass through them (p. 76)."
+  },
+  {
+    "id": "c5_science_ch5_6_q216",
+    "qNum": 216,
+    "question": "Which of the following from Activity 6.4 is a translucent object?",
+    "options": [
+      "Net curtain",
+      "Brick wall",
+      "Iron sheet",
+      "Magnifying glass"
+    ],
+    "answerIndex": 0,
+    "reason": "Net curtain and tissue paper let partial light pass and are translucent (p. 77)."
+  },
+  {
+    "id": "c5_science_ch5_6_q217",
+    "qNum": 217,
+    "question": "Who historically used light signals for long-distance communication before radio and telephone?",
+    "options": [
+      "Miners",
+      "Bakers",
+      "Farmers",
+      "Sailors"
+    ],
+    "answerIndex": 3,
+    "reason": "Sailors used light signals for communication before telephone or radio (p. 77)."
+  },
+  {
+    "id": "c5_science_ch5_6_q218",
+    "qNum": 218,
+    "question": "Why can we see distant mountains and stars clearly through clean air?",
+    "options": [
+      "Because air bends light into circles",
+      "Because air is luminous",
+      "Because air is transparent and allows light to pass through completely",
+      "Because air is opaque"
+    ],
+    "answerIndex": 2,
+    "reason": "The air atmosphere is transparent (p. 77)."
+  },
+  {
+    "id": "c5_science_ch5_6_q219",
+    "qNum": 219,
+    "question": "Which set lists three correct examples of transparent objects (Exercise Q2.i)?",
+    "options": [
+      "Milk, tissue paper, and wax paper",
+      "Clean water, clear glass, and air",
+      "Wood, brick, and iron sheet",
+      "Cardboard, book, and geometry box"
+    ],
+    "answerIndex": 1,
+    "reason": "Clean water, clear glass (window pane), and air are transparent (pp. 76–77, 89)."
+  },
+  {
+    "id": "c5_science_ch5_6_q220",
+    "qNum": 220,
+    "question": "In Exercise Q4.ii, a geometry box and a wooden door both belong to which category?",
+    "options": [
+      "Opaque",
+      "Translucent",
+      "Luminous",
+      "Transparent"
+    ],
+    "answerIndex": 0,
+    "reason": "Neither a geometry box nor a wooden door lets any light pass through; both are opaque (p. 90)."
+  },
+  {
+    "id": "c5_science_ch5_6_q221",
+    "qNum": 221,
+    "question": "A wooden box blocks light completely because it is: (ETEA CT 2021 #147)",
+    "options": [
+      "Luminous",
+      "Transparent",
+      "Translucent",
+      "Opaque"
+    ],
+    "answerIndex": 3,
+    "reason": "Opaque objects do not allow any light to pass through them (p. 76)."
+  },
+  {
+    "id": "c5_science_ch5_6_q222",
+    "qNum": 222,
+    "question": "Objects through which almost all light passes and we can see clearly across them are called:",
+    "options": [
+      "Translucent objects",
+      "Opaque objects",
+      "Transparent objects",
+      "Reflective objects"
+    ],
+    "answerIndex": 2,
+    "reason": "Transparent objects allow almost all light to pass through clearly (p. 76)."
+  },
+  {
+    "id": "c5_science_ch5_6_q223",
+    "qNum": 223,
+    "question": "How does a glass of milk differ from a glass of clean water when torchlight hits it?",
+    "options": [
+      "Both milk and water are completely opaque",
+      "Milk lets only partial light pass (translucent), whereas clean water lets all light pass (transparent)",
+      "Milk emits its own light while water absorbs light",
+      "Milk lets all light pass, whereas water blocks all light"
+    ],
+    "answerIndex": 1,
+    "reason": "Clean water is transparent and milk is translucent (p. 76)."
+  },
+  {
+    "id": "c5_science_ch5_6_q224",
+    "qNum": 224,
+    "question": "Which one does NOT belong with the other three based on light passage?",
+    "options": [
+      "Iron sheet",
+      "Clear packing tape",
+      "Window pane",
+      "Magnifying glass"
+    ],
+    "answerIndex": 0,
+    "reason": "Iron sheet is opaque; window pane, magnifying glass, and clear packing tape are transparent (p. 77)."
+  },
+  {
+    "id": "c5_science_ch5_6_q225",
+    "qNum": 225,
+    "question": "Sailors' light signals worked over long distances at sea mainly because:",
+    "options": [
+      "Sea water is opaque",
+      "Sound travels faster than light over water",
+      "Light bends around islands",
+      "Air is transparent and light travels fast in a straight line"
+    ],
+    "answerIndex": 3,
+    "reason": "Light travels very fast in straight lines through transparent air (pp. 74, 77–78)."
+  },
+  {
+    "id": "c5_science_ch5_6_q226",
+    "qNum": 226,
+    "question": "If air suddenly became opaque, what would happen on Earth during daytime?",
+    "options": [
+      "Sound would travel at 300,000 km/s",
+      "Shadows would disappear in sunlight",
+      "No sunlight could pass through air to reach our eyes or the ground",
+      "Objects would look sharper and brighter"
+    ],
+    "answerIndex": 2,
+    "reason": "An opaque medium blocks all light from passing through (pp. 76–77)."
+  },
+  {
+    "id": "c5_science_ch5_6_q227",
+    "qNum": 227,
+    "question": "A thin white cloth (dupatta) held in front of a torch lets some light through faintly. It is:",
+    "options": [
+      "Luminous",
+      "Translucent",
+      "Opaque",
+      "Transparent"
+    ],
+    "answerIndex": 1,
+    "reason": "Thin white cloth/dupatta allows partial light to pass, making it translucent (p. 90)."
+  },
+  {
+    "id": "c5_science_ch5_6_q228",
+    "qNum": 228,
+    "question": "How does light travel in air? (ETEA PST Malakand 2022 #60)",
+    "options": [
+      "In a circle",
+      "Along curved path",
+      "Along a straight line",
+      "In dispersed path"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Exercise Q1.i (p. 88): Light travels along a straight line (c)."
+  },
+  {
+    "id": "c5_science_ch5_6_q229",
+    "qNum": 229,
+    "question": "In Activity 6.5, three identical hard cardboards with holes at the same position are placed in front of a lighted candle. When is the candle flame visible through the holes?",
+    "options": [
+      "Only when the candle is placed behind an opaque wall",
+      "When the cardboards are arranged in a circle",
+      "Even when the middle cardboard is moved sideways",
+      "Only when all three holes are in a straight line"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 6.5 proves light travels in a straight line: shifting any cardboard blocks the flame (p. 78)."
+  },
+  {
+    "id": "c5_science_ch5_6_q230",
+    "qNum": 230,
+    "question": "A pinhole camera (Project Q5.i) demonstrates which property of light and forms what kind of image?",
+    "options": [
+      "Light is absorbed by mirrors; it forms no image",
+      "Light travels in circles; it forms an upright image",
+      "Light travels in a straight line; it forms an inverted (upside-down) image",
+      "Sound travels in solids; it forms a loud echo"
+    ],
+    "answerIndex": 2,
+    "reason": "A pinhole camera works on rectilinear (straight-line) propagation of light and forms an inverted image (pp. 78, 90)."
+  },
+  {
+    "id": "c5_science_ch5_6_q231",
+    "qNum": 231,
+    "question": "In Activity 6.5, if you displace the middle cardboard slightly to the left, you cannot see the candle flame because:",
+    "options": [
+      "The candle flame goes out immediately",
+      "Light travels in a straight line and cannot bend around the cardboard",
+      "Air stops carrying light when cardboard moves",
+      "Cardboard becomes transparent when moved"
+    ],
+    "answerIndex": 1,
+    "reason": "Straight-line propagation prevents light from bending through misaligned holes (p. 78)."
+  },
+  {
+    "id": "c5_science_ch5_6_q232",
+    "qNum": 232,
+    "question": "Which experiment in Chapter 6 directly proves that light travels along a straight line?",
+    "options": [
+      "Three aligned cardboards with holes and a lighted candle (Activity 6.5)",
+      "Striking metallic spoons under water (Activity 6.10)",
+      "Ringing a cattle bell at different distances (Activity 6.13)",
+      "Grains jumping on a speaker cone (Activity 6.8)"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 6.5 (three holed cardboards + candle) proves light travels in a straight line (p. 78)."
+  },
+  {
+    "id": "c5_science_ch5_6_q233",
+    "qNum": 233,
+    "question": "Why is the image formed inside a pinhole camera upside down (inverted)?",
+    "options": [
+      "Because the pinhole acts as a sound amplifier",
+      "Because the tracing paper screen bends light upward",
+      "Because gravity pulls the light rays down",
+      "Because light rays from the top and bottom of the object travel in straight lines and cross at the pinhole"
+    ],
+    "answerIndex": 3,
+    "reason": "Straight-line rays cross through the tiny pinhole, inverting the image on the screen (p. 90)."
+  },
+  {
+    "id": "c5_science_ch5_6_q234",
+    "qNum": 234,
+    "question": "Light emerging from a source always travels:",
+    "options": [
+      "In zigzag paths through air",
+      "Only downward towards the ground",
+      "In straight lines in all directions",
+      "Along curved loops around opaque walls"
+    ],
+    "answerIndex": 2,
+    "reason": "Light travels in straight lines from its source (pp. 73, 78, 88)."
+  },
+  {
+    "id": "c5_science_ch5_6_q235",
+    "qNum": 235,
+    "question": "You try to look at a lit bulb through a bent rubber tube and cannot see it. This happens because:",
+    "options": [
+      "Light cannot travel through air",
+      "Light travels only in a straight line",
+      "The bulb is non-luminous",
+      "Rubber is transparent"
+    ],
+    "answerIndex": 1,
+    "reason": "Like shifted cardboards in Activity 6.5, a bent tube blocks straight-line light (p. 78)."
+  },
+  {
+    "id": "c5_science_ch5_6_q236",
+    "qNum": 236,
+    "question": "Which statement about the path of light in air is CORRECT?",
+    "options": [
+      "It moves along a straight line",
+      "It stops after 1 metre",
+      "It moves along a curved path",
+      "It moves in a circular orbit"
+    ],
+    "answerIndex": 0,
+    "reason": "Light travels along a straight line in air (p. 88 Q1.i)."
+  },
+  {
+    "id": "c5_science_ch5_6_q237",
+    "qNum": 237,
+    "question": "In a pinhole camera, what type of material is used for the viewing screen so the inverted image is visible from behind?",
+    "options": [
+      "Opaque iron sheet",
+      "Solid brick tile",
+      "Thick black cardboard",
+      "Translucent material such as wax paper or tracing paper"
+    ],
+    "answerIndex": 3,
+    "reason": "A translucent screen (wax/tracing paper) lets the formed image be viewed from the back (pp. 76, 90)."
+  },
+  {
+    "id": "c5_science_ch5_6_q238",
+    "qNum": 238,
+    "question": "Sunlight entering a dusty room through a small window slit appears as a straight shaft. This directly illustrates:",
+    "options": [
+      "Chemical reaction of dust",
+      "Circular reflection of light",
+      "Straight-line propagation of light",
+      "Sound vibration in air"
+    ],
+    "answerIndex": 2,
+    "reason": "A straight shaft of sunlight demonstrates that light travels in a straight line (p. 78)."
+  },
+  {
+    "id": "c5_science_ch5_6_q239",
+    "qNum": 239,
+    "question": "In Activity 6.6 (hand held between a torch and a wall), which statement about the shadow is TRUE?",
+    "options": [
+      "Distance from the torch has no effect on shadow size",
+      "Moving the hand nearer to the torch makes the shadow bigger, and moving it farther makes the shadow smaller",
+      "Moving the hand nearer to the torch makes the shadow smaller",
+      "The shadow forms on the same side as the torch"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 6.6: Closer to light source = bigger shadow; greater distance = smaller shadow; forms on opposite side (p. 79)."
+  },
+  {
+    "id": "c5_science_ch5_6_q240",
+    "qNum": 240,
+    "question": "According to the 'Point to Ponder!' on page 79, what kind of shadow is formed by a transparent object versus a translucent object?",
+    "options": [
+      "Transparent forms no (dark) shadow; translucent forms a faint shadow",
+      "Transparent forms the darkest shadow; translucent forms no shadow",
+      "Both form pitch-black shadows",
+      "Neither allows any light to pass"
+    ],
+    "answerIndex": 0,
+    "reason": "Transparent objects let all light pass (no dark shadow); translucent objects block some light (faint shadow) (p. 79)."
+  },
+  {
+    "id": "c5_science_ch5_6_q241",
+    "qNum": 241,
+    "question": "At what time of the day is the shadow of an object shortest, and when is it longest?",
+    "options": [
+      "Same length throughout the entire day",
+      "Shortest at sunrise; longest at noon",
+      "Longest at noon; shortest in the morning and evening",
+      "Shortest at noon; longest in the morning and evening"
+    ],
+    "answerIndex": 3,
+    "reason": "When the Sun is overhead at noon, shadows are shortest; in morning and evening, shadows are longest (p. 89 Q2.ii)."
+  },
+  {
+    "id": "c5_science_ch5_6_q242",
+    "qNum": 242,
+    "question": "A dark shadow is formed whenever:",
+    "options": [
+      "Light bends around a solid object",
+      "A transparent glass is placed in front of a torch",
+      "An opaque (non-transparent) object comes in the path of light and blocks it",
+      "Sound waves strike a wall"
+    ],
+    "answerIndex": 2,
+    "reason": "Blocking straight-line light with a non-transparent (opaque) object creates a shadow (p. 79)."
+  },
+  {
+    "id": "c5_science_ch5_6_q243",
+    "qNum": 243,
+    "question": "What happens to the shadow of an irregularly shaped opaque object when you rotate the object in front of a light source?",
+    "options": [
+      "The shadow disappears permanently",
+      "The shape of its shadow changes according to the side facing the light",
+      "The shadow moves to the same side as the light",
+      "The object becomes transparent"
+    ],
+    "answerIndex": 1,
+    "reason": "Because a shadow matches the silhouette facing the light, rotating the object changes its shadow shape (p. 79)."
+  },
+  {
+    "id": "c5_science_ch5_6_q244",
+    "qNum": 244,
+    "question": "If you run in sunlight trying to overtake your own shadow (Exercise Q2.iv), what happens?",
+    "options": [
+      "Your shadow moves with you at the same speed, so you can never beat it",
+      "Your shadow becomes completely transparent",
+      "Your shadow turns into a reflection",
+      "You leave your shadow behind after 10 metres"
+    ],
+    "answerIndex": 0,
+    "reason": "Your body continuously blocks sunlight as you move, so your shadow moves right along with you (p. 89 Q2.iv)."
+  },
+  {
+    "id": "c5_science_ch5_6_q245",
+    "qNum": 245,
+    "question": "Where does an object's shadow ALWAYS form relative to the light source?",
+    "options": [
+      "At a 90° angle regardless of light position",
+      "On the same side as the light source",
+      "Directly above the light source",
+      "In the opposite direction (side) of the light source"
+    ],
+    "answerIndex": 3,
+    "reason": "A shadow is always formed in the opposite direction of the light source (p. 79)."
+  },
+  {
+    "id": "c5_science_ch5_6_q246",
+    "qNum": 246,
+    "question": "Which property of an object is ALWAYS similar to its shadow?",
+    "options": [
+      "Its colour",
+      "Its internal print/details",
+      "Its outline shape",
+      "Its temperature"
+    ],
+    "answerIndex": 2,
+    "reason": "A shadow is similar in shape to the object (though always dark, showing no colour/details) (p. 79)."
+  },
+  {
+    "id": "c5_science_ch5_6_q247",
+    "qNum": 247,
+    "question": "To make the shadow of a toy on a wall SMALLER without moving the torch or wall, you should move the toy:",
+    "options": [
+      "Directly onto the torch bulb",
+      "Farther away from the torch (closer to the wall)",
+      "Out of the room",
+      "Closer to the torch"
+    ],
+    "answerIndex": 1,
+    "reason": "Greater distance from the light source produces a smaller shadow (p. 79)."
+  },
+  {
+    "id": "c5_science_ch5_6_q248",
+    "qNum": 248,
+    "question": "In the morning, when the Sun is in the east, in which direction does a tree's shadow fall?",
+    "options": [
+      "Towards the west (opposite the Sun)",
+      "Towards the north only",
+      "Towards the east",
+      "Directly underneath the tree"
+    ],
+    "answerIndex": 0,
+    "reason": "Shadows always form opposite the light source — east Sun casts a west shadow (p. 79)."
+  },
+  {
+    "id": "c5_science_ch5_6_q249",
+    "qNum": 249,
+    "question": "In the Home Activity on page 79, making a 'flying bird' shape on the wall with your hands works because:",
+    "options": [
+      "Human hands are luminous",
+      "Walls absorb shadows and glow",
+      "Hands are transparent",
+      "Human hands are opaque and block straight-line light to cast a bird-shaped shadow"
+    ],
+    "answerIndex": 3,
+    "reason": "Opaque hands block light and cast a shadow matching their posed shape (p. 79)."
+  },
+  {
+    "id": "c5_science_ch5_6_q250",
+    "qNum": 250,
+    "question": "A student measures a flagpole's shadow at 8:00 AM, 12:30 PM, and 5:00 PM. When will the shadow be shortest?",
+    "options": [
+      "At 5:00 PM",
+      "Equal at all three times",
+      "At 12:30 PM (noon)",
+      "At 8:00 AM"
+    ],
+    "answerIndex": 2,
+    "reason": "Shadows are shortest around noon when the Sun is highest overhead (p. 89 Q2.ii)."
+  },
+  {
+    "id": "c5_science_ch5_6_q251",
+    "qNum": 251,
+    "question": "Which three things are required to form and observe a shadow?",
+    "options": [
+      "A magnet, an iron nail, and a battery",
+      "A light source, an opaque object, and a screen/surface",
+      "A sound source, a mirror, and water",
+      "A transparent glass, a dark room, and air"
+    ],
+    "answerIndex": 1,
+    "reason": "Shadow formation needs a light source, an opaque object to block light, and a surface/screen (p. 79)."
+  },
+  {
+    "id": "c5_science_ch5_6_q252",
+    "qNum": 252,
+    "question": "Which object does reflect maximum light?",
+    "options": [
+      "White paper",
+      "Coloured paper",
+      "Mirror",
+      "Brick wall"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Exercise Q1.ii (p. 88): Mirror reflects maximum light (c)."
+  },
+  {
+    "id": "c5_science_ch5_6_q253",
+    "qNum": 253,
+    "question": "In Activity 6.7, torchlight is directed onto a mirror/shining steel plate and then onto a dull cardboard. What does this prove?",
+    "options": [
+      "More light is reflected from a smooth, shining surface than from a dull surface",
+      "Light passes completely through a steel plate",
+      "Mirrors absorb all light falling on them",
+      "Dull cardboard reflects more light than a mirror"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 6.7 shows smooth shiny surfaces reflect far more light than dull surfaces (p. 80)."
+  },
+  {
+    "id": "c5_science_ch5_6_q254",
+    "qNum": 254,
+    "question": "Why can we see the clear image of a tree or building in the calm water of a lake?",
+    "options": [
+      "Because water bends sound waves into pictures",
+      "Because lake water is opaque like a brick wall",
+      "Because the smooth surface of still water reflects light like a mirror",
+      "Because trees emit their own light underwater"
+    ],
+    "answerIndex": 2,
+    "reason": "Still lake water acts as a smooth shiny surface that reflects light to form an image (p. 80)."
+  },
+  {
+    "id": "c5_science_ch5_6_q255",
+    "qNum": 255,
+    "question": "Which surface produces the brightest reflected spot of torchlight on a nearby wall?",
+    "options": [
+      "Dull cardboard",
+      "Shining steel plate",
+      "Rough brick",
+      "Black cloth"
+    ],
+    "answerIndex": 1,
+    "reason": "A smooth shining steel plate reflects much more light than rough/dull surfaces (p. 80)."
+  },
+  {
+    "id": "c5_science_ch5_6_q256",
+    "qNum": 256,
+    "question": "How are we able to read dark printed letters on a white book page?",
+    "options": [
+      "The white paper reflects light to our eyes while the dark ink absorbs light",
+      "The book page is transparent",
+      "The white paper absorbs all light",
+      "The dark ink emits its own light"
+    ],
+    "answerIndex": 0,
+    "reason": "Contrast comes from white paper reflecting light and dark print absorbing light (p. 80)."
+  },
+  {
+    "id": "c5_science_ch5_6_q257",
+    "qNum": 257,
+    "question": "The bouncing back of light from a non-transparent surface is called:",
+    "options": [
+      "Dissolution of light",
+      "Shadow formation",
+      "Vibration of light",
+      "Reflection of light"
+    ],
+    "answerIndex": 3,
+    "reason": "Reflection of light is defined as the bouncing back of light from a non-transparent surface (p. 80)."
+  },
+  {
+    "id": "c5_science_ch5_6_q258",
+    "qNum": 258,
+    "question": "Compared to a rough dull surface, a smooth shiny surface reflects:",
+    "options": [
+      "Less light",
+      "No light at all",
+      "Much more light",
+      "Only sound waves"
+    ],
+    "answerIndex": 2,
+    "reason": "Smooth shiny surfaces reflect more light than rough dull surfaces (p. 80)."
+  },
+  {
+    "id": "c5_science_ch5_6_q259",
+    "qNum": 259,
+    "question": "Which pair consists ONLY of good reflectors of light?",
+    "options": [
+      "Black charcoal and rough wood",
+      "Mirror and shining steel plate",
+      "Mud wall and dark cloth",
+      "Brick wall and dull cardboard"
+    ],
+    "answerIndex": 1,
+    "reason": "Mirror and shining steel plate are smooth shiny surfaces that reflect maximum light (p. 80)."
+  },
+  {
+    "id": "c5_science_ch5_6_q260",
+    "qNum": 260,
+    "question": "If a breeze creates ripples on a calm lake, why does the reflection of a nearby tree become blurred?",
+    "options": [
+      "Because the water surface is no longer smooth, so light scatters unevenly",
+      "Because light stops travelling in air",
+      "Because the tree stops reflecting sunlight",
+      "Because water turns into a solid"
+    ],
+    "answerIndex": 0,
+    "reason": "Smooth surfaces give clear reflection; rough/rippled surfaces scatter light (p. 80)."
+  },
+  {
+    "id": "c5_science_ch5_6_q261",
+    "qNum": 261,
+    "question": "Which of these four objects reflects the LEAST light?",
+    "options": [
+      "Plane mirror",
+      "Shining steel plate",
+      "Glossy white paper",
+      "Rough brick wall"
+    ],
+    "answerIndex": 3,
+    "reason": "A rough dull brick wall reflects the least light among the choices (pp. 80, 88)."
+  },
+  {
+    "id": "c5_science_ch5_6_q262",
+    "qNum": 262,
+    "question": "Why do we see our face clearly in a bathroom mirror but not in a painted concrete wall?",
+    "options": [
+      "The concrete wall is luminous",
+      "The mirror absorbs all light",
+      "The mirror has a smooth shiny surface that reflects light regularly, while the wall is rough and dull",
+      "The mirror is transparent"
+    ],
+    "answerIndex": 2,
+    "reason": "Smooth shiny surfaces reflect light cleanly to form clear images (p. 80)."
+  },
+  {
+    "id": "c5_science_ch5_6_q263",
+    "qNum": 263,
+    "question": "How can we recognise different persons from their voices without seeing them?",
+    "options": [
+      "Because sound travels faster than light",
+      "Because each person's vocal cords vibrate uniquely, producing a distinctive voice quality",
+      "Because voices travel at different speeds in air",
+      "Because human voices do not involve vibrations"
+    ],
+    "answerIndex": 1,
+    "reason": "Vocal cords in each person's throat produce a distinct sound/voice pattern (pp. 73, 81)."
+  },
+  {
+    "id": "c5_science_ch5_6_q264",
+    "qNum": 264,
+    "question": "In Activity 6.8, grains placed on a horizontally laid speaker jump up and down when music plays. What does this demonstrate?",
+    "options": [
+      "A vibrating object produces sound",
+      "Sound does not need vibrations",
+      "Light causes grains to bounce",
+      "Grains are luminous objects"
+    ],
+    "answerIndex": 0,
+    "reason": "Jumping grains on the vibrating speaker cone prove that a vibrating body produces sound (p. 81)."
+  },
+  {
+    "id": "c5_science_ch5_6_q265",
+    "qNum": 265,
+    "question": "Which parts vibrate to produce sound in a guitar, a drum, and a flute respectively?",
+    "options": [
+      "Membrane (guitar), air column (drum), and strings (flute)",
+      "Handle (guitar), sticks (drum), and metal ring (flute)",
+      "Air column (guitar), strings (drum), and wood (flute)",
+      "Strings (guitar), stretched membrane/skin (drum), and air column (flute)"
+    ],
+    "answerIndex": 3,
+    "reason": "Guitar = vibrating strings; drum = vibrating membrane/skin; flute = vibrating air column (p. 81)."
+  },
+  {
+    "id": "c5_science_ch5_6_q266",
+    "qNum": 266,
+    "question": "What causes the buzzing sound of flies and mosquitoes?",
+    "options": [
+      "Chemical reactions in their tails",
+      "Vibrations of their vocal cords",
+      "Rapid vibrations of their wings",
+      "Rubbing of their eyes"
+    ],
+    "answerIndex": 2,
+    "reason": "The buzzing sound of flies and mosquitoes is caused by vibrations of their wings (p. 82 Do you know?)."
+  },
+  {
+    "id": "c5_science_ch5_6_q267",
+    "qNum": 267,
+    "question": "According to the 'Do you know?' box on page 84, sound is a form of energy that:",
+    "options": [
+      "Travels fastest in a vacuum",
+      "Produces vibrations in the particles of matter",
+      "Only moves through transparent glass",
+      "Converts solids into liquids"
+    ],
+    "answerIndex": 1,
+    "reason": "Sound is a form of energy that produces vibrations in the particles of matter (p. 84)."
+  },
+  {
+    "id": "c5_science_ch5_6_q268",
+    "qNum": 268,
+    "question": "In Project Q5.ii (wooden board, iron nails, and thin steel wires of different lengths), how is sound produced?",
+    "options": [
+      "By plucking the stretched steel wires so they vibrate",
+      "By soaking the wooden board in vinegar",
+      "By sealing the board in a vacuum jar",
+      "By shining a torch onto the iron nails"
+    ],
+    "answerIndex": 0,
+    "reason": "Plucking stretched steel wires of different lengths makes them vibrate and produce musical sounds (p. 90)."
+  },
+  {
+    "id": "c5_science_ch5_6_q269",
+    "qNum": 269,
+    "question": "When you touch your throat while speaking, you feel vibrations coming from your:",
+    "options": [
+      "Eardrum",
+      "Lungs only",
+      "Teeth",
+      "Vocal cords"
+    ],
+    "answerIndex": 3,
+    "reason": "Human voice is produced by vibrating vocal cords in the throat (p. 81)."
+  },
+  {
+    "id": "c5_science_ch5_6_q270",
+    "qNum": 270,
+    "question": "In Activity 6.8, what happens to the grains on the speaker cone as soon as the sound is turned OFF?",
+    "options": [
+      "The grains jump even higher",
+      "The grains melt",
+      "The speaker stops vibrating and the grains stop jumping",
+      "The speaker continues vibrating silently"
+    ],
+    "answerIndex": 2,
+    "reason": "Without vibrations, no sound is produced and the grains come to rest (p. 81)."
+  },
+  {
+    "id": "c5_science_ch5_6_q271",
+    "qNum": 271,
+    "question": "In a flute, sound is produced by the vibration of:",
+    "options": [
+      "Animal skin membrane",
+      "An air column inside the pipe",
+      "Wooden keys",
+      "Stretched metal strings"
+    ],
+    "answerIndex": 1,
+    "reason": "Blowing into a flute vibrates the air column inside it (pp. 81, 84)."
+  },
+  {
+    "id": "c5_science_ch5_6_q272",
+    "qNum": 272,
+    "question": "Which insects are specifically named on page 82 for producing buzzing sound by vibrating their wings?",
+    "options": [
+      "Flies and mosquitoes",
+      "Fireflies and fish",
+      "Ants and spiders",
+      "Butterflies and snails"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 82 explicitly names flies and mosquitoes (p. 82 Do you know?)."
+  },
+  {
+    "id": "c5_science_ch5_6_q273",
+    "qNum": 273,
+    "question": "In the Quick Quiz on page 84, plucking a metal string produces sound by vibrating the string, while blowing a pipe produces sound by vibrating:",
+    "options": [
+      "The outer paint",
+      "A speaker magnet",
+      "The floor",
+      "The air inside the pipe"
+    ],
+    "answerIndex": 3,
+    "reason": "Plucking vibrates the string; blowing a pipe vibrates the enclosed air column (p. 84)."
+  },
+  {
+    "id": "c5_science_ch5_6_q274",
+    "qNum": 274,
+    "question": "Every sound is produced by a:",
+    "options": [
+      "Transparent liquid",
+      "Non-luminous mirror",
+      "Vibrating body",
+      "Stationary shadow"
+    ],
+    "answerIndex": 2,
+    "reason": "A vibrating object always produces sound (pp. 81, 88 Key Point 9)."
+  },
+  {
+    "id": "c5_science_ch5_6_q275",
+    "qNum": 275,
+    "question": "When a person speaks louder, the vibrations of their vocal cords become:",
+    "options": [
+      "Silent",
+      "Stronger (larger)",
+      "Completely zero",
+      "Slower than light"
+    ],
+    "answerIndex": 1,
+    "reason": "Louder sounds correspond to stronger vibrations of the vocal cords (pp. 81, 84)."
+  },
+  {
+    "id": "c5_science_ch5_6_q276",
+    "qNum": 276,
+    "question": "If you place rice grains on top of a drum and hit the drum skin with a stick, the rice grains bounce because:",
+    "options": [
+      "The drum skin vibrates while producing sound",
+      "The stick magnetises the rice",
+      "Air turns into solid under the rice",
+      "Sound pulls rice downward"
+    ],
+    "answerIndex": 0,
+    "reason": "Just like grains on a speaker cone (Activity 6.8), a vibrating drum membrane makes grains bounce (p. 81)."
+  },
+  {
+    "id": "c5_science_ch5_6_q277",
+    "qNum": 277,
+    "question": "Which instrument does NOT use vibrating strings to produce sound?",
+    "options": [
+      "Violin",
+      "Wired board (Project Q5.ii)",
+      "Guitar",
+      "Flute"
+    ],
+    "answerIndex": 3,
+    "reason": "A flute produces sound by vibrating an air column, not strings (p. 81)."
+  },
+  {
+    "id": "c5_science_ch5_6_q278",
+    "qNum": 278,
+    "question": "Why do we NOT hear a buzzing sound from a mosquito when it is resting motionless on a wall?",
+    "options": [
+      "Because air stops moving near walls",
+      "Because walls absorb all mosquito sound",
+      "Because its wings are not vibrating",
+      "Because mosquitoes only buzz in vacuum"
+    ],
+    "answerIndex": 2,
+    "reason": "No wing vibration means no buzzing sound (pp. 81– 82)."
+  },
+  {
+    "id": "c5_science_ch5_6_q279",
+    "qNum": 279,
+    "question": "If you hold a ringing school bell tightly with your hand, the sound stops immediately because:",
+    "options": [
+      "Your hand makes the bell transparent",
+      "Your hand stops the bell from vibrating",
+      "Air around the bell turns into vacuum",
+      "Metal loses its mass when touched"
+    ],
+    "answerIndex": 1,
+    "reason": "Stopping the vibration of a body immediately stops sound production (pp. 81, 84)."
+  },
+  {
+    "id": "c5_science_ch5_6_q280",
+    "qNum": 280,
+    "question": "In Activity 6.9, when you place one ear on a wooden table and a friend gently taps the other end, you hear the tapping clearly. This proves:",
+    "options": [
+      "Sound passes through solid objects",
+      "Wood reflects light better than mirrors",
+      "Sound cannot travel through solids",
+      "Sound can travel only through air"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 6.9 proves that sound travels through solid objects such as a wooden table (p. 82)."
+  },
+  {
+    "id": "c5_science_ch5_6_q281",
+    "qNum": 281,
+    "question": "In Activity 6.10, placing a cut plastic bottle in a tub of water and striking two metallic spoons underwater proves that:",
+    "options": [
+      "Water is a vacuum",
+      "Sound stops completely inside water",
+      "Spoons do not vibrate underwater",
+      "Sound can travel through water (liquids)"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 6.10 demonstrates that sound travels through liquids/water (p. 82)."
+  },
+  {
+    "id": "c5_science_ch5_6_q282",
+    "qNum": 282,
+    "question": "Huge explosions occur constantly on the Sun, yet we cannot hear them on Earth because:",
+    "options": [
+      "The Sun is too hot to produce sound",
+      "Sunlight cancels out all sound waves",
+      "There is vacuum (no air/material medium) in space between the Sun and Earth",
+      "Earth's atmosphere blocks sound from entering"
+    ],
+    "answerIndex": 2,
+    "reason": "Sound requires a material medium; space is a vacuum with no particles to carry sound (pp. 82–83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q283",
+    "qNum": 283,
+    "question": "According to the 'Do you know?' box on page 83, why can sound NOT pass through space?",
+    "options": [
+      "Because space is too cold",
+      "Because there are no particles in space, and a material medium is necessary for propagation of sound",
+      "Because gravity pulls sound back to the Sun",
+      "Because space is too dark"
+    ],
+    "answerIndex": 1,
+    "reason": "No particles exist in space; a material medium is necessary for the propagation of sound (p. 83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q284",
+    "qNum": 284,
+    "question": "How do astronauts talk to one another on the Moon where there is no air?",
+    "options": [
+      "By using a wireless radio system attached to their dresses (spacesuits)",
+      "By ringing a loud cattle bell",
+      "By shouting very loudly",
+      "By tapping metallic spoons in water"
+    ],
+    "answerIndex": 0,
+    "reason": "Because there is no air on the Moon, astronauts communicate via wireless radio systems attached to their suits (p. 87)."
+  },
+  {
+    "id": "c5_science_ch5_6_q285",
+    "qNum": 285,
+    "question": "In Activity 6.9, if you lift your ear off the table while your friend taps very softly, the sound becomes much fainter because:",
+    "options": [
+      "Air is a vacuum",
+      "Tapping stops vibrating the table",
+      "Your ear cannot hear through gases",
+      "Solid wood transmits sound much better and faster than air"
+    ],
+    "answerIndex": 3,
+    "reason": "Sound travels much faster and more clearly through solids than through air (pp. 82–83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q286",
+    "qNum": 286,
+    "question": "Swimmers underwater can hear a whistle or splash above/inside the pool because:",
+    "options": [
+      "Light converts into sound underwater",
+      "Swimmers hear through their eyes",
+      "Sound can travel through liquids (water)",
+      "Water creates a vacuum"
+    ],
+    "answerIndex": 2,
+    "reason": "Sound propagates readily through water (Activity 6.10, p. 82)."
+  },
+  {
+    "id": "c5_science_ch5_6_q287",
+    "qNum": 287,
+    "question": "What is the speed of sound in a vacuum? (ETEA PET CBT 2025 C8)",
+    "options": [
+      "300,000 km/s",
+      "Zero (sound cannot travel in vacuum)",
+      "340 m/s",
+      "1500 m/s"
+    ],
+    "answerIndex": 1,
+    "reason": "Sound requires a material medium, so its speed in a vacuum is zero (p. 83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q288",
+    "qNum": 288,
+    "question": "Through which states of matter can sound travel?",
+    "options": [
+      "Solids, liquids, and gases",
+      "Only gases",
+      "Only vacuum and gases",
+      "Only solids and vacuum"
+    ],
+    "answerIndex": 0,
+    "reason": "Sound can travel through all three material media: solids, liquids, and gases, but not vacuum (pp. 82–83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q289",
+    "qNum": 289,
+    "question": "Which statement correctly compares light and sound in outer space (vacuum)?",
+    "options": [
+      "Both light and sound travel at 340 m/s in vacuum",
+      "Neither light nor sound can travel through vacuum",
+      "Sound can travel through vacuum, but light cannot",
+      "Light can travel through vacuum, but sound cannot"
+    ],
+    "answerIndex": 3,
+    "reason": "Sunlight crosses space (vacuum) to reach Earth, whereas sound cannot travel through vacuum (pp. 74, 82–83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q290",
+    "qNum": 290,
+    "question": "A toy 'string telephone' made of two paper cups joined by a tight string works because:",
+    "options": [
+      "String creates a vacuum",
+      "Air inside the string carries light",
+      "Sound vibrations travel through the solid string from one cup to the other",
+      "The cups are luminous"
+    ],
+    "answerIndex": 2,
+    "reason": "Sound travels efficiently through solid materials like a taut string or wooden table (p. 82)."
+  },
+  {
+    "id": "c5_science_ch5_6_q291",
+    "qNum": 291,
+    "question": "In Activity 6.10, why is the bottom of the plastic bottle cut off and placed in water with your ear at the open top?",
+    "options": [
+      "To freeze the water around the spoons",
+      "To act as a listening tube that channels underwater spoon sounds directly to your ear",
+      "To make the spoons float",
+      "To block all sound from entering the ear"
+    ],
+    "answerIndex": 1,
+    "reason": "The cut bottle lets you listen directly to sound travelling through water without putting your ear in water (p. 82)."
+  },
+  {
+    "id": "c5_science_ch5_6_q292",
+    "qNum": 292,
+    "question": "If an electric bell is ringing inside a sealed glass jar and all air is pumped out to create a vacuum, what happens?",
+    "options": [
+      "You can see the hammer striking, but you cannot hear any sound",
+      "You can neither see nor hear the bell",
+      "The sound speeds up to 5000 m/s",
+      "You hear the bell much louder"
+    ],
+    "answerIndex": 0,
+    "reason": "Light passes through vacuum so you see the bell, but sound needs air/medium so you hear nothing (p. 83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q293",
+    "qNum": 293,
+    "question": "Two astronauts standing 2 metres apart on the Moon clap their hands. Why do they hear nothing directly?",
+    "options": [
+      "Because spacesuits are transparent",
+      "Because Moon gravity stops hands from clapping",
+      "Because moonlight cancels sound",
+      "Because the Moon has no air (atmosphere) to carry sound vibrations"
+    ],
+    "answerIndex": 3,
+    "reason": "With no air on the Moon, sound waves cannot travel between astronauts (p. 87)."
+  },
+  {
+    "id": "c5_science_ch5_6_q294",
+    "qNum": 294,
+    "question": "Speed of sound is maximum in: (ETEA CT Mardan 2022 #66)",
+    "options": [
+      "a metal wire",
+      "air",
+      "water",
+      "vacuum"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Exercise Q1.iii (p. 89): Speed of sound is maximum in a metal wire (a) — a solid."
+  },
+  {
+    "id": "c5_science_ch5_6_q295",
+    "qNum": 295,
+    "question": "When water comes in the way of sound travelling through air:",
+    "options": [
+      "sound will stop",
+      "sound will slow down",
+      "sound will become fast",
+      "no effect on the speed of sound"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Exercise Q1.v (p. 89): Sound travels faster in water (1500 m/s) than in air (340 m/s), so it will become fast (c)."
+  },
+  {
+    "id": "c5_science_ch5_6_q296",
+    "qNum": 296,
+    "question": "In Activity 6.11, when a friend taps one end of a long iron fence and you put your ear near the other end, you hear TWO sounds. Why?",
+    "options": [
+      "The first sound arrives faster through the iron fence, and the second arrives later through air",
+      "Iron blocks sound completely so you hear it twice in air",
+      "The first sound arrives through air, and the second arrives through iron",
+      "The fence creates an echo from the clouds"
+    ],
+    "answerIndex": 0,
+    "reason": "Sound travels ~15× faster in iron (5000 m/s) than in air (340 m/s), so two distinct sounds are heard (p. 83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q297",
+    "qNum": 297,
+    "question": "What is the speed of sound in water according to the Grade 5 textbook table? (ETEA PET 27-04-2025 #49)",
+    "options": [
+      "340 m/s",
+      "5000 m/s",
+      "300,000 km/s",
+      "1500 m/s"
+    ],
+    "answerIndex": 3,
+    "reason": "Textbook table (p. 83): Air = 340 m/s, Water = 1500 m/s, Iron = 5000 m/s."
+  },
+  {
+    "id": "c5_science_ch5_6_q298",
+    "qNum": 298,
+    "question": "During a thunderstorm, why do we see the flash of lightning first and hear the sound of thunder a few seconds later?",
+    "options": [
+      "Because sound travels faster than light",
+      "Because clouds absorb lightning",
+      "Because light travels much faster (300,000 km/s) than sound in air (340 m/s)",
+      "Because thunder is produced several seconds after lightning"
+    ],
+    "answerIndex": 2,
+    "reason": "Both occur simultaneously, but light (300,000 km/s) reaches our eyes far ahead of sound (340 m/s) (p. 89 Q3.iii)."
+  },
+  {
+    "id": "c5_science_ch5_6_q299",
+    "qNum": 299,
+    "question": "In ancient times, why did soldiers put their ears to the ground to detect approaching enemy horse chariots?",
+    "options": [
+      "Because ground makes light signals",
+      "Because sound travels much faster through the solid ground than through air",
+      "Because horses make no sound in air",
+      "Because air blocks hoof sounds"
+    ],
+    "answerIndex": 1,
+    "reason": "Solid ground carries sound vibrations much faster and farther than air (p. 83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q300",
+    "qNum": 300,
+    "question": "According to the textbook table on page 83, what are the speeds of sound in Air, Water, and Iron respectively?",
+    "options": [
+      "340 m/s, 1500 m/s, and 5000 m/s",
+      "5000 m/s, 1500 m/s, and 340 m/s",
+      "1500 m/s, 340 m/s, and 5000 m/s",
+      "340 m/s, 5000 m/s, and 1500 m/s"
+    ],
+    "answerIndex": 0,
+    "reason": "Air = 340 m/s; Water = 1500 m/s; Iron = 5000 m/s (p. 83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q301",
+    "qNum": 301,
+    "question": "Which travels faster in air: a flash of lightning or a clap of thunder?",
+    "options": [
+      "Both travel at 340 m/s",
+      "Both travel at 1500 m/s",
+      "Clap of thunder (sound)",
+      "Flash of lightning (light)"
+    ],
+    "answerIndex": 3,
+    "reason": "Lightning (light, 300,000 km/s) is vastly faster than thunder (sound, 340 m/s) (pp. 74, 83, 89)."
+  },
+  {
+    "id": "c5_science_ch5_6_q302",
+    "qNum": 302,
+    "question": "Arrange the speed of sound in decreasing order (fastest to slowest):",
+    "options": [
+      "Vacuum > Gases > Solids",
+      "Gases > Liquids > Solids",
+      "Solids > Liquids > Gases",
+      "Liquids > Solids > Gases"
+    ],
+    "answerIndex": 2,
+    "reason": "Sound travels fastest in solids, slower in liquids, and slowest in gases (p. 83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q303",
+    "qNum": 303,
+    "question": "Approximately how many times faster does sound travel in water than in air?",
+    "options": [
+      "About 15 times faster",
+      "About 5 times faster",
+      "About 2 times faster",
+      "About 50 times faster"
+    ],
+    "answerIndex": 1,
+    "reason": "1500 ÷ 340 ≈ 4.4–5 times faster in water than in air (p. 83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q304",
+    "qNum": 304,
+    "question": "Approximately how many times faster does sound travel in iron than in air?",
+    "options": [
+      "About 15 times faster",
+      "About 3 times faster",
+      "About 100 times faster",
+      "About 5 times faster"
+    ],
+    "answerIndex": 0,
+    "reason": "5000 ÷ 340 ≈ 14.7 ≈ 15 times faster in iron than in air (p. 83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q305",
+    "qNum": 305,
+    "question": "Sound travels faster in ___ than in gases, but slower than in solids. (ETEA PST Hazara 2022 #15)",
+    "options": [
+      "Shadows",
+      "Vacuum",
+      "Empty space",
+      "Liquids"
+    ],
+    "answerIndex": 3,
+    "reason": "Speed of sound in liquids (e.g., water 1500 m/s) lies between gases (340 m/s) and solids (5000 m/s) (p. 83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q306",
+    "qNum": 306,
+    "question": "If a worker strikes a long railway track with a hammer 1 km away, a listener with one ear near the rail hears:",
+    "options": [
+      "The air sound first, followed by the rail sound",
+      "Only the air sound",
+      "The rail sound first, followed shortly by the sound through air",
+      "No sound at all"
+    ],
+    "answerIndex": 2,
+    "reason": "Sound travels ~15× faster through the steel/iron rail than through air (p. 83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q307",
+    "qNum": 307,
+    "question": "In 2 seconds, how far does sound travel in air (at 340 m/s)?",
+    "options": [
+      "3000 metres",
+      "680 metres",
+      "10,000 metres",
+      "170 metres"
+    ],
+    "answerIndex": 1,
+    "reason": "Distance = 340 m/s × 2 s = 680 m (p. 83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q308",
+    "qNum": 308,
+    "question": "When sound passes from iron into air, its speed:",
+    "options": [
+      "Decreases sharply (from 5000 m/s to 340 m/s)",
+      "Becomes 300,000 km/s",
+      "Increases sharply",
+      "Remains 5000 m/s"
+    ],
+    "answerIndex": 0,
+    "reason": "Moving from a solid (iron) to a gas (air) reduces sound speed dramatically (p. 83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q309",
+    "qNum": 309,
+    "question": "If you hear thunder 3 seconds after seeing a lightning flash, approximately how far away was the lightning?",
+    "options": [
+      "About 34 metres",
+      "About 15,000 metres",
+      "About 900,000 km",
+      "About 1,020 metres (≈ 1 km)"
+    ],
+    "answerIndex": 3,
+    "reason": "Distance ≈ 340 m/s × 3 s = 1,020 m (≈ 1 km) (p. 83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q310",
+    "qNum": 310,
+    "question": "Why does sound travel fastest in solids like iron compared to liquids and gases?",
+    "options": [
+      "Because solids are transparent",
+      "Because solids contain vacuum pockets",
+      "Because particles in solids are packed very closely together, passing vibrations rapidly",
+      "Because solids have no particles"
+    ],
+    "answerIndex": 2,
+    "reason": "Closely packed particles in solids transfer sound vibrations much faster (pp. 83–84)."
+  },
+  {
+    "id": "c5_science_ch5_6_q311",
+    "qNum": 311,
+    "question": "In Activity 6.12, which group consists ONLY of loud (high-intensity) sounds?",
+    "options": [
+      "Cat purring, falling leaf, and soft breeze",
+      "Lion's roar, fighter jet, and thunder",
+      "Sparrow chirping, cat meowing, and rustling leaves",
+      "Whispering, ticking watch, and sparrow"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 6.12 contrasts low sounds (sparrow, cat) with loud high-intensity sounds (lion, fighter jet, thunder) (p. 84)."
+  },
+  {
+    "id": "c5_science_ch5_6_q312",
+    "qNum": 312,
+    "question": "In Activity 6.13 (ringing a cattle bell inside the room, outside the door, and farther away), what do we conclude?",
+    "options": [
+      "The intensity of sound decreases with an increase in distance from its source",
+      "The intensity of sound increases as distance increases",
+      "Distance has no effect on sound intensity",
+      "Sound travels faster when louder"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 6.13 proves that sound intensity decreases as distance from the source increases (p. 85)."
+  },
+  {
+    "id": "c5_science_ch5_6_q313",
+    "qNum": 313,
+    "question": "As a whistle-blowing train moves farther away from a station (Exercise Q2.v), what happens to the sound you hear?",
+    "options": [
+      "Its speed drops to zero immediately",
+      "It turns into light waves",
+      "Its intensity increases and it becomes louder",
+      "Its intensity decreases and it becomes fainter"
+    ],
+    "answerIndex": 3,
+    "reason": "Greater distance from the moving train decreases the sound intensity reaching your ears (pp. 85, 89)."
+  },
+  {
+    "id": "c5_science_ch5_6_q314",
+    "qNum": 314,
+    "question": "Why does a hare or a rat raise its ears when it senses danger (Exercise Q3.i)?",
+    "options": [
+      "To decrease its body weight",
+      "To reflect sunlight into its eyes",
+      "To collect more sound waves and detect the direction of the approaching sound",
+      "To block all sound from entering"
+    ],
+    "answerIndex": 2,
+    "reason": "Raising and turning ears helps animals gather more sound waves and pinpoint danger (p. 89 Q3.i)."
+  },
+  {
+    "id": "c5_science_ch5_6_q315",
+    "qNum": 315,
+    "question": "According to Exercise Q4.i (Investigate), animals such as frogs, locusts, and fish:",
+    "options": [
+      "Are completely deaf to all vibrations",
+      "Can detect sound vibrations even though they lack outer ear flaps like mammals",
+      "Hear only through their lungs",
+      "Produce light instead of hearing sound"
+    ],
+    "answerIndex": 1,
+    "reason": "Frogs (tympanum), locusts (tympanal organs), and fish (inner ear/lateral line) detect sound without external ear pinnae (p. 90)."
+  },
+  {
+    "id": "c5_science_ch5_6_q316",
+    "qNum": 316,
+    "question": "The intensity of a sound is directly related to its:",
+    "options": [
+      "Loudness",
+      "Transparency",
+      "Mass",
+      "Colour"
+    ],
+    "answerIndex": 0,
+    "reason": "Loud sounds have high intensity; low/soft sounds have low intensity (p. 84)."
+  },
+  {
+    "id": "c5_science_ch5_6_q317",
+    "qNum": 317,
+    "question": "If you walk closer to a ringing school bell, the intensity of sound reaching your ears:",
+    "options": [
+      "Stays unchanged",
+      "Decreases",
+      "Becomes zero",
+      "Increases"
+    ],
+    "answerIndex": 3,
+    "reason": "Decreasing distance from a sound source increases the sound intensity heard (p. 85)."
+  },
+  {
+    "id": "c5_science_ch5_6_q318",
+    "qNum": 318,
+    "question": "Cupping your hand behind your ear to hear a faint whisper works on the same principle as:",
+    "options": [
+      "A mirror reflecting sunlight",
+      "An opaque cardboard casting a shadow",
+      "A hare raising its ears to collect more sound waves",
+      "A candle melting wax"
+    ],
+    "answerIndex": 2,
+    "reason": "Both increase the surface area collecting sound waves into the ear (p. 89 Q3.i)."
+  },
+  {
+    "id": "c5_science_ch5_6_q319",
+    "qNum": 319,
+    "question": "Which statement correctly describes the relationship between sound intensity and distance?",
+    "options": [
+      "Sound intensity is always highest 1 km away",
+      "As distance from the source increases, sound intensity decreases",
+      "Sound intensity does not depend on distance",
+      "As distance from the source increases, sound intensity increases"
+    ],
+    "answerIndex": 1,
+    "reason": "Intensity of sound decreases with increase of distance from its source (p. 85, p. 88 Key Point 11)."
+  },
+  {
+    "id": "c5_science_ch5_6_q320",
+    "qNum": 320,
+    "question": "Which of the following produces the LOWEST intensity sound?",
+    "options": [
+      "Chirping of a sparrow",
+      "Clap of thunder",
+      "Roar of a lion",
+      "Take-off of a fighter jet"
+    ],
+    "answerIndex": 0,
+    "reason": "A sparrow's chirp is a low-intensity sound compared to a lion, jet, or thunder (p. 84)."
+  },
+  {
+    "id": "c5_science_ch5_6_q321",
+    "qNum": 321,
+    "question": "Three students sit at 2 m, 10 m, and 25 m from a loudspeaker. Who hears the sound with the GREATEST intensity?",
+    "options": [
+      "The student at 10 m",
+      "The student at 25 m",
+      "All hear equal intensity",
+      "The student at 2 m"
+    ],
+    "answerIndex": 3,
+    "reason": "Smallest distance from the source gives the greatest sound intensity (p. 85)."
+  },
+  {
+    "id": "c5_science_ch5_6_q322",
+    "qNum": 322,
+    "question": "When an ambulance siren approaches you from a distance, the intensity of the siren:",
+    "options": [
+      "Remains zero until it stops",
+      "Becomes faintest right next to you",
+      "Gradually increases as the distance decreases",
+      "Gradually decreases"
+    ],
+    "answerIndex": 2,
+    "reason": "Approaching reduces distance, so sound intensity increases (p. 85)."
+  },
+  {
+    "id": "c5_science_ch5_6_q323",
+    "qNum": 323,
+    "question": "How can non-luminous pieces of wood or charcoal be made luminous (Exercise Q3.ii)?",
+    "options": [
+      "By painting them dull grey",
+      "By burning them so they glow and emit light",
+      "By soaking them in cold water",
+      "By putting them in a dark cupboard"
+    ],
+    "answerIndex": 1,
+    "reason": "Burning wood or charcoal causes them to emit their own light, making them luminous (p. 89 Q3.ii)."
+  },
+  {
+    "id": "c5_science_ch5_6_q324",
+    "qNum": 324,
+    "question": "Striking a drum harder instead of gently increases the sound's:",
+    "options": [
+      "Intensity (loudness)",
+      "Speed in vacuum",
+      "Transparency",
+      "Temperature only"
+    ],
+    "answerIndex": 0,
+    "reason": "Harder strikes produce stronger vibrations and higher sound intensity (pp. 81, 84)."
+  },
+  {
+    "id": "c5_science_ch5_6_q325",
+    "qNum": 325,
+    "question": "Which of the following sounds is called noise?",
+    "options": [
+      "Sound of a flute",
+      "Rustling of leaves",
+      "Pressure horn",
+      "Chirping of birds"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Exercise Q1.iv (p. 89): Pressure horn is noise (c)."
+  },
+  {
+    "id": "c5_science_ch5_6_q326",
+    "qNum": 326,
+    "question": "What are pleasant and unpleasant sounds?",
+    "options": [
+      "Pleasant sounds come only from machines; unpleasant sounds come only from birds",
+      "Pleasant sounds are always louder than 100 dB; unpleasant sounds are silent",
+      "Pleasant sounds feel good to our ears (e.g., birds, music); unpleasant harsh/irritant sounds are noise (e.g., horns, machines)",
+      "Pleasant sounds travel in vacuum; unpleasant sounds travel in solids"
+    ],
+    "answerIndex": 2,
+    "reason": "Pleasant sounds feel good to the ears; harsh/irritant unpleasant sounds are called noise (pp. 73, 81, 85)."
+  },
+  {
+    "id": "c5_science_ch5_6_q327",
+    "qNum": 327,
+    "question": "In Activity 6.14, which pair of pictures represents PLEASANT sounds?",
+    "options": [
+      "Tractor and barking dog",
+      "Chirping bird and harmonium",
+      "Braying donkey and heavy traffic",
+      "Pressure horn and dragging chair"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 6.14 classifies bird and harmonium as pleasant; tractor, donkey, barking dog, and traffic as unpleasant (p. 85)."
+  },
+  {
+    "id": "c5_science_ch5_6_q328",
+    "qNum": 328,
+    "question": "According to page 86, noise pollution can damage human hearing and also harm which two body systems, causing headaches and high blood pressure?",
+    "options": [
+      "Nail and skin systems",
+      "Photosynthetic and root systems",
+      "Skeletal and hair systems",
+      "Digestive and nervous systems"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 86 lists damage to hearing, digestive and nervous systems, headaches, high blood pressure, sleeplessness, fatigue, and anxiety."
+  },
+  {
+    "id": "c5_science_ch5_6_q329",
+    "qNum": 329,
+    "question": "According to the 'Do you know?' box on page 86, how does noise pollution affect farm animals?",
+    "options": [
+      "It has no effect on animals at all",
+      "It makes cows give more milk",
+      "It speeds up the growth of hens",
+      "It disrupts the growth of sheep and hens, and causes cows to give less milk"
+    ],
+    "answerIndex": 3,
+    "reason": "Noise pollution disrupts the growth of sheep and hens and reduces milk production in cows (p. 86 Do you know?)."
+  },
+  {
+    "id": "c5_science_ch5_6_q330",
+    "qNum": 330,
+    "question": "Which of the following is a pleasant sound?",
+    "options": [
+      "Pressure horn of a bus",
+      "Dragging a heavy chair on a floor",
+      "Chirping of birds",
+      "Roaring tractor engine"
+    ],
+    "answerIndex": 2,
+    "reason": "Chirping of birds is pleasant; pressure horn, dragging chair, and tractor are noise (pp. 81, 85)."
+  },
+  {
+    "id": "c5_science_ch5_6_q331",
+    "qNum": 331,
+    "question": "Dragging a chair across the floor and blowing pressure horns of wagons and buses are textbook examples of:",
+    "options": [
+      "Natural light sources",
+      "Noise (unpleasant sounds)",
+      "Transparent vibrations",
+      "Pleasant musical sounds"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 85 specifically cites dragging a chair and pressure horns of wagons/buses as noise."
+  },
+  {
+    "id": "c5_science_ch5_6_q332",
+    "qNum": 332,
+    "question": "Which international organization's safe noise limits are mentioned on page 86 as being exceeded in our cities?",
+    "options": [
+      "United Nations",
+      "Olympic Committee",
+      "World Cricket Council",
+      "International Space Agency"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 86 states that noise pollution in cities has exceeded the safe limits set by the United Nations."
+  },
+  {
+    "id": "c5_science_ch5_6_q333",
+    "qNum": 333,
+    "question": "In Exercise Q3.iv (5 pictures: parrots, lightning/thunder, guitar, singer, pressure horn), which two are UNPLEASANT sounds?",
+    "options": [
+      "Parrots and guitar",
+      "Guitar and singer",
+      "Parrots and singer",
+      "Lightning/thunder and pressure horn"
+    ],
+    "answerIndex": 3,
+    "reason": "Parrots, guitar, and singer are pleasant; thunder and pressure horn are unpleasant (p. 90 Q3.iv)."
+  },
+  {
+    "id": "c5_science_ch5_6_q334",
+    "qNum": 334,
+    "question": "Harsh, loud, and irritant unpleasant sounds that disturb people are called:",
+    "options": [
+      "Reflection",
+      "Luminosity",
+      "Noise",
+      "Echo"
+    ],
+    "answerIndex": 2,
+    "reason": "Unpleasant, harsh, and irritant sounds are called noise (p. 85)."
+  },
+  {
+    "id": "c5_science_ch5_6_q335",
+    "qNum": 335,
+    "question": "Which of the following is NOT listed as a harmful effect of noise pollution on page 86?",
+    "options": [
+      "Interference with conversation and thinking",
+      "Improved concentration during study",
+      "Headaches and high blood pressure",
+      "Sleeplessness, fatigue, and anxiety"
+    ],
+    "answerIndex": 1,
+    "reason": "Noise REDUCES concentration and disturbs study — it never improves concentration (p. 86)."
+  },
+  {
+    "id": "c5_science_ch5_6_q336",
+    "qNum": 336,
+    "question": "Find the odd one out based on pleasant vs. unpleasant sounds:",
+    "options": [
+      "Harmonium music",
+      "Pressure horn",
+      "Heavy traffic",
+      "Barking dog"
+    ],
+    "answerIndex": 0,
+    "reason": "Harmonium music is pleasant; pressure horn, heavy traffic, and barking dog are unpleasant (p. 85)."
+  },
+  {
+    "id": "c5_science_ch5_6_q337",
+    "qNum": 337,
+    "question": "Which of the following is NOT an example of noise?",
+    "options": [
+      "Loud factory machinery",
+      "Dragging a metal chair",
+      "Pressure horn of a bus",
+      "Rustling of leaves"
+    ],
+    "answerIndex": 3,
+    "reason": "Rustling of leaves is a soft, pleasant natural sound (p. 89 Q1.iv)."
+  },
+  {
+    "id": "c5_science_ch5_6_q338",
+    "qNum": 338,
+    "question": "A dairy farmer builds a noisy stone-crushing factory next to his cow shed. Based on page 86, what is a likely effect on his cows?",
+    "options": [
+      "The cows will grow faster",
+      "The cows will double their milk output",
+      "The cows will give less milk",
+      "The cows will become luminous"
+    ],
+    "answerIndex": 2,
+    "reason": "Noise pollution causes cows to give less milk (p. 86 Do you know?)."
+  },
+  {
+    "id": "c5_science_ch5_6_q339",
+    "qNum": 339,
+    "question": "Which of these sounds is most likely to cause ear damage and anxiety with prolonged exposure?",
+    "options": [
+      "Soft sound of a flute",
+      "Continuous pressure horns in traffic",
+      "Gentle rustling of leaves",
+      "Morning chirping of sparrows"
+    ],
+    "answerIndex": 1,
+    "reason": "Pressure horns are loud noise that harms hearing and causes anxiety (pp. 85–86, 89)."
+  },
+  {
+    "id": "c5_science_ch5_6_q340",
+    "qNum": 340,
+    "question": "Why is noise pollution especially harmful near schools and libraries?",
+    "options": [
+      "Because it disrupts thinking, reduces concentration, and disturbs students' study",
+      "Because it makes books opaque",
+      "Because it turns air into vacuum",
+      "Because it blocks sunlight from entering classrooms"
+    ],
+    "answerIndex": 0,
+    "reason": "Noise interferes with thinking, concentration, and study (pp. 86–87)."
+  },
+  {
+    "id": "c5_science_ch5_6_q341",
+    "qNum": 341,
+    "question": "According to page 87, planting trees along roads, railways, airports, and factories helps because trees:",
+    "options": [
+      "Produce artificial light at night",
+      "Amplify pressure horns",
+      "Increase traffic speed",
+      "Absorb noise and keep the air clean"
+    ],
+    "answerIndex": 3,
+    "reason": "Trees act as natural noise absorbers while also cleaning the air (p. 87)."
+  },
+  {
+    "id": "c5_science_ch5_6_q342",
+    "qNum": 342,
+    "question": "Which four sensitive places are specifically named on page 87 where blowing horns should be strictly banned?",
+    "options": [
+      "Deserts, oceans, forests, and mountains",
+      "Factories, airports, mines, and quarries",
+      "Schools, hospitals, libraries, and residential areas",
+      "Bridges, tunnels, highways, and docks"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 87 recommends banning horns near schools, hospitals, libraries, and residential areas."
+  },
+  {
+    "id": "c5_science_ch5_6_q343",
+    "qNum": 343,
+    "question": "What devices should be fitted onto vehicles and factory machines to reduce noise pollution?",
+    "options": [
+      "Worn-out tyres",
+      "Silencers and noise absorbers",
+      "Plane mirrors",
+      "Pressure horns and loudspeakers"
+    ],
+    "answerIndex": 1,
+    "reason": "Using silencers and noise absorbers on vehicles and machines lowers noise (p. 87)."
+  },
+  {
+    "id": "c5_science_ch5_6_q344",
+    "qNum": 344,
+    "question": "Which noisy facilities should be shifted away from residential cities to control noise pollution?",
+    "options": [
+      "Bus stands, airports, and factories",
+      "Homes, mosques, and playgrounds",
+      "Schools, libraries, and parks",
+      "Hospitals, clinics, and gardens"
+    ],
+    "answerIndex": 0,
+    "reason": "Bus stands, airports, and factories should be shifted away from residential areas (p. 87)."
+  },
+  {
+    "id": "c5_science_ch5_6_q345",
+    "qNum": 345,
+    "question": "Repairing broken roads and replacing worn-out vehicle tyres helps to:",
+    "options": [
+      "Increase noise levels in cities",
+      "Stop light from reflecting",
+      "Slow down the speed of light",
+      "Reduce traffic noise pollution"
+    ],
+    "answerIndex": 3,
+    "reason": "Broken roads and worn tyres create extra noise; repairing/replacing them reduces noise (p. 87)."
+  },
+  {
+    "id": "c5_science_ch5_6_q346",
+    "qNum": 346,
+    "question": "Which combination of community actions helps curb noise pollution according to page 87?",
+    "options": [
+      "Cutting down roadside trees",
+      "Installing pressure horns on school buses",
+      "Restricting unnecessary use of loudspeakers and spreading public awareness through media",
+      "Removing silencers from motorcycles"
+    ],
+    "answerIndex": 2,
+    "reason": "Restricting loudspeakers and raising awareness via media are key measures on p. 87."
+  },
+  {
+    "id": "c5_science_ch5_6_q347",
+    "qNum": 347,
+    "question": "Which of the following will NOT help reduce noise pollution?",
+    "options": [
+      "Shifting airports away from populated areas",
+      "Cutting down trees around factories and highways",
+      "Fitting silencers on vehicles",
+      "Banning pressure horns near hospitals"
+    ],
+    "answerIndex": 1,
+    "reason": "Trees absorb noise, so cutting them down worsens rather than reduces noise pollution (p. 87)."
+  },
+  {
+    "id": "c5_science_ch5_6_q348",
+    "qNum": 348,
+    "question": "A city builds a thick green belt of tall trees between a highway and a hospital. This primarily serves to:",
+    "options": [
+      "Absorb highway traffic noise and filter polluted air",
+      "Make the hospital opaque",
+      "Increase the speed of sound in air",
+      "Block radio signals"
+    ],
+    "answerIndex": 0,
+    "reason": "Roadside trees absorb noise and clean the air (p. 87)."
+  },
+  {
+    "id": "c5_science_ch5_6_q349",
+    "qNum": 349,
+    "question": "Why do astronauts' wireless radio signals work on the Moon even though human voices do not?",
+    "options": [
+      "The Moon has dense air only inside helmets",
+      "Wireless radios vibrate Moon rocks",
+      "Radio waves are louder than pressure horns",
+      "Radio waves do not need air to travel, whereas sound waves require a material medium"
+    ],
+    "answerIndex": 3,
+    "reason": "Sound cannot cross airless space on the Moon, so astronauts rely on wireless radio systems (p. 87)."
+  },
+  {
+    "id": "c5_science_ch5_6_q350",
+    "qNum": 350,
+    "question": "Which statement accurately contrasts Light and Sound across Chapter 6?",
+    "options": [
+      "Light is produced by vibrating vocal cords, while sound comes from chemical reactions in stars",
+      "Sound travels faster than light in air",
+      "Light travels fastest in vacuum (300,000 km/s), whereas sound cannot travel in vacuum and is fastest in solids (5000 m/s in iron)",
+      "Both light and sound require a solid medium to travel"
+    ],
+    "answerIndex": 2,
+    "reason": "Light is fastest in vacuum (300,000 km/s); sound needs a medium and is fastest in solids (pp. 74, 83)."
+  },
+  {
+    "id": "c5_science_ch5_6_q351",
+    "qNum": 351,
+    "question": "Match the three objects to their exact optical roles: Clear glass, Cardboard, Mirror.",
+    "options": [
+      "Clear glass = opaque; Cardboard = transparent; Mirror = translucent",
+      "Clear glass = transparent; Cardboard = opaque (casts dark shadow); Mirror = maximum reflection",
+      "Clear glass = translucent; Cardboard = luminous; Mirror = opaque with zero reflection",
+      "Clear glass = luminous; Cardboard = mirror; Mirror = transparent"
+    ],
+    "answerIndex": 1,
+    "reason": "Clear glass transmits light, cardboard blocks light to cast shadows, and mirrors reflect maximum light (pp. 76–80)."
+  },
+  {
+    "id": "c5_science_ch5_6_q352",
+    "qNum": 352,
+    "question": "Which sequence correctly traces how we hear a distant bus horn?",
+    "options": [
+      "Horn vibrates → sound travels through air (340 m/s) → intensity decreases with distance → reaches ear as unpleasant noise",
+      "Horn melts → travels at 5000 m/s in air → no vibration needed → reaches ear",
+      "Horn stops vibrating → travels through air → becomes silent near the bus",
+      "Horn reflects light → travels through vacuum → intensity increases with distance → pleasant sound"
+    ],
+    "answerIndex": 0,
+    "reason": "Vibrating horn sends sound through air at 340 m/s, losing intensity with distance, perceived as noise (pp. 81–85)."
+  },
+  {
+    "id": "c5_science_ch5_6_q353",
+    "qNum": 353,
+    "question": "As a Grade 5 student, which everyday habit best shows your personal role in reducing noise pollution?",
+    "options": [
+      "Removing silencers from family motorbikes",
+      "Playing loudspeakers at maximum volume late at night",
+      "Dragging desks loudly across the classroom floor",
+      "Keeping TV and music volume low and avoiding unnecessary shouting or horn blowing"
+    ],
+    "answerIndex": 3,
+    "reason": "Controlling volume and avoiding harsh irritant sounds directly reduces noise pollution (pp. 85–87)."
+  }
+]
