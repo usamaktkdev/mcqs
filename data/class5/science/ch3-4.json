@@ -1,0 +1,4578 @@
+[
+  {
+    "id": "c5_science_ch3_4_q1",
+    "qNum": 1,
+    "question": "Why do butterflies sit on flowers?",
+    "options": [
+      "To absorb underground water through petals",
+      "To break the pedicel into seeds",
+      "To eat green sepals for shelter",
+      "To collect nectar and help transfer pollen grains during pollination"
+    ],
+    "answerIndex": 3,
+    "reason": "Butterflies visit colourful flowers for nectar and transfer pollen grains (pp. 33, 35–36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q2",
+    "qNum": 2,
+    "question": "What will happen to flowering plants if all flowers vanish?",
+    "options": [
+      "Green leaves will turn into pollen grains",
+      "Plants will immediately stop absorbing water through roots",
+      "Asexual reproduction by tubers will turn into pollination",
+      "Sexual reproduction, fruit formation, and seed production will stop"
+    ],
+    "answerIndex": 3,
+    "reason": "Flowers carry out sexual reproduction to produce seeds and fruits (pp. 33, 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q3",
+    "qNum": 3,
+    "question": "Are new plants grown only by using seeds?",
+    "options": [
+      "Yes, no plant can reproduce without seeds",
+      "No, new plants can also grow asexually from roots, stems, or leaves",
+      "Yes, only monocot plants grow without seeds",
+      "No, plants grow only from petals and sepals"
+    ],
+    "answerIndex": 1,
+    "reason": "Plants also reproduce asexually from roots, stems, or leaves (pp. 33, 37–38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q4",
+    "qNum": 4,
+    "question": "Apart from pleasing our eyes with their colours, in what main process of nature are flowers used?",
+    "options": [
+      "Reproduction of plants (forming seeds and fruits)",
+      "Forming fossil fuels directly",
+      "Producing soil minerals",
+      "Purifying underground groundwater"
+    ],
+    "answerIndex": 0,
+    "reason": "Flowers are the reproductive organs of flowering plants (pp. 34, 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q5",
+    "qNum": 5,
+    "question": "In Activity 3.1, which tool is used to carefully separate the parts of a large flower?",
+    "options": [
+      "Measuring cylinder",
+      "Thermometer",
+      "Barometer",
+      "Tweezers"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 3.1 instructs using tweezers to separate the parts of a large flower (p. 34)."
+  },
+  {
+    "id": "c5_science_ch3_4_q6",
+    "qNum": 6,
+    "question": "Which part of a flower primarily attracts butterflies and birds to sit on it?",
+    "options": [
+      "Green sepals",
+      "Flower pedicel",
+      "Coloured petals",
+      "Seed coat"
+    ],
+    "answerIndex": 2,
+    "reason": "Petals are coloured leaflets (2nd whorl) that attract insects and birds (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q7",
+    "qNum": 7,
+    "question": "Why are flowers essential for the continuation of flowering plant generations through seeds?",
+    "options": [
+      "They anchor the plant in soil",
+      "They contain the male and female reproductive parts that form seeds and fruits",
+      "They store underground starch",
+      "They are the only part that performs photosynthesis"
+    ],
+    "answerIndex": 1,
+    "reason": "Flowers house stamens and carpels for sexual reproduction and seed formation (pp. 35, 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q8",
+    "qNum": 8,
+    "question": "Which of the following plants can grow into a new plant WITHOUT using seeds?",
+    "options": [
+      "Potato, onion, and rose",
+      "Only wheat and pea",
+      "Only maize and gram",
+      "Only papaya and tomato"
+    ],
+    "answerIndex": 0,
+    "reason": "Potato (tuber), onion (bulb), and rose (stem cutting) reproduce asexually (pp. 37–38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q9",
+    "qNum": 9,
+    "question": "Which plant organ is specialized for sexual reproduction in flowering plants?",
+    "options": [
+      "Root hair",
+      "Stem node",
+      "Leaf petiole",
+      "Flower"
+    ],
+    "answerIndex": 3,
+    "reason": "Sexual reproduction in flowering plants takes place through flowers (pp. 34, 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q10",
+    "qNum": 10,
+    "question": "After separating the parts of a flower in Activity 3.1, how many main types of floral parts (whorls) are obtained?",
+    "options": [
+      "Six",
+      "Eight",
+      "Four",
+      "Two"
+    ],
+    "answerIndex": 2,
+    "reason": "A typical flower has four parts arranged in four whorls: sepals, petals, stamens, and carpel (p. 34)."
+  },
+  {
+    "id": "c5_science_ch3_4_q11",
+    "qNum": 11,
+    "question": "The stalk on which a flower grows is called the:",
+    "options": [
+      "Radicle",
+      "Pedicel",
+      "Filament",
+      "Style"
+    ],
+    "answerIndex": 1,
+    "reason": "The flower stalk is called the pedicel (p. 34)."
+  },
+  {
+    "id": "c5_science_ch3_4_q12",
+    "qNum": 12,
+    "question": "Which pair correctly matches a plant with a single flower on a stalk and a plant with flowers in bunches?",
+    "options": [
+      "Rose (single) and mustard (bunches)",
+      "Mustard (single) and rose (bunches)",
+      "Maize (single) and potato (bunches)",
+      "Onion (single) and garlic (bunches)"
+    ],
+    "answerIndex": 0,
+    "reason": "Rose grows as a single flower on a stalk, while mustard flowers grow in bunches (p. 34)."
+  },
+  {
+    "id": "c5_science_ch3_4_q13",
+    "qNum": 13,
+    "question": "When a butterfly moves from one flower to another of the same plant species, which process does it assist?",
+    "options": [
+      "Seed dormancy",
+      "Tuber formation",
+      "Layering",
+      "Cross-pollination"
+    ],
+    "answerIndex": 3,
+    "reason": "Insects like butterflies transfer pollen between flowers, causing cross-pollination (pp. 36, 46)."
+  },
+  {
+    "id": "c5_science_ch3_4_q14",
+    "qNum": 14,
+    "question": "If all flowers on a mango tree are removed before pollination, which structure will NOT develop?",
+    "options": [
+      "Green leaves",
+      "Roots",
+      "Fruits and seeds",
+      "Stem bark"
+    ],
+    "answerIndex": 2,
+    "reason": "Fruits develop from the ovary and seeds from ovules inside flowers (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q15",
+    "qNum": 15,
+    "question": "Growing a new plant from a vegetative part such as a stem, bulb, or tuber instead of a seed is called:",
+    "options": [
+      "Cross-pollination",
+      "Asexual reproduction",
+      "Germination",
+      "Fertilization"
+    ],
+    "answerIndex": 1,
+    "reason": "Asexual reproduction produces new plants from root, stem, or leaves without flowers or seeds (p. 37)."
+  },
+  {
+    "id": "c5_science_ch3_4_q16",
+    "qNum": 16,
+    "question": "The bright colours and pleasant appearance of flower petals mainly serve nature by:",
+    "options": [
+      "Attracting pollinating insects and birds",
+      "Protecting the roots from insects",
+      "Stopping water loss from the stem",
+      "Blocking sunlight from reaching the ovary"
+    ],
+    "answerIndex": 0,
+    "reason": "Coloured petals attract insects and birds for pollination (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q17",
+    "qNum": 17,
+    "question": "The four main parts of a flower are arranged at the top of the stalk in the form of:",
+    "options": [
+      "Micropyle",
+      "Tubers",
+      "Cotyledons",
+      "Whorls"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact ETEA match (PET Malakand 2025 #17): flower parts are arranged in four whorls (p. 34)."
+  },
+  {
+    "id": "c5_science_ch3_4_q18",
+    "qNum": 18,
+    "question": "Which of the following flowers grows in bunches rather than singly on a stalk?",
+    "options": [
+      "Rose",
+      "Potato tuber",
+      "Mustard",
+      "Onion bulb"
+    ],
+    "answerIndex": 2,
+    "reason": "Mustard flowers grow in bunches, whereas rose grows singly on a stalk (p. 34)."
+  },
+  {
+    "id": "c5_science_ch3_4_q19",
+    "qNum": 19,
+    "question": "In the given picture of a flower, which are the female reproductive parts of the flower?",
+    "options": [
+      "A, B and D",
+      "B, C and D",
+      "A, B and C",
+      "A, C and D"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Exercise Q1.ii key: D=ovary and B=ovules are female; diagram mislabels A on anther and C on petal, making A, B and D the closest board key (p. 45)."
+  },
+  {
+    "id": "c5_science_ch3_4_q20",
+    "qNum": 20,
+    "question": "Which list gives the four main parts of a flower in order from the outermost (1st) whorl to the innermost (4th) whorl?",
+    "options": [
+      "Sepals, petals, stamens, carpel",
+      "Stamens, petals, sepals, carpel",
+      "Petals, sepals, carpel, stamens",
+      "Carpel, stamens, petals, sepals"
+    ],
+    "answerIndex": 0,
+    "reason": "1st whorl = sepals, 2nd = petals, 3rd = stamens, 4th = carpel (pp. 34–35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q21",
+    "qNum": 21,
+    "question": "When labeling the female part (carpel) on the flower diagram on p. 46 from top to bottom, the correct order of parts is:",
+    "options": [
+      "Ovary → Style → Stigma",
+      "Anther → Filament → Pedicel",
+      "Style → Stigma → Sepal",
+      "Stigma → Style → Ovary (containing ovules)"
+    ],
+    "answerIndex": 3,
+    "reason": "The carpel consists of stigma (top), style (middle neck), and ovary (base with ovules) (pp. 34–35, 46)."
+  },
+  {
+    "id": "c5_science_ch3_4_q22",
+    "qNum": 22,
+    "question": "In Exercise Q5, which five features are compared across five different flowers?",
+    "options": [
+      "Height, bark thickness, wood density, leaves, and soil",
+      "Micropyle, testa, endosperm, radicle, and plumule",
+      "Colour, petals, sepals, stamens, and carpels",
+      "Roots, stems, tubers, bulbs, and cotyledons"
+    ],
+    "answerIndex": 2,
+    "reason": "The p. 47 project table compares colour, petals, sepals, stamens, and carpels across five flowers."
+  },
+  {
+    "id": "c5_science_ch3_4_q23",
+    "qNum": 23,
+    "question": "Which pairing of flower part and function is CORRECT?",
+    "options": [
+      "Style — attracts insects with bright colours",
+      "Sepals — protect internal structures of the flower",
+      "Petals — produce pollen grains",
+      "Filament — contains ovules"
+    ],
+    "answerIndex": 1,
+    "reason": "Sepals are green leaflets that protect the internal structures of the flower (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q24",
+    "qNum": 24,
+    "question": "On a labeled flower diagram, the two structures that together make up a stamen are:",
+    "options": [
+      "Anther and filament",
+      "Stigma and style",
+      "Sepal and petal",
+      "Ovary and ovule"
+    ],
+    "answerIndex": 0,
+    "reason": "Stamen = anther + filament (pp. 34–35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q25",
+    "qNum": 25,
+    "question": "When building a low-cost flower model in Exercise Q5, which part should be placed as the outermost green whorl?",
+    "options": [
+      "Stamens",
+      "Petals",
+      "Carpel",
+      "Sepals"
+    ],
+    "answerIndex": 3,
+    "reason": "Sepals form the 1st (outermost) green whorl of a flower (pp. 35, 47)."
+  },
+  {
+    "id": "c5_science_ch3_4_q26",
+    "qNum": 26,
+    "question": "Which three structures together constitute the complete female reproductive whorl (carpel) of a flower?",
+    "options": [
+      "Radicle, plumule, and cotyledon",
+      "Anther, filament, and sepal",
+      "Stigma, style, and ovary",
+      "Petal, sepal, and pedicel"
+    ],
+    "answerIndex": 2,
+    "reason": "Carpel (4th whorl) consists of stigma, style, and ovary (pp. 35, 45)."
+  },
+  {
+    "id": "c5_science_ch3_4_q27",
+    "qNum": 27,
+    "question": "The green part of a flower that forms the first whorl is called:",
+    "options": [
+      "Petal",
+      "Sepal",
+      "Stamen",
+      "Carpel"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact ETEA match (PST Hazara 2022 #43): sepals are green leaflets in the 1st whorl (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q28",
+    "qNum": 28,
+    "question": "The male reproductive part of a flower, forming the third whorl, is called:",
+    "options": [
+      "Stamen",
+      "Sepal",
+      "Petal",
+      "Carpel"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact ETEA match (PST D.I. Khan 2022 #50; PET 2019 #12): stamen is the 3rd whorl and male part (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q29",
+    "qNum": 29,
+    "question": "The female sexual reproductive part of a flower, forming the fourth whorl, is called:",
+    "options": [
+      "Pedicel",
+      "Stamen",
+      "Petal",
+      "Carpel"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact ETEA match (CT Bannu/Kohat 2022 #93; CT Mardan 2022 #11): carpel is the 4th whorl (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q30",
+    "qNum": 30,
+    "question": "Which bottle-shaped part of the carpel receives pollen grains so they adhere and germinate into a pollen tube?",
+    "options": [
+      "Style",
+      "Ovary",
+      "Stigma",
+      "Filament"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact ETEA match (DM Hazara 2025 #94; CT Kohat/Karak 2025 #42): stigma is bottle-shaped (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q31",
+    "qNum": 31,
+    "question": "The neck-shaped part of the carpel located below the stigma through which the pollen tube passes is the:",
+    "options": [
+      "Pedicel",
+      "Style",
+      "Anther",
+      "Filament"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact ETEA match (CT2 2025 #36): style is neck-shaped and conducts the pollen tube (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q32",
+    "qNum": 32,
+    "question": "Pollen grains are formed inside which round or oval, sac-shaped, usually yellow part of the stamen?",
+    "options": [
+      "Anther",
+      "Ovary",
+      "Filament",
+      "Stigma"
+    ],
+    "answerIndex": 0,
+    "reason": "Anther is round/oval, sac-shaped, usually yellow, and produces pollen grains (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q33",
+    "qNum": 33,
+    "question": "What is the function of the long stalk-shaped filament in a flower?",
+    "options": [
+      "It protects the flower bud",
+      "It contains ovules",
+      "It attracts birds",
+      "It supports the anther"
+    ],
+    "answerIndex": 3,
+    "reason": "The filament is a long stalk-shaped structure that supports the anther (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q34",
+    "qNum": 34,
+    "question": "Which of the following is NOT one of the four whorls of a flower?",
+    "options": [
+      "Petal",
+      "Carpel",
+      "Cotyledon",
+      "Sepal"
+    ],
+    "answerIndex": 2,
+    "reason": "Cotyledon is a part of a seed, not a whorl of a flower (pp. 35, 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q35",
+    "qNum": 35,
+    "question": "Which structure sits at the base of the carpel and contains one or more ovules?",
+    "options": [
+      "Pedicel",
+      "Ovary",
+      "Anther",
+      "Petal"
+    ],
+    "answerIndex": 1,
+    "reason": "The ovary is the oval-shaped lower part of the carpel containing one or more ovules (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q36",
+    "qNum": 36,
+    "question": "In a student's flower model, the yellow sac-shaped structures placed on long stalks represent:",
+    "options": [
+      "Anthers on filaments (stamens)",
+      "Stigmas on styles",
+      "Ovules inside sepals",
+      "Petals on the pedicel"
+    ],
+    "answerIndex": 0,
+    "reason": "Anthers are usually yellow, sac-shaped parts supported by long stalk-shaped filaments (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q37",
+    "qNum": 37,
+    "question": "Which shape description is INCORRECTLY matched to its floral part according to the p. 35 table?",
+    "options": [
+      "Style — neck-shaped",
+      "Anther — round or oval sac-shaped",
+      "Stigma — bottle-shaped",
+      "Ovary — long stalk-shaped"
+    ],
+    "answerIndex": 3,
+    "reason": "The ovary is oval-shaped; the filament is long stalk-shaped (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q38",
+    "qNum": 38,
+    "question": "Which whorl of a flower consists of coloured leaflets?",
+    "options": [
+      "Fourth whorl (carpel)",
+      "First whorl (sepals)",
+      "Second whorl (petals)",
+      "Third whorl (stamens)"
+    ],
+    "answerIndex": 2,
+    "reason": "Petals are coloured leaflets forming the 2nd whorl (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q39",
+    "qNum": 39,
+    "question": "The oval-shaped part of the carpel located below the style is the:",
+    "options": [
+      "Stigma",
+      "Ovary",
+      "Anther",
+      "Sepal"
+    ],
+    "answerIndex": 1,
+    "reason": "The ovary is oval-shaped, lies below the style, and contains one or more ovules (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q40",
+    "qNum": 40,
+    "question": "Which floral whorl is immediately inside the petals and immediately outside the carpel?",
+    "options": [
+      "Stamens (3rd whorl)",
+      "Pedicel",
+      "Seed coat",
+      "Sepals (1st whorl)"
+    ],
+    "answerIndex": 0,
+    "reason": "Order of whorls from outside in: 1st sepals, 2nd petals, 3rd stamens, 4th carpel (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q41",
+    "qNum": 41,
+    "question": "Which type of pollination is must for papaya?",
+    "options": [
+      "Self-pollination",
+      "Cross pollination",
+      "Both type of pollination",
+      "None of these"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise Q1.v & ETEA match (CT Peshawar 2022 #36): papaya requires cross-pollination (pp. 36, 45)."
+  },
+  {
+    "id": "c5_science_ch3_4_q42",
+    "qNum": 42,
+    "question": "What is the main difference between self-pollination and cross-pollination?",
+    "options": [
+      "Self-pollination needs wind, whereas cross-pollination never uses wind",
+      "Self-pollination occurs only in roots, whereas cross-pollination occurs in stems",
+      "Self-pollination occurs within the same flower or same plant, whereas cross-pollination occurs between flowers of two different plants of the same type",
+      "Self-pollination produces fruits without seeds, whereas cross-pollination produces only leaves"
+    ],
+    "answerIndex": 2,
+    "reason": "Self-pollination = same flower/same plant; cross-pollination = flower of one plant to another plant of same type (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q43",
+    "qNum": 43,
+    "question": "Which group contains ONLY textbook examples of self-pollinated plants?",
+    "options": [
+      "Lemon, jasmine, and lychee",
+      "Pea, cotton, and tomato",
+      "Onion, garlic, and potato",
+      "Maize, papaya, and rose"
+    ],
+    "answerIndex": 1,
+    "reason": "Textbook self-pollination examples are pea, cotton, and tomato (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q44",
+    "qNum": 44,
+    "question": "The transfer of pollen grains from the anther of a flower to the stigma is called:",
+    "options": [
+      "Decomposition",
+      "Germination",
+      "Layering",
+      "Pollination"
+    ],
+    "answerIndex": 3,
+    "reason": "Pollination is the transfer of pollen grains from anther to stigma (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q45",
+    "qNum": 45,
+    "question": "Male sex cells in a flowering plant are present inside each:",
+    "options": [
+      "Sepal",
+      "Cotyledon",
+      "Micropyle",
+      "Pollen grain"
+    ],
+    "answerIndex": 3,
+    "reason": "Male sex cells are present in each pollen grain (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q46",
+    "qNum": 46,
+    "question": "Transfer of pollen grains from the anther to the stigma of the same flower or another flower of the same plant is called:",
+    "options": [
+      "Asexual reproduction",
+      "Vegetative layering",
+      "Self-pollination",
+      "Cross-pollination"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact ETEA match (PST D.I. Khan 2022 #94): same flower or same plant = self-pollination (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q47",
+    "qNum": 47,
+    "question": "Which of the following plants undergoes self-pollination?",
+    "options": [
+      "Rose",
+      "Cotton",
+      "Papaya",
+      "Maize"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact ETEA match (CT Mardan 2025 #47): cotton is a textbook self-pollinated plant (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q48",
+    "qNum": 48,
+    "question": "Which of the following plants is an example of cross-pollination?",
+    "options": [
+      "Papaya",
+      "Pea",
+      "Cotton",
+      "Tomato"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact ETEA match (CT2 2025 #35): papaya is a textbook cross-pollinated plant (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q49",
+    "qNum": 49,
+    "question": "Which group contains ONLY textbook examples of cross-pollinated plants?",
+    "options": [
+      "Pea, maize, and cotton",
+      "Tomato, onion, and garlic",
+      "Pea, cotton, and tomato",
+      "Maize, papaya, and rose"
+    ],
+    "answerIndex": 3,
+    "reason": "Textbook cross-pollination examples are maize, papaya, and rose (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q50",
+    "qNum": 50,
+    "question": "In the p. 36 pollination diagram, pollen travels from Flower A to Flower B on the SAME plant. This represents:",
+    "options": [
+      "Asexual stem cutting",
+      "Cross-pollination",
+      "Self-pollination",
+      "Fertilization without pollination"
+    ],
+    "answerIndex": 2,
+    "reason": "Path B (another flower of the same plant) is still self-pollination (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q51",
+    "qNum": 51,
+    "question": "In the p. 36 pollination diagram, pollen travels from a flower on Plant 1 to Flower C on Plant 2 of the same type. This represents:",
+    "options": [
+      "Self-pollination",
+      "Cross-pollination",
+      "Layering",
+      "Germination"
+    ],
+    "answerIndex": 1,
+    "reason": "Path C (between two different plants of the same type) is cross-pollination (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q52",
+    "qNum": 52,
+    "question": "Find the odd one out based on the type of pollination:",
+    "options": [
+      "Rose",
+      "Cotton",
+      "Tomato",
+      "Pea"
+    ],
+    "answerIndex": 0,
+    "reason": "Rose is cross-pollinated, while pea, cotton, and tomato are self-pollinated (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q53",
+    "qNum": 53,
+    "question": "Which plant does NOT belong with the other three based on its type of pollination?",
+    "options": [
+      "Rose",
+      "Maize",
+      "Papaya",
+      "Tomato"
+    ],
+    "answerIndex": 3,
+    "reason": "Tomato is self-pollinated, while maize, papaya, and rose are cross-pollinated (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q54",
+    "qNum": 54,
+    "question": "How many main types of pollination are described in the textbook?",
+    "options": [
+      "Three (self, cross, and vegetative)",
+      "Four (one for each whorl)",
+      "Two (self-pollination and cross-pollination)",
+      "Only one"
+    ],
+    "answerIndex": 2,
+    "reason": "There are two types of pollination: self-pollination and cross-pollination (p. 35)."
+  },
+  {
+    "id": "c5_science_ch3_4_q55",
+    "qNum": 55,
+    "question": "A pea flower transfers pollen from its own anther to its own stigma. This is an example of:",
+    "options": [
+      "Vegetative layering",
+      "Self-pollination",
+      "Germination",
+      "Cross-pollination"
+    ],
+    "answerIndex": 1,
+    "reason": "Pea is a textbook example of self-pollination (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q56",
+    "qNum": 56,
+    "question": "Which flower is given in the 'Do you know?' box as an example having more than one carpel?",
+    "options": [
+      "China rose",
+      "Mustard",
+      "Maize",
+      "Papaya"
+    ],
+    "answerIndex": 0,
+    "reason": "'Do you know?' (p. 36) states that some flowers have more than one carpel, e.g., China rose."
+  },
+  {
+    "id": "c5_science_ch3_4_q57",
+    "qNum": 57,
+    "question": "Why is cross-pollination a must for papaya plants?",
+    "options": [
+      "Papaya flowers have no stigma",
+      "Papaya plants cannot grow in soil",
+      "Papaya flowers only open underwater",
+      "Papaya has male and female flowers on separate plants, so pollen must travel from one plant to another"
+    ],
+    "answerIndex": 3,
+    "reason": "Papaya bears male and female flowers on separate plants, making cross-pollination necessary (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q58",
+    "qNum": 58,
+    "question": "The four photographs in Exercise Q3.ii show a butterfly, a hummingbird, and bees visiting flowers. Which process are these animals performing?",
+    "options": [
+      "Seed germination",
+      "Soil decomposition",
+      "Pollination (transferring pollen grains between flowers)",
+      "Asexual layering"
+    ],
+    "answerIndex": 2,
+    "reason": "Insects (bees, butterflies) and birds (hummingbird) act as pollinating agents (pp. 35–36, 46)."
+  },
+  {
+    "id": "c5_science_ch3_4_q59",
+    "qNum": 59,
+    "question": "What would be the main effect on flowering plants if all insects became extinct?",
+    "options": [
+      "Seeds would germinate without water",
+      "Insect-pollinated plants would fail to pollinate, sharply reducing fruit and seed production",
+      "All plants would immediately turn into algae",
+      "Wind-pollinated plants would stop needing air"
+    ],
+    "answerIndex": 1,
+    "reason": "Insects perform most pollination; without them, insect-pollinated plants cannot produce seeds/fruits (pp. 36, 46)."
+  },
+  {
+    "id": "c5_science_ch3_4_q60",
+    "qNum": 60,
+    "question": "According to the 'Do you know?' box on p. 36, most pollination takes place through:",
+    "options": [
+      "Insects and air",
+      "Bats and soil",
+      "Water and roots",
+      "Birds and fungi"
+    ],
+    "answerIndex": 0,
+    "reason": "Most pollination occurs through insects and air (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q61",
+    "qNum": 61,
+    "question": "If a farmer plants only a single female papaya tree far away from any male papaya tree, what will happen?",
+    "options": [
+      "The tree will reproduce by tubers",
+      "The tree will produce maize seeds",
+      "The tree will switch to self-pollination automatically",
+      "Cross-pollination cannot occur, so fruits and seeds will not form properly"
+    ],
+    "answerIndex": 3,
+    "reason": "Papaya requires cross-pollination from a male plant to a female plant (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q62",
+    "qNum": 62,
+    "question": "Why do bees, butterflies, and hummingbirds visit the flowers shown on p. 46?",
+    "options": [
+      "They cool down the flower in winter",
+      "They eat the green sepals",
+      "They are attracted by bright petals and nectar, and pollen sticks to their bodies",
+      "They burrow into the roots"
+    ],
+    "answerIndex": 2,
+    "reason": "Bright petals attract insects and birds; pollen adheres to them and transfers to other stigmas (pp. 35–36, 46)."
+  },
+  {
+    "id": "c5_science_ch3_4_q63",
+    "qNum": 63,
+    "question": "If all insects became extinct, which plants would still be able to pollinate through air (wind)?",
+    "options": [
+      "Only insect-pollinated plants",
+      "Wind-pollinated plants such as maize",
+      "No plants at all",
+      "Only plants reproduced by tubers"
+    ],
+    "answerIndex": 1,
+    "reason": "Air (wind) is the other major pollinating agent alongside insects (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q64",
+    "qNum": 64,
+    "question": "According to the textbook, how does the structure of wind-pollinated flowers compare with insect-pollinated flowers?",
+    "options": [
+      "They have different structures suited to their pollinating agents",
+      "Wind-pollinated flowers have no anthers",
+      "Insect-pollinated flowers have no stigmas",
+      "They have identical large colourful petals"
+    ],
+    "answerIndex": 0,
+    "reason": "The structure of wind-pollinated flowers is different from insect-pollinated flowers (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q65",
+    "qNum": 65,
+    "question": "Besides insects and air, which two other agents are listed as carrying out pollination in some plants?",
+    "options": [
+      "Bacteria and fungi",
+      "Fish and earthworms",
+      "Sunlight and rocks",
+      "Bats and water"
+    ],
+    "answerIndex": 3,
+    "reason": "Pollination also takes place through bats and water (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q66",
+    "qNum": 66,
+    "question": "Unlike pea and tomato, papaya CANNOT undergo self-pollination because:",
+    "options": [
+      "It has no pollen grains at all",
+      "It reproduces only by bulbs",
+      "Its anthers and carpels are on separate male and female plants",
+      "Its petals are green"
+    ],
+    "answerIndex": 2,
+    "reason": "Separate male and female papaya plants prevent self-pollination (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q67",
+    "qNum": 67,
+    "question": "Which of the animals pictured in Exercise Q3.ii is a bird pollinator rather than an insect?",
+    "options": [
+      "Butterfly",
+      "Hummingbird",
+      "Bumblebee",
+      "Honeybee"
+    ],
+    "answerIndex": 1,
+    "reason": "Hummingbird is a pollinating bird; bees and butterflies are insects (pp. 35, 46)."
+  },
+  {
+    "id": "c5_science_ch3_4_q68",
+    "qNum": 68,
+    "question": "A drastic decline in honeybees and butterflies in an orchard will directly reduce:",
+    "options": [
+      "Pollination and fruit yield",
+      "Thickness of tree bark",
+      "Water absorption by roots",
+      "Length of the flower pedicel"
+    ],
+    "answerIndex": 0,
+    "reason": "Loss of insect pollinators reduces pollination, fertilization, and fruit formation (pp. 36, 38, 46)."
+  },
+  {
+    "id": "c5_science_ch3_4_q69",
+    "qNum": 69,
+    "question": "Which of the following is NOT listed as a pollinating agent in Chapter 3?",
+    "options": [
+      "Insects",
+      "Bats",
+      "Water",
+      "Earthworms"
+    ],
+    "answerIndex": 3,
+    "reason": "Chapter 3 lists insects, air, birds, bats, and water as pollinators, not earthworms (pp. 35–36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q70",
+    "qNum": 70,
+    "question": "Which plant is noted in Chapter 3 for having MORE than one carpel inside a single flower?",
+    "options": [
+      "Gram",
+      "Onion",
+      "China rose",
+      "Maize"
+    ],
+    "answerIndex": 2,
+    "reason": "China rose has more than one carpel in a flower (p. 36 Do you know?)."
+  },
+  {
+    "id": "c5_science_ch3_4_q71",
+    "qNum": 71,
+    "question": "How does the textbook define reproduction?",
+    "options": [
+      "The breakdown of dead matter by bacteria",
+      "The process by which living organisms produce new organisms of their own kind to continue their generation",
+      "The transfer of pollen from anther to stigma",
+      "The absorption of water by a dry seed"
+    ],
+    "answerIndex": 1,
+    "reason": "Living organisms produce new organisms of their own kind to continue their generation = reproduction (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q72",
+    "qNum": 72,
+    "question": "In Activity 3.2 (growing a rose plant by stem cutting), how many nodes of the cut stem should be placed inside the soil?",
+    "options": [
+      "At least two nodes",
+      "Zero nodes",
+      "Exactly ten nodes",
+      "Only the petals"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 3.2 specifies placing at least two nodes inside the soil and buds above the soil (p. 37)."
+  },
+  {
+    "id": "c5_science_ch3_4_q73",
+    "qNum": 73,
+    "question": "Why is reproduction called a main difference between living and non-living things?",
+    "options": [
+      "Living things never die",
+      "Only plants can reproduce",
+      "Non-living things only reproduce sexually",
+      "Living things have a limited lifespan and produce their own kind, whereas non-living things cannot"
+    ],
+    "answerIndex": 3,
+    "reason": "All living things have a limited lifespan and reproduce their own kind to continue their generation (p. 36)."
+  },
+  {
+    "id": "c5_science_ch3_4_q74",
+    "qNum": 74,
+    "question": "In Activity 3.2, what must be done to the rose stem pieces BEFORE planting them in the soil?",
+    "options": [
+      "Place them in a freezer",
+      "Boil them in water",
+      "Remove the leaves",
+      "Coat them with oil"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 3.2 instructs removing the leaves from the rose stem cuttings before planting (p. 37)."
+  },
+  {
+    "id": "c5_science_ch3_4_q75",
+    "qNum": 75,
+    "question": "Which parts of a plant take part in asexual reproduction?",
+    "options": [
+      "Only stamens and carpels",
+      "Root, stem, or leaves",
+      "Only pollen grains and ovules",
+      "Only petals and sepals"
+    ],
+    "answerIndex": 1,
+    "reason": "In asexual reproduction, flowers do not take part; root, stem, or leaves form a new plant (p. 37)."
+  },
+  {
+    "id": "c5_science_ch3_4_q76",
+    "qNum": 76,
+    "question": "When branches of a shrub are buried in soil to develop new roots and then separated as a new plant, the method is called:",
+    "options": [
+      "Layering",
+      "Tuber cutting",
+      "Pollination",
+      "Bulb formation"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact ETEA match (PST Peshawar 2022 #41): burying shrub branches to root is layering (p. 37)."
+  },
+  {
+    "id": "c5_science_ch3_4_q77",
+    "qNum": 77,
+    "question": "Which three plants are given in the textbook as examples of reproduction by layering?",
+    "options": [
+      "Maize, papaya, and rose",
+      "Onion, garlic, and potato",
+      "Pea, cotton, and tomato",
+      "Lemon, jasmine, and lychee"
+    ],
+    "answerIndex": 3,
+    "reason": "Lemon, jasmine, and lychee are the textbook examples of layering (p. 37)."
+  },
+  {
+    "id": "c5_science_ch3_4_q78",
+    "qNum": 78,
+    "question": "In layering, what is the buried branch of a shrub called?",
+    "options": [
+      "Tuber",
+      "Bulb",
+      "Layer",
+      "Pedicel"
+    ],
+    "answerIndex": 2,
+    "reason": "The branch buried in soil during layering is called a layer (p. 37)."
+  },
+  {
+    "id": "c5_science_ch3_4_q79",
+    "qNum": 79,
+    "question": "How many main types of reproduction occur in plants?",
+    "options": [
+      "Four (one per whorl)",
+      "Two (asexual and sexual)",
+      "Only one (sexual)",
+      "Three (layering, bulb, and tuber)"
+    ],
+    "answerIndex": 1,
+    "reason": "There are two types of reproduction in plants: asexual and sexual (p. 37)."
+  },
+  {
+    "id": "c5_science_ch3_4_q80",
+    "qNum": 80,
+    "question": "When planting a rose stem cutting in Activity 3.2, which part should remain ABOVE the soil?",
+    "options": [
+      "Buds",
+      "Sepals",
+      "Roots",
+      "Cotyledons"
+    ],
+    "answerIndex": 0,
+    "reason": "At least two nodes go inside the soil while the buds stay above the soil (p. 37)."
+  },
+  {
+    "id": "c5_science_ch3_4_q81",
+    "qNum": 81,
+    "question": "How many parent plants are involved in asexual reproduction?",
+    "options": [
+      "Two parent plants",
+      "Three parent plants",
+      "No parent plant",
+      "Only one parent plant"
+    ],
+    "answerIndex": 3,
+    "reason": "Only one parent plant is involved in asexual reproduction (p. 37)."
+  },
+  {
+    "id": "c5_science_ch3_4_q82",
+    "qNum": 82,
+    "question": "Which statement about layering is TRUE according to p. 37?",
+    "options": [
+      "Layering requires flowers and pollen",
+      "Layering produces plants completely different from the parent",
+      "Layering can occur naturally as well as artificially",
+      "Layering happens only in aquatic plants"
+    ],
+    "answerIndex": 2,
+    "reason": "The textbook notes that layering occurs naturally and can also be done artificially (p. 37)."
+  },
+  {
+    "id": "c5_science_ch3_4_q83",
+    "qNum": 83,
+    "question": "Which plant structure does NOT take part in asexual reproduction?",
+    "options": [
+      "Leaf",
+      "Flower",
+      "Stem",
+      "Root"
+    ],
+    "answerIndex": 1,
+    "reason": "Flowers do not take part in asexual reproduction (p. 37)."
+  },
+  {
+    "id": "c5_science_ch3_4_q84",
+    "qNum": 84,
+    "question": "Which plant is propagated by stem cutting in Activity 3.2?",
+    "options": [
+      "Rose",
+      "Potato",
+      "Onion",
+      "Garlic"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 3.2 uses rose stem cuttings (p. 37)."
+  },
+  {
+    "id": "c5_science_ch3_4_q85",
+    "qNum": 85,
+    "question": "In asexual reproduction by stem cutting (Activity 3.2), the rose stem is cut into how many pieces?",
+    "options": [
+      "Only 1 leaf",
+      "20 pieces",
+      "10 to 15 pieces",
+      "2 to 3 pieces"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 3.2 instructs cutting a rose stem into 2–3 pieces (p. 37)."
+  },
+  {
+    "id": "c5_science_ch3_4_q86",
+    "qNum": 86,
+    "question": "When you observe an onion and a garlic, where is their stem located?",
+    "options": [
+      "They have no stem at all",
+      "At the very tip of the green leaves",
+      "A short stem at the base",
+      "Inside the flower petals only"
+    ],
+    "answerIndex": 2,
+    "reason": "In onion and garlic (bulbs), a short stem is located at the base, and roots grow from it (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q87",
+    "qNum": 87,
+    "question": "What makes up the bulk of an onion or garlic bulb surrounding the short basal stem?",
+    "options": [
+      "Woody roots",
+      "Thick fleshy leaves",
+      "Dry sepals",
+      "Hard seed coats"
+    ],
+    "answerIndex": 1,
+    "reason": "The rest of a bulb (onion/garlic) consists of thick fleshy leaves (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q88",
+    "qNum": 88,
+    "question": "Onions and garlic reproduce asexually by means of:",
+    "options": [
+      "Bulbs",
+      "Layering",
+      "Seeds only",
+      "Tubers"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact ETEA match (DM 2021 #78): onion and garlic reproduce by bulbs (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q89",
+    "qNum": 89,
+    "question": "A potato is an example of which type of underground plant structure?",
+    "options": [
+      "Seed coat",
+      "Taproot",
+      "Bulb of fleshy leaves",
+      "Tuber (an underground thick stem)"
+    ],
+    "answerIndex": 3,
+    "reason": "A tuber (potato) is an underground thick stem (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q90",
+    "qNum": 90,
+    "question": "What are the small 'eyes' present on the surface of a potato tuber?",
+    "options": [
+      "Roots",
+      "Seeds",
+      "Buds",
+      "Ovules"
+    ],
+    "answerIndex": 2,
+    "reason": "The 'eyes' on a potato tuber are buds that grow into new plants when buried (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q91",
+    "qNum": 91,
+    "question": "To grow new potato plants from cut pieces of a potato, each buried piece must contain at least one:",
+    "options": [
+      "Micropyle",
+      "Eye (bud)",
+      "Cotyledon",
+      "Flower petal"
+    ],
+    "answerIndex": 1,
+    "reason": "Potato pieces containing eyes (buds) grow into new plants when buried in soil (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q92",
+    "qNum": 92,
+    "question": "Which pair correctly matches a bulb plant and a tuber plant?",
+    "options": [
+      "Garlic (bulb) and potato (tuber)",
+      "Rose (bulb) and lychee (tuber)",
+      "Potato (bulb) and onion (tuber)",
+      "Lemon (bulb) and jasmine (tuber)"
+    ],
+    "answerIndex": 0,
+    "reason": "Onion and garlic are bulbs; potato is a tuber (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q93",
+    "qNum": 93,
+    "question": "Which part of an onion bulb must be buried in soil to grow a new onion plant?",
+    "options": [
+      "Only the dry outer brown skin",
+      "Only the top tip of a leaf",
+      "Only a single petal",
+      "The base with the short stem and roots"
+    ],
+    "answerIndex": 3,
+    "reason": "Burying the basal short stem with roots grows a new plant (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q94",
+    "qNum": 94,
+    "question": "In an onion bulb, roots develop directly from the:",
+    "options": [
+      "Flower anther",
+      "Seed coat",
+      "Short stem at the base",
+      "Tips of fleshy leaves"
+    ],
+    "answerIndex": 2,
+    "reason": "Roots develop from the short stem at the base of the bulb (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q95",
+    "qNum": 95,
+    "question": "Find the odd one out among the following plants based on asexual reproduction method:",
+    "options": [
+      "Lychee",
+      "Potato",
+      "Lemon",
+      "Jasmine"
+    ],
+    "answerIndex": 1,
+    "reason": "Potato reproduces by tuber, whereas lemon, jasmine, and lychee reproduce by layering (pp. 37–38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q96",
+    "qNum": 96,
+    "question": "Which of the following is NOT an asexual reproduction method described in Chapter 3?",
+    "options": [
+      "Cross-pollination",
+      "Layering",
+      "Bulb",
+      "Tuber"
+    ],
+    "answerIndex": 0,
+    "reason": "Cross-pollination is part of sexual reproduction, not asexual reproduction (pp. 36–38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q97",
+    "qNum": 97,
+    "question": "Which four vegetative methods are taught in the text of Chapter 3 for asexual reproduction in plants?",
+    "options": [
+      "Sepal, petal, stamen, and carpel",
+      "Radicle, plumule, testa, and micropyle",
+      "Pollination, fertilization, germination, and dispersal",
+      "Layering, stem cutting, bulb, and tuber"
+    ],
+    "answerIndex": 3,
+    "reason": "Chapter 3 pp. 37–38 teach layering, stem cutting, bulb, and tuber (Key Point 5 p. 44 prints 'stem' instead of 'bulb' )."
+  },
+  {
+    "id": "c5_science_ch3_4_q98",
+    "qNum": 98,
+    "question": "Why is a potato classified as a modified stem (tuber) rather than a root?",
+    "options": [
+      "It forms pollen tubes",
+      "It grows above the petals",
+      "It is an underground thick stem bearing buds ('eyes') that sprout into new plants",
+      "It contains two cotyledons"
+    ],
+    "answerIndex": 2,
+    "reason": "Potato is an underground thick stem (tuber) with 'eyes' (buds) (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q99",
+    "qNum": 99,
+    "question": "After a pollen grain lands on the stigma, it germinates to form a tube called the:",
+    "options": [
+      "Radicle",
+      "Pollen tube",
+      "Filament",
+      "Pedicel"
+    ],
+    "answerIndex": 1,
+    "reason": "The pollen grain germinates on the stigma to form a pollen tube (pp. 35, 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q100",
+    "qNum": 100,
+    "question": "Through which path does the pollen tube travel to reach the ovule?",
+    "options": [
+      "Stigma → style → ovary → ovule",
+      "Petal → pedicel → root → stem",
+      "Ovary → stigma → anther → style",
+      "Anther → filament → sepal → petal"
+    ],
+    "answerIndex": 0,
+    "reason": "The pollen tube grows from the stigma down through the style into the ovary and enters the ovule (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q101",
+    "qNum": 101,
+    "question": "When male gametes from the pollen tube fuse with female gametes in the ovule, what is formed?",
+    "options": [
+      "Tuber",
+      "Pollen grain",
+      "Sepal",
+      "Zygote"
+    ],
+    "answerIndex": 3,
+    "reason": "Fusion of male and female gametes forms a zygote (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q102",
+    "qNum": 102,
+    "question": "In flowering plants, the zygote is formed inside the:",
+    "options": [
+      "Anther",
+      "Filament",
+      "Ovary (within the ovule)",
+      "Petal"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact ETEA match (PST Hazara 2022 #44): gamete fusion forms a zygote inside the ovule/ovary (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q103",
+    "qNum": 103,
+    "question": "The zygote divides many times to develop into an:",
+    "options": [
+      "Pollen tube",
+      "Embryo",
+      "Filament",
+      "Anther"
+    ],
+    "answerIndex": 1,
+    "reason": "The zygote divides many times to form an embryo (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q104",
+    "qNum": 104,
+    "question": "After fertilization in a flowering plant, the ovule develops into a:",
+    "options": [
+      "Seed",
+      "Stamen",
+      "Fruit",
+      "Petal"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact ETEA match (CT Mardan 2022 #13): ovule develops into a seed (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q105",
+    "qNum": 105,
+    "question": "After fertilization in a flowering plant, the ovary develops into a:",
+    "options": [
+      "Seed coat",
+      "Pollen grain",
+      "Radicle",
+      "Fruit"
+    ],
+    "answerIndex": 3,
+    "reason": "After fertilization, the ovary develops into a fruit (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q106",
+    "qNum": 106,
+    "question": "Which of the following statements is NOT true regarding asexual reproduction?",
+    "options": [
+      "No fusion of gametes takes place",
+      "Offspring completely resemble the parent",
+      "It is a slow process",
+      "Only one parent is involved"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact ETEA match (PST Southern 2025 #29): asexual reproduction is a QUICK process, not slow (p. 38 table)."
+  },
+  {
+    "id": "c5_science_ch3_4_q107",
+    "qNum": 107,
+    "question": "Which combination correctly describes SEXUAL reproduction in plants according to the p. 38 comparison table?",
+    "options": [
+      "One parent, gamete fusion occurs, slow process, no flowers",
+      "Two parents, gamete fusion occurs, slow process, offspring do not completely resemble parents",
+      "One parent, no gamete fusion, quick process, identical offspring",
+      "Two parents, no gamete fusion, quick process, identical offspring"
+    ],
+    "answerIndex": 1,
+    "reason": "Sexual reproduction involves 2 parents, gamete fusion, slow speed, and incomplete resemblance (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q108",
+    "qNum": 108,
+    "question": "In which type of reproduction do the new plants COMPLETELY resemble the parent plant?",
+    "options": [
+      "Asexual reproduction",
+      "Sexual reproduction",
+      "Cross-pollination only",
+      "Seed germination only"
+    ],
+    "answerIndex": 0,
+    "reason": "Offspring completely resemble the parent in asexual reproduction (p. 38 table)."
+  },
+  {
+    "id": "c5_science_ch3_4_q109",
+    "qNum": 109,
+    "question": "Where are the female gametes located inside a flower?",
+    "options": [
+      "On the filament",
+      "On the petals",
+      "Inside the anther",
+      "Inside the ovule"
+    ],
+    "answerIndex": 3,
+    "reason": "Female gametes are present in the ovule, and male gametes arrive via the pollen tube (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q110",
+    "qNum": 110,
+    "question": "Which developmental order is CORRECT after pollination?",
+    "options": [
+      "Seed → ovule → filament → zygote",
+      "Embryo → zygote → pollen tube → gamete fusion",
+      "Pollen tube → gamete fusion → zygote → embryo",
+      "Fruit → ovary → pollen grain → anther"
+    ],
+    "answerIndex": 2,
+    "reason": "Pollen tube carries male gametes → fusion forms zygote → zygote divides into embryo (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q111",
+    "qNum": 111,
+    "question": "Which pairing of flower structure to its post-fertilization product is CORRECT?",
+    "options": [
+      "Ovule → fruit; Ovary → seed",
+      "Ovule → seed; Ovary → fruit",
+      "Anther → seed; Stigma → fruit",
+      "Petal → seed; Sepal → fruit"
+    ],
+    "answerIndex": 1,
+    "reason": "Ovule becomes seed and ovary becomes fruit (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q112",
+    "qNum": 112,
+    "question": "Which statement is FALSE about sexual reproduction in plants?",
+    "options": [
+      "Flowers do not take part in it",
+      "It is a slow process compared to asexual reproduction",
+      "Two parents are involved",
+      "Fusion of male and female gametes takes place"
+    ],
+    "answerIndex": 0,
+    "reason": "Flowers ARE the organs of sexual reproduction in flowering plants (p. 38)."
+  },
+  {
+    "id": "c5_science_ch3_4_q113",
+    "qNum": 113,
+    "question": "Which process takes LONGER (is slower) and produces offspring that do NOT completely resemble the parents?",
+    "options": [
+      "Asexual reproduction by layering",
+      "Asexual reproduction by bulb",
+      "Asexual reproduction by tuber",
+      "Sexual reproduction"
+    ],
+    "answerIndex": 3,
+    "reason": "Sexual reproduction is a slow process and offspring do not completely resemble parents (p. 38 table)."
+  },
+  {
+    "id": "c5_science_ch3_4_q114",
+    "qNum": 114,
+    "question": "The given figure is of a dicot seed. Which statement is correct about it?",
+    "options": [
+      "Endosperm is present which stores food.",
+      "There is no role of cotyledon in storing food.",
+      "Cotyledon stores food for the embryo.",
+      "Cotyledon appears in the form of protective cap."
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Exercise Q1.i & ETEA match (PST Peshawar 2022 #61): in dicot seeds, cotyledons store food for the embryo (pp. 39, 42, 45)."
+  },
+  {
+    "id": "c5_science_ch3_4_q115",
+    "qNum": 115,
+    "question": "The gram seed is covered by which structure?",
+    "options": [
+      "Cotyledon",
+      "Seed coat",
+      "Plumule",
+      "Endosperm"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise Q1.iii: a gram seed is covered by a thick seed coat (pp. 39, 42, 45)."
+  },
+  {
+    "id": "c5_science_ch3_4_q116",
+    "qNum": 116,
+    "question": "In Activity 3.3, when you cut a soaked bean seed longitudinally and open it, how many cotyledons do you see?",
+    "options": [
+      "Two",
+      "Four",
+      "One",
+      "Three"
+    ],
+    "answerIndex": 0,
+    "reason": "A bean seed is a dicot seed and has two cotyledons (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q117",
+    "qNum": 117,
+    "question": "Which group lists the four edible seeds pictured in the 'Do you know?' box on p. 39?",
+    "options": [
+      "Potato, onion, garlic, and ginger",
+      "Peanut, walnut, almond, and cashew",
+      "Rose, mustard, jasmine, and lemon",
+      "Moss, fern, algae, and fungi"
+    ],
+    "answerIndex": 1,
+    "reason": "The 'Do you know?' box on p. 39 pictures peanut, walnut, almond, and cashew seeds."
+  },
+  {
+    "id": "c5_science_ch3_4_q118",
+    "qNum": 118,
+    "question": "Between the two cotyledons of an opened bean seed in Activity 3.3 lies the:",
+    "options": [
+      "Endosperm sac",
+      "Pedicel",
+      "Embryo axis (radicle and plumule)",
+      "Anther and filament"
+    ],
+    "answerIndex": 2,
+    "reason": "An axis (embryo) with radicle and plumule lies between the two cotyledons (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q119",
+    "qNum": 119,
+    "question": "Why are seeds such as peanut, walnut, almond, and cashew nutritious food sources for humans?",
+    "options": [
+      "They contain pollen grains",
+      "They contain stored food inside their cotyledons meant for the plant embryo",
+      "They are made of pure water",
+      "They are underground stems"
+    ],
+    "answerIndex": 1,
+    "reason": "Cotyledons store food for the growing embryo (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q120",
+    "qNum": 120,
+    "question": "The outer protective covering of a seed (seed coat) is also called the:",
+    "options": [
+      "Testa",
+      "Micropyle",
+      "Plumule",
+      "Radicle"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact ETEA match (PST Peshawar 2022 #60): the seed coat is called testa (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q121",
+    "qNum": 121,
+    "question": "The tiny pore present on a seed coat through which the seed absorbs water is called the:",
+    "options": [
+      "Stigma",
+      "Cotyledon",
+      "Testa",
+      "Micropyle"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact ETEA match (PET Malakand 2025 #18; CT Peshawar 2022 #5): pore on seed coat = micropyle (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q122",
+    "qNum": 122,
+    "question": "The pointed end of the embryo axis that grows first out of a seed to form roots is the:",
+    "options": [
+      "Micropyle",
+      "Plumule",
+      "Radicle",
+      "Testa"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact ETEA match (CT Kohat/Karak 2025 #44; CT Malakand+Dir 2022 #92): pointed end = radicle → roots (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q123",
+    "qNum": 123,
+    "question": "Which part of the seed embryo gives rise to the shoot (stem and leaves)?",
+    "options": [
+      "Radicle",
+      "Plumule",
+      "Micropyle",
+      "Seed coat"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact ETEA match (CT Hazara 2025 #25; CT Dir/Swat 2022 #136): plumule develops into the shoot (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q124",
+    "qNum": 124,
+    "question": "What is the main function of the seed coat (testa)?",
+    "options": [
+      "It protects the embryo inside the seed",
+      "It grows downward into roots",
+      "It produces pollen grains",
+      "It attracts insects for pollination"
+    ],
+    "answerIndex": 0,
+    "reason": "The seed coat (testa) protects the embryo (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q125",
+    "qNum": 125,
+    "question": "Because a bean seed splits into two cotyledons in Activity 3.3, it is classified as a:",
+    "options": [
+      "Tuber",
+      "Monocot seed",
+      "Spore",
+      "Dicot seed"
+    ],
+    "answerIndex": 3,
+    "reason": "Seeds with two cotyledons are dicot seeds (pp. 39, 42)."
+  },
+  {
+    "id": "c5_science_ch3_4_q126",
+    "qNum": 126,
+    "question": "Which of the following is NOT pictured among the edible seeds in the 'Do you know?' box on p. 39?",
+    "options": [
+      "Peanut",
+      "Almond",
+      "Potato",
+      "Walnut"
+    ],
+    "answerIndex": 2,
+    "reason": "Potato is a stem tuber, not one of the four seeds pictured on p. 39."
+  },
+  {
+    "id": "c5_science_ch3_4_q127",
+    "qNum": 127,
+    "question": "Why is Statement (a) 'Endosperm is present which stores food' INCORRECT for the dicot seed in Exercise Q1.i?",
+    "options": [
+      "Because dicot seeds store food in the micropyle",
+      "Because in dicot seeds like gram, endosperm is absent and cotyledons store food",
+      "Because dicot seeds have only one cotyledon",
+      "Because dicot seeds have no embryo"
+    ],
+    "answerIndex": 1,
+    "reason": "Endosperm stores food in monocots (maize), whereas cotyledons store food in dicots (gram) (pp. 41–42, 45)."
+  },
+  {
+    "id": "c5_science_ch3_4_q128",
+    "qNum": 128,
+    "question": "Which pairing of embryo part and future plant organ is CORRECT?",
+    "options": [
+      "Radicle → roots; Plumule → shoot",
+      "Cotyledon → flower; Radicle → fruit",
+      "Radicle → shoot; Plumule → roots",
+      "Micropyle → stem; Testa → leaves"
+    ],
+    "answerIndex": 0,
+    "reason": "Radicle forms roots; plumule forms the shoot (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q129",
+    "qNum": 129,
+    "question": "The young baby plant present inside a seed is called the:",
+    "options": [
+      "Anther",
+      "Sepal",
+      "Style",
+      "Embryo"
+    ],
+    "answerIndex": 3,
+    "reason": "The embryo is the young plant inside the seed protected by the seed coat (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q130",
+    "qNum": 130,
+    "question": "What will happen if we wrap bean seeds in wet paper, tissue paper, or cotton and place them in a plastic bag?",
+    "options": [
+      "They will form flowers before roots",
+      "Nothing can ever happen without deep soil",
+      "They will absorb water, swell, and begin to germinate if air and proper temperature are available",
+      "They will turn into dry stones immediately"
+    ],
+    "answerIndex": 2,
+    "reason": "Moisture, air, and room temperature allow wrapped bean seeds to swell and germinate (pp. 39–40)."
+  },
+  {
+    "id": "c5_science_ch3_4_q131",
+    "qNum": 131,
+    "question": "In Activity 3.4, after soaking bean seeds overnight and sowing them in sawdust or sand in a transparent cup, on which days are observations recorded over two weeks?",
+    "options": [
+      "Only the 1st and 15th day",
+      "3rd, 6th, 9th, 12th, and 15th day",
+      "1st, 2nd, 3rd, 4th, and 5th day",
+      "10th, 20th, and 30th day"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 3.4 records seed growth on the 3rd, 6th, 9th, 12th, and 15th days (p. 40)."
+  },
+  {
+    "id": "c5_science_ch3_4_q132",
+    "qNum": 132,
+    "question": "The process by which a seedling emerges from the embryo of a seed is called:",
+    "options": [
+      "Germination of seed",
+      "Pollination",
+      "Layering",
+      "Decomposition"
+    ],
+    "answerIndex": 0,
+    "reason": "Germination is the process in which a seedling emerges from the embryo (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q133",
+    "qNum": 133,
+    "question": "What is the VERY FIRST step when a dry seed begins to germinate?",
+    "options": [
+      "Its plumule grows downward into soil",
+      "Its cotyledons fall off before the coat bursts",
+      "Its petals open to attract bees",
+      "It absorbs water through the micropyle and swells"
+    ],
+    "answerIndex": 3,
+    "reason": "First, the seed absorbs water through the micropyle and swells, causing the seed coat to burst (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q134",
+    "qNum": 134,
+    "question": "During germination, what causes the seed coat to burst open?",
+    "options": [
+      "Pressure from pollen tubes",
+      "Heat from direct fire",
+      "Swelling of the seed after absorbing water through the micropyle",
+      "Cutting by insects"
+    ],
+    "answerIndex": 2,
+    "reason": "Water absorbed via the micropyle makes the seed swell and burst its seed coat (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q135",
+    "qNum": 135,
+    "question": "During early germination before new green leaves appear, which structure supplies food to the growing radicle and plumule?",
+    "options": [
+      "Sepals",
+      "Cotyledons",
+      "Pedicel",
+      "Seed coat"
+    ],
+    "answerIndex": 1,
+    "reason": "Cotyledons provide stored food to the developing radicle and plumule (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q136",
+    "qNum": 136,
+    "question": "In which direction do the radicle and plumule grow during germination?",
+    "options": [
+      "Radicle grows downward (roots) and plumule grows upward (shoot)",
+      "Both grow horizontally only",
+      "Both grow downward into the soil",
+      "Radicle grows upward and plumule grows downward"
+    ],
+    "answerIndex": 0,
+    "reason": "Radicle grows downward to form roots; plumule grows upward to form the shoot (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q137",
+    "qNum": 137,
+    "question": "Why does Activity 3.4 use a transparent plastic cup with sawdust or sand near the wall?",
+    "options": [
+      "To keep the seeds frozen",
+      "To block all sunlight from reaching the leaves",
+      "To stop water from reaching the seeds",
+      "So the downward growth of the radicle (roots) and upward growth of the plumule (shoot) can be observed clearly"
+    ],
+    "answerIndex": 3,
+    "reason": "A transparent cup lets students watch germination stages over two weeks (p. 40)."
+  },
+  {
+    "id": "c5_science_ch3_4_q138",
+    "qNum": 138,
+    "question": "In a germinating bean seed, what role do the cotyledons play after emerging above ground until new leaves appear?",
+    "options": [
+      "They turn into roots",
+      "They produce pollen grains",
+      "They form the first leaflets to support the seedling",
+      "They harden into a new seed coat"
+    ],
+    "answerIndex": 2,
+    "reason": "Cotyledons form the first leaflets and supply food until new leaves appear (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q139",
+    "qNum": 139,
+    "question": "Arrange the stages of seed germination in the correct order: (1) Plumule grows upward (2) Seed absorbs water through micropyle (3) Seed coat bursts (4) Radicle grows downward.",
+    "options": [
+      "3 → 2 → 1 → 4",
+      "2 → 3 → 4 → 1",
+      "4 → 3 → 2 → 1",
+      "1 → 2 → 3 → 4"
+    ],
+    "answerIndex": 1,
+    "reason": "Water absorption → swelling/coat bursts → radicle grows down → plumule grows up (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q140",
+    "qNum": 140,
+    "question": "Which part of the embryo emerges FIRST from a germinating seed?",
+    "options": [
+      "Radicle",
+      "Fruit",
+      "Plumule",
+      "Petal"
+    ],
+    "answerIndex": 0,
+    "reason": "The radicle emerges first and grows downward to form roots (p. 39)."
+  },
+  {
+    "id": "c5_science_ch3_4_q141",
+    "qNum": 141,
+    "question": "In Activity 3.4, for how many weeks are the bean seeds sown in sawdust/sand observed in sunshine with daily watering?",
+    "options": [
+      "One day only",
+      "Six months",
+      "One hour",
+      "Two weeks (up to the 15th day)"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 3.4 tracks bean germination over two weeks (days 3, 6, 9, 12, 15) (p. 40)."
+  },
+  {
+    "id": "c5_science_ch3_4_q142",
+    "qNum": 142,
+    "question": "In Activities 3.5 and 3.6, how is a maize seed prepared before cutting it longitudinally to examine its internal structure?",
+    "options": [
+      "It is coated with oil",
+      "It is burned over a candle",
+      "It is boiled (or soaked) to soften it",
+      "It is frozen solid in a freezer"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 3.6 uses a boiled maize seed cut longitudinally to observe internal parts (p. 41)."
+  },
+  {
+    "id": "c5_science_ch3_4_q143",
+    "qNum": 143,
+    "question": "When observing a maize seed externally in Activity 3.5, what is its shape?",
+    "options": [
+      "Long and cylindrical",
+      "Oval and flat",
+      "Conical and pear-shaped",
+      "Perfectly spherical"
+    ],
+    "answerIndex": 1,
+    "reason": "A maize seed is oval and flat in shape (p. 41)."
+  },
+  {
+    "id": "c5_science_ch3_4_q144",
+    "qNum": 144,
+    "question": "In which part of a maize seed is food stored?",
+    "options": [
+      "Endosperm",
+      "Seed coat",
+      "Micropyle",
+      "Plumule"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact ETEA match (CT Mardan 2025 #46; PST Lower Dir/Swat 2022 #2): endosperm stores food in maize (p. 41)."
+  },
+  {
+    "id": "c5_science_ch3_4_q145",
+    "qNum": 145,
+    "question": "A maize seed has how many cotyledons, making it a monocot seed?",
+    "options": [
+      "Three",
+      "Four",
+      "Two",
+      "One"
+    ],
+    "answerIndex": 3,
+    "reason": "Maize is a monocot seed with only one cotyledon (p. 41)."
+  },
+  {
+    "id": "c5_science_ch3_4_q146",
+    "qNum": 146,
+    "question": "How is the seed coat of a maize seed described in the textbook?",
+    "options": [
+      "Made of two fleshy leaves",
+      "Very thick woody shell",
+      "Thin seed coat",
+      "Absent completely"
+    ],
+    "answerIndex": 2,
+    "reason": "A maize seed is covered by a thin seed coat (p. 41)."
+  },
+  {
+    "id": "c5_science_ch3_4_q147",
+    "qNum": 147,
+    "question": "Where is the embryo located inside a maize seed?",
+    "options": [
+      "At the exact centre of the seed",
+      "At one side of the seed",
+      "Outside the seed coat",
+      "Inside the endosperm only"
+    ],
+    "answerIndex": 1,
+    "reason": "In a maize seed, the embryo is present at one side of the seed (pp. 41–42)."
+  },
+  {
+    "id": "c5_science_ch3_4_q148",
+    "qNum": 148,
+    "question": "Maize belongs to which group of flowering plants based on its seed structure?",
+    "options": [
+      "Monocotyledonous (monocot) plants",
+      "Non-flowering plants",
+      "Fungi",
+      "Dicotyledonous (dicot) plants"
+    ],
+    "answerIndex": 0,
+    "reason": "Maize has one cotyledon and is therefore a monocot (p. 41)."
+  },
+  {
+    "id": "c5_science_ch3_4_q149",
+    "qNum": 149,
+    "question": "In a longitudinal section of a maize seed (Activity 3.6), which three parts make up the embryo?",
+    "options": [
+      "Sepal, petal, and anther",
+      "Two cotyledons, testa, and micropyle",
+      "Stigma, style, and ovary",
+      "One cotyledon, radicle, and plumule"
+    ],
+    "answerIndex": 3,
+    "reason": "The maize embryo consists of one cotyledon, radicle, and plumule (p. 41)."
+  },
+  {
+    "id": "c5_science_ch3_4_q150",
+    "qNum": 150,
+    "question": "Which statement is INCORRECT about a maize seed?",
+    "options": [
+      "It is oval and flat in shape",
+      "It has a thin seed coat",
+      "It has two cotyledons and no endosperm",
+      "Food is stored in its endosperm"
+    ],
+    "answerIndex": 2,
+    "reason": "Maize has ONE cotyledon and HAS an endosperm (p. 41)."
+  },
+  {
+    "id": "c5_science_ch3_4_q151",
+    "qNum": 151,
+    "question": "In a maize seed, the single cotyledon is part of the:",
+    "options": [
+      "Pedicel",
+      "Embryo",
+      "Carpel",
+      "Seed coat"
+    ],
+    "answerIndex": 1,
+    "reason": "The embryo of maize consists of one cotyledon, radicle, and plumule (p. 41)."
+  },
+  {
+    "id": "c5_science_ch3_4_q152",
+    "qNum": 152,
+    "question": "Which seed is described in Chapter 3 as oval and flat with a thin seed coat and an endosperm?",
+    "options": [
+      "Maize seed",
+      "Walnut seed",
+      "Gram seed",
+      "Bean seed"
+    ],
+    "answerIndex": 0,
+    "reason": "Maize seed is oval and flat, has a thin seed coat, and stores food in endosperm (p. 41)."
+  },
+  {
+    "id": "c5_science_ch3_4_q153",
+    "qNum": 153,
+    "question": "When observing a gram seed externally in Activity 3.7, what are its shape and colour?",
+    "options": [
+      "Oval, flat, and bright yellow",
+      "Square and dark green",
+      "Cylindrical and white",
+      "Conical, pear-shaped, and light brown"
+    ],
+    "answerIndex": 3,
+    "reason": "A gram seed is conical, pear-shaped, and light brown in colour (p. 42)."
+  },
+  {
+    "id": "c5_science_ch3_4_q154",
+    "qNum": 154,
+    "question": "Which comparison between a gram seed and a maize seed is COMPLETELY CORRECT according to the p. 42 table?",
+    "options": [
+      "Gram: 2 cotyledons, endosperm present, embryo at one side; Maize: 1 cotyledon, endosperm absent, embryo at centre",
+      "Both have 2 cotyledons and endosperm present",
+      "Gram: 2 cotyledons, endosperm absent, embryo at centre; Maize: 1 cotyledon, endosperm present, embryo at one side",
+      "Gram: 1 cotyledon, endosperm present, embryo at one side; Maize: 2 cotyledons, endosperm absent, embryo at centre"
+    ],
+    "answerIndex": 2,
+    "reason": "The p. 42 table lists cotyledons (2 vs 1), endosperm (absent vs present), and embryo position (centre vs one side)."
+  },
+  {
+    "id": "c5_science_ch3_4_q155",
+    "qNum": 155,
+    "question": "When a soaked gram seed is opened in Activity 3.8, what lies between its two cotyledons?",
+    "options": [
+      "A single pollen tube",
+      "The embryo axis with lower radicle and upper plumule",
+      "A large endosperm sac",
+      "Only a hollow air chamber"
+    ],
+    "answerIndex": 1,
+    "reason": "The embryo axis (lower radicle, upper plumule) lies at the centre between two cotyledons (p. 42)."
+  },
+  {
+    "id": "c5_science_ch3_4_q156",
+    "qNum": 156,
+    "question": "How does the seed coat of a gram seed differ from that of a maize seed?",
+    "options": [
+      "Gram has a thick seed coat, whereas maize has a thin seed coat",
+      "Gram has a thin seed coat, whereas maize has a thick seed coat",
+      "Neither seed has a seed coat",
+      "Both have identical papery seed coats"
+    ],
+    "answerIndex": 0,
+    "reason": "Gram has a thick seed coat (p. 42); maize has a thin seed coat (p. 41)."
+  },
+  {
+    "id": "c5_science_ch3_4_q157",
+    "qNum": 157,
+    "question": "Which statement is NOT true regarding a gram seed?",
+    "options": [
+      "Endosperm is absent",
+      "It has a thick seed coat",
+      "It has two cotyledons",
+      "Embryo is present at one side of the seed"
+    ],
+    "answerIndex": 3,
+    "reason": "ETEA match (CT Bannu 2025 #82): in gram seed the embryo is at the CENTRE; one side is maize (p. 42 table)."
+  },
+  {
+    "id": "c5_science_ch3_4_q158",
+    "qNum": 158,
+    "question": "A gram seed has how many cotyledons, making it a dicot seed?",
+    "options": [
+      "Zero",
+      "One",
+      "Two",
+      "Three"
+    ],
+    "answerIndex": 2,
+    "reason": "Gram is a dicot seed with two cotyledons (p. 42)."
+  },
+  {
+    "id": "c5_science_ch3_4_q159",
+    "qNum": 159,
+    "question": "Because endosperm is absent in a gram seed, where is food stored for the embryo?",
+    "options": [
+      "In the micropyle",
+      "In the two cotyledons",
+      "In the thick seed coat",
+      "In the radicle tip"
+    ],
+    "answerIndex": 1,
+    "reason": "In gram (dicot) seeds, food is stored in the two cotyledons (pp. 39, 42, 45)."
+  },
+  {
+    "id": "c5_science_ch3_4_q160",
+    "qNum": 160,
+    "question": "On the embryo axis of a gram seed, which part is at the lower end and which is at the upper end?",
+    "options": [
+      "Lower end = radicle; upper end = plumule",
+      "Lower end = endosperm; upper end = testa",
+      "Lower end = petal; upper end = sepal",
+      "Lower end = plumule; upper end = radicle"
+    ],
+    "answerIndex": 0,
+    "reason": "In the p. 42 gram seed diagram, the lower part is radicle (spelled 'Radical' in fig ) and upper part is plumule."
+  },
+  {
+    "id": "c5_science_ch3_4_q161",
+    "qNum": 161,
+    "question": "In Activity 3.7, which tiny opening can be seen on the thick seed coat of a gram seed?",
+    "options": [
+      "Endosperm",
+      "Stigma",
+      "Anther",
+      "Micropyle"
+    ],
+    "answerIndex": 3,
+    "reason": "A gram seed has a thick seed coat with a visible pore called the micropyle (p. 42)."
+  },
+  {
+    "id": "c5_science_ch3_4_q162",
+    "qNum": 162,
+    "question": "Which structure is PRESENT in a maize seed but ABSENT in a gram seed?",
+    "options": [
+      "Radicle",
+      "Plumule",
+      "Endosperm",
+      "Seed coat"
+    ],
+    "answerIndex": 2,
+    "reason": "Endosperm is present in maize and absent in gram (p. 42 table)."
+  },
+  {
+    "id": "c5_science_ch3_4_q163",
+    "qNum": 163,
+    "question": "Where is the embryo situated inside a gram seed?",
+    "options": [
+      "Outside the cotyledons",
+      "At the centre of the seed",
+      "Inside the endosperm",
+      "At one side of the seed"
+    ],
+    "answerIndex": 1,
+    "reason": "In a gram seed, the embryo is located at the centre of the seed (p. 42 table)."
+  },
+  {
+    "id": "c5_science_ch3_4_q164",
+    "qNum": 164,
+    "question": "Which structures are present in BOTH gram and maize seeds?",
+    "options": [
+      "Seed coat, cotyledon(s), radicle, and plumule",
+      "Embryo at the centre and no endosperm",
+      "Endosperm and two cotyledons",
+      "Thick brown coat and pear shape"
+    ],
+    "answerIndex": 0,
+    "reason": "Both gram and maize seeds have a seed coat, cotyledon(s), radicle, and plumule (pp. 41–42)."
+  },
+  {
+    "id": "c5_science_ch3_4_q165",
+    "qNum": 165,
+    "question": "Which pair consists of one dicot seed and one monocot seed respectively?",
+    "options": [
+      "Gram and bean",
+      "Maize and wheat",
+      "Peanut and almond",
+      "Gram and maize"
+    ],
+    "answerIndex": 3,
+    "reason": "Gram is a dicot (2 cotyledons) and maize is a monocot (1 cotyledon) (pp. 41–42)."
+  },
+  {
+    "id": "c5_science_ch3_4_q166",
+    "qNum": 166,
+    "question": "Which conditions are necessary for seed germination?",
+    "options": [
+      "Water, soil and air, darkness",
+      "Air, water, light",
+      "Water, temperature, air",
+      "Temperature, soil, light"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Exercise Q1.iv: water, proper temperature, and air (oxygen) are necessary for germination (pp. 43, 45)."
+  },
+  {
+    "id": "c5_science_ch3_4_q167",
+    "qNum": 167,
+    "question": "In Activity 3.9 (four corked test tubes A, B, C, and D kept for one week), in which test tube do the seeds germinate?",
+    "options": [
+      "Test Tube D (half water placed in a freezer)",
+      "Test Tube B (dry cotton at room temperature)",
+      "Test Tube A (wet cotton at room temperature, watered daily)",
+      "Test Tube C (water with 1–2 drops of oil at room temperature)"
+    ],
+    "answerIndex": 2,
+    "reason": "Only Test Tube A has all three conditions: water, air, and suitable room temperature (pp. 43–44)."
+  },
+  {
+    "id": "c5_science_ch3_4_q168",
+    "qNum": 168,
+    "question": "In Exercise Q3.i, if seeds are soaked in plain water versus salt water, sugar water, or vinegar water, which medium allows normal germination?",
+    "options": [
+      "Plain water",
+      "Salt water",
+      "Vinegar water",
+      "Concentrated sugar water"
+    ],
+    "answerIndex": 0,
+    "reason": "Plain water is absorbed normally via the micropyle, whereas salt, sugar, or vinegar solutions inhibit germination (p. 46)."
+  },
+  {
+    "id": "c5_science_ch3_4_q169",
+    "qNum": 169,
+    "question": "Why are 1–2 drops of oil added to the water in Test Tube C of Activity 3.9?",
+    "options": [
+      "To freeze the water faster",
+      "To make the seed coat thicker",
+      "To provide extra food for the cotyledons",
+      "To block air (oxygen) from entering the water and reaching the seeds"
+    ],
+    "answerIndex": 3,
+    "reason": "The oil layer prevents air (oxygen) from dissolving into the water for the seeds (pp. 43–44)."
+  },
+  {
+    "id": "c5_science_ch3_4_q170",
+    "qNum": 170,
+    "question": "What is the essential role of water in seed germination (Exercise Q3.i, p. 46)?",
+    "options": [
+      "It freezes the cotyledons",
+      "It acts as a pollinating agent for dry seeds",
+      "It softens the seed coat, makes the seed swell and burst, and activates food use for the embryo",
+      "It replaces air inside the seed"
+    ],
+    "answerIndex": 2,
+    "reason": "Water enters via the micropyle, swells the seed to burst the coat, and supports embryo growth (pp. 39, 43, 46)."
+  },
+  {
+    "id": "c5_science_ch3_4_q171",
+    "qNum": 171,
+    "question": "In Activity 3.9, which necessary condition for germination is MISSING in Test Tube B (dry cotton at room temperature)?",
+    "options": [
+      "Air (oxygen)",
+      "Water",
+      "Suitable temperature",
+      "Test tube cork"
+    ],
+    "answerIndex": 1,
+    "reason": "Test Tube B has dry cotton, so it lacks water (p. 43)."
+  },
+  {
+    "id": "c5_science_ch3_4_q172",
+    "qNum": 172,
+    "question": "In Activity 3.9, how many seeds are placed in each test tube and for how long are they observed?",
+    "options": [
+      "4–5 seeds per tube for one week",
+      "1 seed per tube for one month",
+      "20 seeds per tube for one hour",
+      "50 seeds per tube for one day"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 3.9 uses 4–5 seeds in each of the 4 test tubes for one week (p. 43)."
+  },
+  {
+    "id": "c5_science_ch3_4_q173",
+    "qNum": 173,
+    "question": "Which gas from the air is specifically needed by germinating seeds?",
+    "options": [
+      "Ozone",
+      "Nitrogen",
+      "Methane",
+      "Oxygen"
+    ],
+    "answerIndex": 3,
+    "reason": "Seeds need air (oxygen), water, and proper temperature to germinate (p. 43)."
+  },
+  {
+    "id": "c5_science_ch3_4_q174",
+    "qNum": 174,
+    "question": "Which of the following is NOT strictly required for a seed to start germinating?",
+    "options": [
+      "Water",
+      "Air (oxygen)",
+      "Soil and sunlight",
+      "Proper temperature"
+    ],
+    "answerIndex": 2,
+    "reason": "A seed can germinate on wet cotton in the dark; only water, air, and suitable temperature are required (pp. 43, 45)."
+  },
+  {
+    "id": "c5_science_ch3_4_q175",
+    "qNum": 175,
+    "question": "In Activity 3.9, why do the seeds in Test Tube D (placed in a freezer) fail to germinate even though water is present?",
+    "options": [
+      "Lack of sunlight",
+      "Lack of proper/suitable temperature",
+      "Presence of oil",
+      "Lack of soil"
+    ],
+    "answerIndex": 1,
+    "reason": "Freezer temperature is too low; seeds require a proper/suitable temperature to germinate (p. 43)."
+  },
+  {
+    "id": "c5_science_ch3_4_q176",
+    "qNum": 176,
+    "question": "Why do seeds fail to germinate well in vinegar or strong salt water compared to plain water?",
+    "options": [
+      "Acidic or salty water prevents normal water uptake and harms the living embryo",
+      "Plain water contains soil",
+      "Salt water removes oxygen from the air above the cup",
+      "Vinegar turns monocot seeds into dicot seeds"
+    ],
+    "answerIndex": 0,
+    "reason": "Excess salt or acid (vinegar) disrupts water absorption and damages the germinating embryo (p. 46)."
+  },
+  {
+    "id": "c5_science_ch3_4_q177",
+    "qNum": 177,
+    "question": "Match the non-germinating test tubes in Activity 3.9 to their missing conditions: Tube B, Tube C, Tube D.",
+    "options": [
+      "B = no air; C = no water; D = no soil",
+      "B = no temperature; C = no light; D = no air",
+      "B = no water; C = no temperature; D = no air",
+      "B = no water; C = no air; D = no suitable temperature"
+    ],
+    "answerIndex": 3,
+    "reason": "Tube B (dry cotton) lacks water; Tube C (oil layer) lacks air; Tube D (freezer) lacks suitable temperature (p. 43)."
+  },
+  {
+    "id": "c5_science_ch3_4_q178",
+    "qNum": 178,
+    "question": "Why do dry gram seeds stored in a closed jar in a kitchen cupboard NOT germinate?",
+    "options": [
+      "They lack cotyledons",
+      "They lack soil",
+      "They lack water",
+      "They lack a seed coat"
+    ],
+    "answerIndex": 2,
+    "reason": "Dry stored seeds have air and room temperature, but without water they remain dormant (p. 43)."
+  },
+  {
+    "id": "c5_science_ch3_4_q179",
+    "qNum": 179,
+    "question": "Seeds submerged completely under deep stagnant water with oil on top fail to germinate mainly due to lack of:",
+    "options": [
+      "Micropyle",
+      "Air (oxygen)",
+      "Water",
+      "Cotyledons"
+    ],
+    "answerIndex": 1,
+    "reason": "Waterlogging or an oil film prevents oxygen from reaching the embryo (pp. 43–44)."
+  },
+  {
+    "id": "c5_science_ch3_4_q180",
+    "qNum": 180,
+    "question": "In Activity 3.9, which condition is present in Test Tube C (wet cotton + water + oil) yet still fails to make seeds germinate?",
+    "options": [
+      "Water and room temperature (but air/oxygen is blocked by oil)",
+      "Freezer temperature and dry cotton",
+      "Soil and sunlight only",
+      "None of the conditions"
+    ],
+    "answerIndex": 0,
+    "reason": "Tube C has water and room temperature, but the oil drops block air/oxygen (pp. 43–44)."
+  },
+  {
+    "id": "c5_science_ch3_4_q181",
+    "qNum": 181,
+    "question": "What will happen if there is a pile of open garbage around us?",
+    "options": [
+      "It turns into clean drinking water",
+      "It prevents global warming",
+      "It increases oxygen in the air",
+      "It causes land, air, and water pollution and spreads germs and diseases"
+    ],
+    "answerIndex": 3,
+    "reason": "Open garbage piles pollute land, air, and water and breed disease-causing germs (pp. 48, 50, 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q182",
+    "qNum": 182,
+    "question": "How is smoke from vehicles and factories harmful for us?",
+    "options": [
+      "It cools the Earth's atmosphere",
+      "It makes drinking water taste sweet",
+      "It pollutes the air and causes throat, skin, eye, and lung diseases including lung cancer",
+      "It increases dissolved oxygen in rivers"
+    ],
+    "answerIndex": 2,
+    "reason": "Smoke adds poisonous gases and CO₂ to air, causing throat, skin, eye, and lung diseases (pp. 48–49, 52, 57)."
+  },
+  {
+    "id": "c5_science_ch3_4_q183",
+    "qNum": 183,
+    "question": "How is the use of ordinary polythene bags harmful for the environment?",
+    "options": [
+      "They decompose within two days into fertilizer",
+      "They are non-biodegradable, persist in soil and water for years, and block drains",
+      "They release oxygen into rivers",
+      "They absorb smog during winter"
+    ],
+    "answerIndex": 1,
+    "reason": "Polythene bags are non-biodegradable and cause long-lasting land and water pollution (pp. 48, 54–55, 58)."
+  },
+  {
+    "id": "c5_science_ch3_4_q184",
+    "qNum": 184,
+    "question": "In Activity 4.1, when a clean glass is held over a burning candle, what deposits on the glass and what does it demonstrate?",
+    "options": [
+      "Black soot, demonstrating air pollution",
+      "Green algae, demonstrating water pollution",
+      "White salt, demonstrating land pollution",
+      "Pure water droplets, demonstrating acid rain"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 4.1 shows black soot depositing on glass over a candle, illustrating air pollution (p. 49)."
+  },
+  {
+    "id": "c5_science_ch3_4_q185",
+    "qNum": 185,
+    "question": "In Activity 4.2, how are students organized and how much total time is allocated for the pollution observation and discussion?",
+    "options": [
+      "10 groups for 1 week",
+      "2 groups for 60 minutes",
+      "Individual silent work for 5 minutes",
+      "4–5 groups for 20 minutes (10 minutes + 10 minutes)"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 4.2 divides the class into 4–5 groups with a 20-minute (10 + 10 min) schedule (p. 49)."
+  },
+  {
+    "id": "c5_science_ch3_4_q186",
+    "qNum": 186,
+    "question": "According to p. 52, open heaps of garbage dumps directly contribute to:",
+    "options": [
+      "Only noise pollution",
+      "Formation of fossil fuels in one week",
+      "Air pollution and water pollution (in addition to land pollution)",
+      "Reduction of greenhouse gases"
+    ],
+    "answerIndex": 2,
+    "reason": "Open garbage dumps cause air and water pollution as well as land pollution (pp. 50, 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q187",
+    "qNum": 187,
+    "question": "Which gas is released in large amounts when fuels burn in kilns, homes, vehicles, and factories?",
+    "options": [
+      "Pure nitrogen",
+      "Carbon dioxide (CO₂)",
+      "Helium",
+      "Pure oxygen"
+    ],
+    "answerIndex": 1,
+    "reason": "Burning fuels in kilns, homes, vehicles, and factories releases CO₂ and toxic smoke (p. 49)."
+  },
+  {
+    "id": "c5_science_ch3_4_q188",
+    "qNum": 188,
+    "question": "Polythene bags remain unchanged in the soil for very long periods because:",
+    "options": [
+      "Bacteria and fungi cannot break them down",
+      "Earthworms eat them rapidly",
+      "Sunlight turns them into soil minerals",
+      "Rainwater dissolves them instantly"
+    ],
+    "answerIndex": 0,
+    "reason": "Non-biodegradable materials like polythene cannot be decomposed by bacteria and fungi (p. 54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q189",
+    "qNum": 189,
+    "question": "The black soot collected on the glass in Activity 4.1 acts as a model for which type of pollutant?",
+    "options": [
+      "Water pollutant (sewerage bacteria)",
+      "Non-biodegradable computer waste",
+      "Chemical fertilizer",
+      "Air pollutant (unburned carbon smoke particles)"
+    ],
+    "answerIndex": 3,
+    "reason": "Soot particles released by burning wax/fuels pollute the air (p. 49)."
+  },
+  {
+    "id": "c5_science_ch3_4_q190",
+    "qNum": 190,
+    "question": "What is the main objective of the group discussion in Activity 4.2?",
+    "options": [
+      "To dissect flower whorls",
+      "To germinate bean seeds",
+      "To identify sources and types of environmental pollution in the students' surroundings",
+      "To measure boiling points of water"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 4.2 guides students to observe and discuss pollution in their local environment (p. 49)."
+  },
+  {
+    "id": "c5_science_ch3_4_q191",
+    "qNum": 191,
+    "question": "Any harmful change in the environment is called:",
+    "options": [
+      "Photosynthesis",
+      "Environmental pollution",
+      "Germination",
+      "Pollination"
+    ],
+    "answerIndex": 1,
+    "reason": "Any harmful change in the environment is environmental pollution (p. 49)."
+  },
+  {
+    "id": "c5_science_ch3_4_q192",
+    "qNum": 192,
+    "question": "The substances that cause environmental pollution are called:",
+    "options": [
+      "Pollutants",
+      "Cotyledons",
+      "Fossil fuels",
+      "Decomposers"
+    ],
+    "answerIndex": 0,
+    "reason": "Substances causing pollution are called pollutants (p. 49)."
+  },
+  {
+    "id": "c5_science_ch3_4_q193",
+    "qNum": 193,
+    "question": "Environmental pollution is classified into how many main types in Grade 5 Science?",
+    "options": [
+      "Four types",
+      "Five types",
+      "Two types (air and water only)",
+      "Three types (air, water, and land pollution)"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact ETEA match (CT Malakand+Dir 2022 #9): environmental pollution is of three types (p. 49)."
+  },
+  {
+    "id": "c5_science_ch3_4_q194",
+    "qNum": 194,
+    "question": "What is the textbook-recommended way to prevent piles of garbage from polluting neighbourhoods?",
+    "options": [
+      "Dumping garbage beside schools",
+      "Throwing garbage into nearby canals",
+      "Proper garbage disposal and applying the 4R Principle",
+      "Burning plastic bags in open streets"
+    ],
+    "answerIndex": 2,
+    "reason": "Proper garbage disposal and the 4R Principle reduce garbage pollution (pp. 54–55)."
+  },
+  {
+    "id": "c5_science_ch3_4_q195",
+    "qNum": 195,
+    "question": "Which measure directly reduces harmful smoke in cities?",
+    "options": [
+      "Burning rubber tyres in open fields",
+      "Neutralizing factory smoke and reducing or banning smoky vehicles",
+      "Cutting down city trees",
+      "Opening more brick kilns inside residential areas"
+    ],
+    "answerIndex": 1,
+    "reason": "Neutralizing factory smoke, shifting factories, and banning smoky vehicles cut air smoke (p. 54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q196",
+    "qNum": 196,
+    "question": "Which 'R' of the 4R Principle are you practicing when you say NO to taking a polythene bag at a shop?",
+    "options": [
+      "Refuse",
+      "Burn",
+      "Dump",
+      "Recycle"
+    ],
+    "answerIndex": 0,
+    "reason": "Refusing unnecessary non-biodegradable items like polythene bags is 'Refuse' in 4R (p. 55)."
+  },
+  {
+    "id": "c5_science_ch3_4_q197",
+    "qNum": 197,
+    "question": "Which real-world pollution source behaves most similarly to the smoky candle flame in Activity 4.1?",
+    "options": [
+      "Plastic bottles dumped on land",
+      "Oil leakage from a tanker at sea",
+      "Fertilizer runoff in a canal",
+      "Smoky vehicle exhaust and brick kilns burning fuel"
+    ],
+    "answerIndex": 3,
+    "reason": "Burning fuels in vehicles and kilns releases soot and gases into the air (p. 49)."
+  },
+  {
+    "id": "c5_science_ch3_4_q198",
+    "qNum": 198,
+    "question": "When surveying their school environment in Activity 4.2, students classify sunlight, soil, water, and air as:",
+    "options": [
+      "Living components of the environment",
+      "Biodegradable pollutants",
+      "Non-living components of the environment",
+      "Greenhouse gases only"
+    ],
+    "answerIndex": 2,
+    "reason": "Sunlight, soil, water, and air are non-living components; plants, animals, and humans are living (p. 49)."
+  },
+  {
+    "id": "c5_science_ch3_4_q199",
+    "qNum": 199,
+    "question": "Which group contains ONLY living components of the environment as listed on p. 49?",
+    "options": [
+      "Air, water, and rocks",
+      "Plants, animals, and humans",
+      "Soil, air, and sunlight",
+      "Sunlight, soil, and water"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 49 lists plants, animals, and humans as living components of the environment."
+  },
+  {
+    "id": "c5_science_ch3_4_q200",
+    "qNum": 200,
+    "question": "Which group contains ONLY non-living components of the environment as listed on p. 49?",
+    "options": [
+      "Sunlight, soil, water, and air",
+      "Fungi, insects, and birds",
+      "Plants, animals, and bacteria",
+      "Humans, trees, and fish"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 49 lists sunlight, soil, water, and air as non-living components."
+  },
+  {
+    "id": "c5_science_ch3_4_q201",
+    "qNum": 201,
+    "question": "Which of the following is NOT one of the three main types of environmental pollution taught in Chapter 4?",
+    "options": [
+      "Air pollution",
+      "Water pollution",
+      "Land pollution",
+      "Magnetic pollution"
+    ],
+    "answerIndex": 3,
+    "reason": "Chapter 4 teaches three main types: air, water, and land pollution (pp. 49–50)."
+  },
+  {
+    "id": "c5_science_ch3_4_q202",
+    "qNum": 202,
+    "question": "Which one of the following acts causes most of the air pollution?",
+    "options": [
+      "Collecting rubber",
+      "Burning rubber",
+      "Reusing rubber",
+      "Recycling rubber"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise Q1.v: burning rubber releases heavy toxic smoke and causes the most air pollution (p. 57)."
+  },
+  {
+    "id": "c5_science_ch3_4_q203",
+    "qNum": 203,
+    "question": "In 'Point to Ponder!', which environmental pollution is widely recognized as presently the most dangerous in major Pakistani cities (especially during winter smog)?",
+    "options": [
+      "Volcanic ash pollution",
+      "Air pollution (smoke, vehicle/factory emissions, and winter smog)",
+      "Deep-ocean thermal pollution",
+      "Polar ice-cap pollution"
+    ],
+    "answerIndex": 1,
+    "reason": "Air pollution and winter smog from vehicles, kilns, and factories pose a severe health hazard in Pakistan (pp. 49, 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q204",
+    "qNum": 204,
+    "question": "Which list gives THREE textbook causes of air pollution from p. 49?",
+    "options": [
+      "Oil tankers, sewage, and fertilizers",
+      "Composting, recycling, and reusing",
+      "Smoke from vehicles and factories, burning fuels in kilns/homes, and forest fires",
+      "Planting trees, rainfall, and photosynthesis"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 49 lists vehicle/factory smoke, burning fuels in kilns/homes (CO₂), and forest fires."
+  },
+  {
+    "id": "c5_science_ch3_4_q205",
+    "qNum": 205,
+    "question": "Which local emission source mentioned on p. 49 strongly contributes to air pollution across Pakistan?",
+    "options": [
+      "Using cloth shopping bags",
+      "Preparing organic compost",
+      "Planting billion trees",
+      "Smoky vehicles, brick kilns, and factory chimneys"
+    ],
+    "answerIndex": 3,
+    "reason": "Vehicle exhaust, factories, and kilns burning fuel are primary air pollution sources (p. 49)."
+  },
+  {
+    "id": "c5_science_ch3_4_q206",
+    "qNum": 206,
+    "question": "Which natural event listed on p. 49 is a major cause of air pollution?",
+    "options": [
+      "Tides",
+      "Rainfall",
+      "Forest fires",
+      "Snowfall"
+    ],
+    "answerIndex": 2,
+    "reason": "Forest fires release huge amounts of smoke and CO₂, causing air pollution (p. 49)."
+  },
+  {
+    "id": "c5_science_ch3_4_q207",
+    "qNum": 207,
+    "question": "Which gas is NOT a source of air pollution because it makes up most of clean normal air?",
+    "options": [
+      "Carbon dioxide excess from chimneys",
+      "Nitrogen (N₂)",
+      "Poisonous factory gases",
+      "Vehicle exhaust fumes"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact ETEA match (CT D.I. Khan 2022 #25): nitrogen (N₂) is a normal main component of air, not a pollutant (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q208",
+    "qNum": 208,
+    "question": "Burning fuels in brick kilns and homes pollutes the air mainly by releasing:",
+    "options": [
+      "Carbon dioxide (CO₂) and smoke",
+      "Dissolved minerals",
+      "Organic fertilizer",
+      "Pure oxygen"
+    ],
+    "answerIndex": 0,
+    "reason": "Kilns and homes burning fuels add CO₂ and smoke to the air (p. 49)."
+  },
+  {
+    "id": "c5_science_ch3_4_q209",
+    "qNum": 209,
+    "question": "Why is air pollution particularly hazardous to urban populations in Pakistan during winter?",
+    "options": [
+      "Trees release toxic smoke in winter",
+      "Air turns into liquid water",
+      "Oxygen disappears completely in winter",
+      "Pollutant gases form dense smog that reduces visibility and triggers lung diseases and allergies"
+    ],
+    "answerIndex": 3,
+    "reason": "Winter smog lowers visibility and causes respiratory illnesses and allergies (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q210",
+    "qNum": 210,
+    "question": "Which of the following is NOT a cause of air pollution?",
+    "options": [
+      "Smoke from factories",
+      "Burning plastic and garbage",
+      "Planting more trees",
+      "Forest fires"
+    ],
+    "answerIndex": 2,
+    "reason": "Planting trees reduces air pollution rather than causing it (pp. 49, 54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q211",
+    "qNum": 211,
+    "question": "Burning plastic and garbage in the open is classified in Activity 4.3 as a cause of:",
+    "options": [
+      "Only noise pollution",
+      "Air pollution",
+      "Soil fertility",
+      "Only water pollution"
+    ],
+    "answerIndex": 1,
+    "reason": "Burning plastic and garbage releases toxic fumes into the air (p. 51)."
+  },
+  {
+    "id": "c5_science_ch3_4_q212",
+    "qNum": 212,
+    "question": "Comparing four ways to handle waste rubber (collecting, burning, reusing, recycling), which three do NOT pollute the air?",
+    "options": [
+      "Collecting, reusing, and recycling rubber",
+      "None of them",
+      "Burning, melting, and dumping rubber",
+      "Only burning rubber"
+    ],
+    "answerIndex": 0,
+    "reason": "Collecting, reusing, and recycling avoid toxic smoke; burning rubber causes heavy air pollution (p. 57 Q1.v)."
+  },
+  {
+    "id": "c5_science_ch3_4_q213",
+    "qNum": 213,
+    "question": "Smoke from vehicles, factory chimneys, brick kilns, and forest fires primarily causes:",
+    "options": [
+      "Only soil erosion",
+      "Only ocean oil spills",
+      "Only water filtration",
+      "Air pollution"
+    ],
+    "answerIndex": 3,
+    "reason": "Vehicle/factory smoke, kilns, and forest fires are the primary causes of air pollution (p. 49)."
+  },
+  {
+    "id": "c5_science_ch3_4_q214",
+    "qNum": 214,
+    "question": "Which gas increases rapidly in the air when coal, wood, or fuel is burned in homes and brick kilns?",
+    "options": [
+      "Pure nitrogen (N₂)",
+      "Helium",
+      "Carbon dioxide (CO₂)",
+      "Pure oxygen (O₂)"
+    ],
+    "answerIndex": 2,
+    "reason": "Burning fuels in kilns and homes releases large amounts of CO₂ (p. 49)."
+  },
+  {
+    "id": "c5_science_ch3_4_q215",
+    "qNum": 215,
+    "question": "In Activity 4.3, burning plastic and garbage in the open primarily releases toxic smoke into the:",
+    "options": [
+      "Seed coat",
+      "Air",
+      "Deep ocean floor",
+      "Polar ice caps directly"
+    ],
+    "answerIndex": 1,
+    "reason": "Burning plastic and garbage causes severe air pollution (p. 51)."
+  },
+  {
+    "id": "c5_science_ch3_4_q216",
+    "qNum": 216,
+    "question": "Why is recycling old rubber tyres much better for the environment than burning them?",
+    "options": [
+      "Recycling avoids releasing toxic black smoke and gases into the air",
+      "Burning rubber produces oxygen",
+      "Recycling rubber creates smog",
+      "Burning rubber fertilizes soil"
+    ],
+    "answerIndex": 0,
+    "reason": "Burning rubber causes heavy air pollution, whereas recycling reduces waste safely (pp. 55, 57)."
+  },
+  {
+    "id": "c5_science_ch3_4_q217",
+    "qNum": 217,
+    "question": "The germs present in it cause typhoid.",
+    "options": [
+      "Sewerage water",
+      "Fertilizers",
+      "Factory waste",
+      "Insecticides"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Exercise Q1.ii: germs present in sewerage water cause typhoid (pp. 51, 57)."
+  },
+  {
+    "id": "c5_science_ch3_4_q218",
+    "qNum": 218,
+    "question": "Which four major sources of water pollution are listed on p. 50?",
+    "options": [
+      "Nitrogen, oxygen, ozone, and methane",
+      "Sunlight, wind, rain, and snow",
+      "Sewage, factory wastes, insecticides/fertilizers, and oil leakages from oil tankers & refineries",
+      "Glass, paper, leaves, and feathers"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 50 lists sewage, factory wastes, insecticides/fertilizers, and oil leakages from tankers & petroleum refineries."
+  },
+  {
+    "id": "c5_science_ch3_4_q219",
+    "qNum": 219,
+    "question": "Oil leakages from oil tankers and petroleum refineries are a major cause of:",
+    "options": [
+      "Only land pollution",
+      "Water pollution",
+      "Only sound pollution",
+      "Greenhouse formation"
+    ],
+    "answerIndex": 1,
+    "reason": "Oil leakages from oil tankers and petroleum refineries pollute oceans and water bodies (p. 50)."
+  },
+  {
+    "id": "c5_science_ch3_4_q220",
+    "qNum": 220,
+    "question": "How do chemical insecticides and fertilizers sprayed on farm fields end up causing water pollution?",
+    "options": [
+      "Rainwater and irrigation wash them into canals, rivers, and lakes",
+      "They turn into solid stones immediately",
+      "They are eaten by birds",
+      "They evaporate into pure oxygen"
+    ],
+    "answerIndex": 0,
+    "reason": "Chemical fertilizers and insecticides wash from agricultural fields into water bodies (p. 50)."
+  },
+  {
+    "id": "c5_science_ch3_4_q221",
+    "qNum": 221,
+    "question": "Which agricultural chemicals pollute BOTH water and land according to p. 50?",
+    "options": [
+      "Wood ash only",
+      "Pure compost and dry leaves",
+      "Plain rainwater",
+      "Chemical insecticides and fertilizers"
+    ],
+    "answerIndex": 3,
+    "reason": "Insecticides and fertilizers pollute both water (runoff) and land (remaining in soil) (p. 50)."
+  },
+  {
+    "id": "c5_science_ch3_4_q222",
+    "qNum": 222,
+    "question": "Liquid chemical discharges released untreated from factories into canals and rivers cause:",
+    "options": [
+      "Tree growth",
+      "Clean groundwater",
+      "Water pollution",
+      "Pollination"
+    ],
+    "answerIndex": 2,
+    "reason": "Factory poisonous wastes discharged into water bodies cause severe water pollution (pp. 50–51)."
+  },
+  {
+    "id": "c5_science_ch3_4_q223",
+    "qNum": 223,
+    "question": "If untreated household sewage leaks into a village drinking-water pipeline, which diseases are most likely to spread?",
+    "options": [
+      "Bone fractures",
+      "Typhoid, diarrhea, and cholera",
+      "Hearing loss",
+      "Lung cancer only"
+    ],
+    "answerIndex": 1,
+    "reason": "Germs in sewerage water cause water-borne diseases like typhoid, diarrhea, and cholera (pp. 51, 57)."
+  },
+  {
+    "id": "c5_science_ch3_4_q224",
+    "qNum": 224,
+    "question": "Which of the following is NOT a cause of water pollution?",
+    "options": [
+      "Treating and keeping polluted water out of rivers",
+      "Chemical fertilizers washing into lakes",
+      "Oil tanker leakages",
+      "Sewage discharge into rivers"
+    ],
+    "answerIndex": 0,
+    "reason": "Keeping polluted water out of rivers/canals/lakes is a preventive measure, not a cause (pp. 50, 54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q225",
+    "qNum": 225,
+    "question": "A massive oil spill from a cargo tanker off the coast primarily harms:",
+    "options": [
+      "Mountain glaciers directly",
+      "Desert sand dunes",
+      "Indoor air quality",
+      "Marine water quality and aquatic animals"
+    ],
+    "answerIndex": 3,
+    "reason": "Oil leakages from oil tankers pollute seawater and harm aquatic life (p. 50)."
+  },
+  {
+    "id": "c5_science_ch3_4_q226",
+    "qNum": 226,
+    "question": "Besides oil tankers, which industrial facility is specifically named on p. 50 for causing oil leakages into water?",
+    "options": [
+      "Paper mills only",
+      "Fruit orchards",
+      "Petroleum refineries",
+      "Glass greenhouses"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 50 names oil leakages from oil tankers and petroleum refineries as water pollution causes."
+  },
+  {
+    "id": "c5_science_ch3_4_q227",
+    "qNum": 227,
+    "question": "Untreated liquid waste flowing from homes and cities into rivers and canals is called:",
+    "options": [
+      "Smog",
+      "Sewage (sewerage water)",
+      "Acid rain",
+      "Fossil fuel"
+    ],
+    "answerIndex": 1,
+    "reason": "Sewage from homes and cities is a primary source of water pollution (pp. 50, 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q228",
+    "qNum": 228,
+    "question": "Excessive use of chemical insecticides on crops near a lake can harm fish mainly because:",
+    "options": [
+      "Rainwater washes the poisonous chemicals into the lake water",
+      "Insecticides turn into oxygen gas",
+      "Fish eat dry leaves",
+      "Insecticides freeze the lake"
+    ],
+    "answerIndex": 0,
+    "reason": "Chemical insecticides and fertilizers wash into water bodies and poison aquatic life (p. 50)."
+  },
+  {
+    "id": "c5_science_ch3_4_q229",
+    "qNum": 229,
+    "question": "Which of the following is primarily an AIR pollutant rather than a direct source of water pollution listed on p. 50?",
+    "options": [
+      "Oil tanker leakage",
+      "Factory liquid waste",
+      "Sewage water",
+      "Smoke from brick kilns"
+    ],
+    "answerIndex": 3,
+    "reason": "Kiln smoke causes air pollution (p. 49); sewage, oil leaks, and factory liquid waste pollute water (p. 50)."
+  },
+  {
+    "id": "c5_science_ch3_4_q230",
+    "qNum": 230,
+    "question": "In Activity 4.3, how is the pre-filled first row 'Cutting trees' marked across Air, Water, and Land pollution?",
+    "options": [
+      "Air: No · Water: No · Land: Yes",
+      "Air: No · Water: Yes · Land: No",
+      "Air: Yes · Water: No · Land: Yes",
+      "Air: Yes · Water: Yes · Land: Yes"
+    ],
+    "answerIndex": 2,
+    "reason": "The printed sample row in Activity 4.3 marks Cutting trees as Air=Yes, Water=No, Land=Yes (p. 51)."
+  },
+  {
+    "id": "c5_science_ch3_4_q231",
+    "qNum": 231,
+    "question": "Activity 4.4 asks students to record the effects of which three categories of pollution?",
+    "options": [
+      "Noise, light, and thermal pollution",
+      "Air pollution, water pollution, and land pollution",
+      "Nuclear, space, and radio pollution",
+      "Indoor, outdoor, and ocean pollution"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 4.4 tabulates the effects of air, water, and land pollution (p. 51)."
+  },
+  {
+    "id": "c5_science_ch3_4_q232",
+    "qNum": 232,
+    "question": "In Activity 4.3, which item from the 8-row table causes ONLY air pollution (Air: Yes, Water: No, Land: No)?",
+    "options": [
+      "Factory smoke",
+      "Industrial wastes",
+      "Fertilizers and insecticides",
+      "Garbage"
+    ],
+    "answerIndex": 0,
+    "reason": "Factory smoke directly pollutes air; garbage, industrial wastes, and fertilizers affect land/water too (p. 51)."
+  },
+  {
+    "id": "c5_science_ch3_4_q233",
+    "qNum": 233,
+    "question": "Which entry belongs in the 'Effects of Land Pollution' column of Activity 4.4?",
+    "options": [
+      "Acid rain corrodes rooftops",
+      "Fish die from lack of dissolved oxygen",
+      "Winter smog lowers road visibility",
+      "Soil loses fertility, poisons enter crops, and garbage heaps breed germs"
+    ],
+    "answerIndex": 3,
+    "reason": "Land pollution poisons soil with garbage and factory/agricultural chemicals (pp. 50–51)."
+  },
+  {
+    "id": "c5_science_ch3_4_q234",
+    "qNum": 234,
+    "question": "Which four main causes of land pollution are listed on p. 50?",
+    "options": [
+      "Oil tankers, winter smog, forest fires, and ozone",
+      "Sunlight, water vapour, nitrogen, and oxygen",
+      "House/city garbage, waste thrown from vehicles, chemical insecticides/fertilizers in soil, and agricultural/factory poisons",
+      "Pollen grains, seeds, leaves, and twigs"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 50 lists house/city garbage, vehicle litter, soil chemicals (insecticides/fertilizers), and agricultural/factory poisons."
+  },
+  {
+    "id": "c5_science_ch3_4_q235",
+    "qNum": 235,
+    "question": "Throwing wrappers, bottles, and trash out of moving buses and cars directly causes:",
+    "options": [
+      "Acid rain",
+      "Land pollution",
+      "Pollination",
+      "Greenhouse effect"
+    ],
+    "answerIndex": 1,
+    "reason": "Waste thrown from vehicles is explicitly listed as a cause of land pollution (p. 50)."
+  },
+  {
+    "id": "c5_science_ch3_4_q236",
+    "qNum": 236,
+    "question": "Why do chemical insecticides and fertilizers sprayed on crops cause land pollution?",
+    "options": [
+      "Toxic chemical residues remain in the soil and harm soil quality",
+      "They increase earthworm populations",
+      "They evaporate immediately with zero residue",
+      "They turn soil into glass"
+    ],
+    "answerIndex": 0,
+    "reason": "Chemical insecticides and fertilizers remain in soil and pollute the land (p. 50)."
+  },
+  {
+    "id": "c5_science_ch3_4_q237",
+    "qNum": 237,
+    "question": "In Activity 4.3, which of the listed reasons directly pollutes BOTH water and land?",
+    "options": [
+      "Only factory smoke",
+      "Only cutting trees",
+      "Only sunlight",
+      "Industrial wastes, fertilizers/insecticides, and plastic/garbage"
+    ],
+    "answerIndex": 3,
+    "reason": "Industrial wastes, fertilizers/insecticides, and garbage/plastic pollute both land and water (pp. 50– 51)."
+  },
+  {
+    "id": "c5_science_ch3_4_q238",
+    "qNum": 238,
+    "question": "Which entry belongs in the 'Effects of Water Pollution' column of Activity 4.4?",
+    "options": [
+      "Melting of polar ice caps",
+      "Depletion of forest wood",
+      "Water-borne diseases (typhoid, cholera, diarrhea) and death of fish due to low dissolved oxygen",
+      "Throat and eye irritation from smog"
+    ],
+    "answerIndex": 2,
+    "reason": "Polluted water spreads germs and kills fish by depleting dissolved oxygen (pp. 51–52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q239",
+    "qNum": 239,
+    "question": "Which of the following is NOT one of the 8 items listed in the Activity 4.3 table on p. 51?",
+    "options": [
+      "Burning plastic and garbage",
+      "Planting trees",
+      "Cutting trees",
+      "Plastic"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 4.3 lists 8 pollution reasons; planting trees is a solution, not in the table (pp. 51, 54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q240",
+    "qNum": 240,
+    "question": "Garbage dumped from houses and cities onto open ground primarily causes:",
+    "options": [
+      "Land pollution",
+      "Only winter visibility loss",
+      "Greenhouse glass breakage",
+      "Ozone formation"
+    ],
+    "answerIndex": 0,
+    "reason": "House and city garbage is a major cause of land pollution (p. 50)."
+  },
+  {
+    "id": "c5_science_ch3_4_q241",
+    "qNum": 241,
+    "question": "Why is 'Cutting trees' marked 'Yes' for BOTH Air and Land pollution in Activity 4.3?",
+    "options": [
+      "Cutting trees creates crude oil",
+      "Trees emit polythene bags",
+      "Trees live inside river water",
+      "Fewer trees mean less CO₂ absorption in air and greater soil degradation/erosion on land"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 4.3 marks Cutting trees as affecting Air (Yes) and Land (Yes), but Water (No) (p. 51)."
+  },
+  {
+    "id": "c5_science_ch3_4_q242",
+    "qNum": 242,
+    "question": "Which pair of wastes from farming and industry directly poisons the soil (land pollution) on p. 50?",
+    "options": [
+      "Oxygen and nitrogen",
+      "Dry leaves and grass clippings",
+      "Chemical insecticides/fertilizers and factory poisons",
+      "Pure rainwater and sunlight"
+    ],
+    "answerIndex": 2,
+    "reason": "Agricultural chemicals and factory poisons contaminate soil and cause land pollution (p. 50)."
+  },
+  {
+    "id": "c5_science_ch3_4_q243",
+    "qNum": 243,
+    "question": "How many total pollution reasons (rows) are listed in the Activity 4.3 classification table on p. 51?",
+    "options": [
+      "3 reasons",
+      "8 reasons",
+      "15 reasons",
+      "20 reasons"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 4.3 lists 8 rows: Cutting trees, Polluted water, Garbage, Industrial wastes, Fertilizers/insecticides, Plastic, Factory smoke, Burning plastic & garbage (p. 51)."
+  },
+  {
+    "id": "c5_science_ch3_4_q244",
+    "qNum": 244,
+    "question": "Which disease is caused due to air pollution?",
+    "options": [
+      "Diarrhea",
+      "Typhoid",
+      "Lungs cancer",
+      "Cholera"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Exercise Q1.i & ETEA match (CT Malakand Ph. 2 2025 #54): lungs cancer is caused by air pollution (p. 57)."
+  },
+  {
+    "id": "c5_science_ch3_4_q245",
+    "qNum": 245,
+    "question": "Which group lists FOUR textbook effects of pollution on life from pp. 51–52?",
+    "options": [
+      "Higher oxygen in sewage, fewer floods, and more islands",
+      "Faster seed germination, cleaner rivers, thicker forests, and cooler climate",
+      "Increased soil nutrients, pure air, more fish, and stronger buildings",
+      "Water-borne diseases, fish death from low dissolved oxygen, throat/skin/eye/lung diseases, and acid rain damage"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 51–52 detail disease germs, low dissolved oxygen killing fish, air/smog diseases, and acid rain."
+  },
+  {
+    "id": "c5_science_ch3_4_q246",
+    "qNum": 246,
+    "question": "According to p. 52 (iv), chemicals and carbon dioxide in polluted air directly cause diseases of which three body organs/areas?",
+    "options": [
+      "Throat, skin, and eyes",
+      "Bones, nails, and hair",
+      "Teeth, ears, and knees",
+      "Liver, spleen, and pancreas"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 52 (iv) specifies throat, skin, and eye diseases from polluted air."
+  },
+  {
+    "id": "c5_science_ch3_4_q247",
+    "qNum": 247,
+    "question": "What is the main reason fish and other aquatic animals die when sewerage water is mixed into rivers or lakes?",
+    "options": [
+      "Fish cannot swim in dark water",
+      "Bacteria in sewerage water consume most of the dissolved oxygen in the water",
+      "Sewerage water turns into solid plastic",
+      "Sewerage water freezes the river"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact ETEA match (CT Bannu 2025 #84): sewerage bacteria consume dissolved oxygen, killing fish (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q248",
+    "qNum": 248,
+    "question": "Diseases such as typhoid, diarrhea, and cholera are caused by germs present in:",
+    "options": [
+      "Polluted/sewerage water",
+      "Glass greenhouses",
+      "Pure nitrogen gas",
+      "Dry sand"
+    ],
+    "answerIndex": 0,
+    "reason": "Germs in polluted/sewerage water spread diarrhea, typhoid, and cholera (pp. 51, 57)."
+  },
+  {
+    "id": "c5_science_ch3_4_q249",
+    "qNum": 249,
+    "question": "Poisonous chemical wastes released from factories harm which two parts of the environment?",
+    "options": [
+      "Only outer space",
+      "Only polar ice directly",
+      "Only flower petals",
+      "Water and land"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 51 (ii) notes factory poisons contaminate both water and land."
+  },
+  {
+    "id": "c5_science_ch3_4_q250",
+    "qNum": 250,
+    "question": "Open dumps of garbage cause which two types of pollution mentioned in point (vii) on p. 52?",
+    "options": [
+      "Only thermal pollution",
+      "Only light pollution",
+      "Air pollution and water pollution",
+      "Only sound pollution"
+    ],
+    "answerIndex": 2,
+    "reason": "Point (vii) on p. 52 notes open garbage dumps cause air and water pollution."
+  },
+  {
+    "id": "c5_science_ch3_4_q251",
+    "qNum": 251,
+    "question": "Find the odd one out based on the type of pollution that causes these diseases:",
+    "options": [
+      "Cholera",
+      "Lungs cancer",
+      "Diarrhea",
+      "Typhoid"
+    ],
+    "answerIndex": 1,
+    "reason": "Lungs cancer is linked to air pollution; diarrhea, typhoid, and cholera are water-borne diseases (pp. 51, 57)."
+  },
+  {
+    "id": "c5_science_ch3_4_q252",
+    "qNum": 252,
+    "question": "Which organisms present in sewerage water rapidly deplete the dissolved oxygen needed by fish?",
+    "options": [
+      "Bacteria",
+      "Earthworms",
+      "Butterflies",
+      "Mosses"
+    ],
+    "answerIndex": 0,
+    "reason": "Bacteria in sewerage water use up most of the dissolved oxygen (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q253",
+    "qNum": 253,
+    "question": "A sudden mass death of fish in a canal right downstream of a city sewage outlet is most likely caused by:",
+    "options": [
+      "Too many water plants producing oxygen",
+      "Low carbon dioxide in air",
+      "Excessive sunlight",
+      "Depletion of dissolved oxygen by sewerage bacteria"
+    ],
+    "answerIndex": 3,
+    "reason": "Sewage bacteria consume dissolved oxygen, suffocating fish (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q254",
+    "qNum": 254,
+    "question": "Which group contains ONLY water-borne diseases mentioned in Chapter 4?",
+    "options": [
+      "Heart attack, rickets, and scurvy",
+      "Lungs cancer, eye irritation, and skin allergy",
+      "Diarrhea, typhoid, and cholera",
+      "Asthma, smog allergy, and throat pain"
+    ],
+    "answerIndex": 2,
+    "reason": "Diarrhea, typhoid, and cholera are water-borne diseases caused by polluted/sewerage water (pp. 51, 57)."
+  },
+  {
+    "id": "c5_science_ch3_4_q255",
+    "qNum": 255,
+    "question": "Which dissolved gas in river water is essential for the survival of fish and other aquatic animals?",
+    "options": [
+      "Dissolved methane",
+      "Dissolved oxygen",
+      "Dissolved soot",
+      "Dissolved nitrogen oxide"
+    ],
+    "answerIndex": 1,
+    "reason": "Fish need dissolved oxygen; sewerage bacteria consume it and cause fish to die (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q256",
+    "qNum": 256,
+    "question": "Irritation and diseases of the throat, skin, and eyes are caused by:",
+    "options": [
+      "Chemicals and excess CO₂ in polluted air",
+      "Using organic compost",
+      "Planting trees",
+      "Drinking boiled water"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 52 (iv) attributes throat, skin, and eye diseases to chemicals and CO₂ in polluted air."
+  },
+  {
+    "id": "c5_science_ch3_4_q257",
+    "qNum": 257,
+    "question": "Why do open garbage dumps near a residential colony threaten drinking water as well as air?",
+    "options": [
+      "Garbage absorbs all rain",
+      "Garbage freezes groundwater",
+      "Garbage turns into glass",
+      "Polluted liquid from rotting garbage seeps into nearby water sources while foul gases pollute the air"
+    ],
+    "answerIndex": 3,
+    "reason": "Open garbage dumps cause both air and water pollution (p. 52 (vii))."
+  },
+  {
+    "id": "c5_science_ch3_4_q258",
+    "qNum": 258,
+    "question": "According to the 'Do you know?' box on p. 52, how is smog formed?",
+    "options": [
+      "Pure water vapour freezes into hailstones",
+      "Nitrogen reacts with soil minerals",
+      "Pollutant gases in the air react in the presence of sunlight",
+      "Trees release oxygen at night"
+    ],
+    "answerIndex": 2,
+    "reason": "Pollutant gases react in the presence of sunlight to form smog (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q259",
+    "qNum": 259,
+    "question": "During which season does smog especially reduce visibility on roads and in cities?",
+    "options": [
+      "Monsoon only",
+      "Winter",
+      "Spring only",
+      "Peak summer"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 52 states that smog reduces visibility during winter."
+  },
+  {
+    "id": "c5_science_ch3_4_q260",
+    "qNum": 260,
+    "question": "Smog is largely produced by emissions from burning:",
+    "options": [
+      "Fossil fuels",
+      "Dry sand",
+      "Pure water",
+      "Organic compost"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact ETEA match (PET Ex-FATA 2021 #97): burning fossil fuels releases pollutant gases that form smog (pp. 52–53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q261",
+    "qNum": 261,
+    "question": "How is acid rain formed according to p. 52 (vi)?",
+    "options": [
+      "Clean oxygen mixes with snow",
+      "Plastic bags melt in the sky",
+      "Soil dust mixes with groundwater",
+      "Poisonous gases from factory chimneys dissolve in rainwater"
+    ],
+    "answerIndex": 3,
+    "reason": "Poisonous chimney gases dissolve in rainwater to form acid rain (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q262",
+    "qNum": 262,
+    "question": "Which three things are specifically damaged by acid rain according to p. 52 (vi)?",
+    "options": [
+      "Only glass greenhouses",
+      "Only desert sand",
+      "Buildings, trees, and aquatic life",
+      "Only underground coal seams"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA match (CT Hazara 2022 #24; PST D.I. Khan 2022 #93): acid rain harms buildings, trees, and aquatic life (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q263",
+    "qNum": 263,
+    "question": "Which pairing of atmospheric phenomenon and key trigger is CORRECT?",
+    "options": [
+      "Both require zero pollutants",
+      "Smog — pollutant gases + sunlight; Acid rain — chimney poisonous gases + rainwater",
+      "Smog — rainwater + soil; Acid rain — sunlight + oxygen",
+      "Smog — pure fog + nitrogen; Acid rain — pure snow + dust"
+    ],
+    "answerIndex": 1,
+    "reason": "Smog forms from pollutant gases + sunlight; acid rain forms from chimney gases + rainwater (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q264",
+    "qNum": 264,
+    "question": "Which health problems are specifically linked to smog on p. 52 (v)?",
+    "options": [
+      "Lung diseases and allergy",
+      "Typhoid and cholera",
+      "Broken bones",
+      "Tooth decay"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 52 (v) states smog causes lung diseases and allergy."
+  },
+  {
+    "id": "c5_science_ch3_4_q265",
+    "qNum": 265,
+    "question": "Why do marble and stone monuments near industrial zones slowly corrode over decades?",
+    "options": [
+      "Nitrogen gas melts stone",
+      "Greenhouse glass blocks rain",
+      "Water vapour polishes the stone",
+      "Acid rain formed from factory chimney gases damages buildings and stone"
+    ],
+    "answerIndex": 3,
+    "reason": "Acid rain corrodes buildings and stone structures (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q266",
+    "qNum": 266,
+    "question": "Drivers face severe road accidents on winter mornings in polluted plains mainly because smog:",
+    "options": [
+      "Removes all air pressure",
+      "Freezes fuel inside engines",
+      "Reduces visibility",
+      "Turns asphalt into mud"
+    ],
+    "answerIndex": 2,
+    "reason": "Smog reduces visibility during winter (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q267",
+    "qNum": 267,
+    "question": "What external energy source triggers pollutant gases in the air to react and form smog?",
+    "options": [
+      "Moonlight",
+      "Sunlight",
+      "Underground heat",
+      "Ocean tides"
+    ],
+    "answerIndex": 1,
+    "reason": "Pollutant gases react in the presence of sunlight to form smog (p. 52 Do you know?)."
+  },
+  {
+    "id": "c5_science_ch3_4_q268",
+    "qNum": 268,
+    "question": "Which of the following is NOT listed on p. 52 (vi) as damaged by acid rain?",
+    "options": [
+      "Glass inside greenhouses only",
+      "Trees",
+      "Aquatic life",
+      "Buildings"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 52 (vi) states acid rain harms buildings, trees, and aquatic life."
+  },
+  {
+    "id": "c5_science_ch3_4_q269",
+    "qNum": 269,
+    "question": "Where do the poisonous gases that dissolve in rainwater to form acid rain mainly come from?",
+    "options": [
+      "Organic compost buckets",
+      "Plant leaves",
+      "Clean rivers",
+      "Factory chimneys"
+    ],
+    "answerIndex": 3,
+    "reason": "Poisonous gases emitted from factory chimneys dissolve in rainwater to form acid rain (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q270",
+    "qNum": 270,
+    "question": "A child living in a smog-heavy city develops wheezing, coughing, and allergic reactions in winter. Which pollutant phenomenon from p. 52 explains this?",
+    "options": [
+      "Organic fertilizer",
+      "Dissolved oxygen",
+      "Smog (causes lung diseases and allergy)",
+      "Billion Tree Plantation"
+    ],
+    "answerIndex": 2,
+    "reason": "Smog causes lung diseases and allergy and lowers visibility in winter (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q271",
+    "qNum": 271,
+    "question": "Which of the following is NOT a greenhouse gas?",
+    "options": [
+      "Oxygen",
+      "Methane",
+      "Ozone",
+      "Carbon dioxide"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Exercise Q1.iv: oxygen is NOT a greenhouse gas (pp. 53, 57)."
+  },
+  {
+    "id": "c5_science_ch3_4_q272",
+    "qNum": 272,
+    "question": "According to 'For Your Information', which two gases make up MOST of Earth's atmosphere?",
+    "options": [
+      "Nitrogen and oxygen",
+      "Hydrogen and helium",
+      "Methane and ozone",
+      "Carbon dioxide and nitrogen oxide"
+    ],
+    "answerIndex": 0,
+    "reason": "Earth's atmosphere consists mostly of nitrogen and oxygen (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q273",
+    "qNum": 273,
+    "question": "What is the greenhouse effect?",
+    "options": [
+      "The cooling of oceans by polar ice",
+      "The breakdown of leaves by bacteria",
+      "The transfer of pollen by wind",
+      "The process by which greenhouse gases in the atmosphere allow sunlight to enter but trap heat, warming the Earth"
+    ],
+    "answerIndex": 3,
+    "reason": "Greenhouse gases allow sunlight in and trap heat, warming Earth's atmosphere = greenhouse effect (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q274",
+    "qNum": 274,
+    "question": "Which list contains ALL FIVE greenhouse gases named in 'For Your Information' on p. 53?",
+    "options": [
+      "Coal, oil, gas, wood, and soot",
+      "Sulfur, lead, plastic, glass, and iron",
+      "Carbon dioxide (CO₂), methane, nitrogen oxide, ozone, and water vapours",
+      "Oxygen, nitrogen, argon, helium, and neon"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 53 lists CO₂, methane, nitrogen oxide, ozone, and water vapours as greenhouse gases."
+  },
+  {
+    "id": "c5_science_ch3_4_q275",
+    "qNum": 275,
+    "question": "The phenomenon in which certain atmospheric gases trap heat and increase Earth's temperature is called:",
+    "options": [
+      "Biodegradation",
+      "Greenhouse effect",
+      "Acid rain",
+      "Layering"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact ETEA match (PST Bannu/D.I. Khan 2025 #52): heat trapping by atmospheric gases = greenhouse effect (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q276",
+    "qNum": 276,
+    "question": "What transparent material is used to build a greenhouse for growing vegetables and flowers in winter?",
+    "options": [
+      "Glass",
+      "Concrete",
+      "Iron sheets",
+      "Black rubber"
+    ],
+    "answerIndex": 0,
+    "reason": "A greenhouse is made of transparent material (glass) to trap heat in winter (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q277",
+    "qNum": 277,
+    "question": "Which of the following IS a greenhouse gas according to p. 53?",
+    "options": [
+      "Nitrogen",
+      "Iron oxide",
+      "Oxygen",
+      "Water vapours"
+    ],
+    "answerIndex": 3,
+    "reason": "Water vapours are one of the five greenhouse gases listed on p. 53."
+  },
+  {
+    "id": "c5_science_ch3_4_q278",
+    "qNum": 278,
+    "question": "Which pair of gases are BOTH absent from the list of greenhouse gases on p. 53?",
+    "options": [
+      "Nitrogen oxide and methane",
+      "Methane and ozone",
+      "Nitrogen and oxygen",
+      "Carbon dioxide and water vapours"
+    ],
+    "answerIndex": 2,
+    "reason": "Nitrogen and oxygen make up most of the atmosphere and are NOT greenhouse gases (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q279",
+    "qNum": 279,
+    "question": "Why is the warming of Earth's atmosphere compared to a glass greenhouse used for growing vegetables?",
+    "options": [
+      "Both are made of solid glass walls",
+      "Both let sunlight pass inside while trapping heat so it cannot easily escape",
+      "Both block all sunlight from entering",
+      "Both are used only at the North Pole"
+    ],
+    "answerIndex": 1,
+    "reason": "A glass greenhouse traps heat inside in winter just as greenhouse gases trap heat in the atmosphere (pp. 52–53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q280",
+    "qNum": 280,
+    "question": "Find the odd one out among these atmospheric gases:",
+    "options": [
+      "Nitrogen",
+      "Methane",
+      "Ozone",
+      "Carbon dioxide"
+    ],
+    "answerIndex": 0,
+    "reason": "CO₂, methane, and ozone are greenhouse gases; nitrogen is not (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q281",
+    "qNum": 281,
+    "question": "During which season is a glass greenhouse especially useful for growing off-season vegetables and flowers?",
+    "options": [
+      "Only at night",
+      "Hottest month of summer",
+      "Only during floods",
+      "Winter"
+    ],
+    "answerIndex": 3,
+    "reason": "A greenhouse traps heat to keep plants warm in winter (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q282",
+    "qNum": 282,
+    "question": "How many specific greenhouse gases are named in the 'For Your Information' box on p. 53?",
+    "options": [
+      "Two (nitrogen and oxygen)",
+      "One (only oxygen)",
+      "Five (CO₂, methane, nitrogen oxide, ozone, water vapours)",
+      "Ten"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 53 names five greenhouse gases: CO₂, methane, nitrogen oxide, ozone, and water vapours."
+  },
+  {
+    "id": "c5_science_ch3_4_q283",
+    "qNum": 283,
+    "question": "Which gas is BOTH a major greenhouse gas AND released in large quantities by burning fossil fuels?",
+    "options": [
+      "Nitrogen (N₂)",
+      "Carbon dioxide (CO₂)",
+      "Argon",
+      "Oxygen (O₂)"
+    ],
+    "answerIndex": 1,
+    "reason": "Burning fossil fuels releases CO₂, a key greenhouse gas (pp. 49, 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q284",
+    "qNum": 284,
+    "question": "What is the main purpose of building a glass greenhouse in cold regions?",
+    "options": [
+      "To trap heat inside so vegetables and flowers can grow in winter",
+      "To store sewage water",
+      "To block sunlight completely",
+      "To manufacture fossil fuels"
+    ],
+    "answerIndex": 0,
+    "reason": "A glass greenhouse traps heat to grow vegetables and flowers in winter (p. 52)."
+  },
+  {
+    "id": "c5_science_ch3_4_q285",
+    "qNum": 285,
+    "question": "In the natural greenhouse effect, greenhouse gases allow ____ to enter the atmosphere and trap inside. ____",
+    "options": [
+      "Rainwater; oxygen",
+      "Soot; nitrogen",
+      "Ice; carbon",
+      "Sunlight; heat"
+    ],
+    "answerIndex": 3,
+    "reason": "Greenhouse gases let sunlight enter and trap heat inside Earth's atmosphere (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q286",
+    "qNum": 286,
+    "question": "Which three fuels are classified as fossil fuels in the 'Do you know?' box on p. 53?",
+    "options": [
+      "Sunlight, wind, and water",
+      "Plastic, glass, and rubber",
+      "Coal, crude oil, and natural gas",
+      "Wood, paper, and dry leaves"
+    ],
+    "answerIndex": 2,
+    "reason": "Coal, crude oil, and natural gas are fossil fuels (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q287",
+    "qNum": 287,
+    "question": "What are the main effects of global warming listed on p. 53?",
+    "options": [
+      "Disappearance of oxygen from water",
+      "Climate change, melting of North and South Pole ice, rising sea levels, more rains/floods, and possible disappearance of coastal areas and islands",
+      "Formation of new glaciers and lower sea levels",
+      "Permanent winter across the equator"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 53 lists climate change, melting polar ice, sea level rise, more rains/floods, and vanishing coastal areas/islands."
+  },
+  {
+    "id": "c5_science_ch3_4_q288",
+    "qNum": 288,
+    "question": "How long ago were fossil fuels formed from the buried remains of plants and animals?",
+    "options": [
+      "Millions of years ago",
+      "About 5 years ago",
+      "About 50 years ago",
+      "In a single winter season"
+    ],
+    "answerIndex": 0,
+    "reason": "Fossil fuels formed from buried remains from millions of years ago (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q289",
+    "qNum": 289,
+    "question": "In the global warming chain, what is the DIRECT result of the melting of ice at the North and South Poles?",
+    "options": [
+      "Stoppage of rainfall",
+      "Growth of new islands",
+      "Drop in Earth's temperature",
+      "Rise in sea level"
+    ],
+    "answerIndex": 3,
+    "reason": "Melting of North and South Pole ice causes sea levels to rise (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q290",
+    "qNum": 290,
+    "question": "What is the main cause of global warming?",
+    "options": [
+      "Decomposition of leaves",
+      "Planting forests",
+      "Increase in greenhouse gases from burning fossil fuels",
+      "Using glass greenhouses for flowers"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact ETEA match (CT CBT Mardan/Hazara 2025 C3): greenhouse gases are the main cause of global warming (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q291",
+    "qNum": 291,
+    "question": "Which of the following processes does NOT lead to global warming?",
+    "options": [
+      "Burning coal in power plants",
+      "Photosynthesis",
+      "Exhaust from petrol vehicles",
+      "Deforestation and forest fires"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact ETEA match (CT Bannu/Kohat 2022 #22): photosynthesis absorbs CO₂ and does NOT cause global warming (pp. 53–54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q292",
+    "qNum": 292,
+    "question": "The gradual rise in the average temperature of Earth's atmosphere due to excess greenhouse gases is called:",
+    "options": [
+      "Global warming",
+      "Smog",
+      "Biodegradation",
+      "Acid rain"
+    ],
+    "answerIndex": 0,
+    "reason": "Rising Earth temperature from increased greenhouse gases is global warming (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q293",
+    "qNum": 293,
+    "question": "Which of the following is NOT a fossil fuel?",
+    "options": [
+      "Natural gas",
+      "Coal",
+      "Crude oil",
+      "Wind energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Coal, crude oil, and natural gas are fossil fuels; wind energy is not (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q294",
+    "qNum": 294,
+    "question": "Due to rising sea levels caused by global warming, which geographical areas are at risk of disappearing?",
+    "options": [
+      "High mountain peaks only",
+      "Inland deserts only",
+      "Coastal areas and islands",
+      "Underground coal mines"
+    ],
+    "answerIndex": 2,
+    "reason": "Rising sea levels threaten coastal areas and islands with submergence/disappearance (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q295",
+    "qNum": 295,
+    "question": "Ice melts at which two polar regions of the Earth as a result of global warming?",
+    "options": [
+      "Only the Sahara Desert",
+      "North Pole and South Pole",
+      "Only coastal beaches",
+      "Equator and Tropics"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 53 specifically names melting ice at the North and South Poles."
+  },
+  {
+    "id": "c5_science_ch3_4_q296",
+    "qNum": 296,
+    "question": "Arrange the global warming sequence in correct order: (1) Sea level rises (2) Burning fossil fuels (3) Polar ice melts (4) Greenhouse gases increase & Earth warms.",
+    "options": [
+      "2 → 4 → 3 → 1",
+      "4 → 2 → 1 → 3",
+      "1 → 2 → 3 → 4",
+      "3 → 1 → 4 → 2"
+    ],
+    "answerIndex": 0,
+    "reason": "Burning fossil fuels → more greenhouse gases/warming → polar ice melts → sea level rises (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q297",
+    "qNum": 297,
+    "question": "What were fossil fuels (coal, crude oil, natural gas) originally formed from?",
+    "options": [
+      "Melted plastic bottles",
+      "Frozen polar ice",
+      "Factory chimney smoke",
+      "Buried remains of plants and animals from millions of years ago"
+    ],
+    "answerIndex": 3,
+    "reason": "Fossil fuels formed from buried remains of living organisms millions of years ago (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q298",
+    "qNum": 298,
+    "question": "Along with rising sea levels, which weather disasters become MORE frequent due to global warming?",
+    "options": [
+      "Instant freezing of the equator",
+      "Zero wind worldwide",
+      "More rains and floods",
+      "Total disappearance of oceans"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 53 states global warming causes climate change, polar ice melting, sea level rise, and more rains and floods."
+  },
+  {
+    "id": "c5_science_ch3_4_q299",
+    "qNum": 299,
+    "question": "How does burning fossil fuels connect to global warming?",
+    "options": [
+      "Burning fossil fuels removes CO₂ from air",
+      "Burning fossil fuels releases extra greenhouse gases, which trap more heat and raise Earth's temperature",
+      "Burning fossil fuels absorbs heat from the Sun",
+      "Burning fossil fuels freezes polar ice"
+    ],
+    "answerIndex": 1,
+    "reason": "Burning fossil fuels increases greenhouse gases → stronger greenhouse effect → global warming (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q300",
+    "qNum": 300,
+    "question": "Low-lying islands in the ocean face the greatest danger from global warming because:",
+    "options": [
+      "Melting polar ice raises sea levels, which may submerge coastal areas and islands",
+      "Islands have no sunlight",
+      "Islands have too many trees",
+      "Sea levels are falling rapidly"
+    ],
+    "answerIndex": 0,
+    "reason": "Rising sea levels from melting polar ice threaten to make coastal areas and islands disappear (p. 53)."
+  },
+  {
+    "id": "c5_science_ch3_4_q301",
+    "qNum": 301,
+    "question": "What is the name of Pakistan's tree-planting campaign mentioned in 'Interesting Information' on p. 54, and when did it start?",
+    "options": [
+      "Green Desert Campaign, started from 2010",
+      "Plastic Free Drive, started from 2022",
+      "Million Grass Project, started from 2005",
+      "Billion Tree Plantation, started from 2018"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 54 names Pakistan's 'Billion Tree Plantation' starting from 2018."
+  },
+  {
+    "id": "c5_science_ch3_4_q302",
+    "qNum": 302,
+    "question": "Which set lists THREE textbook preventive measures to reduce environmental pollution from p. 54?",
+    "options": [
+      "Leave garbage in open heaps, build kilns in towns, and spray excess insecticides",
+      "Dump sewage in canals, burn garbage, and cut forests",
+      "Shift factories away from cities, neutralize factory smoke, and plant more trees",
+      "Use more smoky vehicles, burn rubber, and use polythene bags"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 54 lists shifting factories, neutralizing smoke, protecting rivers, proper garbage disposal, banning smoky vehicles, cutting fewer trees, and planting more trees."
+  },
+  {
+    "id": "c5_science_ch3_4_q303",
+    "qNum": 303,
+    "question": "According to 'Interesting Information' on p. 54, in how many years was the Billion Tree Plantation target achieved?",
+    "options": [
+      "1 year",
+      "5 years",
+      "15 years",
+      "25 years"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 54 states the Billion Tree Plantation target was achieved in 5 years."
+  },
+  {
+    "id": "c5_science_ch3_4_q304",
+    "qNum": 304,
+    "question": "What should factories do to their smoke BEFORE releasing it into the atmosphere?",
+    "options": [
+      "Neutralize (treat/filter) the smoke",
+      "Release it directly at street level",
+      "Cool it with crude oil",
+      "Mix it with rainwater"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 54 recommends neutralizing factory smoke before release."
+  },
+  {
+    "id": "c5_science_ch3_4_q305",
+    "qNum": 305,
+    "question": "Where should factories be located to protect city residents from pollution?",
+    "options": [
+      "Built inside schools",
+      "Built in the centre of residential areas",
+      "Built right beside drinking-water lakes",
+      "Shifted away from cities"
+    ],
+    "answerIndex": 3,
+    "reason": "Factories should be shifted away from cities (p. 54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q306",
+    "qNum": 306,
+    "question": "What action regarding vehicles is recommended on p. 54 to control air pollution?",
+    "options": [
+      "Remove silencers from all cars",
+      "Burn rubber tyres on highways",
+      "Reduce or ban smoky vehicles",
+      "Increase diesel smoke"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 54 advises reducing or banning smoky vehicles."
+  },
+  {
+    "id": "c5_science_ch3_4_q307",
+    "qNum": 307,
+    "question": "How does a large-scale campaign like the Billion Tree Plantation help combat environmental pollution?",
+    "options": [
+      "Trees break down polythene bags into coal",
+      "Trees absorb carbon dioxide, purify the air, and help reduce global warming",
+      "Trees stop rivers from flowing",
+      "Trees emit methane and ozone"
+    ],
+    "answerIndex": 1,
+    "reason": "Planting more trees reduces CO₂, air pollution, and global warming (pp. 53–54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q308",
+    "qNum": 308,
+    "question": "To prevent water pollution, p. 54 specifically advises keeping polluted water out of:",
+    "options": [
+      "Rivers, canals, and lakes",
+      "Oil refineries only",
+      "Greenhouses only",
+      "Garbage buckets only"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 54 states polluted water should not be allowed to enter rivers, canals, and lakes."
+  },
+  {
+    "id": "c5_science_ch3_4_q309",
+    "qNum": 309,
+    "question": "Which of the following is NOT one of the preventive measures listed on p. 54?",
+    "options": [
+      "Cutting fewer trees",
+      "Planting more trees",
+      "Proper garbage disposal",
+      "Dumping household garbage into canals"
+    ],
+    "answerIndex": 3,
+    "reason": "Dumping garbage into canals causes water pollution rather than preventing it (pp. 50, 54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q310",
+    "qNum": 310,
+    "question": "Along with planting more trees, what related forestry practice is advised on p. 54?",
+    "options": [
+      "Replace forests with brick kilns",
+      "Spray factories with oil",
+      "Cut fewer trees",
+      "Burn dry forests"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 54 lists both cutting fewer trees and planting more trees."
+  },
+  {
+    "id": "c5_science_ch3_4_q311",
+    "qNum": 311,
+    "question": "How many main preventive measures against environmental pollution are bulleted on p. 54?",
+    "options": [
+      "Twenty measures",
+      "Seven preventive measures",
+      "Two preventive measures",
+      "Only one measure"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 54 lists 7 preventive measures (factories, smoke, water, garbage, vehicles, cutting fewer trees, planting more trees)."
+  },
+  {
+    "id": "c5_science_ch3_4_q312",
+    "qNum": 312,
+    "question": "Which country launched the 'Billion Tree Plantation' initiative highlighted on p. 54?",
+    "options": [
+      "Pakistan",
+      "Japan",
+      "Brazil",
+      "Canada"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 54 highlights Pakistan's 'Billion Tree Plantation' campaign (2018, 5 years)."
+  },
+  {
+    "id": "c5_science_ch3_4_q313",
+    "qNum": 313,
+    "question": "If a town's air is heavily polluted by old buses emitting thick black exhaust, which p. 54 preventive measure directly addresses the problem?",
+    "options": [
+      "Cut down roadside trees",
+      "Burn rubber tyres",
+      "Dump garbage in canals",
+      "Reduce or ban smoky vehicles"
+    ],
+    "answerIndex": 3,
+    "reason": "Reducing or banning smoky vehicles directly reduces urban vehicle air pollution (p. 54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q314",
+    "qNum": 314,
+    "question": "Which one of these is non-biodegradable?",
+    "options": [
+      "Feathers",
+      "Paper",
+      "Leaves of plants",
+      "Polythene bag"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact printed Exercise Q1.iii & ETEA match (CT Hazara 2022 #23): polythene bag is non-biodegradable (pp. 54–55, 57)."
+  },
+  {
+    "id": "c5_science_ch3_4_q315",
+    "qNum": 315,
+    "question": "In Activity 4.5, which six items are placed in separate bags for one week to observe biodegradability?",
+    "options": [
+      "Glass, iron, steel, gold, silver, and copper",
+      "Wood, bread, water, leather, stone, and fruit",
+      "Coal, oil, gas, soot, ash, and sand",
+      "Onion, garlic, potato, rose, maize, and gram"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 4.5 (p. 54) lists six items: Wood, Bread, Water, Leather, Stone, and Fruit."
+  },
+  {
+    "id": "c5_science_ch3_4_q316",
+    "qNum": 316,
+    "question": "Exercise Q4 (Investigate, p. 57) asks students to investigate two topics: the relationship between diseases and pollution, and:",
+    "options": [
+      "Counting flower petals in winter",
+      "Making glass greenhouses",
+      "Identifying biodegradable and non-biodegradable materials in the environment",
+      "Measuring the weight of planets"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise Q4 (p. 57) covers (i) diseases & pollution relationship and (ii) identifying bio/non-bio materials."
+  },
+  {
+    "id": "c5_science_ch3_4_q317",
+    "qNum": 317,
+    "question": "Among the six items tested in Activity 4.5 for one week, which two decay the fastest as biodegradable organic matter?",
+    "options": [
+      "Water and stone",
+      "Stone and leather",
+      "Stone and wood",
+      "Bread and fruit"
+    ],
+    "answerIndex": 3,
+    "reason": "Bread and fruit are readily broken down by bacteria and fungi within days (p. 54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q318",
+    "qNum": 318,
+    "question": "When sorting household waste into biodegradable and non-biodegradable bins (Exercise Q4, p. 57), which set belongs ONLY in the biodegradable bin?",
+    "options": [
+      "Polythene bags, plastic bottles, and computer components",
+      "Stone, glass bottles, and plastic toys",
+      "Bread, rice, meat, fruits, vegetables, and paper",
+      "Computer parts, metal cans, and polythene"
+    ],
+    "answerIndex": 2,
+    "reason": "Bread, rice, meat, fruits, vegetables, and paper are biodegradable (pp. 54–55)."
+  },
+  {
+    "id": "c5_science_ch3_4_q319",
+    "qNum": 319,
+    "question": "Which two groups of living organisms break down biodegradable materials into simpler substances that mix into the soil?",
+    "options": [
+      "Insects and bats",
+      "Bacteria and fungi",
+      "Algae and mosses",
+      "Fish and birds"
+    ],
+    "answerIndex": 1,
+    "reason": "Bacteria and fungi decompose biodegradable materials into soil (p. 54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q320",
+    "qNum": 320,
+    "question": "Which of the following pairs consists ONLY of biodegradable materials?",
+    "options": [
+      "Meat and paper",
+      "Polythene bag and meat",
+      "Plastic bottle and polythene bag",
+      "Computer parts and glass"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact ETEA match (CT Dir/Swat 2022 #126): meat and paper are both biodegradable (p. 55)."
+  },
+  {
+    "id": "c5_science_ch3_4_q321",
+    "qNum": 321,
+    "question": "Materials that CANNOT be broken down into simpler substances by natural decomposers (bacteria and fungi) are called:",
+    "options": [
+      "Biodegradable materials",
+      "Organic fertilizers",
+      "Fossil fuels",
+      "Non-biodegradable materials"
+    ],
+    "answerIndex": 3,
+    "reason": "Materials resistant to breakdown by bacteria and fungi are non-biodegradable (p. 54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q322",
+    "qNum": 322,
+    "question": "Which item in Activity 4.5 remains completely unchanged after one week because it is non-biodegradable?",
+    "options": [
+      "Fruit",
+      "Soft vegetable peels",
+      "Stone",
+      "Bread"
+    ],
+    "answerIndex": 2,
+    "reason": "Stone cannot be broken down by bacteria and fungi (p. 54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q323",
+    "qNum": 323,
+    "question": "Which set of items belongs ONLY in the non-biodegradable bin?",
+    "options": [
+      "Vegetables, meat, and dry leaves",
+      "Polythene bags, plastic bottles, and computer components",
+      "Paper, feathers, and plant leaves",
+      "Fruit peels, rice, and bread"
+    ],
+    "answerIndex": 1,
+    "reason": "Polythene bags, plastic bottles, and computer components are textbook non-biodegradable examples (pp. 54–55)."
+  },
+  {
+    "id": "c5_science_ch3_4_q324",
+    "qNum": 324,
+    "question": "Find the odd one out based on biodegradability:",
+    "options": [
+      "Plastic bottle",
+      "Feathers",
+      "Paper",
+      "Leaves of plants"
+    ],
+    "answerIndex": 0,
+    "reason": "Plastic bottle is non-biodegradable; feathers, paper, and leaves are biodegradable (pp. 54–55, 57)."
+  },
+  {
+    "id": "c5_science_ch3_4_q325",
+    "qNum": 325,
+    "question": "Which material does NOT belong with the other three based on biodegradability?",
+    "options": [
+      "Plastic bottle",
+      "Computer components",
+      "Polythene bag",
+      "Rice"
+    ],
+    "answerIndex": 3,
+    "reason": "Rice is biodegradable; polythene bag, plastic bottle, and computer components are non-biodegradable (pp. 54–55)."
+  },
+  {
+    "id": "c5_science_ch3_4_q326",
+    "qNum": 326,
+    "question": "What happens to biodegradable materials after bacteria and fungi break them down?",
+    "options": [
+      "They become crude oil in one day",
+      "They turn into polythene bags",
+      "They turn into simpler substances and become part of the soil",
+      "They float permanently in the upper atmosphere"
+    ],
+    "answerIndex": 2,
+    "reason": "Decomposers convert biodegradable waste into simpler substances that enrich soil (p. 54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q327",
+    "qNum": 327,
+    "question": "Why are discarded computer components classified as non-biodegradable on p. 55?",
+    "options": [
+      "They dissolve in rainwater in one hour",
+      "Bacteria and fungi cannot break down their plastic, metal, and electronic parts into soil",
+      "They are made of fruit peels",
+      "They are eaten by insects"
+    ],
+    "answerIndex": 1,
+    "reason": "Computer components are listed as non-biodegradable materials (pp. 54–55)."
+  },
+  {
+    "id": "c5_science_ch3_4_q328",
+    "qNum": 328,
+    "question": "In Activity 4.5, for how long are the six test items (Wood, Bread, Water, Leather, Stone, Fruit) kept in bags to observe changes?",
+    "options": [
+      "One week",
+      "One year",
+      "Ten minutes",
+      "One hour"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 4.5 keeps the 6 items in bags for 1 week (p. 54)."
+  },
+  {
+    "id": "c5_science_ch3_4_q329",
+    "qNum": 329,
+    "question": "Which comparison between biodegradable and non-biodegradable materials is CORRECT?",
+    "options": [
+      "Neither is affected by bacteria or fungi",
+      "Biodegradable: polythene and glass; Non-biodegradable: bread and vegetables",
+      "Both break down in 24 hours",
+      "Biodegradable: broken down by bacteria & fungi into soil (e.g., paper, bread); Non-biodegradable: cannot be broken down (e.g., polythene, plastic bottle)"
+    ],
+    "answerIndex": 3,
+    "reason": "Decomposers break down biodegradable items into soil, but cannot break down non-biodegradable plastics (pp. 54–55)."
+  },
+  {
+    "id": "c5_science_ch3_4_q330",
+    "qNum": 330,
+    "question": "According to Exercise Q4 CRQ, why did the Government of Pakistan ban ordinary polythene bags?",
+    "options": [
+      "Because they decompose too quickly in the shop",
+      "Because they are made from paper",
+      "Because they are non-biodegradable, pollute land and water for years, and block sewerage drains",
+      "Because they increase soil fertility"
+    ],
+    "answerIndex": 2,
+    "reason": "Ordinary polythene bags are non-biodegradable, clog drains, and severely pollute land and water (p. 58)."
+  },
+  {
+    "id": "c5_science_ch3_4_q331",
+    "qNum": 331,
+    "question": "What is special about 'D2W' polythene bags mentioned in Exercise Q4 CRQ on p. 58?",
+    "options": [
+      "They are used only to store crude oil",
+      "They contain an oxo-biodegradable additive that helps the plastic break down much faster in the environment",
+      "They never break down even after 1000 years",
+      "They are made of pure glass"
+    ],
+    "answerIndex": 1,
+    "reason": "D2W is an oxo-biodegradable plastic additive designed to make polythene bags degrade faster (p. 58)."
+  },
+  {
+    "id": "c5_science_ch3_4_q332",
+    "qNum": 332,
+    "question": "Pollution caused by non-biodegradable materials can be reduced by following which principle taught on p. 55?",
+    "options": [
+      "4R Principle (Recycle, Reuse, Reduce, Refuse)",
+      "5K Kingdom Principle",
+      "2W Principle",
+      "4W Whorl Principle"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA match (PST Lower Dir/Swat 2022 #55 tests 3R/4R): Grade 5 p. 55 specifically teaches the 4R Principle."
+  },
+  {
+    "id": "c5_science_ch3_4_q333",
+    "qNum": 333,
+    "question": "Which list correctly gives all four R's of the 4R Principle on p. 55?",
+    "options": [
+      "Run, Rest, Read, Write",
+      "Remove, Replace, Repair, React",
+      "Rain, River, Root, Rock",
+      "Recycle, Reuse, Reduce, Refuse"
+    ],
+    "answerIndex": 3,
+    "reason": "The 4R Principle consists of Recycle, Reuse, Reduce, and Refuse (p. 55)."
+  },
+  {
+    "id": "c5_science_ch3_4_q334",
+    "qNum": 334,
+    "question": "Melting old plastic bottles in a factory to manufacture new plastic products is an example of which 'R'?",
+    "options": [
+      "Reduce",
+      "Reuse",
+      "Recycle",
+      "Refuse"
+    ],
+    "answerIndex": 2,
+    "reason": "Processing used materials into new products is Recycling (p. 55)."
+  },
+  {
+    "id": "c5_science_ch3_4_q335",
+    "qNum": 335,
+    "question": "Using an empty glass jam jar at home to store spices instead of throwing it away is an example of:",
+    "options": [
+      "Burning",
+      "Reuse",
+      "Refuse",
+      "Recycle"
+    ],
+    "answerIndex": 1,
+    "reason": "Using an item again for the same or another purpose is Reuse (p. 55)."
+  },
+  {
+    "id": "c5_science_ch3_4_q336",
+    "qNum": 336,
+    "question": "Buying fewer packaged items and minimizing daily waste generation is an example of:",
+    "options": [
+      "Reduce",
+      "Recycle",
+      "Dumping",
+      "Polluting"
+    ],
+    "answerIndex": 0,
+    "reason": "Cutting down the amount of waste we generate is Reduce (p. 55)."
+  },
+  {
+    "id": "c5_science_ch3_4_q337",
+    "qNum": 337,
+    "question": "According to Chapter 4 (and Exercise Q4 CRQ, p. 58), what is the single MAIN root cause of increasing environmental pollution today?",
+    "options": [
+      "Seed germination in spring",
+      "Earth's daily rotation",
+      "Natural pollination by bees",
+      "Human activities (burning fossil fuels, industrial/vehicle waste, deforestation, and non-biodegradable plastics)"
+    ],
+    "answerIndex": 3,
+    "reason": "Human activities drive air, water, and land pollution (pp. 49–55, 58)."
+  },
+  {
+    "id": "c5_science_ch3_4_q338",
+    "qNum": 338,
+    "question": "Which of the following is NOT one of the four R's in the 4R Principle on p. 55?",
+    "options": [
+      "Refuse",
+      "Recycle",
+      "Replace",
+      "Reuse"
+    ],
+    "answerIndex": 2,
+    "reason": "The four R's on p. 55 are Recycle, Reuse, Reduce, and Refuse — not Replace."
+  },
+  {
+    "id": "c5_science_ch3_4_q339",
+    "qNum": 339,
+    "question": "Carrying a washable cloth bag to the market instead of taking disposable plastic bags best demonstrates:",
+    "options": [
+      "Burning rubber",
+      "Refuse and Reduce (and Reuse of the cloth bag)",
+      "Water pollution",
+      "Acid rain"
+    ],
+    "answerIndex": 1,
+    "reason": "Using a reusable cloth bag refuses single-use polythene and reduces plastic waste (pp. 55, 58)."
+  },
+  {
+    "id": "c5_science_ch3_4_q340",
+    "qNum": 340,
+    "question": "Which 'R' in the 4R Principle taught on p. 55 is the EXTRA fourth R beyond the traditional 3R (Reduce, Reuse, Recycle)?",
+    "options": [
+      "Refuse",
+      "Remove",
+      "Run",
+      "Rebuild"
+    ],
+    "answerIndex": 0,
+    "reason": "Grade 5 p. 55 teaches 4R: Recycle, Reuse, Reduce, and Refuse."
+  },
+  {
+    "id": "c5_science_ch3_4_q341",
+    "qNum": 341,
+    "question": "What does the 'D2W' label printed on eco-friendlier polythene bags indicate?",
+    "options": [
+      "Disposal by open burning",
+      "Double-weight non-biodegradable plastic",
+      "Drinking-water storage only",
+      "An oxo-biodegradable additive that accelerates breakdown of the plastic bag"
+    ],
+    "answerIndex": 3,
+    "reason": "D2W bags contain an oxo-biodegradable additive so they degrade faster than ordinary polythene (p. 58)."
+  },
+  {
+    "id": "c5_science_ch3_4_q342",
+    "qNum": 342,
+    "question": "Converting waste paper and old cardboard into fresh notebooks is an example of which 'R' of the 4R Principle?",
+    "options": [
+      "Refuse",
+      "Pollute",
+      "Recycle",
+      "Burn"
+    ],
+    "answerIndex": 2,
+    "reason": "Remanufacturing waste paper into new paper products is Recycling (p. 55)."
+  },
+  {
+    "id": "c5_science_ch3_4_q343",
+    "qNum": 343,
+    "question": "In Exercise Q5 (Preparing Organic Fertilizer, p. 58), which six materials are required?",
+    "options": [
+      "Candle, matchbox, glass, soot, rubber, and coal",
+      "Plastic bucket, fruit/vegetable peels & eggshells, grass, dry leaves, water, and a wooden rod",
+      "Tweezers, rose stem, knife, soil, and plastic bag",
+      "Glass jar, oil, freezer, maize seeds, cotton, and cork"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise Q5 (p. 58) lists plastic bucket, peels/eggshell, grass, dry leaves, water, and wooden rod."
+  },
+  {
+    "id": "c5_science_ch3_4_q344",
+    "qNum": 344,
+    "question": "In Exercise Q5, why is the compost mixture stirred with a wooden rod?",
+    "options": [
+      "To supply oxygen so bacteria and fungi can decompose the organic waste properly",
+      "To turn the plastic bucket into glass",
+      "To freeze the peels",
+      "To remove all water"
+    ],
+    "answerIndex": 0,
+    "reason": "Stirring with a wooden rod introduces oxygen for aerobic decomposition (p. 58)."
+  },
+  {
+    "id": "c5_science_ch3_4_q345",
+    "qNum": 345,
+    "question": "Why can fruit peels, eggshells, grass, and dry leaves be used to make organic fertilizer in Exercise Q5, whereas polythene bags cannot?",
+    "options": [
+      "Polythene bags decompose too quickly",
+      "Peels contain crude oil",
+      "Grass is made of glass",
+      "Peels, grass, and leaves are biodegradable, while polythene bags are non-biodegradable"
+    ],
+    "answerIndex": 3,
+    "reason": "Only biodegradable organic materials break down into compost/organic fertilizer (pp. 54, 58)."
+  },
+  {
+    "id": "c5_science_ch3_4_q346",
+    "qNum": 346,
+    "question": "What benefit does preparing organic fertilizer from kitchen waste provide to the environment?",
+    "options": [
+      "It increases fossil fuel burning",
+      "It creates non-biodegradable plastic",
+      "It reduces household garbage and replaces harmful chemical fertilizers in soil",
+      "It increases air pollution and smog"
+    ],
+    "answerIndex": 2,
+    "reason": "Organic fertilizer recycles biodegradable waste and reduces chemical fertilizer pollution (pp. 50, 58)."
+  },
+  {
+    "id": "c5_science_ch3_4_q347",
+    "qNum": 347,
+    "question": "Which statement summarizes Key Points of Chapter 4 ACCURATELY?",
+    "options": [
+      "Sewerage bacteria add oxygen to rivers so fish grow faster",
+      "Pollution has 3 types (air, water, land), burning fossil fuels increases greenhouse gases causing global warming, and the 4R Principle reduces non-biodegradable waste",
+      "Pollution has 5 types, oxygen is the main greenhouse gas, and polythene is biodegradable",
+      "Smog forms only in summer without sunlight, and acid rain helps trees grow"
+    ],
+    "answerIndex": 1,
+    "reason": "Summarizes core Key Points on p. 56 accurately."
+  },
+  {
+    "id": "c5_science_ch3_4_q348",
+    "qNum": 348,
+    "question": "In Exercise Q5, what colour change indicates that the biodegradable waste has turned into ready-to-use organic fertilizer?",
+    "options": [
+      "It turns brown",
+      "It turns bright blue",
+      "It turns silver",
+      "It turns transparent"
+    ],
+    "answerIndex": 0,
+    "reason": "When the decomposed mixture turns brown, it is ready as organic fertilizer (p. 58)."
+  },
+  {
+    "id": "c5_science_ch3_4_q349",
+    "qNum": 349,
+    "question": "Which item should NEVER be added to the organic fertilizer bucket in Exercise Q5?",
+    "options": [
+      "Dry leaves",
+      "Grass clippings",
+      "Vegetable peels",
+      "Polythene bag pieces or plastic bottle caps"
+    ],
+    "answerIndex": 3,
+    "reason": "Plastic/polythene is non-biodegradable and will not decompose into organic fertilizer (pp. 54, 58)."
+  },
+  {
+    "id": "c5_science_ch3_4_q350",
+    "qNum": 350,
+    "question": "In Exercise Q5, why is water added to the bucket of peels, grass, and dry leaves?",
+    "options": [
+      "To dissolve the wooden rod",
+      "To drown the plastic bucket",
+      "Moisture is needed by decomposers (bacteria and fungi) to break down the organic waste",
+      "To create acid rain"
+    ],
+    "answerIndex": 2,
+    "reason": "Decomposers need moisture (water) and oxygen (stirring) to turn organic waste into brown fertilizer (p. 58)."
+  },
+  {
+    "id": "c5_science_ch3_4_q351",
+    "qNum": 351,
+    "question": "Which tool is used in Exercise Q5 to stir the organic waste inside the plastic bucket?",
+    "options": [
+      "A glass thermometer",
+      "A wooden rod",
+      "Tweezers",
+      "A metal saw"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise Q5 uses a wooden rod to stir the compost mixture to supply oxygen (p. 58)."
+  },
+  {
+    "id": "c5_science_ch3_4_q352",
+    "qNum": 352,
+    "question": "Which textbook section on p. 56 summarizes the main facts of Chapter 4 in 10 concise bullet points?",
+    "options": [
+      "Key Points",
+      "Point to Ponder",
+      "Project Q5",
+      "Activity 4.1"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 56 contains the 10 Key Points summarizing Chapter 4."
+  }
+]

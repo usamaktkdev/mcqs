@@ -115,6 +115,12 @@
               "title": "Chapter 1: Classification of Living Things & Chapter 2: Microorganisms",
               "file": "data/class5/science/ch1-2.json",
               "count": 355
+            },
+            {
+              "id": "c5_science_ch3_4",
+              "title": "Chapter 3: Flowers and Seeds & Chapter 4: Environmental Pollution",
+              "file": "data/class5/science/ch3-4.json",
+              "count": 352
             }
           ]
         }
