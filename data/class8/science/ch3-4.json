@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "c8_science_ch3_4_q1",
+    "qNum": 1,
+    "question": "A stranger accurately guesses whose child or sibling you are mainly because:",
+    "options": [
+      "Environmental diet alone determines facial shape",
+      "Strangers can see chromosomes inside skin cells",
+      "All humans living in one town have identical DNA",
+      "Physical traits are passed from parents to offspring through heredity"
+    ],
+    "answerIndex": 3,
+    "reason": "Heredity transmits physical traits from parents to offspring, creating family resemblance (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q2",
+    "qNum": 2,
+    "question": "The passing of traits from parents to the next generation is known as:",
+    "options": [
+      "Mutation",
+      "Adaptation",
+      "Heredity",
+      "Cytokinesis"
+    ],
+    "answerIndex": 2,
+    "reason": "Heredity is the transmission of traits/genetic information from parents to offspring (pp. 31–32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q3",
+    "qNum": 3,
+    "question": "The branch of biology that studies how traits are passed from parents to their offspring is called:",
+    "options": [
+      "Ecology",
+      "Genetics",
+      "Physiology",
+      "Taxonomy"
+    ],
+    "answerIndex": 1,
+    "reason": "Genetics is the study of heredity and how traits pass from parents to offspring (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q4",
+    "qNum": 4,
+    "question": "According to the Unit 3 Key Points, genetics is specifically defined as the study of:",
+    "options": [
+      "Cell organelles during respiration",
+      "Food chains and ecosystems",
+      "Only environmental effects on growth",
+      "Genes and their role in inheritance"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Point 1 (p. 41): Genetics is the study of genes and their role in inheritance."
+  },
+  {
+    "id": "c8_science_ch3_4_q5",
+    "qNum": 5,
+    "question": "Which of the following is an example of a heritable trait mentioned in Section 3.1?",
+    "options": [
+      "Language spoken",
+      "Reading speed",
+      "A broken bone",
+      "Eye colour"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 3.1 (p. 32) lists eye colour, skin colour, height, and hair texture as inherited traits."
+  },
+  {
+    "id": "c8_science_ch3_4_q6",
+    "qNum": 6,
+    "question": "All of the following are inherited physical traits listed on page 32 EXCEPT:",
+    "options": [
+      "Eye colour",
+      "Skin colour",
+      "Driving skill",
+      "Hair texture"
+    ],
+    "answerIndex": 2,
+    "reason": "Driving skill is learned, not genetically inherited; eye colour, skin colour, and hair texture are inherited (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q7",
+    "qNum": 7,
+    "question": "Why can a child share noticeable features with grandparents as well as parents?",
+    "options": [
+      "Cells from grandparents fuse directly with grandchildren",
+      "Genetic traits are transmitted across generations through heredity",
+      "Only height is inherited from parents",
+      "Grandparents share the exact same diet as grandchildren"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 32 notes each individual has features identical to parents, grandparents, or siblings via heredity."
+  },
+  {
+    "id": "c8_science_ch3_4_q8",
+    "qNum": 8,
+    "question": "Which of the following is a NON-heritable characteristic that cannot be passed from parents to offspring?",
+    "options": [
+      "A lost organ or scar from an accident",
+      "ABO blood group",
+      "Attached earlobes",
+      "Hair texture"
+    ],
+    "answerIndex": 0,
+    "reason": "Acquired injuries such as a lost organ or scar are non-heritable; only genetic traits pass to offspring (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q9",
+    "qNum": 9,
+    "question": "If a scientist is studying how height and eye colour are transferred from parents to children, which field are they working in?",
+    "options": [
+      "Geology",
+      "Meteorology",
+      "Botany only",
+      "Genetics"
+    ],
+    "answerIndex": 3,
+    "reason": "Genetics studies the inheritance of traits from parents to offspring (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q10",
+    "qNum": 10,
+    "question": "Heredity is the transfer of genetic information from parents to offspring that specifies:",
+    "options": [
+      "Only behavioural habits learned at school",
+      "Only the number of meals eaten daily",
+      "Structure, characteristics, and functions",
+      "Only body weight at birth"
+    ],
+    "answerIndex": 2,
+    "reason": "SLO 5 (p. 31) defines heredity as transfer of genetic info specifying structure, characteristics, and functions."
+  },
+  {
+    "id": "c8_science_ch3_4_q11",
+    "qNum": 11,
+    "question": "Figure 3.1 on page 32 displays roses of many different colours (red, yellow, pink, white) to illustrate:",
+    "options": [
+      "DNA extraction using alcohol",
+      "Variation in flowers within the same species",
+      "Asexual cloning of identical cells",
+      "Hibernation in plants"
+    ],
+    "answerIndex": 1,
+    "reason": "Figure 3.1 (p. 32) is captioned 'Variation in Flowers' showing colour differences among roses."
+  },
+  {
+    "id": "c8_science_ch3_4_q12",
+    "qNum": 12,
+    "question": "Which statement about heredity is TRUE?",
+    "options": [
+      "Humans have understood for thousands of years that certain physical traits pass between generations",
+      "Traits pass only from fathers to sons and never from mothers",
+      "Heredity occurs only in animals and not in plants",
+      "Siblings always have 100% identical genetic traits"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 3.1 (p. 32) opens by noting humans have understood trait transmission for thousands of years."
+  },
+  {
+    "id": "c8_science_ch3_4_q13",
+    "qNum": 13,
+    "question": "Which of the following is NOT an inherited characteristic in animals?",
+    "options": [
+      "Eye colour",
+      "Ear shape",
+      "Fur or skin colour",
+      "Communication skill learned through training"
+    ],
+    "answerIndex": 3,
+    "reason": "Learned communication skills are acquired, whereas fur/ skin/eye colour and ear shape are inherited (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q14",
+    "qNum": 14,
+    "question": "Which pair correctly matches the term with its definition?",
+    "options": [
+      "Adaptation — splitting of a centromere",
+      "Genetics — seasonal movement of birds",
+      "Heredity — passing of traits to the next generation",
+      "Variation — exact copying of DNA without change"
+    ],
+    "answerIndex": 2,
+    "reason": "Heredity is the passing of traits to the next generation (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q15",
+    "qNum": 15,
+    "question": "Why are two siblings born to the same parents usually similar yet not identical?",
+    "options": [
+      "They have different numbers of chromosomes",
+      "They inherit different combinations of parental traits",
+      "One inherits DNA and the other inherits only proteins",
+      "Heredity stops working after the first child"
+    ],
+    "answerIndex": 1,
+    "reason": "Sexually produced individuals share family traits via heredity but are never genetically identical (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q16",
+    "qNum": 16,
+    "question": "In the constantly changing environment, the survival of species depends on",
+    "options": [
+      "less number of genes.",
+      "small population size.",
+      "more variations.",
+      "more competition."
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. A Q8 (p. 42): Variations within a species are essential for survival in a changing environment (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q17",
+    "qNum": 17,
+    "question": "Variations are best defined as:",
+    "options": [
+      "Differences in traits between individuals of the same species",
+      "Diseases caused by lack of vitamins",
+      "Differences between living and non-living things",
+      "Identical copies of chromosomes in a cell"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 32 & Ex. C Q1 (p. 43): Variations are differences in traits among members of the same species."
+  },
+  {
+    "id": "c8_science_ch3_4_q18",
+    "qNum": 18,
+    "question": "In sexually reproducing organisms, genetic variations are caused by which two processes?",
+    "options": [
+      "Diet and humidity",
+      "Mitosis and cytokinesis",
+      "Crossing over and mutations",
+      "Migration and hibernation"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 32 lists Crossing over and Mutations as the two causes of genetic variations."
+  },
+  {
+    "id": "c8_science_ch3_4_q19",
+    "qNum": 19,
+    "question": "Which three environmental factors are listed in Section 3.2 as causes of variation?",
+    "options": [
+      "DNA, RNA, and proteins",
+      "Diet, temperature, and humidity",
+      "Light, magnetism, and gravity",
+      "Crossing over, mutations, and mitosis"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 3.2 (p. 32) lists diet, temperature, and humidity as environmental factors causing variation."
+  },
+  {
+    "id": "c8_science_ch3_4_q20",
+    "qNum": 20,
+    "question": "All of the following are environmental factors causing variation EXCEPT:",
+    "options": [
+      "Mutations",
+      "Humidity",
+      "Diet",
+      "Temperature"
+    ],
+    "answerIndex": 0,
+    "reason": "Mutations are a genetic cause of variation; diet, temperature, and humidity are environmental (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q21",
+    "qNum": 21,
+    "question": "Which of the following is NOT an environmental factor causing variation?",
+    "options": [
+      "Diet",
+      "Temperature",
+      "Humidity",
+      "Crossing over"
+    ],
+    "answerIndex": 3,
+    "reason": "Crossing over is a genetic cause of variation occurring during meiosis (pp. 32, 38–39)."
+  },
+  {
+    "id": "c8_science_ch3_4_q22",
+    "qNum": 22,
+    "question": "Which statement about sexually produced individuals is TRUE according to Section 3.2?",
+    "options": [
+      "Variations harm a species and prevent survival",
+      "Only environmental factors can cause variation",
+      "Two individuals produced sexually are never genetically identical",
+      "Sexually produced offspring have zero variations"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 32 states: 'Two individuals produced sexually are never genetically identical.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q23",
+    "qNum": 23,
+    "question": "How do genetic variations differ from environmental variations?",
+    "options": [
+      "Genetic variations are caused by humidity",
+      "Genetic variations arise from crossing over/ mutations, whereas environmental ones arise from diet, temperature, or humidity",
+      "Genetic variations occur only in plants, whereas environmental ones occur only in animals",
+      "Environmental variations are caused by crossing over"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 32 separates genetic causes (crossing over, mutations) from environmental causes (diet, temperature, humidity)."
+  },
+  {
+    "id": "c8_science_ch3_4_q24",
+    "qNum": 24,
+    "question": "Why are variations within a species considered essential for survival?",
+    "options": [
+      "They give some individuals traits that help them survive if the environment changes",
+      "They make every individual identical",
+      "They eliminate the need for reproduction",
+      "They reduce the chromosome number by half"
+    ],
+    "answerIndex": 0,
+    "reason": "More variations increase the chance that some individuals can survive environmental change (pp. 32, 42)."
+  },
+  {
+    "id": "c8_science_ch3_4_q25",
+    "qNum": 25,
+    "question": "A species with very little genetic variation is MOST at risk of extinction when:",
+    "options": [
+      "Temperatures stay constant",
+      "Its population grows rapidly",
+      "Food becomes abundant",
+      "Its environment changes rapidly or a new disease appears"
+    ],
+    "answerIndex": 3,
+    "reason": "Low variation reduces the likelihood of adaptive survival traits in a changing environment (pp. 32–33, 42)."
+  },
+  {
+    "id": "c8_science_ch3_4_q26",
+    "qNum": 26,
+    "question": "If two genetically similar plants of the same species grow to different heights because one receives richer soil and water, this difference is mainly due to:",
+    "options": [
+      "Chromosomal mutation",
+      "Crossing over",
+      "Environmental factors",
+      "Meiosis II"
+    ],
+    "answerIndex": 2,
+    "reason": "Differences driven by nutrition/diet, temperature, or humidity are environmental variations (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q27",
+    "qNum": 27,
+    "question": "Which of the following is a GENETIC source of variation rather than an environmental one?",
+    "options": [
+      "Poor diet",
+      "Crossing over during meiosis",
+      "High humidity",
+      "Cold temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Crossing over and mutations are genetic causes of variation (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q28",
+    "qNum": 28,
+    "question": "A sudden change in the DNA sequence of an organism that produces a new trait is called a:",
+    "options": [
+      "Mutation",
+      "Hibernation",
+      "Migration",
+      "Cytokinesis"
+    ],
+    "answerIndex": 0,
+    "reason": "Mutation is a genetic cause of variation in living organisms (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q29",
+    "qNum": 29,
+    "question": "Differences between a lion and a tiger are NOT called 'variations' in the textbook definition because:",
+    "options": [
+      "Only plants show variations",
+      "Lions and tigers have no DNA",
+      "Variations occur only in humans",
+      "Variations are differences between individuals of the SAME species"
+    ],
+    "answerIndex": 3,
+    "reason": "Variations are specifically differences among members of the same species (pp. 32, 41)."
+  },
+  {
+    "id": "c8_science_ch3_4_q30",
+    "qNum": 30,
+    "question": "Which factor does NOT contribute to environmental variation according to page 32?",
+    "options": [
+      "Diet",
+      "Temperature",
+      "Chromosomes",
+      "Humidity"
+    ],
+    "answerIndex": 2,
+    "reason": "Chromosomes carry genetic factors, whereas diet, temperature, and humidity are environmental factors (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q31",
+    "qNum": 31,
+    "question": "Which of the following is a continuous variation in humans?",
+    "options": [
+      "Tongue rolling",
+      "ABO blood groups",
+      "Intelligence",
+      "Free or attached ear lobe"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. A Q1 (p. 42): Intelligence shows a continuous range of values, unlike tongue rolling, ABO blood groups, or earlobes."
+  },
+  {
+    "id": "c8_science_ch3_4_q32",
+    "qNum": 32,
+    "question": "In Activity 3.2 (Variations in humans), which set of traits belongs ONLY to discontinuous variations?",
+    "options": [
+      "ABO blood group, tongue rolling, free/attached earlobe, left/right handed",
+      "Skin colour, hair colour, height, foot size",
+      "Height, skin colour, foot size, pulse rate",
+      "Height, ABO blood group, pulse rate, foot size"
+    ],
+    "answerIndex": 0,
+    "reason": "Blood group, tongue rolling, earlobe attachment, and handedness have distinct categories with no intermediates (p. 40)."
+  },
+  {
+    "id": "c8_science_ch3_4_q33",
+    "qNum": 33,
+    "question": "In Activity 3.2, which set of traits belongs ONLY to continuous variations?",
+    "options": [
+      "ABO blood group, tongue rolling, earlobe type",
+      "Left or right handed, ABO blood group, earlobe type",
+      "Tongue rolling, blood group, handedness",
+      "Height, skin colour, foot size, pulse rate (at rest)"
+    ],
+    "answerIndex": 3,
+    "reason": "Height, skin colour, foot size, and resting pulse rate vary across a wide continuous range (pp. 32, 40)."
+  },
+  {
+    "id": "c8_science_ch3_4_q34",
+    "qNum": 34,
+    "question": "Variations that have only a few distinct forms with no intermediate categories are called:",
+    "options": [
+      "Structural adaptations",
+      "Discontinuous variations",
+      "Behavioural adaptations",
+      "Continuous variations"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 32: Discontinuous variations have a few distinct forms (e.g., free/attached earlobes, blood groups)."
+  },
+  {
+    "id": "c8_science_ch3_4_q35",
+    "qNum": 35,
+    "question": "Variations that show a wide range of types from one extreme to the other are called:",
+    "options": [
+      "Recombinant traits",
+      "Continuous variations",
+      "Discontinuous variations",
+      "Mutations"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 32: Continuous variations show a wide range from one extreme to the other (e.g., height, skin colour)."
+  },
+  {
+    "id": "c8_science_ch3_4_q36",
+    "qNum": 36,
+    "question": "Figure 3.2 on page 33 illustrates continuous variations in humans using which trait?",
+    "options": [
+      "Skin colour variations in humans",
+      "Attached vs. free earlobes",
+      "ABO blood groups",
+      "Tongue rolling"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 3.2 (p. 33) is captioned 'Skin Colour Variations in Humans — Continuous Variations'."
+  },
+  {
+    "id": "c8_science_ch3_4_q37",
+    "qNum": 37,
+    "question": "Figure 3.3 on page 33 illustrates discontinuous variations in humans using:",
+    "options": [
+      "Human skin colour",
+      "Resting pulse rate",
+      "Human height",
+      "Attached earlobe and free earlobe"
+    ],
+    "answerIndex": 3,
+    "reason": "Figure 3.3 (p. 33) shows 'Attached Earlobe' and 'Free Earlobe' as Discontinuous Variations."
+  },
+  {
+    "id": "c8_science_ch3_4_q38",
+    "qNum": 38,
+    "question": "Which of the following is NOT a discontinuous variation?",
+    "options": [
+      "ABO blood group",
+      "Rolling tongue",
+      "Skin colour",
+      "Attached earlobe"
+    ],
+    "answerIndex": 2,
+    "reason": "Skin colour shows a continuous range from light to dark; tongue rolling, earlobe type, and blood group are discontinuous (pp. 32–33)."
+  },
+  {
+    "id": "c8_science_ch3_4_q39",
+    "qNum": 39,
+    "question": "Which of the following human traits is an example of continuous variation?",
+    "options": [
+      "ABO blood group",
+      "Human height",
+      "Ability to roll the tongue",
+      "Free or attached earlobes"
+    ],
+    "answerIndex": 1,
+    "reason": "Human height ranges continuously from short to tall with many intermediates (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q40",
+    "qNum": 40,
+    "question": "All of the following are examples of continuous variation EXCEPT:",
+    "options": [
+      "ABO blood groups",
+      "Skin colour",
+      "Intelligence",
+      "Human height"
+    ],
+    "answerIndex": 0,
+    "reason": "ABO blood groups (A, B, AB, O) are distinct categories (discontinuous variation) (pp. 32, 42)."
+  },
+  {
+    "id": "c8_science_ch3_4_q41",
+    "qNum": 41,
+    "question": "In Activity 3.2, data should be collected from at least how many persons to study human variations?",
+    "options": [
+      "Only 1 person",
+      "Exactly 2 persons",
+      "At most 5 persons",
+      "At least 20 persons"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 3.2 (p. 40) instructs students to 'Collect data of at least 20 persons.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q42",
+    "qNum": 42,
+    "question": "When measuring foot size and pulse rate in a class of 25 students, why do these traits show more variability than earlobe attachment?",
+    "options": [
+      "They have only two possible categories",
+      "They are not affected by genes or environment",
+      "They are continuous variations with many intermediate values",
+      "Every student has the exact same foot size"
+    ],
+    "answerIndex": 2,
+    "reason": "Continuous traits take a wide spectrum of values, whereas earlobe attachment has only two distinct forms (pp. 32, 40)."
+  },
+  {
+    "id": "c8_science_ch3_4_q43",
+    "qNum": 43,
+    "question": "What is the key difference between continuous and discontinuous variations?",
+    "options": [
+      "Discontinuous variations change every hour; continuous never change",
+      "Continuous variations have intermediates across a range; discontinuous variations fall into distinct categories",
+      "Continuous variations are caused only by mutations",
+      "Continuous variations occur only in plants; discontinuous only in animals"
+    ],
+    "answerIndex": 1,
+    "reason": "Continuous variations span a wide range; discontinuous variations exist in a few distinct forms (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q44",
+    "qNum": 44,
+    "question": "Being left-handed or right-handed is classified as a:",
+    "options": [
+      "Discontinuous variation",
+      "Structural desert adaptation",
+      "Continuous variation",
+      "Behavioural adaptation for winter"
+    ],
+    "answerIndex": 0,
+    "reason": "Left- or right-handedness falls into distinct categories rather than a continuous spectrum (p. 40)."
+  },
+  {
+    "id": "c8_science_ch3_4_q45",
+    "qNum": 45,
+    "question": "Which statement about human ABO blood groups is correct?",
+    "options": [
+      "They are a continuous variation ranging smoothly from A to O",
+      "They are caused purely by temperature and humidity",
+      "They change every winter",
+      "They are a discontinuous variation because a person has one of four distinct blood types"
+    ],
+    "answerIndex": 3,
+    "reason": "Blood groups have few distinct forms and are a textbook example of discontinuous variation (p. 32)."
+  },
+  {
+    "id": "c8_science_ch3_4_q46",
+    "qNum": 46,
+    "question": "Frogs, snakes, and lizards hibernate during extreme winter so they are not seen. Hibernation is an example of:",
+    "options": [
+      "Discontinuous variation",
+      "Asexual reproduction",
+      "Behavioural adaptation",
+      "Structural adaptation"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. B Q4 (p. 43): Hibernation is a behavioural response to extreme winter cold to survive when food/heat are scarce."
+  },
+  {
+    "id": "c8_science_ch3_4_q47",
+    "qNum": 47,
+    "question": "Which of the following is a structural adaptation that makes a cheetah a good predator (Try it yourself, p. 34)?",
+    "options": [
+      "Shedding its skin in autumn",
+      "Flexible spine, long muscular legs, and non-retractable claws for high-speed running",
+      "Hibernating underground all winter",
+      "Migrating from Siberia to Pakistan"
+    ],
+    "answerIndex": 1,
+    "reason": "Physical body features like long legs, flexible spine, and grip claws are structural adaptations for hunting speed (p. 34)."
+  },
+  {
+    "id": "c8_science_ch3_4_q48",
+    "qNum": 48,
+    "question": "The process by which a species becomes fit to its environment is called:",
+    "options": [
+      "Adaptation",
+      "Heredity",
+      "Cytokinesis",
+      "Mutation"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 3.3 (p. 33): Adaptation is the process by which a species becomes fit to its environment."
+  },
+  {
+    "id": "c8_science_ch3_4_q49",
+    "qNum": 49,
+    "question": "An adaptation that involves a physical part of an organism's body is called a:",
+    "options": [
+      "Genetic mutation",
+      "Discontinuous variation",
+      "Behavioural adaptation",
+      "Structural adaptation"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 34: A structural adaptation is a physical part of the organism (e.g., cactus thick stem)."
+  },
+  {
+    "id": "c8_science_ch3_4_q50",
+    "qNum": 50,
+    "question": "An adaptation that affects the way an organism responds to its environment is called a:",
+    "options": [
+      "Continuous variation",
+      "Structural adaptation",
+      "Behavioural adaptation",
+      "Chromosomal mutation"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 34: A behavioural adaptation affects the way an organism responds to its environment."
+  },
+  {
+    "id": "c8_science_ch3_4_q51",
+    "qNum": 51,
+    "question": "A cactus has a short, thick stem to store water in hot, dry deserts. This is an example of:",
+    "options": [
+      "Behavioural adaptation",
+      "Structural adaptation",
+      "Discontinuous variation",
+      "Reduction division"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 34 explicitly gives desert plants like cactus storing water in short, thick stems/leaves as a structural adaptation."
+  },
+  {
+    "id": "c8_science_ch3_4_q52",
+    "qNum": 52,
+    "question": "Many birds migrate seasonally from Siberia to Pakistan to avoid extreme cold. This is an example of:",
+    "options": [
+      "Behavioural adaptation",
+      "Continuous variation",
+      "Crossing over",
+      "Structural adaptation"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 34 gives seasonal migration of birds from Siberia to Pakistan as an example of behavioural adaptation."
+  },
+  {
+    "id": "c8_science_ch3_4_q53",
+    "qNum": 53,
+    "question": "Why do many plants shed their leaves in winter according to page 34?",
+    "options": [
+      "To produce more gametes",
+      "To increase photosynthesis",
+      "To attract migrating birds",
+      "To prevent water loss"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 34 states: 'Similarly many plants shed their leaves in winter to prevent water loss.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q54",
+    "qNum": 54,
+    "question": "Why do frogs, snakes, and lizards hibernate during extreme winter?",
+    "options": [
+      "To grow thicker stems for water storage",
+      "To increase their rate of cell division",
+      "To conserve energy and survive freezing conditions when they cannot regulate body heat",
+      "To migrate to Siberia"
+    ],
+    "answerIndex": 2,
+    "reason": "Hibernation is a behavioural adaptation allowing cold-blooded animals to survive extreme winter (p. 43)."
+  },
+  {
+    "id": "c8_science_ch3_4_q55",
+    "qNum": 55,
+    "question": "Which of the following is a STRUCTURAL adaptation rather than a behavioural adaptation?",
+    "options": [
+      "Hibernation of snakes and frogs in winter",
+      "Thick water-storing stem of a cactus",
+      "Shedding of leaves by plants in winter",
+      "Seasonal migration of Siberian birds to Pakistan"
+    ],
+    "answerIndex": 1,
+    "reason": "A thick stem is a physical body structure; migration, hibernation, and winter leaf-shedding are behavioural responses (pp. 34, 43)."
+  },
+  {
+    "id": "c8_science_ch3_4_q56",
+    "qNum": 56,
+    "question": "Which advantage does a well-adapted organism gain over poorly adapted members of its species?",
+    "options": [
+      "Better survival rate, longer life, and more offspring",
+      "Instant change into a different species",
+      "Fewer chromosomes in body cells",
+      "Complete inability to reproduce"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 33: Well-adapted organisms have better survival rates, live longer, and produce more offspring."
+  },
+  {
+    "id": "c8_science_ch3_4_q57",
+    "qNum": 57,
+    "question": "How do competitive advantages such as speed, strength, or attractiveness affect a species?",
+    "options": [
+      "They reduce the number of genes in DNA",
+      "They prevent variations from occurring",
+      "They stop mitosis in adult cells",
+      "They improve survival rates and help the species as a whole become successful"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 33 explains that speed, strength, and attractiveness give competitive advantages leading to species success."
+  },
+  {
+    "id": "c8_science_ch3_4_q58",
+    "qNum": 58,
+    "question": "Figure 3.4 on page 33 shows a chameleon changing its colour. This helps the chameleon to:",
+    "options": [
+      "Migrate to colder regions",
+      "Perform photosynthesis",
+      "Adapt to its environment for camouflage and survival",
+      "Store water in its tail"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 3.4 (p. 33) illustrates a chameleon changing colour to adapt to its environment."
+  },
+  {
+    "id": "c8_science_ch3_4_q59",
+    "qNum": 59,
+    "question": "What is the main difference between variation and adaptation?",
+    "options": [
+      "Variation and adaptation mean the exact same thing",
+      "Variation is any trait difference within a species; adaptation is a trait or process that makes a species fit to its environment",
+      "Variation occurs only in plants; adaptation occurs only in animals",
+      "Adaptation is always harmful; variation is always helpful"
+    ],
+    "answerIndex": 1,
+    "reason": "Variations are differences among individuals; adaptations are traits/processes that improve fitness in an environment (pp. 32–33)."
+  },
+  {
+    "id": "c8_science_ch3_4_q60",
+    "qNum": 60,
+    "question": "Birds migrating from Siberia to Pakistan each winter do so primarily to:",
+    "options": [
+      "Avoid extreme cold",
+      "Escape desert heat",
+      "Find thick cactus stems",
+      "Undergo hibernation"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 34: Many birds migrate from Siberia to Pakistan and other countries to avoid extreme cold."
+  },
+  {
+    "id": "c8_science_ch3_4_q61",
+    "qNum": 61,
+    "question": "The chromosomes are chemically composed of",
+    "options": [
+      "DNA and carbohydrates.",
+      "DNA and proteins.",
+      "proteins and lipids.",
+      "DNA and lipids."
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. A Q2 (p. 42) & p. 34: Chromosomes are made up of DNA and proteins."
+  },
+  {
+    "id": "c8_science_ch3_4_q62",
+    "qNum": 62,
+    "question": "For each biological trait there is a:",
+    "options": [
+      "Nucleotide",
+      "Chromosome",
+      "Cell",
+      "Gene"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. A Q6 (p. 42) & p. 34: Genes on chromosomes control biological traits."
+  },
+  {
+    "id": "c8_science_ch3_4_q63",
+    "qNum": 63,
+    "question": "How many chromosomes are present in each normal human body cell?",
+    "options": [
+      "23 chromosomes total",
+      "14 chromosomes (7 pairs)",
+      "46 chromosomes (23 pairs)",
+      "92 chromosomes (46 pairs)"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 34: Humans have 46 chromosomes (occurring in 23 pairs) in all body cells."
+  },
+  {
+    "id": "c8_science_ch3_4_q64",
+    "qNum": 64,
+    "question": "A cell's ability to store and transfer genetic information resides in which organelle?",
+    "options": [
+      "Vacuole",
+      "Cell wall",
+      "Ribosome",
+      "Nucleus"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 34: This ability resides in the nucleus because it contains chromosomes."
+  },
+  {
+    "id": "c8_science_ch3_4_q65",
+    "qNum": 65,
+    "question": "What is the role of proteins inside a chromosome?",
+    "options": [
+      "They digest insects for nitrogen",
+      "They pair with adenine and thymine",
+      "They separate sister chromatids into gametes",
+      "They fold and pack DNA in the chromosome"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 34: Proteins fold and pack DNA in the chromosome."
+  },
+  {
+    "id": "c8_science_ch3_4_q66",
+    "qNum": 66,
+    "question": "Which molecule is directly responsible for transmitting hereditary information from one generation to the next?",
+    "options": [
+      "Starch",
+      "Cellulose",
+      "DNA",
+      "Glycerin"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 34: DNA is responsible for the transmission of hereditary information from one generation to the next."
+  },
+  {
+    "id": "c8_science_ch3_4_q67",
+    "qNum": 67,
+    "question": "In Figure 3.5, the point where two sister chromatids of a duplicated chromosome are attached is called the:",
+    "options": [
+      "Ribosome",
+      "Centromere",
+      "Cytoplasm",
+      "Nucleotide"
+    ],
+    "answerIndex": 1,
+    "reason": "Figure 3.5 (p. 34) & p. 37 show two sister chromatids attached at the centromere."
+  },
+  {
+    "id": "c8_science_ch3_4_q68",
+    "qNum": 68,
+    "question": "According to Unit 3 Key Points, genes are the units of inheritance and are carried by:",
+    "options": [
+      "Chromosomes",
+      "Mitochondria",
+      "Vacuoles",
+      "Cell walls"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Points 2 & 3 (p. 41): Genes are units of inheritance; chromosomes carry genes."
+  },
+  {
+    "id": "c8_science_ch3_4_q69",
+    "qNum": 69,
+    "question": "Which two macromolecules combine to form chromosomes inside the nucleus?",
+    "options": [
+      "Starch and fats",
+      "Glucose and water",
+      "RNA and cellulose",
+      "DNA and proteins"
+    ],
+    "answerIndex": 3,
+    "reason": "Chromosomes are chemically composed of DNA and proteins (pp. 34, 42)."
+  },
+  {
+    "id": "c8_science_ch3_4_q70",
+    "qNum": 70,
+    "question": "Which statement about chromosomes is INCORRECT?",
+    "options": [
+      "Each kind of organism has a specific number of chromosomes",
+      "Chromosomes carry genes to the next generation when cells divide",
+      "All living species have exactly 46 chromosomes",
+      "Chromosomes occur in pairs in body cells"
+    ],
+    "answerIndex": 2,
+    "reason": "Each species has its own specific chromosome number (e.g., human = 46, pea = 14) (pp. 34, 42)."
+  },
+  {
+    "id": "c8_science_ch3_4_q71",
+    "qNum": 71,
+    "question": "A segment of DNA on a chromosome that controls a specific trait such as blood group or height is called a:",
+    "options": [
+      "Gamete",
+      "Gene",
+      "Centromere",
+      "Spindle fibre"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 34: DNA on chromosomes forms genes, which control traits like skin colour, height, and blood groups."
+  },
+  {
+    "id": "c8_science_ch3_4_q72",
+    "qNum": 72,
+    "question": "Which sequence correctly orders structures from LARGEST to SMALLEST?",
+    "options": [
+      "Cell → Nucleus → Chromosome → DNA → Gene/ Nucleotide",
+      "Nucleotide → Gene → Chromosome → Nucleus → Cell",
+      "Chromosome → Cell → Nucleus → DNA → Nucleotide",
+      "Nucleus → Cell → DNA → Chromosome → Gene"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 3.6 (p. 35) illustrates Cell → Nucleus → Chromosome → DNA double helix → Base pairs/nucleotides."
+  },
+  {
+    "id": "c8_science_ch3_4_q73",
+    "qNum": 73,
+    "question": "Humans have how many PAIRS of chromosomes in each normal body cell?",
+    "options": [
+      "7 pairs",
+      "14 pairs",
+      "46 pairs",
+      "23 pairs"
+    ],
+    "answerIndex": 3,
+    "reason": "46 chromosomes arranged in pairs equals 23 pairs (p. 34)."
+  },
+  {
+    "id": "c8_science_ch3_4_q74",
+    "qNum": 74,
+    "question": "In Figure 3.5, the two identical halves of a duplicated chromosome joined at the centromere are called:",
+    "options": [
+      "Gametes",
+      "Nucleotides",
+      "Sister chromatids",
+      "Nitrogenous bases"
+    ],
+    "answerIndex": 2,
+    "reason": "Figure 3.5 labels the two identical arms of a duplicated chromosome as 'Sister chromatids'."
+  },
+  {
+    "id": "c8_science_ch3_4_q75",
+    "qNum": 75,
+    "question": "What is the relationship between chromosomes, DNA, and genes?",
+    "options": [
+      "Genes contain many chromosomes, which are made of starch",
+      "Chromosomes contain DNA, and segments of DNA form genes that control traits",
+      "DNA is larger than a cell and holds the nucleus",
+      "Proteins alone form genes without DNA"
+    ],
+    "answerIndex": 1,
+    "reason": "Chromosomes are made of DNA and proteins, and DNA on chromosomes forms genes (p. 34)."
+  },
+  {
+    "id": "c8_science_ch3_4_q76",
+    "qNum": 76,
+    "question": "The analysis of a DNA molecule shows 30% adenine nucleotide. The amount of guanine nucleotide in this molecule will be",
+    "options": [
+      "10%.",
+      "20%.",
+      "30%.",
+      "40%."
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. A Q3 (p. 42): A = T = 30% (total 60%); remaining 40% is split equally between G and C, so G = 20%."
+  },
+  {
+    "id": "c8_science_ch3_4_q77",
+    "qNum": 77,
+    "question": "Which of the following is not the component of a nucleotide?",
+    "options": [
+      "Gene",
+      "Phosphate group",
+      "Deoxyribose",
+      "Nitrogenous base"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. A Q4 (p. 42) & p. 35: A nucleotide has deoxyribose, a phosphate group, and a nitrogenous base; a gene is a larger DNA segment."
+  },
+  {
+    "id": "c8_science_ch3_4_q78",
+    "qNum": 78,
+    "question": "In the spiral structure of DNA (Ex. D Q1, p. 43), how do the four nitrogenous base units pair across the two strands?",
+    "options": [
+      "Adenine pairs with Thymine, and Guanine pairs with Cytosine",
+      "Adenine pairs with Guanine, and Cytosine pairs with Thymine",
+      "Adenine pairs with Cytosine, and Guanine pairs with Thymine",
+      "Any base can pair randomly with any other base"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 35 & Ex. D Q1 (p. 43): Adenine links with thymine (A– T), and guanine pairs with cytosine (G–C)."
+  },
+  {
+    "id": "c8_science_ch3_4_q79",
+    "qNum": 79,
+    "question": "DNA is made up of small repeating units called:",
+    "options": [
+      "Fatty acids",
+      "Nucleotides",
+      "Chromatids",
+      "Amino acids"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 35: DNA is made up of small units called nucleotides."
+  },
+  {
+    "id": "c8_science_ch3_4_q80",
+    "qNum": 80,
+    "question": "Each DNA nucleotide consists of which three components?",
+    "options": [
+      "A 5-carbon sugar (deoxyribose), a phosphate group, and a nitrogen-containing base",
+      "A 4-carbon sugar, a nitrate group, and a fatty acid",
+      "A 6-carbon sugar (glucose), a lipid, and an amino acid",
+      "A 3-carbon sugar, a sulphate group, and a protein"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 35: Each nucleotide has a 5-carbon sugar (deoxyribose), a phosphate group, and a nitrogen-containing base."
+  },
+  {
+    "id": "c8_science_ch3_4_q81",
+    "qNum": 81,
+    "question": "How many types of nucleotides are present in a DNA molecule?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "4"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 35: There are four types of nitrogenous bases (A, G, C, T), so there are 4 types of nucleotides."
+  },
+  {
+    "id": "c8_science_ch3_4_q82",
+    "qNum": 82,
+    "question": "What is the name of the 5-carbon sugar present in a DNA nucleotide?",
+    "options": [
+      "Sucrose",
+      "Fructose",
+      "Deoxyribose",
+      "Glucose"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 35: Each DNA nucleotide contains a 5-carbon sugar called deoxyribose."
+  },
+  {
+    "id": "c8_science_ch3_4_q83",
+    "qNum": 83,
+    "question": "Two polynucleotide strands coiled around each other in the manner of a spiral ladder form a DNA:",
+    "options": [
+      "Spindle fibre",
+      "Double helix",
+      "Single chromatid",
+      "Centromere"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 35 & Figs. 3.6–3.7: Two polynucleotide strands coil around each other like a spiral ladder (double helix)."
+  },
+  {
+    "id": "c8_science_ch3_4_q84",
+    "qNum": 84,
+    "question": "If a DNA molecule contains 20% thymine, what percentage of cytosine does it contain?",
+    "options": [
+      "30%",
+      "20%",
+      "40%",
+      "60%"
+    ],
+    "answerIndex": 0,
+    "reason": "T = A = 20% (total 40%); remaining 60% is split equally between G and C → C = 30% (pp. 35, 42)."
+  },
+  {
+    "id": "c8_science_ch3_4_q85",
+    "qNum": 85,
+    "question": "If a DNA sample contains 35% guanine nucleotides, the percentage of adenine nucleotides will be:",
+    "options": [
+      "30%",
+      "70%",
+      "35%",
+      "15%"
+    ],
+    "answerIndex": 3,
+    "reason": "G = C = 35% (total 70%); remaining 30% is split equally between A and T → A = 15% (pp. 35, 42)."
+  },
+  {
+    "id": "c8_science_ch3_4_q86",
+    "qNum": 86,
+    "question": "Which of the following is NOT one of the four nitrogenous bases found in DNA?",
+    "options": [
+      "Thymine",
+      "Adenine",
+      "Uracil",
+      "Guanine"
+    ],
+    "answerIndex": 2,
+    "reason": "DNA contains Adenine, Guanine, Cytosine, and Thymine; Uracil is found in RNA, not DNA (p. 35)."
+  },
+  {
+    "id": "c8_science_ch3_4_q87",
+    "qNum": 87,
+    "question": "In a DNA molecule, guanine in one polynucleotide strand always pairs with which base in the opposite strand?",
+    "options": [
+      "Adenine",
+      "Cytosine",
+      "Thymine",
+      "Deoxyribose"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 35: Guanine pairs with cytosine (G–C)."
+  },
+  {
+    "id": "c8_science_ch3_4_q88",
+    "qNum": 88,
+    "question": "In a DNA molecule, adenine in one strand forms a link with which nitrogenous base in the opposite strand?",
+    "options": [
+      "Thymine",
+      "Cytosine",
+      "Phosphate",
+      "Guanine"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 35: Adenine in one strand forms a link with thymine in the opposite strand (A–T)."
+  },
+  {
+    "id": "c8_science_ch3_4_q89",
+    "qNum": 89,
+    "question": "What determines which of the four types a DNA nucleotide belongs to?",
+    "options": [
+      "The size of the centromere",
+      "The number of phosphate groups",
+      "The colour of the cell",
+      "The type of nitrogenous base it contains"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 35: 'The type of nucleotide depends on the type of nitrogenous base.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q90",
+    "qNum": 90,
+    "question": "Many nucleotides joined together in a specific order form a:",
+    "options": [
+      "Single centromere",
+      "Cell membrane",
+      "Polynucleotide strand",
+      "Spindle fibre"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 35: Many nucleotides join in a specific order to form a polynucleotide strand."
+  },
+  {
+    "id": "c8_science_ch3_4_q91",
+    "qNum": 91,
+    "question": "In Activity 3.1 (DNA extraction from banana or strawberry), which chilled chemical is poured slowly down the side of the jar to form a top layer and precipitate DNA?",
+    "options": [
+      "Lime water (30 ml)",
+      "Isopropyl alcohol (30 ml)",
+      "Cooking oil (30 ml)",
+      "Hydrochloric acid (30 ml)"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 3.1 (p. 36) uses 30 ml of chilled isopropyl alcohol to precipitate DNA at the boundary."
+  },
+  {
+    "id": "c8_science_ch3_4_q92",
+    "qNum": 92,
+    "question": "Project Work E asks students to construct a helical model of a DNA molecule using:",
+    "options": [
+      "Wires and beads of different colours",
+      "Glass jars and isopropyl alcohol",
+      "Clay and wooden sticks only",
+      "Ice cubes and salt"
+    ],
+    "answerIndex": 0,
+    "reason": "Project E (p. 44): 'Use wires and beads of different colour and construct a helical model of DNA molecule.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q93",
+    "qNum": 93,
+    "question": "Which two soft fruits are suggested in Activity 3.1 for extracting DNA?",
+    "options": [
+      "Coconut or walnut",
+      "Almond or peanut",
+      "Dry wheat or corn",
+      "Banana or strawberry"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 3.1 (p. 36) specifies 'One piece of some soft fruit (banana or strawberry)'."
+  },
+  {
+    "id": "c8_science_ch3_4_q94",
+    "qNum": 94,
+    "question": "How much water and dish soap are used in Activity 3.1 (DNA extraction, p. 36)?",
+    "options": [
+      "5 ml of water and 1 cup of dish soap",
+      "1 litre of water and no dish soap",
+      "30 ml of water and 2 drops of dish soap",
+      "300 ml of water and 20 drops of dish soap"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 3.1 (p. 36) lists Water (30 ml) and Dish soap (2 drops)."
+  },
+  {
+    "id": "c8_science_ch3_4_q95",
+    "qNum": 95,
+    "question": "At the end of Activity 3.1, how does the extracted DNA appear?",
+    "options": [
+      "A hard yellow solid inside the cloth filter",
+      "White fluffy strands at the boundary between the fruit solution and alcohol",
+      "Dark green crystals at the bottom of the jar",
+      "Bright red bubbles floating on top"
+    ],
+    "answerIndex": 1,
+    "reason": "Step (ix) (p. 36): 'white fluffy strands begin to appear at the boundary between fruit solution and alcohol. That is DNA.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q96",
+    "qNum": 96,
+    "question": "In Step (vi) of Activity 3.1, after adding 2 drops of dish soap to the filtered liquid, how should you mix it?",
+    "options": [
+      "Gently swirl the liquid without making bubbles",
+      "Shake it vigorously to produce thick foam",
+      "Boil it for 30 minutes",
+      "Freeze it into a solid block"
+    ],
+    "answerIndex": 0,
+    "reason": "Step (vi) (p. 36): 'gently swirl the liquid without making bubbles.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q97",
+    "qNum": 97,
+    "question": "In Step (vii) of Activity 3.1, why is the jar tilted while slowly pouring chilled isopropyl alcohol?",
+    "options": [
+      "To dissolve the cloth filter",
+      "To heat the solution",
+      "So the alcohol mixes instantly with the solid pulp",
+      "So the alcohol runs gently down the side and forms a separate layer on top of the fruit mixture"
+    ],
+    "answerIndex": 3,
+    "reason": "Step (vii) (p. 36): Tilt jar and slowly pour alcohol so it forms a layer over the top of the fruit mixture."
+  },
+  {
+    "id": "c8_science_ch3_4_q98",
+    "qNum": 98,
+    "question": "In Activity 3.1, what is done immediately AFTER mashing the 1-inch banana piece with 30 ml water and a pinch of salt for 2–3 minutes?",
+    "options": [
+      "Add boiling oil to the jar",
+      "Pour 30 ml of chilled isopropyl alcohol directly onto the pulp",
+      "Pour the mashed fruit mixture through a cloth filter into another jar",
+      "Discard the liquid and keep only the solid pulp"
+    ],
+    "answerIndex": 2,
+    "reason": "Steps (iii)–(v) (p. 36): Secure cloth filter with elastic band, filter mixture, discard filter, keep liquid."
+  },
+  {
+    "id": "c8_science_ch3_4_q99",
+    "qNum": 99,
+    "question": "Why is dish soap added during DNA extraction from fruit cells (Activity 3.1, p. 36)?",
+    "options": [
+      "To colour the DNA green",
+      "To break open cell and nuclear membranes so DNA is released",
+      "To filter out large banana pieces",
+      "To turn DNA into protein"
+    ],
+    "answerIndex": 1,
+    "reason": "Dish soap/detergent dissolves lipid cell and nuclear membranes to release DNA into solution."
+  },
+  {
+    "id": "c8_science_ch3_4_q100",
+    "qNum": 100,
+    "question": "Why is a pinch of table salt added to the mashed banana mixture in Activity 3.1?",
+    "options": [
+      "To help DNA strands clump together and separate from proteins",
+      "To boil the water faster",
+      "To destroy the isopropyl alcohol",
+      "To make the banana taste better"
+    ],
+    "answerIndex": 0,
+    "reason": "Salt neutralizes DNA's charge and helps DNA precipitate/ clump together during extraction."
+  },
+  {
+    "id": "c8_science_ch3_4_q101",
+    "qNum": 101,
+    "question": "Which item is NOT listed among the materials required for Activity 3.1 (DNA extraction, p. 36)?",
+    "options": [
+      "Table salt (1 pinch)",
+      "Cloth filter",
+      "Elastic band",
+      "Compound microscope"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 3.1 uses fruit, water, chilled isopropyl alcohol, dish soap, salt, cloth filter, elastic band, 2 glass jars, and spoon — no microscope."
+  },
+  {
+    "id": "c8_science_ch3_4_q102",
+    "qNum": 102,
+    "question": "After filtration in Step (v) of Activity 3.1, which part is KEPT in the jar for the next step?",
+    "options": [
+      "The cloth filter with solid residue",
+      "Only the banana peel",
+      "The liquid part (filtrate)",
+      "Only the elastic band"
+    ],
+    "answerIndex": 2,
+    "reason": "Step (v) (p. 36): 'remove the filter and discard it. Keep the liquid part in jar.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q103",
+    "qNum": 103,
+    "question": "What volume of chilled isopropyl alcohol is poured in Activity 3.1?",
+    "options": [
+      "100 ml",
+      "30 ml",
+      "500 ml",
+      "2 ml"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 3.1 (p. 36) specifies 30 ml of chilled isopropyl alcohol."
+  },
+  {
+    "id": "c8_science_ch3_4_q104",
+    "qNum": 104,
+    "question": "Where do the white fluffy DNA strands appear in the jar during Activity 3.1?",
+    "options": [
+      "At the boundary between the fruit solution and the alcohol layer",
+      "Stuck to the outside of the jar",
+      "Inside the discarded cloth filter",
+      "On the dry spoon"
+    ],
+    "answerIndex": 0,
+    "reason": "Step (ix) (p. 36): White fluffy strands appear at the boundary between the fruit solution and alcohol."
+  },
+  {
+    "id": "c8_science_ch3_4_q105",
+    "qNum": 105,
+    "question": "When building a helical DNA model with beads and wires (Project E, p. 44), how many different bead colours should represent the nitrogenous bases?",
+    "options": [
+      "2 colours only",
+      "10 colours",
+      "1 colour for all bases",
+      "4 colours (for A, T, G, and C)"
+    ],
+    "answerIndex": 3,
+    "reason": "DNA has 4 distinct nitrogenous bases (Adenine, Thymine, Guanine, Cytosine), requiring 4 colours (pp. 35, 43–44)."
+  },
+  {
+    "id": "c8_science_ch3_4_q106",
+    "qNum": 106,
+    "question": "All of the following involve mitosis EXCEPT",
+    "options": [
+      "gamete formation.",
+      "healing of wounds.",
+      "growth.",
+      "development."
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. A Q7 (p. 42): Gamete formation occurs by meiosis, whereas growth, development, and wound healing involve mitosis (p. 37)."
+  },
+  {
+    "id": "c8_science_ch3_4_q107",
+    "qNum": 107,
+    "question": "Which set correctly states the importance of mitosis in human life (Ex. B Q2, p. 43)?",
+    "options": [
+      "Reducing body cell chromosomes from 46 to 23",
+      "Formation of sperms and eggs with half chromosomes",
+      "Growth, development, healing of wounds, and regeneration",
+      "Creating crossing over in gametes"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 37 & Ex. B Q2 (p. 43): Growth, development, healing of wounds, and regeneration take place through mitosis."
+  },
+  {
+    "id": "c8_science_ch3_4_q108",
+    "qNum": 108,
+    "question": "The life of every sexually produced organism starts from a single cell called a:",
+    "options": [
+      "Zygote",
+      "Gamete",
+      "Neuron",
+      "Nucleotide"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 3.5 (p. 37): Life of each sexually produced organism starts from a single cell called a zygote."
+  },
+  {
+    "id": "c8_science_ch3_4_q109",
+    "qNum": 109,
+    "question": "An adult human body contains approximately how many cells produced from the zygote by cell division?",
+    "options": [
+      "Exactly 46 cells",
+      "A few thousand cells",
+      "Hundreds of cells",
+      "Trillions of cells"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 37: 'An adult human body has trillions of cells which are all produced from zygote by the process of cell division.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q110",
+    "qNum": 110,
+    "question": "What are the two types of cell division?",
+    "options": [
+      "Transcription and translation",
+      "Prophase and telophase",
+      "Mitosis and meiosis",
+      "Heredity and adaptation"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 3.5 (p. 37): Cell division has two types: mitosis and meiosis."
+  },
+  {
+    "id": "c8_science_ch3_4_q111",
+    "qNum": 111,
+    "question": "A process of cell division in which a parent cell divides to produce two identical daughter cells with the SAME number of chromosomes is:",
+    "options": [
+      "Meiosis",
+      "Mitosis",
+      "Crossing over",
+      "Mutation"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 3.6 (p. 37): Mitosis produces two identical daughter cells retaining the parent chromosome number."
+  },
+  {
+    "id": "c8_science_ch3_4_q112",
+    "qNum": 112,
+    "question": "What MUST a cell do BEFORE the start of mitosis so each daughter cell gets a full set of chromosomes?",
+    "options": [
+      "Replicate its entire DNA to make an extra copy of each chromosome",
+      "Destroy its nucleus",
+      "Undergo crossing over",
+      "Split its chromosomes in half without copying"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 37: Before mitosis starts, the cell replicates its entire DNA so it contains two copies, one for each daughter cell."
+  },
+  {
+    "id": "c8_science_ch3_4_q113",
+    "qNum": 113,
+    "question": "Besides growth, development, wound healing, and regeneration, which mode of reproduction also occurs through mitosis?",
+    "options": [
+      "Cross-pollination",
+      "Sexual reproduction",
+      "Gamete fusion",
+      "Asexual reproduction"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 37: 'Growth, development, healing of wounds, regeneration and asexual reproduction take place through mitosis.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q114",
+    "qNum": 114,
+    "question": "When a scraped knee heals by forming new skin cells, which type of cell division is responsible?",
+    "options": [
+      "Meiosis I",
+      "Meiosis II",
+      "Mitosis",
+      "Reduction division"
+    ],
+    "answerIndex": 2,
+    "reason": "Healing of wounds takes place through mitosis (p. 37)."
+  },
+  {
+    "id": "c8_science_ch3_4_q115",
+    "qNum": 115,
+    "question": "Which of the following processes does mitosis EXCLUDE?",
+    "options": [
+      "Increase in body size during growth",
+      "Production of eggs and sperms",
+      "Asexual reproduction",
+      "Replacement of damaged skin cells"
+    ],
+    "answerIndex": 1,
+    "reason": "Eggs and sperms (gametes) are produced by meiosis, not mitosis (pp. 37–38, 42)."
+  },
+  {
+    "id": "c8_science_ch3_4_q116",
+    "qNum": 116,
+    "question": "If a human skin cell (46 chromosomes) divides once by mitosis, how many daughter cells are formed and how many chromosomes does each have?",
+    "options": [
+      "2 daughter cells, each with 46 chromosomes",
+      "4 daughter cells, each with 46 chromosomes",
+      "4 daughter cells, each with 23 chromosomes",
+      "2 daughter cells, each with 23 chromosomes"
+    ],
+    "answerIndex": 0,
+    "reason": "Mitosis produces 2 identical daughter cells retaining the exact same chromosome number (46) (pp. 37, 41)."
+  },
+  {
+    "id": "c8_science_ch3_4_q117",
+    "qNum": 117,
+    "question": "Which statement about mitosis is FALSE?",
+    "options": [
+      "It produces two genetically identical daughter cells",
+      "DNA is replicated before mitosis begins",
+      "It is responsible for growth and regeneration",
+      "It reduces the chromosome number to half in daughter cells"
+    ],
+    "answerIndex": 3,
+    "reason": "Mitosis retains the chromosome number; reducing to half is meiosis (pp. 37–38, 41)."
+  },
+  {
+    "id": "c8_science_ch3_4_q118",
+    "qNum": 118,
+    "question": "Cells produced continuously from the zygote change into different specialized types to form:",
+    "options": [
+      "Only non-living minerals",
+      "Only bacteria",
+      "Tissues and organs of the organism",
+      "Only single-celled gametes"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 37: Huge numbers of cells change into different types to form tissues and organs of the organism."
+  },
+  {
+    "id": "c8_science_ch3_4_q119",
+    "qNum": 119,
+    "question": "In mitosis, which event happens FIRST?",
+    "options": [
+      "Telophase occurs before prophase",
+      "The nucleus divides into two nuclei, and then cytokinesis takes place",
+      "Cytokinesis takes place first, and then DNA replicates",
+      "Daughter cells separate before chromosomes align"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 37: 'At first, the nucleus divides into two nuclei, and then cytokinesis takes place.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q120",
+    "qNum": 120,
+    "question": "If a lizard regrows a lost tail (regeneration), which type of cell division drives this process?",
+    "options": [
+      "Mitosis",
+      "Meiosis",
+      "Crossing over",
+      "Fertilization"
+    ],
+    "answerIndex": 0,
+    "reason": "Regeneration takes place through mitosis (p. 37)."
+  },
+  {
+    "id": "c8_science_ch3_4_q121",
+    "qNum": 121,
+    "question": "What is the significance of spindle fibres during cell division (Ex. B Q3, p. 43)?",
+    "options": [
+      "They synthesize glucose during photosynthesis",
+      "They store hereditary traits instead of DNA",
+      "They dissolve the cell wall during germination",
+      "They attach to chromosomes/centromeres, align them in the centre, and pull separated chromatids to opposite poles"
+    ],
+    "answerIndex": 3,
+    "reason": "Spindle fibres organize and move chromosomes to the cell centre (metaphase) and pull chromatids to opposite poles (anaphase) (pp. 37–38, 43)."
+  },
+  {
+    "id": "c8_science_ch3_4_q122",
+    "qNum": 122,
+    "question": "What is the correct chronological order of the four phases of nuclear division in mitosis?",
+    "options": [
+      "Telophase → Anaphase → Metaphase → Prophase",
+      "Metaphase → Prophase → Telophase → Anaphase",
+      "Prophase → Metaphase → Anaphase → Telophase",
+      "Prophase → Anaphase → Metaphase → Telophase"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 37 & Ex. C Q2 (p. 43): Nuclear division occurs in four phases: prophase, metaphase, anaphase, and telophase (PMAT)."
+  },
+  {
+    "id": "c8_science_ch3_4_q123",
+    "qNum": 123,
+    "question": "How does the appearance of chromosomes differ between Prophase and Telophase of mitosis (Ex. D Q2, p. 44)?",
+    "options": [
+      "In prophase chromosomes disappear; in telophase they coil tightly",
+      "In prophase DNA coils tightly so chromosomes become visible; in telophase chromosomes uncoil and disappear",
+      "Chromosomes align at the centre in both prophase and telophase",
+      "Centromeres split in both prophase and telophase"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 37–38 & Ex. D Q2(i) (p. 44): Prophase = tightly coiled & visible; Telophase = uncoil and disappear."
+  },
+  {
+    "id": "c8_science_ch3_4_q124",
+    "qNum": 124,
+    "question": "Why are distinct chromosomes NOT visible in a non-dividing cell (Ex. D Q2(ii), p. 44)?",
+    "options": [
+      "Because DNA is uncoiled in loose thread-like form (chromatin) rather than tightly coiled",
+      "Because spindle fibres hide the chromosomes",
+      "Because the nucleus disappears in non-dividing cells",
+      "Because non-dividing cells contain no DNA"
+    ],
+    "answerIndex": 0,
+    "reason": "Chromosomes only become visible when DNA coils up tightly during prophase; in non-dividing cells DNA is uncoiled (pp. 37, 44)."
+  },
+  {
+    "id": "c8_science_ch3_4_q125",
+    "qNum": 125,
+    "question": "During which phase of mitosis do chromosomes align in the centre of the cell?",
+    "options": [
+      "Telophase",
+      "Prophase",
+      "Anaphase",
+      "Metaphase"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 37: Metaphase — 'All chromosomes are aligned in the centre of the cell.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q126",
+    "qNum": 126,
+    "question": "During which phase of mitosis does each centromere split and separated chromatids move to their opposite poles?",
+    "options": [
+      "Prophase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 38: Anaphase — 'Each centromere splits. The separated chromatids move to their poles.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q127",
+    "qNum": 127,
+    "question": "During which phase of mitosis do chromosomes uncoil and disappear?",
+    "options": [
+      "Metaphase",
+      "Telophase",
+      "Anaphase",
+      "Prophase"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 38: Telophase — 'Chromosomes uncoil and disappear.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q128",
+    "qNum": 128,
+    "question": "The final step of cell division in which the cytoplasm divides and two daughter cells separate from each other is called:",
+    "options": [
+      "Cytokinesis",
+      "Crossing over",
+      "Prophase",
+      "Replication"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 38: Cytokinesis — 'Finally two daughter cells separate from each other.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q129",
+    "qNum": 129,
+    "question": "During Prophase of mitosis, each visible chromosome consists of:",
+    "options": [
+      "Four separate nuclei",
+      "One uncoiled single strand without a centromere",
+      "A pair of homologous chromosomes exchanging segments",
+      "Two chromatids attached at a centromere"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 37: As DNA is already replicated, in prophase each chromosome has two chromatids attached at the centromere."
+  },
+  {
+    "id": "c8_science_ch3_4_q130",
+    "qNum": 130,
+    "question": "If spindle fibres failed to form during mitosis, which event would be directly disrupted?",
+    "options": [
+      "Pairing of adenine with thymine",
+      "Hibernation of frogs",
+      "Alignment of chromosomes at the centre and movement of chromatids to opposite poles",
+      "Absorption of water by cactus stems"
+    ],
+    "answerIndex": 2,
+    "reason": "Spindle fibres pull chromatids to opposite poles so each daughter cell receives an equal set (pp. 37–38, 43)."
+  },
+  {
+    "id": "c8_science_ch3_4_q131",
+    "qNum": 131,
+    "question": "A student looking through a microscope sees chromosomes lined up in a single row down the middle of a dividing cell. Which stage is this?",
+    "options": [
+      "Telophase",
+      "Metaphase",
+      "Prophase",
+      "Anaphase"
+    ],
+    "answerIndex": 1,
+    "reason": "Alignment of all chromosomes at the centre of the cell is the hallmark of Metaphase (p. 37)."
+  },
+  {
+    "id": "c8_science_ch3_4_q132",
+    "qNum": 132,
+    "question": "Under a microscope, a student observes separated chromatids being pulled toward opposite ends of a cell. Which stage is shown?",
+    "options": [
+      "Anaphase",
+      "Metaphase",
+      "Prophase",
+      "Telophase"
+    ],
+    "answerIndex": 0,
+    "reason": "Separated chromatids moving toward opposite poles identifies Anaphase (p. 38)."
+  },
+  {
+    "id": "c8_science_ch3_4_q133",
+    "qNum": 133,
+    "question": "How many phases make up nuclear division in mitosis (excluding cytokinesis)?",
+    "options": [
+      "3 phases",
+      "8 phases",
+      "2 phases",
+      "4 phases (Prophase, Metaphase, Anaphase, Telophase)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 37: Division of the nucleus takes place in four phases (PMAT), followed by cytokinesis."
+  },
+  {
+    "id": "c8_science_ch3_4_q134",
+    "qNum": 134,
+    "question": "In mitosis, what happens immediately AFTER Telophase?",
+    "options": [
+      "Centromeres split",
+      "DNA replicates for the first time",
+      "Cytokinesis separates the two daughter cells",
+      "Chromosomes align in the centre"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 38 shows the sequence Anaphase → Telophase → Cytokinesis."
+  },
+  {
+    "id": "c8_science_ch3_4_q135",
+    "qNum": 135,
+    "question": "Which statement about Anaphase of mitosis is TRUE?",
+    "options": [
+      "Homologous chromosome pairs separate without centromeres splitting",
+      "Each centromere splits so sister chromatids separate and move to opposite poles",
+      "Chromosomes uncoil and disappear",
+      "DNA is replicated during anaphase"
+    ],
+    "answerIndex": 1,
+    "reason": "In mitotic anaphase, centromeres split and separated chromatids move to opposite poles (p. 38)."
+  },
+  {
+    "id": "c8_science_ch3_4_q136",
+    "qNum": 136,
+    "question": "A gamete of pea plant has seven chromosomes. What will be the number of chromosomes in each cell of adult plant if it is diploid organism?",
+    "options": [
+      "07",
+      "14",
+      "21",
+      "28"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. A Q9 (p. 42): A gamete is haploid (n = 7), so a diploid adult body cell has 2n = 14 chromosomes."
+  },
+  {
+    "id": "c8_science_ch3_4_q137",
+    "qNum": 137,
+    "question": "Why is meiosis essential in organisms that reproduce sexually (Ex. B Q1, p. 43)?",
+    "options": [
+      "It replaces mitosis in body growth",
+      "It doubles the chromosome number in every generation",
+      "It heals skin wounds rapidly",
+      "It halves the chromosome number in gametes so the normal diploid number is maintained after fertilization, and creates variation"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 38, 41 & Ex. B Q1 (p. 43): Meiosis halves chromosomes in gametes to keep chromosome number constant across generations and creates variation."
+  },
+  {
+    "id": "c8_science_ch3_4_q138",
+    "qNum": 138,
+    "question": "Meiosis takes place to produce specialized reproductive cells called:",
+    "options": [
+      "Zygotes",
+      "Skin cells",
+      "Gametes (eggs and sperms)",
+      "Red blood cells"
+    ],
+    "answerIndex": 2,
+    "reason": "Section 3.7 (p. 38): Meiosis produces reproductive cells called gametes, i.e., eggs and sperms."
+  },
+  {
+    "id": "c8_science_ch3_4_q139",
+    "qNum": 139,
+    "question": "Why is meiosis called a 'reduction division'?",
+    "options": [
+      "Because it removes all DNA from the nucleus",
+      "Because it reduces the number of chromosomes to half in gametes compared to the parent cell",
+      "Because it shrinks the size of the cell wall",
+      "Because it reduces the number of daughter cells to one"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 38 & p. 41: Meiosis is a reduction division reducing chromosomes to half in gametes."
+  },
+  {
+    "id": "c8_science_ch3_4_q140",
+    "qNum": 140,
+    "question": "In sexually reproducing organisms, a zygote is formed by the fusion of:",
+    "options": [
+      "A sperm with an egg",
+      "Two nucleotides",
+      "Two skin cells",
+      "Two centromeres"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 38: A zygote is formed by the fusion of a sperm with an egg."
+  },
+  {
+    "id": "c8_science_ch3_4_q141",
+    "qNum": 141,
+    "question": "How many daughter cells are produced at the end of meiosis from one parent cell?",
+    "options": [
+      "2 daughter cells, each with the same number of chromosomes",
+      "4 daughter cells, each with double the chromosomes",
+      "8 daughter cells",
+      "4 daughter cells, each with half the number of chromosomes"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 38: Meiosis involves two consecutive divisions producing four daughter cells, each with half the parent chromosomes."
+  },
+  {
+    "id": "c8_science_ch3_4_q142",
+    "qNum": 142,
+    "question": "Since a normal human body cell has 46 chromosomes, how many chromosomes are present in a human egg or sperm?",
+    "options": [
+      "92 chromosomes",
+      "14 chromosomes",
+      "23 chromosomes",
+      "46 chromosomes"
+    ],
+    "answerIndex": 2,
+    "reason": "Gametes have half the body-cell chromosome number: 46 ÷ 2 = 23 (pp. 34, 38)."
+  },
+  {
+    "id": "c8_science_ch3_4_q143",
+    "qNum": 143,
+    "question": "If a diploid body cell of a frog has 26 chromosomes, how many chromosomes will each frog gamete contain?",
+    "options": [
+      "7",
+      "13",
+      "26",
+      "52"
+    ],
+    "answerIndex": 1,
+    "reason": "Meiosis halves the chromosome number in gametes: 26 ÷ 2 = 13 (pp. 38, 42)."
+  },
+  {
+    "id": "c8_science_ch3_4_q144",
+    "qNum": 144,
+    "question": "If a sperm cell of a plant species has 12 chromosomes, how many chromosomes will be present in its zygote after fertilization?",
+    "options": [
+      "24",
+      "12",
+      "6",
+      "48"
+    ],
+    "answerIndex": 0,
+    "reason": "Sperm (12) + egg (12) fuse to restore the diploid zygote number: 12 + 12 = 24 (pp. 38, 42)."
+  },
+  {
+    "id": "c8_science_ch3_4_q145",
+    "qNum": 145,
+    "question": "What would happen to the chromosome number in each generation if gametes were produced by mitosis instead of meiosis?",
+    "options": [
+      "The chromosome number would remain constant",
+      "Offspring would have no DNA",
+      "The chromosome number would drop to zero",
+      "The chromosome number would double in every generation"
+    ],
+    "answerIndex": 3,
+    "reason": "Without reduction division (meiosis), fusing diploid gametes would double chromosomes every generation (pp. 38, 41)."
+  },
+  {
+    "id": "c8_science_ch3_4_q146",
+    "qNum": 146,
+    "question": "Besides halving the chromosome number, what other major benefit does meiosis provide to sexually reproducing species?",
+    "options": [
+      "It stops mutations",
+      "It heals broken bones",
+      "Crossing over creates genetic variations in the next generation",
+      "It produces identical clones"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 38: Crossing over during meiosis helps create variations in the next generations."
+  },
+  {
+    "id": "c8_science_ch3_4_q147",
+    "qNum": 147,
+    "question": "Meiosis consists of how many consecutive divisions?",
+    "options": [
+      "One single division",
+      "Two consecutive divisions (Meiosis I and Meiosis II)",
+      "Three consecutive divisions",
+      "Four consecutive divisions"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 38: 'It involves two consecutive divisions; meiosis I and meiosis II.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q148",
+    "qNum": 148,
+    "question": "A pea plant has 14 chromosomes in its leaf cells. How many chromosomes are in its pollen grain (male gamete)?",
+    "options": [
+      "7",
+      "28",
+      "21",
+      "14"
+    ],
+    "answerIndex": 0,
+    "reason": "Gametes have half the diploid chromosome number: 14 ÷ 2 = 7 (pp. 38, 42)."
+  },
+  {
+    "id": "c8_science_ch3_4_q149",
+    "qNum": 149,
+    "question": "Which statement about meiosis is TRUE?",
+    "options": [
+      "It skips DNA replication completely",
+      "It occurs in human skin cells to heal cuts",
+      "It produces two identical diploid cells",
+      "It reduces chromosomes to half in gametes to maintain species chromosome number across generations"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Point 7 (p. 41): Meiosis is a reduction division necessary to maintain chromosome number in sexual reproduction."
+  },
+  {
+    "id": "c8_science_ch3_4_q150",
+    "qNum": 150,
+    "question": "When a human sperm (23 chromosomes) fuses with a human egg (23 chromosomes), the resulting zygote has:",
+    "options": [
+      "23 chromosomes (haploid)",
+      "92 chromosomes",
+      "46 chromosomes (diploid)",
+      "14 chromosomes"
+    ],
+    "answerIndex": 2,
+    "reason": "Fusion of two haploid gametes (23 + 23) restores the 46-chromosome diploid zygote (pp. 34, 38)."
+  },
+  {
+    "id": "c8_science_ch3_4_q151",
+    "qNum": 151,
+    "question": "The pairing of chromosomes takes place during",
+    "options": [
+      "prophase of mitosis.",
+      "anaphase of mitosis.",
+      "prophase I of meiosis.",
+      "prophase II of meiosis."
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. A Q10 (p. 42) & p. 38: Identical (homologous) chromosomes pair with each other during Prophase I of meiosis."
+  },
+  {
+    "id": "c8_science_ch3_4_q152",
+    "qNum": 152,
+    "question": "During Prophase I of meiosis, chromosomes appear as thick threads due to tight coiling of DNA, and identical chromosomes:",
+    "options": [
+      "Pair with each other and exchange segments (crossing over)",
+      "Divide into four cells",
+      "Uncoil and disappear",
+      "Move immediately to opposite poles"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 38–39: In Prophase I, identical chromosomes pair up and exchange segments (crossing over)."
+  },
+  {
+    "id": "c8_science_ch3_4_q153",
+    "qNum": 153,
+    "question": "During which stage of Meiosis I do PAIRS of chromosomes arrange themselves in the centre (equator) of the cell?",
+    "options": [
+      "Prophase I",
+      "Metaphase I",
+      "Anaphase I",
+      "Telophase I"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 39: Metaphase I — 'Pairs of chromosomes arrange themselves in the centre of the cell.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q154",
+    "qNum": 154,
+    "question": "During which stage of Meiosis I do paired chromosomes separate and move to opposite poles so each pole receives half the chromosomes?",
+    "options": [
+      "Prophase I",
+      "Telophase I",
+      "Anaphase I",
+      "Metaphase I"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 39: Anaphase I — 'Paired chromosomes separate and move to opposite poles. Each pole receives one member of all chromosomal pairs.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q155",
+    "qNum": 155,
+    "question": "What is formed at the end of Telophase I of meiosis?",
+    "options": [
+      "Two identical diploid cells",
+      "Two daughter cells, each with half the number of chromosomes compared to the parent cell",
+      "Four daughter cells with full chromosomes",
+      "One giant cell with double chromosomes"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 39: In Telophase I, nuclear membranes form around chromosomes at each pole → two daughter cells with half chromosomes."
+  },
+  {
+    "id": "c8_science_ch3_4_q156",
+    "qNum": 156,
+    "question": "According to page 39, the process of Meiosis II is just like:",
+    "options": [
+      "Mitosis",
+      "Fertilization",
+      "Crossing over",
+      "Mutation"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 39 explicitly states: 'This process of meiosis II is just like mitosis.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q157",
+    "qNum": 157,
+    "question": "In Figure 3.8 (Stages of Meiosis, p. 39), how many daughter cells are shown at the very end of Meiosis II?",
+    "options": [
+      "One parent cell",
+      "Eight daughter cells",
+      "Two daughter cells",
+      "Four daughter cells"
+    ],
+    "answerIndex": 3,
+    "reason": "Figure 3.8 (p. 39) labels the final products at the bottom right as 'Four daughter cells'."
+  },
+  {
+    "id": "c8_science_ch3_4_q158",
+    "qNum": 158,
+    "question": "Which of the following events occurs during Prophase I of meiosis but NOT during Prophase of mitosis?",
+    "options": [
+      "Involvement of DNA",
+      "Tight coiling of DNA into visible chromosomes",
+      "Pairing of identical (homologous) chromosomes and crossing over",
+      "Presence of chromosomes inside the cell"
+    ],
+    "answerIndex": 2,
+    "reason": "Homologous chromosome pairing and crossing over occur in Prophase I of meiosis, not in mitosis (pp. 37–39, 42)."
+  },
+  {
+    "id": "c8_science_ch3_4_q159",
+    "qNum": 159,
+    "question": "In which stage of cell division does the chromosome number actually get reduced to half in each pole?",
+    "options": [
+      "Metaphase of mitosis",
+      "Anaphase I of meiosis",
+      "Prophase II of meiosis",
+      "Anaphase of mitosis"
+    ],
+    "answerIndex": 1,
+    "reason": "In Anaphase I, paired homologous chromosomes separate so each pole receives half the chromosomes (p. 39)."
+  },
+  {
+    "id": "c8_science_ch3_4_q160",
+    "qNum": 160,
+    "question": "What is the correct sequence of stages in Meiosis I?",
+    "options": [
+      "Prophase I → Metaphase I → Anaphase I → Telophase I",
+      "Prophase I → Anaphase I → Metaphase I → Telophase I",
+      "Telophase I → Anaphase I → Metaphase I → Prophase I",
+      "Metaphase I → Prophase I → Anaphase I → Telophase I"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 38–39 & Fig. 3.8 show Prophase I → Metaphase I → Anaphase I → Telophase I."
+  },
+  {
+    "id": "c8_science_ch3_4_q161",
+    "qNum": 161,
+    "question": "How does Metaphase I of meiosis differ from Metaphase of mitosis?",
+    "options": [
+      "There is no difference",
+      "In Metaphase I, chromosomes disappear",
+      "In mitosis, pairs of chromosomes exchange segments",
+      "In Metaphase I, PAIRS of chromosomes align in the centre; in mitosis, individual chromosomes align in a single line"
+    ],
+    "answerIndex": 3,
+    "reason": "Metaphase I aligns chromosome pairs at the centre (p. 39), whereas mitotic metaphase aligns individual chromosomes (p. 37)."
+  },
+  {
+    "id": "c8_science_ch3_4_q162",
+    "qNum": 162,
+    "question": "How does Anaphase I of meiosis differ from Anaphase of mitosis?",
+    "options": [
+      "In Anaphase I, cells fuse together",
+      "In mitotic anaphase, chromosome number is halved",
+      "In Anaphase I, paired chromosomes separate; in mitotic anaphase, centromeres split and sister chromatids separate",
+      "In Anaphase I, chromosomes uncoil"
+    ],
+    "answerIndex": 2,
+    "reason": "Anaphase I separates paired homologous chromosomes (p. 39), whereas mitotic anaphase splits centromeres to separate chromatids (p. 38)."
+  },
+  {
+    "id": "c8_science_ch3_4_q163",
+    "qNum": 163,
+    "question": "In Telophase I, what forms around the chromosomes at each pole?",
+    "options": [
+      "Spindle fibre",
+      "Nuclear membrane",
+      "Centromere",
+      "Cell wall only"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 39: 'Telophase I: Nuclear membrane is formed around the chromosomes at each pole.'"
+  },
+  {
+    "id": "c8_science_ch3_4_q164",
+    "qNum": 164,
+    "question": "If a parent cell with 4 chromosomes (as drawn in Fig. 3.8, p. 39) completes Meiosis I and Meiosis II, how many chromosomes are in each of the 4 final daughter cells?",
+    "options": [
+      "2 chromosomes",
+      "1 chromosome",
+      "4 chromosomes",
+      "8 chromosomes"
+    ],
+    "answerIndex": 0,
+    "reason": "Figure 3.8 (p. 39) starts with 4 chromosomes in the parent cell and ends with 4 daughter cells having 2 chromosomes each."
+  },
+  {
+    "id": "c8_science_ch3_4_q165",
+    "qNum": 165,
+    "question": "What happens to the two haploid daughter cells formed after Meiosis I?",
+    "options": [
+      "They fuse back into one parent cell",
+      "They stop dividing and form skin tissue",
+      "They double their chromosomes without dividing",
+      "Each divides again by Meiosis II to produce a total of four haploid daughter cells"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 39: The two daughter cells formed after Meiosis I divide again by Meiosis II to form four daughter cells."
+  },
+  {
+    "id": "c8_science_ch3_4_q166",
+    "qNum": 166,
+    "question": "Which of the following makes a difference of meiosis from mitosis?",
+    "options": [
+      "the appearance of chromosomes in prophase",
+      "crossing over",
+      "spindle formation",
+      "cytokinesis"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. A Q5 (p. 42): Crossing over occurs only in meiosis (Prophase I), whereas prophase condensation, spindles, and cytokinesis occur in both."
+  },
+  {
+    "id": "c8_science_ch3_4_q167",
+    "qNum": 167,
+    "question": "In Activity 3.3 (Crossing over, p. 41), the chromatids that have exchanged segments between paired chromosomes are called:",
+    "options": [
+      "Zygotes",
+      "Recombinant chromatids",
+      "Non-recombinant chromatids",
+      "Centromeres"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 3.3 (p. 41) explicitly labels the segment-exchanged chromatids as 'Recombinant chromatids'."
+  },
+  {
+    "id": "c8_science_ch3_4_q168",
+    "qNum": 168,
+    "question": "The exchange of segments between paired identical chromosomes during Prophase I of meiosis is called:",
+    "options": [
+      "Crossing over",
+      "Cytokinesis",
+      "Replication",
+      "Adaptation"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 38–39: Paired chromosomes exchange segments; this process is called crossing over."
+  },
+  {
+    "id": "c8_science_ch3_4_q169",
+    "qNum": 169,
+    "question": "What is the main biological result of crossing over during meiosis?",
+    "options": [
+      "Loss of all chromosomes",
+      "Healing of skin wounds",
+      "Identical clones of the parent",
+      "Genetic variations in offspring"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 38–39: Crossing over results in genetic variations in the next generations."
+  },
+  {
+    "id": "c8_science_ch3_4_q170",
+    "qNum": 170,
+    "question": "In Activity 3.3, the outer chromatids that did NOT exchange segments during crossing over are labelled as:",
+    "options": [
+      "Polynucleotides",
+      "Recombinant chromatids",
+      "Non-recombinant chromatids",
+      "Spindle fibres"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 3.3 (p. 41) labels the unchanged outer chromatids as 'Non-recombinant chromatids'."
+  },
+  {
+    "id": "c8_science_ch3_4_q171",
+    "qNum": 171,
+    "question": "Which comparison between Mitosis and Meiosis is CORRECT?",
+    "options": [
+      "Mitosis: 4 haploid cells; Meiosis: 2 diploid cells",
+      "Mitosis: 2 identical diploid cells (1 division); Meiosis: 4 varied haploid cells (2 divisions)",
+      "Mitosis: includes crossing over; Meiosis: no crossing over",
+      "Mitosis: produces gametes; Meiosis: heals wounds"
+    ],
+    "answerIndex": 1,
+    "reason": "Mitosis = 1 division → 2 identical diploid cells; Meiosis = 2 divisions + crossing over → 4 haploid gametes (pp. 37–39)."
+  },
+  {
+    "id": "c8_science_ch3_4_q172",
+    "qNum": 172,
+    "question": "Which of the following occurs in BOTH mitosis and meiosis?",
+    "options": [
+      "Cytokinesis",
+      "Pairing of homologous chromosomes",
+      "Halving of chromosome number",
+      "Crossing over"
+    ],
+    "answerIndex": 0,
+    "reason": "Cytokinesis (and spindle formation and prophase coiling) occurs in both; crossing over, pairing, and halving occur only in meiosis (pp. 37–39, 42)."
+  },
+  {
+    "id": "c8_science_ch3_4_q173",
+    "qNum": 173,
+    "question": "Crossing over is a unique feature of which type and stage of cell division?",
+    "options": [
+      "Anaphase II of meiosis",
+      "Metaphase of mitosis",
+      "Telophase of mitosis",
+      "Prophase I of meiosis"
+    ],
+    "answerIndex": 3,
+    "reason": "Crossing over occurs exclusively during Prophase I of meiosis (pp. 38–39, 42)."
+  },
+  {
+    "id": "c8_science_ch3_4_q174",
+    "qNum": 174,
+    "question": "Which statement accurately contrasts mitosis and meiosis?",
+    "options": [
+      "Both mitosis and meiosis reduce chromosome number by half",
+      "Neither mitosis nor meiosis uses spindle fibres",
+      "Meiosis produces genetic variation via crossing over, whereas mitosis produces genetically identical daughter cells",
+      "Both mitosis and meiosis produce four daughter cells"
+    ],
+    "answerIndex": 2,
+    "reason": "Mitosis produces identical cells retaining chromosome count; meiosis produces 4 varied haploid cells (pp. 37–39, 41)."
+  },
+  {
+    "id": "c8_science_ch3_4_q175",
+    "qNum": 175,
+    "question": "In Activity 3.3, why are the two paper chromosomes coloured differently before exchanging their segments?",
+    "options": [
+      "To show how cytokinesis splits cytoplasm",
+      "To visually distinguish exchanged (recombinant) segments from original (non-recombinant) chromatids",
+      "To measure resting pulse rate",
+      "To prove chromosomes contain chlorophyll"
+    ],
+    "answerIndex": 1,
+    "reason": "Using two different colours clearly demonstrates segment exchange forming recombinant chromatids (p. 41)."
+  },
+  {
+    "id": "c8_science_ch3_4_q176",
+    "qNum": 176,
+    "question": "What is the three-step visual sequence shown in Activity 3.3?",
+    "options": [
+      "Chromosomes aligned → Chromosomes crossover → Recombinant & non-recombinant chromatids",
+      "Metaphase → Telophase → Crossover",
+      "Cytokinesis → Chromosomes aligned → Zygote",
+      "Chromosomes uncoil → Crossover → Replication"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 3.3 (p. 41) illustrates: Chromosomes aligned → Chromosomes crossover → Recombinant/Non-recombinant chromatids."
+  },
+  {
+    "id": "c8_science_ch3_4_q177",
+    "qNum": 177,
+    "question": "Out of the 4 chromatids in a homologous pair after a single crossover shown in Activity 3.3, how many are recombinant chromatids?",
+    "options": [
+      "All 4 are recombinant",
+      "Only 1 is recombinant",
+      "None are recombinant",
+      "2 recombinant and 2 non-recombinant chromatids"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 3.3 (p. 41) shows the 2 inner chromatids as recombinant and the 2 outer chromatids as non-recombinant."
+  },
+  {
+    "id": "c8_science_ch3_4_q178",
+    "qNum": 178,
+    "question": "Which type of cell division is responsible for both keeping a species' chromosome number stable AND generating variation among siblings?",
+    "options": [
+      "Binary fission",
+      "Budding",
+      "Meiosis",
+      "Mitosis"
+    ],
+    "answerIndex": 2,
+    "reason": "Meiosis halves chromosome number for fertilization and generates variation through crossing over (pp. 38–39, 41)."
+  },
+  {
+    "id": "c8_science_ch3_4_q179",
+    "qNum": 179,
+    "question": "Which of the following is a feature of MEIOSIS ONLY and NOT mitosis?",
+    "options": [
+      "Alignment of chromosomes at the cell centre",
+      "Four haploid daughter cells produced from one parent cell",
+      "DNA replication before division",
+      "Formation of spindle fibres"
+    ],
+    "answerIndex": 1,
+    "reason": "Mitosis produces 2 diploid cells; meiosis produces 4 haploid daughter cells (pp. 37–39)."
+  },
+  {
+    "id": "c8_science_ch3_4_q180",
+    "qNum": 180,
+    "question": "Why are gametes produced by the same parent genetically different from one another?",
+    "options": [
+      "Because of crossing over and separation of chromosome pairs during Meiosis I",
+      "Because each gamete gets a random number of chromosomes",
+      "Because gametes are made by mitosis",
+      "Because gametes have no DNA"
+    ],
+    "answerIndex": 0,
+    "reason": "Crossing over (creating recombinant chromatids) and independent separation in Meiosis I generate genetic diversity in gametes (pp. 38–39, 41)."
+  },
+  {
+    "id": "c8_science_ch3_4_q181",
+    "qNum": 181,
+    "question": "A gene from one organism can be inserted into other one by",
+    "options": [
+      "tissue culture.",
+      "cloning.",
+      "genetic engineering.",
+      "hybridization."
+    ],
+    "answerIndex": 2,
+    "reason": "Genetic engineering transfers a gene from one organism into another (p. 54 Ex. A Q8)."
+  },
+  {
+    "id": "c8_science_ch3_4_q182",
+    "qNum": 182,
+    "question": "Biotechnology is best defined as the use of:",
+    "options": [
+      "purely synthetic chemicals to replace all natural crops",
+      "only non-living machines to manufacture metals",
+      "living cells and organisms in products and processes that improve quality of life",
+      "radioactive isotopes to generate electricity"
+    ],
+    "answerIndex": 2,
+    "reason": "Biotechnology uses living cells and organisms in products and processes that improve quality of life (pp. 45–46)."
+  },
+  {
+    "id": "c8_science_ch3_4_q183",
+    "qNum": 183,
+    "question": "What does the abbreviation GMO stand for?",
+    "options": [
+      "General Metabolic Organ",
+      "Global Microbe Operation",
+      "Genetic Mutation Outcome",
+      "Genetically Modified Organism"
+    ],
+    "answerIndex": 3,
+    "reason": "GMO stands for Genetically Modified Organism (p. 46)."
+  },
+  {
+    "id": "c8_science_ch3_4_q184",
+    "qNum": 184,
+    "question": "An organism whose genes have been changed by scientists using DNA from another organism is called a:",
+    "options": [
+      "genetically modified organism (GMO)",
+      "decomposer",
+      "saprophyte",
+      "fossilized organism"
+    ],
+    "answerIndex": 0,
+    "reason": "GMOs are genetically changed by scientists using DNA from another organism (p. 46; CT D.I. Khan 2022 #65)."
+  },
+  {
+    "id": "c8_science_ch3_4_q185",
+    "qNum": 185,
+    "question": "Which groups of living things can be modified through genetic engineering according to the textbook?",
+    "options": [
+      "Only farm mammals",
+      "Only bacteria and viruses",
+      "Only flowering plants",
+      "Microorganisms, higher animals, and plants"
+    ],
+    "answerIndex": 3,
+    "reason": "Genetic engineering modifies microorganisms, higher animals, and plants (pp. 46, 53 KP 2)."
+  },
+  {
+    "id": "c8_science_ch3_4_q186",
+    "qNum": 186,
+    "question": "In general, 'technology' refers to the application of modern techniques in fields such as:",
+    "options": [
+      "mythology and folklore",
+      "ancient pottery only",
+      "engineering and medicines",
+      "astrology and palmistry"
+    ],
+    "answerIndex": 2,
+    "reason": "Technology is the application of modern techniques in fields like engineering and medicines (p. 46)."
+  },
+  {
+    "id": "c8_science_ch3_4_q187",
+    "qNum": 187,
+    "question": "The technique that modifies an organism's DNA by introducing a foreign gene from another species is:",
+    "options": [
+      "evaporation",
+      "genetic engineering",
+      "distillation",
+      "simple filtration"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B30: genetic engineering inserts DNA/genes from one organism into another (pp. 46, 54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q188",
+    "qNum": 188,
+    "question": "Which of the following is NOT used to insert a gene from one organism directly into the DNA of another organism?",
+    "options": [
+      "Simple mechanical grinding",
+      "Biotechnological gene insertion",
+      "Genetic engineering",
+      "Recombinant DNA transfer"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B30: inserting a gene from one organism into another requires genetic engineering, not mechanical grinding (p. 54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q189",
+    "qNum": 189,
+    "question": "Biotechnology employs living organisms or parts of them to manufacture all of the following EXCEPT:",
+    "options": [
+      "drugs and medicines",
+      "nutritional compounds",
+      "environment-friendly chemicals and biofuels",
+      "radioactive uranium rods"
+    ],
+    "answerIndex": 3,
+    "reason": "Biotechnology makes drugs, nutritional compounds, eco-friendly chemicals, and biofuels (p. 46)."
+  },
+  {
+    "id": "c8_science_ch3_4_q190",
+    "qNum": 190,
+    "question": "According to the 'Do You Know?' box on p. 46, which of the following can be turned into a GMO?",
+    "options": [
+      "Only marine fishes",
+      "Only cereal grains",
+      "Plants, animals, bacteria, or viruses",
+      "Only single-celled fungi"
+    ],
+    "answerIndex": 2,
+    "reason": "GMOs include plants, animals, bacteria, or viruses genetically altered with foreign DNA (p. 46)."
+  },
+  {
+    "id": "c8_science_ch3_4_q191",
+    "qNum": 191,
+    "question": "Where are genetically modified organisms (GMOs) most commonly encountered by consumers according to p. 46?",
+    "options": [
+      "In glass window panes",
+      "In food products",
+      "In granite building blocks",
+      "In copper electrical wires"
+    ],
+    "answerIndex": 1,
+    "reason": "GMOs are commonly used in food products (p. 46)."
+  },
+  {
+    "id": "c8_science_ch3_4_q192",
+    "qNum": 192,
+    "question": "Key Point 1 states that biotechnology uses engineered living organisms to produce:",
+    "options": [
+      "valuable products",
+      "only fossil fuels",
+      "only synthetic plastics",
+      "non-renewable ores"
+    ],
+    "answerIndex": 0,
+    "reason": "Biotechnology uses engineered living organisms to produce valuable products (p. 53 KP 1)."
+  },
+  {
+    "id": "c8_science_ch3_4_q193",
+    "qNum": 193,
+    "question": "What distinguishes biotechnology from general mechanical engineering?",
+    "options": [
+      "Biotechnology is restricted solely to building bridges",
+      "Biotechnology excludes medical applications",
+      "Biotechnology never uses laboratory equipment",
+      "Biotechnology uses living organisms or their parts to make useful products"
+    ],
+    "answerIndex": 3,
+    "reason": "Biotechnology specifically employs living organisms or parts of them (p. 46)."
+  },
+  {
+    "id": "c8_science_ch3_4_q194",
+    "qNum": 194,
+    "question": "Which major sectors of human life are transformed by biotechnology in Unit 4?",
+    "options": [
+      "Only mining and metallurgy",
+      "Only astronomy and ocean navigation",
+      "Food & agriculture, medicine, energy (biofuels), and environment",
+      "Only textile weaving by handlooms"
+    ],
+    "answerIndex": 2,
+    "reason": "Unit 4 highlights food/agriculture, fermented foods, medicine, biofuels, dyes, and waste/plastics (pp. 46–53)."
+  },
+  {
+    "id": "c8_science_ch3_4_q195",
+    "qNum": 195,
+    "question": "In genetic engineering, scientists alter an organism's traits by inserting:",
+    "options": [
+      "starch granules from a leaf",
+      "DNA (genes) from another organism",
+      "pure mineral salts into the soil",
+      "oxygen gas into the cytoplasm"
+    ],
+    "answerIndex": 1,
+    "reason": "GMOs are created by inserting DNA from another organism (p. 46)."
+  },
+  {
+    "id": "c8_science_ch3_4_q196",
+    "qNum": 196,
+    "question": "Which pair of broad applications of biotechnology is highlighted in Unit 4?",
+    "options": [
+      "Disease-resistant crops and production of hormones/vaccines",
+      "Launching weather satellites and building dams",
+      "Quarrying marble and cutting timber",
+      "Extracting crude oil and smelting iron ore"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. C Q2 covers biotech applications: GM crops/livestock, fermented foods, vaccines, hormones, biofuels, dyes, biodegradable plastics (pp. 52–53, 55)."
+  },
+  {
+    "id": "c8_science_ch3_4_q197",
+    "qNum": 197,
+    "question": "Figure 4.1 shows a genetically modified featherless chicken engineered primarily to provide:",
+    "options": [
+      "longer wings",
+      "brighter feathers",
+      "thicker eggshells",
+      "more meat"
+    ],
+    "answerIndex": 3,
+    "reason": "Featherless GMO chicken is developed for more meat (p. 46 Fig. 4.1)."
+  },
+  {
+    "id": "c8_science_ch3_4_q198",
+    "qNum": 198,
+    "question": "Figure 4.2 illustrates a hornless GMO bull developed mainly for:",
+    "options": [
+      "wool production",
+      "silk spinning",
+      "more meat",
+      "racing speed"
+    ],
+    "answerIndex": 2,
+    "reason": "Hornless GMO bull is engineered to produce more meat (p. 46 Fig. 4.2)."
+  },
+  {
+    "id": "c8_science_ch3_4_q199",
+    "qNum": 199,
+    "question": "According to Figure 4.3, a specially engineered GMO cow can produce:",
+    "options": [
+      "honey",
+      "human milk",
+      "cane sugar",
+      "olive oil"
+    ],
+    "answerIndex": 1,
+    "reason": "Figure 4.3 shows a GMO cow that can produce human milk (p. 46)."
+  },
+  {
+    "id": "c8_science_ch3_4_q200",
+    "qNum": 200,
+    "question": "What special advantage is shown for the GMO strawberry in Figure 4.4?",
+    "options": [
+      "It stays fresh for a longer time",
+      "It glows in the dark",
+      "It grows underground like a potato",
+      "It produces wool fibres"
+    ],
+    "answerIndex": 0,
+    "reason": "GMO strawberry is engineered to stay fresh longer / increased shelf life (p. 46 Fig. 4.4)."
+  },
+  {
+    "id": "c8_science_ch3_4_q201",
+    "qNum": 201,
+    "question": "GMO corn (Fig. 4.6) and GMO tomato (Fig. 4.7) are shown in the textbook as examples of crops engineered for:",
+    "options": [
+      "smaller fruit size",
+      "zero water uptake",
+      "poisonous seeds",
+      "more yield"
+    ],
+    "answerIndex": 3,
+    "reason": "Figs. 4.6 and 4.7 show GMO corn and GMO tomato engineered for higher yield (p. 47)."
+  },
+  {
+    "id": "c8_science_ch3_4_q202",
+    "qNum": 202,
+    "question": "A farmer wants livestock that yields more milk and meat. According to Key Point 4, which biotechnology approach achieves this?",
+    "options": [
+      "Keeping animals in complete darkness",
+      "Stopping all veterinary vaccinations",
+      "Raising genetically modified (GM) animals",
+      "Feeding animals only distilled water"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B39: genetically modified animals produce more milk and meat (p. 53 KP 4, p. 55)."
+  },
+  {
+    "id": "c8_science_ch3_4_q203",
+    "qNum": 203,
+    "question": "All of the following are textbook applications of biotechnology in agriculture EXCEPT:",
+    "options": [
+      "creating crops with longer shelf life",
+      "manufacturing polythene shopping bags",
+      "producing disease- and drought-resistant crops",
+      "increasing milk, egg, and meat yields"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B39: polythene is NOT a biotechnology product (pp. 52–55)."
+  },
+  {
+    "id": "c8_science_ch3_4_q204",
+    "qNum": 204,
+    "question": "Which two genetically modified crops have significantly increased crop yield in Pakistan according to p. 47?",
+    "options": [
+      "GM cotton and GM maize",
+      "GM rubber and GM cocoa",
+      "GM coffee and GM olives",
+      "GM oats and GM rye"
+    ],
+    "answerIndex": 0,
+    "reason": "GM cotton and maize in Pakistan significantly increased yield (p. 47 Do You Know)."
+  },
+  {
+    "id": "c8_science_ch3_4_q205",
+    "qNum": 205,
+    "question": "Key Point 3 highlights that genetic engineering is used to produce plants that are resistant to:",
+    "options": [
+      "gravity and magnetism",
+      "water and minerals",
+      "sunlight and oxygen",
+      "diseases and drought"
+    ],
+    "answerIndex": 3,
+    "reason": "Genetic engineering produces disease and drought resistant plants (p. 53 KP 3)."
+  },
+  {
+    "id": "c8_science_ch3_4_q206",
+    "qNum": 206,
+    "question": "Figure 4.5 in the textbook depicts a novel GMO fruit combining a kiwi with a(n):",
+    "options": [
+      "walnut husk",
+      "coconut shell",
+      "orange peel",
+      "peanut pod"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 4.5 depicts a 'GMO Kiwi with Orange Peel' (p. 46)."
+  },
+  {
+    "id": "c8_science_ch3_4_q207",
+    "qNum": 207,
+    "question": "In livestock farming, biotechnology helps obtain higher yields of:",
+    "options": [
+      "coal, oil, and gas",
+      "milk, eggs, and meat",
+      "iron, copper, and zinc",
+      "rubber, plastic, and glass"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 4.4 lists higher yields of milk, eggs, and meat (p. 52)."
+  },
+  {
+    "id": "c8_science_ch3_4_q208",
+    "qNum": 208,
+    "question": "Why is a GMO strawberry that stays fresh longer valuable to farmers and consumers?",
+    "options": [
+      "It reduces spoilage during transport and storage, increasing shelf life",
+      "It turns strawberries into meat",
+      "It prevents seeds from containing DNA",
+      "It eliminates the need for photosynthesis"
+    ],
+    "answerIndex": 0,
+    "reason": "Increased shelf life reduces spoilage and supports food security (pp. 46, 53 KP 5)."
+  },
+  {
+    "id": "c8_science_ch3_4_q209",
+    "qNum": 209,
+    "question": "Besides disease and drought resistance, Section 4.4 notes that GM crops can also be engineered to be resistant to:",
+    "options": [
+      "rainwater",
+      "carbon dioxide",
+      "chlorophyll",
+      "insects"
+    ],
+    "answerIndex": 3,
+    "reason": "Biotechnology produces disease- and insect-resistant crops (pp. 52, 55–56)."
+  },
+  {
+    "id": "c8_science_ch3_4_q210",
+    "qNum": 210,
+    "question": "Which of the following pairs consists exclusively of GMO animals shown on p. 46?",
+    "options": [
+      "GMO strawberry and GMO tomato",
+      "Golden Rice and biofortified wheat",
+      "Featherless chicken and hornless bull",
+      "Soybean and canola"
+    ],
+    "answerIndex": 2,
+    "reason": "Figs. 4.1–4.3 show featherless chicken, hornless bull, and GMO cow (p. 46)."
+  },
+  {
+    "id": "c8_science_ch3_4_q211",
+    "qNum": 211,
+    "question": "A genetically modified rice variety with more iron content will help to treat",
+    "options": [
+      "anaemia.",
+      "night blindness.",
+      "rickets.",
+      "colour blindness."
+    ],
+    "answerIndex": 0,
+    "reason": "Iron-rich GM rice combats iron deficiency anaemia (p. 47, p. 54 Ex. A Q3)."
+  },
+  {
+    "id": "c8_science_ch3_4_q212",
+    "qNum": 212,
+    "question": "What is the best biotechnological solution to widespread mineral deficiency in third-world countries?",
+    "options": [
+      "Eliminating water irrigation completely",
+      "Biofortification—inserting mineral-storing genes into staple crops like rice and wheat",
+      "Replacing all staple crops with synthetic dyes",
+      "Stopping all fermentation processes"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. B Q v: biofortifying staple crops with mineral-storing genes combats deficiency diseases (pp. 47, 53 KP 6, 55)."
+  },
+  {
+    "id": "c8_science_ch3_4_q213",
+    "qNum": 213,
+    "question": "The process of increasing the density of vitamins and minerals in a crop is called:",
+    "options": [
+      "pasteurization",
+      "fermentation",
+      "combustion",
+      "biofortification"
+    ],
+    "answerIndex": 3,
+    "reason": "Biofortification means increasing the density of vitamins and minerals in a crop (p. 47)."
+  },
+  {
+    "id": "c8_science_ch3_4_q214",
+    "qNum": 214,
+    "question": "Biofortified Golden Rice is grown in areas facing a shortage of dietary:",
+    "options": [
+      "calcium",
+      "iodine",
+      "vitamin A",
+      "vitamin K"
+    ],
+    "answerIndex": 2,
+    "reason": "Golden Rice addresses dietary vitamin A shortage (p. 47 Fig. 4.9; CT Kohat 2025 #106)."
+  },
+  {
+    "id": "c8_science_ch3_4_q215",
+    "qNum": 215,
+    "question": "Biofortified wheat shown in Figure 4.10 is enriched with higher amounts of:",
+    "options": [
+      "mercury and lead",
+      "iron and zinc",
+      "vitamin C and sodium",
+      "fat and cholesterol"
+    ],
+    "answerIndex": 1,
+    "reason": "Biofortified wheat contains more iron and zinc (p. 47 Fig. 4.10; DM Mardan 2025 #33)."
+  },
+  {
+    "id": "c8_science_ch3_4_q216",
+    "qNum": 216,
+    "question": "Which two Pakistani research institutes are named on p. 47 as working on food crops for better yield?",
+    "options": [
+      "PARC and NIAB",
+      "NASA and ESA",
+      "WHO and UNICEF",
+      "CERN and ITER"
+    ],
+    "answerIndex": 0,
+    "reason": "PARC and NIAB work on food crops for better yield in Pakistan (p. 47)."
+  },
+  {
+    "id": "c8_science_ch3_4_q217",
+    "qNum": 217,
+    "question": "A community relies heavily on white rice and suffers from widespread iron deficiency anaemia. Which biofortified crop directly targets this deficiency?",
+    "options": [
+      "Featherless chicken",
+      "Polythene film",
+      "Hornless bull meat",
+      "Iron-enriched GM rice"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B25: iron-enriched rice targets iron deficiency anaemia (pp. 47, 54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q218",
+    "qNum": 218,
+    "question": "Why is biofortifying staple crops especially effective for developing countries?",
+    "options": [
+      "Staple crops contain zero carbohydrates",
+      "Staple crops never require sunlight",
+      "People already eat staple crops like rice and wheat daily, so added nutrients reach them reliably",
+      "Biofortified crops cannot be digested"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B37: inserting vitamin/mineral genes into daily staple crops combats malnutrition widely (pp. 47, 53 KP 6, 55)."
+  },
+  {
+    "id": "c8_science_ch3_4_q219",
+    "qNum": 219,
+    "question": "Why do populations eating mainly unfortified staple crops often develop mineral deficiency diseases?",
+    "options": [
+      "Staple crops destroy all vitamins in the stomach",
+      "Many staple crops are naturally deficient in essential vitamins and minerals",
+      "Staple crops contain only proteins",
+      "Staple crops block oxygen absorption"
+    ],
+    "answerIndex": 1,
+    "reason": "Staple crops can be deficient in nutrients, causing mineral deficiency diseases like iron deficiency anaemia (p. 47)."
+  },
+  {
+    "id": "c8_science_ch3_4_q220",
+    "qNum": 220,
+    "question": "In Figure 4.8, rice is specifically targeted by biotechnologists to contain more:",
+    "options": [
+      "iron",
+      "alcohol",
+      "chymosin",
+      "cholesterol"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 4.8 highlights rice biofortified for more iron (p. 47)."
+  },
+  {
+    "id": "c8_science_ch3_4_q221",
+    "qNum": 221,
+    "question": "Which deficiency condition can be prevented by introducing biofortified Golden Rice into the diet?",
+    "options": [
+      "Haemophilia",
+      "Iron deficiency anaemia",
+      "Diabetes",
+      "Vitamin A deficiency (such as night blindness)"
+    ],
+    "answerIndex": 3,
+    "reason": "Golden Rice supplies dietary vitamin A (pp. 47, 54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q222",
+    "qNum": 222,
+    "question": "Key Point 6 states that mineral-storing genes are inserted into staple crops to combat deficiency diseases such as:",
+    "options": [
+      "malaria",
+      "tuberculosis",
+      "anaemia",
+      "smallpox"
+    ],
+    "answerIndex": 2,
+    "reason": "Mineral-storing genes in staple crops combat deficiency diseases like anaemia (p. 53 KP 6)."
+  },
+  {
+    "id": "c8_science_ch3_4_q223",
+    "qNum": 223,
+    "question": "Which crop–nutrient pairing from p. 47 is CORRECT?",
+    "options": [
+      "Iron Rice — Vitamin C; Golden Rice — Calcium",
+      "Golden Rice — Vitamin A; Biofortified Wheat — Iron and Zinc",
+      "Biofortified Wheat — Insulin; Golden Rice — Iron",
+      "Golden Rice — Zinc; Biofortified Wheat — Vitamin D"
+    ],
+    "answerIndex": 1,
+    "reason": "Golden Rice = vitamin A; biofortified wheat = iron & zinc; iron rice = iron (p. 47)."
+  },
+  {
+    "id": "c8_science_ch3_4_q224",
+    "qNum": 224,
+    "question": "Learning Outcome 4 specifically cites introducing genes into rice to raise its:",
+    "options": [
+      "iron content",
+      "cellulose content",
+      "salt content",
+      "fat content"
+    ],
+    "answerIndex": 0,
+    "reason": "SLO 4 cites introducing genes to raise iron content in rice (p. 45)."
+  },
+  {
+    "id": "c8_science_ch3_4_q225",
+    "qNum": 225,
+    "question": "How does biofortification differ from adding chemical supplements after harvest?",
+    "options": [
+      "Biofortification removes all minerals from the soil",
+      "Biofortification only changes the colour of packaging",
+      "Biofortification works only on animals",
+      "Biofortification builds higher vitamin and mineral content directly into the growing crop"
+    ],
+    "answerIndex": 3,
+    "reason": "Biofortification increases the density of vitamins and minerals inside the crop itself (p. 47)."
+  },
+  {
+    "id": "c8_science_ch3_4_q226",
+    "qNum": 226,
+    "question": "A genetically modified sheep produces human clotting factor in her:",
+    "options": [
+      "hooves",
+      "saliva",
+      "milk",
+      "wool"
+    ],
+    "answerIndex": 2,
+    "reason": "GM sheep produces human clotting factor in her milk (p. 48; CT Hazara 2025 #23)."
+  },
+  {
+    "id": "c8_science_ch3_4_q227",
+    "qNum": 227,
+    "question": "The human clotting factor produced in GM sheep milk helps people suffering from:",
+    "options": [
+      "rickets",
+      "haemophilia",
+      "anaemia",
+      "diabetes"
+    ],
+    "answerIndex": 1,
+    "reason": "Human clotting factor from GM sheep milk treats haemophilia (p. 48; PST Hazara 2025 #77/#36)."
+  },
+  {
+    "id": "c8_science_ch3_4_q228",
+    "qNum": 228,
+    "question": "Biotechnology produces healthier cooking oils from which three crops named on p. 48?",
+    "options": [
+      "Soybeans, canola, and sunflowers",
+      "Wheat, rice, and barley",
+      "Apples, bananas, and kiwis",
+      "Tomatoes, onions, and garlic"
+    ],
+    "answerIndex": 0,
+    "reason": "Healthier oils are obtained from soybeans, canola, and sunflowers (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q229",
+    "qNum": 229,
+    "question": "Why are biotechnology-derived oils from soybeans, canola, and sunflowers considered healthier?",
+    "options": [
+      "They have extra allergens added",
+      "They are made from petroleum",
+      "They contain high levels of trans fats",
+      "They are free of cholesterol-raising fats that contribute to heart disease"
+    ],
+    "answerIndex": 3,
+    "reason": "These healthier oils are free of cholesterol-raising fats that contribute to heart disease (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q230",
+    "qNum": 230,
+    "question": "How does biotechnology help remove food allergens from crops?",
+    "options": [
+      "By freezing soil before planting",
+      "By boiling all crops in acid",
+      "By isolating and removing specific proteins that trigger allergic reactions",
+      "By adding cholesterol to cooking oil"
+    ],
+    "answerIndex": 2,
+    "reason": "Biotechnology isolates specific proteins that trigger allergic reactions to remove food allergens (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q231",
+    "qNum": 231,
+    "question": "Haemophilia is a disorder in which a person's blood:",
+    "options": [
+      "contains too much insulin",
+      "does not clot properly due to lack of clotting factor",
+      "turns completely colourless",
+      "carries excess vitamin A"
+    ],
+    "answerIndex": 1,
+    "reason": "Haemophilia involves inability of blood to clot properly; human clotting factor treats it (p. 48; PST Hazara 2025 #77)."
+  },
+  {
+    "id": "c8_science_ch3_4_q232",
+    "qNum": 232,
+    "question": "According to p. 48, removing food allergens through biotechnology is especially beneficial for:",
+    "options": [
+      "children",
+      "desert cacti",
+      "soil bacteria",
+      "deep-sea fishes"
+    ],
+    "answerIndex": 0,
+    "reason": "Removing food allergens is noted as especially helpful for children (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q233",
+    "qNum": 233,
+    "question": "Cholesterol-raising fats in conventional oils are linked on p. 48 to an increased risk of:",
+    "options": [
+      "smallpox",
+      "night blindness",
+      "haemophilia",
+      "heart disease"
+    ],
+    "answerIndex": 3,
+    "reason": "Cholesterol-raising fats contribute to heart disease (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q234",
+    "qNum": 234,
+    "question": "Which biomolecule in food typically triggers allergic reactions and is targeted for removal by biotechnology?",
+    "options": [
+      "Pure water molecules",
+      "Atmospheric nitrogen",
+      "Specific proteins",
+      "Mineral sand"
+    ],
+    "answerIndex": 2,
+    "reason": "Specific proteins trigger allergic reactions and can be isolated/removed (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q235",
+    "qNum": 235,
+    "question": "Which genetically modified animal is matched with the CORRECT medical product from p. 48?",
+    "options": [
+      "GM bull — vitamin A in horns",
+      "GM sheep — human clotting factor in milk",
+      "GM fish — chymosin in scales",
+      "GM chicken — insulin in feathers"
+    ],
+    "answerIndex": 1,
+    "reason": "GM sheep produces human clotting factor in her milk (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q236",
+    "qNum": 236,
+    "question": "Which of the following is NOT listed on p. 48 as a source of healthier biotechnology-derived oils?",
+    "options": [
+      "Rice",
+      "Sunflowers",
+      "Soybeans",
+      "Canola"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 48 lists soybeans, canola, and sunflowers for healthier oils (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q237",
+    "qNum": 237,
+    "question": "A patient with a family history of heart disease wants cooking oil free of cholesterol-raising fats. Which biotech product fits best?",
+    "options": [
+      "Unrefined animal lard",
+      "Polythene-derived oil",
+      "Raw vinegar",
+      "Healthier oil from GM soybeans, canola, or sunflowers"
+    ],
+    "answerIndex": 3,
+    "reason": "Soybean, canola, and sunflower oils free of cholesterol-raising fats reduce heart disease risk (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q238",
+    "qNum": 238,
+    "question": "Compare GMO cow and GM sheep: what do both have in common?",
+    "options": [
+      "Both are used only to make biofuels",
+      "Both are fermented foods",
+      "Both are genetically modified mammals producing a useful human protein/product in their milk",
+      "Both are engineered to grow without legs"
+    ],
+    "answerIndex": 2,
+    "reason": "GMO cow produces human milk (p. 46) and GM sheep produces human clotting factor in milk (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q239",
+    "qNum": 239,
+    "question": "Why is producing human clotting factor in GM sheep milk advantageous?",
+    "options": [
+      "It replaces photosynthesis in plants",
+      "It provides a reliable supply of clotting factor for haemophilia patients",
+      "It turns sheep milk into solid plastic",
+      "It cures night blindness immediately"
+    ],
+    "answerIndex": 1,
+    "reason": "GM sheep milk supplies human clotting factor needed by haemophilia patients (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q240",
+    "qNum": 240,
+    "question": "If scientists silence the gene coding for an allergy-triggering protein in peanuts, this is an example of:",
+    "options": [
+      "removing food allergens via biotechnology",
+      "biofortification with iron",
+      "biofuel deoxygenation",
+      "cross-pollination by wind"
+    ],
+    "answerIndex": 0,
+    "reason": "Isolating/removing specific allergy-triggering proteins removes food allergens (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q241",
+    "qNum": 241,
+    "question": "Which group consists exclusively of fermented foods commonly used at home?",
+    "options": [
+      "Raw granite, sand, and clay",
+      "Polythene, nylon, and glass",
+      "Fresh table salt, distilled water, and iron nails",
+      "Yogurt, cheese, pickles, and vinegar"
+    ],
+    "answerIndex": 3,
+    "reason": "Opening Q (p. 48): common household fermented foods include yogurt, cheese, pickles, vinegar, soy sauce."
+  },
+  {
+    "id": "c8_science_ch3_4_q242",
+    "qNum": 242,
+    "question": "What is a major significance of fermented foods in the human diet?",
+    "options": [
+      "They replace oxygen during respiration",
+      "They remove all water from the digestive tract",
+      "They improve gut health via probiotics, enhance flavour/nutrition, and preserve food",
+      "They prevent all hereditary diseases"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. B Q iii: fermented foods supply probiotics, improve health/wellness, taste, and preservation (pp. 48–49, 55)."
+  },
+  {
+    "id": "c8_science_ch3_4_q243",
+    "qNum": 243,
+    "question": "Humans have been using microorganisms to make fermented foods like vinegar, cheese, and yogurt since as early as:",
+    "options": [
+      "1982 AD",
+      "4000 BC",
+      "1796 AD",
+      "2007 AD"
+    ],
+    "answerIndex": 1,
+    "reason": "Humans used microorganisms for vinegar, cheese, and yogurt as early as 4000 BC (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q244",
+    "qNum": 244,
+    "question": "Which of the following fermented foods is made from MEAT?",
+    "options": [
+      "Sausage, pepperoni, and salami",
+      "Pickles and kimchi",
+      "Vinegar and cider",
+      "Yogurt, cheese, and kefir"
+    ],
+    "answerIndex": 0,
+    "reason": "Sausage, pepperoni, and salami are meat-based fermented foods (p. 48; CT Bannu 2025 #58)."
+  },
+  {
+    "id": "c8_science_ch3_4_q245",
+    "qNum": 245,
+    "question": "Which of the following is NOT a milk-fermented food?",
+    "options": [
+      "Kefir",
+      "Yogurt",
+      "Cheese",
+      "Salami"
+    ],
+    "answerIndex": 3,
+    "reason": "Salami is fermented from meat, not milk (p. 48; PET Malakand P1 2025 #40)."
+  },
+  {
+    "id": "c8_science_ch3_4_q246",
+    "qNum": 246,
+    "question": "Good bacteria living in the human gut that improve health and wellness—commonly found in fermented foods like yogurt—are called:",
+    "options": [
+      "antibiotics",
+      "allergens",
+      "probiotics",
+      "pathogens"
+    ],
+    "answerIndex": 2,
+    "reason": "Probiotics are good gut bacteria found in fermented foods like yogurt (p. 48; CT CBT 2025 C7)."
+  },
+  {
+    "id": "c8_science_ch3_4_q247",
+    "qNum": 247,
+    "question": "Foods such as tomatoes, onion, garlic, bananas, and beans that help the growth of probiotics in the digestive system are called:",
+    "options": [
+      "biofuels",
+      "prebiotics",
+      "synthetic dyes",
+      "probiotics"
+    ],
+    "answerIndex": 1,
+    "reason": "Prebiotics help the growth of probiotics in the digestive system (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q248",
+    "qNum": 248,
+    "question": "Which fermented food is prepared from legumes (soybeans) according to the p. 48 list?",
+    "options": [
+      "Soy sauce",
+      "Pepperoni",
+      "Kefir",
+      "Cider"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B44: soy sauce is fermented from legumes (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q249",
+    "qNum": 249,
+    "question": "During fermentation, microorganisms convert sugar mainly into:",
+    "options": [
+      "polythene or nylon",
+      "iron or zinc",
+      "oxygen or nitrogen",
+      "acid or alcohol"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B35: fermentation converts sugar into acid or alcohol (PST Peshawar 2025 #100/#39; pp. 48–50)."
+  },
+  {
+    "id": "c8_science_ch3_4_q250",
+    "qNum": 250,
+    "question": "Pickles and kimchi are examples of fermented foods made from:",
+    "options": [
+      "meat",
+      "legumes",
+      "vegetables",
+      "milk"
+    ],
+    "answerIndex": 2,
+    "reason": "Pickles and kimchi are vegetable-based fermented foods (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q251",
+    "qNum": 251,
+    "question": "Vinegar and cider are listed on p. 48 as fermented foods made from:",
+    "options": [
+      "legumes",
+      "fruits",
+      "meat",
+      "milk"
+    ],
+    "answerIndex": 1,
+    "reason": "Vinegar and cider are fruit-based fermented foods (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q252",
+    "qNum": 252,
+    "question": "Yogurt, cheese, and kefir are all fermented products derived from:",
+    "options": [
+      "milk",
+      "fruits",
+      "vegetables",
+      "meat"
+    ],
+    "answerIndex": 0,
+    "reason": "Yogurt, cheese, and kefir are milk-fermented foods (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q253",
+    "qNum": 253,
+    "question": "All of the following are listed as prebiotic foods on p. 48 EXCEPT:",
+    "options": [
+      "garlic",
+      "bananas",
+      "onion",
+      "salami"
+    ],
+    "answerIndex": 3,
+    "reason": "Prebiotics listed on p. 48 are tomatoes, onion, garlic, bananas, and beans (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q254",
+    "qNum": 254,
+    "question": "What is the exact relationship between prebiotics and probiotics?",
+    "options": [
+      "Probiotics are synthetic plastics",
+      "Probiotics destroy prebiotics in the lungs",
+      "Prebiotics are foods that help the growth of beneficial probiotic bacteria in the gut",
+      "Prebiotics are harmful viruses that kill gut bacteria"
+    ],
+    "answerIndex": 2,
+    "reason": "Prebiotics help the growth of probiotics (good gut bacteria) in the digestive system (p. 48)."
+  },
+  {
+    "id": "c8_science_ch3_4_q255",
+    "qNum": 255,
+    "question": "Which everyday fermented food is one of the most common dietary sources of probiotics?",
+    "options": [
+      "White sugar",
+      "Yogurt",
+      "Table salt",
+      "Refined cooking oil"
+    ],
+    "answerIndex": 1,
+    "reason": "Yogurt is a classic fermented food rich in probiotics (p. 48; CT CBT 11-08-2025 C7)."
+  },
+  {
+    "id": "c8_science_ch3_4_q256",
+    "qNum": 256,
+    "question": "Baking process uses enzymes from",
+    "options": [
+      "wheat.",
+      "rice.",
+      "corn.",
+      "yeast."
+    ],
+    "answerIndex": 3,
+    "reason": "Modern baking uses specific enzymes from yeast (p. 49, p. 54 Ex. A Q7)."
+  },
+  {
+    "id": "c8_science_ch3_4_q257",
+    "qNum": 257,
+    "question": "Which enzyme from yeast affects the texture and freshness of bread dough?",
+    "options": [
+      "Amylase",
+      "Thymosin",
+      "Chymosin",
+      "Insulin"
+    ],
+    "answerIndex": 0,
+    "reason": "The enzyme amylase affects the texture and freshness of bread dough (p. 49 Fig. 4.11)."
+  },
+  {
+    "id": "c8_science_ch3_4_q258",
+    "qNum": 258,
+    "question": "GMO cheese is produced using which enzyme as a clotting agent?",
+    "options": [
+      "Amylase",
+      "Insulin",
+      "Chymosin",
+      "Haemoglobin"
+    ],
+    "answerIndex": 2,
+    "reason": "Chymosin is used as the clotting agent in GMO cheese (p. 49 Fig. 4.12; CT Bannu 2025 #55)."
+  },
+  {
+    "id": "c8_science_ch3_4_q259",
+    "qNum": 259,
+    "question": "Traditionally, the clotting enzyme chymosin for cheese making was obtained from the:",
+    "options": [
+      "roots of cyanobacteria",
+      "fourth stomach lining of young calves",
+      "feathers of chickens",
+      "leaves of wheat plants"
+    ],
+    "answerIndex": 1,
+    "reason": "Chymosin was traditionally obtained from the fourth stomach lining of young calves (p. 49)."
+  },
+  {
+    "id": "c8_science_ch3_4_q260",
+    "qNum": 260,
+    "question": "GMO yogurt (Fig. 4.13) is produced using:",
+    "options": [
+      "genetically modified lactic acid bacteria",
+      "synthetic dyes",
+      "yeast amylase",
+      "cowpox virus"
+    ],
+    "answerIndex": 0,
+    "reason": "GMO yogurt is produced by genetically modified lactic acid bacteria (p. 49 Fig. 4.13)."
+  },
+  {
+    "id": "c8_science_ch3_4_q261",
+    "qNum": 261,
+    "question": "According to p. 49, GMO yogurt produced by GM lactic acid bacteria can help treat:",
+    "options": [
+      "broken bones",
+      "colour blindness",
+      "smallpox",
+      "lifelong digestive diseases"
+    ],
+    "answerIndex": 3,
+    "reason": "GMO yogurt made by GM lactic acid bacteria helps treat lifelong digestive diseases (p. 49)."
+  },
+  {
+    "id": "c8_science_ch3_4_q262",
+    "qNum": 262,
+    "question": "Why do modern bakeries add yeast-derived amylase to bread dough?",
+    "options": [
+      "To produce human insulin",
+      "To add toxic synthetic colour",
+      "To improve the texture and freshness of bread",
+      "To clot milk into hard cheese"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B29: yeast enzyme amylase improves bread dough texture and freshness (pp. 49, 54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q263",
+    "qNum": 263,
+    "question": "Which microorganism supplies the enzymes widely used in the modern baking industry?",
+    "options": [
+      "Cowpox virus",
+      "Yeast",
+      "Amoeba",
+      "Plasmodium"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B29: baking uses specific enzymes from yeast (pp. 49, 54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q264",
+    "qNum": 264,
+    "question": "According to the 'Do You Know?' box on p. 49, commercial food companies in Pakistan use biotechnology to manufacture:",
+    "options": [
+      "yogurt, cheese, and pickles",
+      "polythene bags and steel rods",
+      "kerosene oil and coal",
+      "glass bottles and cement"
+    ],
+    "answerIndex": 0,
+    "reason": "Food companies in Pakistan use biotechnology commercially for yogurt, cheese, and pickles (p. 49)."
+  },
+  {
+    "id": "c8_science_ch3_4_q265",
+    "qNum": 265,
+    "question": "What advantage does biotechnologically produced chymosin offer over traditional cheese making?",
+    "options": [
+      "It prevents bacteria from growing anywhere on Earth",
+      "It turns cheese into ethanol",
+      "It eliminates milk from cheese",
+      "It provides the clotting agent without needing the fourth stomach lining of slaughtered calves"
+    ],
+    "answerIndex": 3,
+    "reason": "Biotech chymosin replaces extracting chymosin from the fourth stomach lining of young calves (p. 49)."
+  },
+  {
+    "id": "c8_science_ch3_4_q266",
+    "qNum": 266,
+    "question": "Which enzyme/microbe is correctly matched with its food product?",
+    "options": [
+      "Lactic acid bacteria — soy sauce; Chymosin — vinegar; Yeast — meat",
+      "Chymosin — bread; Amylase — cheese; Yeast — biofuels only",
+      "Amylase — bread; Chymosin — cheese; GM lactic acid bacteria — GMO yogurt",
+      "Insulin — yogurt; Thymosin — pickles; Amylase — salami"
+    ],
+    "answerIndex": 2,
+    "reason": "Amylase → bread dough; chymosin → GMO cheese; GM lactic acid bacteria → GMO yogurt (p. 49)."
+  },
+  {
+    "id": "c8_science_ch3_4_q267",
+    "qNum": 267,
+    "question": "In cheese making, the specific role of chymosin is to act as a:",
+    "options": [
+      "sweetener",
+      "clotting agent",
+      "synthetic dye",
+      "biofuel catalyst"
+    ],
+    "answerIndex": 1,
+    "reason": "Chymosin acts as a clotting agent in cheese production (p. 49)."
+  },
+  {
+    "id": "c8_science_ch3_4_q268",
+    "qNum": 268,
+    "question": "Which stomach chamber of young calves was the traditional source of chymosin?",
+    "options": [
+      "Fourth stomach lining",
+      "Second stomach lining",
+      "Oesophagus",
+      "First stomach lining"
+    ],
+    "answerIndex": 0,
+    "reason": "Chymosin was traditionally obtained from the fourth stomach lining of young calves (p. 49)."
+  },
+  {
+    "id": "c8_science_ch3_4_q269",
+    "qNum": 269,
+    "question": "Learning Outcome 3 includes which food-processing biotechnology examples in the Pakistani context?",
+    "options": [
+      "Sawing timber and casting iron",
+      "Mining gold and refining petrol",
+      "Weaving wool and firing bricks",
+      "Bread making, yogurt, and cheese"
+    ],
+    "answerIndex": 3,
+    "reason": "SLO 3 names bread making, yogurt, cheese, vaccines, insulin, and dyes in Pakistan (p. 45)."
+  },
+  {
+    "id": "c8_science_ch3_4_q270",
+    "qNum": 270,
+    "question": "A person with a chronic digestive disorder might benefit from consuming which specialized biotech food mentioned on p. 49?",
+    "options": [
+      "Polythene-wrapped bread",
+      "Synthetic textile dye",
+      "GMO yogurt made with GM lactic acid bacteria",
+      "Unboiled raw milk"
+    ],
+    "answerIndex": 2,
+    "reason": "GMO yogurt made by GM lactic acid bacteria helps treat lifelong digestive diseases (p. 49)."
+  },
+  {
+    "id": "c8_science_ch3_4_q271",
+    "qNum": 271,
+    "question": "In Activity 4.1 (Making of yogurt), why is the milk boiled for half an hour first?",
+    "options": [
+      "To evaporate all proteins",
+      "To sterilize the milk and kill unwanted microorganisms",
+      "To turn lactose into polythene",
+      "To freeze the milk into ice"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 4.1 Q(a): boiling milk for half an hour sterilizes it by killing unwanted microbes (p. 50)."
+  },
+  {
+    "id": "c8_science_ch3_4_q272",
+    "qNum": 272,
+    "question": "Which combination correctly lists ways biotechnology helps solve food shortage?",
+    "options": [
+      "Fast-growing plants/animals, disease/drought-resistant crops, increased supply with lower cost and longer shelf life",
+      "Replacing crops with non-biodegradable plastics",
+      "Reducing crop yields and shortening shelf life",
+      "Banning all irrigation and fertilizers"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. C Q1 & p. 49: 5 ways include fast growth, disease/ drought resistance, higher supply/lower cost/shelf life, nutrition, taste."
+  },
+  {
+    "id": "c8_science_ch3_4_q273",
+    "qNum": 273,
+    "question": "In Activity 4.1, why must the boiled milk be cooled to room temperature before adding a spoon of yogurt?",
+    "options": [
+      "Cold milk turns instantly into vinegar",
+      "Boiling milk cannot dissolve a spoon",
+      "Bacteria grow fastest at 100 °C",
+      "Hot milk would kill the beneficial lactic acid bacteria in the yogurt starter"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 4.1 Q(b): cooling prevents heat from killing the yogurt bacteria (p. 50)."
+  },
+  {
+    "id": "c8_science_ch3_4_q274",
+    "qNum": 274,
+    "question": "Why is a spoon of existing yogurt added to the cooled milk in Activity 4.1?",
+    "options": [
+      "It lowers the temperature to 0 °C",
+      "It removes all calcium from milk",
+      "It acts as a starter culture providing beneficial bacteria to ferment the milk",
+      "It acts as a bleaching agent"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 4.1 Q(c): the spoon of yogurt supplies the bacterial culture needed for fermentation (p. 50)."
+  },
+  {
+    "id": "c8_science_ch3_4_q275",
+    "qNum": 275,
+    "question": "After mixing the yogurt starter into cooled milk in Activity 4.1, how long should it be incubated in a dark, warm place?",
+    "options": [
+      "2 to 3 months",
+      "4 to 5 hours",
+      "10 to 15 seconds",
+      "15 to 20 days"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 4.1 specifies incubating in a dark, warm place for 4– 5 hours until set (p. 50)."
+  },
+  {
+    "id": "c8_science_ch3_4_q276",
+    "qNum": 276,
+    "question": "According to Key Point 5, biotechnology ensures food security by providing food at:",
+    "options": [
+      "less cost and with increased shelf life",
+      "higher cost and zero shelf life",
+      "less nutrition and poor taste",
+      "higher toxicity and slow growth"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Point 5: food at less cost and increased shelf life ensures food security (p. 53 KP 5)."
+  },
+  {
+    "id": "c8_science_ch3_4_q277",
+    "qNum": 277,
+    "question": "What happens if a student accidentally adds the yogurt starter while the milk is still boiling hot?",
+    "options": [
+      "The milk will turn into honey",
+      "The bacteria will multiply ten times faster",
+      "Yogurt will set in 5 seconds",
+      "Yogurt will fail to set because the heat kills the starter bacteria"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B43: excessive heat kills the beneficial bacteria required to ferment milk into yogurt (p. 50)."
+  },
+  {
+    "id": "c8_science_ch3_4_q278",
+    "qNum": 278,
+    "question": "Which of the following is NOT one of the 5 ways listed on p. 49 by which biotechnology solves food issues?",
+    "options": [
+      "Producing more nutritious and tastier food",
+      "Producing fast-growing plants and animals",
+      "Making crops expire within a few hours",
+      "Developing disease- and drought-resistant crops"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B38: biotechnology INCREASES shelf life rather than shortening it (pp. 49, 55)."
+  },
+  {
+    "id": "c8_science_ch3_4_q279",
+    "qNum": 279,
+    "question": "What visible change is observed in the milk after 4–5 hours of warm incubation in Activity 4.1?",
+    "options": [
+      "Milk turns into clear distilled water",
+      "Liquid milk thickens and sets into semi-solid curd/ yogurt with a slightly sour taste",
+      "Milk evaporates completely into smoke",
+      "Milk turns bright blue"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 4.1 Q(d): bacterial fermentation thickens milk into set yogurt (p. 50)."
+  },
+  {
+    "id": "c8_science_ch3_4_q280",
+    "qNum": 280,
+    "question": "Which biological factor causes the milk to turn into yogurt in Activity 4.1?",
+    "options": [
+      "Action of lactic acid bacteria (microorganisms) fermenting milk sugar",
+      "Exposure to direct sunlight",
+      "Magnetic attraction from the container",
+      "Simple evaporation of water"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 4.1 Q(e): microorganisms (lactic acid bacteria) ferment milk into yogurt (p. 50)."
+  },
+  {
+    "id": "c8_science_ch3_4_q281",
+    "qNum": 281,
+    "question": "How much milk is used in Activity 4.1 (Making of yogurt)?",
+    "options": [
+      "10 kilograms of powdered milk",
+      "20 litres of milk",
+      "1 drop of milk",
+      "2 cups of milk"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 4.1 starts with boiling 2 cups of milk for half an hour (p. 50)."
+  },
+  {
+    "id": "c8_science_ch3_4_q282",
+    "qNum": 282,
+    "question": "Why is the covered milk container placed in a WARM place during Activity 4.1?",
+    "options": [
+      "Warmth freezes the milk",
+      "Warmth destroys all lactic acid bacteria",
+      "Warmth provides the optimum temperature for yogurt bacteria to grow and ferment milk",
+      "Warmth converts milk into biofuels"
+    ],
+    "answerIndex": 2,
+    "reason": "A dark, warm place gives optimal conditions for bacterial fermentation (p. 50)."
+  },
+  {
+    "id": "c8_science_ch3_4_q283",
+    "qNum": 283,
+    "question": "How many main ways does the numbered list on p. 49 give for how biotechnology solves food issues?",
+    "options": [
+      "12 ways",
+      "5 ways",
+      "1 way",
+      "2 ways"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 49 lists 5 ways biotechnology solves food issues (p. 49)."
+  },
+  {
+    "id": "c8_science_ch3_4_q284",
+    "qNum": 284,
+    "question": "Developing drought-resistant crops helps ensure food security primarily in regions with:",
+    "options": [
+      "scarce rainfall and water shortages",
+      "frozen polar ice caps",
+      "permanent ocean flooding",
+      "zero sunlight year-round"
+    ],
+    "answerIndex": 0,
+    "reason": "Drought-resistant crops survive low-water conditions and stabilize food supply (pp. 49, 53 KP 3)."
+  },
+  {
+    "id": "c8_science_ch3_4_q285",
+    "qNum": 285,
+    "question": "What is the correct sequence of steps in Activity 4.1 for making yogurt?",
+    "options": [
+      "Add yogurt spoon → boil milk 30 min → freeze 5 hrs → filter",
+      "Freeze milk → add salt → boil 30 min → expose to sunlight",
+      "Mix milk with vinegar → boil 4–5 hrs → cool → discard",
+      "Boil milk 30 min → cool to room temp → add yogurt spoon & mix → cover & incubate warm/dark 4– 5 hrs"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact sequence from Activity 4.1 (p. 50)."
+  },
+  {
+    "id": "c8_science_ch3_4_q286",
+    "qNum": 286,
+    "question": "Deficiency of insulin in human causes",
+    "options": [
+      "diabetes.",
+      "heart disease.",
+      "hypertension.",
+      "epilepsy."
+    ],
+    "answerIndex": 0,
+    "reason": "Deficiency of insulin causes diabetes (p. 51, p. 54 Ex. A Q4)."
+  },
+  {
+    "id": "c8_science_ch3_4_q287",
+    "qNum": 287,
+    "question": "The best solution to hereditary diseases is",
+    "options": [
+      "vaccination.",
+      "immunization.",
+      "chemotherapy.",
+      "gene therapy."
+    ],
+    "answerIndex": 3,
+    "reason": "Gene therapy is the best solution to hereditary diseases (p. 54 Ex. A Q10)."
+  },
+  {
+    "id": "c8_science_ch3_4_q288",
+    "qNum": 288,
+    "question": "How has biotechnology transformed the treatment of diseases according to Section 4.3 & Ex. B Q iv?",
+    "options": [
+      "Fast diagnosis, accurate drug dosages, improved drug discovery, recombinant hormones/vaccines, and gene therapy",
+      "By eliminating all hospitals and doctors",
+      "By replacing medicines with synthetic dyes",
+      "By stopping insulin production in bacteria"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. B Q iv & p. 51: 6 health improvements include fast diagnosis, appropriate medicines, accurate dosages, drug discovery, vaccines, gene therapy."
+  },
+  {
+    "id": "c8_science_ch3_4_q289",
+    "qNum": 289,
+    "question": "In which year did human insulin become the first ever biotechnology medicine commercialized?",
+    "options": [
+      "1996",
+      "2007",
+      "1796",
+      "1982"
+    ],
+    "answerIndex": 3,
+    "reason": "In 1982, insulin became the first biotechnology medicine commercialized (p. 51)."
+  },
+  {
+    "id": "c8_science_ch3_4_q290",
+    "qNum": 290,
+    "question": "How was human insulin produced in 1982 using biotechnology?",
+    "options": [
+      "By boiling cowpox virus in milk",
+      "By extracting it from yeast bread dough",
+      "By inserting the human insulin gene into bacteria",
+      "By distilling ethanol from corn"
+    ],
+    "answerIndex": 2,
+    "reason": "Human insulin was produced by inserting the human insulin gene into bacteria (p. 51)."
+  },
+  {
+    "id": "c8_science_ch3_4_q291",
+    "qNum": 291,
+    "question": "What is the primary physiological role of insulin in the human body?",
+    "options": [
+      "To clot blood in wounds",
+      "To control blood glucose (sugar) level",
+      "To digest cellulose in the gut",
+      "To carry oxygen in red blood cells"
+    ],
+    "answerIndex": 1,
+    "reason": "Insulin controls blood glucose level; its deficiency causes diabetes (p. 51)."
+  },
+  {
+    "id": "c8_science_ch3_4_q292",
+    "qNum": 292,
+    "question": "Besides insulin, which two other hormones produced by biotechnology are named on p. 51?",
+    "options": [
+      "Human growth hormone and thymosin",
+      "Ethanol and biodiesel",
+      "Probiotics and prebiotics",
+      "Chymosin and amylase"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 51 names human growth hormone and thymosin (p. 51, p. 54 Ex. A Q6)."
+  },
+  {
+    "id": "c8_science_ch3_4_q293",
+    "qNum": 293,
+    "question": "Which hormone must be supplied to a diabetic patient whose body fails to regulate blood glucose?",
+    "options": [
+      "Ethanol",
+      "Amylase",
+      "Chymosin",
+      "Insulin"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B26: insulin controls blood glucose in diabetic patients (pp. 51, 54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q294",
+    "qNum": 294,
+    "question": "Why is gene therapy preferred over vaccination for treating hereditary (genetic) diseases?",
+    "options": [
+      "Vaccination only works on plants",
+      "Gene therapy is a type of fermented food",
+      "Hereditary diseases stem from defective genes rather than infections, so gene therapy targets the genetic cause",
+      "Hereditary diseases are caused by cowpox"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B32: gene therapy addresses hereditary diseases; vaccination prevents infectious diseases (p. 54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q295",
+    "qNum": 295,
+    "question": "Key Point 7 highlights that biotechnology is used in medicine for fast diagnosis of diseases and production of:",
+    "options": [
+      "synthetic dyes",
+      "personal drugs",
+      "fossil fuels",
+      "polythene sheets"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B36: biotechnology enables fast diagnosis and production of personal drugs (p. 53 KP 7, p. 55)."
+  },
+  {
+    "id": "c8_science_ch3_4_q296",
+    "qNum": 296,
+    "question": "According to the textbook on p. 51, the hormone thymosin is stated to be useful in treating:",
+    "options": [
+      "brain cancer",
+      "smallpox",
+      "night blindness",
+      "anaemia"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 51 states thymosin is useful in treating brain cancer (p. 51)."
+  },
+  {
+    "id": "c8_science_ch3_4_q297",
+    "qNum": 297,
+    "question": "Before 1982 recombinant bacterial insulin, where does the textbook state insulin was obtained from?",
+    "options": [
+      "Leaves of Golden Rice",
+      "Roots of soybeans",
+      "Milk of hornless bulls",
+      "Blood of slaughtered animals"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 51 states insulin was earlier obtained from blood of slaughtered animals (p. 51)."
+  },
+  {
+    "id": "c8_science_ch3_4_q298",
+    "qNum": 298,
+    "question": "What future delivery form of insulin is mentioned on p. 51 to help diabetic patients avoid injections?",
+    "options": [
+      "Insulin biofuel",
+      "Insulin shampoo",
+      "Inhaled insulin",
+      "Insulin textile dye"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 51 mentions inhaled insulin as a future development (p. 51)."
+  },
+  {
+    "id": "c8_science_ch3_4_q299",
+    "qNum": 299,
+    "question": "According to the 'Do You Know?' box on p. 51, medicine companies in Pakistan use biotechnology to produce:",
+    "options": [
+      "only synthetic plastics",
+      "insulin and other medicines",
+      "only coal and petrol",
+      "only wooden furniture"
+    ],
+    "answerIndex": 1,
+    "reason": "Medicine companies in Pakistan produce insulin and other medicines via biotechnology (p. 51)."
+  },
+  {
+    "id": "c8_science_ch3_4_q300",
+    "qNum": 300,
+    "question": "All of the following are listed among the 6 medical improvements of biotechnology on p. 51 EXCEPT:",
+    "options": [
+      "increasing toxic synthetic dye runoff",
+      "fast diagnosis of diseases",
+      "accurate drug dosages",
+      "gene therapy"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 51 lists fast diagnosis, appropriate medicines, accurate dosages, drug discovery, better vaccines, and gene therapy (p. 51)."
+  },
+  {
+    "id": "c8_science_ch3_4_q301",
+    "qNum": 301,
+    "question": "Most effective method to prevent a disease is",
+    "options": [
+      "surgery.",
+      "organ transplant.",
+      "vaccination.",
+      "radiotherapy."
+    ],
+    "answerIndex": 2,
+    "reason": "Vaccination is the most effective method to prevent a disease (pp. 51, 53 KP 8, 54 Ex. A Q1)."
+  },
+  {
+    "id": "c8_science_ch3_4_q302",
+    "qNum": 302,
+    "question": "In 1796, which scientist performed the first vaccination by inoculating a boy with cowpox virus?",
+    "options": [
+      "Isaac Newton",
+      "Gregor Mendel",
+      "Edward Jenner",
+      "Charles Darwin"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. D Q3: Edward Jenner inoculated a boy with cowpox virus in 1796 (p. 56)."
+  },
+  {
+    "id": "c8_science_ch3_4_q303",
+    "qNum": 303,
+    "question": "Edward Jenner's 1796 cowpox vaccination protected the boy against which deadly disease—now eradicated worldwide?",
+    "options": [
+      "Diabetes",
+      "Smallpox",
+      "Haemophilia",
+      "Anaemia"
+    ],
+    "answerIndex": 1,
+    "reason": "Cowpox inoculation provided immunity against smallpox, which is now eradicated worldwide (p. 56)."
+  },
+  {
+    "id": "c8_science_ch3_4_q304",
+    "qNum": 304,
+    "question": "Which two modern vaccines are explicitly shown on p. 51 as products of biotechnology?",
+    "options": [
+      "Anaemia and diabetes vaccine",
+      "Haemophilia and scurvy vaccine",
+      "Smallpox and rickets vaccine",
+      "Hepatitis B vaccine and COVID-19 vaccine"
+    ],
+    "answerIndex": 3,
+    "reason": "Figs. 4.14–4.15 show Hepatitis B and COVID-19 vaccines produced via biotechnology (p. 51)."
+  },
+  {
+    "id": "c8_science_ch3_4_q305",
+    "qNum": 305,
+    "question": "Key Point 8 states that vaccination is the most effective method to:",
+    "options": [
+      "produce textile dyes",
+      "manufacture biofuels",
+      "ferment pickles",
+      "eradicate diseases"
+    ],
+    "answerIndex": 3,
+    "reason": "Vaccination is the most effective method to eradicate diseases (p. 53 KP 8)."
+  },
+  {
+    "id": "c8_science_ch3_4_q306",
+    "qNum": 306,
+    "question": "In which year did Edward Jenner carry out the pioneering cowpox vaccination experiment?",
+    "options": [
+      "1982",
+      "1996",
+      "1796",
+      "4000 BC"
+    ],
+    "answerIndex": 2,
+    "reason": "Edward Jenner performed the first vaccination in 1796 (p. 56 Ex. D Q3)."
+  },
+  {
+    "id": "c8_science_ch3_4_q307",
+    "qNum": 307,
+    "question": "Why is vaccination more effective than surgery or radiotherapy for controlling infectious outbreaks?",
+    "options": [
+      "Surgery prevents viruses from entering the air",
+      "Vaccination prevents people from catching the disease in the first place by building immunity",
+      "Radiotherapy produces probiotics",
+      "Vaccination replaces all white blood cells with red blood cells"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B23: vaccination builds immunity to prevent and control infectious diseases (pp. 51, 54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q308",
+    "qNum": 308,
+    "question": "Why did inoculating the boy with mild cowpox virus protect him from deadly smallpox?",
+    "options": [
+      "Cowpox stimulated his immune system to build immunity that also fought off the related smallpox virus",
+      "Cowpox removed all bacteria from his gut",
+      "Cowpox destroyed his bone marrow",
+      "Cowpox turned his blood into insulin"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B42: cowpox triggered immunity against smallpox (p. 56)."
+  },
+  {
+    "id": "c8_science_ch3_4_q309",
+    "qNum": 309,
+    "question": "Which virus did Edward Jenner use to vaccinate the boy in 1796?",
+    "options": [
+      "COVID-19 virus",
+      "Hepatitis B virus",
+      "Influenza virus",
+      "Cowpox virus"
+    ],
+    "answerIndex": 3,
+    "reason": "Edward Jenner inoculated the boy with cowpox virus (p. 56 Ex. D Q3)."
+  },
+  {
+    "id": "c8_science_ch3_4_q310",
+    "qNum": 310,
+    "question": "What is the current global status of smallpox according to Ex. D Q3 on p. 56?",
+    "options": [
+      "It is treated only with chymosin",
+      "It affects only wheat plants",
+      "It has been eradicated worldwide through vaccination",
+      "It infects half the world every winter"
+    ],
+    "answerIndex": 2,
+    "reason": "Smallpox has been eradicated worldwide due to vaccination (p. 56)."
+  },
+  {
+    "id": "c8_science_ch3_4_q311",
+    "qNum": 311,
+    "question": "In Pakistan (SLO 3, p. 45), vaccines produced using biotechnology are used primarily for:",
+    "options": [
+      "decomposing polythene",
+      "immunization against infectious diseases",
+      "fermenting milk into cheese",
+      "colouring cotton fabrics"
+    ],
+    "answerIndex": 1,
+    "reason": "SLO 3 cites vaccines for immunization as a key biotech application in Pakistan (p. 45)."
+  },
+  {
+    "id": "c8_science_ch3_4_q312",
+    "qNum": 312,
+    "question": "Hepatitis B vaccine (Fig. 4.14) protects the body primarily against a viral infection affecting the:",
+    "options": [
+      "liver",
+      "bones",
+      "teeth",
+      "hair"
+    ],
+    "answerIndex": 0,
+    "reason": "Hepatitis B is a viral liver disease prevented by the biotech Hepatitis B vaccine (p. 51)."
+  },
+  {
+    "id": "c8_science_ch3_4_q313",
+    "qNum": 313,
+    "question": "Which pair of medical tools correctly matches 'infectious disease prevention' vs. 'hereditary disease treatment'?",
+    "options": [
+      "Radiotherapy — vaccination; Chemotherapy — biofortification",
+      "Amylase — immunization; Chymosin — gene therapy",
+      "Gene therapy — infectious disease prevention; Surgery — hereditary cure",
+      "Vaccination — infectious disease prevention; Gene therapy — hereditary disease treatment"
+    ],
+    "answerIndex": 3,
+    "reason": "Vaccination prevents infectious diseases; gene therapy is best for hereditary diseases (pp. 51, 54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q314",
+    "qNum": 314,
+    "question": "Why was biotechnology crucial during the COVID-19 pandemic (Fig. 4.15)?",
+    "options": [
+      "It converted plastic into petrol",
+      "It replaced oxygen with carbon dioxide",
+      "It enabled rapid development and large-scale production of COVID-19 vaccines",
+      "It stopped all bread baking worldwide"
+    ],
+    "answerIndex": 2,
+    "reason": "Biotechnology produced better and faster vaccines including COVID-19 vaccines (p. 51)."
+  },
+  {
+    "id": "c8_science_ch3_4_q315",
+    "qNum": 315,
+    "question": "What long-term public health lesson does Edward Jenner's 1796 work demonstrate?",
+    "options": [
+      "Antibiotics cure all viral diseases",
+      "Mass vaccination can completely eradicate deadly infectious diseases",
+      "Only surgery can stop epidemics",
+      "Biofuels prevent viral infections"
+    ],
+    "answerIndex": 1,
+    "reason": "Jenner's discovery led to worldwide eradication of smallpox via vaccination (pp. 53 KP 8, 56)."
+  },
+  {
+    "id": "c8_science_ch3_4_q316",
+    "qNum": 316,
+    "question": "Which of the following can be used as a biofuel?",
+    "options": [
+      "Kerosene oil",
+      "High octane",
+      "Methane",
+      "Ethanol"
+    ],
+    "answerIndex": 3,
+    "reason": "Textbook p. 52 specifies biodiesel and ethanol as biofuels → Ethanol (p. 54 Ex. A Q5)."
+  },
+  {
+    "id": "c8_science_ch3_4_q317",
+    "qNum": 317,
+    "question": "Which two biofuels are explicitly named in Section 4.4 on p. 52?",
+    "options": [
+      "Biodiesel and ethanol",
+      "Polythene and nylon",
+      "Kerosene and high octane",
+      "Coal and tar"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 4.4 names biodiesel and ethanol as biofuels (p. 52)."
+  },
+  {
+    "id": "c8_science_ch3_4_q318",
+    "qNum": 318,
+    "question": "According to Key Point 9, biofuels are used to:",
+    "options": [
+      "increase fossil fuel consumption",
+      "produce toxic synthetic dyes",
+      "control pollution and reduce global warming",
+      "cause iron deficiency anaemia"
+    ],
+    "answerIndex": 2,
+    "reason": "Biofuels control pollution and reduce global warming by reducing fossil fuel use (pp. 52–53 KP 9)."
+  },
+  {
+    "id": "c8_science_ch3_4_q319",
+    "qNum": 319,
+    "question": "In Figure 4.17 (Biodiesel Cycle), what primary energy source drives the growth of oil crops?",
+    "options": [
+      "Geothermal steam",
+      "Solar energy",
+      "Coal burning",
+      "Nuclear fission"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 4.17 starts with Solar Energy → Oil Crops (p. 52)."
+  },
+  {
+    "id": "c8_science_ch3_4_q320",
+    "qNum": 320,
+    "question": "In the Biodiesel Cycle (Fig. 4.17), oil crops are transported to which facility for processing into biofuels?",
+    "options": [
+      "Biorefinery",
+      "Bakery",
+      "Coal mine",
+      "Textile loom"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 4.17: Oil Crops → Transportation → Biorefinery → Deoxygenation → Biofuels (p. 52)."
+  },
+  {
+    "id": "c8_science_ch3_4_q321",
+    "qNum": 321,
+    "question": "In Figure 4.17, which step is printed between 'Biorefinery' and 'Biofuels'?",
+    "options": [
+      "Photosynthesis",
+      "Vaccination",
+      "Fermentation of milk",
+      "Deoxygenation"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 4.17 prints Biorefinery → Deoxygenation → Biofuels (p. 52)."
+  },
+  {
+    "id": "c8_science_ch3_4_q322",
+    "qNum": 322,
+    "question": "Which of the following is a fossil-derived petroleum fuel rather than a biofuel listed on p. 52?",
+    "options": [
+      "Ethanol",
+      "Plant-oil biofuel",
+      "Kerosene oil",
+      "Biodiesel"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B27: kerosene oil and high octane are petroleum fuels; ethanol and biodiesel are biofuels (pp. 52, 54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q323",
+    "qNum": 323,
+    "question": "A country wants to cut fossil fuel dependence in heavy transport using renewable crops. Which biotechnology product should it adopt?",
+    "options": [
+      "Chymosin",
+      "Biodiesel and ethanol (biofuels)",
+      "Synthetic textile dyes",
+      "Polythene bags"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B27: biodiesel and ethanol power transport while reducing fossil fuel use (pp. 52, 54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q324",
+    "qNum": 324,
+    "question": "In Figure 4.17 (Biodiesel Cycle), after biofuels are used by heavy transport, what gas is released back to be absorbed by oil crops?",
+    "options": [
+      "Carbon dioxide (CO₂)",
+      "Chlorine gas",
+      "Hydrogen sulphide",
+      "Helium"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 4.17 closes the cycle: Heavy transport releases CO₂, which oil crops reuse (p. 52)."
+  },
+  {
+    "id": "c8_science_ch3_4_q325",
+    "qNum": 325,
+    "question": "Which raw biological feedstock is shown in Figure 4.17 for producing biodiesel?",
+    "options": [
+      "Polythene waste",
+      "Granite rocks",
+      "Slaughtered animals",
+      "Oil crops"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 4.17 uses Solar Energy + CO₂ to grow Oil Crops for biodiesel (p. 52)."
+  },
+  {
+    "id": "c8_science_ch3_4_q326",
+    "qNum": 326,
+    "question": "Why do biofuels help lower net global warming compared with conventional fossil fuels?",
+    "options": [
+      "Biofuels turn CO₂ directly into polythene",
+      "Biofuels release zero carbon atoms when burned",
+      "Oil crops absorb CO₂ during growth, balancing much of the CO₂ released during combustion",
+      "Biofuels freeze the atmosphere"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 4.17 shows a renewable carbon cycle reducing fossil fuel burning and global warming (pp. 52–53 KP 9)."
+  },
+  {
+    "id": "c8_science_ch3_4_q327",
+    "qNum": 327,
+    "question": "Which sequence correctly follows Figure 4.17 (Biodiesel Cycle)?",
+    "options": [
+      "CO₂ → Heavy Transport → Biorefinery → Oil Crops → Solar Energy",
+      "Solar Energy → Oil Crops → Transportation → Biorefinery → Deoxygenation → Biofuels → Heavy Transport → CO₂",
+      "Polythene → Biorefinery → Oil Crops → Coal → Biodiesel",
+      "Oil Crops → Vaccination → Ethanol → Textile Dye"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact cycle sequence from Fig. 4.17 (p. 52)."
+  },
+  {
+    "id": "c8_science_ch3_4_q328",
+    "qNum": 328,
+    "question": "Biofuels are produced from renewable biological sources rather than:",
+    "options": [
+      "fossil fuels",
+      "oil crops",
+      "living organisms",
+      "sunlight"
+    ],
+    "answerIndex": 0,
+    "reason": "Biofuels (biodiesel and ethanol) reduce the use of fossil fuels (p. 52)."
+  },
+  {
+    "id": "c8_science_ch3_4_q329",
+    "qNum": 329,
+    "question": "In Figure 4.17, biofuels produced at the biorefinery are shown powering:",
+    "options": [
+      "hydroelectric turbines",
+      "nuclear submarines",
+      "windmills",
+      "heavy transport"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 4.17 shows Biofuels → Heavy transport (p. 52)."
+  },
+  {
+    "id": "c8_science_ch3_4_q330",
+    "qNum": 330,
+    "question": "Which pair of environmental benefits is directly attributed to biofuels in Key Point 9?",
+    "options": [
+      "Eliminating haemophilia and diabetes",
+      "Increasing synthetic dye production and plastic waste",
+      "Controlling pollution and reducing global warming",
+      "Replacing all crop irrigation"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point 9: biofuels control pollution and reduce global warming (p. 53 KP 9)."
+  },
+  {
+    "id": "c8_science_ch3_4_q331",
+    "qNum": 331,
+    "question": "Which of the following is not a product of biotechnology?",
+    "options": [
+      "Polythene",
+      "Insulin",
+      "Human growth hormone",
+      "Thymosin"
+    ],
+    "answerIndex": 0,
+    "reason": "Polythene is a synthetic non-biodegradable plastic, NOT a biotechnology product (p. 54 Ex. A Q6)."
+  },
+  {
+    "id": "c8_science_ch3_4_q332",
+    "qNum": 332,
+    "question": "How is dye production through microorganisms better than synthetic textile dyes (Ex. B Q i)?",
+    "options": [
+      "Microbial dyes are eco-friendly and avoid the toxic pollution caused by synthetic dyes",
+      "Microbial dyes are made from polythene",
+      "Microbial dyes are more poisonous than synthetic dyes",
+      "Microbial dyes cannot colour fabric"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. B Q i & p. 52–53 KP 10: biologically produced dyes replace toxic synthetic dyes."
+  },
+  {
+    "id": "c8_science_ch3_4_q333",
+    "qNum": 333,
+    "question": "What is the main environmental advantage of biodegradable plastics over conventional polythene (Ex. B Q ii)?",
+    "options": [
+      "They remain unchanged in landfills for thousands of years",
+      "They release toxic synthetic dyes into rivers",
+      "They cannot be broken down by any microorganism",
+      "They are naturally decomposed by bacteria and fungi, reducing long-term plastic pollution"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. B Q ii & p. 52 Fig. 4.16: biodegradable plastics are decomposed by bacteria and fungi."
+  },
+  {
+    "id": "c8_science_ch3_4_q334",
+    "qNum": 334,
+    "question": "In Ex. D Q1, a newly discovered Amazon mushroom eats plastic only in landfills. How can biotechnologists use it to clean plastic from rivers and oceans?",
+    "options": [
+      "Burn all rivers with kerosene",
+      "Identify its plastic-eating genes and insert them into aquatic bacteria/microorganisms",
+      "Stop all fish from swimming",
+      "Throw dry soil into the ocean"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. D Q1 (p. 55): Step 1 identify plastic-eating genes; Step 2 insert them into aquatic bacteria/microbes."
+  },
+  {
+    "id": "c8_science_ch3_4_q335",
+    "qNum": 335,
+    "question": "For Project Work E ('Save the Environment' chart of biodegradable objects), which items belong on the chart?",
+    "options": [
+      "Synthetic nylon ropes and PVC pipes",
+      "Biodegradable plastic bags, paper, fruit peels, and cotton cloth",
+      "Polythene bags, Styrofoam, and glass bottles",
+      "Scrap iron, aluminium cans, and concrete"
+    ],
+    "answerIndex": 1,
+    "reason": "Project Work E (p. 56) showcases biodegradable objects to promote saving the environment."
+  },
+  {
+    "id": "c8_science_ch3_4_q336",
+    "qNum": 336,
+    "question": "Biodegradable plastics produced through biotechnology are decomposed naturally by:",
+    "options": [
+      "bacteria and fungi",
+      "viruses and magnets",
+      "sunlight and iron ore",
+      "kerosene and ethanol"
+    ],
+    "answerIndex": 0,
+    "reason": "Biodegradable plastics are decomposed by bacteria and fungi (p. 52 Fig. 4.16)."
+  },
+  {
+    "id": "c8_science_ch3_4_q337",
+    "qNum": 337,
+    "question": "Biologically produced textile dyes (Fig. 4.18) are made using microorganisms to replace:",
+    "options": [
+      "biodegradable paper",
+      "probiotic yogurt",
+      "natural rainwater",
+      "toxic synthetic dyes"
+    ],
+    "answerIndex": 3,
+    "reason": "Microorganisms produce textile dyes replacing toxic synthetic dyes (pp. 52–53 KP 10)."
+  },
+  {
+    "id": "c8_science_ch3_4_q338",
+    "qNum": 338,
+    "question": "Besides dyes and biodegradable plastics, Section 4.4 notes that modified microorganisms are used to:",
+    "options": [
+      "cause iron deficiency",
+      "create non-biodegradable polythene",
+      "remove wastes and toxic wastes from the environment",
+      "increase cholesterol in cooking oil"
+    ],
+    "answerIndex": 2,
+    "reason": "Modified microorganisms remove wastes and toxic wastes (p. 52)."
+  },
+  {
+    "id": "c8_science_ch3_4_q339",
+    "qNum": 339,
+    "question": "Which group contains ONLY verified biotechnology products from Unit 4?",
+    "options": [
+      "Polythene, kerosene oil, high octane, and synthetic dye",
+      "Insulin, human growth hormone, thymosin, and biodegradable plastic",
+      "Insulin, polythene, coal, and granite",
+      "Thymosin, PVC, petrol, and tar"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B28: insulin, HGH, thymosin, and biodegradable plastic are biotech products; polythene is not (pp. 51–54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q340",
+    "qNum": 340,
+    "question": "Why do conventional synthetic textile dyes pose an environmental hazard?",
+    "options": [
+      "They are toxic and pollute water and soil when discharged",
+      "They turn into drinking water",
+      "They cure plant diseases",
+      "They are eaten too quickly by probiotics"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B33: synthetic dyes are toxic; microbial dyes provide a safe alternative (pp. 52–53, 55)."
+  },
+  {
+    "id": "c8_science_ch3_4_q341",
+    "qNum": 341,
+    "question": "What distinguishes biodegradable plastic from ordinary polythene?",
+    "options": [
+      "Biodegradable plastic is never made using biotechnology",
+      "Biodegradable plastic is made of iron",
+      "Polythene decomposes in 5 minutes in water",
+      "Bacteria and fungi can break down biodegradable plastic, whereas ordinary polythene persists as waste"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B34: biodegradable plastic is decomposed by bacteria and fungi (pp. 52, 55)."
+  },
+  {
+    "id": "c8_science_ch3_4_q342",
+    "qNum": 342,
+    "question": "What is Step 1 in Ex. D Q1 before transferring the Amazon mushroom's plastic-eating ability to aquatic microbes?",
+    "options": [
+      "Release the landfill mushroom directly into deep oceans",
+      "Boil the mushroom in kerosene oil",
+      "Identify and isolate the specific plastic-eating genes in the mushroom",
+      "Mix the mushroom with synthetic dye"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B40: Step 1 is identifying the plastic-eating genes; Step 2 is inserting them into aquatic microbes (p. 55)."
+  },
+  {
+    "id": "c8_science_ch3_4_q343",
+    "qNum": 343,
+    "question": "A student is pasting biodegradable items onto a 'Save the Environment' poster (Project E). Which item should be EXCLUDED?",
+    "options": [
+      "Paper bag",
+      "Polythene shopping bag",
+      "Cotton cloth",
+      "Biodegradable corn-starch cup"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B45: polythene is non-biodegradable and must be excluded from biodegradable items (pp. 54, 56)."
+  },
+  {
+    "id": "c8_science_ch3_4_q344",
+    "qNum": 344,
+    "question": "Using genetically modified microorganisms to clean up toxic industrial spills is an example of biotechnology in:",
+    "options": [
+      "environmental waste management",
+      "human vaccination",
+      "bread baking",
+      "dairy fermentation"
+    ],
+    "answerIndex": 0,
+    "reason": "Modified microorganisms remove wastes and toxic wastes (p. 52)."
+  },
+  {
+    "id": "c8_science_ch3_4_q345",
+    "qNum": 345,
+    "question": "Why couldn't the Amazon plastic-eating mushroom itself directly clean plastic floating in rivers and oceans?",
+    "options": [
+      "It eats only iron and zinc",
+      "It is a synthetic plastic",
+      "It lives only in the human stomach",
+      "It grows only in land-based landfills, not in aquatic environments"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. D Q1 notes the mushroom works in landfills only, hence transferring its genes to aquatic microbes (p. 55)."
+  },
+  {
+    "id": "c8_science_ch3_4_q346",
+    "qNum": 346,
+    "question": "If a nitrogen fixing gene from cyanobacteria is successfully inserted in plant root cells",
+    "options": [
+      "plant roots will fail to grow.",
+      "plant roots will fix nitrogen.",
+      "plant roots will develop cyanobacteria inside.",
+      "plant roots will kill cyanobacteria."
+    ],
+    "answerIndex": 1,
+    "reason": "Inserting a functional nitrogen-fixing gene enables plant root cells to fix nitrogen (p. 54 Ex. A Q2)."
+  },
+  {
+    "id": "c8_science_ch3_4_q347",
+    "qNum": 347,
+    "question": "What could be the advantage of using microorganisms like bacteria to get useful products by genetic engineering?",
+    "options": [
+      "Bacteria grow at very fast rate",
+      "Bacteria cannot be seen with naked eye",
+      "Bacteria cause infections",
+      "Bacteria die very soon"
+    ],
+    "answerIndex": 0,
+    "reason": "Bacteria grow at a very fast rate, enabling rapid production of useful biotech products (p. 54 Ex. A Q9)."
+  },
+  {
+    "id": "c8_science_ch3_4_q348",
+    "qNum": 348,
+    "question": "In the Ex. D Q2 graph (1996–2007), as Bt corn acreage rose from 1% to 50%, what happened to insecticide use?",
+    "options": [
+      "It rose from 0.04 lb/acre to 0.27 lb/acre",
+      "It stayed constant at 0.27 lb/acre",
+      "It dropped sharply from 0.27 lb/acre to 0.04 lb/ acre",
+      "It increased to 50 lb/acre"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. D Q2 graph (pp. 55–56): insecticide fell from 0.27 to 0.04 lb/acre as Bt corn rose 1% to 50%."
+  },
+  {
+    "id": "c8_science_ch3_4_q349",
+    "qNum": 349,
+    "question": "What special trait was genetically engineered into Bt corn in Ex. D Q2?",
+    "options": [
+      "Production of human milk",
+      "Ability to eat polythene",
+      "Ability to glow in the dark",
+      "Insect resistance (via the Bt gene)"
+    ],
+    "answerIndex": 3,
+    "reason": "Bt corn carries an insect-resistant gene, reducing the need to spray chemical insecticides (pp. 55–56)."
+  },
+  {
+    "id": "c8_science_ch3_4_q350",
+    "qNum": 350,
+    "question": "According to Ex. D Q2, why did insecticide spraying decline between 1996 and 2007?",
+    "options": [
+      "Insecticides turned into fertilizers",
+      "Insects became extinct worldwide in 1996",
+      "More farmers planted insect-resistant Bt corn, so crops resisted pests without heavy spraying",
+      "Farmers stopped growing corn completely"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. D Q2(b): insect-resistant Bt corn reduced the need for chemical insecticides (pp. 55–56)."
+  },
+  {
+    "id": "c8_science_ch3_4_q351",
+    "qNum": 351,
+    "question": "What major environmental advantage of growing Bt corn is highlighted by Ex. D Q2(d)?",
+    "options": [
+      "It increases toxic chemical runoff into rivers",
+      "Less chemical insecticide enters soil, water, and food chains, protecting non-target organisms",
+      "It destroys all soil bacteria",
+      "It raises global warming"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. D Q2(d): drastically lower insecticide use reduces environmental pollution (pp. 55–56)."
+  },
+  {
+    "id": "c8_science_ch3_4_q352",
+    "qNum": 352,
+    "question": "Why would farmers benefit if cereal crop roots were genetically engineered with cyanobacteria's nitrogen-fixing gene?",
+    "options": [
+      "Crops could fix their own nitrogen, reducing the need for expensive chemical nitrogen fertilizers",
+      "Crops would turn into cyanobacteria colonies",
+      "Roots would stop absorbing minerals",
+      "Crops would stop needing water"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B24: nitrogen-fixing plant roots reduce reliance on chemical fertilizers (p. 54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q353",
+    "qNum": 353,
+    "question": "Why do pharmaceutical companies insert the human insulin gene into bacteria instead of slow-growing mammals?",
+    "options": [
+      "Bacteria die immediately after division",
+      "Bacteria have larger brains than mammals",
+      "Bacteria never contain DNA",
+      "Bacteria multiply very rapidly, producing large quantities of insulin quickly and cheaply"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B31: bacteria's very fast growth rate makes them ideal bio-factories (pp. 51, 54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q354",
+    "qNum": 354,
+    "question": "By how much did insecticide use per acre decrease from 1996 (0.27 lb/acre) to 2007 (0.04 lb/acre) in the Ex. D Q2 graph?",
+    "options": [
+      "0.31 lb/acre",
+      "0.10 lb/acre",
+      "0.23 lb/acre",
+      "0.50 lb/acre"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B41: 0.27 − 0.04 = 0.23 lb/acre reduction (pp. 55–56)."
+  },
+  {
+    "id": "c8_science_ch3_4_q355",
+    "qNum": 355,
+    "question": "In Ex. D Q2(c), why did farmers increasingly prefer GM Bt corn varieties between 1996 and 2007?",
+    "options": [
+      "Bt corn produced no grain",
+      "Higher crop protection/yield and lower spending on chemical insecticides",
+      "Bt corn grew only in landfills",
+      "Bt corn required 10 times more insecticide"
+    ],
+    "answerIndex": 1,
+    "reason": "Farmers adopted Bt corn (1% → 50%) for pest resistance, lower insecticide cost, and better yield (pp. 55–56)."
+  },
+  {
+    "id": "c8_science_ch3_4_q356",
+    "qNum": 356,
+    "question": "In Ex. A Q2, from which organism is the nitrogen-fixing gene taken before insertion into plant root cells?",
+    "options": [
+      "Cyanobacteria",
+      "Amazon mushroom",
+      "Yeast",
+      "Cowpox virus"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. A Q2 specifies a nitrogen-fixing gene from cyanobacteria (p. 54)."
+  },
+  {
+    "id": "c8_science_ch3_4_q357",
+    "qNum": 357,
+    "question": "In the Ex. D Q2 graph, the percentage of corn acreage planted with Bt corn rose from 1% in 1996 to what value in 2007?",
+    "options": [
+      "10%",
+      "95%",
+      "5%",
+      "50%"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. D Q2 graph shows Bt corn acreage rising from 1% to 50% between 1996 and 2007 (pp. 55–56)."
+  },
+  {
+    "id": "c8_science_ch3_4_q358",
+    "qNum": 358,
+    "question": "What type of relationship does the Ex. D Q2 graph show between Bt corn adoption and chemical insecticide use?",
+    "options": [
+      "No relationship: insecticide never changed",
+      "Cyclical relationship repeating every week",
+      "Inverse relationship: as Bt corn acreage increased, insecticide use decreased",
+      "Direct relationship: both rose together"
+    ],
+    "answerIndex": 2,
+    "reason": "As Bt corn acreage climbed (1% → 50%), insecticide fell (0.27 → 0.04 lb/acre) (pp. 55–56)."
+  },
+  {
+    "id": "c8_science_ch3_4_q359",
+    "qNum": 359,
+    "question": "When a gene from cyanobacteria is inserted into a plant root cell, what actually expresses the new trait?",
+    "options": [
+      "The plant's petals only",
+      "The plant root cell itself using the inserted gene",
+      "Live cyanobacteria swimming inside the root",
+      "Synthetic insecticide sprayed on leaves"
+    ],
+    "answerIndex": 1,
+    "reason": "The inserted gene gives the plant root cells themselves the ability to fix nitrogen (p. 54 Ex. A Q2)."
+  },
+  {
+    "id": "c8_science_ch3_4_q360",
+    "qNum": 360,
+    "question": "Which trait of microorganisms like bacteria makes them the preferred host for producing human insulin and other biotech products?",
+    "options": [
+      "Very fast growth and reproduction rate",
+      "Extremely slow division rate",
+      "Inability to copy DNA",
+      "Absence of cell membranes"
+    ],
+    "answerIndex": 0,
+    "reason": "Bacteria grow at a very fast rate (p. 54 Ex. A Q9)."
+  }
+]

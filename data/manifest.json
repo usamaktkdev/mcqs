@@ -247,6 +247,12 @@
               "title": "Unit 1: Ecology & Unit 2: Human Nervous System",
               "file": "data/class8/science/ch1-2.json",
               "count": 360
+            },
+            {
+              "id": "c8_science_ch3_4",
+              "title": "Unit 3: Variations, Heredity and Cell Division & Unit 4: Biotechnology",
+              "file": "data/class8/science/ch3-4.json",
+              "count": 360
             }
           ]
         }
