@@ -1,6 +1,6 @@
 /* ============================================================
-   ETEA Maths MCQ Practice App — Core Vanilla JS Engine
-   Static GitHub Pages ready · Zero dependencies
+   ETEA MCQ Practice App — 3-Level Vanilla JS Engine
+   Class -> Subject -> Chapter · Static GitHub Pages Ready
    ============================================================ */
 
 (() => {
@@ -9,6 +9,18 @@
   const MANIFEST_URL = 'data/manifest.json';
   const MISTAKES_STORAGE_KEY = 'etea_maths_mistakes_v1';
   const LETTERS = ['A', 'B', 'C', 'D'];
+
+  const SUBJECT_ICONS = {
+    maths: '∑',
+    science: '⚛',
+    english: 'Aa',
+    islamiyat: '☪',
+    pak_studies: '★',
+    drawing_master: '✎',
+    health_education: '✚',
+    pedagogy: '◈',
+    computer_science: '</>'
+  };
 
   // Safeguard patterns: keep options in their original fixed order when matched
   const FIXED_OPTION_PATTERNS = [
@@ -24,10 +36,11 @@
   const state = {
     manifest: null,
     chapterCache: new Map(), // file -> Array<EnrichedQuestion>
-    mistakes: loadMistakes(), // { [id]: { id, classId, className, chapterId, chapterTitle, chapterFile, wrongCount, lastMissedAt } }
+    mistakes: loadMistakes(), // { [id]: { id, classId, className, subjectId, subjectName, chapterId, chapterTitle, chapterFile, wrongCount, lastMissedAt } }
 
     currentView: 'home',
     selectedClassId: null,
+    selectedSubjectId: null,
 
     // Picker context
     picker: {
@@ -56,10 +69,11 @@
 
     // Mistakes review context
     mistakesContext: {
-      scope: 'all', // 'all' | 'class' | 'session'
+      scope: 'all', // 'all' | 'class' | 'subject' | 'session'
       classId: null,
+      subjectId: null,
       sessionQuestions: [],
-      title: 'Mistakes Bank',
+      title: 'All Mistakes Bank',
       returnView: 'home',
       resolvedQuestions: []
     },
@@ -73,6 +87,7 @@
   const views = {
     home: $('view-home'),
     class: $('view-class'),
+    subject: $('view-subject'),
     picker: $('view-picker'),
     quiz: $('view-quiz'),
     results: $('view-results'),
@@ -178,6 +193,76 @@
     return `${count} ${count === 1 ? singular : plural}`;
   }
 
+  function formatSourceTag(q) {
+    const parts = [q._className, q._subjectName, q._chapterTitle].filter(Boolean);
+    return parts.join(' · ');
+  }
+
+  // -------------------- Manifest Hierarchy Helpers --------------------
+  function getClassSubjects(cls) {
+    if (!cls) return [];
+    if (Array.isArray(cls.subjects)) {
+      return cls.subjects.filter((subj) => Array.isArray(subj.chapters) && subj.chapters.length > 0);
+    }
+    // Backwards compatibility if a class still uses flat chapters
+    if (Array.isArray(cls.chapters) && cls.chapters.length > 0) {
+      return [{ id: 'maths', name: 'Maths', chapters: cls.chapters }];
+    }
+    return [];
+  }
+
+  function getActiveClasses() {
+    if (!state.manifest || !Array.isArray(state.manifest.classes)) return [];
+    return state.manifest.classes.filter((cls) => getClassSubjects(cls).length > 0);
+  }
+
+  function getSubjectStats(subj) {
+    const chapters = Array.isArray(subj?.chapters) ? subj.chapters : [];
+    const totalCount = chapters.reduce((sum, ch) => sum + (Number(ch.count) || 0), 0);
+    return { chapterCount: chapters.length, totalCount };
+  }
+
+  function getClassStats(cls) {
+    const subjects = getClassSubjects(cls);
+    let chapterCount = 0;
+    let totalCount = 0;
+    for (const subj of subjects) {
+      const s = getSubjectStats(subj);
+      chapterCount += s.chapterCount;
+      totalCount += s.totalCount;
+    }
+    return { subjectCount: subjects.length, chapterCount, totalCount };
+  }
+
+  function getAllChapterTuples() {
+    const tuples = [];
+    for (const cls of getActiveClasses()) {
+      for (const subj of getClassSubjects(cls)) {
+        for (const chapter of subj.chapters || []) {
+          tuples.push({ cls, subj, chapter });
+        }
+      }
+    }
+    return tuples;
+  }
+
+  function getClassChapterTuples(cls) {
+    const tuples = [];
+    for (const subj of getClassSubjects(cls)) {
+      for (const chapter of subj.chapters || []) {
+        tuples.push({ cls, subj, chapter });
+      }
+    }
+    return tuples;
+  }
+
+  function findChapterByFile(file) {
+    for (const tuple of getAllChapterTuples()) {
+      if (tuple.chapter.file === file) return tuple;
+    }
+    return null;
+  }
+
   // -------------------- Mistakes Persistence (localStorage) --------------------
   function loadMistakes() {
     try {
@@ -198,12 +283,63 @@
     }
   }
 
+  /**
+   * Seamlessly migrates any pre-upgrade 2-level mistakes (e.g. data/class4/ch1.json)
+   * into the 3-level structure (data/class4/maths/ch1.json + subjectId/subjectName).
+   */
+  function migrateLegacyMistakes() {
+    const tuples = getAllChapterTuples();
+    if (tuples.length === 0) return;
+
+    let changed = false;
+    for (const entry of Object.values(state.mistakes)) {
+      if (!entry || typeof entry !== 'object') continue;
+
+      let match = findChapterByFile(entry.chapterFile);
+      if (!match && typeof entry.chapterFile === 'string') {
+        // Map legacy "data/class4/chX.json" -> "data/class4/maths/chX.json"
+        const legacyMatch = entry.chapterFile.match(/^data\/(class\d+)\/(ch[^/]+\.json)$/i);
+        if (legacyMatch) {
+          const migratedFile = `data/${legacyMatch[1]}/maths/${legacyMatch[2]}`;
+          match = findChapterByFile(migratedFile);
+        }
+      }
+      if (!match && entry.chapterTitle && entry.classId) {
+        match = tuples.find(
+          (t) => t.cls.id === entry.classId && t.chapter.title === entry.chapterTitle
+        );
+      }
+
+      if (match) {
+        if (
+          entry.subjectId !== match.subj.id ||
+          entry.subjectName !== match.subj.name ||
+          entry.chapterFile !== match.chapter.file ||
+          entry.chapterId !== match.chapter.id
+        ) {
+          entry.classId = match.cls.id;
+          entry.className = match.cls.name;
+          entry.subjectId = match.subj.id;
+          entry.subjectName = match.subj.name;
+          entry.chapterId = match.chapter.id;
+          entry.chapterTitle = match.chapter.title;
+          entry.chapterFile = match.chapter.file;
+          changed = true;
+        }
+      }
+    }
+
+    if (changed) persistMistakes();
+  }
+
   function recordMistake(question) {
     const existing = state.mistakes[question.id];
     state.mistakes[question.id] = {
       id: question.id,
       classId: question._classId,
       className: question._className,
+      subjectId: question._subjectId,
+      subjectName: question._subjectName,
       chapterId: question._chapterId,
       chapterTitle: question._chapterTitle,
       chapterFile: question._chapterFile,
@@ -222,11 +358,13 @@
     return false;
   }
 
-  function getMistakeEntries(classId = null) {
+  function getMistakeEntries(classId = null, subjectId = null) {
     const entries = Object.values(state.mistakes);
-    const filtered = classId
-      ? entries.filter((item) => item.classId === classId)
-      : entries;
+    const filtered = entries.filter((item) => {
+      if (classId && item.classId !== classId) return false;
+      if (subjectId && item.subjectId !== subjectId) return false;
+      return true;
+    });
     return filtered.sort((a, b) => (b.lastMissedAt || 0) - (a.lastMissedAt || 0));
   }
 
@@ -247,6 +385,7 @@
         throw new Error('Invalid manifest.json format: missing "classes" array.');
       }
       state.manifest = data;
+      migrateLegacyMistakes();
       hideStatus();
       renderHome();
     } catch (err) {
@@ -258,7 +397,7 @@
     }
   }
 
-  async function loadChapterQuestions(cls, chapter) {
+  async function loadChapterQuestions(cls, subj, chapter) {
     if (state.chapterCache.has(chapter.file)) {
       return state.chapterCache.get(chapter.file);
     }
@@ -273,6 +412,8 @@
       id: q.id || `${chapter.id}_q${q.qNum || idx + 1}`,
       _classId: cls.id,
       _className: cls.name,
+      _subjectId: subj.id,
+      _subjectName: subj.name,
       _chapterId: chapter.id,
       _chapterTitle: chapter.title,
       _chapterFile: chapter.file
@@ -282,11 +423,11 @@
     return enriched;
   }
 
-  async function loadChaptersPool(pairs) {
+  async function loadChaptersPool(tuples) {
     showStatus('Loading questions…', 'info');
     try {
       const chunks = await Promise.all(
-        pairs.map(({ cls, chapter }) => loadChapterQuestions(cls, chapter))
+        tuples.map(({ cls, subj, chapter }) => loadChapterQuestions(cls, subj, chapter))
       );
       hideStatus();
       return chunks.flat();
@@ -294,18 +435,6 @@
       showStatus(`Failed to load questions: ${err.message}`, 'error');
       return null;
     }
-  }
-
-  function findChapterByFile(file) {
-    if (!state.manifest) return null;
-    for (const cls of state.manifest.classes) {
-      for (const chapter of cls.chapters || []) {
-        if (chapter.file === file) {
-          return { cls, chapter };
-        }
-      }
-    }
-    return null;
   }
 
   // -------------------- View Switching --------------------
@@ -317,35 +446,51 @@
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
 
+  function navigateToReturnView(target) {
+    if (target === 'subject') {
+      renderSubjectView();
+      switchView('subject');
+    } else if (target === 'class') {
+      renderClassView();
+      switchView('class');
+    } else if (target === 'mistakes') {
+      renderMistakesView();
+      switchView('mistakes');
+    } else {
+      renderHome();
+      switchView('home');
+    }
+  }
+
   // -------------------- Home View --------------------
   function renderHome() {
     if (!state.manifest) return;
 
-    const classes = state.manifest.classes || [];
+    const activeClasses = getActiveClasses();
     let totalQuestions = 0;
+    let totalSubjects = 0;
     let totalChapters = 0;
 
-    for (const cls of classes) {
-      for (const ch of cls.chapters || []) {
-        totalChapters += 1;
-        totalQuestions += Number(ch.count) || 0;
-      }
+    for (const cls of activeClasses) {
+      const stats = getClassStats(cls);
+      totalSubjects += stats.subjectCount;
+      totalChapters += stats.chapterCount;
+      totalQuestions += stats.totalCount;
     }
 
     const totalMistakes = getMistakeEntries().length;
 
     $('home-total-badge').textContent = `${totalQuestions.toLocaleString()} MCQs`;
     $('grand-mix-meta').textContent =
-      `${totalQuestions.toLocaleString()} MCQs across ${pluralize(classes.length, 'class', 'classes')} · ${pluralize(totalChapters, 'chapter')}`;
-    $('home-mistakes-title').textContent = `Mistakes Bank (${totalMistakes})`;
-    $('home-class-count').textContent = pluralize(classes.length, 'Class', 'Classes');
+      `${totalQuestions.toLocaleString()} MCQs · ${pluralize(activeClasses.length, 'class', 'classes')} · ${pluralize(totalSubjects, 'subject')} · ${pluralize(totalChapters, 'chapter')}`;
+    $('home-mistakes-title').textContent = `All Mistakes Bank (${totalMistakes})`;
+    $('home-class-count').textContent = pluralize(activeClasses.length, 'Class', 'Classes');
 
     const listEl = $('class-list');
     listEl.innerHTML = '';
 
-    classes.forEach((cls) => {
-      const chList = cls.chapters || [];
-      const clsCount = chList.reduce((sum, ch) => sum + (Number(ch.count) || 0), 0);
+    activeClasses.forEach((cls) => {
+      const stats = getClassStats(cls);
       const clsMistakes = getMistakeEntries(cls.id).length;
 
       const btn = document.createElement('button');
@@ -362,7 +507,7 @@
 
       const sub = document.createElement('span');
       sub.className = 'nav-card-sub';
-      sub.textContent = `${pluralize(chList.length, 'Chapter')} · ${clsCount.toLocaleString()} MCQs`;
+      sub.textContent = `${pluralize(stats.subjectCount, 'Subject')} · ${pluralize(stats.chapterCount, 'Chapter')}`;
 
       main.append(title, sub);
 
@@ -376,6 +521,11 @@
         right.appendChild(mPill);
       }
 
+      const countBadge = document.createElement('span');
+      countBadge.className = 'count-badge';
+      countBadge.textContent = `${stats.totalCount.toLocaleString()} Qs`;
+      right.appendChild(countBadge);
+
       const chev = document.createElement('span');
       chev.className = 'chevron';
       chev.setAttribute('aria-hidden', 'true');
@@ -388,9 +538,10 @@
     });
   }
 
-  // -------------------- Class View --------------------
+  // -------------------- Class View (Subjects) --------------------
   function openClassView(classId) {
     state.selectedClassId = classId;
+    state.selectedSubjectId = null;
     renderClassView();
     switchView('class');
   }
@@ -403,22 +554,128 @@
   function renderClassView() {
     const cls = getSelectedClass();
     if (!cls) {
+      renderHome();
       switchView('home');
       return;
     }
 
-    const chapters = cls.chapters || [];
-    const totalCount = chapters.reduce((sum, ch) => sum + (Number(ch.count) || 0), 0);
+    const subjects = getClassSubjects(cls);
+    const stats = getClassStats(cls);
     const classMistakes = getMistakeEntries(cls.id).length;
 
+    $('crumb-class-current').textContent = cls.name;
     $('class-screen-title').textContent = cls.name;
     $('class-screen-subtitle').textContent =
-      `${pluralize(chapters.length, 'Chapter')} · ${totalCount.toLocaleString()} MCQs`;
+      `${pluralize(stats.subjectCount, 'Subject')} · ${pluralize(stats.chapterCount, 'Chapter')} · ${stats.totalCount.toLocaleString()} MCQs`;
 
-    $('class-mix-title').textContent = `Random Mix (All ${cls.name} Chapters)`;
-    $('class-mix-meta').textContent = `Shuffled from all ${totalCount.toLocaleString()} ${cls.name} MCQs`;
+    $('class-mix-title').textContent = `Random Mix (All ${cls.name} Subjects)`;
+    $('class-mix-meta').textContent = `Shuffled from all ${stats.totalCount.toLocaleString()} ${cls.name} MCQs`;
     $('class-mistakes-title').textContent = `${cls.name} Mistakes (${classMistakes})`;
-    $('class-chapter-count').textContent = pluralize(chapters.length, 'Chapter');
+    $('class-subject-count').textContent = pluralize(subjects.length, 'Subject');
+
+    const listEl = $('subject-list');
+    listEl.innerHTML = '';
+
+    subjects.forEach((subj) => {
+      const sStats = getSubjectStats(subj);
+      const subjMistakes = getMistakeEntries(cls.id, subj.id).length;
+
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'nav-card';
+      btn.setAttribute('role', 'listitem');
+
+      const leading = document.createElement('div');
+      leading.className = 'nav-card-leading';
+
+      const icon = document.createElement('span');
+      icon.className = 'subject-badge-icon';
+      icon.setAttribute('aria-hidden', 'true');
+      icon.textContent = SUBJECT_ICONS[subj.id] || subj.name.slice(0, 2);
+
+      const main = document.createElement('div');
+      main.className = 'nav-card-main';
+
+      const title = document.createElement('span');
+      title.className = 'nav-card-title';
+      title.textContent = subj.name;
+
+      const sub = document.createElement('span');
+      sub.className = 'nav-card-sub';
+      sub.textContent = `${pluralize(sStats.chapterCount, 'Chapter')} · ${sStats.totalCount.toLocaleString()} MCQs`;
+
+      main.append(title, sub);
+      leading.append(icon, main);
+
+      const right = document.createElement('div');
+      right.className = 'nav-card-right';
+
+      if (subjMistakes > 0) {
+        const mPill = document.createElement('span');
+        mPill.className = 'pill pill-amber';
+        mPill.textContent = `${subjMistakes} missed`;
+        right.appendChild(mPill);
+      }
+
+      const badge = document.createElement('span');
+      badge.className = 'count-badge';
+      badge.textContent = `${sStats.totalCount.toLocaleString()} Qs`;
+
+      const chev = document.createElement('span');
+      chev.className = 'chevron';
+      chev.setAttribute('aria-hidden', 'true');
+      chev.textContent = '›';
+
+      right.append(badge, chev);
+      btn.append(leading, right);
+      btn.addEventListener('click', () => openSubjectView(cls.id, subj.id));
+      listEl.appendChild(btn);
+    });
+  }
+
+  // -------------------- Subject View (Chapters) --------------------
+  function openSubjectView(classId, subjectId) {
+    state.selectedClassId = classId;
+    state.selectedSubjectId = subjectId;
+    renderSubjectView();
+    switchView('subject');
+  }
+
+  function getSelectedSubject() {
+    const cls = getSelectedClass();
+    if (!cls) return null;
+    return getClassSubjects(cls).find((s) => s.id === state.selectedSubjectId) || null;
+  }
+
+  function renderSubjectView() {
+    const cls = getSelectedClass();
+    const subj = getSelectedSubject();
+    if (!cls || !subj) {
+      if (cls) {
+        renderClassView();
+        switchView('class');
+      } else {
+        renderHome();
+        switchView('home');
+      }
+      return;
+    }
+
+    const chapters = subj.chapters || [];
+    const sStats = getSubjectStats(subj);
+    const subjMistakes = getMistakeEntries(cls.id, subj.id).length;
+
+    $('crumb-subject-class').textContent = cls.name;
+    $('crumb-subject-current').textContent = subj.name;
+    $('subject-screen-title').textContent = subj.name;
+    $('subject-screen-subtitle').textContent =
+      `${cls.name} · ${pluralize(chapters.length, 'Chapter')} · ${sStats.totalCount.toLocaleString()} MCQs`;
+
+    $('subject-mix-title').textContent = `Random Mix (All ${subj.name} Chapters)`;
+    $('subject-mix-meta').textContent =
+      `Shuffled from all ${sStats.totalCount.toLocaleString()} ${cls.name} ${subj.name} MCQs`;
+    $('subject-mistakes-title').textContent = `${subj.name} Mistakes (${subjMistakes})`;
+    $('subject-chapter-count').textContent = pluralize(chapters.length, 'Chapter');
 
     const listEl = $('chapter-list');
     listEl.innerHTML = '';
@@ -458,13 +715,13 @@
       btn.append(main, right);
 
       btn.addEventListener('click', async () => {
-        const pool = await loadChaptersPool([{ cls, chapter }]);
+        const pool = await loadChaptersPool([{ cls, subj, chapter }]);
         if (!pool || pool.length === 0) return;
         openSessionPicker({
           title: chapter.title,
-          subtitle: cls.name,
+          subtitle: `${cls.name} · ${subj.name}`,
           pool,
-          returnView: 'class',
+          returnView: 'subject',
           isRedoMode: false
         });
       });
@@ -545,10 +802,10 @@
 
     $('quiz-progress-text').textContent = `Q ${qz.index + 1} / ${total}`;
     $('quiz-score-pill').textContent = `Score: ${qz.score}`;
-    $('quiz-source-tag').textContent = `${q._className} · ${q._chapterTitle}`;
+    $('quiz-source-tag').textContent = formatSourceTag(q);
     $('quiz-mode-badge').classList.toggle('hidden', !qz.isRedoMode);
 
-    const pct = ((qz.index) / total) * 100;
+    const pct = (qz.index / total) * 100;
     $('quiz-progress-bar').style.width = `${pct}%`;
 
     const qTextEl = $('quiz-question-text');
@@ -637,7 +894,6 @@
       }
     } else {
       recordMistake(q);
-      // Keep original unshuffled question object for session review/redo
       if (!qz.missedThisSession.some((m) => m.id === q.id)) {
         qz.missedThisSession.push(q);
       }
@@ -742,16 +998,30 @@
     againBtn.classList.toggle('hidden', qz.isRedoMode && missedCount === 0);
 
     const backBtn = $('btn-results-back');
-    backBtn.textContent = qz.returnView === 'class' ? `Back to ${getSelectedClass()?.name || 'Class'}` : 'Back to Home';
+    if (qz.returnView === 'subject') {
+      backBtn.textContent = `Back to ${getSelectedSubject()?.name || 'Subject'}`;
+    } else if (qz.returnView === 'class') {
+      backBtn.textContent = `Back to ${getSelectedClass()?.name || 'Class'}`;
+    } else {
+      backBtn.textContent = 'Back to Home';
+    }
 
     switchView('results');
   }
 
   // -------------------- Mistakes Review Mode --------------------
-  async function openMistakesView({ scope, classId = null, sessionQuestions = [], title, returnView }) {
+  async function openMistakesView({
+    scope,
+    classId = null,
+    subjectId = null,
+    sessionQuestions = [],
+    title,
+    returnView
+  }) {
     state.mistakesContext = {
       scope,
       classId,
+      subjectId,
       sessionQuestions,
       title,
       returnView,
@@ -766,13 +1036,16 @@
         _wrongCount: state.mistakes[q.id]?.wrongCount || 1
       }));
     } else {
-      const entries = getMistakeEntries(scope === 'class' ? classId : null);
+      const entries = getMistakeEntries(
+        scope === 'class' || scope === 'subject' ? classId : null,
+        scope === 'subject' ? subjectId : null
+      );
       if (entries.length > 0) {
         // Load only the chapter JSON files referenced by saved mistakes
         const uniqueFiles = [...new Set(entries.map((e) => e.chapterFile).filter(Boolean))];
-        const pairs = uniqueFiles.map(findChapterByFile).filter(Boolean);
+        const tuples = uniqueFiles.map(findChapterByFile).filter(Boolean);
 
-        const loadedPool = await loadChaptersPool(pairs);
+        const loadedPool = await loadChaptersPool(tuples);
         if (loadedPool === null) return;
 
         const byId = new Map(loadedPool.map((q) => [q.id, q]));
@@ -835,7 +1108,7 @@
 
       const tag = document.createElement('span');
       tag.className = 'source-tag';
-      tag.textContent = `${q._className} · ${q._chapterTitle}`;
+      tag.textContent = formatSourceTag(q);
       metaLeft.appendChild(tag);
 
       if (q._wrongCount > 1) {
@@ -914,56 +1187,52 @@
 
   // -------------------- Event Wiring --------------------
   function wireEvents() {
-    // Home: Grand Mix (All Classes)
+    // Home: Grand Mix (All Classes & Subjects)
     $('btn-grand-mix').addEventListener('click', async () => {
       if (!state.manifest) return;
-      const allPairs = [];
-      for (const cls of state.manifest.classes || []) {
-        for (const chapter of cls.chapters || []) {
-          allPairs.push({ cls, chapter });
-        }
-      }
-      if (allPairs.length === 0) return;
+      const allTuples = getAllChapterTuples();
+      if (allTuples.length === 0) return;
 
-      const pool = await loadChaptersPool(allPairs);
+      const pool = await loadChaptersPool(allTuples);
       if (!pool || pool.length === 0) return;
 
+      const activeClasses = getActiveClasses();
       openSessionPicker({
-        title: 'Grand Mix (All Classes)',
-        subtitle: `${pluralize(state.manifest.classes.length, 'Class', 'Classes')} Combined`,
+        title: 'Grand Mix (All Classes & Subjects)',
+        subtitle: `${pluralize(activeClasses.length, 'Class', 'Classes')} Combined`,
         pool,
         returnView: 'home',
         isRedoMode: false
       });
     });
 
-    // Home: Mistakes Bank
+    // Home: All Mistakes Bank
     $('btn-home-mistakes').addEventListener('click', () => {
       openMistakesView({
         scope: 'all',
-        title: 'Mistakes Bank',
+        title: 'All Mistakes Bank',
         returnView: 'home'
       });
     });
 
-    // Class Screen: Back
-    $('btn-class-back').addEventListener('click', () => {
-      renderHome();
-      switchView('home');
-    });
+    // Class Screen: Breadcrumb & Back
+    $('crumb-class-home').addEventListener('click', () => navigateToReturnView('home'));
+    $('btn-class-back').addEventListener('click', () => navigateToReturnView('home'));
 
-    // Class Screen: Random Mix
+    // Class Screen: Random Mix (All Subjects in this Class)
     $('btn-class-mix').addEventListener('click', async () => {
       const cls = getSelectedClass();
-      if (!cls || !cls.chapters?.length) return;
+      if (!cls) return;
+      const tuples = getClassChapterTuples(cls);
+      if (tuples.length === 0) return;
 
-      const pairs = cls.chapters.map((chapter) => ({ cls, chapter }));
-      const pool = await loadChaptersPool(pairs);
+      const pool = await loadChaptersPool(tuples);
       if (!pool || pool.length === 0) return;
 
+      const subjects = getClassSubjects(cls);
       openSessionPicker({
         title: `Random Mix (${cls.name})`,
-        subtitle: `All ${pluralize(cls.chapters.length, 'Chapter')}`,
+        subtitle: `All ${pluralize(subjects.length, 'Subject')}`,
         pool,
         returnView: 'class',
         isRedoMode: false
@@ -982,33 +1251,53 @@
       });
     });
 
+    // Subject Screen: Breadcrumbs & Back
+    $('crumb-subject-home').addEventListener('click', () => navigateToReturnView('home'));
+    $('crumb-subject-class').addEventListener('click', () => navigateToReturnView('class'));
+    $('btn-subject-back').addEventListener('click', () => navigateToReturnView('class'));
+
+    // Subject Screen: Random Mix (All Chapters in this Subject)
+    $('btn-subject-mix').addEventListener('click', async () => {
+      const cls = getSelectedClass();
+      const subj = getSelectedSubject();
+      if (!cls || !subj || !subj.chapters?.length) return;
+
+      const tuples = subj.chapters.map((chapter) => ({ cls, subj, chapter }));
+      const pool = await loadChaptersPool(tuples);
+      if (!pool || pool.length === 0) return;
+
+      openSessionPicker({
+        title: `Random Mix (${subj.name})`,
+        subtitle: `${cls.name} · All ${pluralize(subj.chapters.length, 'Chapter')}`,
+        pool,
+        returnView: 'subject',
+        isRedoMode: false
+      });
+    });
+
+    // Subject Screen: Subject Mistakes
+    $('btn-subject-mistakes').addEventListener('click', () => {
+      const cls = getSelectedClass();
+      const subj = getSelectedSubject();
+      if (!cls || !subj) return;
+      openMistakesView({
+        scope: 'subject',
+        classId: cls.id,
+        subjectId: subj.id,
+        title: `${subj.name} Mistakes`,
+        returnView: 'subject'
+      });
+    });
+
     // Picker: Back
     $('btn-picker-back').addEventListener('click', () => {
-      const target = state.picker.returnView;
-      if (target === 'class') {
-        renderClassView();
-        switchView('class');
-      } else if (target === 'mistakes') {
-        renderMistakesView();
-        switchView('mistakes');
-      } else {
-        renderHome();
-        switchView('home');
-      }
+      navigateToReturnView(state.picker.returnView);
     });
 
     // Quiz: Exit
     $('btn-quiz-exit').addEventListener('click', () => {
       const qz = state.quiz;
-      const doExit = () => {
-        if (qz.returnView === 'class') {
-          renderClassView();
-          switchView('class');
-        } else {
-          renderHome();
-          switchView('home');
-        }
-      };
+      const doExit = () => navigateToReturnView(qz.returnView);
 
       if (qz.index > 0 || qz.answered) {
         openModal({
@@ -1026,10 +1315,7 @@
     $('btn-quiz-next').addEventListener('click', advanceQuiz);
 
     // Results: Home icon
-    $('btn-results-home').addEventListener('click', () => {
-      renderHome();
-      switchView('home');
-    });
+    $('btn-results-home').addEventListener('click', () => navigateToReturnView('home'));
 
     // Results: Review / Redo Mistakes
     $('btn-results-mistakes').addEventListener('click', () => {
@@ -1056,24 +1342,12 @@
 
     // Results: Done / Back
     $('btn-results-back').addEventListener('click', () => {
-      if (state.quiz.returnView === 'class') {
-        renderClassView();
-        switchView('class');
-      } else {
-        renderHome();
-        switchView('home');
-      }
+      navigateToReturnView(state.quiz.returnView);
     });
 
     // Mistakes: Back
     $('btn-mistakes-back').addEventListener('click', () => {
-      if (state.mistakesContext.returnView === 'class') {
-        renderClassView();
-        switchView('class');
-      } else {
-        renderHome();
-        switchView('home');
-      }
+      navigateToReturnView(state.mistakesContext.returnView);
     });
 
     // Mistakes: Redo as Quiz
@@ -1082,7 +1356,6 @@
       const pool = ctx.resolvedQuestions.slice();
       if (pool.length === 0) return;
 
-      // If more than 10 mistakes, let user pick session size; otherwise start immediately
       if (pool.length > 10) {
         openSessionPicker({
           title: `Redo: ${ctx.title}`,

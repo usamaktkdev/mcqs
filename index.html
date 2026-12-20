@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#0a0e17">
-  <meta name="description" content="Fast, mobile-first dark-mode ETEA Maths MCQ Practice App for Classes 4–10.">
-  <title>ETEA Maths — MCQ Practice</title>
+  <meta name="description" content="Fast, mobile-first dark-mode ETEA MCQ Practice App for Classes 4–10 across all subjects.">
+  <title>ETEA MCQ Practice</title>
 
   <link rel="stylesheet" href="./style.css">
 
@@ -26,8 +26,8 @@
         <div class="brand-row">
           <div class="brand-mark" aria-hidden="true">∑</div>
           <div>
-            <h1 class="brand-title">ETEA Maths</h1>
-            <p class="brand-subtitle">Fast One-Handed MCQ Practice</p>
+            <h1 class="brand-title">ETEA MCQs</h1>
+            <p class="brand-subtitle">Fast One-Handed Exam Practice</p>
           </div>
         </div>
         <div id="home-total-badge" class="pill pill-muted">Loading…</div>
@@ -37,8 +37,8 @@
         <button id="btn-grand-mix" class="hero-card hero-primary" type="button">
           <div class="hero-icon" aria-hidden="true">⚡</div>
           <div class="hero-content">
-            <span class="hero-title">Grand Mix (All Classes)</span>
-            <span id="grand-mix-meta" class="hero-meta">Combine MCQs across every class</span>
+            <span class="hero-title">Grand Mix (All Classes &amp; Subjects)</span>
+            <span id="grand-mix-meta" class="hero-meta">Combine MCQs across every class and subject</span>
           </div>
           <span class="chevron" aria-hidden="true">›</span>
         </button>
@@ -46,7 +46,7 @@
         <button id="btn-home-mistakes" class="hero-card hero-mistakes" type="button">
           <div class="hero-icon" aria-hidden="true">↺</div>
           <div class="hero-content">
-            <span id="home-mistakes-title" class="hero-title">Mistakes Bank (0)</span>
+            <span id="home-mistakes-title" class="hero-title">All Mistakes Bank (0)</span>
             <span class="hero-meta">Review &amp; redo wrong answers across all classes</span>
           </div>
           <span class="chevron" aria-hidden="true">›</span>
@@ -59,12 +59,18 @@
       </div>
 
       <div id="class-list" class="card-list" role="list">
-        <!-- Populated dynamically from data/manifest.json -->
+        <!-- Populated dynamically from data/manifest.json (only classes with >= 1 chapter) -->
       </div>
     </section>
 
-    <!-- ==================== VIEW: CLASS ==================== -->
-    <section id="view-class" class="view" aria-label="Class Chapters">
+    <!-- ==================== VIEW: CLASS (SUBJECTS LIST) ==================== -->
+    <section id="view-class" class="view" aria-label="Class Subjects">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <button id="crumb-class-home" class="crumb-link" type="button">Home</button>
+        <span class="crumb-sep" aria-hidden="true">›</span>
+        <span id="crumb-class-current" class="crumb-current">Class 4</span>
+      </nav>
+
       <header class="top-bar">
         <button id="btn-class-back" class="icon-btn" type="button" aria-label="Back to Home">
           <span aria-hidden="true">←</span>
@@ -79,8 +85,8 @@
         <button id="btn-class-mix" class="hero-card hero-primary" type="button">
           <div class="hero-icon" aria-hidden="true">⇄</div>
           <div class="hero-content">
-            <span id="class-mix-title" class="hero-title">Random Mix (All Chapters)</span>
-            <span id="class-mix-meta" class="hero-meta">Shuffled questions from all chapters</span>
+            <span id="class-mix-title" class="hero-title">Random Mix (All Subjects)</span>
+            <span id="class-mix-meta" class="hero-meta">Shuffled questions across all subjects</span>
           </div>
           <span class="chevron" aria-hidden="true">›</span>
         </button>
@@ -96,8 +102,58 @@
       </div>
 
       <div class="section-heading">
+        <h3>Subjects</h3>
+        <span id="class-subject-count" class="section-meta"></span>
+      </div>
+
+      <div id="subject-list" class="card-list" role="list">
+        <!-- Populated dynamically (only subjects with >= 1 chapter) -->
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: SUBJECT (CHAPTERS LIST) ==================== -->
+    <section id="view-subject" class="view" aria-label="Subject Chapters">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <button id="crumb-subject-home" class="crumb-link" type="button">Home</button>
+        <span class="crumb-sep" aria-hidden="true">›</span>
+        <button id="crumb-subject-class" class="crumb-link" type="button">Class 4</button>
+        <span class="crumb-sep" aria-hidden="true">›</span>
+        <span id="crumb-subject-current" class="crumb-current">Maths</span>
+      </nav>
+
+      <header class="top-bar">
+        <button id="btn-subject-back" class="icon-btn" type="button" aria-label="Back to Class">
+          <span aria-hidden="true">←</span>
+        </button>
+        <div class="top-bar-title-group">
+          <h2 id="subject-screen-title" class="top-bar-title">Maths</h2>
+          <span id="subject-screen-subtitle" class="top-bar-subtitle"></span>
+        </div>
+      </header>
+
+      <div class="class-actions">
+        <button id="btn-subject-mix" class="hero-card hero-primary" type="button">
+          <div class="hero-icon" aria-hidden="true">⇄</div>
+          <div class="hero-content">
+            <span id="subject-mix-title" class="hero-title">Random Mix (All Chapters)</span>
+            <span id="subject-mix-meta" class="hero-meta">Shuffled questions from all chapters</span>
+          </div>
+          <span class="chevron" aria-hidden="true">›</span>
+        </button>
+
+        <button id="btn-subject-mistakes" class="hero-card hero-mistakes" type="button">
+          <div class="hero-icon" aria-hidden="true">↺</div>
+          <div class="hero-content">
+            <span id="subject-mistakes-title" class="hero-title">Subject Mistakes (0)</span>
+            <span class="hero-meta">Review or redo missed questions in this subject</span>
+          </div>
+          <span class="chevron" aria-hidden="true">›</span>
+        </button>
+      </div>
+
+      <div class="section-heading">
         <h3>Chapters</h3>
-        <span id="class-chapter-count" class="section-meta"></span>
+        <span id="subject-chapter-count" class="section-meta"></span>
       </div>
 
       <div id="chapter-list" class="card-list" role="list">
@@ -147,7 +203,7 @@
           <div id="quiz-score-pill" class="score-pill">Score: 0</div>
         </div>
         <div class="quiz-meta-row">
-          <span id="quiz-source-tag" class="source-tag">Class 4 · Unit 1</span>
+          <span id="quiz-source-tag" class="source-tag">Class 4 · Maths · Unit 1</span>
           <span id="quiz-mode-badge" class="mode-badge hidden">Redo Mistakes</span>
         </div>
         <div class="progress-track" aria-hidden="true">
@@ -247,7 +303,7 @@
           <span aria-hidden="true">←</span>
         </button>
         <div class="top-bar-title-group">
-          <h2 id="mistakes-title" class="top-bar-title">Mistakes Bank</h2>
+          <h2 id="mistakes-title" class="top-bar-title">All Mistakes Bank</h2>
           <span id="mistakes-subtitle" class="top-bar-subtitle">0 saved</span>
         </div>
       </header>

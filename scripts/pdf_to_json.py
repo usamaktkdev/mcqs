@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 r"""
-ETEA Maths MCQ Bank PDF -> JSON Converter
-=========================================
+ETEA Multi-Subject MCQ Bank PDF -> JSON Converter
+=================================================
 
-Converts ETEA Maths MCQ Bank PDFs into clean JSON files matching the web app schema:
+Converts ETEA MCQ Bank PDFs (Maths, Science, English, Islamiyat, Pak Studies,
+Drawing Master, Health Education, Pedagogy, Computer Science — single or combined
+chapters) into clean JSON files matching the 3-level web app schema:
 [
   {
-    "id": "c4_ch1_q1",
+    "id": "c4_maths_ch1_q1",
     "qNum": 1,
     "question": "...",
     "options": ["Option A", "Option B", "Option C", "Option D"],
@@ -16,25 +18,25 @@ Converts ETEA Maths MCQ Bank PDFs into clean JSON files matching the web app sch
 ]
 
 Features:
-- Supports PyMuPDF (`fitz`, recommended) and `pdfplumber` automatically.
+- Supports PyMuPDF (`fitz`) and `pdfplumber` automatically.
 - Coordinate-aware 2-column option layout extraction (`A)` / `C)` top, `B)` / `D)` bottom,
   plus `A)` / `B)` top, `C)` / `D)` bottom, 1-column vertical, and 4-column single-row).
+- Works across all 9 ETEA subjects and combined-chapter PDFs (handles varied section
+  headers, Chapter/Unit/Lesson/Part/Rule/Coverage banners, and multi-column Answer Keys).
 - Strips metadata tags: [BOOK-ORIG, options added], [BOOK-Q→MCQ], [RULE], [VARIANT],
-  [NEW], P1-v1, PR1-v1, verify, and page references.
-- Parses Answer Key tables (both bordered PDF tables and borderless/text layouts) to
-  match each Q# with its Key (A/B/C/D) and Shortest Method / One-Line Reason.
+  [NEW], [STANDARD], [CONCEPT], [FACT], [GRAMMAR], P1-v1, PR1-v1, verify, and page refs.
+- Parses Answer Key tables (bordered, zebra-striped, and borderless/text layouts) to
+  match each Q# with its Key (A/B/C/D) and Shortest Method / One-Line Reason / Explanation.
 - Runs a strict verification suite at the end so no Q# is ever silently skipped.
 
 Usage:
-  python scripts/pdf_to_json.py pdfs/class4/ch1.pdf data/class4/ch1.json
-  python scripts/pdf_to_json.py pdfs/class4/ch1.pdf data/class4/ch1.json --prefix c4_ch1
-  python scripts/pdf_to_json.py pdfs/class4/ch1.pdf data/class4/ch1.json \
-      --update-manifest --class-id class4 --class-name "Class 4" \
-      --chapter-title "Unit 1: Whole Numbers"
+  python scripts/pdf_to_json.py pdfs/class4/maths/ch1.pdf data/class4/maths/ch1.json
+  python scripts/pdf_to_json.py pdfs/class5/science/ch1.pdf data/class5/science/ch1.json \
+      --update-manifest --chapter-title "Unit 1: Classification of Living Things"
 
 Dependencies (install one or both):
-  pip install pymupdf
   pip install pdfplumber
+  pip install pymupdf
 """
 
 from __future__ import annotations
@@ -52,6 +54,18 @@ from typing import Any, Dict, List, Optional, Sequence, Set, Tuple
 
 LETTERS = ("A", "B", "C", "D")
 LETTER_TO_INDEX = {"A": 0, "B": 1, "C": 2, "D": 3}
+
+SUBJECT_DISPLAY_NAMES: Dict[str, str] = {
+    "maths": "Maths",
+    "science": "Science",
+    "english": "English",
+    "islamiyat": "Islamiyat",
+    "pak_studies": "Pak Studies",
+    "drawing_master": "Drawing Master",
+    "health_education": "Health Education",
+    "pedagogy": "Pedagogy",
+    "computer_science": "Computer Science",
+}
 
 
 # ============================================================================
@@ -105,11 +119,13 @@ class AnswerEntry:
 # Text Cleaning & Metadata Tag Stripping
 # ============================================================================
 
-# Matches bracketed tags like [BOOK-ORIG, options added], [BOOK-Q→MCQ], [RULE], [VARIANT], [NEW], [STANDARD], [p. 12], [P1-v1]
+# Matches bracketed metadata tags across all subjects (Maths, Science, English, Islamiyat, Pak Studies, etc.)
 _BRACKET_META_RE = re.compile(
     r"\[\s*(?:"
     r"BOOK[^\]]*"
     r"|(?:RULE|VARIANT|NEW|STANDARD|VERIFY|VERIFIED|MODIFIED|ADAPTED|ORIGINAL|ORIG|CONCEPT"
+    r"|FACT|DEF|DEFINITION|GRAMMAR|VOCAB|VOCABULARY|COMPREHENSION|PEDAGOGY|SLO|BLOOM"
+    r"|QURAN|HADITH|AYAH|HISTORY|DIAGRAM|ACTIVITY|PRACTICAL|OBJECTIVE"
     r"|ETEA|PAST|TEXTBOOK|EXERCISE|EXAMPLE|REVIEW|CHECK|MCQ|EASY|MEDIUM|HARD|SRC|SOURCE|REF|NOTE)"
     r"(?:[\s,:\-–—/|][^\]]*)?"
     r"|P[R]?\d+\s*[-_]\s*v\d+[^\]]*"
@@ -123,11 +139,11 @@ _BRACKET_META_RE = re.compile(
 # e.g. "...divisible by 3? [BOOK-ORIG, options added] p. 37, Try Yourself (B2) · P4-v1 · verify"
 # or   "...months.[RULE] R7 — p. 128 Review Q5f · PR7-v2" (with or without a space before '[')
 _SOURCE_TAG_START_RE = re.compile(
-    r"\s*(\[\s*(?:BOOK[^\]]*|RULE|VARIANT|NEW|STANDARD|ORIG[^\]]*|CONCEPT)\s*\])(.*)$",
+    r"\s*(\[\s*(?:BOOK[^\]]*|RULE|VARIANT|NEW|STANDARD|ORIG[^\]]*|CONCEPT|FACT|DEF(?:INITION)?|GRAMMAR|VOCAB(?:ULARY)?|SLO[^\]]*|ETEA[^\]]*|PAST[^\]]*)\s*\])(.*)$",
     re.IGNORECASE,
 )
 _META_TAIL_HINT_RE = re.compile(
-    r"(?:^\s*$|P[R]?\d+\s*[-_]\s*v\d+|\bverify\b|\(B\d+\)|\bR\d+\b|\bpp?\.\s*\d+|\[STANDARD\]|[·|•]|\bETEA\b)",
+    r"(?:^\s*$|P[R]?\d+\s*[-_]\s*v\d+|\bverify\b|\([BCRGT]\d+\)|\b[RGT]\d+\b|\bpp?\.\s*\d+|\[STANDARD\]|[·|•]|\bETEA\b)",
     re.IGNORECASE,
 )
 
@@ -392,22 +408,32 @@ _PAGE_FOOTER_RE = re.compile(
 
 _ANSWER_KEY_HEADING_RE = re.compile(
     r"^\s*(?:(?:section\s*)?(?:\d+|[IVX]+)\s*[\.\):\-–—]\s*)?"
-    r"(?:complete\s+|full\s+)?"
-    r"(?:answer\s*keys?|answers?\s*(?:&|and)\s*(?:solutions?|reasons?|explanations?|shortest\s*methods?)"
-    r"|key\s*(?:&|and)\s*(?:shortest\s*methods?|one[\-\s]?line\s*reasons?|reasons?|solutions?))\b",
+    r"(?:complete\s+|full\s+|combined\s+)?"
+    r"(?:answer\s*keys?|correct\s+answers?"
+    r"|answers?\s*(?:&|and)\s*(?:solutions?|reasons?|explanations?|shortest\s*methods?|rationales?)"
+    r"|solutions?\s*(?:&|and)\s*(?:answer\s*)?keys?"
+    r"|key\s*(?:&|and)\s*(?:shortest\s*methods?|one[\-\s]?line\s*reasons?|reasons?|explanations?|solutions?))\b",
     re.IGNORECASE,
 )
 
 _POST_ANSWER_KEY_HEADING_RE = re.compile(
     r"^\s*(?:(?:section\s*)?(?:\d+|[IVX]+)\s*[\.\):\-–—]\s*)?"
-    r"(?:final\s+audit|audit\s+summary|coverage\s+(?:audit|summary|table)|appendix|verify\s+notes?)\b",
+    r"(?:final\s+audit|audit\s+summary|completeness\s+(?:audit|verification)|summary\s*(?:&|and)\s*audit"
+    r"|verification\s+summary|quality\s+(?:audit|check)|coverage\s+(?:audit|summary|table)|appendix|verify\s+notes?)\b",
     re.IGNORECASE,
 )
 
-# Require a colon ':' after C#/R# (e.g., "C1: ..." or "R8 [RULE]: ...") so wrapped
-# question metadata lines like "R8 — Missing Value · PR8-v6" are NOT treated as banners.
+# Primary group banners (C1:, R8 [RULE]:, G1:, T1:, Coverage Item ...) always flush cleanly.
 _COVERAGE_BANNER_RE = re.compile(
-    r"^(?:[CR]\d+(?:\s*\[[^\]]+\])?\s*:|Coverage\s+Item\s+C?\d+\b|Rule\s+\d+\s*:|Topic\s+\d+\s*:)",
+    r"^(?:[CRGT]\d+(?:\s*\[[^\]]+\])?\s*:|Coverage\s+Item\s+C?\d+\b|Rule\s+\d+\s*:|Topic\s+\d+\s*:)",
+    re.IGNORECASE,
+)
+
+# Combined-chapter / multi-subject section dividers (e.g., "Unit 2: Ecosystems", "Chapter 3: Grammar", "Part B: ...").
+# Only flushed when no question is open or after options A)-D) have already started in the current question
+# so quoted headings inside a comprehension/reading stem are never falsely split.
+_SECTION_DIVIDER_BANNER_RE = re.compile(
+    r"^(?:(?:Chapter|Unit|Lesson|Module|Theme|Section|Part)\s+(?:\d+|[IVX]+|[A-Z])(?:\s*\([^)]+\))?(?:\s*\[[^\]]+\])?\s*:)",
     re.IGNORECASE,
 )
 
@@ -820,16 +846,6 @@ def extract_questions_from_lines(
 
             txt = ln.text.strip()
 
-            # Coverage Item banners (e.g., "C2: Smallest & Greatest ...") end the preceding
-            # question cleanly and are skipped (including wrapped lines across page breaks)
-            # until the next Q#. line begins.
-            if ln.x0 < ln.page_width * 0.25 and _COVERAGE_BANNER_RE.match(txt):
-                if current_q_num is not None:
-                    questions.append(parse_single_question_boxes(current_q_num, current_words))
-                    current_q_num = None
-                    current_words = []
-                continue
-
             m = _QUESTION_START_RE.match(txt)
             is_q_start = bool(m and ln.x0 < ln.page_width * 0.28)
 
@@ -838,7 +854,28 @@ def extract_questions_from_lines(
                     questions.append(parse_single_question_boxes(current_q_num, current_words))
                 current_q_num = int(m.group(1))
                 current_words = list(ln.words)
-            elif current_q_num is not None:
+                continue
+
+            # Coverage/Rule/Topic banners (e.g., "C2: ...", "R12 [STANDARD]: ...") and
+            # combined-chapter section dividers ("Unit 2: ...", "Chapter 3: ...") end the
+            # preceding question cleanly and skip wrapped lines until the next Q#. begins.
+            is_primary_banner = bool(ln.x0 < ln.page_width * 0.25 and _COVERAGE_BANNER_RE.match(txt))
+            is_section_banner = False
+            if not is_primary_banner and ln.x0 < ln.page_width * 0.25 and _SECTION_DIVIDER_BANNER_RE.match(txt):
+                has_opts = any(
+                    match_option_marker(w.text, allow_dot=False) is not None
+                    for w in split_glued_option_tokens(current_words)
+                )
+                is_section_banner = current_q_num is None or has_opts
+
+            if is_primary_banner or is_section_banner:
+                if current_q_num is not None:
+                    questions.append(parse_single_question_boxes(current_q_num, current_words))
+                    current_q_num = None
+                    current_words = []
+                continue
+
+            if current_q_num is not None:
                 current_words.extend(ln.words)
 
     if current_q_num is not None:
@@ -935,7 +972,17 @@ def parse_plain_text_document(full_text: str) -> Tuple[List[RawQuestion], Dict[i
                 questions.append(flush_q(cur_q, cur_buf))
             cur_q = int(m.group(1))
             cur_buf = [stripped]
-        elif cur_q is not None:
+            continue
+        if _COVERAGE_BANNER_RE.match(stripped) or (
+            _SECTION_DIVIDER_BANNER_RE.match(stripped)
+            and (cur_q is None or any(re.search(r"(?:^|\s)\(?[A-D]\)", b) for b in cur_buf))
+        ):
+            if cur_q is not None:
+                questions.append(flush_q(cur_q, cur_buf))
+                cur_q = None
+                cur_buf = []
+            continue
+        if cur_q is not None:
             cur_buf.append(stripped)
 
     if cur_q is not None:
@@ -964,7 +1011,8 @@ def _is_key_header(cell: str) -> bool:
 def _is_reason_header(cell: str) -> bool:
     return bool(
         re.search(
-            r"\b(?:reason|method|shortest|one[\-\s]?line|explanation|solution|hint|working|remark)\b",
+            r"\b(?:reason|method|shortest|one[\-\s]?line|explanation|solution|rationale"
+            r"|justification|reference|concept|proof|hint|working|remark|note|summary)\b",
             cell.strip(),
             re.IGNORECASE,
         )
@@ -1192,7 +1240,8 @@ def parse_answer_key_word_columns(
                 if idx + 1 < len(ln.words):
                     after_key_w = ln.words[idx + 1]
             elif key_w is not None and reason_w is None and re.match(
-                r"^(?:shortest|reason|method|explanation|solution|one[\-\s]?line)$", low
+                r"^(?:shortest|reason|method|explanation|solution|one[\-\s]?line|rationale|justification|reference|concept|proof|notes?|remarks?)$",
+                low,
             ):
                 reason_w = w
                 break
@@ -1302,19 +1351,41 @@ def parse_answer_key_lines(raw_lines: Sequence[str]) -> Dict[int, AnswerEntry]:
 # Assembly, Verification & Optional Manifest Update
 # ============================================================================
 
+def infer_class_id(output_path: Path) -> str:
+    """Infer class ID like 'class4' from path like 'data/class4/maths/ch1.json'."""
+    for part in output_path.parts:
+        m = re.match(r"class[\-_]?(\d+)$", part, re.IGNORECASE)
+        if m:
+            return f"class{m.group(1)}"
+    m_any = re.search(r"class[\-_]?(\d+)", str(output_path), re.IGNORECASE)
+    return f"class{m_any.group(1)}" if m_any else "class4"
+
+
+def infer_subject_id(output_path: Path) -> str:
+    """Infer subject ID like 'maths' or 'pak_studies' from path like 'data/class4/maths/ch1.json'."""
+    for part in output_path.parts:
+        key = re.sub(r"[^a-z0-9_]+", "_", part.lower()).strip("_")
+        if key in SUBJECT_DISPLAY_NAMES:
+            return key
+    return "maths"
+
+
 def infer_prefix(output_path: Path) -> str:
-    """Infer prefix like 'c4_ch1' from path like 'data/class4/ch1.json'."""
+    """Infer prefix like 'c4_maths_ch1' from path like 'data/class4/maths/ch1.json'."""
     parts = [p.lower() for p in output_path.parts]
     cls_part = None
+    subj_part = None
     for part in parts:
-        m = re.match(r"class[\-_]?(\d+)", part)
+        m = re.match(r"class[\-_]?(\d+)$", part)
         if m:
             cls_part = f"c{m.group(1)}"
-            break
+            continue
+        norm = re.sub(r"[^a-z0-9_]+", "_", part).strip("_")
+        if norm in SUBJECT_DISPLAY_NAMES:
+            subj_part = norm
     stem = re.sub(r"[^a-z0-9_]+", "_", output_path.stem.lower()).strip("_")
-    if cls_part and stem:
-        return f"{cls_part}_{stem}"
-    return stem or "mcq"
+    tokens = [t for t in (cls_part, subj_part, stem) if t]
+    return "_".join(tokens) if tokens else "mcq"
 
 
 def build_json_records(
@@ -1505,6 +1576,8 @@ def update_manifest_file(
     manifest_path: Path,
     class_id: str,
     class_name: str,
+    subject_id: str,
+    subject_name: str,
     chapter_id: str,
     chapter_title: str,
     chapter_rel_file: str,
@@ -1518,12 +1591,21 @@ def update_manifest_file(
     classes = manifest.setdefault("classes", [])
     cls_obj = next((c for c in classes if c.get("id") == class_id), None)
     if cls_obj is None:
-        cls_obj = {"id": class_id, "name": class_name, "chapters": []}
+        cls_obj = {"id": class_id, "name": class_name, "subjects": []}
         classes.append(cls_obj)
     elif class_name:
         cls_obj["name"] = class_name
 
-    chapters = cls_obj.setdefault("chapters", [])
+    # Ensure 3-level subjects list exists
+    subjects = cls_obj.setdefault("subjects", [])
+    subj_obj = next((s for s in subjects if s.get("id") == subject_id), None)
+    if subj_obj is None:
+        subj_obj = {"id": subject_id, "name": subject_name, "chapters": []}
+        subjects.append(subj_obj)
+    elif subject_name:
+        subj_obj["name"] = subject_name
+
+    chapters = subj_obj.setdefault("chapters", [])
     ch_entry = {
         "id": chapter_id,
         "title": chapter_title,
@@ -1538,7 +1620,7 @@ def update_manifest_file(
 
     manifest_path.parent.mkdir(parents=True, exist_ok=True)
     manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Updated manifest: {manifest_path} ({class_id} -> {chapter_id}, count={count})")
+    print(f"Updated manifest: {manifest_path} ({class_id} -> {subject_id} -> {chapter_id}, count={count})")
 
 
 # ============================================================================
@@ -1615,15 +1697,15 @@ def convert_pdf(
 
 def build_arg_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
-        description="Convert ETEA Maths MCQ Bank PDF into clean verified JSON for the web app."
+        description="Convert ETEA MCQ Bank PDF (any subject) into clean verified JSON for the web app."
     )
     p.add_argument("input", type=Path, help="Input PDF path (or .txt path with --from-text)")
-    p.add_argument("output", type=Path, help="Output JSON path (e.g., data/class4/ch1.json)")
+    p.add_argument("output", type=Path, help="Output JSON path (e.g., data/class4/maths/ch1.json)")
     p.add_argument(
         "--prefix",
         type=str,
         default=None,
-        help="Question ID prefix (e.g., c4_ch1). Auto-inferred from output path if omitted.",
+        help="Question ID prefix (e.g., c4_maths_ch1). Auto-inferred from output path if omitted.",
     )
     p.add_argument(
         "--engine",
@@ -1644,11 +1726,13 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p.add_argument(
         "--update-manifest",
         action="store_true",
-        help="Also add or update this chapter in data/manifest.json.",
+        help="Also add or update this chapter in data/manifest.json (3-level Class -> Subject -> Chapter).",
     )
     p.add_argument("--manifest", type=Path, default=Path("data/manifest.json"), help="Path to manifest.json")
     p.add_argument("--class-id", type=str, default=None, help="Class ID for manifest (e.g., class4)")
     p.add_argument("--class-name", type=str, default=None, help='Class display name (e.g., "Class 4")')
+    p.add_argument("--subject-id", type=str, default=None, help="Subject ID for manifest (e.g., maths, science)")
+    p.add_argument("--subject-name", type=str, default=None, help='Subject display name (e.g., "Maths", "Science")')
     p.add_argument("--chapter-title", type=str, default=None, help='Chapter title (e.g., "Unit 1: Whole Numbers")')
     return p
 
@@ -1682,16 +1766,19 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         print(f"Wrote {len(records)} MCQs -> {args.output}")
 
         if args.update_manifest:
-            class_id = args.class_id
-            if not class_id:
-                m_cls = re.search(r"(class\d+)", str(args.output), re.IGNORECASE)
-                class_id = m_cls.group(1).lower() if m_cls else "class4"
+            class_id = args.class_id or infer_class_id(args.output)
             class_name = args.class_name or re.sub(r"class(\d+)", r"Class \1", class_id, flags=re.IGNORECASE)
+            subject_id = args.subject_id or infer_subject_id(args.output)
+            subject_name = args.subject_name or SUBJECT_DISPLAY_NAMES.get(
+                subject_id, subject_id.replace("_", " ").title()
+            )
             chapter_title = args.chapter_title or args.output.stem
             update_manifest_file(
                 manifest_path=args.manifest,
                 class_id=class_id,
                 class_name=class_name,
+                subject_id=subject_id,
+                subject_name=subject_name,
                 chapter_id=prefix,
                 chapter_title=chapter_title,
                 chapter_rel_file=str(args.output),

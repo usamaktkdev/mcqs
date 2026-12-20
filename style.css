@@ -206,7 +206,61 @@ button:focus-visible {
   color: var(--amber);
 }
 
-/* ==================== TOP BAR (INNER VIEWS) ==================== */
+/* ==================== BREADCRUMB & TOP BAR (INNER VIEWS) ==================== */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.crumb-link {
+  color: var(--accent);
+  font-weight: 600;
+  padding: 2px 4px;
+  border-radius: 6px;
+  transition: background 120ms ease;
+}
+
+.crumb-link:hover {
+  background: var(--accent-glow);
+}
+
+.crumb-sep {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.crumb-current {
+  color: var(--text-secondary);
+  font-weight: 650;
+}
+
+.subject-badge-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--border-strong);
+  color: var(--accent);
+  font-size: 0.95rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.nav-card-leading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1;
+}
+
 .top-bar {
   display: flex;
   align-items: center;
