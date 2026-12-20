@@ -1,0 +1,2121 @@
+[
+  {
+    "id": "c4_science_ch2_q1",
+    "qNum": 1,
+    "question": "Are the living organisms affected by non-living things?",
+    "options": [
+      "No, living and non-living things never interact",
+      "Yes, living things depend on non-living factors like water, air, light, soil, and temperature",
+      "Only non-living things are affected by animals",
+      "Only in snowy ecosystems"
+    ],
+    "answerIndex": 1,
+    "reason": "Living and non-living components of an environment constantly interact and depend on one another (pp. 20–21, 24)."
+  },
+  {
+    "id": "c4_science_ch2_q2",
+    "qNum": 2,
+    "question": "Regarding the second opening bubble on page 20 ('Are the seeds living things?'), which scientific statement is TRUE?",
+    "options": [
+      "Seeds are living things containing a dormant baby plant that germinates in suitable conditions",
+      "Seeds are non-living rocks",
+      "Seeds become living only after turning into soil",
+      "Seeds are decomposers"
+    ],
+    "answerIndex": 0,
+    "reason": "Seeds are living (dormant embryos) that germinate into new plants when given water, air, and warmth (p. 20; Ch. 1 p. 15)."
+  },
+  {
+    "id": "c4_science_ch2_q3",
+    "qNum": 3,
+    "question": "Why are the habitats of living organisms different from one another?",
+    "options": [
+      "Because all animals live only in oceans",
+      "Because every organism has different needs and abiotic conditions like temperature, water, and soil vary across places",
+      "Because plants cannot grow on land",
+      "Because Earth has only one climate everywhere"
+    ],
+    "answerIndex": 1,
+    "reason": "Different areas have different abiotic conditions (water, temperature, light, soil), supporting different organisms (pp. 20–22)."
+  },
+  {
+    "id": "c4_science_ch2_q4",
+    "qNum": 4,
+    "question": "Which three human actions are explicitly named in the page 20 SLOs as affecting food chains in an ecosystem?",
+    "options": [
+      "Swimming, running, and flying",
+      "Plantation, awareness, and recycling",
+      "Photosynthesis, respiration, and germination",
+      "Urbanization, pollution, and deforestation"
+    ],
+    "answerIndex": 3,
+    "reason": "SLO 10 (p. 20) names urbanization, pollution, and deforestation."
+  },
+  {
+    "id": "c4_science_ch2_q5",
+    "qNum": 5,
+    "question": "Which five ecosystems are listed as examples in the very first SLO on page 20?",
+    "options": [
+      "Forests, ponds, rivers, grasslands, and deserts",
+      "Cities, roads, factories, schools, and parks",
+      "Caves, volcanoes, moons, stars, and clouds",
+      "Only oceans and snow"
+    ],
+    "answerIndex": 0,
+    "reason": "SLO 1 (p. 20): Recognize what is an ecosystem (e.g., forests, ponds, rivers, grasslands, and deserts)."
+  },
+  {
+    "id": "c4_science_ch2_q6",
+    "qNum": 6,
+    "question": "Which of the following is a biotic factor named in SLO 2 on page 20?",
+    "options": [
+      "Light",
+      "Humans",
+      "Temperature",
+      "Soil"
+    ],
+    "answerIndex": 1,
+    "reason": "SLO 2 (p. 20) explicitly names plants, animals, and humans as biotic factors."
+  },
+  {
+    "id": "c4_science_ch2_q7",
+    "qNum": 7,
+    "question": "In Activity 2.1, which set correctly matches the Fish, Ant, and Parrot to their pictured environments?",
+    "options": [
+      "All three live inside a pond",
+      "Fish → tree nest; Ant → pond; Parrot → anthill",
+      "Fish → anthill; Ant → ocean; Parrot → desert",
+      "Fish → pond/water; Ant → anthill/underground nest; Parrot → bird's nest on trees"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 21 states fish lives in water, birds make nests on trees, and ants live underground in nests (Activity 2.1)."
+  },
+  {
+    "id": "c4_science_ch2_q8",
+    "qNum": 8,
+    "question": "From the Activity 2.2 list on page 22, which pair belongs in the 'snow' ecosystem column?",
+    "options": [
+      "Penguin and Polar Bear",
+      "Camel and Snake",
+      "Lotus and Frog",
+      "Lion and Elephant"
+    ],
+    "answerIndex": 0,
+    "reason": "Penguin and Polar Bear from Activity 2.2 (p. 22) live in snowy/polar ecosystems."
+  },
+  {
+    "id": "c4_science_ch2_q9",
+    "qNum": 9,
+    "question": "What is an ecosystem?",
+    "options": [
+      "System of non-living things in an environment.",
+      "Area having a group of living and dead things.",
+      "System of living things in an environment.",
+      "The collection of abiotic and biotic components in an area."
+    ],
+    "answerIndex": 3,
+    "reason": "Exact Exercise Q1.i (p. 29): An ecosystem is the collection of abiotic and biotic components in an area."
+  },
+  {
+    "id": "c4_science_ch2_q10",
+    "qNum": 10,
+    "question": "Which statement accurately defines 'environment' as printed on page 21?",
+    "options": [
+      "Only the plants growing in a forest",
+      "A sum of all living and non-living things around an organism",
+      "Only the water and soil of a desert",
+      "A series of eating and being eaten"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 21 verbatim: 'The environment can be defined as a sum of all living and non-living things around an organism.'"
+  },
+  {
+    "id": "c4_science_ch2_q11",
+    "qNum": 11,
+    "question": "According to page 21, where do tigers live and where do human beings live?",
+    "options": [
+      "Tigers live in water; humans live in tree nests",
+      "Tigers live underground; humans live in ponds",
+      "Tigers live in forests; human beings live in villages and cities",
+      "Both live only in deserts"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 21: Fish lives in water, tiger lives in forest, whereas human beings live in villages and cities."
+  },
+  {
+    "id": "c4_science_ch2_q12",
+    "qNum": 12,
+    "question": "From Activity 2.2, which group of living things belongs in the 'Pond' ecosystem?",
+    "options": [
+      "Camel, Thick Shrubs, Lion",
+      "Tiger, Elephant, Goat",
+      "Polar Bear, Penguin, Antelope",
+      "Lotus, Fish, Frog"
+    ],
+    "answerIndex": 3,
+    "reason": "Lotus (aquatic plant), Fish, and Frog live in a pond ecosystem (pp. 22–23)."
+  },
+  {
+    "id": "c4_science_ch2_q13",
+    "qNum": 13,
+    "question": "Why is 'System of living things in an environment' NOT a complete definition of an ecosystem?",
+    "options": [
+      "Because an ecosystem requires BOTH living (biotic) and non-living (abiotic) components",
+      "Because an ecosystem has no living things",
+      "Because only deserts are ecosystems",
+      "Because animals are abiotic"
+    ],
+    "answerIndex": 0,
+    "reason": "An ecosystem consists of both biotic and abiotic components interacting in an area (pp. 21, 28– 29)."
+  },
+  {
+    "id": "c4_science_ch2_q14",
+    "qNum": 14,
+    "question": "The specific place of living of an organism (such as water for fish or forest for tiger) is called its: (ETEA CT D.I. Khan 2022 #81)",
+    "options": [
+      "Predation",
+      "Habitat",
+      "Consumer",
+      "Decomposer"
+    ],
+    "answerIndex": 1,
+    "reason": "The natural place where an organism lives is its habitat (pp. 20–21, 27; CT D.I. Khan 2022 #81)."
+  },
+  {
+    "id": "c4_science_ch2_q15",
+    "qNum": 15,
+    "question": "What is the name of the largest desert in the world, and in which continent is it located?",
+    "options": [
+      "Thar — Asia",
+      "Cholistan — Europe",
+      "Sahara — Africa",
+      "Thal — Australia"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 21 'For Your Information': The largest desert of the world is 'Sahara' located in Africa."
+  },
+  {
+    "id": "c4_science_ch2_q16",
+    "qNum": 16,
+    "question": "The desert located in Mianwali and Bhakkar in Pakistan is called:",
+    "options": [
+      "Thar",
+      "Sahara",
+      "Cholistan",
+      "Thal"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 21 'For Your Information': The desert located in Mianwali and Bhakkar in Pakistan is called 'Thal'."
+  },
+  {
+    "id": "c4_science_ch2_q17",
+    "qNum": 17,
+    "question": "Which desert is located in the southern parts of Punjab according to page 21?",
+    "options": [
+      "Cholistan",
+      "Thar",
+      "Thal",
+      "Sahara"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 21 'For Your Information': The desert located in southern parts of Punjab is called 'Cholistan'."
+  },
+  {
+    "id": "c4_science_ch2_q18",
+    "qNum": 18,
+    "question": "The desert located in Sindh is called:",
+    "options": [
+      "Thal",
+      "Thar",
+      "Cholistan",
+      "Sahara"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 21 'For Your Information': The desert located in Sindh is called 'Thar'."
+  },
+  {
+    "id": "c4_science_ch2_q19",
+    "qNum": 19,
+    "question": "Which of the following is NOT one of the seven ecosystem types listed on page 21?",
+    "options": [
+      "Forest",
+      "Grassland",
+      "Factory",
+      "Ocean"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 21 lists forest, grassland, ocean, river, pond, snowy areas, and desert."
+  },
+  {
+    "id": "c4_science_ch2_q20",
+    "qNum": 20,
+    "question": "Compare birds and ants in terms of where they build their nests:",
+    "options": [
+      "Neither builds nests",
+      "Birds live underground; ants make nests in ponds",
+      "Both build nests under the ocean",
+      "Birds make nests on trees; ants live underground in nests"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 21: Birds make nests on trees and ants live underground in nests."
+  },
+  {
+    "id": "c4_science_ch2_q21",
+    "qNum": 21,
+    "question": "From Activity 2.2, which animals fit best in the 'Desert' ecosystem?",
+    "options": [
+      "Camel and Snake",
+      "Penguin and Frog",
+      "Polar Bear and Lotus",
+      "Fish and Elephant"
+    ],
+    "answerIndex": 0,
+    "reason": "Camel and Snake (along with hardy desert shrubs) are classic desert organisms in Activity 2.2 (p. 22)."
+  },
+  {
+    "id": "c4_science_ch2_q22",
+    "qNum": 22,
+    "question": "Which of the following is a valid example of an aquatic ecosystem pictured on page 22?",
+    "options": [
+      "Desert",
+      "Ocean",
+      "Grassland",
+      "Forest"
+    ],
+    "answerIndex": 1,
+    "reason": "Ocean and Pond are aquatic ecosystems pictured on p. 22."
+  },
+  {
+    "id": "c4_science_ch2_q23",
+    "qNum": 23,
+    "question": "Which statement about an organism's environment is INCORRECT?",
+    "options": [
+      "It includes both living and non-living things around the organism",
+      "Its living and non-living components interact with each other",
+      "It includes ONLY non-living things",
+      "Every living thing lives in a particular environment"
+    ],
+    "answerIndex": 2,
+    "reason": "Environment is the sum of ALL living and non-living things around an organism (p. 21)."
+  },
+  {
+    "id": "c4_science_ch2_q24",
+    "qNum": 24,
+    "question": "Which pairing of Pakistani desert and location is INCORRECT according to page 21?",
+    "options": [
+      "Thal — Mianwali and Bhakkar",
+      "Cholistan — Southern Punjab",
+      "Thar — Sindh",
+      "Sahara — Northern Balochistan"
+    ],
+    "answerIndex": 3,
+    "reason": "Sahara is in the continent of Africa, not Pakistan (p. 21)."
+  },
+  {
+    "id": "c4_science_ch2_q25",
+    "qNum": 25,
+    "question": "How many ecosystems are pictured in the 'Various ecosystems' grid on page 22?",
+    "options": [
+      "Six",
+      "Four",
+      "Nine",
+      "Twelve"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 22 shows 6 pictures: Snow Region, Grassland, Desert, Pond, Ocean, and Forest."
+  },
+  {
+    "id": "c4_science_ch2_q26",
+    "qNum": 26,
+    "question": "Which three deserts of Pakistan are named in the 'For Your Information' box on page 21?",
+    "options": [
+      "Sahara, Gobi, and Kalahari",
+      "Thal, Cholistan, and Thar",
+      "Thal, Sahara, and Murree",
+      "Cholistan, Kaghan, and Swat"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 21 names Pakistan's Thal, Cholistan, and Thar deserts (alongside Africa's Sahara)."
+  },
+  {
+    "id": "c4_science_ch2_q27",
+    "qNum": 27,
+    "question": "Odd one out from Activity 2.2 — three are animals and one is an aquatic producer plant:",
+    "options": [
+      "Fish",
+      "Frog",
+      "Lotus",
+      "Snake"
+    ],
+    "answerIndex": 2,
+    "reason": "Lotus is an aquatic flowering plant (producer); frog, fish, and snake are animals (pp. 22–23)."
+  },
+  {
+    "id": "c4_science_ch2_q28",
+    "qNum": 28,
+    "question": "Which animal from Activity 2.2 is typically found in forests rather than ponds or snow?",
+    "options": [
+      "Polar Bear",
+      "Penguin",
+      "Fish",
+      "Elephant"
+    ],
+    "answerIndex": 3,
+    "reason": "Elephant (with tiger, deer, thick shrubs) is a forest/woodland animal in Activity 2.2 (p. 22)."
+  },
+  {
+    "id": "c4_science_ch2_q29",
+    "qNum": 29,
+    "question": "All the biotic components are:",
+    "options": [
+      "animals",
+      "producers.",
+      "living things",
+      "non-living things."
+    ],
+    "answerIndex": 2,
+    "reason": "Exact Exercise Q1.ii (p. 29): All biotic components of an ecosystem are living things."
+  },
+  {
+    "id": "c4_science_ch2_q30",
+    "qNum": 30,
+    "question": "Fungus is an example of:",
+    "options": [
+      "producer.",
+      "consumer.",
+      "decomposer.",
+      "none of them."
+    ],
+    "answerIndex": 2,
+    "reason": "Exact Exercise Q1.v (p. 29): Fungus (with bacteria) is a main decomposer (p. 23)."
+  },
+  {
+    "id": "c4_science_ch2_q31",
+    "qNum": 31,
+    "question": "Which option lists THREE biotic components followed by THREE abiotic components of an ecosystem (Exercise Q2.ii)?",
+    "options": [
+      "Plants, animals, bacteria — and — water, light, soil",
+      "Water, air, soil — and — temperature, light, rocks",
+      "Lion, deer, grass — and — fox, owl, rat",
+      "Temperature, wind, rain — and — herbs, shrubs, trees"
+    ],
+    "answerIndex": 0,
+    "reason": "Biotic = living (plants, animals, bacteria); Abiotic = non-living (water, light, soil) (pp. 23, 29)."
+  },
+  {
+    "id": "c4_science_ch2_q32",
+    "qNum": 32,
+    "question": "Into how many groups are biotic components divided on page 23?",
+    "options": [
+      "Two (plants and rocks)",
+      "Three (producers, consumers, and decomposers)",
+      "Five (light, water, air, soil, temperature)",
+      "Four (herbivores, soil, water, sun)"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 23 divides biotic components into 3 groups: Producer, Consumer, and Decomposer."
+  },
+  {
+    "id": "c4_science_ch2_q33",
+    "qNum": 33,
+    "question": "What role do bacteria and fungi play in an ecosystem? (ETEA PST Hazara 2022 #67)",
+    "options": [
+      "They produce food using sunlight",
+      "They hunt live zebras",
+      "They break down dead bodies of plants and animals into simple components",
+      "They create temperature and light"
+    ],
+    "answerIndex": 2,
+    "reason": "Decomposers (bacteria and fungi) break down dead plants and animals into simple components (p. 23)."
+  },
+  {
+    "id": "c4_science_ch2_q34",
+    "qNum": 34,
+    "question": "Which one of the following is NOT an abiotic component of an ecosystem? (ETEA DM 2019 #73 style)",
+    "options": [
+      "Temperature",
+      "Water",
+      "Soil",
+      "Algae"
+    ],
+    "answerIndex": 3,
+    "reason": "Algae are living aquatic producers (biotic), whereas temperature, water, and soil are abiotic (p. 23)."
+  },
+  {
+    "id": "c4_science_ch2_q35",
+    "qNum": 35,
+    "question": "Which list names all FIVE abiotic components printed on page 23?",
+    "options": [
+      "Temperature, air, water, light, and soil",
+      "Herbs, climbers, shrubs, trees, and algae",
+      "Lion, tiger, crocodile, shark, and lizard",
+      "Bacteria, fungi, lotus, rabbit, and goat"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 23 verbatim: Abiotic components include temperature, air, water, light, and soil."
+  },
+  {
+    "id": "c4_science_ch2_q36",
+    "qNum": 36,
+    "question": "Which of the following is an example of an aquatic producer mentioned on page 23? (ETEA PST 2025 #34)",
+    "options": [
+      "Shark",
+      "Algae (and lotus)",
+      "Bacteria",
+      "Crocodile"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 23: Aquatic plants (for example lotus) and algae are producers and major food sources for aquatic animals."
+  },
+  {
+    "id": "c4_science_ch2_q37",
+    "qNum": 37,
+    "question": "Why are green plants (herbs, climbers, shrubs, and trees) called producers? (ETEA DM 2019 #46)",
+    "options": [
+      "Because they break down dead bodies",
+      "Because they eat other animals",
+      "Because they produce food for themselves and animals using absorbed water and sunlight",
+      "Because they are non-living"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 23: Plants produce food for themselves and for animals with the help of absorbed water and sunlight."
+  },
+  {
+    "id": "c4_science_ch2_q38",
+    "qNum": 38,
+    "question": "Living things that cannot make their own food and obtain food from other living things are called:",
+    "options": [
+      "Producers",
+      "Decomposers only",
+      "Abiotic factors",
+      "Consumers"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 23 & Key Point 2 (p. 28): Living things which cannot prepare their own food are consumers; all animals are consumers."
+  },
+  {
+    "id": "c4_science_ch2_q39",
+    "qNum": 39,
+    "question": "Which pair are the main decomposers named on page 23? (ETEA PET Ex-FATA 2021 #82)",
+    "options": [
+      "Bacteria and fungi",
+      "Fungi and lotus",
+      "Bacteria and algae",
+      "Herbs and shrubs"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 23 verbatim: 'Bacteria and fungi are main decomposers.'"
+  },
+  {
+    "id": "c4_science_ch2_q40",
+    "qNum": 40,
+    "question": "All the abiotic components of an ecosystem are:",
+    "options": [
+      "Living things",
+      "Non-living things",
+      "Producers only",
+      "Consumers only"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 23: The non-living components of an ecosystem are called abiotic components."
+  },
+  {
+    "id": "c4_science_ch2_q41",
+    "qNum": 41,
+    "question": "Odd one out — three are producers and one is a decomposer:",
+    "options": [
+      "Lotus",
+      "Algae",
+      "Mushroom (fungus)",
+      "Shrub"
+    ],
+    "answerIndex": 2,
+    "reason": "Mushroom is a fungus (decomposer); lotus, algae, and shrubs are producers (p. 23)."
+  },
+  {
+    "id": "c4_science_ch2_q42",
+    "qNum": 42,
+    "question": "Which one of the following is NOT an abiotic component? (ETEA CT Hazara 2022 #91 pattern)",
+    "options": [
+      "Soil",
+      "Water",
+      "Temperature",
+      "None of the above — all three are abiotic"
+    ],
+    "answerIndex": 3,
+    "reason": "Soil, water, and temperature are all abiotic components listed on p. 23."
+  },
+  {
+    "id": "c4_science_ch2_q43",
+    "qNum": 43,
+    "question": "Which statement about consumers on page 23 is TRUE?",
+    "options": [
+      "All animals are consumers",
+      "Only carnivores are consumers",
+      "Plants are consumers",
+      "Decomposers are non-living"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 23 states explicitly: 'All the animals are consumers.'"
+  },
+  {
+    "id": "c4_science_ch2_q44",
+    "qNum": 44,
+    "question": "On page 23, the 'Consumer' photograph shows a bird catching a fish and a giant panda eating bamboo because:",
+    "options": [
+      "Both animals perform photosynthesis",
+      "Both animals obtain food from other living things",
+      "Both are decomposers",
+      "Both are abiotic factors"
+    ],
+    "answerIndex": 1,
+    "reason": "Consumers depend on plants (panda) or other animals (heron/bird) for food (p. 23)."
+  },
+  {
+    "id": "c4_science_ch2_q45",
+    "qNum": 45,
+    "question": "Which four types of land plants are listed as examples of producers on page 23?",
+    "options": [
+      "Lions, tigers, sharks, and snakes",
+      "Moss, bacteria, fungi, and rocks",
+      "Herbs, climbers, shrubs, and trees",
+      "Water, light, air, and soil"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 23 verbatim: 'All the plants e.g., herbs, climbers, shrubs and trees are producers.'"
+  },
+  {
+    "id": "c4_science_ch2_q46",
+    "qNum": 46,
+    "question": "If all bacteria and fungi (decomposers) suddenly disappeared from a forest, what would happen?",
+    "options": [
+      "The forest would turn into an ocean",
+      "Plants would stop needing sunlight",
+      "Herbivores would turn into abiotic rocks",
+      "Dead bodies of plants and animals would pile up without breaking down into simple components"
+    ],
+    "answerIndex": 3,
+    "reason": "Decomposers break down dead organisms into simple components, recycling nutrients (p. 23)."
+  },
+  {
+    "id": "c4_science_ch2_q47",
+    "qNum": 47,
+    "question": "Which pair consists of ONE biotic component and ONE abiotic component?",
+    "options": [
+      "Algae and Sunlight",
+      "Water and Soil",
+      "Temperature and Air",
+      "Bacteria and Fungi"
+    ],
+    "answerIndex": 0,
+    "reason": "Algae is biotic (producer); sunlight is abiotic (p. 23)."
+  },
+  {
+    "id": "c4_science_ch2_q48",
+    "qNum": 48,
+    "question": "In Activity 2.3, how do abiotic and biotic components interact in the pictured pond ecosystem?",
+    "options": [
+      "Abiotic factors eat biotic factors",
+      "Plants use water, sunlight, and CO₂ to make food; animals drink water and breathe air",
+      "Animals turn rocks into sunlight",
+      "They never interact"
+    ],
+    "answerIndex": 1,
+    "reason": "Biotic organisms rely on abiotic water, air, sunlight, and soil to survive and sustain the ecosystem (p. 24)."
+  },
+  {
+    "id": "c4_science_ch2_q49",
+    "qNum": 49,
+    "question": "If the number of aquatic producers increases in a pond beyond the limit, fish and other living things die due to lack of oxygen. Why?",
+    "options": [
+      "Fish stop needing oxygen when plants grow",
+      "Producers drink all the water out of the pond",
+      "Excess producers block sunlight and, as they die and decay, decomposers use up dissolved oxygen in the water",
+      "Producers eat all the fish directly"
+    ],
+    "answerIndex": 2,
+    "reason": "Overgrowth (algal bloom) blocks light and decaying biomass causes oxygen depletion, suffocating fish (p. 24)."
+  },
+  {
+    "id": "c4_science_ch2_q50",
+    "qNum": 50,
+    "question": "Looking at the Activity 2.3 ecosystem illustration on page 24, which pair correctly lists one abiotic and one biotic component shown?",
+    "options": [
+      "Sunlight (biotic) and Soil (biotic)",
+      "Fish (abiotic) and Frog (biotic)",
+      "Bird (abiotic) and Plant (biotic)",
+      "Water (abiotic) and Deer (biotic)"
+    ],
+    "answerIndex": 3,
+    "reason": "Water is abiotic; deer, fish, frogs, birds, and plants are biotic (pp. 23–24)."
+  },
+  {
+    "id": "c4_science_ch2_q51",
+    "qNum": 51,
+    "question": "What happens to an ecosystem when any one of its components increases or decreases beyond a sustainable limit?",
+    "options": [
+      "It becomes unbalanced and harms other organisms",
+      "It automatically becomes stronger",
+      "Abiotic factors disappear",
+      "All carnivores become producers"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Point 3 (p. 28): Any activity affecting any component of an ecosystem may make it unbalanced."
+  },
+  {
+    "id": "c4_science_ch2_q52",
+    "qNum": 52,
+    "question": "Corals live underwater in colonies called ______, and are also known as ______.",
+    "options": [
+      "anthills; deserts of the sea",
+      "coral reefs; rainforests of the ocean",
+      "food chains; gardens of the land",
+      "producers; stones of the river"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 24 Interesting Information: Corals form coral reefs and are called 'rainforests of the ocean'."
+  },
+  {
+    "id": "c4_science_ch2_q53",
+    "qNum": 53,
+    "question": "Corals look like stones, but what are they actually?",
+    "options": [
+      "Abiotic rocks",
+      "Non-flowering trees",
+      "Animals",
+      "Fungi"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 24 verbatim: 'They look like stones but actually these are animals.'"
+  },
+  {
+    "id": "c4_science_ch2_q54",
+    "qNum": 54,
+    "question": "What is the main source of energy in an ecosystem according to page 24?",
+    "options": [
+      "The Moon",
+      "Soil",
+      "Wind",
+      "The Sun"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 24 verbatim: 'The Sun is the main source of energy in an ecosystem.'"
+  },
+  {
+    "id": "c4_science_ch2_q55",
+    "qNum": 55,
+    "question": "In a balanced ecosystem, plants produce ______ used by animals in respiration, and animals produce ______ used by plants to make food.",
+    "options": [
+      "oxygen; carbon dioxide",
+      "carbon dioxide; oxygen",
+      "nitrogen; water",
+      "soil; sunlight"
+    ],
+    "answerIndex": 0,
+    "reason": "Plants release O₂ for animal respiration; animals release CO₂ for plant food-making (p. 24)."
+  },
+  {
+    "id": "c4_science_ch2_q56",
+    "qNum": 56,
+    "question": "A self-sustaining and durable ecosystem in which plants and animals support one another's gas and food needs is called a:",
+    "options": [
+      "Unbalanced ecosystem",
+      "Balanced ecosystem",
+      "Dead zone",
+      "Artificial factory"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 24 verbatim: 'Such self-sustaining and durable ecosystem is called balanced ecosystem.'"
+  },
+  {
+    "id": "c4_science_ch2_q57",
+    "qNum": 57,
+    "question": "How do living things in an ecosystem relate to each other? (ETEA PST Peshawar 2025 #69 pattern)",
+    "options": [
+      "They are completely independent",
+      "They never interact",
+      "They are essential for one another and affect each other's lives",
+      "They only compete for sunlight"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 24 verbatim: 'All the living things are essential for one another. They affect the lives of one another.'"
+  },
+  {
+    "id": "c4_science_ch2_q58",
+    "qNum": 58,
+    "question": "A pond becomes choked with a thick green layer of overgrown algae. Which gas drops dangerously low for the fish?",
+    "options": [
+      "Nitrogen",
+      "Carbon monoxide",
+      "Helium",
+      "Dissolved oxygen"
+    ],
+    "answerIndex": 3,
+    "reason": "Overgrowth of aquatic producers leads to lack of oxygen for fish (p. 24 Point to Ponder!)."
+  },
+  {
+    "id": "c4_science_ch2_q59",
+    "qNum": 59,
+    "question": "Which three inputs do plants use to make food according to page 24?",
+    "options": [
+      "Sunlight, carbon dioxide, and water",
+      "Oxygen, meat, and rocks",
+      "Moonlight, sand, and salt",
+      "Soil, wind, and fungi"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 24: Plants make food with the help of sunlight, carbon dioxide, and water."
+  },
+  {
+    "id": "c4_science_ch2_q60",
+    "qNum": 60,
+    "question": "Which statement about corals is FALSE?",
+    "options": [
+      "Corals are part of an undersea ecosystem",
+      "Corals are non-living stones",
+      "Corals are called rainforests of the ocean",
+      "Corals live in colonies called coral reefs"
+    ],
+    "answerIndex": 1,
+    "reason": "Corals look like stones, but they are actually living animals (p. 24)."
+  },
+  {
+    "id": "c4_science_ch2_q61",
+    "qNum": 61,
+    "question": "Which two processes keep oxygen and carbon dioxide balanced between plants and animals?",
+    "options": [
+      "Freezing and melting",
+      "Hunting and deforestation",
+      "Food-making (photosynthesis) by plants and respiration by animals",
+      "Erosion and road building"
+    ],
+    "answerIndex": 2,
+    "reason": "Plants consume CO₂ and release O₂ ; animals consume O₂ and release CO₂ (p. 24)."
+  },
+  {
+    "id": "c4_science_ch2_q62",
+    "qNum": 62,
+    "question": "Without sunlight entering an ecosystem, which group would be unable to make food first?",
+    "options": [
+      "Sand grains",
+      "Abiotic rocks",
+      "Water molecules",
+      "Producers (plants and algae)"
+    ],
+    "answerIndex": 3,
+    "reason": "Producers require sunlight (plus CO and water) 2 to make food (pp. 23–24)."
+  },
+  {
+    "id": "c4_science_ch2_q63",
+    "qNum": 63,
+    "question": "When observing an ecosystem near your school (Activity 2.4, p. 25), which group correctly matches Abiotic, Producer, Herbivore, and Carnivore?",
+    "options": [
+      "Soil, Grass, Goat, Cat",
+      "Goat, Grass, Cat, Soil",
+      "Cat, Soil, Grass, Goat",
+      "Grass, Cat, Soil, Goat"
+    ],
+    "answerIndex": 0,
+    "reason": "Soil = abiotic, Grass = producer, Goat = herbivore, Cat = carnivore (pp. 23–25)."
+  },
+  {
+    "id": "c4_science_ch2_q64",
+    "qNum": 64,
+    "question": "Activity 2.4 asks you to identify five items in a nearby ecosystem. Which of the following is NOT one of those five listed items?",
+    "options": [
+      "Abiotic Components",
+      "Decomposers",
+      "Herbivores",
+      "Producers"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 2.4 lists: (i) Abiotic, (ii) Biotic, (iii) Producers, (iv) Herbivores, (v) Carnivores (p. 25)."
+  },
+  {
+    "id": "c4_science_ch2_q65",
+    "qNum": 65,
+    "question": "Animals which eat plants are called herbivores. Which list gives the four textbook examples on page 24? (ETEA PST 2025 #61)",
+    "options": [
+      "Man, bear, birds, and crow",
+      "Lion, tiger, crocodile, and shark",
+      "Rabbit, goat, deer, and cow",
+      "Snake, frog, owl, and eagle"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 24 verbatim examples of herbivores: rabbit, goat, deer, and cow."
+  },
+  {
+    "id": "c4_science_ch2_q66",
+    "qNum": 66,
+    "question": "Animals which eat other animals are called carnivores. Which list gives the four textbook examples on page 24?",
+    "options": [
+      "Rabbit, goat, deer, and cow",
+      "Horse, cow, giraffe, and goat",
+      "Man, bear, birds, and crow",
+      "Lion, tiger, crocodile, and shark"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 24 verbatim examples of carnivores: lion, tiger, crocodile, and shark."
+  },
+  {
+    "id": "c4_science_ch2_q67",
+    "qNum": 67,
+    "question": "Animals which eat BOTH plants and animals are called omnivores. Which examples are given in the text on page 25? (ETEA DM CBT 2025 #12)",
+    "options": [
+      "Man, bear, birds, and crow",
+      "Lion, tiger, and shark",
+      "Cow, deer, and rabbit",
+      "Spider, eagle, and crocodile"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 25 verbatim: 'for example man, bear, birds and crow, etc.'"
+  },
+  {
+    "id": "c4_science_ch2_q68",
+    "qNum": 68,
+    "question": "In the Carnivores–Omnivore–Herbivores Venn diagram on page 25, which animals appear in the Omnivore centre?",
+    "options": [
+      "Tiger, eagle, crocodile, shark, and spider",
+      "Human, squirrel, bear, crow, fox, and hen",
+      "Horse, cow, giraffe, goat, and rabbit",
+      "Only lion and deer"
+    ],
+    "answerIndex": 1,
+    "reason": "The p. 25 Venn diagram centre shows human/boy, squirrel, bear, crow, fox, and hen."
+  },
+  {
+    "id": "c4_science_ch2_q69",
+    "qNum": 69,
+    "question": "Odd one out based on the page 25 Venn diagram — three are in the Carnivores circle and one is in the Herbivores circle:",
+    "options": [
+      "Tiger",
+      "Crocodile",
+      "Giraffe",
+      "Spider"
+    ],
+    "answerIndex": 2,
+    "reason": "Giraffe is in the Herbivores circle; tiger, crocodile, and spider are in Carnivores (p. 25)."
+  },
+  {
+    "id": "c4_science_ch2_q70",
+    "qNum": 70,
+    "question": "Which animal is placed in the Herbivores circle on page 25?",
+    "options": [
+      "Eagle",
+      "Shark",
+      "Fox",
+      "Horse"
+    ],
+    "answerIndex": 3,
+    "reason": "Horse (with cow, giraffe, goat, rabbit) is in the Herbivores circle on p. 25."
+  },
+  {
+    "id": "c4_science_ch2_q71",
+    "qNum": 71,
+    "question": "Which one of the following is a carnivore, NOT a herbivore?",
+    "options": [
+      "Crocodile",
+      "Deer",
+      "Rabbit",
+      "Cow"
+    ],
+    "answerIndex": 0,
+    "reason": "Crocodile is a carnivore; rabbit, deer, and cow are herbivores (p. 24)."
+  },
+  {
+    "id": "c4_science_ch2_q72",
+    "qNum": 72,
+    "question": "In the page 25 Venn diagram, the spider and the eagle are both placed under:",
+    "options": [
+      "Herbivores",
+      "Carnivores",
+      "Omnivores",
+      "Producers"
+    ],
+    "answerIndex": 1,
+    "reason": "Tiger, eagle, crocodile, shark, and spider sit in the Carnivores circle (p. 25)."
+  },
+  {
+    "id": "c4_science_ch2_q73",
+    "qNum": 73,
+    "question": "A bear eats berries as well as fish. Therefore, a bear is classified as a(n):",
+    "options": [
+      "Producer",
+      "Herbivore",
+      "Omnivore",
+      "Carnivore"
+    ],
+    "answerIndex": 2,
+    "reason": "Eating both plants and animals makes the bear an omnivore (p. 25)."
+  },
+  {
+    "id": "c4_science_ch2_q74",
+    "qNum": 74,
+    "question": "Which set of animals from the page 25 Venn diagram contains ONLY herbivores?",
+    "options": [
+      "Lion, bear, cow, eagle, fox",
+      "Tiger, eagle, crocodile, shark, spider",
+      "Human, squirrel, bear, crow, fox, hen",
+      "Horse, cow, giraffe, goat, rabbit"
+    ],
+    "answerIndex": 3,
+    "reason": "The right circle (Herbivores) on p. 25 contains horse, cow, giraffe, goat, and rabbit."
+  },
+  {
+    "id": "c4_science_ch2_q75",
+    "qNum": 75,
+    "question": "In the page 25 Venn diagram, which animal is placed in the Omnivore centre alongside bear and human?",
+    "options": [
+      "Fox",
+      "Tiger",
+      "Shark",
+      "Giraffe"
+    ],
+    "answerIndex": 0,
+    "reason": "Fox (along with human, squirrel, bear, crow, and hen) sits in the Omnivore centre (p. 25)."
+  },
+  {
+    "id": "c4_science_ch2_q76",
+    "qNum": 76,
+    "question": "A crow eats grains as well as small insects and scraps of meat. It belongs to the same feeding group as:",
+    "options": [
+      "Lion and shark (carnivores)",
+      "Man and bear (omnivores)",
+      "Cow and deer (herbivores)",
+      "Bacteria and fungi (decomposers)"
+    ],
+    "answerIndex": 1,
+    "reason": "Crow, man, and bear are all omnivores (p. 25)."
+  },
+  {
+    "id": "c4_science_ch2_q77",
+    "qNum": 77,
+    "question": "Which sequence correctly completes the second food chain pictured in Activity 2.5?",
+    "options": [
+      "Grass → Eagle → Snake → Frog",
+      "Lion → Fox → Rabbit → Carrot",
+      "Carrot → Rabbit → Fox → Lion",
+      "Owl → Rat → Bush"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 2.5 Chain 2 (p. 26) shows Carrot → Rabbit → Fox → Lion."
+  },
+  {
+    "id": "c4_science_ch2_q78",
+    "qNum": 78,
+    "question": "Food chain:",
+    "options": [
+      "begins at a producer.",
+      "begins at a consumer.",
+      "begins at a decomposer.",
+      "ends at producer."
+    ],
+    "answerIndex": 0,
+    "reason": "Exact Exercise Q1.iii (p. 29) & Key Point 7 (p. 28): Every food chain begins at a producer."
+  },
+  {
+    "id": "c4_science_ch2_q79",
+    "qNum": 79,
+    "question": "Which option shows a valid simple food chain starting with a producer and ending with a carnivore (Exercise Q2.iii)?",
+    "options": [
+      "Snake → Frog → Grasshopper → Grass",
+      "Owl → Rat → Grasshopper → Plant",
+      "Lion → Deer → Grass",
+      "Plant → Grasshopper → Rat → Owl"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 25 textbook food chain: Plant → Grasshopper → Rat → Owl."
+  },
+  {
+    "id": "c4_science_ch2_q80",
+    "qNum": 80,
+    "question": "Which sequence correctly completes the third (five-organism) food chain in Activity 2.5?",
+    "options": [
+      "Grass → Grasshopper → Frog → Snake → Eagle",
+      "Grass → Snake → Frog → Eagle → Grasshopper",
+      "Eagle → Snake → Frog → Grasshopper → Grass",
+      "Frog → Grass → Snake → Eagle → Grasshopper"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 2.5 Chain 3 (p. 26): Grass → Grasshopper → Frog → Snake → Eagle."
+  },
+  {
+    "id": "c4_science_ch2_q81",
+    "qNum": 81,
+    "question": "According to Key Point 7, every food chain begins at a ______ and ends at a(n) ______.",
+    "options": [
+      "consumer; plant",
+      "producer; animal",
+      "decomposer; sun",
+      "carnivore; herbivore"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 7 (p. 28) verbatim: 'Every food chain begins at a producer and ends at an animal.'"
+  },
+  {
+    "id": "c4_science_ch2_q82",
+    "qNum": 82,
+    "question": "In the page 25 food chain (Plant → Grasshopper → Rat → Owl), which organism is the prey of the owl?",
+    "options": [
+      "Plant",
+      "Grasshopper",
+      "Rat",
+      "Sun"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 25 verbatim: 'The rat becomes a prey of owl.'"
+  },
+  {
+    "id": "c4_science_ch2_q83",
+    "qNum": 83,
+    "question": "The series of eating and being eaten in an ecosystem is called a:",
+    "options": [
+      "Pollution",
+      "Coral reef",
+      "Habitat",
+      "Food chain"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 25 verbatim: 'The series of eating and being eaten in an ecosystem is called food chain.'"
+  },
+  {
+    "id": "c4_science_ch2_q84",
+    "qNum": 84,
+    "question": "According to page 26, a food chain consists of how many main links?",
+    "options": [
+      "Three",
+      "Two",
+      "Five",
+      "Seven"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 26 verbatim: 'A food chain consists of three links' (producer, herbivore, carnivore)."
+  },
+  {
+    "id": "c4_science_ch2_q85",
+    "qNum": 85,
+    "question": "In any food chain, what is the FIRST living thing (Link 1) according to page 26?",
+    "options": [
+      "A carnivore (e.g., lion)",
+      "A producer (e.g., plant and algae)",
+      "A herbivore (e.g., zebra)",
+      "A predator (e.g., shark)"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 26 Link 1: In any food chain the first living thing is a producer (for example plant and algae)."
+  },
+  {
+    "id": "c4_science_ch2_q86",
+    "qNum": 86,
+    "question": "Rat, zebra, and goat (herbivores) occupy which main link of a food chain? (ETEA PST 2025 #27 & #36)",
+    "options": [
+      "First link",
+      "Third link",
+      "Second link",
+      "Fourth link"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 26 Link 2: The second main link is herbivores, for example rat, zebra, and goat."
+  },
+  {
+    "id": "c4_science_ch2_q87",
+    "qNum": 87,
+    "question": "Lion, fox, and snake (carnivores) occupy which main link of a food chain?",
+    "options": [
+      "First link",
+      "Second link",
+      "Zero link",
+      "Third link"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 26 Link 3: The third main link is carnivores, for example lion, fox, and snake."
+  },
+  {
+    "id": "c4_science_ch2_q88",
+    "qNum": 88,
+    "question": "In Activity 2.5 Chain 1 (Bush/Plant → Mouse/Rat → Owl), which organism is the producer?",
+    "options": [
+      "Bush/Plant",
+      "Mouse/Rat",
+      "Owl",
+      "Both Rat and Owl"
+    ],
+    "answerIndex": 0,
+    "reason": "The green plant/bush is the producer at the start of the food chain (p. 26)."
+  },
+  {
+    "id": "c4_science_ch2_q89",
+    "qNum": 89,
+    "question": "Which statement about food chains is FALSE?",
+    "options": [
+      "Every food chain begins with a producer",
+      "A food chain begins with a lion and ends with grass",
+      "Carnivores may eat herbivores or other carnivores",
+      "Herbivores eat producers"
+    ],
+    "answerIndex": 1,
+    "reason": "Food chains always start with producers (plants/algae), never with a carnivore (pp. 25–26, 29)."
+  },
+  {
+    "id": "c4_science_ch2_q90",
+    "qNum": 90,
+    "question": "In the chain Plant → Grasshopper → Rat → Owl, what would likely happen first if all grasshoppers were wiped out?",
+    "options": [
+      "Plants would start eating owls",
+      "Owls would become producers",
+      "Rats would lose a food source and plants would face less grazing",
+      "Grasshoppers would grow back from stones"
+    ],
+    "answerIndex": 2,
+    "reason": "Removing a link disrupts the food chain: prey above (rat) loses food while producer below is eaten less (pp. 25, 28)."
+  },
+  {
+    "id": "c4_science_ch2_q91",
+    "qNum": 91,
+    "question": "In ETEA past papers (CT Bannu 2022 #92), animals that feed directly on plants (Link 2) are also called:",
+    "options": [
+      "Producers",
+      "Abiotic factors",
+      "Decomposers",
+      "Primary consumers"
+    ],
+    "answerIndex": 3,
+    "reason": "Herbivores feeding directly on producers are primary consumers (pp. 24, 26; CT Bannu 2022 #92)."
+  },
+  {
+    "id": "c4_science_ch2_q92",
+    "qNum": 92,
+    "question": "In Activity 2.5 Chain 3 (Grass → Grasshopper → Frog → Snake → Eagle), which organism is at the very top (final consumer)?",
+    "options": [
+      "Eagle",
+      "Frog",
+      "Snake",
+      "Grass"
+    ],
+    "answerIndex": 0,
+    "reason": "The eagle is the top predator at the end of the 5-organism chain on p. 26."
+  },
+  {
+    "id": "c4_science_ch2_q93",
+    "qNum": 93,
+    "question": "In Activity 2.5 Chain 3 (Grass → Grasshopper → Frog → Snake → Eagle), the snake eats the ______ and is eaten by the ______.",
+    "options": [
+      "eagle; frog",
+      "frog; eagle",
+      "grass; grasshopper",
+      "grasshopper; grass"
+    ],
+    "answerIndex": 1,
+    "reason": "Arrows point from food to eater: Frog → Snake → Eagle (p. 26)."
+  },
+  {
+    "id": "c4_science_ch2_q94",
+    "qNum": 94,
+    "question": "What do the arrows (→) in a food chain diagram represent?",
+    "options": [
+      "The size of the animals from biggest to smallest",
+      "The direction of wind",
+      "The direction of food/energy flow from the organism being eaten to the organism that eats it",
+      "The speed of running"
+    ],
+    "answerIndex": 2,
+    "reason": "In Plant → Grasshopper → Rat → Owl, arrows point from food to eater (pp. 25–26)."
+  },
+  {
+    "id": "c4_science_ch2_q95",
+    "qNum": 95,
+    "question": "Which organism CANNOT occupy the first link of a food chain?",
+    "options": [
+      "Algae",
+      "Grass",
+      "Lotus",
+      "Grasshopper"
+    ],
+    "answerIndex": 3,
+    "reason": "Grasshopper is a herbivore (consumer); Link 1 must always be a producer like algae, grass, or lotus (pp. 23, 26)."
+  },
+  {
+    "id": "c4_science_ch2_q96",
+    "qNum": 96,
+    "question": "If the food resources are increased, what will be the effect on the population of predators (Exercise Q2.iv, p. 30)?",
+    "options": [
+      "Predator population will increase because more prey/food is available",
+      "Predator population will drop to zero immediately",
+      "Predators will turn into plants",
+      "There is never any effect"
+    ],
+    "answerIndex": 0,
+    "reason": "More food resources support more prey, which allows predator populations to grow (p. 30)."
+  },
+  {
+    "id": "c4_science_ch2_q97",
+    "qNum": 97,
+    "question": "Conversely, if food resources and prey sharply decline in an area, what happens to the predator population?",
+    "options": [
+      "It doubles automatically",
+      "It decreases due to starvation and competition",
+      "Predators stop needing food",
+      "Prey become predators"
+    ],
+    "answerIndex": 1,
+    "reason": "Limited food restricts how many predators an ecosystem can support (pp. 27, 30)."
+  },
+  {
+    "id": "c4_science_ch2_q98",
+    "qNum": 98,
+    "question": "The animal which eats by killing another living thing is called a:",
+    "options": [
+      "Prey",
+      "Producer",
+      "Predator",
+      "Decomposer"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 26 & Key Point 8 (p. 28): The animal which eats by killing another living thing is a predator."
+  },
+  {
+    "id": "c4_science_ch2_q99",
+    "qNum": 99,
+    "question": "The living thing which is killed and eaten by a predator is called a:",
+    "options": [
+      "Predator",
+      "Coral",
+      "Habitat",
+      "Prey"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 26 & Key Point 9 (p. 28): An organism killed and eaten by a predator is called prey."
+  },
+  {
+    "id": "c4_science_ch2_q100",
+    "qNum": 100,
+    "question": "The interaction between a predator and its prey is called: (ETEA PST Bannu Kohat 2022 #68)",
+    "options": [
+      "Predation",
+      "Photosynthesis",
+      "Germination",
+      "Pollination"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 26 & Key Point 10 (p. 28): The interaction between predator and prey is called predation."
+  },
+  {
+    "id": "c4_science_ch2_q101",
+    "qNum": 101,
+    "question": "Which list gives the four textbook predator examples printed on page 26?",
+    "options": [
+      "Zebra, deer, rat, and fish",
+      "Lion, tiger, shark, and lizard",
+      "Rabbit, goat, cow, and horse",
+      "Bacteria, fungi, lotus, and algae"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 26 verbatim predator examples: lion, tiger, shark, and lizard."
+  },
+  {
+    "id": "c4_science_ch2_q102",
+    "qNum": 102,
+    "question": "Which list gives the four textbook prey examples printed on page 26?",
+    "options": [
+      "Lion, tiger, shark, and lizard",
+      "Fox, snake, eagle, and owl",
+      "Zebra, deer, rat, and fish",
+      "Pine, fern, moss, and juniper"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 26 verbatim prey examples: zebra, deer, rat, and fish."
+  },
+  {
+    "id": "c4_science_ch2_q103",
+    "qNum": 103,
+    "question": "When a lion kills and eats a deer, the lion is the ______ and the deer is the ______.",
+    "options": [
+      "prey; predator",
+      "herbivore; carnivore",
+      "producer; decomposer",
+      "predator; prey"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 26: Deer is killed and eaten by lion; lion = predator, deer = prey."
+  },
+  {
+    "id": "c4_science_ch2_q104",
+    "qNum": 104,
+    "question": "Page 26 writes 'goat is predator and grass is its prey'. What is the accurate ecological note?",
+    "options": [
+      "Ecologically goat eating grass is herbivory/grazing, though this textbook extends predator/prey wording to goat and grass",
+      "Grass kills and eats goats",
+      "Goats are carnivores",
+      "Grass is an animal"
+    ],
+    "answerIndex": 0,
+    "reason": "Flagged : p. 26 extends predator/prey to goat and grass; standard ecology calls it herbivory."
+  },
+  {
+    "id": "c4_science_ch2_q105",
+    "qNum": 105,
+    "question": "Can a single animal like a rat or frog be BOTH a predator and a prey in the same food chain?",
+    "options": [
+      "No, an animal can only ever be prey",
+      "Yes — e.g., a rat eats grasshoppers (predator) and is eaten by an owl (prey)",
+      "No, only plants can be both",
+      "Only in snowy ecosystems"
+    ],
+    "answerIndex": 1,
+    "reason": "In Plant → Grasshopper → Rat → Owl (p. 25), the rat preys on grasshoppers and is prey to the owl."
+  },
+  {
+    "id": "c4_science_ch2_q106",
+    "qNum": 106,
+    "question": "Odd one out — three are listed as predators on page 26 and one is listed as prey:",
+    "options": [
+      "Lion",
+      "Tiger",
+      "Zebra",
+      "Shark"
+    ],
+    "answerIndex": 2,
+    "reason": "Zebra is listed under prey; lion, tiger, shark, and lizard are listed under predators (p. 26)."
+  },
+  {
+    "id": "c4_science_ch2_q107",
+    "qNum": 107,
+    "question": "A lizard catches and eats an insect on a wall. In this interaction, the lizard is the:",
+    "options": [
+      "Decomposer",
+      "Prey",
+      "Producer",
+      "Predator"
+    ],
+    "answerIndex": 3,
+    "reason": "Lizard is listed as a predator on p. 26; killing and eating the insect is predation."
+  },
+  {
+    "id": "c4_science_ch2_q108",
+    "qNum": 108,
+    "question": "The animals which live in grasslands must be very alert and fast runners to survive. Why?",
+    "options": [
+      "Open grasslands have few hiding places, so prey must spot fast predators early and outrun them",
+      "Grasslands are completely underwater",
+      "Grasslands have no predators at all",
+      "Grassland animals cannot see"
+    ],
+    "answerIndex": 0,
+    "reason": "Open grasslands offer little cover, so alertness and speed are vital to escape predators (p. 27)."
+  },
+  {
+    "id": "c4_science_ch2_q109",
+    "qNum": 109,
+    "question": "What is the relationship between biodiversity and competition among living things in a balanced ecosystem (Exercise Q3, p. 30)?",
+    "options": [
+      "Higher biodiversity eliminates all need for food",
+      "Limited resources cause competition among diverse species, which naturally keeps populations balanced",
+      "Competition destroys all abiotic factors",
+      "Biodiversity and competition are unrelated"
+    ],
+    "answerIndex": 1,
+    "reason": "Competition for limited food and space regulates populations and maintains balance across diverse species (pp. 27, 30)."
+  },
+  {
+    "id": "c4_science_ch2_q110",
+    "qNum": 110,
+    "question": "Which adaptation is MOST helpful for a deer or antelope surviving in an open grassland?",
+    "options": [
+      "Gills for breathing underwater",
+      "Thick polar blubber for ice",
+      "Sharp senses (alertness) and fast running speed",
+      "Slow movement like a snail"
+    ],
+    "answerIndex": 2,
+    "reason": "Alertness and speed allow grassland herbivores to detect and flee predators (p. 27)."
+  },
+  {
+    "id": "c4_science_ch2_q111",
+    "qNum": 111,
+    "question": "Why do living things in an ecosystem compete with one another?",
+    "options": [
+      "Because resources are infinite",
+      "Because sunlight never reaches Earth",
+      "Because animals enjoy fighting without reason",
+      "Because food and space (place) in any area are limited"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 27 & Key Point 11 (p. 28): Every area provides food and place to a limited number of living things."
+  },
+  {
+    "id": "c4_science_ch2_q112",
+    "qNum": 112,
+    "question": "According to page 27, which two limited resources compel living things in an ecosystem to compete?",
+    "options": [
+      "Food and place (space)",
+      "Rocks and roads",
+      "Factories and cities",
+      "Lights and bottles"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 27 verbatim: 'The limited resources in an ecosystem compel the living things to compete for food and place.'"
+  },
+  {
+    "id": "c4_science_ch2_q113",
+    "qNum": 113,
+    "question": "In a grassland ecosystem, all herbivores compete primarily for:",
+    "options": [
+      "Fish",
+      "Grass",
+      "Coral reefs",
+      "Snow"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 27 verbatim: 'For example, in the grassland all the herbivores compete for grass.'"
+  },
+  {
+    "id": "c4_science_ch2_q114",
+    "qNum": 114,
+    "question": "The maximum number of organisms (such as cattle) that a grassland can sustainably support is called its:",
+    "options": [
+      "Photosynthesis",
+      "Predation rate",
+      "Carrying capacity",
+      "Decomposition"
+    ],
+    "answerIndex": 2,
+    "reason": "Standard ecology linked to p. 27 ('limited number of living things') and PST Mardan 2025 #92: Carrying capacity."
+  },
+  {
+    "id": "c4_science_ch2_q115",
+    "qNum": 115,
+    "question": "The 'Competition' photograph on page 27 shows two horned herbivores locking horns to illustrate:",
+    "options": [
+      "Tree plantation",
+      "Predation between lion and deer",
+      "Decomposers breaking down soil",
+      "Competition for limited resources (food/space)"
+    ],
+    "answerIndex": 3,
+    "reason": "The p. 27 figure captioned 'Competition' shows two herbivores competing."
+  },
+  {
+    "id": "c4_science_ch2_q116",
+    "qNum": 116,
+    "question": "Which statement about resources in an ecosystem is TRUE?",
+    "options": [
+      "An area can provide food and place only to a limited number of organisms",
+      "An area can support an unlimited number of organisms",
+      "Only carnivores compete for resources",
+      "Grasslands have no competition"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Point 11 (p. 28): An area can provide food and place to a limited number of organisms."
+  },
+  {
+    "id": "c4_science_ch2_q117",
+    "qNum": 117,
+    "question": "Why is speed equally important for BOTH predators (lions) and prey (deer/antelope) in grasslands?",
+    "options": [
+      "Both use speed to fly",
+      "Predators need speed to catch prey; prey need speed to escape predators",
+      "Both use speed to swim",
+      "Speed helps them make their own food"
+    ],
+    "answerIndex": 1,
+    "reason": "In open grasslands, survival depends on speed and alertness for both hunter and hunted (p. 27)."
+  },
+  {
+    "id": "c4_science_ch2_q118",
+    "qNum": 118,
+    "question": "If a drought cuts the amount of grass in a grassland by half, competition among goats, sheep, and deer will:",
+    "options": [
+      "Decrease to zero",
+      "Turn herbivores into producers",
+      "Increase sharply",
+      "Have no effect"
+    ],
+    "answerIndex": 2,
+    "reason": "Scarcer food intensifies competition among herbivores sharing that resource (p. 27)."
+  },
+  {
+    "id": "c4_science_ch2_q119",
+    "qNum": 119,
+    "question": "Two species of herbivores living in the same grassland and eating the same grass are most likely to:",
+    "options": [
+      "Decompose dead wood",
+      "Produce oxygen for each other",
+      "Form a coral reef",
+      "Compete with each other for food and space"
+    ],
+    "answerIndex": 3,
+    "reason": "Organisms sharing limited food and space compete (p. 27)."
+  },
+  {
+    "id": "c4_science_ch2_q120",
+    "qNum": 120,
+    "question": "Which situation is the BEST example of competition in an ecosystem?",
+    "options": [
+      "Deer and goats trying to graze on the same small patch of grass",
+      "Sunlight shining on a rock",
+      "A tree dropping dead leaves",
+      "Rain falling into a river"
+    ],
+    "answerIndex": 0,
+    "reason": "Competition occurs when organisms vie for the same limited food or space (p. 27)."
+  },
+  {
+    "id": "c4_science_ch2_q121",
+    "qNum": 121,
+    "question": "What are the three actions humans are taking to save the ecosystem listed on page 27?",
+    "options": [
+      "Cutting forests, building factories, and unnecessary hunting",
+      "Creating wildlife parks, planting trees/artificial forests, and creating awareness",
+      "Polluting rivers, burning fuel, and hunting wildlife",
+      "Removing all herbivores from grasslands"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 27 lists 3 conservation actions: wildlife parks (Margalla National Park), tree plantation/artificial forests, and awareness."
+  },
+  {
+    "id": "c4_science_ch2_q122",
+    "qNum": 122,
+    "question": "For the conservation of ecosystem:",
+    "options": [
+      "forests are being cut.",
+      "roads are being built.",
+      "tree plantation is being done.",
+      "factories are being installed."
+    ],
+    "answerIndex": 2,
+    "reason": "Exact Exercise Q1.iv (p. 29): Tree plantation is done to conserve ecosystems."
+  },
+  {
+    "id": "c4_science_ch2_q123",
+    "qNum": 123,
+    "question": "Which pair lists two human activities that negatively affect ecosystems?",
+    "options": [
+      "Environmental awareness and saving water",
+      "Tree plantation and creating wildlife parks",
+      "Deforestation (cutting forests) and unnecessary hunting of animals",
+      "Protecting habitats and planting forests"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 27 cites cutting forests, building roads/factories, pollution, and unnecessary hunting."
+  },
+  {
+    "id": "c4_science_ch2_q124",
+    "qNum": 124,
+    "question": "Which Pakistani wildlife park is specifically named on page 27 as an example of saving habitats?",
+    "options": [
+      "Thal Sanctuary",
+      "Changa Manga",
+      "Sahara Park",
+      "Margalla National Park"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 27 verbatim: 'Wildlife parks have been made to save the habitats of living things, e.g. Margalla National Park.'"
+  },
+  {
+    "id": "c4_science_ch2_q125",
+    "qNum": 125,
+    "question": "Why are artificial forests created alongside tree plantation?",
+    "options": [
+      "To provide natural habitat to living things",
+      "To build more roads",
+      "To increase hunting",
+      "To pollute water resources"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 27: Tree plantation is done and artificial forests are created to provide natural habitat to living things."
+  },
+  {
+    "id": "c4_science_ch2_q126",
+    "qNum": 126,
+    "question": "According to page 27, cutting down forests, building roads, and installing factories directly led to:",
+    "options": [
+      "More wild animals becoming abundant",
+      "Pollution of environment and water resources and destruction of wildlife habitats",
+      "Less urbanization",
+      "Elimination of all deserts"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 27 explains urbanization, deforestation, roads, and factories polluted air/water and destroyed habitats."
+  },
+  {
+    "id": "c4_science_ch2_q127",
+    "qNum": 127,
+    "question": "How does modern human impact on the environment compare with ancient times according to page 27?",
+    "options": [
+      "Modern humans have zero impact on oceans",
+      "Ancient humans built more factories than modern humans",
+      "Ancient humans had little impact, whereas present-day humans have very visible, irreversible impacts",
+      "There is no difference"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 27 & Key Points 12–13: Ancient times had little impact; present-day humans caused irreversible damage."
+  },
+  {
+    "id": "c4_science_ch2_q128",
+    "qNum": 128,
+    "question": "Species that are very likely to become extinct in the near future due to habitat loss and hunting are called: (ETEA CT 2022)",
+    "options": [
+      "Abiotic factors",
+      "Producers",
+      "Decomposers",
+      "Endangered species"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 27 notes human activities made many wild organisms extinct and many others endangered (CT 2022)."
+  },
+  {
+    "id": "c4_science_ch2_q129",
+    "qNum": 129,
+    "question": "Which human activity is NOT listed on page 27 as damaging ecosystems?",
+    "options": [
+      "Creating wildlife parks",
+      "Building roads and factories",
+      "Unnecessary hunting of animals",
+      "Cutting forests"
+    ],
+    "answerIndex": 0,
+    "reason": "Creating wildlife parks saves habitats rather than damaging ecosystems (p. 27)."
+  },
+  {
+    "id": "c4_science_ch2_q130",
+    "qNum": 130,
+    "question": "Page 27 states humans caused irreversible damage to the ecosystems of both ______ and ______.",
+    "options": [
+      "moon; sun",
+      "land; ocean",
+      "deserts; stars",
+      "factories; roads"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 27 verbatim: 'Human beings did irreversible damage to the ecosystem of the land and ocean.'"
+  },
+  {
+    "id": "c4_science_ch2_q131",
+    "qNum": 131,
+    "question": "According to Key Point 14, ecosystems are being saved mainly by:",
+    "options": [
+      "Increasing factory waste",
+      "Expanding cities into forests",
+      "Creating wildlife parks and tree plantation for protection of habitats",
+      "Stopping all rainfall"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point 14 (p. 28): Creating wildlife parks and tree plantation protect habitats of organisms."
+  },
+  {
+    "id": "c4_science_ch2_q132",
+    "qNum": 132,
+    "question": "Which of the following would LEAST help conserve a forest ecosystem?",
+    "options": [
+      "Establishing a national park",
+      "Running public environmental awareness campaigns",
+      "Planting native trees",
+      "Allowing unrestricted hunting and logging"
+    ],
+    "answerIndex": 3,
+    "reason": "Unrestricted hunting and logging destroy habitats and endanger species (p. 27)."
+  },
+  {
+    "id": "c4_science_ch2_q133",
+    "qNum": 133,
+    "question": "Which three actions in Exercise Q1.iv HARM ecosystems rather than conserve them?",
+    "options": [
+      "Cutting forests, building roads, and installing factories",
+      "Tree plantation, wildlife parks, and awareness",
+      "Planting seeds, watering soil, and protecting deer",
+      "Switching off lights, recycling, and conserving water"
+    ],
+    "answerIndex": 0,
+    "reason": "Options (a), (b), and (d) of Q1.iv harm ecosystems; only (c) tree plantation conserves them (p. 29)."
+  },
+  {
+    "id": "c4_science_ch2_q134",
+    "qNum": 134,
+    "question": "What main trigger on page 27 drove humans to establish cities, cut forests, and build roads and factories?",
+    "options": [
+      "Decrease in sunlight",
+      "Increase in human population",
+      "Lack of deserts",
+      "Increase in coral reefs"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 27: 'After the increase in the population, humans established cities...'"
+  },
+  {
+    "id": "c4_science_ch2_q135",
+    "qNum": 135,
+    "question": "What is the key difference between an 'extinct' species and an 'endangered' species?",
+    "options": [
+      "Both terms mean abiotic factors",
+      "Endangered species have already died out; extinct species are abundant",
+      "Extinct species have completely died out; endangered species still exist but face high risk of extinction",
+      "Extinct applies only to plants; endangered only to rocks"
+    ],
+    "answerIndex": 2,
+    "reason": "Extinct = no longer exists anywhere; endangered = likely to become extinct soon if unprotected (p. 27)."
+  },
+  {
+    "id": "c4_science_ch2_q136",
+    "qNum": 136,
+    "question": "A town plants thousands of native saplings on barren land to restore bird habitats. This directly reflects which conservation method on page 27?",
+    "options": [
+      "Factory expansion",
+      "Urbanization",
+      "Unnecessary hunting",
+      "Tree plantation and creating artificial forests"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 27 Action 2: Tree plantation and artificial forests provide natural habitat to living things."
+  },
+  {
+    "id": "c4_science_ch2_q137",
+    "qNum": 137,
+    "question": "Why does cutting down forests harm animals even if no hunter shoots them directly?",
+    "options": [
+      "Cutting forests destroys wildlife habitats, leaving animals without shelter and food",
+      "Animals turn into soil immediately",
+      "Forests produce factories",
+      "Trees are predators of deer"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 27 verbatim: 'The cutting of forests destroyed the habitats of wildlife.'"
+  },
+  {
+    "id": "c4_science_ch2_q138",
+    "qNum": 138,
+    "question": "On which date is World Earth Day celebrated around the world according to page 28?",
+    "options": [
+      "14th August",
+      "22nd April",
+      "5th June",
+      "23rd March"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 28 'Do you know?': World Earth Day is celebrated on 22nd April to demonstrate environmental protection."
+  },
+  {
+    "id": "c4_science_ch2_q139",
+    "qNum": 139,
+    "question": "According to the 'Do you know?' box on page 28, during which hour are lights switched OFF in Pakistan on World Earth Day?",
+    "options": [
+      "6 to 7 in the morning",
+      "12 to 1 in the afternoon",
+      "8 to 9 at night",
+      "11 to 12 at midnight"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 28 prints 'from 8 to 9 at night' on World Earth Day (flagged : globally 8:30–9:30 pm is Earth Hour)."
+  },
+  {
+    "id": "c4_science_ch2_q140",
+    "qNum": 140,
+    "question": "In which month is the 'week of tree plantation' celebrated in the schools of Pakistan?",
+    "options": [
+      "January",
+      "April",
+      "December",
+      "August"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 28 'Do you know?': In the schools of Pakistan, Plantation Day is celebrated in August as 'week of tree plantation'."
+  },
+  {
+    "id": "c4_science_ch2_q141",
+    "qNum": 141,
+    "question": "What is the main purpose of celebrating World Earth Day on 22nd April?",
+    "options": [
+      "To demonstrate environmental protection",
+      "To promote hunting",
+      "To build more factories",
+      "To cut conifer trees"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 28 verbatim: 'to demonstrate environmental protection.'"
+  },
+  {
+    "id": "c4_science_ch2_q142",
+    "qNum": 142,
+    "question": "According to page 28, when can Plantation Day be observed?",
+    "options": [
+      "Only once every ten years",
+      "Every day, though Pakistani schools celebrate a 'week of tree plantation' in August",
+      "Only on 22nd April",
+      "Only in snowy regions"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 28: Plantation day can be observed every day, and in Pakistani schools in August as 'week of tree plantation'."
+  },
+  {
+    "id": "c4_science_ch2_q143",
+    "qNum": 143,
+    "question": "Which statement is INCORRECT according to the 14 Key Points on page 28?",
+    "options": [
+      "Abiotic and biotic components form the ecosystem",
+      "Consumers cannot prepare their own food",
+      "Every food chain begins at a consumer and ends at a producer",
+      "Relationship between prey and predator is predation"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point 7 (p. 28) states every food chain begins at a PRODUCER and ends at an ANIMAL."
+  },
+  {
+    "id": "c4_science_ch2_q144",
+    "qNum": 144,
+    "question": "Which three feeding groups are defined consecutively in Key Points 4, 5, and 6 on page 28?",
+    "options": [
+      "Ostriches, corals, and algae",
+      "Producers, rocks, and soil",
+      "Predators, parks, and forests",
+      "Herbivores, carnivores, and omnivores"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Points 4–6 (p. 28) define herbivores, carnivores, and omnivores."
+  },
+  {
+    "id": "c4_science_ch2_q145",
+    "qNum": 145,
+    "question": "Match the two environmental observances on page 28 to their exact times:",
+    "options": [
+      "World Earth Day → 22nd April; Week of tree plantation (Pakistani schools) → August",
+      "World Earth Day → August; Week of tree plantation → 22nd April",
+      "Both occur on 1st January",
+      "Both occur only in December"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 28 'Do you know?': World Earth Day is 22nd April; Pakistani schools' week of tree plantation is in August."
+  },
+  {
+    "id": "c4_science_ch2_q146",
+    "qNum": 146,
+    "question": "According to Key Point 13, what dual truth describes humanity's relationship with the environment?",
+    "options": [
+      "Humans have never damaged the environment",
+      "Humans have caused irreversible damage to the environment, but they are also trying to save it",
+      "Humans cannot take any action to help habitats",
+      "Only animals damage ecosystems"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 13 (p. 28) verbatim: 'Humans have caused irreversible damage to the environment but they are also trying to save it.'"
+  },
+  {
+    "id": "c4_science_ch2_q147",
+    "qNum": 147,
+    "question": "Why does the light-brown coloured female ostrich warm the eggs during the day time (Exercise Q4a, p. 30)?",
+    "options": [
+      "Because males cannot sit on eggs",
+      "Because she cannot see at night",
+      "Her light-brown feathers camouflage with the sandy ground in daylight, hiding her and the eggs from predators",
+      "Because sand is black during the day"
+    ],
+    "answerIndex": 2,
+    "reason": "Light-brown plumage blends into sandy/brown ground in daylight for camouflage (p. 30)."
+  },
+  {
+    "id": "c4_science_ch2_q148",
+    "qNum": 148,
+    "question": "Why does the black-coloured male ostrich warm the eggs at night (Exercise Q4b, p. 30)?",
+    "options": [
+      "Because females hunt lions at night",
+      "Because he is lighter in colour than sand",
+      "Because eggs only hatch in snow",
+      "His black feathers blend into the darkness of night, hiding the nest from nocturnal predators"
+    ],
+    "answerIndex": 3,
+    "reason": "Black plumage camouflages the male ostrich in nighttime darkness (p. 30)."
+  },
+  {
+    "id": "c4_science_ch2_q149",
+    "qNum": 149,
+    "question": "Which bird is described on page 30 as the largest and heaviest bird, though it cannot fly? (ETEA CT 2025 #88)",
+    "options": [
+      "Ostrich",
+      "Eagle",
+      "Owl",
+      "Parrot"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 30 verbatim: 'The ostrich are the largest and heaviest birds but they cannot fly.'"
+  },
+  {
+    "id": "c4_science_ch2_q150",
+    "qNum": 150,
+    "question": "At what speed can an ostrich run away to escape a predator according to page 30?",
+    "options": [
+      "20 km/h",
+      "70 km/h",
+      "40 km/h",
+      "120 km/h"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 30 verbatim: 'run away with a speed of 70 kilometer per hour.'"
+  },
+  {
+    "id": "c4_science_ch2_q151",
+    "qNum": 151,
+    "question": "Besides running fast, how else can an ostrich defend itself against a predator?",
+    "options": [
+      "By flying high into clouds",
+      "By hiding underwater",
+      "By fighting with its strong paw (foot/leg)",
+      "By spraying venom"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 30: To escape from a predator, ostriches 'fight with their strong paw or run away' at 70 km/h."
+  },
+  {
+    "id": "c4_science_ch2_q152",
+    "qNum": 152,
+    "question": "Which pairing of ostrich gender, feather colour, and egg-warming shift is CORRECT?",
+    "options": [
+      "Both are white and sit only at noon",
+      "Female — black — daytime; Male — light brown — nighttime",
+      "Female — light brown — nighttime; Male — black — daytime",
+      "Female — light brown — daytime; Male — black — nighttime"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 30: Light-brown female sits on eggs during daytime; black male warms them at night."
+  },
+  {
+    "id": "c4_science_ch2_q153",
+    "qNum": 153,
+    "question": "In ETEA past papers (PST 2022 #57), which bird lays the largest single cell (egg)?",
+    "options": [
+      "Ostrich",
+      "Eagle",
+      "Crow",
+      "Parrot"
+    ],
+    "answerIndex": 0,
+    "reason": "The ostrich egg is the largest known single cell (p. 30; PST 2022 #57)."
+  },
+  {
+    "id": "c4_science_ch2_q154",
+    "qNum": 154,
+    "question": "Which statement about ostriches on page 30 is FALSE?",
+    "options": [
+      "Ostriches are the largest and heaviest birds",
+      "Ostriches can fly long distances across oceans",
+      "Ostriches can run at 70 km/h",
+      "Light-brown females warm eggs in the daytime"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 30 states ostriches cannot fly (they are flightless running birds)."
+  },
+  {
+    "id": "c4_science_ch2_q155",
+    "qNum": 155,
+    "question": "Why is sharing egg incubation between the light-brown female (day) and black male (night) an evolutionary advantage for ostriches?",
+    "options": [
+      "Predators only hunt during the day",
+      "The eggs freeze if warmed by one parent",
+      "Both parents stay camouflaged in their shift's lighting, protecting the eggs 24 hours a day",
+      "Males only lay eggs at night"
+    ],
+    "answerIndex": 2,
+    "reason": "Daytime light-brown camouflage + nighttime black camouflage keeps the nest hidden round the clock (p. 30)."
+  },
+  {
+    "id": "c4_science_ch2_q156",
+    "qNum": 156,
+    "question": "In the page 31 Project ('Make a model of ecosystem'), what is placed in the first bottle and what is placed in the second bottle?",
+    "options": [
+      "Both bottles are left completely empty",
+      "First bottle: rocks only; Second bottle: red ink only",
+      "First bottle: petrol; Second bottle: sand and shark",
+      "First bottle: water (aquatic ecosystem); Second bottle: soil and a small plant (land ecosystem)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 31 Step i: First bottle has water (aquatic); second bottle has soil and a small plant (land)."
+  },
+  {
+    "id": "c4_science_ch2_q157",
+    "qNum": 157,
+    "question": "In the page 31 two-bottle ecosystem model, what connects the soil of the land bottle to the water of the aquatic bottle?",
+    "options": [
+      "A thick thread",
+      "A metal nail",
+      "A plastic straw",
+      "A rubber balloon"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 31 Step ii: Connect soil with water with a thick thread so the plant receives water and minerals."
+  },
+  {
+    "id": "c4_science_ch2_q158",
+    "qNum": 158,
+    "question": "At least how many plastic bottles are required to build the ecosystem model on page 31?",
+    "options": [
+      "One",
+      "Two",
+      "Five",
+      "Ten"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 31 Step i: 'For this project, you will need at least two bottles.'"
+  },
+  {
+    "id": "c4_science_ch2_q159",
+    "qNum": 159,
+    "question": "What is the exact purpose of the thick thread in the page 31 ecosystem project?",
+    "options": [
+      "To hold the plant up in the air",
+      "To stop sunlight from reaching the plant",
+      "To conduct water and minerals from the water bottle up into the soil for the plant",
+      "To seal the bottle completely airtight"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 31 Step ii: Connects soil with water 'so that the plant may receive water and minerals' (capillary wicking)."
+  },
+  {
+    "id": "c4_science_ch2_q160",
+    "qNum": 160,
+    "question": "Which four labels appear on the completed two-bottle ecosystem diagram on page 31?",
+    "options": [
+      "Root, Stem, Flower, Seed",
+      "Sun, Moon, Cloud, Rain",
+      "Lion, Deer, Grass, Owl",
+      "Plant, Soil, Thick thread, Water"
+    ],
+    "answerIndex": 3,
+    "reason": "The p. 31 diagram labels Plant, Soil, Thick thread, and Water (plus 'Cut' on the bottle prep)."
+  },
+  {
+    "id": "c4_science_ch2_q161",
+    "qNum": 161,
+    "question": "In the page 31 ecosystem model, which components are abiotic and which component is biotic?",
+    "options": [
+      "Water and soil are abiotic; the small plant is biotic",
+      "Water is biotic; the plant is abiotic",
+      "All components are abiotic",
+      "Thick thread is a producer"
+    ],
+    "answerIndex": 0,
+    "reason": "Water and soil are non-living (abiotic); the small green plant is living (biotic producer) (pp. 23, 31)."
+  },
+  {
+    "id": "c4_science_ch2_q162",
+    "qNum": 162,
+    "question": "What would happen to the small plant in the upper bottle of the page 31 Project if the thick thread did NOT reach down into the water?",
+    "options": [
+      "The water would turn into soil",
+      "The plant would dry out because water and minerals could not travel up into the soil",
+      "The plant would turn into a fish",
+      "Nothing would change"
+    ],
+    "answerIndex": 1,
+    "reason": "The thick thread must dip into the water to wick water and minerals up into the soil (p. 31)."
+  },
+  {
+    "id": "c4_science_ch2_q163",
+    "qNum": 163,
+    "question": "Why does Step iii of the page 31 Project instruct students to 'observe it daily and write report of the result'?",
+    "options": [
+      "To count bones in a skeleton",
+      "To measure the speed of an ostrich",
+      "To track how the living plant survives using water and minerals drawn from the aquatic bottle over time",
+      "To test red ink in Petunia"
+    ],
+    "answerIndex": 2,
+    "reason": "Daily observation records how the biotic plant interacts with abiotic water and soil in the model (p. 31)."
+  }
+]

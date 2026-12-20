@@ -147,10 +147,10 @@ _META_TAIL_HINT_RE = re.compile(
     re.IGNORECASE,
 )
 
-# Matches parenthesized tags like (p. 12), (pg. 14-15), (Page 8), (P1-v1), (verify), (BOOK-ORIG)
+# Matches parenthesized tags like (p. 12), (pp. 25–26), (pp. 27, 30), (p. 20 Opening Bubble), (P1-v1), (verify), (BOOK-ORIG)
 _PAREN_META_RE = re.compile(
     r"\(\s*(?:"
-    r"(?:p\.?|pg\.?|page)\s*\d+(?:\s*[-–—]\s*\d+)?(?:\s*,?\s*(?:Ex|Exercise|Q)\.?\s*[\d.]+)?"
+    r"(?:pp?\.?|pg\.?|page)\s*\d+(?:\s*[-–—,]\s*\d+)*(?:[^)]*)?"
     r"|P[R]?\d+\s*[-_]\s*v\d+[^)]*"
     r"|(?:verify|verified|new|rule|variant|book[^)]*)"
     r")\s*\)",
