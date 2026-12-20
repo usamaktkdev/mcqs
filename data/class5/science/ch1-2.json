@@ -1,0 +1,4617 @@
+[
+  {
+    "id": "c5_science_ch1_2_q1",
+    "qNum": 1,
+    "question": "Can you classify organisms around you?",
+    "options": [
+      "Only by measuring their exact weight in grams",
+      "Only by counting their legs in water",
+      "Yes, by placing them into separate groups based on their similarities and differences",
+      "No, every organism is completely identical"
+    ],
+    "answerIndex": 2,
+    "reason": "Classification groups organisms based on similarities and differences (p. 2)."
+  },
+  {
+    "id": "c5_science_ch1_2_q2",
+    "qNum": 2,
+    "question": "Why did you put rose in one group and fowl in another group?",
+    "options": [
+      "Because both are fungi",
+      "Because rose lives in the ocean",
+      "Because rose is a flowering plant while fowl is a bird with different characteristics",
+      "Because fowl has parallel-veined leaves"
+    ],
+    "answerIndex": 2,
+    "reason": "In Activity 1.1, flowering plants (rose, mango, guava, sunflower) and birds (fowl, pigeon, dove, sparrow) are separated by characteristics (p. 2)."
+  },
+  {
+    "id": "c5_science_ch1_2_q3",
+    "qNum": 3,
+    "question": "What is the importance of classification?",
+    "options": [
+      "It causes organisms to become extinct",
+      "It replaces chlorophyll in plants",
+      "It turns invertebrates into vertebrates",
+      "It helps us determine similarities/differences, identify and study organisms, and know relationships among them"
+    ],
+    "answerIndex": 3,
+    "reason": "All three points are listed under Importance of Classification (p. 2)."
+  },
+  {
+    "id": "c5_science_ch1_2_q4",
+    "qNum": 4,
+    "question": "Putting organisms into separate groups on the basis of similarities and differences is called:",
+    "options": [
+      "Classification of organisms",
+      "Decomposition",
+      "Urbanization",
+      "Biodiversity"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact textbook definition of classification of organisms (p. 2)."
+  },
+  {
+    "id": "c5_science_ch1_2_q5",
+    "qNum": 5,
+    "question": "In Activity 1.1, which four organisms belong together with 'Rose' in Group 1 (flowering plants)?",
+    "options": [
+      "Rose, goat, cat, and tiger",
+      "Rose, snake, lizard, and crocodile",
+      "Rose, fowl, pigeon, and dove",
+      "Rose, mango, guava, and sunflower"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 1.1 places mango, guava, rose, and sunflower in the flowering-plant group (p. 2)."
+  },
+  {
+    "id": "c5_science_ch1_2_q6",
+    "qNum": 6,
+    "question": "All of the following are listed as reasons why classification is important EXCEPT:",
+    "options": [
+      "It helps determine similarities and differences",
+      "It helps identify and study organisms",
+      "It stops animals from migrating in winter",
+      "It helps us know relationships among organisms"
+    ],
+    "answerIndex": 2,
+    "reason": "Migration is not a function of classification (p. 2)."
+  },
+  {
+    "id": "c5_science_ch1_2_q7",
+    "qNum": 7,
+    "question": "The large groups into which all living organisms are divided are called:",
+    "options": [
+      "Kingdoms",
+      "Cotyledons",
+      "Habitats",
+      "Species"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Point 3 (p. 16): 'The large groups of organisms are called kingdoms.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q8",
+    "qNum": 8,
+    "question": "How many kingdoms are included in the Five Kingdom System taught in Grade 5 Science?",
+    "options": [
+      "5",
+      "6",
+      "3",
+      "4"
+    ],
+    "answerIndex": 0,
+    "reason": "The five kingdoms are Monera, Protista, Fungi, Plantae, and Animalia (p. 2)."
+  },
+  {
+    "id": "c5_science_ch1_2_q9",
+    "qNum": 9,
+    "question": "Which of the following is NOT one of the five kingdoms?",
+    "options": [
+      "Monera",
+      "Protista",
+      "Fungi",
+      "Amphibia"
+    ],
+    "answerIndex": 3,
+    "reason": "Amphibia is a class of vertebrates inside Kingdom Animalia, not a kingdom (pp. 2, 8)."
+  },
+  {
+    "id": "c5_science_ch1_2_q10",
+    "qNum": 10,
+    "question": "Which group from Activity 1.1 consists entirely of reptiles?",
+    "options": [
+      "Rose, mango, guava, sunflower",
+      "Goat, cat, tiger, cow",
+      "Snake, crocodile, lizard, tortoise",
+      "Fowl, pigeon, dove, sparrow"
+    ],
+    "answerIndex": 2,
+    "reason": "Snake, crocodile, lizard, and tortoise are the reptile group in Activity 1.1 (p. 2)."
+  },
+  {
+    "id": "c5_science_ch1_2_q11",
+    "qNum": 11,
+    "question": "Which basis is used to classify living organisms into separate groups?",
+    "options": [
+      "City where they were photographed",
+      "Similarities and differences",
+      "Alphabetical order of names only",
+      "Age of each individual only"
+    ],
+    "answerIndex": 1,
+    "reason": "Biologists classify organisms using shared similarities and differences (p. 2)."
+  },
+  {
+    "id": "c5_science_ch1_2_q12",
+    "qNum": 12,
+    "question": "In Activity 1.1, which group correctly contains ONLY birds?",
+    "options": [
+      "Fowl, pigeon, dove, and sparrow",
+      "Fowl, snake, goat, and rose",
+      "Crocodile, lizard, snake, and tortoise",
+      "Cat, tiger, cow, and goat"
+    ],
+    "answerIndex": 0,
+    "reason": "Fowl, pigeon, dove, and sparrow share bird characteristics (p. 2)."
+  },
+  {
+    "id": "c5_science_ch1_2_q13",
+    "qNum": 13,
+    "question": "Because of classification, scientists can study the structure, characteristics, and ____ among organisms.",
+    "options": [
+      "Exoskeletons",
+      "Cotyledons",
+      "Air sacs",
+      "Relationships"
+    ],
+    "answerIndex": 3,
+    "reason": "Key point & p. 2 state classification reveals relationships among organisms."
+  },
+  {
+    "id": "c5_science_ch1_2_q14",
+    "qNum": 14,
+    "question": "In Activity 1.1, which organisms belong in the same group as 'Snake' (Group 3)?",
+    "options": [
+      "Pigeon, dove, and sparrow",
+      "Cat, tiger, and cow",
+      "Crocodile, lizard, and tortoise",
+      "Guava, mango, and sunflower"
+    ],
+    "answerIndex": 2,
+    "reason": "Snake, crocodile, lizard, and tortoise are all reptiles (pp. 2, 8)."
+  },
+  {
+    "id": "c5_science_ch1_2_q15",
+    "qNum": 15,
+    "question": "In Activity 1.1, goat, cat, tiger, and cow are placed in Group 4 because they are all:",
+    "options": [
+      "Reptiles",
+      "Mammals",
+      "Birds",
+      "Flowering plants"
+    ],
+    "answerIndex": 1,
+    "reason": "Goat, cat, tiger, and cow share mammalian features (pp. 2, 11)."
+  },
+  {
+    "id": "c5_science_ch1_2_q16",
+    "qNum": 16,
+    "question": "Why do scientists use similarities AND differences together when classifying living things?",
+    "options": [
+      "To put organisms with shared features in the same group and separate unlike ones",
+      "To measure only the speed of animals",
+      "To count only plants growing in water",
+      "To make all organisms look identical in diagrams"
+    ],
+    "answerIndex": 0,
+    "reason": "Classification organizes organisms into groups based on both similarities and differences (p. 2)."
+  },
+  {
+    "id": "c5_science_ch1_2_q17",
+    "qNum": 17,
+    "question": "Which of the following is NOT one of the five kingdoms in the Five Kingdom System?",
+    "options": [
+      "Fungi",
+      "Monera",
+      "Protista",
+      "Viruses"
+    ],
+    "answerIndex": 3,
+    "reason": "The five kingdoms are Monera, Protista, Fungi, Plantae, and Animalia; viruses are not a kingdom (p. 2)."
+  },
+  {
+    "id": "c5_science_ch1_2_q18",
+    "qNum": 18,
+    "question": "Which option gives one correct characteristic and one example for BOTH Monera and Protista?",
+    "options": [
+      "Monera: multicellular with flowers (e.g., rose); Protista: no chlorophyll (e.g., mushroom)",
+      "Monera: live only in oceans (e.g., starfish); Protista: have bones (e.g., fish)",
+      "Monera: single-celled, simple (e.g., bacteria); Protista: usually aquatic with chlorophyll (e.g., Amoeba, Paramecium, Algae)",
+      "Monera: black bread mold (e.g., Rhizopus); Protista: jointed legs (e.g., honey bee)"
+    ],
+    "answerIndex": 2,
+    "reason": "Textbook p. 3 defines Monera (bacteria) and Protista (Amoeba, Paramecium, Algae/Spirogyra)."
+  },
+  {
+    "id": "c5_science_ch1_2_q19",
+    "qNum": 19,
+    "question": "Which organism belongs to Kingdom Monera?",
+    "options": [
+      "Paramecium",
+      "Bacterium",
+      "Yeast",
+      "Amoeba"
+    ],
+    "answerIndex": 1,
+    "reason": "Monera includes single-celled bacteria (singular: bacterium) (p. 3)."
+  },
+  {
+    "id": "c5_science_ch1_2_q20",
+    "qNum": 20,
+    "question": "What is the singular form of the word 'bacteria'?",
+    "options": [
+      "Bacterium",
+      "Bactria",
+      "Bacillus",
+      "Bacterial"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 3 states explicitly: 'bacteria (singular: bacterium)'."
+  },
+  {
+    "id": "c5_science_ch1_2_q21",
+    "qNum": 21,
+    "question": "Which statement is TRUE about organisms in Kingdom Monera?",
+    "options": [
+      "They are multicellular and have roots and leaves",
+      "They live only in oceans and have spines",
+      "They always grow as umbrella-like mushrooms",
+      "They are made of one cell, have a very simple structure, and are found everywhere on Earth"
+    ],
+    "answerIndex": 3,
+    "reason": "Monera are unicellular, simple-structured bacteria found everywhere (p. 3)."
+  },
+  {
+    "id": "c5_science_ch1_2_q22",
+    "qNum": 22,
+    "question": "Which of the following protists may consist of ONE cell OR many cells?",
+    "options": [
+      "Paramecium",
+      "Bacterium",
+      "Algae",
+      "Amoeba"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 3 & ETEA DM 2025: Amoeba and Paramecium are unicellular; Algae may be unicellular or multicellular."
+  },
+  {
+    "id": "c5_science_ch1_2_q23",
+    "qNum": 23,
+    "question": "Amoeba and Paramecium are both:",
+    "options": [
+      "Spiny ocean echinoderms",
+      "Unicellular organisms living in water (Kingdom Protista)",
+      "Multicellular fungi growing on bread",
+      "Flowering dicot plants"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 3 classifies Amoeba and Paramecium as single-celled aquatic protists."
+  },
+  {
+    "id": "c5_science_ch1_2_q24",
+    "qNum": 24,
+    "question": "According to page 3, organisms in Kingdom Protista usually live in ____ and contain ____.",
+    "options": [
+      "Water; chlorophyll",
+      "Dry desert sand; bones",
+      "Rotten wood; feathers",
+      "Tree trunks; air sacs"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 3 notes Protista usually live in water (rivers, ponds, ocean) and have chlorophyll."
+  },
+  {
+    "id": "c5_science_ch1_2_q25",
+    "qNum": 25,
+    "question": "How do organisms of Kingdom Monera obtain their food according to page 3?",
+    "options": [
+      "None of them ever need food",
+      "All of them absorb food only from ocean salt",
+      "All of them strictly eat green leaves",
+      "Some make their own food while others feed on living or dead bodies"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 3 states some bacteria make their own food while others get food from living or dead bodies."
+  },
+  {
+    "id": "c5_science_ch1_2_q26",
+    "qNum": 26,
+    "question": "Which pair consists only of unicellular organisms placed in Kingdom Protista on page 3?",
+    "options": [
+      "Rabbit and Crab",
+      "Yeast and Mushroom",
+      "Amoeba and Paramecium",
+      "Pine and Fern"
+    ],
+    "answerIndex": 2,
+    "reason": "Amoeba and Paramecium are unicellular protists that live in water (p. 3; ETEA PST 2025 #27!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q27",
+    "qNum": 27,
+    "question": "According to the Grade 5 textbook, Spirogyra (an alga) belongs to which kingdom?",
+    "options": [
+      "Monera",
+      "Protista",
+      "Fungi",
+      "Plantae"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 3 lists Algae e.g. Spirogyra under Kingdom Protista (also asked verbatim in ETEA DM 2025!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q28",
+    "qNum": 28,
+    "question": "A teacher lists Mold, Yeast, Rhizopus, and Spirogyra on the board. Which organism is the odd one out according to this Grade 5 textbook?",
+    "options": [
+      "Spirogyra",
+      "Yeast",
+      "Rhizopus",
+      "Mold"
+    ],
+    "answerIndex": 0,
+    "reason": "Mold, Yeast, and Rhizopus are Fungi, whereas Spirogyra is placed in Protista (p. 3; ETEA PET 2019 #13!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q29",
+    "qNum": 29,
+    "question": "How do bacteria (Monera) obtain their food?",
+    "options": [
+      "Bacteria do not need food",
+      "All bacteria eat insects only",
+      "All bacteria prepare food using flowers",
+      "Some prepare their own food; others get it from living organisms and dead bodies"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 3 explains both autotrophic and heterotrophic modes of nutrition in bacteria."
+  },
+  {
+    "id": "c5_science_ch1_2_q30",
+    "qNum": 30,
+    "question": "Which of the following is NOT an example of Kingdom Protista?",
+    "options": [
+      "Amoeba",
+      "Paramecium",
+      "Rhizopus",
+      "Spirogyra"
+    ],
+    "answerIndex": 2,
+    "reason": "Rhizopus (black bread mold) belongs to Kingdom Fungi, not Protista (p. 3)."
+  },
+  {
+    "id": "c5_science_ch1_2_q31",
+    "qNum": 31,
+    "question": "Where are bacteria (Kingdom Monera) found on Earth?",
+    "options": [
+      "Only in snowy mountains",
+      "Everywhere on Earth",
+      "Only inside plant flowers",
+      "Only inside fresh water rivers"
+    ],
+    "answerIndex": 1,
+    "reason": "Bacteria are found everywhere on Earth (p. 3)."
+  },
+  {
+    "id": "c5_science_ch1_2_q32",
+    "qNum": 32,
+    "question": "What is the similarity between Fungi and Animals?",
+    "options": [
+      "Neither has chlorophyll, so neither can make its own food",
+      "Both have parallel-veined leaves",
+      "Both make food using sunlight",
+      "Both have an internal skeleton of bones"
+    ],
+    "answerIndex": 0,
+    "reason": "Both Fungi (p. 3) and Animals (p. 4) lack chlorophyll and cannot prepare their own food."
+  },
+  {
+    "id": "c5_science_ch1_2_q33",
+    "qNum": 33,
+    "question": "Why can Fungi NOT make their own food like green plants do?",
+    "options": [
+      "They do not have legs",
+      "They live in water only",
+      "They have hollow bones",
+      "They do not have chlorophyll"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 3: 'They do not have chlorophyll, so they cannot make their own food.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q34",
+    "qNum": 34,
+    "question": "Which fungus is also called 'black bread mold'?",
+    "options": [
+      "Spirogyra",
+      "Mushroom",
+      "Rhizopus",
+      "Yeast"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 3 verbatim: 'Rhizopus is also called black bread mold. It grows on moist bread and fruits.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q35",
+    "qNum": 35,
+    "question": "Which of the following is a microscopic (single-celled) fungus?",
+    "options": [
+      "Fern",
+      "Yeast",
+      "Mushroom",
+      "Bracket fungus"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 3 identifies yeast as a microscopic fungus."
+  },
+  {
+    "id": "c5_science_ch1_2_q36",
+    "qNum": 36,
+    "question": "What condition do fungi essentialy need in order to grow?",
+    "options": [
+      "Moisture",
+      "Total dryness",
+      "Freezing snow only",
+      "Direct bright flame"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 3 states: 'They need moisture for growth.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q37",
+    "qNum": 37,
+    "question": "Which umbrella-like fungi grow on piles of rotten matter and can be very large?",
+    "options": [
+      "Amoeba",
+      "Bacteria",
+      "Yeast",
+      "Mushrooms"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 3: 'The mushrooms are umbrella like. They grow on the piles of rotten matter. Some fungi are very large e.g., Mushroom.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q38",
+    "qNum": 38,
+    "question": "Which statement is TRUE about mushrooms according to the 'Do you know?' box on page 4?",
+    "options": [
+      "No mushroom can ever be eaten",
+      "All mushrooms are safe to eat raw",
+      "Some mushrooms can be eaten, but some mushrooms are poisonous",
+      "All mushrooms are green plants"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 4 Do you know?: 'Some mushrooms can be eaten but some mushrooms are poisonous.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q39",
+    "qNum": 39,
+    "question": "What structural form do multicellular fungi commonly have?",
+    "options": [
+      "Hard bony skeletons",
+      "Filamentous (thread-like) bodies",
+      "Feathers and hollow bones",
+      "Dry scaly tails"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 3 describes fungi as unicellular or multicellular and made up of filaments."
+  },
+  {
+    "id": "c5_science_ch1_2_q40",
+    "qNum": 40,
+    "question": "Fungi are different from green plants because Fungi:",
+    "options": [
+      "Absorb food from where they live instead of making it with chlorophyll",
+      "Contain green chlorophyll in leaves",
+      "Always swim with fins",
+      "Always have flowers and seeds"
+    ],
+    "answerIndex": 0,
+    "reason": "Fungi absorb nutrients from their surroundings (p. 3)."
+  },
+  {
+    "id": "c5_science_ch1_2_q41",
+    "qNum": 41,
+    "question": "Black fuzzy growth appearing on a slice of moist bread kept in a warm place belongs to which kingdom?",
+    "options": [
+      "Protista",
+      "Monera",
+      "Plantae",
+      "Fungi (Rhizopus)"
+    ],
+    "answerIndex": 3,
+    "reason": "Rhizopus is black bread mold belonging to Kingdom Fungi (p. 3; ETEA CT Hazara 2022 #74!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q42",
+    "qNum": 42,
+    "question": "Which group contains ONLY examples of Kingdom Fungi illustrated on page 4?",
+    "options": [
+      "Pine, Fern, Rose, and Mango",
+      "Amoeba, Paramecium, Spirogyra, and Algae",
+      "Mushroom, Rhizopus, Bracket fungi, and Yeast",
+      "Rabbit, Duck, Crab, and Fish"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 4 figure captions show Mushroom, Rhizopus, Bracket Fungi, and Yeast."
+  },
+  {
+    "id": "c5_science_ch1_2_q43",
+    "qNum": 43,
+    "question": "Which one of the following is DIFFERENT from the others (odd one out)?",
+    "options": [
+      "Yeast",
+      "Spirogyra",
+      "Rhizopus",
+      "Mold"
+    ],
+    "answerIndex": 1,
+    "reason": "Mold, yeast, and Rhizopus are fungi; Spirogyra is an alga (Protista) (ETEA PET 2019!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q44",
+    "qNum": 44,
+    "question": "Why should you never eat wild mushrooms found growing on rotten matter without expert confirmation?",
+    "options": [
+      "Some mushrooms are poisonous while others are edible",
+      "Mushrooms belong to Kingdom Monera",
+      "All mushrooms are made of solid plastic",
+      "Mushrooms contain deadly electric charges"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 4 Do you know? warns that some mushrooms are edible and some are poisonous."
+  },
+  {
+    "id": "c5_science_ch1_2_q45",
+    "qNum": 45,
+    "question": "Organisms in Kingdom Plantae make their own food by using energy from the Sun because they contain:",
+    "options": [
+      "Cartilage",
+      "Exoskeleton",
+      "Gills",
+      "Chlorophyll"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 4: Plantae make food using Sun's energy as they have chlorophyll."
+  },
+  {
+    "id": "c5_science_ch1_2_q46",
+    "qNum": 46,
+    "question": "Which three examples of Kingdom Plantae are illustrated on page 4?",
+    "options": [
+      "Amoeba, Paramecium, and Spirogyra",
+      "Rabbit, Duck, and Crab",
+      "Flowering plant, Pine, and Fern",
+      "Mushroom, Yeast, and Rhizopus"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 4 figure captions for Kingdom Plantae show Flowering plant, Pine, and Fern."
+  },
+  {
+    "id": "c5_science_ch1_2_q47",
+    "qNum": 47,
+    "question": "Which two characteristics define Kingdom Animalia on page 4?",
+    "options": [
+      "They all have parallel-veined leaves",
+      "They have no chlorophyll (cannot make own food) and can usually move from one place to another",
+      "They have chlorophyll and grow on moist bread",
+      "They are all single-celled and microscopic"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 4 lists no chlorophyll, cannot make own food, and usually able to move."
+  },
+  {
+    "id": "c5_science_ch1_2_q48",
+    "qNum": 48,
+    "question": "Which three animals are pictured on page 5 as examples of Kingdom Animalia?",
+    "options": [
+      "Rabbit, Duck, and Crab",
+      "Shark, Rohu, and Goldfish",
+      "Lizard, Snake, and Tortoise",
+      "Wasp, Cockroach, and Mosquito"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 5 figure captions show Rabbit, Duck, and Crab."
+  },
+  {
+    "id": "c5_science_ch1_2_q49",
+    "qNum": 49,
+    "question": "Which statement correctly compares Kingdom Plantae and Kingdom Animalia?",
+    "options": [
+      "Plantae lack chlorophyll; Animalia contain chlorophyll",
+      "Neither Plantae nor Animalia is multicellular",
+      "Both Plantae and Animalia make food from sunlight",
+      "Plantae are usually green and make food; Animalia lack chlorophyll and usually move"
+    ],
+    "answerIndex": 3,
+    "reason": "Direct contrast from page 4."
+  },
+  {
+    "id": "c5_science_ch1_2_q50",
+    "qNum": 50,
+    "question": "Which green pigment enables members of Kingdom Plantae to prepare their own food using sunlight?",
+    "options": [
+      "Chitin",
+      "Haemoglobin",
+      "Chlorophyll",
+      "Melanin"
+    ],
+    "answerIndex": 2,
+    "reason": "Plantae members contain chlorophyll, giving them green color and food-making ability (p. 4)."
+  },
+  {
+    "id": "c5_science_ch1_2_q51",
+    "qNum": 51,
+    "question": "Which group contains ONLY members of Kingdom Plantae pictured on page 4?",
+    "options": [
+      "Yeast, mushroom, and Rhizopus",
+      "Flowering plant, pine, and fern",
+      "Amoeba, Paramecium, and Spirogyra",
+      "Rabbit, duck, and crab"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 4 illustrates flowering plant, pine, and fern as Kingdom Plantae examples."
+  },
+  {
+    "id": "c5_science_ch1_2_q52",
+    "qNum": 52,
+    "question": "Which of the following is a non-flowering plant pictured under Kingdom Plantae on page 4?",
+    "options": [
+      "Pine and Fern",
+      "Mushroom and Yeast",
+      "Amoeba and Algae",
+      "Rose and Mango"
+    ],
+    "answerIndex": 0,
+    "reason": "Pine (conifer) and Fern do not bear flowers, unlike flowering plants (p. 4)."
+  },
+  {
+    "id": "c5_science_ch1_2_q53",
+    "qNum": 53,
+    "question": "Which characteristic typically distinguishes most members of Kingdom Animalia from Kingdom Plantae?",
+    "options": [
+      "Animals are all unicellular",
+      "Animals make their own food using sunlight",
+      "Animals always have green leaves",
+      "Animals lack chlorophyll and can usually move from place to place"
+    ],
+    "answerIndex": 3,
+    "reason": "Animalia lack chlorophyll, cannot make their own food, and can usually move from place to place (p. 5)."
+  },
+  {
+    "id": "c5_science_ch1_2_q54",
+    "qNum": 54,
+    "question": "What is the number of cotyledons in a gram seed?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.iv (p. 17): gram is a dicot seed with two cotyledons."
+  },
+  {
+    "id": "c5_science_ch1_2_q55",
+    "qNum": 55,
+    "question": "Are the flowering plants different from one another?",
+    "options": [
+      "Yes; some have gills and some have lungs",
+      "No; all flowering plants are fungi",
+      "Yes; they differ in seed cotyledons, leaf vein arrangement, and number of floral leaves (monocots vs. dicots)",
+      "No; every flowering plant has the exact same seed and leaf"
+    ],
+    "answerIndex": 2,
+    "reason": "Flowering plants are divided into monocots and dicots based on seeds, leaves, and flowers (pp. 5–6)."
+  },
+  {
+    "id": "c5_science_ch1_2_q56",
+    "qNum": 56,
+    "question": "Among wheat, rice, maize, pea, bean, and gram seeds, which group has ONLY ONE cotyledon (monocot)?",
+    "options": [
+      "Wheat, rice, and maize",
+      "Maize, gram, and pea",
+      "Pea, bean, and gram",
+      "Wheat, pea, and bean"
+    ],
+    "answerIndex": 0,
+    "reason": "Wheat, rice, and maize have 1 cotyledon (monocots); pea, bean, and gram have 2 (dicots) (p. 5)."
+  },
+  {
+    "id": "c5_science_ch1_2_q57",
+    "qNum": 57,
+    "question": "What is the arrangement of veins in the leaves of monocot and dicot plants?",
+    "options": [
+      "Monocot: net-like veins; Dicot: parallel veins",
+      "Both have parallel veins only",
+      "Neither has any veins",
+      "Monocot: parallel veins; Dicot: net-like veins"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 1.3 (p. 6): monocot leaves have parallel veins; dicot leaves have veins in the form of a net."
+  },
+  {
+    "id": "c5_science_ch1_2_q58",
+    "qNum": 58,
+    "question": "Which seed has TWO cotyledons just like a gram seed?",
+    "options": [
+      "Maize and bamboo",
+      "Sugarcane and wheat",
+      "Pea, bean, and mango",
+      "Wheat and rice"
+    ],
+    "answerIndex": 2,
+    "reason": "Dicot plants (2 cotyledons) include mango, guava, rose, pea, bean, and gram (pp. 5, 17)."
+  },
+  {
+    "id": "c5_science_ch1_2_q59",
+    "qNum": 59,
+    "question": "Which group of plants in Activity 1.2 consists strictly of DICOTS (two cotyledons)?",
+    "options": [
+      "Maize, wheat, and bamboo",
+      "Pea, bean, and gram",
+      "Wheat, rice, and maize",
+      "Bamboo, sugarcane, and rice"
+    ],
+    "answerIndex": 1,
+    "reason": "Pea, bean, and gram each have two cotyledons (p. 5)."
+  },
+  {
+    "id": "c5_science_ch1_2_q60",
+    "qNum": 60,
+    "question": "How many floral leaves (small leaves of a flower) are typically found in a monocot flower?",
+    "options": [
+      "Three or a multiple of three",
+      "Four or five or their multiple",
+      "Always two",
+      "Always seven"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 1.3 (p. 6): monocot = 3 or multiple of 3; dicot = usually 4 or 5 or their multiple."
+  },
+  {
+    "id": "c5_science_ch1_2_q61",
+    "qNum": 61,
+    "question": "What are the small leaves of a flower called on page 6?",
+    "options": [
+      "Vein nets",
+      "Filaments",
+      "Cotyledons",
+      "Floral leaves"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 1.3 (p. 6) verbatim: 'The small leaves of a flower are called floral leaves.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q62",
+    "qNum": 62,
+    "question": "Which three monocot plants are pictured on page 5?",
+    "options": [
+      "Wheat, Bean, and Gram",
+      "Pea, Rose, and Mango",
+      "Bamboo, Sugarcane, and Maize",
+      "Pine, Fern, and Hibiscus"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 5 captions under Monocot Plants show Bamboo, Sugarcane, and Maize."
+  },
+  {
+    "id": "c5_science_ch1_2_q63",
+    "qNum": 63,
+    "question": "Which three dicot plants are pictured on page 6?",
+    "options": [
+      "Bamboo, Sugarcane, and Maize",
+      "Pea, Rose, and Mango",
+      "Rice, Wheat, and Maize",
+      "Fern, Pine, and Moss"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 6 captions under Dicot plants show Pea, Rose, and Mango."
+  },
+  {
+    "id": "c5_science_ch1_2_q64",
+    "qNum": 64,
+    "question": "A flower with 6 floral leaves (a multiple of 3) and parallel leaf veins belongs to a:",
+    "options": [
+      "Monocot plant",
+      "Fern",
+      "Mushroom",
+      "Dicot plant"
+    ],
+    "answerIndex": 0,
+    "reason": "6 is a multiple of 3, matching monocot flowers alongside parallel veins (p. 6)."
+  },
+  {
+    "id": "c5_science_ch1_2_q65",
+    "qNum": 65,
+    "question": "What is the defining seed feature of a monocot plant?",
+    "options": [
+      "Cone-shaped wooden scales",
+      "Two cotyledons in its seed",
+      "Zero seeds and zero flowers",
+      "One cotyledon (seed leaf) in its seed"
+    ],
+    "answerIndex": 3,
+    "reason": "Monocot plants have seeds with only one cotyledon (p. 5)."
+  },
+  {
+    "id": "c5_science_ch1_2_q66",
+    "qNum": 66,
+    "question": "What is the number of cotyledons in a MAIZE or WHEAT seed?",
+    "options": [
+      "Two",
+      "Three",
+      "One",
+      "Four"
+    ],
+    "answerIndex": 2,
+    "reason": "Maize and wheat are monocots (one cotyledon) (p. 5)."
+  },
+  {
+    "id": "c5_science_ch1_2_q67",
+    "qNum": 67,
+    "question": "Which one of the following is a MONOCOT plant?",
+    "options": [
+      "Guava",
+      "Sugarcane",
+      "Rose",
+      "Mango"
+    ],
+    "answerIndex": 1,
+    "reason": "Sugarcane is a monocot; mango, guava, and rose are dicots (p. 5; also ETEA PST 2022!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q68",
+    "qNum": 68,
+    "question": "A student finds a flowering plant whose leaves have a NET of veins and whose flowers have 5 petals. This plant is a:",
+    "options": [
+      "Dicot plant",
+      "Protist",
+      "Monocot plant",
+      "Fungus"
+    ],
+    "answerIndex": 0,
+    "reason": "Net veins + 4 or 5 petals = dicot plant (p. 6)."
+  },
+  {
+    "id": "c5_science_ch1_2_q69",
+    "qNum": 69,
+    "question": "All of the following are examples of DICOT plants EXCEPT:",
+    "options": [
+      "Mango",
+      "Guava",
+      "Pumpkin",
+      "Bamboo"
+    ],
+    "answerIndex": 3,
+    "reason": "Bamboo is a monocot; mango, guava, pumpkin, and rose are dicots (pp. 5, 16)."
+  },
+  {
+    "id": "c5_science_ch1_2_q70",
+    "qNum": 70,
+    "question": "Which of the following is classified as a monocot plant?",
+    "options": [
+      "Pea",
+      "Rose",
+      "Sugarcane",
+      "Mango"
+    ],
+    "answerIndex": 2,
+    "reason": "Sugarcane (like maize, wheat, rice, bamboo) is a monocot (p. 5; ETEA PST Hazara 2022 #32!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q71",
+    "qNum": 71,
+    "question": "How many cotyledons are present inside a mango seed?",
+    "options": [
+      "None",
+      "Two",
+      "One",
+      "Three"
+    ],
+    "answerIndex": 1,
+    "reason": "Mango is a dicot plant and therefore has two cotyledons (p. 6; ETEA DM Malakand 2025 #96!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q72",
+    "qNum": 72,
+    "question": "How many cotyledons are present in a mango seed (as tested in ETEA DM 2025)?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "answerIndex": 0,
+    "reason": "Mango is a dicot plant, so it has 2 cotyledons (p. 5; ETEA DM Malakand 2025 #96!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q73",
+    "qNum": 73,
+    "question": "A fish respires through which organ?",
+    "options": [
+      "Gills",
+      "Lungs",
+      "Air sacs",
+      "Skin"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Exercise Q1.iii (p. 17): fish respire through gills."
+  },
+  {
+    "id": "c5_science_ch1_2_q74",
+    "qNum": 74,
+    "question": "Look at the pictures of a pigeon and a butterfly. What is the main difference between the two?",
+    "options": [
+      "Both breathe through gills",
+      "Both have internal skeletons made of bone",
+      "Pigeon is a vertebrate with internal bones and feathers; butterfly is an invertebrate with no bones and an exoskeleton",
+      "Butterfly is a mammal; pigeon is an amphibian"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 1.5 (p. 7) contrasts a vertebrate (pigeon) with an invertebrate (butterfly)."
+  },
+  {
+    "id": "c5_science_ch1_2_q75",
+    "qNum": 75,
+    "question": "What is the difference between a toad and a frog?",
+    "options": [
+      "A frog is a reptile; a toad is a fish",
+      "A frog generally has smooth, moist skin and lives closer to water; a toad usually has drier, bumpier skin and spends more time on land",
+      "A toad has feathers; a frog has scales",
+      "A frog lives only in deserts"
+    ],
+    "answerIndex": 1,
+    "reason": "Both are amphibians (p. 8); frogs have smoother moister skin for aquatic life while toads have bumpier, drier skin."
+  },
+  {
+    "id": "c5_science_ch1_2_q76",
+    "qNum": 76,
+    "question": "Why could amphibians not flourish in the whole world?",
+    "options": [
+      "They have hollow bones that break in heat",
+      "They eat only pine cones",
+      "They cannot breathe on land at all",
+      "They are not found in desert and snow because they depend on water for reproduction and development"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 8 Do you know? verbatim: amphibians cannot go away from water because they depend on it for reproduction and development."
+  },
+  {
+    "id": "c5_science_ch1_2_q77",
+    "qNum": 77,
+    "question": "Shark and Sting Ray have an internal skeleton of cartilage. What is the importance of cartilage in their life?",
+    "options": [
+      "Cartilage lets them live permanently on dry land",
+      "Cartilage makes them too heavy to swim",
+      "Cartilage helps them fly above water",
+      "Cartilage is lighter and more flexible than bone, helping them swim fast and turn easily while hunting prey"
+    ],
+    "answerIndex": 3,
+    "reason": "Cartilage provides a strong yet lightweight, flexible skeleton ideal for active predation (Q3.i, p. 18)."
+  },
+  {
+    "id": "c5_science_ch1_2_q78",
+    "qNum": 78,
+    "question": "Which group of vertebrates has a boat-shaped body, scales, fins, and a tail?",
+    "options": [
+      "Amphibians",
+      "Birds",
+      "Fish",
+      "Mammals"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 7–8 describe fish with pointed ends and a broad middle (boat-shaped body)."
+  },
+  {
+    "id": "c5_science_ch1_2_q79",
+    "qNum": 79,
+    "question": "Animals that have an internal skeleton made of bones are called:",
+    "options": [
+      "Fungi",
+      "Vertebrates",
+      "Protists",
+      "Invertebrates"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 7: 'All vertebrates have an internal skeleton made of bones.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q80",
+    "qNum": 80,
+    "question": "Frog, toad, salamander, and newt all belong to which vertebrate group?",
+    "options": [
+      "Amphibians",
+      "Mammals",
+      "Reptiles",
+      "Fish"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 8 names frog, toad, salamander, and newt as examples of amphibians."
+  },
+  {
+    "id": "c5_science_ch1_2_q81",
+    "qNum": 81,
+    "question": "In which two habitats are amphibians NOT found because they depend on water?",
+    "options": [
+      "Ponds and rivers",
+      "Lakes and wetlands",
+      "Rainy forests and marshes",
+      "Desert and snow"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 8 Do you know?: amphibians are not found in desert and snow."
+  },
+  {
+    "id": "c5_science_ch1_2_q82",
+    "qNum": 82,
+    "question": "Which two fish named in Exercise Q3.i have an internal skeleton made of cartilage?",
+    "options": [
+      "Catfish and butterfly fish",
+      "Frog and salamander",
+      "Shark and sting ray",
+      "Rohu and goldfish"
+    ],
+    "answerIndex": 2,
+    "reason": "Q3.i (p. 18) names Shark and Sting Ray as cartilaginous predators."
+  },
+  {
+    "id": "c5_science_ch1_2_q83",
+    "qNum": 83,
+    "question": "According to page 7, a vertebrate's brain is protected inside the:",
+    "options": [
+      "Abdomen",
+      "Skull",
+      "Exoskeleton",
+      "Gill cover"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 7: 'The brain is present within the skull.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q84",
+    "qNum": 84,
+    "question": "Why is a boat-shaped body (both ends pointed, middle broad and thick) ideal for fish?",
+    "options": [
+      "It is the most suitable shape to swim easily through water",
+      "It helps fish walk on land",
+      "It helps fish fly above waves",
+      "It helps fish dig into deserts"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 8: 'This body shape is most suitable to swim.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q85",
+    "qNum": 85,
+    "question": "Into how many groups are vertebrates classified?",
+    "options": [
+      "4 (worms, insects, molluscs, sponges)",
+      "2 (monocots, dicots)",
+      "3 (fish, birds, mammals)",
+      "5 (fish, amphibians, reptiles, birds, mammals)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 7 & Key Point 11 (p. 16): five vertebrate groups."
+  },
+  {
+    "id": "c5_science_ch1_2_q86",
+    "qNum": 86,
+    "question": "What internal structure do ALL vertebrates share?",
+    "options": [
+      "Pores and canals in the body",
+      "A hard outer chitin shell",
+      "A backbone (vertebral column)",
+      "Feathers covering their skin"
+    ],
+    "answerIndex": 2,
+    "reason": "Animals with a backbone are called vertebrates (p. 7)."
+  },
+  {
+    "id": "c5_science_ch1_2_q87",
+    "qNum": 87,
+    "question": "Which structures allow fish to swim and breathe in water respectively?",
+    "options": [
+      "Wings and lungs",
+      "Fins and gills",
+      "Legs and moist skin",
+      "Tube feet and spiracles"
+    ],
+    "answerIndex": 1,
+    "reason": "Fish move with fins and breathe through gills (p. 8)."
+  },
+  {
+    "id": "c5_science_ch1_2_q88",
+    "qNum": 88,
+    "question": "How do adult amphibians breathe when on land versus in water?",
+    "options": [
+      "Through lungs on land and moist skin in water",
+      "Through scales on land and fins in water",
+      "Through antennae in both habitats",
+      "Through gills on land and feathers in water"
+    ],
+    "answerIndex": 0,
+    "reason": "Amphibians breathe via lungs on land and through moist skin (and larvae via gills) in water (p. 8)."
+  },
+  {
+    "id": "c5_science_ch1_2_q89",
+    "qNum": 89,
+    "question": "Which vertebrate group respires through BOTH lungs and skin?",
+    "options": [
+      "Mammals",
+      "Fish",
+      "Birds",
+      "Amphibians"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 8: amphibians respire through lungs and skin."
+  },
+  {
+    "id": "c5_science_ch1_2_q90",
+    "qNum": 90,
+    "question": "Which statement is TRUE about vertebrates' body temperature for fish, amphibians, and reptiles?",
+    "options": [
+      "They all have feathers to stay warm",
+      "They all feed their young on milk",
+      "Their body temperature depends on the temperature of their surroundings",
+      "Their body temperature is always fixed at 37°C"
+    ],
+    "answerIndex": 2,
+    "reason": "Fish, amphibians, and reptiles are cold-blooded (pp. 8– 9)."
+  },
+  {
+    "id": "c5_science_ch1_2_q91",
+    "qNum": 91,
+    "question": "The skin of amphibians is usually:",
+    "options": [
+      "Covered with feathers",
+      "Moist and loose",
+      "Covered with thick fur",
+      "Thick, coarse, and dry"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 8: 'Usually their skin is moist and loose.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q92",
+    "qNum": 92,
+    "question": "Where do amphibians live as adults vs. where do they lay eggs and develop?",
+    "options": [
+      "Live on land and in water; lay eggs and develop in water",
+      "Live on land only; give live birth",
+      "Live only in snow; lay eggs on dry rocks",
+      "Live only in air; lay eggs in tree holes"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 8: amphibians lay eggs in water and their development takes place in water."
+  },
+  {
+    "id": "c5_science_ch1_2_q93",
+    "qNum": 93,
+    "question": "Which five fish are illustrated in the Fish diagram on page 7?",
+    "options": [
+      "Frog, Toad, Salamander, and Newt",
+      "Tortoise, Snake, Crocodile, and Lizard",
+      "Hawk, Eagle, Penguin, and Kiwi",
+      "Rohu, Shark, Catfish, Goldfish, and Butterfly fish"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 7 figure captions show Rohu, Shark, Catfish, Goldfish, and Butterfly fish."
+  },
+  {
+    "id": "c5_science_ch1_2_q94",
+    "qNum": 94,
+    "question": "Animals with dry, scaly skin that creep or crawl on land belong to which vertebrate group?",
+    "options": [
+      "Mammals",
+      "Fish",
+      "Reptiles",
+      "Amphibians"
+    ],
+    "answerIndex": 2,
+    "reason": "Creeping animals with dry scaly skin are Reptiles (pp. 8–9; ETEA PST Malakand 2022 #22!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q95",
+    "qNum": 95,
+    "question": "Which choice correctly states a difference between Amphibians and Reptiles?",
+    "options": [
+      "Both are warm-blooded animals",
+      "Amphibians have moist loose skin and lay eggs in water; reptiles have thick coarse dry skin and lay eggs on land",
+      "Amphibians have feathers; reptiles have gills",
+      "Amphibians lay eggs on land; reptiles lay eggs in water"
+    ],
+    "answerIndex": 1,
+    "reason": "Direct textbook contrast from pp. 8–9."
+  },
+  {
+    "id": "c5_science_ch1_2_q96",
+    "qNum": 96,
+    "question": "Unlike amphibians, which could not spread everywhere, reptiles flourished all over the world because they:",
+    "options": [
+      "Do not depend on water for reproduction (they lay eggs on land)",
+      "Have hollow bones and fly",
+      "Feed their young on milk",
+      "Live only in oceans"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 9 Do you know? #2 explains why reptiles flourished worldwide."
+  },
+  {
+    "id": "c5_science_ch1_2_q97",
+    "qNum": 97,
+    "question": "Which vertebrate group is known as 'creeping animals'?",
+    "options": [
+      "Fish",
+      "Mammals",
+      "Amphibians",
+      "Reptiles"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 8 verbatim: 'Reptiles are called creeping animals.' (ETEA PST 2022!)"
+  },
+  {
+    "id": "c5_science_ch1_2_q98",
+    "qNum": 98,
+    "question": "The skin of reptiles is described as:",
+    "options": [
+      "Covered with soft fur",
+      "Moist and loose",
+      "Thick, coarse, and dry",
+      "Covered with feathers"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 8: thick, coarse, and dry skin protects reptiles from external effects."
+  },
+  {
+    "id": "c5_science_ch1_2_q99",
+    "qNum": 99,
+    "question": "Which four animals are pictured under Reptiles on page 8?",
+    "options": [
+      "Frog, Toad, Salamander, and Newt",
+      "Tortoise, Snake, Crocodile, and Lizard",
+      "Rohu, Shark, Catfish, and Goldfish",
+      "Starfish, Sea anemone, and Brittle star"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 8 captions show Tortoise, Snake, Crocodile, and Lizard."
+  },
+  {
+    "id": "c5_science_ch1_2_q100",
+    "qNum": 100,
+    "question": "What were the largest reptiles of ancient times that have now become extinct?",
+    "options": [
+      "Dinosaurs",
+      "Tortoises",
+      "Indus dolphins",
+      "Crocodiles"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 9 Do you know? #1: 'Dinosaurs were the largest reptiles of the ancient times but they have become extinct.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q101",
+    "qNum": 101,
+    "question": "Where do reptiles lay their eggs?",
+    "options": [
+      "In snow burrows only",
+      "Under deep ocean water",
+      "Inside a pouch on the belly",
+      "On land"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 8: 'These animals lay eggs on land.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q102",
+    "qNum": 102,
+    "question": "Why are the bones of flying birds hollow and light?",
+    "options": [
+      "To store large amounts of drinking water",
+      "To help them crawl on the sea floor",
+      "To reduce body weight and make flight easier",
+      "To replace the function of lungs"
+    ],
+    "answerIndex": 2,
+    "reason": "Birds have light, hollow bones to help them fly (p. 9)."
+  },
+  {
+    "id": "c5_science_ch1_2_q103",
+    "qNum": 103,
+    "question": "Which pair of vertebrate groups is warm-blooded (maintains constant body temperature)?",
+    "options": [
+      "Amphibians and reptiles",
+      "Birds and mammals",
+      "Fish and amphibians",
+      "Fish and reptiles"
+    ],
+    "answerIndex": 1,
+    "reason": "Birds and mammals maintain constant body temperature; fish, amphibians, and reptiles are cold-blooded (pp. 8–11)."
+  },
+  {
+    "id": "c5_science_ch1_2_q104",
+    "qNum": 104,
+    "question": "What do BOTH amphibians and reptiles have in common?",
+    "options": [
+      "Both lay eggs and their body temperature depends on their surroundings",
+      "Both feed their young milk",
+      "Both have dry scaly skin",
+      "Both have moist loose skin"
+    ],
+    "answerIndex": 0,
+    "reason": "Both are cold-blooded and reproduce via eggs (pp. 8– 9)."
+  },
+  {
+    "id": "c5_science_ch1_2_q105",
+    "qNum": 105,
+    "question": "Kiwi and ostrich belong to which special category of birds?",
+    "options": [
+      "Water-breathing birds",
+      "Cold-blooded reptiles",
+      "Marine mammals",
+      "Running (flightless) birds"
+    ],
+    "answerIndex": 3,
+    "reason": "Kiwi and ostrich cannot fly and are called running birds (p. 9; ETEA CT Malakand 2025 #88!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q106",
+    "qNum": 106,
+    "question": "Which one of the following is the foot of an aquatic bird? (Figure p. 17: A = webbed foot; B = curved raptor claws; C = thin perching toes; D = slender wading/walking toes)",
+    "options": [
+      "A (webbed foot)",
+      "B (curved sharp talons)",
+      "C (thin perching toes)",
+      "D (slender walking toes)"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Exercise Q1.i (p. 17): aquatic birds like ducks have webbed feet (option A) to swim in water (p. 9)."
+  },
+  {
+    "id": "c5_science_ch1_2_q107",
+    "qNum": 107,
+    "question": "What is the difference between the paws (feet) of a hen and a duck?",
+    "options": [
+      "Neither bird has toes",
+      "A duck has webbed feet for swimming in water, while a hen has separate claws for scratching the ground",
+      "A hen has webbed feet; a duck has sharp talons",
+      "Both have hooves"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 9 confirms aquatic birds (duck) have webbed feet for swimming."
+  },
+  {
+    "id": "c5_science_ch1_2_q108",
+    "qNum": 108,
+    "question": "Which bird is given as an example of an aquatic bird with webbed feet that can swim in water?",
+    "options": [
+      "Duck",
+      "Eagle",
+      "Ostrich",
+      "Woodpecker"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 9: 'The birds that live in water have webbed feet e.g., duck.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q109",
+    "qNum": 109,
+    "question": "What is the main function of webbed feet in ducks?",
+    "options": [
+      "Hunting heavy mammals in flight",
+      "Walking on hot desert sand",
+      "Swimming in water",
+      "Digging tree holes"
+    ],
+    "answerIndex": 2,
+    "reason": "Webbed feet act like paddles to help aquatic birds swim (p. 9)."
+  },
+  {
+    "id": "c5_science_ch1_2_q110",
+    "qNum": 110,
+    "question": "Along with lungs, what extra breathing structures do birds possess?",
+    "options": [
+      "Internal canals",
+      "Gills",
+      "Air sacs",
+      "Moist skin pores"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 9: 'Along with lungs, they have air sacs.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q111",
+    "qNum": 111,
+    "question": "According to 'Do you know?' on page 10, which is the LARGEST flying bird and which is the SMALLEST bird?",
+    "options": [
+      "Ostrich (largest flying); Sparrow (smallest)",
+      "Eagle (largest flying); Hummingbird (smallest)",
+      "Penguin (largest flying); Hawk (smallest)",
+      "Duck (largest flying); Pigeon (smallest)"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 10: eagle = largest flying bird; hummingbird = smallest bird."
+  },
+  {
+    "id": "c5_science_ch1_2_q112",
+    "qNum": 112,
+    "question": "Which bird is a hunter bird, which lives on snow, and which lives in holes it makes in tree trunks?",
+    "options": [
+      "Hawk (hunter), Penguin (snow), Woodpecker (tree-trunk holes)",
+      "Parrot (hunter), Kiwi (snow), Rooster (tree holes)",
+      "Eagle (snow), Penguin (tree holes), Sparrow (hunter)",
+      "Dove (hunter), Duck (snow), Ostrich (tree holes)"
+    ],
+    "answerIndex": 0,
+    "reason": "Direct facts from Do you know? on page 10."
+  },
+  {
+    "id": "c5_science_ch1_2_q113",
+    "qNum": 113,
+    "question": "According to 'For Your Information' on page 10, birds evolved from a generation of:",
+    "options": [
+      "Insects",
+      "Marine sponges",
+      "Flowering plants",
+      "Carnivore (meat-eating) dinosaurs"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 10 FYI #1 verbatim: 'Birds have evolved from a generation of carnivore (meat eating animals) dinosaurs.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q114",
+    "qNum": 114,
+    "question": "What is a bird park called, and how many types of birds are in Pakistan's largest bird park at Lake View Park, Islamabad?",
+    "options": [
+      "Sanctuary; 120 types of birds",
+      "Game park; 50 types of birds",
+      "Aviary; 280 types of birds",
+      "Aquarium; 500 types of birds"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 10: Aviary at Lake View Park adjacent to Rawal Lake, Islamabad has 280 types of birds."
+  },
+  {
+    "id": "c5_science_ch1_2_q115",
+    "qNum": 115,
+    "question": "Which two features are characteristic of almost all mammals?",
+    "options": [
+      "Dry scales and cold blood",
+      "Hair/fur on the body and feeding milk to young ones",
+      "Gills and fins for swimming",
+      "Feathers and laying hard-shelled eggs"
+    ],
+    "answerIndex": 1,
+    "reason": "Mammals have hair or fur on their bodies and feed milk to their babies (p. 11)."
+  },
+  {
+    "id": "c5_science_ch1_2_q116",
+    "qNum": 116,
+    "question": "Which animal is a true mammal capable of powered flight?",
+    "options": [
+      "Bat",
+      "Butterfly",
+      "Penguin",
+      "Sparrow"
+    ],
+    "answerIndex": 0,
+    "reason": "Bat is a flying mammal (p. 11 Interesting information)."
+  },
+  {
+    "id": "c5_science_ch1_2_q117",
+    "qNum": 117,
+    "question": "Kiwi and Ostrich cannot fly and are called:",
+    "options": [
+      "Aquatic birds",
+      "Hunter birds",
+      "Flying mammals",
+      "Running birds"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 9 verbatim: running birds (ETEA CT Malakand 2025 #88!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q118",
+    "qNum": 118,
+    "question": "Why is the weight of birds less compared to similar-sized land vertebrates?",
+    "options": [
+      "They have skeletons made of cartilage",
+      "They have no lungs",
+      "Their bones are hollow",
+      "They have no skeleton at all"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 9: 'Their bones are hollow, thus their weight is less.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q119",
+    "qNum": 119,
+    "question": "Which of the following is NOT a mammal?",
+    "options": [
+      "Platypus",
+      "Ascaris",
+      "Whale",
+      "Bat"
+    ],
+    "answerIndex": 1,
+    "reason": "Ascaris is a roundworm (invertebrate), whereas whale, bat, and platypus are mammals (p. 11; ETEA PST Southern 2025 #28!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q120",
+    "qNum": 120,
+    "question": "Why do birds remain active round the year compared with reptiles?",
+    "options": [
+      "Their body temperature does not depend on the external environment",
+      "They hibernate in water",
+      "They have thick dry scales",
+      "They have no beaks"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 10 FYI #2: birds maintain constant body temp, show parental care, make nests, and migrate."
+  },
+  {
+    "id": "c5_science_ch1_2_q121",
+    "qNum": 121,
+    "question": "The cat belongs to which group?",
+    "options": [
+      "Amphibians",
+      "Reptiles",
+      "Birds",
+      "Mammals"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Exercise Q1.ii (p. 17): cat is a mammal."
+  },
+  {
+    "id": "c5_science_ch1_2_q122",
+    "qNum": 122,
+    "question": "Which group of vertebrates has fur or hair on its body, gives birth to young ones, and feeds them on milk?",
+    "options": [
+      "Amphibians",
+      "Birds",
+      "Reptiles",
+      "Mammals"
+    ],
+    "answerIndex": 3,
+    "reason": "Defining characteristics of mammals (p. 11)."
+  },
+  {
+    "id": "c5_science_ch1_2_q123",
+    "qNum": 123,
+    "question": "Which animal is a FLYING mammal?",
+    "options": [
+      "Hawk",
+      "Bat",
+      "Eagle",
+      "Ostrich"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 11 #3: 'Bat is a flying mammal.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q124",
+    "qNum": 124,
+    "question": "Which mammal lays eggs and feeds milk to its young ones?",
+    "options": [
+      "Platypus",
+      "Polar bear",
+      "Elephant",
+      "Kangaroo"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 11 #4: 'Platypus is a mammal. The female lays eggs and feeds milk to the young ones.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q125",
+    "qNum": 125,
+    "question": "Which mammal keeps its newborn babies in an external pouch on its belly?",
+    "options": [
+      "Cow",
+      "Polar bear",
+      "Bat",
+      "Kangaroo"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 11 #5: 'Kangaroo keeps its newborn babies in external pouch on the belly.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q126",
+    "qNum": 126,
+    "question": "Why does a polar bear have a thick covering of fur while an elephant does NOT?",
+    "options": [
+      "Polar bear is a reptile; elephant is a bird",
+      "Elephant lays eggs; polar bear lives in oceans",
+      "Polar bear lives in the snowy North Pole; elephant lives in a hot climate",
+      "Polar bear does not breathe air"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 11 #1–2 contrasts polar bear (North Pole, thick fur) with elephant (hot climate, sparse hair)."
+  },
+  {
+    "id": "c5_science_ch1_2_q127",
+    "qNum": 127,
+    "question": "According to the bottom box on page 11, why are BIRDS and MAMMALS the largest vertebrate groups in the world?",
+    "options": [
+      "Both live only in oceans",
+      "Both show parental care toward their young ones",
+      "Both have hollow bones",
+      "Both lay eggs in water"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 11: 'What is the reason? The reason is that both show parental care.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q128",
+    "qNum": 128,
+    "question": "Which worm is classified as an unsegmented roundworm on page 12?",
+    "options": [
+      "Ascaris (roundworm)",
+      "Tapeworm",
+      "Earthworm",
+      "Leech"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 12 distinguishes segmented worms (earthworm, leech, tapeworm) from unsegmented roundworms (Ascaris; also pinworm in ETEA CT 2019)."
+  },
+  {
+    "id": "c5_science_ch1_2_q129",
+    "qNum": 129,
+    "question": "All of the following are mammals EXCEPT:",
+    "options": [
+      "Bat",
+      "Platypus",
+      "Kangaroo",
+      "Penguin"
+    ],
+    "answerIndex": 3,
+    "reason": "Penguin is a bird living on snow (p. 10); bat, platypus, and kangaroo are mammals (p. 11; cf. ETEA PST 2025!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q130",
+    "qNum": 130,
+    "question": "Aquatic invertebrates whose bodies stay attached to surfaces and contain numerous pores and canals are called:",
+    "options": [
+      "Insects",
+      "Echinoderms",
+      "Sponges",
+      "Worms"
+    ],
+    "answerIndex": 2,
+    "reason": "Sponges remain attached and have pores and canals throughout their bodies (p. 12; ETEA CT Malakand+Dir 2022 #75!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q131",
+    "qNum": 131,
+    "question": "Why does a zebra's body have black and white stripes (Investigation Q4.i, p. 18)?",
+    "options": [
+      "They allow photosynthesis",
+      "They help confuse/dazzle predators and provide camouflage in grasslands (and may deter biting flies)",
+      "They absorb water like sponge pores",
+      "They help the zebra breathe underwater"
+    ],
+    "answerIndex": 1,
+    "reason": "Investigation Q4.i (p. 18): stripes help camouflage/confuse predators in herds."
+  },
+  {
+    "id": "c5_science_ch1_2_q132",
+    "qNum": 132,
+    "question": "Why are the ears of an elephant so large (Investigation Q4.ii, p. 18)?",
+    "options": [
+      "They act like radiators/fans to release body heat and keep the elephant cool in hot climates",
+      "They help the elephant fly",
+      "They store food like cotyledons",
+      "They protect gills underwater"
+    ],
+    "answerIndex": 0,
+    "reason": "Investigation Q4.ii (p. 18): large ears dissipate excess heat in hot climates."
+  },
+  {
+    "id": "c5_science_ch1_2_q133",
+    "qNum": 133,
+    "question": "In the Chapter 1 Project 'Album of Animals', how many pictures from EACH of the five vertebrate groups are cut and pasted?",
+    "options": [
+      "One animal total",
+      "Only fish",
+      "Ten animals from each group",
+      "Two animals from each group"
+    ],
+    "answerIndex": 3,
+    "reason": "Project Procedure i (p. 19): 'Cut pictures of two animals from each of the five groups of vertebrates.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q134",
+    "qNum": 134,
+    "question": "Which choice correctly states a difference between Worms and Insects?",
+    "options": [
+      "Both live ONLY in the ocean",
+      "Worms have 6 legs; insects have NO legs",
+      "Worms are soft-bodied with NO legs; insects have 6 jointed legs, 3 body parts, and a hard exoskeleton",
+      "Both have internal skeletons of bone"
+    ],
+    "answerIndex": 2,
+    "reason": "Direct textbook contrast from pp. 12–13."
+  },
+  {
+    "id": "c5_science_ch1_2_q135",
+    "qNum": 135,
+    "question": "How many legs (and pairs of legs) do insects have?",
+    "options": [
+      "Four legs (two pairs)",
+      "Six legs (three pairs)",
+      "Eight legs (four pairs)",
+      "Ten legs (five pairs)"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 13: 'The number of legs is six or three pairs.' (ETEA PST 2022!)"
+  },
+  {
+    "id": "c5_science_ch1_2_q136",
+    "qNum": 136,
+    "question": "The body remains attached to stones and is full of pores externally and canals internally. These are characteristics of:",
+    "options": [
+      "Sponges",
+      "Echinoderms",
+      "Worms",
+      "Molluscs"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 12 verbatim (ETEA CT 2022!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q137",
+    "qNum": 137,
+    "question": "In sponges, how does water move, and what happens if a body part breaks?",
+    "options": [
+      "Sponges swim using jointed legs",
+      "Water enters through gills; broken parts never regrow",
+      "Water does not enter sponges",
+      "Water enters through pores and exits through a large pore; broken parts can regenerate"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 12: water enters pores, exits large pore; if any body part breaks, they can form it again."
+  },
+  {
+    "id": "c5_science_ch1_2_q138",
+    "qNum": 138,
+    "question": "According to page 12, which worms are SEGMENTED and which are NOT segmented?",
+    "options": [
+      "Segmented: flatworms & roundworms; Unsegmented: earthworms & tapeworms",
+      "All worms are unsegmented",
+      "Segmented: earthworms & tapeworms; Unsegmented: flatworms & roundworms",
+      "All worms have jointed legs"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 12 lists earthworms/tapeworms as segmented and flatworms/roundworms as unsegmented (cf. ETEA PST 2022!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q139",
+    "qNum": 139,
+    "question": "According to the page 12 figure captions, Ascaris is a ____ and Liverfluke is a ____.",
+    "options": [
+      "Segmented insect; Mollusc",
+      "Roundworm; Flatworm",
+      "Sponge; Echinoderm",
+      "Flatworm; Roundworm"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 12 captions: Earthworm, Ascaris (Roundworm), Liverfluke (Flatworm)."
+  },
+  {
+    "id": "c5_science_ch1_2_q140",
+    "qNum": 140,
+    "question": "The hard external covering that protects and supports an insect's body is called the:",
+    "options": [
+      "Exoskeleton",
+      "Shell",
+      "Cartilage",
+      "Skull"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 13: 'The external surface of the body is hard, which is called exoskeleton.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q141",
+    "qNum": 141,
+    "question": "Why do the stick insect (walking stick) and leaf insect look like a stick and a leaf respectively?",
+    "options": [
+      "To perform photosynthesis",
+      "To swim faster in oceans",
+      "To lay eggs inside water",
+      "To hide in their environment so as to remain hidden from enemies"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 13 Do you know? explains camouflage from enemies."
+  },
+  {
+    "id": "c5_science_ch1_2_q142",
+    "qNum": 142,
+    "question": "Into which three main parts is an insect body divided?",
+    "options": [
+      "Shell, foot, and pores",
+      "Root, stem, and leaf",
+      "Head, thorax, and abdomen",
+      "Head, fins, and tail"
+    ],
+    "answerIndex": 2,
+    "reason": "An insect body is divided into head, thorax, and abdomen (p. 13)."
+  },
+  {
+    "id": "c5_science_ch1_2_q143",
+    "qNum": 143,
+    "question": "The three body parts of an insect (labeled on the honey bee diagram, p. 13) are:",
+    "options": [
+      "Root, stem, and leaf",
+      "Head, thorax, and abdomen",
+      "Head, abdomen, and tail",
+      "Skull, spine, and fins"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 13 text & labeled honey bee diagram: head, thorax, abdomen."
+  },
+  {
+    "id": "c5_science_ch1_2_q144",
+    "qNum": 144,
+    "question": "How many pairs of legs do all insects possess?",
+    "options": [
+      "Three pairs (6 legs total)",
+      "Two pairs (4 legs total)",
+      "Four pairs (8 legs total)",
+      "Five pairs (10 legs total)"
+    ],
+    "answerIndex": 0,
+    "reason": "Insects have three pairs of jointed legs (p. 13; ETEA PST Peshawar 2022 #39!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q145",
+    "qNum": 145,
+    "question": "Which four insects are illustrated on page 13?",
+    "options": [
+      "Starfish, Brittle star, and Sea anemone",
+      "Earthworm, Ascaris, and Liverfluke",
+      "Snail, Oyster, Octopus, and Clam",
+      "Wasp, Cockroach, Mosquito, and Honey bee"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 13 figure captions show Wasp, Cockroach, Mosquito, and Honey bee."
+  },
+  {
+    "id": "c5_science_ch1_2_q146",
+    "qNum": 146,
+    "question": "Out of these which group is found only in ocean?",
+    "options": [
+      "Fish",
+      "Insects",
+      "Echinoderms",
+      "Amphibians"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Exercise Q1.v (p. 17): Echinoderms are found ONLY in the ocean (p. 14)."
+  },
+  {
+    "id": "c5_science_ch1_2_q147",
+    "qNum": 147,
+    "question": "Which statement accurately describes Echinoderms?",
+    "options": [
+      "Soft-bodied with shells living on land",
+      "Segmented with 6 jointed legs",
+      "Found only in the ocean, no head, disc- or star-shaped, spiny covering",
+      "Warm-blooded with feathers"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 14 verbatim characteristics of echinoderms (also ETEA CT 2025!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q148",
+    "qNum": 148,
+    "question": "Soft-bodied animals that live in pond, lake, river, ocean, and on land, and may have a shell or no shell, are:",
+    "options": [
+      "Molluscs",
+      "Sponges",
+      "Insects",
+      "Echinoderms"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 13 verbatim definition (also ETEA DM 2025 #11!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q149",
+    "qNum": 149,
+    "question": "Which pair shows a mollusc WITH a shell and a mollusc WITHOUT a shell?",
+    "options": [
+      "Sponge (with shell); Mosquito (without shell)",
+      "Octopus (with shell); Snail (without shell)",
+      "Starfish (with shell); Earthworm (without shell)",
+      "Snail / Oyster (with shell); Octopus (without shell)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 13: snail & oyster have shells; octopus has no shell."
+  },
+  {
+    "id": "c5_science_ch1_2_q150",
+    "qNum": 150,
+    "question": "According to 'For Your Information' on page 14, pearl formation inside an oyster begins when:",
+    "options": [
+      "The oyster swims into fresh water",
+      "An insect bites its shell",
+      "A grain of salt or sand enters its body",
+      "It loses all its spines"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 14 FYI verbatim (tested verbatim in ETEA CT/PST 2025!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q151",
+    "qNum": 151,
+    "question": "Which three animals are pictured under Echinoderms on page 14?",
+    "options": [
+      "Wasp, Cockroach, and Mosquito",
+      "Starfish, Sea anemone, and Brittle star",
+      "Earthworm, Ascaris, and Liverfluke",
+      "Snail, Oyster, and Octopus"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 14 captions list Starfish, Sea anemone (note: scientifically cnidarian), and Brittle star."
+  },
+  {
+    "id": "c5_science_ch1_2_q152",
+    "qNum": 152,
+    "question": "How do Molluscs differ from Echinoderms in habitat?",
+    "options": [
+      "Molluscs live in freshwater, ocean, and land; echinoderms live ONLY in the ocean",
+      "Both live only in rivers",
+      "Echinoderms live on land; molluscs live only in oceans",
+      "Both live only in deserts"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 13–14 contrast broad mollusc habitats with strictly marine echinoderms."
+  },
+  {
+    "id": "c5_science_ch1_2_q153",
+    "qNum": 153,
+    "question": "Which animal from the textbook has NO head and belongs to Echinoderms?",
+    "options": [
+      "Snail",
+      "Octopus",
+      "Honey bee",
+      "Starfish"
+    ],
+    "answerIndex": 3,
+    "reason": "Starfish is a headless echinoderm (p. 14; ETEA DM CBT 2025 C3!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q154",
+    "qNum": 154,
+    "question": "Soft-bodied invertebrates such as snail, octopus, and oyster belong to which group?",
+    "options": [
+      "Insects",
+      "Sponges",
+      "Molluscs",
+      "Echinoderms"
+    ],
+    "answerIndex": 2,
+    "reason": "Molluscs are soft-bodied invertebrates, many protected by a shell (p. 13; ETEA DM 2025 #11 & PST D.I. Khan 2022 #49!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q155",
+    "qNum": 155,
+    "question": "When a tiny grain of sand enters inside the body of an oyster, what does it slowly form?",
+    "options": [
+      "A poison gland",
+      "A pearl",
+      "A coral reef",
+      "A hard wing"
+    ],
+    "answerIndex": 1,
+    "reason": "Oysters coat an invading grain of sand in layers to form a pearl (p. 14; ETEA PST Malakand 2025 #33 & CT Bannu 2025 #75!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q156",
+    "qNum": 156,
+    "question": "Which marine invertebrate has a spiny skin, no distinct head, and belongs to Echinoderms?",
+    "options": [
+      "Starfish",
+      "Snail",
+      "Earthworm",
+      "Cockroach"
+    ],
+    "answerIndex": 0,
+    "reason": "Starfish is a spiny-skinned echinoderm with no distinct head (p. 14; ETEA CT Hazara 2022 #75 & DM CBT 2025 C3!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q157",
+    "qNum": 157,
+    "question": "Why protection of organisms is necessary for the existence of the world?",
+    "options": [
+      "Because plants do not need soil or water",
+      "Because extinct animals can easily come back",
+      "Because all animals should be kept in cages",
+      "Because biodiversity maintains balanced ecosystems and saves endangered organisms from extinction"
+    ],
+    "answerIndex": 3,
+    "reason": "Protecting habitats and biodiversity prevents extinction and preserves ecosystems (pp. 14–16)."
+  },
+  {
+    "id": "c5_science_ch1_2_q158",
+    "qNum": 158,
+    "question": "Define biodiversity.",
+    "options": [
+      "The total rainfall in a desert",
+      "The total weight of rocks in an ocean",
+      "The number of kinds of living things present at a particular place",
+      "The number of wings on an insect"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 14 & Key Point 13 (p. 16) verbatim definition of biodiversity."
+  },
+  {
+    "id": "c5_science_ch1_2_q159",
+    "qNum": 159,
+    "question": "Which human factors are responsible for destroying habitats and threatening biodiversity?",
+    "options": [
+      "Creating national parks and game reserves",
+      "Cultivation, urbanization (extension of cities), deforestation, and excessive hunting",
+      "Planting mangroves along shorelines",
+      "Regularizing trade of endangered animals"
+    ],
+    "answerIndex": 1,
+    "reason": "Pages 15–16 list cultivation, urbanization, deforestation, and excessive hunting."
+  },
+  {
+    "id": "c5_science_ch1_2_q160",
+    "qNum": 160,
+    "question": "The term 'species very likely to become extinct in the near future' refers to:",
+    "options": [
+      "Endangered organisms",
+      "Decomposers",
+      "Vertebrates",
+      "Extinct organisms"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 14 verbatim (also ETEA CT 2022!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q161",
+    "qNum": 161,
+    "question": "Which set lists ONLY endangered animals of Pakistan mentioned on page 14?",
+    "options": [
+      "Cockroach, mosquito, and housefly",
+      "Dinosaurs, mammoth, and dodo",
+      "Cow, goat, cat, and sparrow",
+      "Snow leopard, green turtle, hawk, Indus dolphin, and markhor"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 14 lists snow leopard, green turtle, hawk, Indus dolphin, and markhor."
+  },
+  {
+    "id": "c5_science_ch1_2_q162",
+    "qNum": 162,
+    "question": "Which pair correctly matches an EXTINCT animal and an ENDANGERED animal from page 14?",
+    "options": [
+      "Extinct: Markhor; Endangered: Dinosaurs",
+      "Extinct: Sparrow; Endangered: Goat",
+      "Extinct: Dinosaurs; Endangered: Bengal tiger / Panda / Markhor",
+      "Extinct: Panda; Endangered: Cat"
+    ],
+    "answerIndex": 2,
+    "reason": "Dinosaurs are extinct; Bengal tiger, panda, markhor, etc. are endangered (p. 14)."
+  },
+  {
+    "id": "c5_science_ch1_2_q163",
+    "qNum": 163,
+    "question": "Which trees are disappearing fast in Bunair (KPK), Ziarat (Balochistan), and Sindh seashores respectively?",
+    "options": [
+      "Juniper, Mangrove, and Pine",
+      "Pine, Juniper, and Mangrove",
+      "Fern, Sugarcane, and Bamboo",
+      "Mango, Rose, and Wheat"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 15 Do you know? #1 verbatim."
+  },
+  {
+    "id": "c5_science_ch1_2_q164",
+    "qNum": 164,
+    "question": "Which statement is TRUE about the Indus dolphin according to page 15?",
+    "options": [
+      "It is blind (can differentiate light and darkness) and now lives only between Jinnah and Kotri barrages",
+      "Its population increased because of dam construction",
+      "It lives only in Ziarat forests",
+      "It has bright sharp eyes and hunts on land"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 15 Do you know? #2 verbatim."
+  },
+  {
+    "id": "c5_science_ch1_2_q165",
+    "qNum": 165,
+    "question": "What is a game reserve (also known as a game park)?",
+    "options": [
+      "A park strictly for playing cricket",
+      "A water reservoir built by a dam",
+      "A storehouse for wheat seeds",
+      "A large area of land where wild animals live safely (with controlled hunting in some)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 15 Do you know? verbatim."
+  },
+  {
+    "id": "c5_science_ch1_2_q166",
+    "qNum": 166,
+    "question": "All of the following are benefits of mangroves described on page 15 EXCEPT:",
+    "options": [
+      "They act as nurseries for fish, crabs, and prawns",
+      "They reduce city smoke and pollution",
+      "They grow in dry snowy mountains",
+      "They protect shorelines from being damaged"
+    ],
+    "answerIndex": 2,
+    "reason": "Mangroves are small coastal trees, not mountain plants (p. 15; ETEA PST 2025 #26!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q167",
+    "qNum": 167,
+    "question": "What does the term \"biodiversity\" mean?",
+    "options": [
+      "The number of vehicles in a city",
+      "The variety of living things found in a particular place",
+      "The total weight of rocks on a mountain",
+      "The average rainfall in one year"
+    ],
+    "answerIndex": 1,
+    "reason": "Biodiversity refers to the variety of living organisms in an area (p. 14)."
+  },
+  {
+    "id": "c5_science_ch1_2_q168",
+    "qNum": 168,
+    "question": "A chart showing pictures of many different plants and animals pasted together (Activity 1.7) represents:",
+    "options": [
+      "Biodiversity",
+      "Urbanization",
+      "Extinction",
+      "Monera"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 1.7 (p. 14) demonstrates the concept of biodiversity."
+  },
+  {
+    "id": "c5_science_ch1_2_q169",
+    "qNum": 169,
+    "question": "Which action does NOT help conserve biodiversity?",
+    "options": [
+      "Increasing game reserves",
+      "Establishing national parks",
+      "Regularizing trade of endangered animals",
+      "Excessive hunting and deforestation"
+    ],
+    "answerIndex": 3,
+    "reason": "Excessive hunting and deforestation destroy biodiversity (pp. 15–16)."
+  },
+  {
+    "id": "c5_science_ch1_2_q170",
+    "qNum": 170,
+    "question": "Organisms that are NO longer found anywhere on Earth are called:",
+    "options": [
+      "Producers",
+      "Endangered",
+      "Extinct",
+      "Amphibians"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 14: 'no longer found in this world are called extinct e.g., dinosaurs.'"
+  },
+  {
+    "id": "c5_science_ch1_2_q171",
+    "qNum": 171,
+    "question": "What is the correct definition of an endangered species?",
+    "options": [
+      "A species that has already completely disappeared from Earth",
+      "A species whose population has declined so much that it is likely to become extinct soon",
+      "A species that lives only in home aquariums",
+      "A species found only on other planets"
+    ],
+    "answerIndex": 1,
+    "reason": "Endangered species are at risk of becoming extinct soon, unlike extinct species which are already gone (p. 15; ETEA CT Dir/Swat 2022!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q172",
+    "qNum": 172,
+    "question": "Which human activity MOST directly helps protect endangered species in Pakistan?",
+    "options": [
+      "Planting trees and establishing protected game reserves/national parks",
+      "Hunting rare animals without restriction",
+      "Dumping untreated factory waste into rivers",
+      "Cutting down mangrove and juniper forests"
+    ],
+    "answerIndex": 0,
+    "reason": "Afforestation and creating protected areas help conserve endangered biodiversity (p. 15)."
+  },
+  {
+    "id": "c5_science_ch1_2_q173",
+    "qNum": 173,
+    "question": "Which one of the following is not a microorganism?",
+    "options": [
+      "Bacteria",
+      "Virus",
+      "Protozoa",
+      "Ant"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Exercise Q1.v verbatim: Ant is a visible insect, not a microorganism (p. 30)."
+  },
+  {
+    "id": "c5_science_ch1_2_q174",
+    "qNum": 174,
+    "question": "Do all the organisms are just those which we see with the naked eye?",
+    "options": [
+      "Yes, every living thing is visible without any tool",
+      "Only plants can be invisible",
+      "No, tiny organisms called microorganisms can only be seen under a microscope",
+      "No living thing is smaller than an ant"
+    ],
+    "answerIndex": 2,
+    "reason": "Opening Bubble 1 & p. 21 definition of microorganisms."
+  },
+  {
+    "id": "c5_science_ch1_2_q175",
+    "qNum": 175,
+    "question": "Are all the invisible organisms (microorganisms) harmful?",
+    "options": [
+      "Only bacteria are harmless and all fungi are deadly",
+      "No, many are useful (digestion, food, medicines, decomposition)",
+      "Yes, viruses and bacteria never help anything",
+      "Yes, every single microorganism causes death"
+    ],
+    "answerIndex": 1,
+    "reason": "Opening Bubble 2; pp. 22, 24, 27–28 prove many microorganisms are beneficial."
+  },
+  {
+    "id": "c5_science_ch1_2_q176",
+    "qNum": 176,
+    "question": "Why is it necessary to brush the teeth after meals?",
+    "options": [
+      "To dry out the mouth completely",
+      "To make teeth grow longer overnight",
+      "To turn saliva into solid bone",
+      "To remove leftover food and prevent harmful mouth bacteria from damaging teeth"
+    ],
+    "answerIndex": 3,
+    "reason": "Opening Bubble 3 relates daily hygiene to controlling harmful bacteria on leftover food."
+  },
+  {
+    "id": "c5_science_ch1_2_q177",
+    "qNum": 177,
+    "question": "In Activity 2.1, what happens when you look down through the water drop onto a tiny object at the base of the cup?",
+    "options": [
+      "The object vanishes completely",
+      "The object changes color to red",
+      "The cup fills with smoke",
+      "The tiny object appears magnified (larger)"
+    ],
+    "answerIndex": 3,
+    "reason": "Core observation of Activity 2.1 (p. 21)."
+  },
+  {
+    "id": "c5_science_ch1_2_q178",
+    "qNum": 178,
+    "question": "In Activity 2.1 (making a simple microscope), which item acts as the magnifying lens?",
+    "options": [
+      "The rubber band around the rim",
+      "The scissors used to cut the hole",
+      "A drop of water on the thin plastic sheet",
+      "The dry plastic cup itself"
+    ],
+    "answerIndex": 2,
+    "reason": "The water drop placed on the plastic sheet bends light and magnifies the tiny object (p. 21)."
+  },
+  {
+    "id": "c5_science_ch1_2_q179",
+    "qNum": 179,
+    "question": "Why is a small hole made at the base of the plastic cup in Activity 2.1?",
+    "options": [
+      "To tie the rubber band through it",
+      "To place the tiny object to be observed directly below the water-drop lens",
+      "To pour hot tea inside the cup",
+      "To let insects fly into the water"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 2.1 places the tiny object through/at the base hole to view it from above."
+  },
+  {
+    "id": "c5_science_ch1_2_q180",
+    "qNum": 180,
+    "question": "Why do we need a microscope to confirm the presence of organisms mentioned in Opening Bubble 1?",
+    "options": [
+      "Because microorganisms are far too small to see with the naked eye",
+      "Because they live only underground",
+      "Because they are completely transparent glass",
+      "Because they move faster than light"
+    ],
+    "answerIndex": 0,
+    "reason": "Opening Bubble 1 leads directly into the p. 21 microscope definition."
+  },
+  {
+    "id": "c5_science_ch1_2_q181",
+    "qNum": 181,
+    "question": "Which habit directly prevents mouth bacteria from feeding on leftover food after meals?",
+    "options": [
+      "Sleeping immediately without rinsing",
+      "Eating more sweets",
+      "Avoiding drinking water",
+      "Brushing teeth after meals"
+    ],
+    "answerIndex": 3,
+    "reason": "Directly converts Opening Bubble 3 (p. 20) into a diagnostic MCQ."
+  },
+  {
+    "id": "c5_science_ch1_2_q182",
+    "qNum": 182,
+    "question": "Which special instrument is required to observe microorganisms?",
+    "options": [
+      "Periscope",
+      "Telescope",
+      "Microscope",
+      "Barometer"
+    ],
+    "answerIndex": 2,
+    "reason": "Microorganisms can only be seen under a microscope (p. 21)."
+  },
+  {
+    "id": "c5_science_ch1_2_q183",
+    "qNum": 183,
+    "question": "All those tiny organisms that can only be seen under a microscope are called:",
+    "options": [
+      "Vertebrates",
+      "Microorganisms",
+      "Mammals",
+      "Amphibians"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact textbook definition of microorganisms (p. 21)."
+  },
+  {
+    "id": "c5_science_ch1_2_q184",
+    "qNum": 184,
+    "question": "On which three criteria are microorganisms divided into main groups on page 22?",
+    "options": [
+      "Size, structure, and need of food",
+      "Wingspan, feathers, and eggs",
+      "Root length, flower color, and seeds",
+      "Color, weight, and number of legs"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 22 states microorganisms are grouped by size, structure, and need of food."
+  },
+  {
+    "id": "c5_science_ch1_2_q185",
+    "qNum": 185,
+    "question": "Which three main groups of microorganisms are studied in Chapter 2?",
+    "options": [
+      "Monocots, dicots, and pines",
+      "Fish, reptiles, and birds",
+      "Sponges, worms, and molluscs",
+      "Viruses, bacteria, and small fungi"
+    ],
+    "answerIndex": 3,
+    "reason": "Chapter 2 focuses on viruses, bacteria, and small fungi (p. 22)."
+  },
+  {
+    "id": "c5_science_ch1_2_q186",
+    "qNum": 186,
+    "question": "Which Key Point accurately summarizes microorganisms on page 29?",
+    "options": [
+      "Large animals living in forests",
+      "Plants without roots",
+      "Tiny organisms that can only be seen under a microscope",
+      "Metals inside rocks"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point 1 verbatim (p. 29)."
+  },
+  {
+    "id": "c5_science_ch1_2_q187",
+    "qNum": 187,
+    "question": "Which of the following can be seen clearly with the naked eye and is NOT a microorganism?",
+    "options": [
+      "Polio virus",
+      "Housefly",
+      "Yeast cell",
+      "Bacterium"
+    ],
+    "answerIndex": 1,
+    "reason": "Like an ant (Q1.v), a housefly is a macroscopic insect, not a microorganism."
+  },
+  {
+    "id": "c5_science_ch1_2_q188",
+    "qNum": 188,
+    "question": "A student forgets to put the water drop on the plastic sheet in Activity 2.1. What will happen when viewing the tiny object?",
+    "options": [
+      "It will NOT appear magnified",
+      "It will explode immediately",
+      "It will shine brightly in the dark",
+      "It will turn into a virus"
+    ],
+    "answerIndex": 0,
+    "reason": "Without the curved water drop, there is no magnifying lens (p. 21)."
+  },
+  {
+    "id": "c5_science_ch1_2_q189",
+    "qNum": 189,
+    "question": "If a student eats sugary sweets before bed and skips brushing teeth, what is the main biological risk?",
+    "options": [
+      "Teeth turn into green leaves",
+      "Viruses stop reproducing inside humans",
+      "Beneficial yoghurt grows on the tongue",
+      "Harmful mouth bacteria multiply on food remains and damage the teeth"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Opening Bubble 3 (p. 20): tooth brushing removes leftover food that feeds harmful bacteria."
+  },
+  {
+    "id": "c5_science_ch1_2_q190",
+    "qNum": 190,
+    "question": "Why is the prefix 'micro-' used in the word 'microorganism'?",
+    "options": [
+      "Because they are bigger than elephants",
+      "Because they have zero water in them",
+      "Because they are extremely tiny and invisible without magnification",
+      "Because they live only in microwave ovens"
+    ],
+    "answerIndex": 2,
+    "reason": "'Micro' means extremely small, matching the p. 21 definition."
+  },
+  {
+    "id": "c5_science_ch1_2_q191",
+    "qNum": 191,
+    "question": "What is the cause of the polio disease?",
+    "options": [
+      "Protozoa",
+      "Virus",
+      "Fungi",
+      "Bacteria"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.ii verbatim: Polio is caused by a virus (pp. 22, 25, 30)."
+  },
+  {
+    "id": "c5_science_ch1_2_q192",
+    "qNum": 192,
+    "question": "Do you think that viruses are truly living organisms like bacteria? Why?",
+    "options": [
+      "No, they are a link between living and nonliving — nonliving outside and reproducing only inside a host",
+      "Yes, they walk on legs and eat green leaves",
+      "No, they are made of pure glass and never cause disease",
+      "Yes, they photosynthesize in sunlight"
+    ],
+    "answerIndex": 0,
+    "reason": "Point to Ponder! #1 (p. 23) answered directly from p. 22 text."
+  },
+  {
+    "id": "c5_science_ch1_2_q193",
+    "qNum": 193,
+    "question": "Which fact best answers Point to Ponder! #1 ('Do you think viruses are living organisms?')?",
+    "options": [
+      "They are multicellular insects",
+      "They are a link between living and nonliving — reproducing only inside a host",
+      "They live independently on dry rocks",
+      "They are green plants that make food"
+    ],
+    "answerIndex": 1,
+    "reason": "Directly converts Point to Ponder! #1 (p. 23) to MCQ."
+  },
+  {
+    "id": "c5_science_ch1_2_q194",
+    "qNum": 194,
+    "question": "Which group of microorganisms acts as a link between living and nonliving things?",
+    "options": [
+      "Algae",
+      "Bacteria",
+      "Viruses",
+      "Fungi"
+    ],
+    "answerIndex": 2,
+    "reason": "Viruses form a link between living and nonliving things (p. 22)."
+  },
+  {
+    "id": "c5_science_ch1_2_q195",
+    "qNum": 195,
+    "question": "Where can viruses reproduce?",
+    "options": [
+      "On dry plastic tables without a host",
+      "Only inside the body of a living organism",
+      "Inside pure distilled water alone",
+      "On sand dunes in sunlight"
+    ],
+    "answerIndex": 1,
+    "reason": "Viruses reproduce only inside living organisms (p. 22)."
+  },
+  {
+    "id": "c5_science_ch1_2_q196",
+    "qNum": 196,
+    "question": "How does a virus behave when it is outside the body of a living organism?",
+    "options": [
+      "Like a nonliving thing",
+      "Like a green flowering plant",
+      "Like a mushroom",
+      "Like a fast-running animal"
+    ],
+    "answerIndex": 0,
+    "reason": "Outside living organisms, viruses behave like nonliving things (p. 22)."
+  },
+  {
+    "id": "c5_science_ch1_2_q197",
+    "qNum": 197,
+    "question": "How does page 22 describe viruses in terms of harm to living things?",
+    "options": [
+      "Essential for making wooden chairs",
+      "Mostly helpful for baking bread",
+      "Used to make yoghurt every day",
+      "Very harmful (cause diseases like hepatitis, polio, flu)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 22 states viruses are very harmful and cause diseases."
+  },
+  {
+    "id": "c5_science_ch1_2_q198",
+    "qNum": 198,
+    "question": "Which three viruses are illustrated on page 22 of the textbook?",
+    "options": [
+      "Yeast, Mold, and Mushroom",
+      "Amoeba, Paramecium, and Spirogyra",
+      "Polio virus, Corona virus, and Bacteriophage virus",
+      "Round, Rod-shaped, and Spiral"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact diagram labels on p. 22."
+  },
+  {
+    "id": "c5_science_ch1_2_q199",
+    "qNum": 199,
+    "question": "Compared to bacteria and fungi, how are viruses described on page 22?",
+    "options": [
+      "Thread-like green plants",
+      "Very tiny infectious particles",
+      "Hard-shelled aquatic creatures",
+      "Large multicellular animals"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 22 defines viruses as very tiny infectious particles."
+  },
+  {
+    "id": "c5_science_ch1_2_q200",
+    "qNum": 200,
+    "question": "A student asks whether viruses can multiply in a glass of plain water. What is the correct answer?",
+    "options": [
+      "No — viruses can reproduce only inside the body of a living organism",
+      "Only on sunny days",
+      "Yes — viruses multiply fastest in plain water",
+      "Yes — if the water has sugar"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Point 3 & p. 22."
+  },
+  {
+    "id": "c5_science_ch1_2_q201",
+    "qNum": 201,
+    "question": "Which of the following is NOT a bacterial disease? (ETEA CT Hazara 2025 pattern)",
+    "options": [
+      "Pneumonia",
+      "Tuberculosis",
+      "Cholera",
+      "Polio"
+    ],
+    "answerIndex": 3,
+    "reason": "Polio is caused by a virus, not bacteria (p. 25; ETEA CT Hazara 2025 #86!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q202",
+    "qNum": 202,
+    "question": "Why is a virus called 'nonliving' when sitting on a doorknob?",
+    "options": [
+      "It has dry scales like a reptile",
+      "It turns into water",
+      "It cannot reproduce or perform life functions outside a host organism",
+      "It has no atoms or molecules"
+    ],
+    "answerIndex": 2,
+    "reason": "Viruses show living reproduction only inside a living cell (p. 22)."
+  },
+  {
+    "id": "c5_science_ch1_2_q203",
+    "qNum": 203,
+    "question": "The tadpole-shaped virus labeled on page 22 alongside Polio and Corona viruses is the:",
+    "options": [
+      "Earthworm virus",
+      "Bacteriophage virus",
+      "Mushroom virus",
+      "Bread mold virus"
+    ],
+    "answerIndex": 1,
+    "reason": "Bacteriophage virus is specifically labeled on p. 22."
+  },
+  {
+    "id": "c5_science_ch1_2_q204",
+    "qNum": 204,
+    "question": "A scientist stores purified virus particles in a dry sealed glass vial for months without any host cells. What happens?",
+    "options": [
+      "They remain inactive like nonliving particles and do NOT reproduce",
+      "They double in number every 20 minutes",
+      "They break down the glass into simple soil",
+      "They release carbon dioxide like yeast"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Point to Ponder! #1 (p. 23): viruses cannot reproduce outside a living host (p. 22)."
+  },
+  {
+    "id": "c5_science_ch1_2_q205",
+    "qNum": 205,
+    "question": "Which statement accurately compares viruses and bacteria?",
+    "options": [
+      "Bacteria are nonliving outside hosts, while viruses have 3 shapes",
+      "Both viruses and bacteria have chlorophyll",
+      "Viruses make yoghurt, while bacteria cause polio",
+      "Viruses reproduce only inside a host, while bacteria are single-celled organisms living everywhere"
+    ],
+    "answerIndex": 3,
+    "reason": "Direct contrast of p. 22 Virus and Bacteria sections."
+  },
+  {
+    "id": "c5_science_ch1_2_q206",
+    "qNum": 206,
+    "question": "All of the following are caused by viruses EXCEPT:",
+    "options": [
+      "Flu",
+      "Polio",
+      "Tuberculosis",
+      "Hepatitis"
+    ],
+    "answerIndex": 2,
+    "reason": "Tuberculosis is bacterial; Polio, Hepatitis, and Flu are viral (pp. 22, 25)."
+  },
+  {
+    "id": "c5_science_ch1_2_q207",
+    "qNum": 207,
+    "question": "Which statement is TRUE about viruses?",
+    "options": [
+      "They break down dead leaves as decomposers",
+      "They are infectious particles that require a host to multiply",
+      "They have round, rod, and spiral shapes like all bacteria",
+      "They are visible with the naked eye"
+    ],
+    "answerIndex": 1,
+    "reason": "Only inside a host do viruses reproduce (p. 22)."
+  },
+  {
+    "id": "c5_science_ch1_2_q208",
+    "qNum": 208,
+    "question": "In what types of environment do bacteria live?",
+    "options": [
+      "Everywhere: air, water, soil, and inside living things",
+      "Only inside dry plastic bottles",
+      "Only on the surface of the Moon",
+      "Only in icebergs at the South Pole"
+    ],
+    "answerIndex": 0,
+    "reason": "Point to Ponder! #2 (p. 23) answered from p. 22: air, water, soil, and inside living things."
+  },
+  {
+    "id": "c5_science_ch1_2_q209",
+    "qNum": 209,
+    "question": "According to Exercise Q2.iii, bacteria in our daily lives have:",
+    "options": [
+      "No role in nature at all",
+      "Only harmful effects",
+      "Only benefits and zero diseases",
+      "Both beneficial roles (digestion, yoghurt) and harmful effects (diseases, food spoilage)"
+    ],
+    "answerIndex": 3,
+    "reason": "Direct prompt from Exercise Q2.iii (p. 30)."
+  },
+  {
+    "id": "c5_science_ch1_2_q210",
+    "qNum": 210,
+    "question": "Which pair lists TWO benefits of bacteria taught in Chapter 2?",
+    "options": [
+      "Causing polio AND causing ringworm",
+      "Spoiling milk AND causing pneumonia",
+      "Helping digestion/absorption in small intestine AND making yoghurt",
+      "Causing malaria AND damaging wood"
+    ],
+    "answerIndex": 2,
+    "reason": "Q2.iii (p. 30): useful bacteria help digestion (p. 22), make yoghurt, and clean waste water (p. 27)."
+  },
+  {
+    "id": "c5_science_ch1_2_q211",
+    "qNum": 211,
+    "question": "Which pair lists TWO harmful effects of bacteria?",
+    "options": [
+      "Releasing oxygen AND forming pearls",
+      "Causing pneumonia/tuberculosis AND spoiling food/milk",
+      "Making yoghurt AND cleaning sewerage",
+      "Making bread rise AND producing penicillin"
+    ],
+    "answerIndex": 1,
+    "reason": "Q2.iii (p. 30): harmful bacteria cause diseases (pp. 22, 25) and spoil food (p. 24)."
+  },
+  {
+    "id": "c5_science_ch1_2_q212",
+    "qNum": 212,
+    "question": "Bacteria are:",
+    "options": [
+      "Single-celled organisms",
+      "Animals with backbones",
+      "Multicellular plants with roots",
+      "Nonliving crystals"
+    ],
+    "answerIndex": 0,
+    "reason": "Bacteria are single-celled microorganisms (p. 22)."
+  },
+  {
+    "id": "c5_science_ch1_2_q213",
+    "qNum": 213,
+    "question": "In which human organ do useful bacteria help in digestion and absorption of food?",
+    "options": [
+      "Lungs",
+      "Heart",
+      "Kidneys",
+      "Small intestine"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 22 states useful bacteria help in digestion and absorption of food in the small intestine."
+  },
+  {
+    "id": "c5_science_ch1_2_q214",
+    "qNum": 214,
+    "question": "According to Interesting Information on page 22, beneficial bacteria are also called:",
+    "options": [
+      "Viruses",
+      "Parasites",
+      "Useful bacteria",
+      "Pathogens"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 22 Interesting Information #1: beneficial bacteria = useful bacteria; harmful ones are very few."
+  },
+  {
+    "id": "c5_science_ch1_2_q215",
+    "qNum": 215,
+    "question": "How does the number of bacteria in our body compare with the number of our body cells?",
+    "options": [
+      "There are exactly 100 bacteria in the body",
+      "Bacteria in our body are MORE than the cells of our body",
+      "Our body has zero bacteria inside",
+      "Body cells are ten times more than bacteria"
+    ],
+    "answerIndex": 1,
+    "reason": "Interesting Information #2 verbatim (p. 22)."
+  },
+  {
+    "id": "c5_science_ch1_2_q216",
+    "qNum": 216,
+    "question": "The number of bacteria in a small spoon of soil is approximately equal to the population of:",
+    "options": [
+      "Africa",
+      "One small village",
+      "A single school",
+      "One family"
+    ],
+    "answerIndex": 0,
+    "reason": "Interesting Information #3 verbatim (p. 22)."
+  },
+  {
+    "id": "c5_science_ch1_2_q217",
+    "qNum": 217,
+    "question": "What are the three shapes of bacteria shown on page 23?",
+    "options": [
+      "Star-shaped, flat, and leafy",
+      "Cube, cone, and pyramid",
+      "Square, triangular, and hexagonal",
+      "Round, rod-shaped, and spiral"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact three bacterial shapes illustrated on p. 23."
+  },
+  {
+    "id": "c5_science_ch1_2_q218",
+    "qNum": 218,
+    "question": "Which statement accurately reflects the ratio of harmful to useful bacteria on page 22?",
+    "options": [
+      "Exactly half of all bacteria cause polio",
+      "All bacteria are harmful to humans",
+      "Harmful bacteria are very few, while a large number of bacteria are useful",
+      "There are zero useful bacteria in nature"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 22 states a few bacteria are harmful, while a large number are useful."
+  },
+  {
+    "id": "c5_science_ch1_2_q219",
+    "qNum": 219,
+    "question": "Which statement matches Key Point 4 about bacteria on page 29?",
+    "options": [
+      "They are multicellular plants",
+      "They are single-celled organisms found everywhere; some are useful and a few are harmful",
+      "They live only inside humans",
+      "All bacteria cause tuberculosis"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 4 verbatim (p. 29)."
+  },
+  {
+    "id": "c5_science_ch1_2_q220",
+    "qNum": 220,
+    "question": "Which of the following is NOT one of the three shapes of bacteria described in Chapter 2?",
+    "options": [
+      "Triangular",
+      "Rod-shaped",
+      "Spiral",
+      "Round"
+    ],
+    "answerIndex": 0,
+    "reason": "The three shapes are round, rod-shaped, and spiral (p. 23)."
+  },
+  {
+    "id": "c5_science_ch1_2_q221",
+    "qNum": 221,
+    "question": "Which set lists ONLY diseases caused by bacteria?",
+    "options": [
+      "Measles, mumps, and COVID-19",
+      "Polio, flu, and hepatitis",
+      "Ringworm, athlete's foot, and rust",
+      "Pneumonia, tuberculosis, and diarrhea"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 22 lists pneumonia, tuberculosis, and diarrhea (p. 25 adds typhoid & cholera)."
+  },
+  {
+    "id": "c5_science_ch1_2_q222",
+    "qNum": 222,
+    "question": "Connecting Chapter 1 and Chapter 2, bacteria belong to which kingdom in the Five Kingdom System?",
+    "options": [
+      "Protista",
+      "Fungi",
+      "Monera",
+      "Plantae"
+    ],
+    "answerIndex": 2,
+    "reason": "Chapter 1 (p. 3) places all bacteria in Kingdom Monera."
+  },
+  {
+    "id": "c5_science_ch1_2_q223",
+    "qNum": 223,
+    "question": "If all useful bacteria inside the human small intestine suddenly disappeared, which function would suffer most?",
+    "options": [
+      "Focusing of light by the eye",
+      "Digestion and absorption of food",
+      "Hearing of sound by the ear",
+      "Pumping of blood by the heart"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 22 notes useful bacteria assist digestion and absorption in the small intestine."
+  },
+  {
+    "id": "c5_science_ch1_2_q224",
+    "qNum": 224,
+    "question": "Mushrooms belong to which group of microorganisms?",
+    "options": [
+      "Virus",
+      "Fungi",
+      "Bacteria",
+      "Protozoa"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.i verbatim: Mushrooms belong to Fungi (pp. 23, 30)."
+  },
+  {
+    "id": "c5_science_ch1_2_q225",
+    "qNum": 225,
+    "question": "Penicillium is an example of which group?",
+    "options": [
+      "Protozoa",
+      "Fungi",
+      "Bacteria",
+      "Virus"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.iii verbatim: Penicillium is a fungus (pp. 23, 28, 30; ETEA PST Bannu/Kohat 2022 #41!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q226",
+    "qNum": 226,
+    "question": "How does page 23 describe fungi compared to plants and animals?",
+    "options": [
+      "They are warm-blooded animals",
+      "They are single-celled viruses",
+      "They are green plants that use sunlight",
+      "They are neither like plants nor animals and cannot make their own food"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 23 states fungi are neither like plants nor animals and cannot make their own food."
+  },
+  {
+    "id": "c5_science_ch1_2_q227",
+    "qNum": 227,
+    "question": "Where do saprophytic fungi commonly grow and how do they obtain food?",
+    "options": [
+      "They grow on dead and decaying matter, decompose it, and absorb simple materials",
+      "They live inside human blood cells like viruses",
+      "They hunt insects using sharp teeth",
+      "They photosynthesize using chlorophyll in leaves"
+    ],
+    "answerIndex": 0,
+    "reason": "Fungi grow on dead/decaying matter, decompose it, and absorb simple materials (p. 23)."
+  },
+  {
+    "id": "c5_science_ch1_2_q228",
+    "qNum": 228,
+    "question": "Which pair gives two examples of fungi named in the text on page 23?",
+    "options": [
+      "Yeast and Penicillium",
+      "Polio and Corona",
+      "Round and Spiral",
+      "Spirogyra and Amoeba"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 23 names Yeast and Penicillium as fungal examples (and pictures Mold on orange, Mushroom, Yeast)."
+  },
+  {
+    "id": "c5_science_ch1_2_q229",
+    "qNum": 229,
+    "question": "How many types of mushrooms can glow like a firefly according to page 23?",
+    "options": [
+      "About 5 types",
+      "None at all",
+      "Only 2 types",
+      "More than 100 types"
+    ],
+    "answerIndex": 3,
+    "reason": "Interesting Information box (p. 23): more than 100 types of mushrooms glow like a firefly."
+  },
+  {
+    "id": "c5_science_ch1_2_q230",
+    "qNum": 230,
+    "question": "Which two human skin diseases are caused by fungi on page 23?",
+    "options": [
+      "Malaria and dengue",
+      "Polio and flu",
+      "Ringworm and athlete's foot",
+      "Cholera and typhoid"
+    ],
+    "answerIndex": 2,
+    "reason": "Ringworm and athlete's foot are fungal diseases (pp. 23, 25)."
+  },
+  {
+    "id": "c5_science_ch1_2_q231",
+    "qNum": 231,
+    "question": "Which three images illustrate Fungi on page 23?",
+    "options": [
+      "Polio virus, Corona virus, and Bacteriophage",
+      "Mold on orange, Mushroom, and Yeast",
+      "Round, Rod-shaped, and Spiral bacteria",
+      "Rust, Smut, and Polio patient"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact photo labels on p. 23."
+  },
+  {
+    "id": "c5_science_ch1_2_q232",
+    "qNum": 232,
+    "question": "Which statement matches Key Point 5 about fungi on page 29?",
+    "options": [
+      "They cannot make their own food and grow on dead and decaying matter",
+      "They are single-celled viruses",
+      "They reproduce only inside human blood",
+      "They have green leaves and flowers"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Point 5 verbatim (p. 29)."
+  },
+  {
+    "id": "c5_science_ch1_2_q233",
+    "qNum": 233,
+    "question": "Athlete's foot is caused by which type of microorganism? (ETEA PET 2022 #20 pattern)",
+    "options": [
+      "Protozoan",
+      "Virus",
+      "Bacterium",
+      "Fungus"
+    ],
+    "answerIndex": 3,
+    "reason": "Athlete's foot is a fungal infection (pp. 23, 25; ETEA PET 27-03-2022 #20!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q234",
+    "qNum": 234,
+    "question": "Which of the following is NOT caused by bacteria? (ETEA CT D.I. Khan 2022 #28 pattern)",
+    "options": [
+      "Typhoid",
+      "Cholera",
+      "Ringworm",
+      "Pneumonia"
+    ],
+    "answerIndex": 2,
+    "reason": "Ringworm is caused by fungi, not bacteria (pp. 23, 25; ETEA CT D.I. Khan 2022 #28!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q235",
+    "qNum": 235,
+    "question": "A greenish-blue fuzzy layer growing on a rotten orange belongs to:",
+    "options": [
+      "Animalia",
+      "Fungi (mold)",
+      "Plantae",
+      "Viruses"
+    ],
+    "answerIndex": 1,
+    "reason": "Mold on orange is pictured as a fungus on p. 23."
+  },
+  {
+    "id": "c5_science_ch1_2_q236",
+    "qNum": 236,
+    "question": "Why can fungi NOT make their own food like green plants?",
+    "options": [
+      "They lack chlorophyll",
+      "They live only underwater",
+      "They lack water",
+      "They lack sunlight in forests"
+    ],
+    "answerIndex": 0,
+    "reason": "Connects Ch. 1 p. 3 (no chlorophyll) to Ch. 2 p. 23 (cannot make own food)."
+  },
+  {
+    "id": "c5_science_ch1_2_q237",
+    "qNum": 237,
+    "question": "Which living organism mentioned in Chapter 2 has more than 100 types that glow like a firefly?",
+    "options": [
+      "Bacteria",
+      "Polio viruses",
+      "Bacteriophages",
+      "Mushrooms"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 23 Interesting Information specifically states >100 types of mushrooms glow like a fireflies."
+  },
+  {
+    "id": "c5_science_ch1_2_q238",
+    "qNum": 238,
+    "question": "What would happen if there were NO decomposers in the world?",
+    "options": [
+      "Dead animals would instantly turn into gold",
+      "Oxygen would increase to 100% of air",
+      "Dead bodies and wastes would pile up and CO₂/nitrogen would not be recycled for producers",
+      "Green plants would grow ten times faster"
+    ],
+    "answerIndex": 2,
+    "reason": "Point to Ponder! (p. 24): without decomposers, organic matter piles up and abiotic-biotic recycling stops."
+  },
+  {
+    "id": "c5_science_ch1_2_q239",
+    "qNum": 239,
+    "question": "Which statement gives the textbook reason why some bacteria and fungi are called decomposers?",
+    "options": [
+      "They live only inside mosquito wings",
+      "They break down organic molecules of dead bodies and food into simple components",
+      "They photosynthesize using sunlight",
+      "They cause viral infections only"
+    ],
+    "answerIndex": 1,
+    "reason": "Direct prompt from Exercise Q2.ii (p. 30)."
+  },
+  {
+    "id": "c5_science_ch1_2_q240",
+    "qNum": 240,
+    "question": "Why are some bacteria and fungi called decomposers?",
+    "options": [
+      "They break down organic molecules of food and dead bodies into simple components",
+      "They produce food using sunlight",
+      "They cause only viral diseases",
+      "They store water inside desert plants"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact Q2.ii answer from p. 24."
+  },
+  {
+    "id": "c5_science_ch1_2_q241",
+    "qNum": 241,
+    "question": "In which forest will fallen leaves decompose FASTER, and why?",
+    "options": [
+      "Both decompose at the exact same speed",
+      "Neither decomposes because leaves have no bacteria",
+      "In a cold, dry forest — because freezing helps fungi multiply",
+      "In a hot, moist forest — because temperature, humidity, and oxygen speed up decomposition"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise Q3 CRQ (pp. 30–31) directly tests the 3 decomposition factors from p. 24."
+  },
+  {
+    "id": "c5_science_ch1_2_q242",
+    "qNum": 242,
+    "question": "Which two groups of microorganisms act as decomposers? (ETEA PET 2021 #82 & PST Hazara 2022 #67)",
+    "options": [
+      "Plants and algae",
+      "Viruses and insects",
+      "Bacteria and fungi",
+      "Mammals and birds"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 24 explicitly names bacteria and fungi as decomposers."
+  },
+  {
+    "id": "c5_science_ch1_2_q243",
+    "qNum": 243,
+    "question": "The rate of decomposition increases with an increase in:",
+    "options": [
+      "Cold, dryness, and darkness",
+      "Temperature, humidity, and oxygen",
+      "Plastic, glass, and metal",
+      "Salt, vinegar, and ice"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact 3 factors from p. 24."
+  },
+  {
+    "id": "c5_science_ch1_2_q244",
+    "qNum": 244,
+    "question": "Which two gases are released back into the environment during decomposition?",
+    "options": [
+      "Carbon dioxide and nitrogen gases",
+      "Neon and argon",
+      "Hydrogen and smoke",
+      "Chlorine and helium"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 24: decomposition releases carbon dioxide and nitrogen gases for producers to reuse."
+  },
+  {
+    "id": "c5_science_ch1_2_q245",
+    "qNum": 245,
+    "question": "Which organisms reuse the carbon dioxide and nitrogen gases released by decomposers?",
+    "options": [
+      "Metals",
+      "Viruses",
+      "Bacteriophages",
+      "Producers (plants)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 24: producers reuse CO₂ and nitrogen released during decomposition."
+  },
+  {
+    "id": "c5_science_ch1_2_q246",
+    "qNum": 246,
+    "question": "Which of the following is a HARMFUL effect of decomposition listed on page 24?",
+    "options": [
+      "CO₂ is recycled back to plants",
+      "Sewerage waste water is cleaned",
+      "Milk gets spoiled, bread gets mold, and wood/fruits are damaged",
+      "Antibiotics are produced"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 24 Harmful Effects lists spoiled milk, moldy bread, decomposed fruits/vegetables, and wood damage."
+  },
+  {
+    "id": "c5_science_ch1_2_q247",
+    "qNum": 247,
+    "question": "What happens to dead organisms and food left in warm, damp oxygen-rich conditions?",
+    "options": [
+      "They stay completely unchanged forever",
+      "Decomposers (bacteria and fungi) rapidly break them down into simple components",
+      "They turn into solid plastic",
+      "Viruses turn them into green leaves"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 6 & p. 24."
+  },
+  {
+    "id": "c5_science_ch1_2_q248",
+    "qNum": 248,
+    "question": "In which environment is the rate of decomposition the LOWEST? (ETEA CT Dir/Swat 2022)",
+    "options": [
+      "Desert (very dry)",
+      "Damp compost heap",
+      "Hot humid rainforest",
+      "Warm moist garden soil"
+    ],
+    "answerIndex": 0,
+    "reason": "Deserts lack humidity/moisture, slowing decomposition (p. 24; ETEA CT Dir/Swat 2022!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q249",
+    "qNum": 249,
+    "question": "Why does bread develop mold much faster in a warm, humid kitchen than in a cold, dry refrigerator?",
+    "options": [
+      "Refrigerators contain too much oxygen",
+      "Bread has no organic molecules when cold",
+      "Mold is a virus that hates refrigerators",
+      "Higher temperature and humidity speed up fungal growth and decomposition"
+    ],
+    "answerIndex": 3,
+    "reason": "Direct application of p. 24 temperature + humidity rule."
+  },
+  {
+    "id": "c5_science_ch1_2_q250",
+    "qNum": 250,
+    "question": "Which process continuously recycles matter between the abiotic and biotic components of an ecosystem?",
+    "options": [
+      "Freezing",
+      "Filtration",
+      "Decomposition",
+      "Evaporation"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 24 explicitly states decomposers recycle matter between abiotic and biotic components."
+  },
+  {
+    "id": "c5_science_ch1_2_q251",
+    "qNum": 251,
+    "question": "Drying fruits in the sun prevents them from spoiling quickly because it removes:",
+    "options": [
+      "Colors",
+      "Humidity (moisture)",
+      "Organic molecules",
+      "Carbon dioxide"
+    ],
+    "answerIndex": 1,
+    "reason": "Removing moisture lowers the humidity needed for rapid decomposition (p. 24)."
+  },
+  {
+    "id": "c5_science_ch1_2_q252",
+    "qNum": 252,
+    "question": "Which of the following is NOT a decomposer?",
+    "options": [
+      "Polio virus",
+      "Soil bacteria",
+      "Bread mold (fungus)",
+      "Mushroom"
+    ],
+    "answerIndex": 0,
+    "reason": "Decomposers are bacteria and fungi, never viruses (p. 24)."
+  },
+  {
+    "id": "c5_science_ch1_2_q253",
+    "qNum": 253,
+    "question": "Sealing food tightly inside an airtight container slows decomposition mainly because it restricts:",
+    "options": [
+      "Color pigment",
+      "Water weight",
+      "Organic molecules",
+      "Oxygen (and incoming microbes)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 24 names oxygen alongside temperature and humidity as key decomposition factors."
+  },
+  {
+    "id": "c5_science_ch1_2_q254",
+    "qNum": 254,
+    "question": "The food is contaminated due to the presence of ________ in the environment.",
+    "options": [
+      "moisture",
+      "microorganisms",
+      "air",
+      "heat"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.iv verbatim: microorganisms contaminate food (pp. 24, 30)."
+  },
+  {
+    "id": "c5_science_ch1_2_q255",
+    "qNum": 255,
+    "question": "Which of the following is the exact textbook term for a disease-causing microorganism?",
+    "options": [
+      "Producer",
+      "Pathogen",
+      "Antibiotic",
+      "Cotyledon"
+    ],
+    "answerIndex": 1,
+    "reason": "Direct prompt from Exercise Q2.i (p. 30)."
+  },
+  {
+    "id": "c5_science_ch1_2_q256",
+    "qNum": 256,
+    "question": "What is a pathogen?",
+    "options": [
+      "A tool used to view tiny cells",
+      "A medicine that kills bacteria",
+      "A disease-causing microorganism",
+      "A green plant that makes food"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 24 & Exercise Q2.i: disease-causing microorganisms are called pathogens."
+  },
+  {
+    "id": "c5_science_ch1_2_q257",
+    "qNum": 257,
+    "question": "Diseases caused by pathogens that can spread quickly from one person to another are called:",
+    "options": [
+      "Genetic disorders",
+      "Inherited traits",
+      "Physical fractures",
+      "Infectious diseases (infections)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 24 defines diseases caused by pathogens as infections / infectious diseases."
+  },
+  {
+    "id": "c5_science_ch1_2_q258",
+    "qNum": 258,
+    "question": "Why is covered storage recommended to protect cooked food from contamination?",
+    "options": [
+      "To stop sunlight from turning food blue",
+      "To add more moisture to the food",
+      "To keep airborne microorganisms from landing on and spoiling the food",
+      "To keep viruses warm"
+    ],
+    "answerIndex": 2,
+    "reason": "Applies Exercise Q1.iv (p. 30) to daily food hygiene."
+  },
+  {
+    "id": "c5_science_ch1_2_q259",
+    "qNum": 259,
+    "question": "Which list contains ONLY viral diseases from page 25? (ETEA DM 2025 #12 pattern)",
+    "options": [
+      "Ringworm, athlete's foot, smut, rust",
+      "Hepatitis, flu, polio, COVID-19, measles, mumps",
+      "Diabetes, cancer, fracture, blindness",
+      "Pneumonia, typhoid, cholera, tuberculosis"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact viral diseases table on p. 25; matches ETEA DM 27-04-2025 #12!"
+  },
+  {
+    "id": "c5_science_ch1_2_q260",
+    "qNum": 260,
+    "question": "Which list contains ONLY bacterial diseases from page 25?",
+    "options": [
+      "Pneumonia, typhoid, cholera, tuberculosis",
+      "Malaria, dengue, measles, flu",
+      "Hepatitis, flu, polio, mumps",
+      "Ringworm, athlete's foot, rust, smut"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact bacterial diseases list on p. 25."
+  },
+  {
+    "id": "c5_science_ch1_2_q261",
+    "qNum": 261,
+    "question": "Which list contains ONLY fungal diseases shown on page 25?",
+    "options": [
+      "Typhoid, cholera, TB, pneumonia",
+      "Polio, hepatitis, COVID-19, mumps",
+      "Malaria, dengue, flu, measles",
+      "Ringworm, athlete's foot, smut, rust"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact fungal diseases list on p. 25."
+  },
+  {
+    "id": "c5_science_ch1_2_q262",
+    "qNum": 262,
+    "question": "Rust (on leaves) and smut (on grain) shown in the figure on page 25 are caused by:",
+    "options": [
+      "Bacteria",
+      "Insects",
+      "Fungi",
+      "Viruses"
+    ],
+    "answerIndex": 2,
+    "reason": "Both rust and smut are pictured under Fungal Diseases on p. 25."
+  },
+  {
+    "id": "c5_science_ch1_2_q263",
+    "qNum": 263,
+    "question": "Which of the following is NOT a bacterial disease?",
+    "options": [
+      "Tuberculosis",
+      "Hepatitis",
+      "Typhoid",
+      "Cholera"
+    ],
+    "answerIndex": 1,
+    "reason": "Hepatitis is viral (p. 25; ETEA PST Malakand 05-06-2022 #37!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q264",
+    "qNum": 264,
+    "question": "Measles and mumps are caused by:",
+    "options": [
+      "Viruses",
+      "Bacteria",
+      "Fungi",
+      "Protozoa"
+    ],
+    "answerIndex": 0,
+    "reason": "Measles and mumps are both listed under Viral Diseases on p. 25."
+  },
+  {
+    "id": "c5_science_ch1_2_q265",
+    "qNum": 265,
+    "question": "Eating food contaminated by harmful microorganisms can cause diseases such as:",
+    "options": [
+      "Ringworm and smut",
+      "Fractures and burns",
+      "Polio and rust",
+      "Cholera, hepatitis, and typhoid"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 26 food-borne list: cholera, hepatitis, typhoid."
+  },
+  {
+    "id": "c5_science_ch1_2_q266",
+    "qNum": 266,
+    "question": "A student says 'All microorganisms are pathogens.' Why is this statement FALSE?",
+    "options": [
+      "Viruses cannot enter the body",
+      "All pathogens are giant plants",
+      "Only disease-causing microorganisms are pathogens; many are useful",
+      "Bacteria never cause any disease"
+    ],
+    "answerIndex": 2,
+    "reason": "Only harmful, disease-causing microbes are pathogens (p. 24)."
+  },
+  {
+    "id": "c5_science_ch1_2_q267",
+    "qNum": 267,
+    "question": "Which pair correctly matches one VIRAL disease and one BACTERIAL disease?",
+    "options": [
+      "Viral: Cholera | Bacterial: Polio",
+      "Viral: Measles | Bacterial: Typhoid",
+      "Viral: Tuberculosis | Bacterial: Flu",
+      "Viral: Ringworm | Bacterial: Mumps"
+    ],
+    "answerIndex": 1,
+    "reason": "Measles is viral; typhoid is bacterial (p. 25)."
+  },
+  {
+    "id": "c5_science_ch1_2_q268",
+    "qNum": 268,
+    "question": "Which pair correctly matches one BACTERIAL disease and one FUNGAL disease?",
+    "options": [
+      "Bacterial: Cholera | Fungal: Athlete's foot",
+      "Bacterial: Ringworm | Fungal: TB",
+      "Bacterial: Rust | Fungal: Pneumonia",
+      "Bacterial: Hepatitis | Fungal: Polio"
+    ],
+    "answerIndex": 0,
+    "reason": "Cholera is bacterial; athlete's foot is fungal (p. 25)."
+  },
+  {
+    "id": "c5_science_ch1_2_q269",
+    "qNum": 269,
+    "question": "On which plant parts are 'rust' and 'smut' respectively pictured on page 25?",
+    "options": [
+      "Both on orange peel",
+      "Rust on grain; smut on roots",
+      "Both on human feet",
+      "Rust on a leaf; smut on grain"
+    ],
+    "answerIndex": 3,
+    "reason": "Visual caption check from p. 25."
+  },
+  {
+    "id": "c5_science_ch1_2_q270",
+    "qNum": 270,
+    "question": "Tuberculosis (TB) is caused by which group of microorganisms?",
+    "options": [
+      "Viruses",
+      "Fungi",
+      "Bacteria",
+      "Algae"
+    ],
+    "answerIndex": 2,
+    "reason": "TB is a bacterial disease (pp. 22, 25–26)."
+  },
+  {
+    "id": "c5_science_ch1_2_q271",
+    "qNum": 271,
+    "question": "What caused the school epidemic described after the boy ate hastily cooked raw chicken in Activity 2.2?",
+    "options": [
+      "Using too much salt",
+      "Contaminated/undercooked food carrying pathogens",
+      "Cold winter wind",
+      "Watching television too closely"
+    ],
+    "answerIndex": 1,
+    "reason": "Direct prompt from Activity 2.2 (p. 25)."
+  },
+  {
+    "id": "c5_science_ch1_2_q272",
+    "qNum": 272,
+    "question": "What spreads across the room when the balloon mouth is released in Activity 2.3?",
+    "options": [
+      "Tiny paper pieces/glitter modeling germs from coughing and sneezing",
+      "Spores of mushrooms only",
+      "Drops of boiling milk",
+      "Soil bacteria from roots"
+    ],
+    "answerIndex": 0,
+    "reason": "Direct prompt from Activity 2.3 (p. 26)."
+  },
+  {
+    "id": "c5_science_ch1_2_q273",
+    "qNum": 273,
+    "question": "Which insect transmits malaria and dengue through its bite?",
+    "options": [
+      "Ant",
+      "Honeybee",
+      "Butterfly",
+      "Mosquito"
+    ],
+    "answerIndex": 3,
+    "reason": "Direct prompt from Exercise Q2.v (p. 30) & p. 26."
+  },
+  {
+    "id": "c5_science_ch1_2_q274",
+    "qNum": 274,
+    "question": "In Activity 2.2, a boy hastily cooked raw chicken with salt/pepper and woke up at midnight with diarrhea, fever, and stomach pain. Why did he fall ill?",
+    "options": [
+      "He put too little pepper on the plate",
+      "Cold air entered his feet",
+      "Harmful pathogens survived in undercooked/contaminated chicken (food-borne infection)",
+      "He watched television for too long"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 2.2 illustrates food-borne disease transmission from improperly cooked meat (p. 25)."
+  },
+  {
+    "id": "c5_science_ch1_2_q275",
+    "qNum": 275,
+    "question": "In Activity 2.3, releasing an inflated balloon filled with tiny paper pieces/glitter models how germs spread through:",
+    "options": [
+      "Soil decomposition",
+      "Air during coughing and sneezing (airborne transmission)",
+      "Clean boiling water",
+      "Mosquito bites"
+    ],
+    "answerIndex": 1,
+    "reason": "Paper pieces/glitter scattering in air represent droplets/germs expelled by coughing/sneezing (p. 26)."
+  },
+  {
+    "id": "c5_science_ch1_2_q276",
+    "qNum": 276,
+    "question": "How does a mosquito transmit disease (such as malaria or dengue) to humans?",
+    "options": [
+      "By biting a healthy person and injecting germs (animal-borne transmission)",
+      "By coughing into the air",
+      "By turning milk into yoghurt",
+      "By growing like mold on bread"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 26 & Q2.v: mosquitoes transmit malaria and dengue via bites."
+  },
+  {
+    "id": "c5_science_ch1_2_q277",
+    "qNum": 277,
+    "question": "What are the five ways pathogens transmit diseases from person to person listed on pages 25–26?",
+    "options": [
+      "Roots, stems, leaves, flowers, and seeds",
+      "Iron, copper, gold, silver, and glass",
+      "Light, sound, heat, electricity, and magnets",
+      "Air, water, food, animals, and direct contact"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact 5 transmission routes (pp. 25–26)."
+  },
+  {
+    "id": "c5_science_ch1_2_q278",
+    "qNum": 278,
+    "question": "Which diseases spread through airborne transmission (coughing, sneezing, talking)?",
+    "options": [
+      "Smut and rust",
+      "Malaria and dengue",
+      "COVID-19, flu, and TB",
+      "Ringworm and athlete's foot"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 26 #1 Airborne: COVID-19, flu, TB."
+  },
+  {
+    "id": "c5_science_ch1_2_q279",
+    "qNum": 279,
+    "question": "Drinking or cooking with polluted water can spread which waterborne diseases?",
+    "options": [
+      "Malaria and dengue",
+      "Diarrhea, typhoid, and some eye/skin diseases",
+      "Polio and rust",
+      "Flu and COVID-19"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 26 #2 Waterborne: diarrhea, typhoid, some eye and skin diseases."
+  },
+  {
+    "id": "c5_science_ch1_2_q280",
+    "qNum": 280,
+    "question": "Which three diseases are specifically listed as food-borne on page 26?",
+    "options": [
+      "Cholera, hepatitis, and typhoid",
+      "TB, flu, and COVID-19",
+      "Ringworm, rust, and smut",
+      "Malaria, dengue, and polio"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 26 #3 Food-borne: cholera, hepatitis, typhoid."
+  },
+  {
+    "id": "c5_science_ch1_2_q281",
+    "qNum": 281,
+    "question": "Which pair of diseases is transmitted by mosquito bites (animal-borne)?",
+    "options": [
+      "Ringworm and smut",
+      "Flu and TB",
+      "Cholera and typhoid",
+      "Malaria and dengue"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 26 #4 Animal-borne: malaria and dengue."
+  },
+  {
+    "id": "c5_science_ch1_2_q282",
+    "qNum": 282,
+    "question": "Shaking hands with an infected person or touching their articles can spread:",
+    "options": [
+      "Malaria and dengue",
+      "Rust and smut",
+      "COVID-19, flu, and hepatitis",
+      "Fractures"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 26 #5 Direct Contact: COVID-19, flu, hepatitis."
+  },
+  {
+    "id": "c5_science_ch1_2_q283",
+    "qNum": 283,
+    "question": "Which statement summarizes Key Point 8 on page 29?",
+    "options": [
+      "Only mosquitoes spread every disease",
+      "Infectious diseases spread through air, water, food, animals, and direct contact",
+      "Air cannot carry any pathogen",
+      "Infectious diseases never spread from person to person"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 8 verbatim (p. 29)."
+  },
+  {
+    "id": "c5_science_ch1_2_q284",
+    "qNum": 284,
+    "question": "Malaria is transmitted by:",
+    "options": [
+      "Mosquito bites (animal-borne)",
+      "Undercooked bread",
+      "Coughing and sneezing",
+      "Shaking hands"
+    ],
+    "answerIndex": 0,
+    "reason": "Malaria is animal-borne via mosquito bites (p. 26)."
+  },
+  {
+    "id": "c5_science_ch1_2_q285",
+    "qNum": 285,
+    "question": "After a flood pollutes drinking wells, which outbreak is most likely?",
+    "options": [
+      "Animal-borne fractures",
+      "Rust on human skin",
+      "Electric shock",
+      "Waterborne diseases (diarrhea, typhoid)"
+    ],
+    "answerIndex": 3,
+    "reason": "Polluted drinking water spreads waterborne infections (p. 26)."
+  },
+  {
+    "id": "c5_science_ch1_2_q286",
+    "qNum": 286,
+    "question": "Based on Activity 2.3 (balloon scattering glitter), why should a person cover their mouth and nose when sneezing?",
+    "options": [
+      "To make glitter appear on hands",
+      "To cure malaria instantly",
+      "To stop airborne droplets carrying germs from reaching others",
+      "To keep air inside the lungs permanently"
+    ],
+    "answerIndex": 2,
+    "reason": "Links Activity 2.3 directly to airborne infection control."
+  },
+  {
+    "id": "c5_science_ch1_2_q287",
+    "qNum": 287,
+    "question": "Which disease appears under BOTH waterborne AND food-borne lists on page 26?",
+    "options": [
+      "Flu",
+      "Typhoid",
+      "Malaria",
+      "Dengue"
+    ],
+    "answerIndex": 1,
+    "reason": "Typhoid is listed in both #2 Waterborne and #3 Food-borne on p. 26."
+  },
+  {
+    "id": "c5_science_ch1_2_q288",
+    "qNum": 288,
+    "question": "Which disease appears under BOTH airborne AND direct-contact lists on page 26?",
+    "options": [
+      "COVID-19 (and flu)",
+      "Malaria",
+      "Cholera",
+      "Typhoid"
+    ],
+    "answerIndex": 0,
+    "reason": "Both COVID-19 and flu are listed in #1 Airborne and #5 Direct Contact on p. 26."
+  },
+  {
+    "id": "c5_science_ch1_2_q289",
+    "qNum": 289,
+    "question": "Which ingredient combination in Pot 1 makes the dough rise in Activity 2.4?",
+    "options": [
+      "Flour + cold water only",
+      "Sugar + plastic beads",
+      "Flour + salt + sand",
+      "Flour + yeast + sugar + water"
+    ],
+    "answerIndex": 3,
+    "reason": "Direct prompt from Activity 2.4 (p. 27)."
+  },
+  {
+    "id": "c5_science_ch1_2_q290",
+    "qNum": 290,
+    "question": "Which microorganism softens and raises flour dough during baking?",
+    "options": [
+      "Rust fungus",
+      "Polio virus",
+      "Yeast",
+      "Mosquito"
+    ],
+    "answerIndex": 2,
+    "reason": "Direct prompt from Exercise Q2.iv (p. 30)."
+  },
+  {
+    "id": "c5_science_ch1_2_q291",
+    "qNum": 291,
+    "question": "In Activity 2.4, Pot 1 has flour + yeast + sugar + water, and Pot 2 has flour + sugar + water (no yeast). After 1 hour, in which pot has the dough risen?",
+    "options": [
+      "Pot 2 only",
+      "Pot 1 only (the one containing yeast)",
+      "Both pots rise equally",
+      "Neither pot changes at all"
+    ],
+    "answerIndex": 1,
+    "reason": "Yeast is required to ferment sugar and release CO₂ gas that makes dough rise (p. 27)."
+  },
+  {
+    "id": "c5_science_ch1_2_q292",
+    "qNum": 292,
+    "question": "In Activity 2.4, why was sugar added along with yeast to the flour dough?",
+    "options": [
+      "As food for yeast so it can produce carbon dioxide gas",
+      "To kill the yeast immediately",
+      "To replace water in the pot",
+      "To make the dough turn blue"
+    ],
+    "answerIndex": 0,
+    "reason": "Yeast uses sugar as food and releases CO₂ bubbles that soften and raise the dough (pp. 27, 30–32)."
+  },
+  {
+    "id": "c5_science_ch1_2_q293",
+    "qNum": 293,
+    "question": "How does the microorganism yeast work to soften and rise dough of flour?",
+    "options": [
+      "It turns the flour into metal",
+      "It adds oxygen from sunlight like a leaf",
+      "It freezes the water inside the flour",
+      "It uses sugar and releases carbon dioxide (CO₂) gas bubbles that make the dough fluffy and rise"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise Q2.iv answered from pp. 27 & 31–32."
+  },
+  {
+    "id": "c5_science_ch1_2_q294",
+    "qNum": 294,
+    "question": "According to page 27 of the textbook, yeasts are used to make:",
+    "options": [
+      "Yoghurt and butter",
+      "Plastic and glass",
+      "Bread and cheese",
+      "Iron and steel"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact textbook wording p. 27."
+  },
+  {
+    "id": "c5_science_ch1_2_q295",
+    "qNum": 295,
+    "question": "Which microorganism is used to convert milk into yoghurt?",
+    "options": [
+      "Protozoa",
+      "Bacteria",
+      "Algae",
+      "Viruses"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 27 explicitly states bacteria are used to make yoghurt."
+  },
+  {
+    "id": "c5_science_ch1_2_q296",
+    "qNum": 296,
+    "question": "How long are the two dough pots left in Activity 2.4 before comparing their rise?",
+    "options": [
+      "1 hour",
+      "1 month",
+      "5 seconds",
+      "1 week"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 2.4 instructs leaving both pots for 1 hour (p. 27)."
+  },
+  {
+    "id": "c5_science_ch1_2_q297",
+    "qNum": 297,
+    "question": "Which pairing correctly matches the food item with the microorganism listed on page 27?",
+    "options": [
+      "Bread → Virus; Yoghurt → Virus",
+      "Bread → Bacteria; Yoghurt → Mushroom",
+      "Bread → Protozoa; Yoghurt → Polio",
+      "Bread → Yeast; Yoghurt → Bacteria"
+    ],
+    "answerIndex": 3,
+    "reason": "Direct pairing from p. 27 Making Food Items."
+  },
+  {
+    "id": "c5_science_ch1_2_q298",
+    "qNum": 298,
+    "question": "The small holes visible inside freshly baked bread are formed by bubbles of which gas released by yeast?",
+    "options": [
+      "Chlorine",
+      "Argon",
+      "Carbon dioxide (CO₂)",
+      "Nitrogen"
+    ],
+    "answerIndex": 2,
+    "reason": "CO₂ gas released by yeast makes bread dough rise and spongy (pp. 27, 30–32)."
+  },
+  {
+    "id": "c5_science_ch1_2_q299",
+    "qNum": 299,
+    "question": "Why is Pot 2 (without yeast) included in Activity 2.4?",
+    "options": [
+      "To grow bacteria for yoghurt",
+      "As a control to prove that yeast — not flour, sugar, or water alone — makes dough rise",
+      "To double the size of Pot 1",
+      "To bake a faster cake"
+    ],
+    "answerIndex": 1,
+    "reason": "Experimental control logic in Activity 2.4 (p. 27)."
+  },
+  {
+    "id": "c5_science_ch1_2_q300",
+    "qNum": 300,
+    "question": "Yeast, used in baking bread, belongs to which group of microorganisms?",
+    "options": [
+      "Fungi",
+      "Bacteria",
+      "Viruses",
+      "Animalia"
+    ],
+    "answerIndex": 0,
+    "reason": "Yeast is a unicellular fungus (pp. 3, 23, 27)."
+  },
+  {
+    "id": "c5_science_ch1_2_q301",
+    "qNum": 301,
+    "question": "Which microorganism group is NOT used to make food items in Chapter 2?",
+    "options": [
+      "Bacteria",
+      "None of these",
+      "Yeasts (fungi)",
+      "Viruses"
+    ],
+    "answerIndex": 3,
+    "reason": "Viruses are very harmful (p. 22); only yeasts and bacteria make food items (p. 27)."
+  },
+  {
+    "id": "c5_science_ch1_2_q302",
+    "qNum": 302,
+    "question": "If yeast and warm water are mixed with flour but NO sugar is added, what happens compared to adding sugar?",
+    "options": [
+      "The dough freezes",
+      "The dough explodes instantly",
+      "Less CO₂ is produced and the dough rises much less",
+      "The dough turns into yoghurt"
+    ],
+    "answerIndex": 2,
+    "reason": "Connects Activity 2.4 (p. 27) directly to Project Q5 (pp. 31–32)."
+  },
+  {
+    "id": "c5_science_ch1_2_q303",
+    "qNum": 303,
+    "question": "Which everyday breakfast food in Pakistan is made using useful bacteria?",
+    "options": [
+      "Boiled rice",
+      "Yoghurt (dahi)",
+      "Fried egg",
+      "Toast water"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 27 explicitly states bacteria are used to make yoghurt."
+  },
+  {
+    "id": "c5_science_ch1_2_q304",
+    "qNum": 304,
+    "question": "What was the first antibiotic ever discovered, and from which organism was it originally derived?",
+    "options": [
+      "Penicillin, derived from the fungus Penicillium",
+      "Insulin, derived from a mosquito",
+      "Chlorophyll, derived from bacteria",
+      "Aspirin, derived from a virus"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 28 Do you know? verbatim: Penicillin was the first antibiotic, derived from Penicillium."
+  },
+  {
+    "id": "c5_science_ch1_2_q305",
+    "qNum": 305,
+    "question": "If a doctor prescribes penicillin for a bacterial infection, from which fungal genus was this first antibiotic originally obtained?",
+    "options": [
+      "Amoeba",
+      "Rhizopus",
+      "Spirogyra",
+      "Penicillium"
+    ],
+    "answerIndex": 3,
+    "reason": "Converts Do you know? (p. 28) into an application MCQ."
+  },
+  {
+    "id": "c5_science_ch1_2_q306",
+    "qNum": 306,
+    "question": "How do bacteria help clean the environment according to page 27?",
+    "options": [
+      "They drink all the rain water",
+      "They freeze smoke in factories",
+      "They decompose toxic materials present in sewerage and industrial waste water",
+      "They turn plastic bags into glass"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 27 #2 Cleaning of Environment verbatim."
+  },
+  {
+    "id": "c5_science_ch1_2_q307",
+    "qNum": 307,
+    "question": "What are antibiotics?",
+    "options": [
+      "Sugars that feed viruses",
+      "Medicines made from fungi and bacteria that kill or inhibit the growth of disease-causing bacteria",
+      "Poisons used to spoil milk",
+      "Vitamins found only in oranges"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 28 #3 Making of Medicines definition."
+  },
+  {
+    "id": "c5_science_ch1_2_q308",
+    "qNum": 308,
+    "question": "Which two groups of microorganisms are used to make antibiotics?",
+    "options": [
+      "Fungi and bacteria",
+      "Protozoa and worms",
+      "Viruses and insects",
+      "Mammals and reptiles"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 28 states many fungi and bacteria are used to make antibiotics."
+  },
+  {
+    "id": "c5_science_ch1_2_q309",
+    "qNum": 309,
+    "question": "Which list names the THREE main useful roles of microorganisms presented on pages 27–28?",
+    "options": [
+      "Causing polio, spoiling milk, and rusting wheat",
+      "Flying, swimming, and laying eggs",
+      "Making glass, plastic, and cement",
+      "Making food items, cleaning the environment, and making medicines"
+    ],
+    "answerIndex": 3,
+    "reason": "The exact three headings on pp. 27–28."
+  },
+  {
+    "id": "c5_science_ch1_2_q310",
+    "qNum": 310,
+    "question": "Penicillin is obtained from which group of organisms?",
+    "options": [
+      "Viruses",
+      "Algae",
+      "Fungi",
+      "Bacteria"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact ETEA PST Malakand Ph. 2 2025 #56 match (p. 28 Do you know?!)."
+  },
+  {
+    "id": "c5_science_ch1_2_q311",
+    "qNum": 311,
+    "question": "Antibiotics are specifically used to fight which type of disease-causing agent?",
+    "options": [
+      "Insect bites",
+      "Disease-causing bacteria",
+      "All viruses like flu and polio",
+      "Broken bones"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 28 defines antibiotics as killing or inhibiting disease-causing bacteria."
+  },
+  {
+    "id": "c5_science_ch1_2_q312",
+    "qNum": 312,
+    "question": "Adding useful bacteria to industrial waste water helps because they:",
+    "options": [
+      "Decompose toxic materials and make the water cleaner",
+      "Turn water into solid ice",
+      "Multiply viruses faster",
+      "Cause rust on pipes"
+    ],
+    "answerIndex": 0,
+    "reason": "Direct application of p. 27 #2 Cleaning of Environment."
+  },
+  {
+    "id": "c5_science_ch1_2_q313",
+    "qNum": 313,
+    "question": "Which of the following is the name of the FIRST antibiotic?",
+    "options": [
+      "Typhoid",
+      "Ringworm",
+      "Polio vaccine",
+      "Penicillin"
+    ],
+    "answerIndex": 3,
+    "reason": "Penicillin was the first antibiotic (p. 28 Do you know?)."
+  },
+  {
+    "id": "c5_science_ch1_2_q314",
+    "qNum": 314,
+    "question": "Which spelling correctly identifies the fungus that gives us penicillin?",
+    "options": [
+      "Bacteriaium",
+      "Pencillinium",
+      "Penicillium",
+      "Penicilium"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact textbook spelling on pp. 23, 28, and 30 Q1.iii."
+  },
+  {
+    "id": "c5_science_ch1_2_q315",
+    "qNum": 315,
+    "question": "What does 'inhibit the growth of bacteria' mean in the definition of antibiotics?",
+    "options": [
+      "To make bacteria grow twice as fast",
+      "To stop or slow down bacteria from multiplying",
+      "To feed bacteria extra sugar",
+      "To turn bacteria into mushrooms"
+    ],
+    "answerIndex": 1,
+    "reason": "Antibiotics kill or inhibit growth of disease-causing bacteria (p. 28)."
+  },
+  {
+    "id": "c5_science_ch1_2_q316",
+    "qNum": 316,
+    "question": "Why is the discovery of penicillin considered a milestone in medicine?",
+    "options": [
+      "It was the first antibiotic that could kill or inhibit disease-causing bacteria",
+      "It replaced oxygen in lungs",
+      "It prevented earthquakes",
+      "It cured all broken bones instantly"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 28 Do you know? on penicillin."
+  },
+  {
+    "id": "c5_science_ch1_2_q317",
+    "qNum": 317,
+    "question": "Which additional hygiene habit best helps prevent infection (beyond the 5 listed on p. 28)?",
+    "options": [
+      "Never washing hands after playing",
+      "Sharing toothbrushes with sick classmates",
+      "Leaving wounds open in dirty soil",
+      "Drinking clean boiled water and covering mouth/nose when coughing or sneezing"
+    ],
+    "answerIndex": 3,
+    "reason": "Directly answers p. 28 Point to Ponder!."
+  },
+  {
+    "id": "c5_science_ch1_2_q318",
+    "qNum": 318,
+    "question": "In Activity 2.5, what do you coat your finger with to make the black pepper scatter away?",
+    "options": [
+      "Sugar",
+      "Cooking oil",
+      "Soap",
+      "Dry chalk"
+    ],
+    "answerIndex": 2,
+    "reason": "Direct prompt from Activity 2.5 (p. 28)."
+  },
+  {
+    "id": "c5_science_ch1_2_q319",
+    "qNum": 319,
+    "question": "In Activity 2.5, what happens when a soap-coated finger is dipped into water sprinkled with powdered black pepper?",
+    "options": [
+      "The water turns into ice",
+      "The black pepper immediately moves away from the finger",
+      "The plate explodes",
+      "The pepper sticks tightly to the soap"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 2.5 models how soap repels/keeps germs away (p. 28)."
+  },
+  {
+    "id": "c5_science_ch1_2_q320",
+    "qNum": 320,
+    "question": "Why can excessive use of antibacterial soap actually INCREASE the chance of getting an infection?",
+    "options": [
+      "It kills helpful protective bacteria on the skin and weakens the skin's natural barrier",
+      "It attracts mosquitoes immediately",
+      "It turns water into dangerous acid",
+      "It feeds viruses extra sugar"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise Q4.ii (p. 31): overuse kills beneficial skin bacteria / dries skin barrier."
+  },
+  {
+    "id": "c5_science_ch1_2_q321",
+    "qNum": 321,
+    "question": "Which additional precaution beyond the 5 listed on page 28 helps reduce food-borne infections?",
+    "options": [
+      "Leaving milk open in a warm kitchen",
+      "Drinking untreated canal water",
+      "Skipping handwashing before cooking",
+      "Washing fruits/vegetables and cooking meat thoroughly before eating"
+    ],
+    "answerIndex": 3,
+    "reason": "Converts Point to Ponder! (p. 28) into a practical MCQ."
+  },
+  {
+    "id": "c5_science_ch1_2_q322",
+    "qNum": 322,
+    "question": "When should you ALWAYS wash your hands according to prevention rule #1 on page 28?",
+    "options": [
+      "Only after watching television",
+      "Only when your hands feel hot",
+      "Before cooking and eating, and after using the toilet",
+      "Only once a week on Sundays"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact wording of Prevention Rule #1 (p. 28)."
+  },
+  {
+    "id": "c5_science_ch1_2_q323",
+    "qNum": 323,
+    "question": "Which body parts should you avoid touching frequently to stop germs from entering your body?",
+    "options": [
+      "Fingernails only",
+      "Eyes and mouth",
+      "Hair and shoes",
+      "Back of elbows"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact Prevention Rule #2: avoid touching eyes and mouth (p. 28)."
+  },
+  {
+    "id": "c5_science_ch1_2_q324",
+    "qNum": 324,
+    "question": "How does getting vaccinated at the proper time help prevent infections?",
+    "options": [
+      "It protects the body against specific infectious diseases",
+      "It replaces drinking water",
+      "It cures broken arms instantly",
+      "It removes pepper from water"
+    ],
+    "answerIndex": 0,
+    "reason": "Prevention Rule #3 (p. 28): get vaccinated at proper time."
+  },
+  {
+    "id": "c5_science_ch1_2_q325",
+    "qNum": 325,
+    "question": "What should a person do if they are showing signs and symptoms of an infectious disease?",
+    "options": [
+      "Cook food for the entire neighborhood",
+      "Refuse to rest",
+      "Go to school and shake hands with everyone",
+      "Stay at home to avoid spreading the infection to others"
+    ],
+    "answerIndex": 3,
+    "reason": "Prevention Rule #4 (p. 28): stay at home if showing signs/symptoms."
+  },
+  {
+    "id": "c5_science_ch1_2_q326",
+    "qNum": 326,
+    "question": "What should you do if you get an injury or wound?",
+    "options": [
+      "Wash it with dirty river water",
+      "Rub mud onto it",
+      "Cover it with a bandage and consult a physician",
+      "Leave it uncovered near flies"
+    ],
+    "answerIndex": 2,
+    "reason": "Prevention Rule #5 (p. 28): cover wound with bandage & consult physician."
+  },
+  {
+    "id": "c5_science_ch1_2_q327",
+    "qNum": 327,
+    "question": "Which practice is directly emphasized in Key Point 10 to prevent infections?",
+    "options": [
+      "Sharing cups and towels with sick people",
+      "Washing hands regularly, avoiding touching eyes/mouth, getting vaccinated, staying home when sick, and covering wounds",
+      "Avoiding all vaccinations",
+      "Touching eyes immediately after using the toilet"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 10 summarizes the 5 prevention rules on p. 28."
+  },
+  {
+    "id": "c5_science_ch1_2_q328",
+    "qNum": 328,
+    "question": "In Activity 2.5, the powdered black pepper floating on water represents:",
+    "options": [
+      "Germs / microorganisms on hands",
+      "Sugar for yeast",
+      "Dead forest leaves",
+      "Antibiotics"
+    ],
+    "answerIndex": 0,
+    "reason": "Black pepper stands in for germs repelled by soap (p. 28)."
+  },
+  {
+    "id": "c5_science_ch1_2_q329",
+    "qNum": 329,
+    "question": "All of the following help prevent infections EXCEPT:",
+    "options": [
+      "Staying home when sick",
+      "Washing hands with soap",
+      "Getting vaccinated on time",
+      "Leaving open wounds uncovered"
+    ],
+    "answerIndex": 3,
+    "reason": "Wounds must be covered with a bandage to block pathogens (p. 28)."
+  },
+  {
+    "id": "c5_science_ch1_2_q330",
+    "qNum": 330,
+    "question": "About how deep should the water be in the plate during Activity 2.5?",
+    "options": [
+      "10 inches",
+      "1 meter",
+      "1 inch",
+      "Completely dry"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact measurement in Activity 2.5 (p. 28): fill deep plate with 1 inch of water."
+  },
+  {
+    "id": "c5_science_ch1_2_q331",
+    "qNum": 331,
+    "question": "In Activity 2.5, what happens when you dip a DRY/plain finger (without soap) into the pepper water?",
+    "options": [
+      "The water disappears",
+      "The black pepper sticks to the finger",
+      "The plate turns blue",
+      "The pepper flies into the air"
+    ],
+    "answerIndex": 1,
+    "reason": "Without soap, pepper adheres to the finger — demonstrating how germs stick to unwashed hands (p. 28)."
+  },
+  {
+    "id": "c5_science_ch1_2_q332",
+    "qNum": 332,
+    "question": "A student claims: 'All microorganisms are harmful and cause diseases.' Which evidence BEST proves this idea is incorrect?",
+    "options": [
+      "Microorganisms help digestion, make bread/yoghurt/cheese, produce antibiotics like penicillin, and recycle matter via decomposition",
+      "Bacteria never live in soil",
+      "All viruses are helpful and harmless",
+      "Microorganisms are visible without microscopes"
+    ],
+    "answerIndex": 0,
+    "reason": "Direct answer to Exercise Q4.i (p. 31) using benefits from pp. 22, 24, 27–28."
+  },
+  {
+    "id": "c5_science_ch1_2_q333",
+    "qNum": 333,
+    "question": "Which group of microorganisms has a LARGE number of useful species and very few harmful species?",
+    "options": [
+      "Viruses",
+      "Pathogens",
+      "Polio particles",
+      "Bacteria"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 22 states harmful bacteria are very few; a large number are useful."
+  },
+  {
+    "id": "c5_science_ch1_2_q334",
+    "qNum": 334,
+    "question": "Healthy human skin normally carries helpful bacteria that help:",
+    "options": [
+      "Turn skin into wood",
+      "Create polio viruses",
+      "Protect against harmful invading germs",
+      "Cause ringworm every day"
+    ],
+    "answerIndex": 2,
+    "reason": "Normal skin flora helps protect against infection; excess antibacterial soap kills them (Q4.ii, p. 31)."
+  },
+  {
+    "id": "c5_science_ch1_2_q335",
+    "qNum": 335,
+    "question": "Which statement gives the MOST balanced scientific view of microorganisms?",
+    "options": [
+      "Only macroscopic animals affect ecosystems",
+      "Some microorganisms are harmful pathogens, while many are essential for food, medicine, digestion, and recycling",
+      "All microorganisms must be destroyed on Earth",
+      "No microorganism ever causes disease"
+    ],
+    "answerIndex": 1,
+    "reason": "Core takeaway of SLO 6 & Q4.i (pp. 20, 31)."
+  },
+  {
+    "id": "c5_science_ch1_2_q336",
+    "qNum": 336,
+    "question": "Why is moderate handwashing better than excessive harsh antibacterial soap scrubbing?",
+    "options": [
+      "Moderate washing removes dirt and harmful germs without destroying the skin's protective helpful bacteria",
+      "Excessive scrubbing builds stronger muscles",
+      "Harsh soap creates new food",
+      "Plain water kills viruses faster than soap"
+    ],
+    "answerIndex": 0,
+    "reason": "Synthesizes Activity 2.5 (p. 28) and Q4.ii (p. 31)."
+  },
+  {
+    "id": "c5_science_ch1_2_q337",
+    "qNum": 337,
+    "question": "If every single microorganism on Earth suddenly vanished, what would happen?",
+    "options": [
+      "Plants would grow twice as fast without CO₂",
+      "Oceans would turn into dry sand",
+      "Humans would live forever with zero problems",
+      "Dead matter would stop decomposing, yoghurt/bread/penicillin production would fail, and human digestion would suffer"
+    ],
+    "answerIndex": 3,
+    "reason": "Synthesizes pp. 22, 24, 27–28 & Q4.i."
+  },
+  {
+    "id": "c5_science_ch1_2_q338",
+    "qNum": 338,
+    "question": "Which row correctly pairs 3 advantages and 3 disadvantages of microorganisms?",
+    "options": [
+      "Advantages: none | Disadvantages: everything",
+      "Advantages: polio, TB, rust | Disadvantages: bread, yoghurt, penicillin",
+      "Advantages: food, medicines, decomposition | Disadvantages: diseases, food spoilage, wood damage",
+      "Advantages: mold, cholera, smut | Disadvantages: digestion, CO₂ recycling, antibiotics"
+    ],
+    "answerIndex": 2,
+    "reason": "Directly satisfies SLO 6 (p. 20) from pp. 24–28."
+  },
+  {
+    "id": "c5_science_ch1_2_q339",
+    "qNum": 339,
+    "question": "All of the following are TRUE benefits of microorganisms EXCEPT:",
+    "options": [
+      "They decompose sewerage waste water",
+      "They cause typhoid fever",
+      "They produce penicillin",
+      "They help digest food in the small intestine"
+    ],
+    "answerIndex": 1,
+    "reason": "Typhoid is a harmful bacterial disease (pp. 25–26)."
+  },
+  {
+    "id": "c5_science_ch1_2_q340",
+    "qNum": 340,
+    "question": "Why does a doctor advise completing a proper hygiene routine rather than fearing every single bacterium on Earth?",
+    "options": [
+      "Most bacteria are harmless or helpful, and only very few are harmful pathogens",
+      "Bacteria only live on Mars",
+      "All bacteria make people grow taller",
+      "Zero bacteria live on Earth"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 22 stresses harmful bacteria are very few while many are useful."
+  },
+  {
+    "id": "c5_science_ch1_2_q341",
+    "qNum": 341,
+    "question": "What is the exact title of Project Q5 on page 31?",
+    "options": [
+      "Life cycle of a mosquito",
+      "How to make a simple plastic microscope",
+      "Effect of cold water on bread mold",
+      "The effect of quantity of sugar on the release of carbon dioxide from yeast"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact printed title of Project Q5 (p. 31)."
+  },
+  {
+    "id": "c5_science_ch1_2_q342",
+    "qNum": 342,
+    "question": "In Project Q5 (yeast + sugar + warm water in 4 bottles with 0, 1, 2, and 3 tsp sugar), which bottle inflates its balloon the MOST after 20 minutes?",
+    "options": [
+      "Bottle I (0 teaspoons of sugar)",
+      "Bottle II (1 teaspoon of sugar)",
+      "Bottle IV (3 teaspoons of sugar)",
+      "Bottle III (2 teaspoons of sugar)"
+    ],
+    "answerIndex": 2,
+    "reason": "More sugar gives yeast more food → most CO₂ produced → largest balloon (pp. 31–32)."
+  },
+  {
+    "id": "c5_science_ch1_2_q343",
+    "qNum": 343,
+    "question": "Which bottle in Project Q5 contains NO sugar (0 tsp) and serves as the control?",
+    "options": [
+      "Bottle III",
+      "Bottle I",
+      "Bottle IV",
+      "Bottle II"
+    ],
+    "answerIndex": 1,
+    "reason": "Bottle I has 0 teaspoons of sugar + 1 tsp yeast + half cup warm water (p. 32)."
+  },
+  {
+    "id": "c5_science_ch1_2_q344",
+    "qNum": 344,
+    "question": "Which gas inflates the balloons fitted over the mouths of the bottles in Project Q5?",
+    "options": [
+      "Carbon dioxide (CO₂)",
+      "Hydrogen",
+      "Oxygen",
+      "Nitrogen"
+    ],
+    "answerIndex": 0,
+    "reason": "Project title: 'The effect of quantity of sugar on the release of carbon dioxide from yeast' (p. 31)."
+  },
+  {
+    "id": "c5_science_ch1_2_q345",
+    "qNum": 345,
+    "question": "How long are Bottles I–IV left undisturbed in Project Q5 before observing the balloons?",
+    "options": [
+      "1 second",
+      "5 hours",
+      "3 days",
+      "20 minutes"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact procedure step on p. 32: wait 20 minutes."
+  },
+  {
+    "id": "c5_science_ch1_2_q346",
+    "qNum": 346,
+    "question": "How much yeast is added to EACH of the four bottles in Project Q5?",
+    "options": [
+      "5 tablespoons",
+      "1 cup",
+      "1 teaspoon",
+      "0 teaspoons"
+    ],
+    "answerIndex": 2,
+    "reason": "Keeping yeast constant (1 tsp per bottle) ensures a fair test (p. 32)."
+  },
+  {
+    "id": "c5_science_ch1_2_q347",
+    "qNum": 347,
+    "question": "What temperature/amount of water is added to each 1-litre bottle in Project Q5?",
+    "options": [
+      "Two litres of cold water",
+      "Half cup of hot/warm water",
+      "One full bucket of ice water",
+      "Zero water"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact procedure on p. 32: half cup of hot/warm water."
+  },
+  {
+    "id": "c5_science_ch1_2_q348",
+    "qNum": 348,
+    "question": "Arrange the balloons in Project Q5 from SMALLEST to LARGEST after 20 minutes:",
+    "options": [
+      "I < II < III < IV",
+      "IV < III < II < I",
+      "II < I < IV < III",
+      "All four are identical"
+    ],
+    "answerIndex": 0,
+    "reason": "Balloon size increases with sugar amount: 0 < 1 < 2 < 3 teaspoons (p. 32)."
+  },
+  {
+    "id": "c5_science_ch1_2_q349",
+    "qNum": 349,
+    "question": "In Project Q5, what is the ONE variable deliberately changed between Bottles I, II, III, and IV?",
+    "options": [
+      "Amount of yeast",
+      "Water temperature",
+      "Type of bottle",
+      "Quantity of sugar"
+    ],
+    "answerIndex": 3,
+    "reason": "Independent variable = quantity of sugar (0, 1, 2, 3 tsp) (pp. 31–32)."
+  },
+  {
+    "id": "c5_science_ch1_2_q350",
+    "qNum": 350,
+    "question": "How many 1-litre transparent bottles are listed in the requirements of Project Q5?",
+    "options": [
+      "10",
+      "2",
+      "4",
+      "6"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 31 requirements list: 4 transparent 1-litre bottles."
+  },
+  {
+    "id": "c5_science_ch1_2_q351",
+    "qNum": 351,
+    "question": "Why is a rubber band tied around the balloon on the neck of each bottle in Project Q5?",
+    "options": [
+      "To heat the water",
+      "To seal the mouth tightly so CO₂ gas cannot escape before inflating the balloon",
+      "To add color to the yeast",
+      "To measure the sugar"
+    ],
+    "answerIndex": 1,
+    "reason": "Prevents CO₂ leakage during the 20-minute observation (p. 32)."
+  },
+  {
+    "id": "c5_science_ch1_2_q352",
+    "qNum": 352,
+    "question": "The exact same yeast + sugar → CO₂ reaction demonstrated in Project Q5 is used daily in:",
+    "options": [
+      "Making bread rise (baking)",
+      "Generating solar electricity",
+      "Freezing ice cream",
+      "Making steel"
+    ],
+    "answerIndex": 0,
+    "reason": "Connects Project Q5 directly to Activity 2.4 & p. 27 bread-making."
+  },
+  {
+    "id": "c5_science_ch1_2_q353",
+    "qNum": 353,
+    "question": "If a student added a Bottle V with 4 teaspoons of sugar under identical conditions, what would you expect compared to Bottle IV?",
+    "options": [
+      "The sugar turns into iron",
+      "Zero CO₂ produced",
+      "The balloon shrinks inside",
+      "Even more CO₂ (up to the yeast's limit) inflating the balloon slightly more"
+    ],
+    "answerIndex": 3,
+    "reason": "Direct extrapolation of the Project Q5 trend (pp. 31– 32)."
+  },
+  {
+    "id": "c5_science_ch1_2_q354",
+    "qNum": 354,
+    "question": "Which equipment item is NOT listed among the 8 requirements for Project Q5 on page 31?",
+    "options": [
+      "Balloons",
+      "Marker",
+      "Microscope",
+      "Rubber band"
+    ],
+    "answerIndex": 2,
+    "reason": "The 8 items on p. 31 are: teaspoon, rubber band, balloons, 4× 1-litre bottles, marker, yeast, sugar, warm water."
+  },
+  {
+    "id": "c5_science_ch1_2_q355",
+    "qNum": 355,
+    "question": "What happens to the balloon on Bottle I (0 teaspoons of sugar) in Project Q5?",
+    "options": [
+      "It pops within 10 seconds",
+      "It stays mostly flat / inflates least because yeast lacks sugar food",
+      "It turns into yoghurt",
+      "It becomes the largest balloon"
+    ],
+    "answerIndex": 1,
+    "reason": "Without sugar, yeast produces minimal CO₂ (pp. 31– 32)."
+  }
+]

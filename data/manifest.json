@@ -101,6 +101,24 @@
           ]
         }
       ]
+    },
+    {
+      "id": "class5",
+      "name": "Class 5",
+      "subjects": [
+        {
+          "id": "science",
+          "name": "Science",
+          "chapters": [
+            {
+              "id": "c5_science_ch1_2",
+              "title": "Chapter 1: Classification of Living Things & Chapter 2: Microorganisms",
+              "file": "data/class5/science/ch1-2.json",
+              "count": 355
+            }
+          ]
+        }
+      ]
     }
   ]
 }
