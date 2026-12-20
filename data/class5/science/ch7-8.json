@@ -1,0 +1,4539 @@
+[
+  {
+    "id": "c5_science_ch7_8_q1",
+    "qNum": 1,
+    "question": "How and why does lightning occur?",
+    "options": [
+      "Sound waves from aeroplanes ignite rainwater",
+      "Earth's magnetic poles shoot fire into clouds",
+      "Clouds collide and melt iron particles in the sky",
+      "Clouds get charged by rubbing with air and a huge static-electricity spark jumps between oppositely charged clouds"
+    ],
+    "answerIndex": 3,
+    "reason": "Rubbing with air charges clouds (+ and −); a static spark between oppositely charged clouds is lightning (pp. 91, 93)."
+  },
+  {
+    "id": "c5_science_ch7_8_q2",
+    "qNum": 2,
+    "question": "In Activity 7.1, when a plastic comb is pulled through dry hair twice or thrice and brought near paper bits, why does the comb attract the paper bits?",
+    "options": [
+      "Because hair oil glues the paper to the comb",
+      "Because the comb has become a permanent magnet",
+      "Because paper bits are made of iron",
+      "Because the comb has acquired electric charge"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.1: Pulling a plastic comb through dry hair charges the comb, so it attracts paper bits (p. 92)."
+  },
+  {
+    "id": "c5_science_ch7_8_q3",
+    "qNum": 3,
+    "question": "Lightning occurring between storm clouds is a natural example of:",
+    "options": [
+      "Magnetic compass deflection",
+      "Electromagnet crane",
+      "Open circuit",
+      "Static electricity"
+    ],
+    "answerIndex": 3,
+    "reason": "Lightning is a kind of static electricity caused by oppositely charged clouds (p. 93 Do you know?)."
+  },
+  {
+    "id": "c5_science_ch7_8_q4",
+    "qNum": 4,
+    "question": "According to the highlighted box in Activity 7.1, charge is a:",
+    "options": [
+      "Basic property of matter",
+      "Form of sound wave",
+      "Kind of soil mineral",
+      "Type of metal wire"
+    ],
+    "answerIndex": 0,
+    "reason": "Highlighted rule on p. 92: 'Charge is a basic property of matter.'"
+  },
+  {
+    "id": "c5_science_ch7_8_q5",
+    "qNum": 5,
+    "question": "The kind of electricity that does NOT flow through metal cables is called:",
+    "options": [
+      "Short circuit",
+      "Electric current",
+      "Closed circuit",
+      "Static electricity"
+    ],
+    "answerIndex": 3,
+    "reason": "Static electricity does not flow, unlike electric current in metal cables (p. 92)."
+  },
+  {
+    "id": "c5_science_ch7_8_q6",
+    "qNum": 6,
+    "question": "Electricity used to light a bulb and run fans, fridges, and washing machines is a form of:",
+    "options": [
+      "Matter",
+      "Magnetic rock",
+      "Energy",
+      "Insulator"
+    ],
+    "answerIndex": 2,
+    "reason": "Electricity is a form of energy (p. 92)."
+  },
+  {
+    "id": "c5_science_ch7_8_q7",
+    "qNum": 7,
+    "question": "How does static electricity differ from electric current?",
+    "options": [
+      "Static electricity powers refrigerators; electric current only attracts paper",
+      "There is no difference between them",
+      "Static electricity stays at rest on a surface, whereas electric current flows continuously through a conductor",
+      "Static electricity flows through copper cables; electric current never moves"
+    ],
+    "answerIndex": 2,
+    "reason": "Current flows through metal cables, whereas static electricity does not flow (p. 92)."
+  },
+  {
+    "id": "c5_science_ch7_8_q8",
+    "qNum": 8,
+    "question": "Why do storm clouds develop positive charge at one end and negative charge at the other?",
+    "options": [
+      "Due to rubbing with air",
+      "Due to gravity stopping",
+      "Due to absorbing moonlight",
+      "Due to freezing into steel"
+    ],
+    "answerIndex": 0,
+    "reason": "Clouds become charged due to rubbing with air (p. 93 Do you know?)."
+  },
+  {
+    "id": "c5_science_ch7_8_q9",
+    "qNum": 9,
+    "question": "In Activity 7.1, why should the hair be DRY when pulling the plastic comb through it?",
+    "options": [
+      "Wet hair makes plastic melt",
+      "Dry hair turns the comb into iron",
+      "Paper bits stick only to water",
+      "Dry friction builds static charge on the comb, whereas wet hair leaks charge away"
+    ],
+    "answerIndex": 3,
+    "reason": "Rubbing dry hair builds static electricity on the comb (p. 92)."
+  },
+  {
+    "id": "c5_science_ch7_8_q10",
+    "qNum": 10,
+    "question": "When a girl combs her dry hair and the strands rise up and spread apart, this everyday phenomenon is caused by:",
+    "options": [
+      "Sound vibrations",
+      "Condensation",
+      "Static electricity",
+      "Earth's magnetism"
+    ],
+    "answerIndex": 2,
+    "reason": "Dry hair raising and pushing apart on combing is caused by static electricity (p. 92)."
+  },
+  {
+    "id": "c5_science_ch7_8_q11",
+    "qNum": 11,
+    "question": "Which of the following appliances does NOT run on electric current from the list on page 92?",
+    "options": [
+      "Electric iron",
+      "Bar magnet",
+      "Electric fan",
+      "Washing machine"
+    ],
+    "answerIndex": 1,
+    "reason": "Bulb, fan, TV, fridge, washing machine, and electric iron run on electricity (p. 92)."
+  },
+  {
+    "id": "c5_science_ch7_8_q12",
+    "qNum": 12,
+    "question": "What happens when you bring two similarly charged plastic straws close to each other?",
+    "options": [
+      "They repel each other",
+      "They attract each other strongly",
+      "They melt immediately",
+      "They stick permanently"
+    ],
+    "answerIndex": 0,
+    "reason": "Like static charges repel each other (p. 92)."
+  },
+  {
+    "id": "c5_science_ch7_8_q13",
+    "qNum": 13,
+    "question": "In Activity 7.2, when an inflated balloon is rubbed vigorously with a woollen cloth, what charges do they acquire?",
+    "options": [
+      "Both acquire negative charge",
+      "Neither acquires any charge",
+      "The balloon acquires positive charge and the woollen cloth acquires negative charge",
+      "The balloon acquires negative charge and the woollen cloth acquires positive charge"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.2 (p. 93): The balloon acquires negative charge and the woollen cloth acquires positive charge, so they attract."
+  },
+  {
+    "id": "c5_science_ch7_8_q14",
+    "qNum": 14,
+    "question": "According to the 'Do you know?' box on page 93, when is a spark (lightning) produced in the sky?",
+    "options": [
+      "When wind stops blowing completely",
+      "When clouds having identical charges move apart",
+      "When clouds having opposite charges come near each other",
+      "When clouds have zero charge"
+    ],
+    "answerIndex": 2,
+    "reason": "A spark (lightning) is produced when clouds having opposite charges come near each other (p. 93)."
+  },
+  {
+    "id": "c5_science_ch7_8_q15",
+    "qNum": 15,
+    "question": "When a plastic comb is pulled through dry hair, the comb is negatively charged. What is the charge on the hair, and why do the hair strands push apart?",
+    "options": [
+      "Hair becomes negatively charged, and opposite charges repel",
+      "Hair becomes positively charged, and similar (positive) charges on the strands repel each other",
+      "Hair stays neutral and gravity pulls it upward",
+      "Hair becomes magnetic and points north"
+    ],
+    "answerIndex": 1,
+    "reason": "Hair loses electrons to the comb → hair becomes positive; like positive charges on strands repel each other (pp. 93–94)."
+  },
+  {
+    "id": "c5_science_ch7_8_q16",
+    "qNum": 16,
+    "question": "Before rubbing in Activity 7.2, bringing the woollen cloth near the suspended balloon shows NO attraction because:",
+    "options": [
+      "There was no net charge on either the balloon or the cloth before rubbing",
+      "Wool is magnetic only after heating",
+      "Air blocked the woollen cloth",
+      "The thread was too short"
+    ],
+    "answerIndex": 0,
+    "reason": "Before rubbing, both objects were neutral (no charge) (p. 93)."
+  },
+  {
+    "id": "c5_science_ch7_8_q17",
+    "qNum": 17,
+    "question": "Which pair of charges exists on the two ends of a storm cloud charged by rubbing with air?",
+    "options": [
+      "North pole and South pole",
+      "Only positive at both ends",
+      "Only negative at both ends",
+      "Positive at one end and negative at the other end"
+    ],
+    "answerIndex": 3,
+    "reason": "One end of the cloud becomes positive and the other negative (p. 93)."
+  },
+  {
+    "id": "c5_science_ch7_8_q18",
+    "qNum": 18,
+    "question": "Why do freshly combed dry hair strands stand apart from one another?",
+    "options": [
+      "Half the hair is magnetic and half is wooden",
+      "Air pushes hair downward",
+      "All the hair strands carry the same (positive) charge and repel each other",
+      "Opposite charges repel each other"
+    ],
+    "answerIndex": 2,
+    "reason": "Similar charges repel each other (pp. 93–94)."
+  },
+  {
+    "id": "c5_science_ch7_8_q19",
+    "qNum": 19,
+    "question": "How many types of electric charge exist in nature?",
+    "options": [
+      "One: static charge only",
+      "Two: positive charge and negative charge",
+      "Four: north, south, east, and west",
+      "Three: positive, negative, and magnetic"
+    ],
+    "answerIndex": 1,
+    "reason": "Highlighted rule on p. 93: 'There are two types of charge: Positive charge and negative charge.'"
+  },
+  {
+    "id": "c5_science_ch7_8_q20",
+    "qNum": 20,
+    "question": "Which statement about Activity 7.2 (balloon rubbed with woollen cloth) is FALSE?",
+    "options": [
+      "The balloon acquires positive charge and the cloth acquires negative charge",
+      "Opposite charges attract each other",
+      "Before rubbing, neither object had charge",
+      "After rubbing, the cloth attracts the balloon"
+    ],
+    "answerIndex": 0,
+    "reason": "The balloon acquires NEGATIVE charge and the woollen cloth acquires POSITIVE charge (p. 93)."
+  },
+  {
+    "id": "c5_science_ch7_8_q21",
+    "qNum": 21,
+    "question": "After rubbing a balloon with woollen cloth in Activity 7.2, bringing the cloth slowly near the balloon causes them to:",
+    "options": [
+      "Repel each other because they carry like charges",
+      "Remain completely still",
+      "Burst immediately",
+      "Attract each other because they carry opposite charges"
+    ],
+    "answerIndex": 3,
+    "reason": "Opposite charges (negative balloon, positive cloth) attract each other (p. 93)."
+  },
+  {
+    "id": "c5_science_ch7_8_q22",
+    "qNum": 22,
+    "question": "A spark jumping from your sweater in dry winter air is similar in cause to:",
+    "options": [
+      "Water boiling in a kettle",
+      "An iron nail rusting in water",
+      "Lightning between oppositely charged clouds",
+      "A bar magnet pointing north–south"
+    ],
+    "answerIndex": 2,
+    "reason": "Both are static-electricity sparks produced by rubbing/charge separation (p. 93)."
+  },
+  {
+    "id": "c5_science_ch7_8_q23",
+    "qNum": 23,
+    "question": "When a plastic comb is pulled through dry hair, the comb and the hair acquire:",
+    "options": [
+      "Zero charge",
+      "Opposite charges (comb negative, hair positive)",
+      "Identical negative charges",
+      "Identical positive charges"
+    ],
+    "answerIndex": 1,
+    "reason": "Comb becomes negatively charged and hair becomes positively charged (p. 93)."
+  },
+  {
+    "id": "c5_science_ch7_8_q24",
+    "qNum": 24,
+    "question": "Why is lightning seen before thunder is heard during a thunderstorm?",
+    "options": [
+      "Light travels much faster than sound in air",
+      "Thunder happens 10 minutes after lightning",
+      "Sound travels faster than light",
+      "Clouds block light"
+    ],
+    "answerIndex": 0,
+    "reason": "Lightning is an electric discharge; its flash reaches us faster than the sound of thunder (p. 93)."
+  },
+  {
+    "id": "c5_science_ch7_8_q25",
+    "qNum": 25,
+    "question": "In Activity 7.3, two suspended balloons are BOTH rubbed with a woollen cloth and brought close. What happens and why?",
+    "options": [
+      "They stick together permanently",
+      "Nothing happens because balloons are insulators",
+      "They attract each other because both acquired opposite charges",
+      "They repel each other because both acquired negative (similar) charge"
+    ],
+    "answerIndex": 3,
+    "reason": "Both balloons acquire negative charge from wool and repel each other (similar charges repel) (p. 94)."
+  },
+  {
+    "id": "c5_science_ch7_8_q26",
+    "qNum": 26,
+    "question": "Why is an atom electrically neutral as a whole?",
+    "options": [
+      "Because electrons are positive",
+      "Because it contains no protons or electrons",
+      "Because it contains equal numbers of positively charged protons and negatively charged electrons",
+      "Because protons have no charge"
+    ],
+    "answerIndex": 2,
+    "reason": "Protons (+) and electrons (−) are equal in number in an atom, so the atom as a whole is neutral (p. 94)."
+  },
+  {
+    "id": "c5_science_ch7_8_q27",
+    "qNum": 27,
+    "question": "A balloon is charged by rubbing it with a woollen cloth. Why does it stick to a wall when brought near it?",
+    "options": [
+      "Wool leaves sticky glue on the balloon",
+      "Its negative charge attracts opposite (positive) charges induced on the wall surface",
+      "Walls are made of iron magnets",
+      "Like charges attract each other"
+    ],
+    "answerIndex": 1,
+    "reason": "Opposite charges attract each other, holding the charged balloon onto the wall (pp. 94, 108 Q2.v)."
+  },
+  {
+    "id": "c5_science_ch7_8_q28",
+    "qNum": 28,
+    "question": "When a plastic comb charged with a woollen cloth is touched with an iron key (Exercise Q3.vi), what happens?",
+    "options": [
+      "The static charge flows away through the conducting iron key (discharges), so the comb loses its charge",
+      "The comb gains ten times more charge",
+      "The iron key starts glowing like a bulb",
+      "The iron key turns into plastic"
+    ],
+    "answerIndex": 0,
+    "reason": "Iron is a conductor, so touching the charged comb with an iron key discharges it (like touching a metal doorknob) (p. 109)."
+  },
+  {
+    "id": "c5_science_ch7_8_q29",
+    "qNum": 29,
+    "question": "In Step 5 of Activity 7.3, one balloon is rubbed with woollen cloth and the other with a plastic comb/ruler. When brought close, they:",
+    "options": [
+      "Point North–South",
+      "Repel each other",
+      "Lose all their air",
+      "Attract each other because they acquired opposite charges"
+    ],
+    "answerIndex": 3,
+    "reason": "Rubbing with wool vs. plastic gives opposite charges, so the two balloons attract (p. 94)."
+  },
+  {
+    "id": "c5_science_ch7_8_q30",
+    "qNum": 30,
+    "question": "When two different materials are rubbed together, which subatomic particles are transferred from one material to the other?",
+    "options": [
+      "Protons",
+      "Whole atoms",
+      "Electrons",
+      "Magnets"
+    ],
+    "answerIndex": 2,
+    "reason": "How and Why? (p. 94): Electrons transfer; losing electrons → positive charge, gaining excess electrons → negative charge."
+  },
+  {
+    "id": "c5_science_ch7_8_q31",
+    "qNum": 31,
+    "question": "Which everyday event is similar to a charged plastic comb losing its charge when touched to an iron key?",
+    "options": [
+      "A compass pointing north",
+      "Feeling a tiny static shock when touching a metal doorknob after walking on a carpet",
+      "Sunlight warming a garden",
+      "Water freezing in a refrigerator"
+    ],
+    "answerIndex": 1,
+    "reason": "Static charge built on the body discharges rapidly into a metal conductor like a doorknob (p. 109)."
+  },
+  {
+    "id": "c5_science_ch7_8_q32",
+    "qNum": 32,
+    "question": "Which statement correctly states the fundamental property of electric charges?",
+    "options": [
+      "Similar charges repel each other and opposite charges attract each other",
+      "Charges exert no force on one another",
+      "Similar charges attract each other and opposite charges repel each other",
+      "All charges always attract each other"
+    ],
+    "answerIndex": 0,
+    "reason": "Highlighted rule on p. 94: 'Similar charges repel each other and opposite charges attract each other.'"
+  },
+  {
+    "id": "c5_science_ch7_8_q33",
+    "qNum": 33,
+    "question": "When a neutral material LOSES electrons during rubbing, it becomes:",
+    "options": [
+      "Negatively charged",
+      "Magnetic",
+      "Unchanged neutral",
+      "Positively charged"
+    ],
+    "answerIndex": 3,
+    "reason": "Losing negative electrons leaves a material positively charged (p. 94 How and Why?)."
+  },
+  {
+    "id": "c5_science_ch7_8_q34",
+    "qNum": 34,
+    "question": "What is the smallest particle of a material that contains protons and electrons?",
+    "options": [
+      "Fuse",
+      "Lodestone",
+      "Atom",
+      "Circuit"
+    ],
+    "answerIndex": 2,
+    "reason": "Do you know? (p. 94): The smallest particle of a material is called an atom."
+  },
+  {
+    "id": "c5_science_ch7_8_q35",
+    "qNum": 35,
+    "question": "Two positively charged glass rods are brought close together. They will:",
+    "options": [
+      "Produce electric current",
+      "Repel each other",
+      "Attract each other",
+      "Stick permanently"
+    ],
+    "answerIndex": 1,
+    "reason": "Both carry similar (positive) charges, so they repel (p. 94)."
+  },
+  {
+    "id": "c5_science_ch7_8_q36",
+    "qNum": 36,
+    "question": "A material that gains an EXCESS of electrons during rubbing becomes:",
+    "options": [
+      "Negatively charged",
+      "Positively charged",
+      "Neutral",
+      "Non-magnetic"
+    ],
+    "answerIndex": 0,
+    "reason": "Excess electrons give a material a negative charge (p. 94)."
+  },
+  {
+    "id": "c5_science_ch7_8_q37",
+    "qNum": 37,
+    "question": "If you touch a charged plastic comb with a dry wooden ruler instead of an iron key, the charge stays on the comb because:",
+    "options": [
+      "Wood is magnetic",
+      "Plastic conducts better than iron",
+      "Wood creates new electrons",
+      "Wood is an insulator and does not allow the charge to flow away"
+    ],
+    "answerIndex": 3,
+    "reason": "Unlike conducting iron, insulating wood does not discharge the comb (pp. 97, 109)."
+  },
+  {
+    "id": "c5_science_ch7_8_q38",
+    "qNum": 38,
+    "question": "Which particle inside an atom carries a positive charge, and which carries an equal negative charge?",
+    "options": [
+      "Conductor (+); Insulator (−)",
+      "Electron (+); Proton (−)",
+      "Proton (+); Electron (−)",
+      "Atom (+); Proton (−)"
+    ],
+    "answerIndex": 2,
+    "reason": "Do you know? (p. 94): Proton has positive charge; electron has the same amount of negative charge."
+  },
+  {
+    "id": "c5_science_ch7_8_q39",
+    "qNum": 39,
+    "question": "If a neutral atom has 11 protons, how many electrons must it have?",
+    "options": [
+      "22 electrons",
+      "11 electrons",
+      "0 electrons",
+      "1 electron"
+    ],
+    "answerIndex": 1,
+    "reason": "Protons and electrons are equal in number in a neutral atom (p. 94)."
+  },
+  {
+    "id": "c5_science_ch7_8_q40",
+    "qNum": 40,
+    "question": "Why does a bulb stop glowing immediately when a single wire is disconnected in a simple circuit?",
+    "options": [
+      "The circuit becomes open and electric current cannot flow through a broken path",
+      "The bulb turns into a magnet",
+      "The wire becomes an insulator",
+      "The battery instantly loses all chemicals"
+    ],
+    "answerIndex": 0,
+    "reason": "Electric current flows only through a complete (closed) circuit path (pp. 95–96)."
+  },
+  {
+    "id": "c5_science_ch7_8_q41",
+    "qNum": 41,
+    "question": "The flow of current in an electric circuit is controlled by:",
+    "options": [
+      "bulb",
+      "copper wire",
+      "switch",
+      "rubber"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact printed Exercise Q1.i (p. 108): switch (c) controls the flow of current."
+  },
+  {
+    "id": "c5_science_ch7_8_q42",
+    "qNum": 42,
+    "question": "In Activity 7.4 (torch bulb, cell/battery, switch, and metal wires), why does the bulb start glowing when the switch is turned ON?",
+    "options": [
+      "Because the switch generates static electricity",
+      "Because turning ON opens the circuit",
+      "Because wires melt when ON",
+      "Because the circuit becomes closed (complete) and electric current flows through the bulb"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.4 (pp. 95–96): Turning switch ON closes the circuit so electric current flows and lights the bulb."
+  },
+  {
+    "id": "c5_science_ch7_8_q43",
+    "qNum": 43,
+    "question": "According to the 'Do you know?' box on page 96, a battery consists of:",
+    "options": [
+      "A single switch",
+      "More than one cell",
+      "Two plastic wires",
+      "Only half a cell"
+    ],
+    "answerIndex": 1,
+    "reason": "'Do you know?' (p. 96): A battery consists of more than one cell."
+  },
+  {
+    "id": "c5_science_ch7_8_q44",
+    "qNum": 44,
+    "question": "If battery connections are reversed in a simple closed circuit with a torch bulb, will the bulb glow?",
+    "options": [
+      "Yes, the bulb will still glow because the circuit remains closed and current still flows through it",
+      "No, electrons cannot move through copper wires",
+      "No, the bulb will freeze",
+      "No, the circuit becomes open"
+    ],
+    "answerIndex": 0,
+    "reason": "A standard torch bulb glows regardless of current direction as long as the circuit is closed (p. 96)."
+  },
+  {
+    "id": "c5_science_ch7_8_q45",
+    "qNum": 45,
+    "question": "You are given a torch bulb. What other components are required to light it up in a simple electric circuit (Exercise Q2.ii)?",
+    "options": [
+      "A bar magnet, thread, and iron filings",
+      "A plastic ruler, eraser, and glass strip",
+      "A wooden board and two balloons",
+      "A cell or battery, a switch, and connecting metal wires"
+    ],
+    "answerIndex": 3,
+    "reason": "Bulb, cell/battery, switch, and connecting wires are the components of a simple electric circuit (pp. 96, 108)."
+  },
+  {
+    "id": "c5_science_ch7_8_q46",
+    "qNum": 46,
+    "question": "The flow of charge is known as: (ETEA CT Hazara 2022 #77)",
+    "options": [
+      "Magnetism",
+      "Reflection",
+      "Electric current",
+      "Static electricity"
+    ],
+    "answerIndex": 2,
+    "reason": "Highlighted rule on p. 95: 'Flow of charge is known as an electric current.'"
+  },
+  {
+    "id": "c5_science_ch7_8_q47",
+    "qNum": 47,
+    "question": "The complete path along which electric current flows is called an:",
+    "options": [
+      "Atom",
+      "Electric circuit",
+      "Insulator",
+      "Magnetic pole"
+    ],
+    "answerIndex": 1,
+    "reason": "Highlighted rule on p. 96: 'Electric circuit is a path of flow of current.'"
+  },
+  {
+    "id": "c5_science_ch7_8_q48",
+    "qNum": 48,
+    "question": "How does a battery differ from a single electric cell?",
+    "options": [
+      "A battery is made by joining two or more electric cells together",
+      "A battery has no terminals",
+      "A cell is always larger than a battery",
+      "A battery is an insulator"
+    ],
+    "answerIndex": 0,
+    "reason": "A battery consists of more than one cell (p. 96)."
+  },
+  {
+    "id": "c5_science_ch7_8_q49",
+    "qNum": 49,
+    "question": "Why does a bulb light up in a closed circuit (Exercise Q2.i)?",
+    "options": [
+      "Because the switch is turned OFF",
+      "Because rubber pushes electrons",
+      "Because air heats the glass",
+      "Because the unbroken path allows electric current from the cell/battery to flow through the bulb"
+    ],
+    "answerIndex": 3,
+    "reason": "In a closed circuit, electric current flows continuously through the bulb, making it glow (pp. 96, 108)."
+  },
+  {
+    "id": "c5_science_ch7_8_q50",
+    "qNum": 50,
+    "question": "In an electric cell, which terminal has an EXCESS of electrons and which has a DEFICIENCY of electrons?",
+    "options": [
+      "Neither end has electrons",
+      "Positive (+) end has excess electrons; Negative (−) end has deficiency of electrons",
+      "Negative (−) end has excess electrons; Positive (+) end has deficiency of electrons",
+      "Both ends have excess electrons"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 95: Negative end has excess of electrons; positive end has deficiency of electrons."
+  },
+  {
+    "id": "c5_science_ch7_8_q51",
+    "qNum": 51,
+    "question": "When the two ends of an electric cell are joined by a metal wire and closed switch, electrons move from:",
+    "options": [
+      "The positive end to the negative end",
+      "The negative end (excess electrons) to the positive end (deficiency of electrons)",
+      "The bulb into the air",
+      "The switch into the plastic cover"
+    ],
+    "answerIndex": 1,
+    "reason": "Electrons move from the negative end (excess) to the positive end (deficiency) (p. 95)."
+  },
+  {
+    "id": "c5_science_ch7_8_q52",
+    "qNum": 52,
+    "question": "When a switch is turned OFF, the circuit becomes incomplete and current stops flowing. Such a circuit is called an:",
+    "options": [
+      "Open circuit",
+      "Complete circuit",
+      "Short circuit",
+      "Closed circuit"
+    ],
+    "answerIndex": 0,
+    "reason": "Switch OFF = incomplete = open circuit; current stops flowing (p. 96)."
+  },
+  {
+    "id": "c5_science_ch7_8_q53",
+    "qNum": 53,
+    "question": "In a circuit with a working battery and closed switch, the bulb does NOT glow because one wire is loose. The circuit is currently:",
+    "options": [
+      "A static circuit",
+      "A closed circuit",
+      "A magnetic circuit",
+      "An open (incomplete) circuit"
+    ],
+    "answerIndex": 3,
+    "reason": "Any break in the path makes it an open circuit, stopping current flow (p. 96)."
+  },
+  {
+    "id": "c5_science_ch7_8_q54",
+    "qNum": 54,
+    "question": "In a simple electric circuit, what does a glowing bulb indicate?",
+    "options": [
+      "That the switch is OFF",
+      "That the battery is empty",
+      "That electric current is passing through the circuit",
+      "That the wires are made of plastic"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 96: Glowing bulb indicates that current is passing through the circuit."
+  },
+  {
+    "id": "c5_science_ch7_8_q55",
+    "qNum": 55,
+    "question": "Which of the following is NOT one of the three main components named on page 96 ('Bulb, battery or cell and switch')?",
+    "options": [
+      "Switch",
+      "Bar magnet",
+      "Battery / cell",
+      "Bulb"
+    ],
+    "answerIndex": 1,
+    "reason": "Bulb, battery/cell, and switch (connected by wires) are the circuit components (p. 96)."
+  },
+  {
+    "id": "c5_science_ch7_8_q56",
+    "qNum": 56,
+    "question": "A toy car moves when its switch is ON and stops when its switch is OFF because:",
+    "options": [
+      "The switch closes and opens the circuit supplied by the electric cell/battery",
+      "Air pushes the toy forward",
+      "The wheels become magnetic only when ON",
+      "Static electricity pulls the car"
+    ],
+    "answerIndex": 0,
+    "reason": "Cells supply energy; the switch controls current flow by closing/opening the circuit (p. 95)."
+  },
+  {
+    "id": "c5_science_ch7_8_q57",
+    "qNum": 57,
+    "question": "In an electric circuit, which component supplies energy for the working of a toy or bulb?",
+    "options": [
+      "Plastic switch cover",
+      "Glass bulb holder",
+      "Wooden base",
+      "Electric cell or battery"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 95–96: The cell or battery is the source of electric current/energy."
+  },
+  {
+    "id": "c5_science_ch7_8_q58",
+    "qNum": 58,
+    "question": "Which term means the SAME as a 'complete circuit'?",
+    "options": [
+      "Broken circuit",
+      "Insulated circuit",
+      "Closed circuit",
+      "Open circuit"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 96 & Key Point 6: Turning ON a switch makes a complete or CLOSED circuit."
+  },
+  {
+    "id": "c5_science_ch7_8_q59",
+    "qNum": 59,
+    "question": "In a standard simple electric circuit diagram, which component provides the electrical energy?",
+    "options": [
+      "Glass bulb holder",
+      "Battery / electric cell",
+      "Plastic switch cover",
+      "Rubber tape"
+    ],
+    "answerIndex": 1,
+    "reason": "The electric cell (battery) supplies energy to push electric current around the circuit (p. 96)."
+  },
+  {
+    "id": "c5_science_ch7_8_q60",
+    "qNum": 60,
+    "question": "Current can easily pass through: (ETEA CT D.I. Khan 2022 #29)",
+    "options": [
+      "steel paper clip",
+      "glass strip",
+      "plastic comb",
+      "wooden spoon"
+    ],
+    "answerIndex": 0,
+    "reason": "Exact printed Exercise Q1.ii (p. 108): steel paper clip (a) is a metallic conductor."
+  },
+  {
+    "id": "c5_science_ch7_8_q61",
+    "qNum": 61,
+    "question": "In Activity 7.5, which group of tested objects allows electric current to pass and makes the bulb glow?",
+    "options": [
+      "Wooden pencil body, rubber, and glass",
+      "Plastic ruler, eraser, and dry wood",
+      "Eraser, glass strip, and plastic ruler",
+      "Aluminium foil, iron wire, and copper wire"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.5 (p. 97): Metals (aluminium foil, iron wire, copper wire) conduct current and light the bulb."
+  },
+  {
+    "id": "c5_science_ch7_8_q62",
+    "qNum": 62,
+    "question": "Which set gives three conductors of electricity (other than iron, copper, and aluminium)?",
+    "options": [
+      "Diamond, cork, and eraser",
+      "Glass, rubber, and wood",
+      "Silver, gold, and steel",
+      "Plastic, dry cloth, and paper"
+    ],
+    "answerIndex": 2,
+    "reason": "Metals such as silver, gold, and steel are conductors; glass, rubber, plastic, wood, and diamond are insulators (pp. 97–98)."
+  },
+  {
+    "id": "c5_science_ch7_8_q63",
+    "qNum": 63,
+    "question": "Which of the following is an insulator for electricity but a conductor for heat? (ETEA CT Peshawar/Malakand 2025 #21)",
+    "options": [
+      "Diamond",
+      "Copper",
+      "Rubber",
+      "Iron"
+    ],
+    "answerIndex": 0,
+    "reason": "Interesting Information (p. 98): Diamond is an insulator for electricity but a conductor for heat."
+  },
+  {
+    "id": "c5_science_ch7_8_q64",
+    "qNum": 64,
+    "question": "Materials through which electric current CANNOT pass are called:",
+    "options": [
+      "Insulators",
+      "Magnets",
+      "Batteries",
+      "Conductors"
+    ],
+    "answerIndex": 0,
+    "reason": "Highlighted rule on p. 97: Materials through which current cannot pass are called insulators."
+  },
+  {
+    "id": "c5_science_ch7_8_q65",
+    "qNum": 65,
+    "question": "Which of the following is an insulator? (ETEA CT 2021 #142)",
+    "options": [
+      "Silver",
+      "Copper",
+      "Aluminium",
+      "Glass"
+    ],
+    "answerIndex": 3,
+    "reason": "Glass does not allow electric current to pass and is an insulator (pp. 97, 108)."
+  },
+  {
+    "id": "c5_science_ch7_8_q66",
+    "qNum": 66,
+    "question": "How do jewelers verify whether a diamond is real or fake according to page 98?",
+    "options": [
+      "By connecting it to a battery to see if a bulb glows",
+      "By attracting it with a bar magnet",
+      "By touching it with their lips to sense its high heat conduction",
+      "By dissolving it in vinegar"
+    ],
+    "answerIndex": 2,
+    "reason": "Because real diamond conducts heat well, jewelers verify it by touching it with their lips (p. 98)."
+  },
+  {
+    "id": "c5_science_ch7_8_q67",
+    "qNum": 67,
+    "question": "In Exercise Q1, which two items respectively control the flow of current and allow electric current to pass easily?",
+    "options": [
+      "Plastic spoon and wooden pencil",
+      "Switch and steel paper clip",
+      "Paper and eraser",
+      "Glass and rubber band"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise Q1.i–ii (p. 108): A switch controls current flow, and a steel paper clip conducts electric current easily."
+  },
+  {
+    "id": "c5_science_ch7_8_q68",
+    "qNum": 68,
+    "question": "Why are the handles of electric irons, heaters, and kettles — and bodies of modern fans and washing machines — made of plastic instead of metal?",
+    "options": [
+      "Because plastic is an insulator that protects users from electric shock",
+      "Because plastic melts easily on touching",
+      "Because plastic conducts electricity faster",
+      "Because plastic is magnetic"
+    ],
+    "answerIndex": 0,
+    "reason": "Insulating plastic handles and bodies prevent the danger of electric shock (pp. 97–98)."
+  },
+  {
+    "id": "c5_science_ch7_8_q69",
+    "qNum": 69,
+    "question": "The materials through which electric current can pass easily are called:",
+    "options": [
+      "Insulators",
+      "Non-magnetic materials",
+      "Open circuits",
+      "Conductors"
+    ],
+    "answerIndex": 3,
+    "reason": "Materials that allow current to pass are conductors (p. 97)."
+  },
+  {
+    "id": "c5_science_ch7_8_q70",
+    "qNum": 70,
+    "question": "In Activity 7.5, if you insert a rubber eraser between the circuit clips and turn the switch ON, the bulb will:",
+    "options": [
+      "Melt the battery",
+      "Reverse its light",
+      "Not glow because rubber is an insulator and blocks current",
+      "Glow brighter than with copper"
+    ],
+    "answerIndex": 2,
+    "reason": "Rubber is an insulator and does not allow current to pass (p. 97)."
+  },
+  {
+    "id": "c5_science_ch7_8_q71",
+    "qNum": 71,
+    "question": "Find the odd one out based on electrical conductivity:",
+    "options": [
+      "Aluminium foil",
+      "Plastic ruler",
+      "Copper wire",
+      "Iron nail"
+    ],
+    "answerIndex": 1,
+    "reason": "Plastic ruler is an insulator; copper, iron, and aluminium are metallic conductors (p. 97)."
+  },
+  {
+    "id": "c5_science_ch7_8_q72",
+    "qNum": 72,
+    "question": "Which statement about diamond is TRUE according to page 98?",
+    "options": [
+      "It does not conduct electricity, but it conducts heat",
+      "It conducts electricity, but not heat",
+      "It conducts neither electricity nor heat",
+      "It is a magnetic metal"
+    ],
+    "answerIndex": 0,
+    "reason": "Diamond is an electrical insulator but a heat conductor (p. 98)."
+  },
+  {
+    "id": "c5_science_ch7_8_q73",
+    "qNum": 73,
+    "question": "Why do electricians wear thick rubber gloves and use plastic-handled screwdrivers when repairing live wires?",
+    "options": [
+      "Because plastic increases voltage",
+      "Because rubber is a conductor of electricity",
+      "Because rubber attracts electric current",
+      "Because rubber and plastic are insulators that stop current from entering the body"
+    ],
+    "answerIndex": 3,
+    "reason": "Insulators (rubber, plastic) protect humans from electric shock (p. 97)."
+  },
+  {
+    "id": "c5_science_ch7_8_q74",
+    "qNum": 74,
+    "question": "Which pair consists ONLY of electrical insulators?",
+    "options": [
+      "Iron wire and silver spoon",
+      "Copper wire and iron nail",
+      "Rubber and glass strip",
+      "Aluminium foil and steel clip"
+    ],
+    "answerIndex": 2,
+    "reason": "Rubber and glass are insulators; copper, iron, aluminium, steel, and silver are conductors (p. 97)."
+  },
+  {
+    "id": "c5_science_ch7_8_q75",
+    "qNum": 75,
+    "question": "Why is the bottom soleplate of an electric iron made of metal while its handle is made of plastic?",
+    "options": [
+      "Plastic conducts electricity better than metal",
+      "Metal conducts heat to press clothes, while plastic insulates the hand from electric shock and heat",
+      "Metal is an insulator",
+      "Plastic is heavier than iron"
+    ],
+    "answerIndex": 1,
+    "reason": "Metals conduct heat/electricity; plastic handles are insulators preventing shock (pp. 97–98)."
+  },
+  {
+    "id": "c5_science_ch7_8_q76",
+    "qNum": 76,
+    "question": "Why do we use a fuse in most electric appliances?",
+    "options": [
+      "To break the circuit instantly if excessive current flows, protecting appliances and users from damage or shock",
+      "To store static electricity",
+      "To make bulbs glow when the switch is OFF",
+      "To increase the voltage in the house"
+    ],
+    "answerIndex": 0,
+    "reason": "A fuse melts/blows on excessive current, stopping current to protect appliances and users (pp. 91, 99)."
+  },
+  {
+    "id": "c5_science_ch7_8_q77",
+    "qNum": 77,
+    "question": "In Activity 7.6, a very thin metallic wire is touched across thick copper wires from a two-cell battery. What happens and why?",
+    "options": [
+      "Nothing happens to the thin wire",
+      "The thick copper wires freeze",
+      "The thin wire turns into a magnet",
+      "The thin wire becomes very hot and melts/breaks instantly due to excessive current"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.6 (p. 99): Excessive current heats and melts the thin wire instantly, breaking the circuit."
+  },
+  {
+    "id": "c5_science_ch7_8_q78",
+    "qNum": 78,
+    "question": "What safety devices are used nowadays instead of traditional fuses, stopping current by instant tripping?",
+    "options": [
+      "Bar magnets",
+      "Glass strips",
+      "Circuit breakers",
+      "Rubber erasers"
+    ],
+    "answerIndex": 2,
+    "reason": "'Do you know?' (p. 99): Circuit breakers are used these days instead of fuses; instant tripping stops current flow."
+  },
+  {
+    "id": "c5_science_ch7_8_q79",
+    "qNum": 79,
+    "question": "A piece of thin wire that is used in an electric circuit to protect electrical appliances is called: (ETEA PST 2022 #56)",
+    "options": [
+      "Insulator",
+      "Fuse",
+      "Compass",
+      "Battery"
+    ],
+    "answerIndex": 1,
+    "reason": "Highlighted definition on p. 99: 'Fuse is a piece of thin wire that is used in an electric circuit to protect electrical appliances.'"
+  },
+  {
+    "id": "c5_science_ch7_8_q80",
+    "qNum": 80,
+    "question": "Which property of a fuse wire is most critical to its function in circuit protection? (ETEA PST Peshawar 2025 #94)",
+    "options": [
+      "Low melting point (melts instantly on excessive current)",
+      "Being magnetized",
+      "Extremely high melting point",
+      "Being an insulator"
+    ],
+    "answerIndex": 0,
+    "reason": "A thin fuse wire melts instantly when current exceeds the safe limit (p. 99)."
+  },
+  {
+    "id": "c5_science_ch7_8_q81",
+    "qNum": 81,
+    "question": "According to the 'Caution!' box on page 99, you must NEVER touch switches, wires, or electric devices:",
+    "options": [
+      "Wearing dry rubber shoes",
+      "When the main breaker is turned OFF",
+      "With a dry plastic handle",
+      "With wet hands and barefoot"
+    ],
+    "answerIndex": 3,
+    "reason": "'Caution!' (p. 99): Do not touch switch, wire and electric devices with wet hands and barefooted."
+  },
+  {
+    "id": "c5_science_ch7_8_q82",
+    "qNum": 82,
+    "question": "How can building fires caused by electrical short circuits be avoided?",
+    "options": [
+      "By pouring water on live switches",
+      "By leaving appliances ON overnight",
+      "By installing proper fuses or circuit breakers that break the circuit instantly on excess current",
+      "By removing all fuses and using thick iron rods"
+    ],
+    "answerIndex": 2,
+    "reason": "Fuses and circuit breakers cut off excessive fault/short-circuit current immediately (p. 99)."
+  },
+  {
+    "id": "c5_science_ch7_8_q83",
+    "qNum": 83,
+    "question": "Which group of household appliances is listed on page 99 as using fuses for protection?",
+    "options": [
+      "Candle, oil lamp, and mirror",
+      "Electric iron, washing machine, heater, oven, and water pumps",
+      "Wooden chair, glass cup, and plastic comb",
+      "Bar magnet, compass, and lodestone"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 99 lists electric iron, washing machine, heater, oven, and water pumps."
+  },
+  {
+    "id": "c5_science_ch7_8_q84",
+    "qNum": 84,
+    "question": "If a fault causes excessive current to flow in a washing machine fitted with a fuse, the fuse:",
+    "options": [
+      "Blows immediately, stopping current and protecting both the appliance and any person touching it",
+      "Allows extra current so the machine runs faster",
+      "Turns the machine's plastic body into metal",
+      "Reverses the battery poles"
+    ],
+    "answerIndex": 0,
+    "reason": "When the fuse blows, current stops, protecting both the appliance and the user (p. 99)."
+  },
+  {
+    "id": "c5_science_ch7_8_q85",
+    "qNum": 85,
+    "question": "Why would replacing a blown thin fuse wire with a very THICK copper wire be dangerous?",
+    "options": [
+      "A thick copper wire melts faster than a thin wire",
+      "A thick copper wire blocks normal current",
+      "A thick copper wire is an insulator",
+      "A thick wire will not melt quickly on excess current, risking appliance damage or fire"
+    ],
+    "answerIndex": 3,
+    "reason": "A fuse must be a thin wire calibrated to melt as soon as current exceeds the safe limit (p. 99)."
+  },
+  {
+    "id": "c5_science_ch7_8_q86",
+    "qNum": 86,
+    "question": "What is a practical advantage of a circuit breaker over a wire fuse?",
+    "options": [
+      "A circuit breaker produces electricity",
+      "A circuit breaker never stops current",
+      "A circuit breaker trips instantly to cut current and can be reset without replacing a melted wire",
+      "A circuit breaker works only with wet hands"
+    ],
+    "answerIndex": 2,
+    "reason": "Circuit breakers trip instantly like fuses to stop current flow and are reusable (p. 99)."
+  },
+  {
+    "id": "c5_science_ch7_8_q87",
+    "qNum": 87,
+    "question": "Why is touching an electrical switch with wet hands or barefoot dangerous?",
+    "options": [
+      "Wet hands cool down the fuse",
+      "Water conducts electricity through the body to the ground, causing a severe electric shock",
+      "Bare feet turn tiles into magnets",
+      "Water makes switches open automatically"
+    ],
+    "answerIndex": 1,
+    "reason": "Caution! (p. 99): Never touch switches, wires, or electric devices with wet hands and barefoot."
+  },
+  {
+    "id": "c5_science_ch7_8_q88",
+    "qNum": 88,
+    "question": "Every electrical appliance has a safe maximum limit of electric current. When current exceeds this limit due to a fault, a fuse:",
+    "options": [
+      "Blows (melts) immediately so current stops and the appliance is not damaged",
+      "Reduces the wire thickness further",
+      "Reverses the switch position",
+      "Stores the extra current in a battery"
+    ],
+    "answerIndex": 0,
+    "reason": "Interesting Information (p. 99): Exceeding the current limit blows the fuse immediately to protect the appliance."
+  },
+  {
+    "id": "c5_science_ch7_8_q89",
+    "qNum": 89,
+    "question": "Why should you NEVER touch an electrical switch or socket with wet hands?",
+    "options": [
+      "Wet hands turn plastic into iron",
+      "Water makes switches magnetic",
+      "Water cools the fuse wire too much",
+      "Water with dissolved salts conducts electricity, risking an electric shock"
+    ],
+    "answerIndex": 3,
+    "reason": "Wet hands conduct electricity and can cause a dangerous electric shock (p. 99)."
+  },
+  {
+    "id": "c5_science_ch7_8_q90",
+    "qNum": 90,
+    "question": "In Activity 7.7, when a strong magnet is brought near pencil, rubber, steel pins, copper wire, iron nails, steel clips, and stone, which objects are attracted?",
+    "options": [
+      "Copper wire, pencil, and stone",
+      "Rubber, stone, and copper wire",
+      "Steel pins, iron nails, and steel clips",
+      "All seven objects"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 7.7 (p. 100): Only items containing iron/steel (steel pins, iron nails, steel clips) are attracted."
+  },
+  {
+    "id": "c5_science_ch7_8_q91",
+    "qNum": 91,
+    "question": "According to the 'Do you know?' box on page 100, which materials can be magnetized to make magnets?",
+    "options": [
+      "Copper and plastic",
+      "Only magnetic materials",
+      "Any liquid or gas",
+      "All insulators like wood and glass"
+    ],
+    "answerIndex": 1,
+    "reason": "'Do you know?' (p. 100): Only magnetic materials can be magnetized to make magnets."
+  },
+  {
+    "id": "c5_science_ch7_8_q92",
+    "qNum": 92,
+    "question": "Over 2000 years ago, which ancient people discovered a natural magnetic rock called lodestone that attracted iron?",
+    "options": [
+      "Greeks",
+      "Vikings",
+      "Romans",
+      "Egyptians"
+    ],
+    "answerIndex": 0,
+    "reason": "'Interesting Information' (p. 101): Over 2000 years ago, Greeks discovered lodestone, a natural magnet."
+  },
+  {
+    "id": "c5_science_ch7_8_q93",
+    "qNum": 93,
+    "question": "Which of the following is a non-magnetic material? (ETEA PST Lower Dir/Swat 2022 #80)",
+    "options": [
+      "Cobalt",
+      "Nickel",
+      "Iron",
+      "Copper"
+    ],
+    "answerIndex": 3,
+    "reason": "Iron, nickel, and cobalt are magnetic; copper is non-magnetic (p. 100)."
+  },
+  {
+    "id": "c5_science_ch7_8_q94",
+    "qNum": 94,
+    "question": "Which of the following metals CANNOT be magnetized to make a magnet?",
+    "options": [
+      "Nickel",
+      "Cobalt",
+      "Copper",
+      "Iron"
+    ],
+    "answerIndex": 2,
+    "reason": "Copper is non-magnetic, and only magnetic materials can be magnetized (p. 100)."
+  },
+  {
+    "id": "c5_science_ch7_8_q95",
+    "qNum": 95,
+    "question": "Which four shapes of magnets are shown in the 'Magnets of Different Shapes' box on page 101?",
+    "options": [
+      "Square magnet, Oval magnet, Stick magnet, and Coin magnet",
+      "U magnet, Bar magnet, Ring magnet, and Disc magnet",
+      "Cube magnet, Cone magnet, Wire magnet, and Leaf magnet",
+      "Star magnet, Tube magnet, Cup magnet, and Glass magnet"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 101 displays U Magnet, Bar Magnet, Ring Magnet, and Disc Magnet."
+  },
+  {
+    "id": "c5_science_ch7_8_q96",
+    "qNum": 96,
+    "question": "Which three metals are attracted by a magnet (magnetic materials)?",
+    "options": [
+      "Iron, nickel, and cobalt",
+      "Copper, aluminium, and gold",
+      "Wood, rubber, and plastic",
+      "Silver, glass, and stone"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 100 & Key Point 10: Magnets attract objects made of iron, nickel, and cobalt."
+  },
+  {
+    "id": "c5_science_ch7_8_q97",
+    "qNum": 97,
+    "question": "What is the name of the naturally occurring magnetic rock discovered over 2000 years ago?",
+    "options": [
+      "Sandstone",
+      "Gravel",
+      "Limestone",
+      "Lodestone"
+    ],
+    "answerIndex": 3,
+    "reason": "Lodestone is a natural magnet rock that attracts iron (p. 101)."
+  },
+  {
+    "id": "c5_science_ch7_8_q98",
+    "qNum": 98,
+    "question": "Find the odd one out based on magnetic attraction:",
+    "options": [
+      "Rubber eraser",
+      "Copper wire",
+      "Steel clip",
+      "Glass strip"
+    ],
+    "answerIndex": 2,
+    "reason": "Steel clip is magnetic; copper wire, glass strip, and rubber eraser are non-magnetic (p. 100)."
+  },
+  {
+    "id": "c5_science_ch7_8_q99",
+    "qNum": 99,
+    "question": "Which statement about magnetic and non-magnetic materials is INCORRECT?",
+    "options": [
+      "Coins made of nickel and cobalt are attracted by a magnet",
+      "Copper wire can be magnetized to make a strong permanent magnet",
+      "Wood, plastic, rubber, and glass are non-magnetic",
+      "Only magnetic materials can be magnetized"
+    ],
+    "answerIndex": 1,
+    "reason": "Copper is non-magnetic and cannot be magnetized (p. 100)."
+  },
+  {
+    "id": "c5_science_ch7_8_q100",
+    "qNum": 100,
+    "question": "Lodestone is classified as a:",
+    "options": [
+      "Natural magnet",
+      "Plastic insulator",
+      "Non-magnetic rock",
+      "Temporary electromagnet"
+    ],
+    "answerIndex": 0,
+    "reason": "Lodestone is a natural magnet rock (p. 101)."
+  },
+  {
+    "id": "c5_science_ch7_8_q101",
+    "qNum": 101,
+    "question": "A coin made of nickel and a coin made of copper are placed near a strong bar magnet. What happens?",
+    "options": [
+      "Neither coin is attracted",
+      "The copper coin is attracted, while the nickel coin is NOT attracted",
+      "Both coins are repelled",
+      "The nickel coin is attracted, while the copper coin is NOT attracted"
+    ],
+    "answerIndex": 3,
+    "reason": "Nickel is magnetic; copper is non-magnetic (p. 100)."
+  },
+  {
+    "id": "c5_science_ch7_8_q102",
+    "qNum": 102,
+    "question": "Which group contains ONLY non-magnetic materials listed on page 100?",
+    "options": [
+      "Iron, nickel, cobalt, and steel",
+      "Steel pins, iron nails, and wood",
+      "Copper, wood, plastic, rubber, and glass",
+      "Cobalt, glass, rubber, and plastic"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 100 lists copper, wood, plastic, rubber, and glass as non-magnetic materials."
+  },
+  {
+    "id": "c5_science_ch7_8_q103",
+    "qNum": 103,
+    "question": "Which group contains ONLY magnetic materials?",
+    "options": [
+      "Plastic, glass, and rubber",
+      "Iron, nickel, and cobalt",
+      "Gold, silver, and paper",
+      "Copper, aluminium, and wood"
+    ],
+    "answerIndex": 1,
+    "reason": "Iron, nickel, and cobalt are magnetic materials; copper, aluminium, plastic, and glass are non-magnetic (p. 100)."
+  },
+  {
+    "id": "c5_science_ch7_8_q104",
+    "qNum": 104,
+    "question": "How many poles are there of a ring shaped magnet?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise Q1.iii (p. 108): Every magnet, including a ring magnet, has 2 poles (b)."
+  },
+  {
+    "id": "c5_science_ch7_8_q105",
+    "qNum": 105,
+    "question": "A freely suspended bar magnet always stays along",
+    "options": [
+      "east-west direction",
+      "north-south direction",
+      "any direction",
+      "keeps oscillating"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise Q1.iv (p. 108): A freely suspended bar magnet always points in the north-south direction (b)."
+  },
+  {
+    "id": "c5_science_ch7_8_q106",
+    "qNum": 106,
+    "question": "In Activity 7.8, a suspended pencil comes to rest in random directions, whereas a freely suspended bar magnet ALWAYS comes to rest in the:",
+    "options": [
+      "Vertical up–down direction",
+      "Northeast–Southwest direction",
+      "North–South direction",
+      "East–West direction"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 7.8 (p. 101): A freely suspended magnet always points in the north–south direction."
+  },
+  {
+    "id": "c5_science_ch7_8_q107",
+    "qNum": 107,
+    "question": "Can you make two magnets having one pole each by breaking a bar magnet in half?",
+    "options": [
+      "No; breaking turns both pieces into copper",
+      "No; each broken piece becomes a complete magnet with both a North pole and a South pole",
+      "Yes; one piece has only a North pole and the other only a South pole",
+      "Yes; breaking removes magnetism completely"
+    ],
+    "answerIndex": 1,
+    "reason": "Magnetic poles always exist in pairs; breaking a magnet yields smaller complete magnets, each with N and S poles (p. 102)."
+  },
+  {
+    "id": "c5_science_ch7_8_q108",
+    "qNum": 108,
+    "question": "Why did the suspended pencil in Activity 7.8 NOT rest in any specific direction while the bar magnet did?",
+    "options": [
+      "Because a pencil is non-magnetic, whereas a bar magnet aligns with Earth's magnetic field",
+      "Because the pencil was heavier",
+      "Because the thread was made of iron",
+      "Because magnets align with sunlight"
+    ],
+    "answerIndex": 0,
+    "reason": "Only a magnet aligns freely in Earth's North–South magnetic field (pp. 101, 103)."
+  },
+  {
+    "id": "c5_science_ch7_8_q109",
+    "qNum": 109,
+    "question": "The North pole (N) of a bar magnet is usually coated with which colour? (ETEA PST Malakand 2022 #61)",
+    "options": [
+      "Black",
+      "Green",
+      "Blue",
+      "Red"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 102: Usually, red colour is coated to show North pole (N) and blue colour to show South pole (S)."
+  },
+  {
+    "id": "c5_science_ch7_8_q110",
+    "qNum": 110,
+    "question": "When a bar magnet is dipped in iron filings, where do the MOST iron filings cling?",
+    "options": [
+      "None cling anywhere",
+      "Only at the exact middle",
+      "At the two ends (magnetic poles), where magnetic force is strongest",
+      "Uniformly with zero at the ends"
+    ],
+    "answerIndex": 2,
+    "reason": "'Do you know?' (p. 102): The magnetic force of a magnet is strongest at the magnetic poles."
+  },
+  {
+    "id": "c5_science_ch7_8_q111",
+    "qNum": 111,
+    "question": "The two ends of a magnet where its magnetic force is strongest are called:",
+    "options": [
+      "Electric terminals",
+      "Magnetic poles",
+      "Insulators",
+      "Filaments"
+    ],
+    "answerIndex": 1,
+    "reason": "Highlighted rule on p. 102: 'The ends of a magnet are called its magnetic poles.'"
+  },
+  {
+    "id": "c5_science_ch7_8_q112",
+    "qNum": 112,
+    "question": "Which colour is usually coated on a bar magnet to represent its South pole (S)?",
+    "options": [
+      "Blue",
+      "Yellow",
+      "White",
+      "Red"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 102: Blue colour is coated to show South pole (S); red shows North pole (N)."
+  },
+  {
+    "id": "c5_science_ch7_8_q113",
+    "qNum": 113,
+    "question": "If you gently spin a freely suspended bar magnet and let it settle three times in a row, it will come to rest:",
+    "options": [
+      "Pointing straight up",
+      "In a different random direction each time",
+      "Along East–West every time",
+      "Along the North–South direction every time"
+    ],
+    "answerIndex": 3,
+    "reason": "A freely suspended magnet always returns to the North–South direction (p. 101)."
+  },
+  {
+    "id": "c5_science_ch7_8_q114",
+    "qNum": 114,
+    "question": "If a bar magnet is broken into 3 pieces, how many total magnetic poles will exist across the 3 pieces?",
+    "options": [
+      "2 poles total",
+      "3 poles total",
+      "6 poles (2 poles on each of the 3 pieces)",
+      "0 poles"
+    ],
+    "answerIndex": 2,
+    "reason": "Each of the 3 pieces becomes a complete magnet with 1 N and 1 S pole (3 × 2 = 6 poles) (p. 102)."
+  },
+  {
+    "id": "c5_science_ch7_8_q115",
+    "qNum": 115,
+    "question": "A U-shaped magnet, a disc magnet, and a ring magnet ALL have how many magnetic poles each?",
+    "options": [
+      "4 poles",
+      "2 poles",
+      "0 poles",
+      "1 pole"
+    ],
+    "answerIndex": 1,
+    "reason": "Every magnet regardless of shape has 2 poles (North and South) (pp. 101–102, 108)."
+  },
+  {
+    "id": "c5_science_ch7_8_q116",
+    "qNum": 116,
+    "question": "Where on a bar magnet is its magnetic pulling force WEAKEST?",
+    "options": [
+      "At the middle (centre) of the magnet",
+      "Equally strong everywhere",
+      "At the North pole",
+      "At the South pole"
+    ],
+    "answerIndex": 0,
+    "reason": "Magnetic force is strongest at the two ends (poles) and weakest in the middle (p. 102)."
+  },
+  {
+    "id": "c5_science_ch7_8_q117",
+    "qNum": 117,
+    "question": "If a bar magnet is broken into two halves, how many magnetic poles does each smaller piece have?",
+    "options": [
+      "Only one North pole",
+      "Only one South pole",
+      "Zero poles",
+      "Two poles (one North and one South)"
+    ],
+    "answerIndex": 3,
+    "reason": "Every magnet — even a broken piece or ring magnet — always has two poles: North and South (pp. 102, 108)."
+  },
+  {
+    "id": "c5_science_ch7_8_q118",
+    "qNum": 118,
+    "question": "Which one is the true statement?",
+    "options": [
+      "North pole attracts north pole",
+      "North pole repels north pole",
+      "South pole repels north pole",
+      "South pole attracts south pole"
+    ],
+    "answerIndex": 1,
+    "reason": "Exact printed Exercise Q1.v (p. 108): North pole repels north pole (b) — like poles repel."
+  },
+  {
+    "id": "c5_science_ch7_8_q119",
+    "qNum": 119,
+    "question": "In Activity 7.9, bringing the North pole of a second bar magnet near the North pole of a suspended bar magnet causes them to:",
+    "options": [
+      "Stick together",
+      "Repel (push away from) each other",
+      "Attract each other strongly",
+      "Lose magnetism"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 7.9 (p. 102): Two like magnetic poles repel each other while opposite poles attract each other."
+  },
+  {
+    "id": "c5_science_ch7_8_q120",
+    "qNum": 120,
+    "question": "In Exercise Q3.i, two ring magnets are placed on a wooden stand and the upper magnet floats in air above the lower magnet. Why?",
+    "options": [
+      "Because like poles (e.g., S facing S or N facing N) of the two ring magnets face each other and repel",
+      "Because wood pushes magnets upward",
+      "Because opposite poles repel each other",
+      "Because ring magnets have no gravity"
+    ],
+    "answerIndex": 0,
+    "reason": "Like poles facing each other repel strongly enough to suspend the upper ring magnet in air (p. 109 Q3.i)."
+  },
+  {
+    "id": "c5_science_ch7_8_q121",
+    "qNum": 121,
+    "question": "You are given three identical metal bars: a magnet, an iron bar, and an aluminium bar (Exercise Q3.iii). How can you identify each bar?",
+    "options": [
+      "Iron repels the magnet at both ends",
+      "All three align North–South",
+      "Aluminium attracts both iron and the magnet",
+      "Aluminium is attracted by neither; magnet and iron attract each other, and only the magnet repels another magnet / aligns North–South when suspended"
+    ],
+    "answerIndex": 3,
+    "reason": "Aluminium is non-magnetic; iron is attracted by both ends of a magnet; only the magnet shows repulsion and N–S alignment (p. 109)."
+  },
+  {
+    "id": "c5_science_ch7_8_q122",
+    "qNum": 122,
+    "question": "When the South pole of one magnet is brought near the North pole of another magnet, they:",
+    "options": [
+      "Cancel out",
+      "Repel each other",
+      "Attract each other",
+      "Have no effect"
+    ],
+    "answerIndex": 2,
+    "reason": "Opposite magnetic poles (N and S) attract each other (p. 102)."
+  },
+  {
+    "id": "c5_science_ch7_8_q123",
+    "qNum": 123,
+    "question": "In Exercise Q3.i, if the top face of the floating upper ring magnet is labelled 'N' (North), what are the facing poles in the air gap between the two magnets?",
+    "options": [
+      "North facing South",
+      "Both facing poles are South (S facing S), causing repulsion",
+      "Both facing poles are neutral",
+      "South facing North"
+    ],
+    "answerIndex": 1,
+    "reason": "If top of upper magnet is N, its bottom is S; to repel and float, the top face of the lower magnet must also be S (p. 109)."
+  },
+  {
+    "id": "c5_science_ch7_8_q124",
+    "qNum": 124,
+    "question": "How can you identify the South pole of an unmarked bar magnet (Exercise Q3.ii)?",
+    "options": [
+      "Suspend it freely — the end pointing toward geographic South is its South pole (or bring a known South pole near it to see which end repels)",
+      "Paint both ends blue",
+      "Bring a plastic comb near it",
+      "Dip it in water"
+    ],
+    "answerIndex": 0,
+    "reason": "Free N–S suspension or repulsion by a known S pole identifies the South pole (pp. 101–102, 109)."
+  },
+  {
+    "id": "c5_science_ch7_8_q125",
+    "qNum": 125,
+    "question": "Which force is the SURE test that an object is itself a magnet (and not just an unmagnetized piece of iron)?",
+    "options": [
+      "Conducting electricity",
+      "Attraction to a known magnet",
+      "Being grey in colour",
+      "Repulsion by a known magnet"
+    ],
+    "answerIndex": 3,
+    "reason": "Unmagnetized iron is attracted by both poles, whereas only a magnet can repel a like pole (pp. 102, 109)."
+  },
+  {
+    "id": "c5_science_ch7_8_q126",
+    "qNum": 126,
+    "question": "Which statement about magnetic poles is FALSE?",
+    "options": [
+      "North pole attracts south pole",
+      "North pole repels north pole",
+      "South pole attracts south pole",
+      "South pole repels south pole"
+    ],
+    "answerIndex": 2,
+    "reason": "Like poles (S–S) repel; they never attract (pp. 102, 108)."
+  },
+  {
+    "id": "c5_science_ch7_8_q127",
+    "qNum": 127,
+    "question": "In Exercise Q3.i, if you flip the upper floating ring magnet upside down on the wooden rod, what will happen?",
+    "options": [
+      "It will spin forever",
+      "Opposite poles will now face each other, so the upper magnet will snap down onto the lower magnet",
+      "Both magnets will lose magnetism",
+      "It will float twice as high"
+    ],
+    "answerIndex": 1,
+    "reason": "Flipping puts opposite poles (N–S) facing each other, causing attraction (p. 109)."
+  },
+  {
+    "id": "c5_science_ch7_8_q128",
+    "qNum": 128,
+    "question": "In Exercise Q3.iii, which of the three metal bars is NOT attracted to the magnet at all?",
+    "options": [
+      "Aluminium bar",
+      "Steel bar",
+      "Iron bar",
+      "The other magnet"
+    ],
+    "answerIndex": 0,
+    "reason": "Aluminium is a non-magnetic metal (pp. 100, 109)."
+  },
+  {
+    "id": "c5_science_ch7_8_q129",
+    "qNum": 129,
+    "question": "Two bar magnets are placed end-to-end and snap together forcefully. The two touching ends must be:",
+    "options": [
+      "Both North poles",
+      "Both South poles",
+      "Non-magnetic ends",
+      "Opposite poles (one North and one South)"
+    ],
+    "answerIndex": 3,
+    "reason": "Opposite poles attract each other strongly (p. 102)."
+  },
+  {
+    "id": "c5_science_ch7_8_q130",
+    "qNum": 130,
+    "question": "Where are the magnetic poles of the Earth's giant imaginary bar magnet located?",
+    "options": [
+      "Inside the oceans only",
+      "In the atmosphere",
+      "Near Earth's geographic North and South poles",
+      "At the equator only"
+    ],
+    "answerIndex": 2,
+    "reason": "Earth behaves like a huge bar magnet with magnetic poles near its geographic poles (p. 103)."
+  },
+  {
+    "id": "c5_science_ch7_8_q131",
+    "qNum": 131,
+    "question": "Activities 7.10 and 7.11 demonstrate that the Earth behaves like a huge: (ETEA CT Mardan 2022 #84)",
+    "options": [
+      "Ring magnet",
+      "Bar magnet",
+      "U magnet",
+      "Disc magnet"
+    ],
+    "answerIndex": 1,
+    "reason": "Highlighted rule on p. 103: 'The Earth behaves like a huge bar magnet.'"
+  },
+  {
+    "id": "c5_science_ch7_8_q132",
+    "qNum": 132,
+    "question": "In Activity 7.12, how do you magnetize a sewing needle to make a homemade magnetic compass?",
+    "options": [
+      "By rubbing it a few times in the SAME direction with one pole of a strong bar magnet",
+      "By heating it in a candle flame",
+      "By soaking it in saltwater",
+      "By rubbing it with a rubber eraser"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 7.12 (p. 104): Rub a sewing needle a few times in the same direction with N or S pole of a strong bar magnet."
+  },
+  {
+    "id": "c5_science_ch7_8_q133",
+    "qNum": 133,
+    "question": "When a magnetic compass is placed on a table or ground to find directions, its needle stays along: (ETEA PST Malakand 2022 #92)",
+    "options": [
+      "Northeast–Southwest direction",
+      "Any random direction",
+      "East–West direction",
+      "North–South direction"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.13 (p. 104): Its needle stays along the north– south direction."
+  },
+  {
+    "id": "c5_science_ch7_8_q134",
+    "qNum": 134,
+    "question": "According to the 'Do you know?' box on page 104, how does an ATM machine read a user's bank data from a credit/ATM card?",
+    "options": [
+      "From sound waves in the machine",
+      "From a tiny candle inside the card",
+      "From a magnetic chip built into the card",
+      "From static electricity in paper"
+    ],
+    "answerIndex": 2,
+    "reason": "'Do you know?' (p. 104): A magnetic chip is built into a credit card; the ATM reads the user's data in the chip."
+  },
+  {
+    "id": "c5_science_ch7_8_q135",
+    "qNum": 135,
+    "question": "In Activity 7.10, a bar magnet is placed east–west on a table and another bar magnet is suspended over it. How does the suspended magnet come to rest?",
+    "options": [
+      "Along North–South with like poles together",
+      "Along the same east–west direction, with opposite poles near each other",
+      "Spinning continuously",
+      "Pointing straight upward"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 7.10 (p. 103): The suspended magnet aligns with the table magnet below it, opposite poles near each other."
+  },
+  {
+    "id": "c5_science_ch7_8_q136",
+    "qNum": 136,
+    "question": "In Activity 7.11, when the east–west magnet on the table is REMOVED, what compels the suspended magnet to swing into the North–South direction?",
+    "options": [
+      "The Earth acting as a huge magnet aligned North– South",
+      "The wooden stand",
+      "Gravity pulling one end",
+      "Air currents in the room"
+    ],
+    "answerIndex": 0,
+    "reason": "Earth compels the suspended magnet to rest North– South as if a huge bar magnet lies inside Earth (p. 103)."
+  },
+  {
+    "id": "c5_science_ch7_8_q137",
+    "qNum": 137,
+    "question": "On which principle does a magnetic compass work?",
+    "options": [
+      "Light travels in a straight line",
+      "Like charges repel each other",
+      "A fuse melts on high current",
+      "A freely suspended/pivoted magnet always aligns in the North–South direction"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.12 (p. 104): A magnetic compass works on the principle that a freely moving magnetized needle stays North–South."
+  },
+  {
+    "id": "c5_science_ch7_8_q138",
+    "qNum": 138,
+    "question": "In Step 2 of Activity 7.13, what precaution must be taken before reading directions from a magnetic compass?",
+    "options": [
+      "Place an iron nail right next to it",
+      "Hold it upside down",
+      "Ensure there is no other magnet or object made of iron near it",
+      "Wrap it in steel wire"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 7.13 Step 2 (p. 104): Ensure no other magnet or iron object is near the compass."
+  },
+  {
+    "id": "c5_science_ch7_8_q139",
+    "qNum": 139,
+    "question": "After placing a magnetic compass flat on a table, how do you read all four directions accurately (Activity 7.13 Step 3)?",
+    "options": [
+      "Align the North needle with 'E'",
+      "Rotate the compass case slowly until the North pole of the needle aligns with the marked 'N' on the dial",
+      "Remove the needle",
+      "Shake the compass rapidly"
+    ],
+    "answerIndex": 1,
+    "reason": "Aligning the needle's north pole with the compass's 'N' mark accurately shows all four directions (p. 104)."
+  },
+  {
+    "id": "c5_science_ch7_8_q140",
+    "qNum": 140,
+    "question": "What is the primary use of a magnetic compass, and where does its north needle always point? (ETEA CT 2021 #143)",
+    "options": [
+      "Finding directions accurately; its north needle always points North",
+      "Measuring temperature; points South",
+      "Measuring electric current; points East",
+      "Detecting static charge; points West"
+    ],
+    "answerIndex": 0,
+    "reason": "A magnetic compass is used to find directions accurately; its north needle points North (pp. 104, 107)."
+  },
+  {
+    "id": "c5_science_ch7_8_q141",
+    "qNum": 141,
+    "question": "If Earth did NOT behave like a huge bar magnet, what would happen to a magnetic compass?",
+    "options": [
+      "Its needle would glow in the dark",
+      "Its needle would melt",
+      "It would point strictly East–West",
+      "Its needle would not consistently point North–South, so it could not show directions"
+    ],
+    "answerIndex": 3,
+    "reason": "Earth's magnetic field is what aligns every compass needle along North–South (pp. 103–104)."
+  },
+  {
+    "id": "c5_science_ch7_8_q142",
+    "qNum": 142,
+    "question": "Why is the magnetized sewing needle suspended inside an EMPTY GLASS in Activity 7.12?",
+    "options": [
+      "To freeze the needle",
+      "To conduct electricity",
+      "To shield it from wind/air drafts while letting it rotate freely",
+      "Because glass is magnetic"
+    ],
+    "answerIndex": 2,
+    "reason": "Suspending inside an empty glass lets the needle move freely without air drafts (p. 104)."
+  },
+  {
+    "id": "c5_science_ch7_8_q143",
+    "qNum": 143,
+    "question": "A hiker tries to use a magnetic compass while resting it on a steel car hood and gets a wrong reading. Why?",
+    "options": [
+      "Cars block sunlight",
+      "The magnetic steel car hood attracts and deflects the compass needle away from true North",
+      "Steel is an insulator",
+      "The compass battery died"
+    ],
+    "answerIndex": 1,
+    "reason": "Iron/steel objects nearby deflect a compass needle (p. 104 Activity 7.13 Step 2)."
+  },
+  {
+    "id": "c5_science_ch7_8_q144",
+    "qNum": 144,
+    "question": "If a bar magnet on a table points East–West and a second magnet is suspended above it (Activity 7.10), the suspended magnet's North pole will rest over the table magnet's:",
+    "options": [
+      "South pole",
+      "North pole",
+      "Middle only",
+      "Wooden stand"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 7.10 (p. 103): The suspended magnet aligns with opposite poles near each other."
+  },
+  {
+    "id": "c5_science_ch7_8_q145",
+    "qNum": 145,
+    "question": "Why is a bank credit card or ATM card kept away from strong magnets?",
+    "options": [
+      "Because magnets melt plastic cards",
+      "Because magnets charge the card with electricity",
+      "Because bank cards are made of solid iron",
+      "Because strong magnets can disturb/damage the data stored in its magnetic chip/strip"
+    ],
+    "answerIndex": 3,
+    "reason": "Bank cards contain a magnetic chip storing user data read by ATMs (p. 104 Do you know?)."
+  },
+  {
+    "id": "c5_science_ch7_8_q146",
+    "qNum": 146,
+    "question": "In Activity 7.14, chains of iron nails and steel nails are hung from a bar magnet and then pulled away. What happens?",
+    "options": [
+      "Both chains remain permanently stuck",
+      "The steel nail chain collapses, whereas the iron chain stays together",
+      "The iron nail chain collapses (temporary magnet), whereas the steel nail chain stays together (permanent magnet)",
+      "Both chains collapse immediately"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 7.14 (p. 105): Iron nails become temporary magnets; steel nails retain magnetism as permanent magnets."
+  },
+  {
+    "id": "c5_science_ch7_8_q147",
+    "qNum": 147,
+    "question": "Why does an iron nail stuck to a bar magnet attract another iron nail (Exercise Q2.iii)?",
+    "options": [
+      "Because iron nails are coated with glue",
+      "Because the first iron nail becomes a temporary magnet under the magnetic force of the bar magnet",
+      "Because the first nail turns into steel permanently",
+      "Because static charge jumps between nails"
+    ],
+    "answerIndex": 1,
+    "reason": "Under the strong magnetic force of the bar magnet, the first iron nail becomes a temporary magnet (pp. 105, 108)."
+  },
+  {
+    "id": "c5_science_ch7_8_q148",
+    "qNum": 148,
+    "question": "What are the THREE types of magnets listed on page 105?",
+    "options": [
+      "Temporary magnet, Permanent magnet, and Electromagnet",
+      "Conductor, Insulator, and Fuse",
+      "Positive, Negative, and Neutral",
+      "Bar magnet, Ring magnet, and Disc magnet"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 105 lists 1. Temporary magnet, 2. Permanent magnet, 3. Electromagnet."
+  },
+  {
+    "id": "c5_science_ch7_8_q149",
+    "qNum": 149,
+    "question": "In Activity 7.14, what happens to the chain of iron nails the moment you pull the top nail away from the bar magnet?",
+    "options": [
+      "The bar magnet loses its poles",
+      "The iron nails stay stuck forever",
+      "The iron nails repel each other violently",
+      "The iron nails lose their temporary magnetism and fall apart"
+    ],
+    "answerIndex": 3,
+    "reason": "Iron forms a temporary magnet, so the chain collapses once removed from the bar magnet (p. 105)."
+  },
+  {
+    "id": "c5_science_ch7_8_q150",
+    "qNum": 150,
+    "question": "According to the highlighted box on page 105, magnets made of IRON are ___ magnets, while magnets made of STEEL are ___ magnets.",
+    "options": [
+      "Permanent; Temporary",
+      "Non-magnetic; Temporary",
+      "Temporary; Permanent",
+      "Permanent; Electromagnets"
+    ],
+    "answerIndex": 2,
+    "reason": "Highlighted rule on p. 105: 'Magnets made by iron are temporary magnets while the magnets made by steel are permanent magnets.'"
+  },
+  {
+    "id": "c5_science_ch7_8_q151",
+    "qNum": 151,
+    "question": "A magnet that retains its magnetic properties even after the magnetizing force is removed is called a:",
+    "options": [
+      "Electromagnet",
+      "Permanent magnet",
+      "Insulator",
+      "Temporary magnet"
+    ],
+    "answerIndex": 1,
+    "reason": "Steel nails retain magnetism and become permanent magnets (p. 105)."
+  },
+  {
+    "id": "c5_science_ch7_8_q152",
+    "qNum": 152,
+    "question": "If a factory wants to manufacture permanent bar magnets for school science kits, which metal should it use?",
+    "options": [
+      "Steel",
+      "Aluminium",
+      "Soft iron",
+      "Copper"
+    ],
+    "answerIndex": 0,
+    "reason": "Steel retains magnetism to form permanent magnets (p. 105)."
+  },
+  {
+    "id": "c5_science_ch7_8_q153",
+    "qNum": 153,
+    "question": "A chain of 5 steel paper clips hangs from a strong magnet. When carefully detached from the magnet, the clips still cling lightly to one another because:",
+    "options": [
+      "Steel is non-magnetic",
+      "Static charge holds them",
+      "Air pressure glues them",
+      "Steel retains magnetism as a permanent magnet"
+    ],
+    "answerIndex": 3,
+    "reason": "Steel retains magnetism even after removal from the bar magnet (p. 105)."
+  },
+  {
+    "id": "c5_science_ch7_8_q154",
+    "qNum": 154,
+    "question": "Why is an IRON nail (not steel) used as the core inside an electromagnet?",
+    "options": [
+      "Because steel is an insulator",
+      "Because iron stays magnetized forever",
+      "Because iron is a temporary magnet that loses magnetism immediately when current is switched OFF",
+      "Because iron is non-magnetic"
+    ],
+    "answerIndex": 2,
+    "reason": "Temporary magnetism of iron allows an electromagnet to turn ON and OFF with current (pp. 105–106)."
+  },
+  {
+    "id": "c5_science_ch7_8_q155",
+    "qNum": 155,
+    "question": "Compare iron nails and steel nails in Activity 7.14:",
+    "options": [
+      "Both collapse immediately",
+      "Iron nails lose magnetism when removed from the bar magnet; steel nails retain magnetism",
+      "Steel nails lose magnetism immediately; iron nails retain it forever",
+      "Neither iron nor steel is attracted by a bar magnet"
+    ],
+    "answerIndex": 1,
+    "reason": "Iron = temporary magnet; steel = permanent magnet (p. 105)."
+  },
+  {
+    "id": "c5_science_ch7_8_q156",
+    "qNum": 156,
+    "question": "How does an electric crane separate iron from scrap?",
+    "options": [
+      "By using a strong electromagnet that attracts iron scrap when current is ON and drops it when current is OFF",
+      "By blowing air over the scrap",
+      "By rubbing the scrap with woollen cloth",
+      "By heating the scrap until it melts"
+    ],
+    "answerIndex": 0,
+    "reason": "An electric crane uses an electromagnet to lift iron scrap and drops it by turning off the current (pp. 91, 106)."
+  },
+  {
+    "id": "c5_science_ch7_8_q157",
+    "qNum": 157,
+    "question": "In Activity 7.15, an insulated copper wire is wound closely around an iron nail and connected to a battery via a switch. When does the nail attract steel pins?",
+    "options": [
+      "Even without any battery",
+      "Never, because copper is non-magnetic",
+      "Only when the switch is OFF",
+      "Only when the switch is turned ON (current flowing); pins fall off when switched OFF"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.15 (p. 106): Current through the coil magnetizes the iron nail (electromagnet); turning OFF stops magnetism."
+  },
+  {
+    "id": "c5_science_ch7_8_q158",
+    "qNum": 158,
+    "question": "If the battery terminals connected to an electromagnet are reversed, what happens to its magnetic poles?",
+    "options": [
+      "It becomes a permanent steel magnet",
+      "Its poles stay unchanged",
+      "Its North and South poles also reverse",
+      "It loses magnetism permanently"
+    ],
+    "answerIndex": 2,
+    "reason": "Reversing the direction of current by reversing battery terminals reverses the electromagnet's N and S poles (p. 106)."
+  },
+  {
+    "id": "c5_science_ch7_8_q159",
+    "qNum": 159,
+    "question": "In Exercise Q4 (Investigate), a bar magnet is tested on paper pins through glass, plastic, aluminium, steel plates, and a wooden board. Which materials allow magnetic attraction to pass through?",
+    "options": [
+      "Only steel plate",
+      "Glass, plastic, aluminium, and wooden board (non-magnetic materials)",
+      "None of the materials",
+      "Only glass"
+    ],
+    "answerIndex": 1,
+    "reason": "Magnetic attraction passes through non-magnetic materials (glass, plastic, aluminium, wood), whereas magnetic steel shields/blocks it (p. 109)."
+  },
+  {
+    "id": "c5_science_ch7_8_q160",
+    "qNum": 160,
+    "question": "In Project Q5.i (cardboard boat with a taped magnet in a water tub), how can another magnet move the boat forward and backward?",
+    "options": [
+      "By using attraction (opposite poles) to pull the boat and repulsion (like poles) to push it",
+      "By charging the cardboard with wool",
+      "By heating the water",
+      "By dipping a fuse in water"
+    ],
+    "answerIndex": 0,
+    "reason": "Opposite poles attract (pull) and like poles repel (push) the magnet attached to the boat (p. 109)."
+  },
+  {
+    "id": "c5_science_ch7_8_q161",
+    "qNum": 161,
+    "question": "Why can an electric scrapyard crane lift iron and steel pieces while leaving plastic, wood, and copper behind?",
+    "options": [
+      "Because wood conducts electricity",
+      "Because copper is heavier than iron",
+      "Because plastic repels magnets",
+      "Because electromagnets attract only magnetic materials (iron/steel), not non-magnetic ones"
+    ],
+    "answerIndex": 3,
+    "reason": "Only magnetic materials (iron, nickel, cobalt, steel) are attracted by an electromagnet (pp. 100, 106)."
+  },
+  {
+    "id": "c5_science_ch7_8_q162",
+    "qNum": 162,
+    "question": "When an iron nail or rod is placed inside a current-carrying coil, it becomes a magnet known as an:",
+    "options": [
+      "Lodestone",
+      "Permanent steel magnet",
+      "Electromagnet",
+      "Circuit breaker"
+    ],
+    "answerIndex": 2,
+    "reason": "Highlighted rule on p. 106: 'When an iron nail or a rod is placed in a current carrying coil, it becomes a magnet. This is known as electromagnet.'"
+  },
+  {
+    "id": "c5_science_ch7_8_q163",
+    "qNum": 163,
+    "question": "How are iron objects lifted by an electric crane dropped into a truck to carry to a factory?",
+    "options": [
+      "By spraying water on the iron",
+      "By turning OFF the electric current to the electromagnet",
+      "By adding more batteries",
+      "By reversing the truck"
+    ],
+    "answerIndex": 1,
+    "reason": "Switching OFF the current demagnetizes the temporary electromagnet so the scrap drops (p. 106)."
+  },
+  {
+    "id": "c5_science_ch7_8_q164",
+    "qNum": 164,
+    "question": "Which single material in Exercise Q4 blocks/shields magnetic attraction to the paper pins on the other side?",
+    "options": [
+      "Steel plate",
+      "Wooden board",
+      "Glass sheet",
+      "Plastic sheet"
+    ],
+    "answerIndex": 0,
+    "reason": "Steel is a magnetic material that absorbs/redirects the magnetic field, shielding pins behind it (p. 109)."
+  },
+  {
+    "id": "c5_science_ch7_8_q165",
+    "qNum": 165,
+    "question": "In Project Q5.iii (4-question science quiz test board with torch bulb, cell, screws, and wires), why does the bulb light up ONLY on the correct answer?",
+    "options": [
+      "Because wrong answers are made of iron",
+      "Because the bulb knows science",
+      "Because static charge jumps only to correct words",
+      "Because hidden connecting wires complete a closed circuit only between each question screw and its matching correct-answer screw"
+    ],
+    "answerIndex": 3,
+    "reason": "Only the matched question–answer pair completes a closed electric circuit to light the bulb (pp. 96, 109)."
+  },
+  {
+    "id": "c5_science_ch7_8_q166",
+    "qNum": 166,
+    "question": "An electromagnet is classified as a:",
+    "options": [
+      "Natural lodestone",
+      "Non-magnetic insulator",
+      "Temporary magnet (magnetism stops when current stops)",
+      "Permanent magnet"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 106: 'Electromagnet is a temporary magnet. It does not remain magnet when current is stopped in the coil.'"
+  },
+  {
+    "id": "c5_science_ch7_8_q167",
+    "qNum": 167,
+    "question": "Why is an electromagnet far more practical than a permanent magnet for a scrapyard crane?",
+    "options": [
+      "Because permanent magnets repel iron",
+      "Because an electromagnet can be switched ON to pick up iron and switched OFF to release it",
+      "Because a permanent magnet cannot attract iron",
+      "Because electromagnets need no electricity"
+    ],
+    "answerIndex": 1,
+    "reason": "Controllable ON/OFF magnetism makes electromagnets ideal for scrap cranes (p. 106)."
+  },
+  {
+    "id": "c5_science_ch7_8_q168",
+    "qNum": 168,
+    "question": "In Activity 7.15, why must INSULATED copper wire be wound around the iron nail instead of bare uninsulated wire?",
+    "options": [
+      "To prevent adjacent turns from short-circuiting so current flows through every turn of the coil",
+      "Because bare copper is an insulator",
+      "Because plastic insulation is magnetic",
+      "To make the nail melt"
+    ],
+    "answerIndex": 0,
+    "reason": "Insulation forces current around every loop of the coil to create a strong electromagnet (p. 106)."
+  },
+  {
+    "id": "c5_science_ch7_8_q169",
+    "qNum": 169,
+    "question": "How can you identify the North and South poles of a working electromagnet?",
+    "options": [
+      "By turning the switch OFF",
+      "By weighing the battery",
+      "By touching it with a plastic ruler",
+      "By bringing a magnetic compass or a known bar magnet near one end and observing attraction/repulsion"
+    ],
+    "answerIndex": 3,
+    "reason": "A compass needle or known bar magnet identifies the N and S poles of an electromagnet (p. 106)."
+  },
+  {
+    "id": "c5_science_ch7_8_q170",
+    "qNum": 170,
+    "question": "You slide a bar magnet underneath a wooden tabletop and a paper clip on top of the table follows it. This proves:",
+    "options": [
+      "Gravity disappears on wood",
+      "Wood is a magnetic material",
+      "Magnetic attraction passes easily through non-magnetic wood",
+      "Paper clips are made of wood"
+    ],
+    "answerIndex": 2,
+    "reason": "Magnetic force passes through non-magnetic wood, plastic, glass, and aluminium (p. 109)."
+  },
+  {
+    "id": "c5_science_ch7_8_q171",
+    "qNum": 171,
+    "question": "In Project Q5.i, if the North pole of the boat's magnet faces the front and you hold the North pole of a hand magnet in front of it, the boat will:",
+    "options": [
+      "Move forward toward your hand",
+      "Move backward (repelled by like poles)",
+      "Sink to the bottom",
+      "Stay completely still"
+    ],
+    "answerIndex": 1,
+    "reason": "Like poles (N–N) repel, pushing the boat backward (pp. 102, 109)."
+  },
+  {
+    "id": "c5_science_ch7_8_q172",
+    "qNum": 172,
+    "question": "What key law is shared by BOTH electric charges and magnetic poles?",
+    "options": [
+      "Like (similar) ones repel each other, and opposite (unlike) ones attract each other",
+      "Both work only in vacuum",
+      "Both require a fuse to act",
+      "Both can exist as a single isolated pole/charge only in magnets"
+    ],
+    "answerIndex": 0,
+    "reason": "Both electric charges and magnetic poles obey 'like repel, opposite attract' (pp. 94, 102)."
+  },
+  {
+    "id": "c5_science_ch7_8_q173",
+    "qNum": 173,
+    "question": "How can you make an electromagnet (Activity 7.15) STRONGER?",
+    "options": [
+      "By using a rubber band instead of copper wire",
+      "By replacing the iron nail with a wooden pencil",
+      "By turning the switch OFF",
+      "By increasing the number of coils (turns) of wire or using more cells in the battery"
+    ],
+    "answerIndex": 3,
+    "reason": "More turns of current-carrying wire or stronger current increases electromagnet strength (p. 106)."
+  },
+  {
+    "id": "c5_science_ch7_8_q174",
+    "qNum": 174,
+    "question": "Which three items are essential to build the simple electromagnet in Activity 7.15?",
+    "options": [
+      "A wooden stick, rubber band, and glass jar",
+      "A plastic comb, woollen cloth, and paper bits",
+      "An iron nail/rod, insulated copper wire coil, and a battery with switch",
+      "A steel plate, candle, and mirror"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 7.15 uses insulated copper wire wound around an iron nail/rod, connected to a battery via a switch (p. 106)."
+  },
+  {
+    "id": "c5_science_ch7_8_q175",
+    "qNum": 175,
+    "question": "How can you increase the strength of an electromagnet made from an iron nail, wire, and battery?",
+    "options": [
+      "Remove the battery from the circuit",
+      "Increase the number of wire turns around the nail or use a stronger battery",
+      "Wrap the wire loosely with fewer turns",
+      "Replace the iron nail with a plastic straw"
+    ],
+    "answerIndex": 1,
+    "reason": "More coil turns or greater current (stronger battery) strengthens an electromagnet (p. 106)."
+  },
+  {
+    "id": "c5_science_ch7_8_q176",
+    "qNum": 176,
+    "question": "If you dig deep below the Earth's surface, is there only soil underneath?",
+    "options": [
+      "No, beneath the soil lie solid rock layers of the crust, followed by the hot mantle and core",
+      "Yes, only sand and clay exist down to the centre",
+      "Yes, the entire interior of the Earth is made of soil",
+      "No, beneath the soil there is only empty air"
+    ],
+    "answerIndex": 0,
+    "reason": "Soil forms only the upper part of the crust; below it lie solid rock, mantle, and core (pp. 110–112, 115)."
+  },
+  {
+    "id": "c5_science_ch7_8_q177",
+    "qNum": 177,
+    "question": "According to the 'Do you know?' box on page 111, what is the approximate diameter of the Earth?",
+    "options": [
+      "3,900 km",
+      "6,400 km",
+      "150,000 km",
+      "12,800 km"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 111 states the diameter of the Earth is about 12,800 km."
+  },
+  {
+    "id": "c5_science_ch7_8_q178",
+    "qNum": 178,
+    "question": "In Activity 8.1, a hard-boiled egg is cut in half to represent the three layers of the Earth. What do the shell (rind), egg white, and yolk represent respectively?",
+    "options": [
+      "Mantle, crust, and core",
+      "Crust, core, and mantle",
+      "Crust, mantle, and core",
+      "Core, mantle, and crust"
+    ],
+    "answerIndex": 2,
+    "reason": "In Activity 8.1 (p. 111), egg shell = crust, egg white = mantle, and egg yolk = core."
+  },
+  {
+    "id": "c5_science_ch7_8_q179",
+    "qNum": 179,
+    "question": "What lies directly beneath the thin upper soil layer when digging into the Earth?",
+    "options": [
+      "Volcanic clouds",
+      "Solid rocks of the Earth's crust",
+      "Liquid water of the external core",
+      "Pure iron and nickel plates"
+    ],
+    "answerIndex": 1,
+    "reason": "Soil covers only the upper part of the crust; beneath it is solid rock (pp. 110–111, 115)."
+  },
+  {
+    "id": "c5_science_ch7_8_q180",
+    "qNum": 180,
+    "question": "What is the approximate distance of the Earth from the Sun as stated in Chapter 8?",
+    "options": [
+      "150 million km",
+      "12,800 km",
+      "3,900 km",
+      "500 million km"
+    ],
+    "answerIndex": 0,
+    "reason": "The 'Do you know?' box on p. 111 states Earth's distance from the Sun is about 150 million km."
+  },
+  {
+    "id": "c5_science_ch7_8_q181",
+    "qNum": 181,
+    "question": "In the boiled-egg model of Earth (Activity 8.1), which part of the egg corresponds to the thinnest outermost layer of the Earth?",
+    "options": [
+      "The white part",
+      "The air pocket",
+      "The yolk",
+      "The outer shell (rind)"
+    ],
+    "answerIndex": 3,
+    "reason": "The thin outer shell (rind) of the boiled egg models Earth's crust (p. 111)."
+  },
+  {
+    "id": "c5_science_ch7_8_q182",
+    "qNum": 182,
+    "question": "Why is the Earth the only planet in our solar system suitable for life?",
+    "options": [
+      "It has no atmosphere to block sunlight",
+      "It is the largest planet in the solar system",
+      "It has air, water, soil, light, and a suitable temperature",
+      "It is the closest planet to the Sun"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 111 states Earth is the only planet suitable for life because of air, water, soil, light, and suitable temperature."
+  },
+  {
+    "id": "c5_science_ch7_8_q183",
+    "qNum": 183,
+    "question": "Which pair of measurements correctly describes Earth's diameter and its distance from the Sun?",
+    "options": [
+      "3,900 km and 70 million km",
+      "12,800 km and 150 million km",
+      "5,000 km and 12,800 km",
+      "70 km and 150 million km"
+    ],
+    "answerIndex": 1,
+    "reason": "Earth's diameter is 12,800 km and its distance from the Sun is 150 million km (p. 111)."
+  },
+  {
+    "id": "c5_science_ch7_8_q184",
+    "qNum": 184,
+    "question": "In the boiled-egg analogy of Earth's structure, which part of the egg represents the biggest layer by volume?",
+    "options": [
+      "The white part (albumen)",
+      "The central yolk",
+      "The thin membrane",
+      "The outer shell"
+    ],
+    "answerIndex": 0,
+    "reason": "The white part of the boiled egg represents the mantle, Earth's biggest layer by volume (pp. 111–112)."
+  },
+  {
+    "id": "c5_science_ch7_8_q185",
+    "qNum": 185,
+    "question": "A student claims that the Earth is a uniform ball of soil from surface to centre. Which textbook fact disproves this?",
+    "options": [
+      "Soil extends 3,900 km deep into the core",
+      "Earth is made entirely of ocean water",
+      "Earth has no solid matter anywhere",
+      "Earth is arranged into three distinct layers: crust, mantle, and core"
+    ],
+    "answerIndex": 3,
+    "reason": "Earth consists of three distinct concentric layers — crust, mantle, and core (pp. 111–112)."
+  },
+  {
+    "id": "c5_science_ch7_8_q186",
+    "qNum": 186,
+    "question": "If Earth's diameter is about 12,800 km, what is the approximate distance from the Earth's surface to its centre (radius)?",
+    "options": [
+      "3,900 km",
+      "12,800 km",
+      "6,400 km",
+      "25,600 km"
+    ],
+    "answerIndex": 2,
+    "reason": "Radius is half of diameter: 12,800 km ÷ 2 = 6,400 km (p. 111)."
+  },
+  {
+    "id": "c5_science_ch7_8_q187",
+    "qNum": 187,
+    "question": "In Activity 8.1, the central yolk of a hard-boiled egg best represents which layer of the Earth?",
+    "options": [
+      "Mantle",
+      "Core",
+      "Atmosphere",
+      "Crust"
+    ],
+    "answerIndex": 1,
+    "reason": "The central yolk represents the Earth's core (p. 111)."
+  },
+  {
+    "id": "c5_science_ch7_8_q188",
+    "qNum": 188,
+    "question": "Which of the following is NOT listed on page 111 as one of the conditions making Earth suitable for life?",
+    "options": [
+      "Presence of rings like Saturn",
+      "Presence of soil and light",
+      "Suitable temperature",
+      "Presence of air and water"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 111 lists air, water, soil, light, and suitable temperature as life-supporting conditions."
+  },
+  {
+    "id": "c5_science_ch7_8_q189",
+    "qNum": 189,
+    "question": "Which of the following is NOT one of the three main structural layers of the Earth?",
+    "options": [
+      "Crust",
+      "Mantle",
+      "Core",
+      "Magma"
+    ],
+    "answerIndex": 3,
+    "reason": "Past paper CT (20-06-2021) #148: The three layers are crust, mantle, and core; magma is molten rock, not a layer."
+  },
+  {
+    "id": "c5_science_ch7_8_q190",
+    "qNum": 190,
+    "question": "The outer layer of the Earth is called:",
+    "options": [
+      "external core",
+      "mantle",
+      "crust",
+      "inner core"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Exercise Q1.i (p. 120): The outermost shell of the Earth is the crust."
+  },
+  {
+    "id": "c5_science_ch7_8_q191",
+    "qNum": 191,
+    "question": "What is the outer layer of the Earth called, and why is it important for us?",
+    "options": [
+      "External core; it provides rainwater directly",
+      "Mantle; it produces lava for crops",
+      "Crust; we live on it and it holds mountains, oceans, rivers, deserts, fields, and dwellings",
+      "Core; it supplies oxygen to animals"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise Q2.i (p. 121) & p. 111: The crust is the outer shell where we live, supporting landforms, water bodies, and fields."
+  },
+  {
+    "id": "c5_science_ch7_8_q192",
+    "qNum": 192,
+    "question": "What state of matter makes up the Earth's crust?",
+    "options": [
+      "Solid matter",
+      "Thick black molten fluid",
+      "Honey-like fluid",
+      "Compressed gas"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 111 states that the crust consists of solid matter."
+  },
+  {
+    "id": "c5_science_ch7_8_q193",
+    "qNum": 193,
+    "question": "What is the average thickness range of the Earth's crust according to the textbook?",
+    "options": [
+      "70 km to 3,900 km",
+      "500 km to 1,200 km",
+      "1 km to 5 km",
+      "5 km to 70 km"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 111 specifies that the average thickness of the crust is 5 km to 70 km."
+  },
+  {
+    "id": "c5_science_ch7_8_q194",
+    "qNum": 194,
+    "question": "How thick is the Earth's crust beneath the oceans?",
+    "options": [
+      "About 500 km",
+      "About 70 km",
+      "About 5 km",
+      "About 3,900 km"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 111 states that beneath the oceans, the thickness of the crust is about 5 km."
+  },
+  {
+    "id": "c5_science_ch7_8_q195",
+    "qNum": 195,
+    "question": "Which layer of the Earth contains lofty mountains, deep oceans, rivers, deserts, and green fields?",
+    "options": [
+      "Mantle",
+      "Crust",
+      "External core",
+      "Internal core"
+    ],
+    "answerIndex": 1,
+    "reason": "All surface landforms and rural/urban dwellings lie on the Earth's crust (p. 111)."
+  },
+  {
+    "id": "c5_science_ch7_8_q196",
+    "qNum": 196,
+    "question": "Comparing the three main layers of the Earth, which layer is the thinnest?",
+    "options": [
+      "Crust",
+      "External core",
+      "Internal core",
+      "Mantle"
+    ],
+    "answerIndex": 0,
+    "reason": "The crust (5–70 km) is by far the thinnest layer compared to the 3,900 km mantle and the core (pp. 111–112)."
+  },
+  {
+    "id": "c5_science_ch7_8_q197",
+    "qNum": 197,
+    "question": "Where is the Earth's crust thinner — beneath deep oceans or beneath high continental mountains?",
+    "options": [
+      "It is absent beneath oceans",
+      "Beneath high mountains (~5 km)",
+      "It has the exact same thickness everywhere",
+      "Beneath deep oceans (~5 km)"
+    ],
+    "answerIndex": 3,
+    "reason": "The crust is thinnest beneath oceans (~5 km) and thicker on continents (up to ~70 km) (p. 111)."
+  },
+  {
+    "id": "c5_science_ch7_8_q198",
+    "qNum": 198,
+    "question": "Which statement accurately describes the Earth's crust?",
+    "options": [
+      "It is the hottest layer at 5000°C",
+      "It is a thick honey-like fluid 3,900 km thick",
+      "It is a solid outer shell 5–70 km thick where human life and landforms exist",
+      "It contains molten iron and nickel"
+    ],
+    "answerIndex": 2,
+    "reason": "The crust is the solid outer shell (5–70 km thick) supporting all surface life and landforms (p. 111)."
+  },
+  {
+    "id": "c5_science_ch7_8_q199",
+    "qNum": 199,
+    "question": "Which part of the Earth's crust supports crops and vegetation?",
+    "options": [
+      "Only the oceanic crust at 5 km depth",
+      "The upper part consisting of soil",
+      "The iron-nickel layer",
+      "The bottom boundary touching lava"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 115 states that the upper part of the Earth's crust is soil, which supports crops and vegetation."
+  },
+  {
+    "id": "c5_science_ch7_8_q200",
+    "qNum": 200,
+    "question": "Which sequence correctly orders Earth's main layers from the outermost surface to the centre?",
+    "options": [
+      "Crust → Mantle → Core",
+      "Crust → Core → Mantle",
+      "Core → Mantle → Crust",
+      "Mantle → Crust → Core"
+    ],
+    "answerIndex": 0,
+    "reason": "From outside to inside, Earth's layers are Crust → Mantle → Core (pp. 111–112)."
+  },
+  {
+    "id": "c5_science_ch7_8_q201",
+    "qNum": 201,
+    "question": "A student says the crust is 70 km thick beneath the oceans. What is the correct textbook figure for oceanic crust?",
+    "options": [
+      "About 700 km",
+      "About 3,900 km",
+      "About 12,800 km",
+      "About 5 km"
+    ],
+    "answerIndex": 3,
+    "reason": "Beneath the oceans, the crust is about 5 km thick (p. 111)."
+  },
+  {
+    "id": "c5_science_ch7_8_q202",
+    "qNum": 202,
+    "question": "In the Quick Quiz on page 112, if you cut a peach in half to model Earth's layers, what do its peel, fleshy pulp, and inner seed represent?",
+    "options": [
+      "Peel = mantle, pulp = crust, seed = core",
+      "Peel = crust, pulp = core, seed = mantle",
+      "Peel = crust, pulp = mantle, seed = core",
+      "Peel = core, pulp = mantle, seed = crust"
+    ],
+    "answerIndex": 2,
+    "reason": "Peach analogy (p. 112): peel = crust, pulp = mantle, seed = core."
+  },
+  {
+    "id": "c5_science_ch7_8_q203",
+    "qNum": 203,
+    "question": "In the peach model of Earth (Quick Quiz, p. 112), which part of the peach represents the mantle?",
+    "options": [
+      "The stem",
+      "The thick fleshy pulp",
+      "The thin outer peel",
+      "The hard central seed"
+    ],
+    "answerIndex": 1,
+    "reason": "The fleshy pulp lies between peel (crust) and seed (core), representing the mantle (p. 112)."
+  },
+  {
+    "id": "c5_science_ch7_8_q204",
+    "qNum": 204,
+    "question": "Which layer is the biggest part of the Earth by volume?",
+    "options": [
+      "Mantle",
+      "Crust",
+      "External core",
+      "Internal core"
+    ],
+    "answerIndex": 0,
+    "reason": "Past paper PET CBT (2025) C3 & CT2 (11-05-2025) #53: Page 112 states the mantle is the biggest part of Earth by volume."
+  },
+  {
+    "id": "c5_science_ch7_8_q205",
+    "qNum": 205,
+    "question": "What is the approximate thickness of the Earth's mantle as given in the textbook?",
+    "options": [
+      "1,200 km",
+      "12,800 km",
+      "70 km",
+      "3,900 km"
+    ],
+    "answerIndex": 3,
+    "reason": "Past paper CT Peshawar/Malakand (01-06-2025) #20: Page 112 states the mantle is about 3,900 km thick."
+  },
+  {
+    "id": "c5_science_ch7_8_q206",
+    "qNum": 206,
+    "question": "How does the textbook describe the physical state of the Earth's mantle?",
+    "options": [
+      "Pure invisible gas",
+      "Completely cold and brittle solid",
+      "Extremely hot and a highly thick fluid like honey",
+      "Thin watery liquid like rainwater"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 112 describes the mantle as extremely hot and a highly thick fluid like honey."
+  },
+  {
+    "id": "c5_science_ch7_8_q207",
+    "qNum": 207,
+    "question": "When a volcano erupts, molten hot material from the mantle comes out onto Earth's surface as:",
+    "options": [
+      "Humus",
+      "Lava",
+      "Gravel",
+      "Silica"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 112 states that molten material from the mantle comes out as lava during a volcanic eruption."
+  },
+  {
+    "id": "c5_science_ch7_8_q208",
+    "qNum": 208,
+    "question": "Both the egg white (Activity 8.1) and the peach pulp (Quick Quiz) model which layer of the Earth?",
+    "options": [
+      "Mantle",
+      "Internal core",
+      "External core",
+      "Crust"
+    ],
+    "answerIndex": 0,
+    "reason": "Both egg white and peach pulp represent the middle, biggest layer — the mantle (pp. 111–112)."
+  },
+  {
+    "id": "c5_science_ch7_8_q209",
+    "qNum": 209,
+    "question": "Where is the mantle located inside the Earth?",
+    "options": [
+      "Only beneath the oceans",
+      "Above the crust",
+      "Inside the internal core",
+      "Directly under the crust and surrounding the core"
+    ],
+    "answerIndex": 3,
+    "reason": "The mantle lies directly beneath the crust and surrounds the central core (p. 112)."
+  },
+  {
+    "id": "c5_science_ch7_8_q210",
+    "qNum": 210,
+    "question": "Which statement about the structure of the Earth is TRUE according to the Grade 5 textbook?",
+    "options": [
+      "The crust is the biggest part of Earth by volume",
+      "The mantle is cold and dry",
+      "The mantle is the biggest part of Earth by volume",
+      "The mantle is only 5 km thick"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 112 explicitly states the mantle is the biggest part of Earth by volume (~3,900 km thick)."
+  },
+  {
+    "id": "c5_science_ch7_8_q211",
+    "qNum": 211,
+    "question": "Why is the mantle compared to honey in the textbook?",
+    "options": [
+      "Because it is yellow and cold",
+      "Because it is a very thick, slow-flowing hot fluid",
+      "Because bees live in it",
+      "Because it tastes sweet"
+    ],
+    "answerIndex": 1,
+    "reason": "The textbook compares the extremely hot mantle to honey to show it is a highly thick fluid (p. 112)."
+  },
+  {
+    "id": "c5_science_ch7_8_q212",
+    "qNum": 212,
+    "question": "How does the thickness of the mantle (~3,900 km) compare with the maximum average thickness of the crust (~70 km)?",
+    "options": [
+      "The mantle is more than 50 times thicker than the crust",
+      "The mantle is half as thick as the crust",
+      "The crust is thicker than the mantle",
+      "Both have equal thickness"
+    ],
+    "answerIndex": 0,
+    "reason": "3,900 km ÷ 70 km ≈ 55.7, so the mantle is over 50 times thicker than the crust (pp. 111–112)."
+  },
+  {
+    "id": "c5_science_ch7_8_q213",
+    "qNum": 213,
+    "question": "Which natural event brings extremely hot material from the mantle up to the Earth's surface?",
+    "options": [
+      "Water cycle evaporation",
+      "Rock weathering by wind",
+      "Glacier melting",
+      "Volcanic eruption"
+    ],
+    "answerIndex": 3,
+    "reason": "During a volcanic eruption, mantle material emerges onto the surface as lava (p. 112)."
+  },
+  {
+    "id": "c5_science_ch7_8_q214",
+    "qNum": 214,
+    "question": "The volume of the Earth's internal core is what percentage of the Earth's total volume?",
+    "options": [
+      "70%",
+      "97%",
+      "16%",
+      "33%"
+    ],
+    "answerIndex": 2,
+    "reason": "Past paper CT Hazara (17-04-2022) #21 & p. 113: The internal core makes up 16% of Earth's total volume."
+  },
+  {
+    "id": "c5_science_ch7_8_q215",
+    "qNum": 215,
+    "question": "Although the internal core makes up only 16% of Earth's volume, what percentage of Earth's total weight does it represent?",
+    "options": [
+      "50%",
+      "33%",
+      "16%",
+      "25%"
+    ],
+    "answerIndex": 1,
+    "reason": "Interesting Information (p. 113): The internal core makes up 33% of Earth's total weight."
+  },
+  {
+    "id": "c5_science_ch7_8_q216",
+    "qNum": 216,
+    "question": "What is the approximate temperature of the Earth's core?",
+    "options": [
+      "5000°C",
+      "500°C",
+      "1,500°C",
+      "3,900°C"
+    ],
+    "answerIndex": 0,
+    "reason": "Past paper CT Malakand+Dir (04-06-2022) #76 & p. 112: The core is the hottest part at about 5000°C."
+  },
+  {
+    "id": "c5_science_ch7_8_q217",
+    "qNum": 217,
+    "question": "Into which two parts is the Earth's core divided?",
+    "options": [
+      "Mantle and lava",
+      "Topsoil and subsoil",
+      "Upper crust and lower crust",
+      "Internal core and external core"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 112 divides the core into the internal core and the external core."
+  },
+  {
+    "id": "c5_science_ch7_8_q218",
+    "qNum": 218,
+    "question": "Why is the Earth's internal core almost solid despite its extremely high temperature?",
+    "options": [
+      "Because sunlight cannot reach it",
+      "Because it is frozen by glaciers",
+      "Owing to extreme pressure at the centre of the Earth",
+      "Because it is made of dry sand"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 112 states that owing to extreme pressure, the internal core is almost solid."
+  },
+  {
+    "id": "c5_science_ch7_8_q219",
+    "qNum": 219,
+    "question": "The external core of the Earth is a thick black molten fluid containing elements like:",
+    "options": [
+      "Silica and humus",
+      "Iron and nickel",
+      "Oxygen and nitrogen",
+      "Copper and plastic"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 112 states the external core is a thick black molten fluid containing elements like iron and nickel."
+  },
+  {
+    "id": "c5_science_ch7_8_q220",
+    "qNum": 220,
+    "question": "Which layer of the Earth is both the hottest and the heaviest?",
+    "options": [
+      "Core",
+      "Mantle",
+      "Topsoil",
+      "Crust"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 112 identifies the central core (~5000°C) as the hottest and heaviest part of the Earth."
+  },
+  {
+    "id": "c5_science_ch7_8_q221",
+    "qNum": 221,
+    "question": "Why does the internal core account for 33% of Earth's total weight even though it occupies only 16% of Earth's volume?",
+    "options": [
+      "Because it is thicker than the mantle",
+      "Because it is hollow inside",
+      "Because it holds all of Earth's ocean water",
+      "Because it is made of very heavy (dense) material"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 113 explains the internal core weighs 33% of Earth's total weight because it is made of very heavy material."
+  },
+  {
+    "id": "c5_science_ch7_8_q222",
+    "qNum": 222,
+    "question": "How does the physical state of the internal core differ from that of the external core?",
+    "options": [
+      "Internal core is gas; external core is solid rock",
+      "Both are completely solid cold rock",
+      "Internal core is almost solid; external core is a thick black molten fluid",
+      "Internal core is liquid water; external core is clay"
+    ],
+    "answerIndex": 2,
+    "reason": "Internal core is almost solid due to extreme pressure; external core is a thick black molten fluid (p. 112)."
+  },
+  {
+    "id": "c5_science_ch7_8_q223",
+    "qNum": 223,
+    "question": "In the peach model, the central seed corresponds to which layer of the Earth?",
+    "options": [
+      "Mantle",
+      "Core",
+      "Subsoil",
+      "Crust"
+    ],
+    "answerIndex": 1,
+    "reason": "The central seed of a peach represents the Earth's core (p. 112)."
+  },
+  {
+    "id": "c5_science_ch7_8_q224",
+    "qNum": 224,
+    "question": "Which pair of metals is specifically named in the textbook as present in the molten external core?",
+    "options": [
+      "Iron and nickel",
+      "Lead and tin",
+      "Gold and silver",
+      "Aluminium and copper"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 112 specifically names iron and nickel as elements in the external core."
+  },
+  {
+    "id": "c5_science_ch7_8_q225",
+    "qNum": 225,
+    "question": "Which combination correctly states the internal core's share of Earth's volume and weight?",
+    "options": [
+      "33% volume and 16% weight",
+      "16% volume and 16% weight",
+      "33% volume and 70% weight",
+      "16% volume and 33% weight"
+    ],
+    "answerIndex": 3,
+    "reason": "Internal core = 16% of Earth's volume and 33% of Earth's weight (p. 113)."
+  },
+  {
+    "id": "c5_science_ch7_8_q226",
+    "qNum": 226,
+    "question": "The amount of fresh water on the Earth is:",
+    "options": [
+      "about 1%",
+      "about 30%",
+      "about 70%",
+      "about 97%"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Exercise Q1.v (p. 121) & p. 113: Only about 1% of Earth's water is fresh water available to mankind."
+  },
+  {
+    "id": "c5_science_ch7_8_q227",
+    "qNum": 227,
+    "question": "From which freshwater sources does water typically come into our homes?",
+    "options": [
+      "Dry sand",
+      "Underground water (wells/tubewells), springs, rivers, or lakes",
+      "Only salty ocean water",
+      "Volcanic lava"
+    ],
+    "answerIndex": 1,
+    "reason": "Home water comes from freshwater sources such as underground water, springs, rivers, and lakes (pp. 110, 113–114)."
+  },
+  {
+    "id": "c5_science_ch7_8_q228",
+    "qNum": 228,
+    "question": "In Activity 8.2, students make two charts about water. What are the two topics of those charts?",
+    "options": [
+      "Types of rocks and types of volcanoes",
+      "Thickness of crust and temperature of core",
+      "Sources of water and uses of water",
+      "Bricks and glass making"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 8.2 (p. 113) divides the class into two groups to make charts of sources of water and uses of water."
+  },
+  {
+    "id": "c5_science_ch7_8_q229",
+    "qNum": 229,
+    "question": "According to the Quick Quiz on page 114, which of the following is a common source of water used in schools and homes?",
+    "options": [
+      "Molten magma",
+      "Dry gravel",
+      "Ocean salt water directly",
+      "Underground water pumped via bore/tubewell or municipal tap supply from rivers/springs"
+    ],
+    "answerIndex": 3,
+    "reason": "Schools and homes get fresh water from underground water (wells/pumps), springs, or piped river/lake supplies (pp. 113–114)."
+  },
+  {
+    "id": "c5_science_ch7_8_q230",
+    "qNum": 230,
+    "question": "About 97% of Earth's water is in oceans, yet we cannot drink it because:",
+    "options": [
+      "It has no oxygen",
+      "It is frozen solid",
+      "It is salted water",
+      "It is boiling hot"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise Q2.iv (p. 121) & p. 113: Ocean water is salted water and therefore not drinkable."
+  },
+  {
+    "id": "c5_science_ch7_8_q231",
+    "qNum": 231,
+    "question": "Which of the following is a natural source of fresh water listed in Chapter 8?",
+    "options": [
+      "Oceans",
+      "Glaciers, rain, lakes, springs, and underground water",
+      "Salted seas",
+      "Mantle lava"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 113 lists glaciers, rain, lakes, springs, and underground water as sources of fresh water."
+  },
+  {
+    "id": "c5_science_ch7_8_q232",
+    "qNum": 232,
+    "question": "Which group of items belongs on the 'Uses of Water' chart in Activity 8.2?",
+    "options": [
+      "Drinking, cooking, washing, and irrigation of crops",
+      "Clay, sand, and silt",
+      "Iron, nickel, and silica",
+      "Crust, mantle, and core"
+    ],
+    "answerIndex": 0,
+    "reason": "Drinking, domestic use, and agriculture/irrigation are major uses of fresh water (p. 113)."
+  },
+  {
+    "id": "c5_science_ch7_8_q233",
+    "qNum": 233,
+    "question": "Most tap water in Pakistani homes and schools that comes from hand pumps or electric motors is drawn from:",
+    "options": [
+      "Atmosphere clouds",
+      "Ocean water",
+      "Glacier ice directly",
+      "Underground water"
+    ],
+    "answerIndex": 3,
+    "reason": "Hand pumps and motors draw clean underground water stored beneath Earth's layers (p. 114)."
+  },
+  {
+    "id": "c5_science_ch7_8_q234",
+    "qNum": 234,
+    "question": "Where on Earth is water found in its solid, liquid, and gaseous states respectively?",
+    "options": [
+      "Solid: oceans; Liquid: glaciers; Gas: underground water",
+      "Solid: clouds; Liquid: ice; Gas: rivers",
+      "Solid: glaciers/snow; Liquid: oceans/rivers/lakes/underground; Gas: water vapour/clouds",
+      "Solid: rivers; Liquid: vapour; Gas: glaciers"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise Q2.v (p. 121) & p. 113: Water exists as solid (glaciers/ice), liquid (oceans/rivers/lakes/underground), and gas (vapour/clouds)."
+  },
+  {
+    "id": "c5_science_ch7_8_q235",
+    "qNum": 235,
+    "question": "More than 70% of the Earth's surface is covered by:",
+    "options": [
+      "Deserts",
+      "Water",
+      "Mountains",
+      "Forests"
+    ],
+    "answerIndex": 1,
+    "reason": "Past paper PST Malakand Ph. 2 (2025) #57 & p. 113: About 70% of Earth's surface is covered by water."
+  },
+  {
+    "id": "c5_science_ch7_8_q236",
+    "qNum": 236,
+    "question": "The largest portion of Earth's fresh water is stored in:",
+    "options": [
+      "Glaciers and permanent ice sheets",
+      "Farm ponds",
+      "Rivers and streams",
+      "Atmospheric water vapour"
+    ],
+    "answerIndex": 0,
+    "reason": "Past paper CT Kohat/Karak (17-05-2025) #79 & p. 113: About 2% of Earth's water is frozen in glaciers (larger than the ~1% liquid fresh water)."
+  },
+  {
+    "id": "c5_science_ch7_8_q237",
+    "qNum": 237,
+    "question": "Approximately what percentage of Earth's total water is frozen in glaciers?",
+    "options": [
+      "About 1%",
+      "About 30%",
+      "About 97%",
+      "About 2%"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 113 states that about 2% of Earth's water is frozen in glaciers."
+  },
+  {
+    "id": "c5_science_ch7_8_q238",
+    "qNum": 238,
+    "question": "Approximately what percentage of Earth's total water is salted water in the oceans?",
+    "options": [
+      "About 2%",
+      "About 70%",
+      "About 97%",
+      "About 1%"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 113 states that about 97% of Earth's water is salted water in the oceans."
+  },
+  {
+    "id": "c5_science_ch7_8_q239",
+    "qNum": 239,
+    "question": "Which of the following is NOT a source of drinkable fresh water?",
+    "options": [
+      "Freshwater lakes",
+      "Oceans",
+      "Springs",
+      "Underground water"
+    ],
+    "answerIndex": 1,
+    "reason": "Oceans hold salted water (~97%), which is not drinkable (p. 113)."
+  },
+  {
+    "id": "c5_science_ch7_8_q240",
+    "qNum": 240,
+    "question": "Why is water considered essential for all living things on Earth?",
+    "options": [
+      "It is needed for survival, drinking, plant growth, and daily life",
+      "It makes up 100% of the Earth's core",
+      "It turns sand into iron",
+      "It stops the Earth from rotating"
+    ],
+    "answerIndex": 0,
+    "reason": "Water is vital for human survival, crops, animals, and daily uses (p. 113)."
+  },
+  {
+    "id": "c5_science_ch7_8_q241",
+    "qNum": 241,
+    "question": "Why should fresh water in homes and schools be used carefully without waste?",
+    "options": [
+      "Because glaciers cannot melt",
+      "Because oceans are drying up",
+      "Because 97% of Earth's water is fresh",
+      "Because only about 1% of Earth's water is available as fresh water to mankind"
+    ],
+    "answerIndex": 3,
+    "reason": "Only about 1% of Earth's water is available fresh water, so conserving it is critical (p. 113)."
+  },
+  {
+    "id": "c5_science_ch7_8_q242",
+    "qNum": 242,
+    "question": "If 70% of Earth's surface is covered by water, approximately what percentage of Earth's surface is land?",
+    "options": [
+      "About 97%",
+      "About 1%",
+      "About 30%",
+      "About 2%"
+    ],
+    "answerIndex": 2,
+    "reason": "100% − 70% water = about 30% land surface (p. 113)."
+  },
+  {
+    "id": "c5_science_ch7_8_q243",
+    "qNum": 243,
+    "question": "In how many physical states is water naturally found on Earth?",
+    "options": [
+      "One state only",
+      "All three states: solid, liquid, and gas",
+      "Two states only",
+      "Four states"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 113 notes that water is found on Earth in all three states: solid, liquid, and gas."
+  },
+  {
+    "id": "c5_science_ch7_8_q244",
+    "qNum": 244,
+    "question": "Water is continuously evaporating from lakes, rivers, and oceans. Why do they NOT become dry?",
+    "options": [
+      "Because the water cycle returns evaporated water back as rain and snow",
+      "Because lava turns into water",
+      "Because people pour tap water into oceans",
+      "Because oceans never evaporate"
+    ],
+    "answerIndex": 0,
+    "reason": "Through the water cycle (evaporation → condensation → precipitation → collection), water returns to Earth continuously (pp. 110, 114)."
+  },
+  {
+    "id": "c5_science_ch7_8_q245",
+    "qNum": 245,
+    "question": "How does rainwater become clean, drinkable underground water?",
+    "options": [
+      "It freezes into solid rock",
+      "It boils inside the core",
+      "It mixes with ocean salt",
+      "It is absorbed by the ground and naturally filtered as it passes through layers of the Earth"
+    ],
+    "answerIndex": 3,
+    "reason": "Interesting Information (p. 114): Absorbed rainwater passes through Earth's layers, which filter it into clean drinkable underground water."
+  },
+  {
+    "id": "c5_science_ch7_8_q246",
+    "qNum": 246,
+    "question": "For which purposes do we use underground water?",
+    "options": [
+      "Making volcanic lava",
+      "Manufacturing glass",
+      "Drinking, domestic household use, and agricultural irrigation",
+      "Producing lightning"
+    ],
+    "answerIndex": 2,
+    "reason": "Point to Ponder! (p. 114): Underground water is clean drinkable water used for drinking, homes, and irrigation."
+  },
+  {
+    "id": "c5_science_ch7_8_q247",
+    "qNum": 247,
+    "question": "In the water cycle diagram (Exercise Q3.i, p. 121), what is the correct sequence of the four labelled stages?",
+    "options": [
+      "Precipitation → Collection → Evaporation → Condensation",
+      "Evaporation → Condensation → Precipitation → Collection",
+      "Collection → Precipitation → Condensation → Evaporation",
+      "Condensation → Evaporation → Collection → Precipitation"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise Q3.i (p. 121) & p. 114: The water cycle proceeds as Evaporation → Condensation → Precipitation → Collection."
+  },
+  {
+    "id": "c5_science_ch7_8_q248",
+    "qNum": 248,
+    "question": "Because the water cycle repeats continuously, what happens to the total amount of water on Earth?",
+    "options": [
+      "It does NOT change overall",
+      "It disappears into space",
+      "It decreases every year until Earth is dry",
+      "It doubles every summer"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 114 states that because the water cycle repeats, the total amount of water on Earth does not change."
+  },
+  {
+    "id": "c5_science_ch7_8_q249",
+    "qNum": 249,
+    "question": "What acts as a natural filter to clean rainwater as it sinks into the ground?",
+    "options": [
+      "Fish in the ocean",
+      "Clouds in the sky",
+      "Sunlight on the surface",
+      "Layers of the Earth (soil and rocks)"
+    ],
+    "answerIndex": 3,
+    "reason": "Rainwater is filtered by layers of the Earth as it seeps down to become underground water (p. 114)."
+  },
+  {
+    "id": "c5_science_ch7_8_q250",
+    "qNum": 250,
+    "question": "How do people commonly bring underground water up to the surface for use?",
+    "options": [
+      "By collecting clouds in jars",
+      "By digging into the mantle",
+      "Through wells, hand pumps, and tubewells",
+      "By melting glaciers indoors"
+    ],
+    "answerIndex": 2,
+    "reason": "Underground water is drawn via wells, hand pumps, and tubewells for drinking and farming (p. 114)."
+  },
+  {
+    "id": "c5_science_ch7_8_q251",
+    "qNum": 251,
+    "question": "In the water cycle, which stage involves water vapour cooling high in the atmosphere to form clouds?",
+    "options": [
+      "Collection",
+      "Condensation",
+      "Evaporation",
+      "Precipitation"
+    ],
+    "answerIndex": 1,
+    "reason": "Water vapour cools and condenses into tiny droplets forming clouds — Condensation (pp. 114, 121)."
+  },
+  {
+    "id": "c5_science_ch7_8_q252",
+    "qNum": 252,
+    "question": "What provides the warmth that drives evaporation from oceans, rivers, and lakes in the water cycle?",
+    "options": [
+      "The Sun",
+      "The Moon",
+      "Earth's crust",
+      "Wind alone"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 114 explains that the Sun's warmth causes water to evaporate from water bodies."
+  },
+  {
+    "id": "c5_science_ch7_8_q253",
+    "qNum": 253,
+    "question": "In the water cycle, falling of water from clouds to the Earth as rain or snow is called:",
+    "options": [
+      "Condensation",
+      "Weathering",
+      "Evaporation",
+      "Precipitation"
+    ],
+    "answerIndex": 3,
+    "reason": "Rain or snow falling from clouds onto Earth is called precipitation (p. 114)."
+  },
+  {
+    "id": "c5_science_ch7_8_q254",
+    "qNum": 254,
+    "question": "In the water cycle, rainwater flowing into lakes, streams, rivers, seas, and underground reservoirs is called:",
+    "options": [
+      "Precipitation",
+      "Evaporation",
+      "Collection",
+      "Condensation"
+    ],
+    "answerIndex": 2,
+    "reason": "Water gathering in rivers, lakes, seas, and underground is the collection stage (p. 114)."
+  },
+  {
+    "id": "c5_science_ch7_8_q255",
+    "qNum": 255,
+    "question": "Which process returns water vapour from the atmosphere back to Earth's surface so rivers do not dry out?",
+    "options": [
+      "Weathering",
+      "Precipitation (rain or snow)",
+      "Moulding",
+      "Volcanic eruption"
+    ],
+    "answerIndex": 1,
+    "reason": "Precipitation returns condensed water back to Earth as rain or snow (p. 114)."
+  },
+  {
+    "id": "c5_science_ch7_8_q256",
+    "qNum": 256,
+    "question": "Why is underground water generally clean and drinkable compared to muddy surface runoff?",
+    "options": [
+      "Because Earth's layers filter impurities as rainwater percolates downward",
+      "Because it never touched soil",
+      "Because it is heated to 5000°C",
+      "Because it contains ocean salt"
+    ],
+    "answerIndex": 0,
+    "reason": "Natural filtration through Earth's layers removes dirt and makes underground water clean (p. 114)."
+  },
+  {
+    "id": "c5_science_ch7_8_q257",
+    "qNum": 257,
+    "question": "In areas far from rivers, which water source is most crucial for irrigating crops and supplying drinking water?",
+    "options": [
+      "Dry silt",
+      "Salted seawater",
+      "Volcanic steam",
+      "Underground water"
+    ],
+    "answerIndex": 3,
+    "reason": "Underground water supplies clean drinking water and irrigation where surface rivers are unavailable (p. 114)."
+  },
+  {
+    "id": "c5_science_ch7_8_q258",
+    "qNum": 258,
+    "question": "Which stage of the water cycle immediately precedes condensation?",
+    "options": [
+      "Precipitation",
+      "Collection",
+      "Evaporation",
+      "Weathering"
+    ],
+    "answerIndex": 2,
+    "reason": "Water first evaporates into vapour, which then rises and condenses into clouds (p. 114)."
+  },
+  {
+    "id": "c5_science_ch7_8_q259",
+    "qNum": 259,
+    "question": "During the collection stage of the water cycle, what happens to the portion of rainwater that does NOT flow into rivers and seas?",
+    "options": [
+      "It vanishes permanently",
+      "It is absorbed into the ground to replenish underground water",
+      "It turns into rocks",
+      "It turns into iron and nickel"
+    ],
+    "answerIndex": 1,
+    "reason": "Part of rainwater flows to rivers/seas while another part is absorbed into the ground as underground water (p. 114)."
+  },
+  {
+    "id": "c5_science_ch7_8_q260",
+    "qNum": 260,
+    "question": "According to the 'Do you know?' box on page 113, approximately how long does rock weathering take to form a 5 cm thick layer of soil?",
+    "options": [
+      "1000 years",
+      "10,000 years",
+      "10 years",
+      "100 years"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 113 states it takes about 1000 years to make only a 5 cm thick layer of soil."
+  },
+  {
+    "id": "c5_science_ch7_8_q261",
+    "qNum": 261,
+    "question": "In Activity 8.3, when you examine school garden soil on white paper with a magnifying glass, what components do you observe?",
+    "options": [
+      "Only pure white salt crystals",
+      "Only molten iron and nickel",
+      "Only plastic beads",
+      "Living organisms/insects, dead vegetation matter, rock/mineral grains, and moisture"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 8.3 (p. 115) reveals living insects/organisms, dead plant matter, rock/mineral grains, and moisture."
+  },
+  {
+    "id": "c5_science_ch7_8_q262",
+    "qNum": 262,
+    "question": "In about 1000 years of slow rock weathering, how thick a layer of soil is formed?",
+    "options": [
+      "5 metres",
+      "5 km",
+      "5 cm",
+      "50 cm"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 113 states about 1000 years are required to form just a 5 cm thick soil layer."
+  },
+  {
+    "id": "c5_science_ch7_8_q263",
+    "qNum": 263,
+    "question": "Why is a magnifying glass used in Activity 8.3 when inspecting garden soil on white paper?",
+    "options": [
+      "To separate ocean salt",
+      "To clearly see tiny rock/mineral grains, dead plant bits, and small soil organisms",
+      "To burn the soil",
+      "To measure the temperature of the core"
+    ],
+    "answerIndex": 1,
+    "reason": "A magnifying glass lets students observe fine mineral grains, organic bits, and tiny organisms (p. 115)."
+  },
+  {
+    "id": "c5_science_ch7_8_q264",
+    "qNum": 264,
+    "question": "The slow breaking down of rocks into small soil particles by strong sunshine, severe rains, and fast winds over thousands of years is called:",
+    "options": [
+      "Weathering",
+      "Condensation",
+      "Precipitation",
+      "Evaporation"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 114 defines rock breakdown by sunshine, rains, and winds over thousands of years as weathering."
+  },
+  {
+    "id": "c5_science_ch7_8_q265",
+    "qNum": 265,
+    "question": "Which three natural agents are named in Chapter 8 as breaking down rocks into soil over thousands of years?",
+    "options": [
+      "Earthworms, rabbits, and beetles only",
+      "Ocean salt, clouds, and lava",
+      "Magnetism, electricity, and sound",
+      "Strong sunshine, severe rains, and fast winds"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 114 lists strong sunshine, severe rains, and fast winds as the agents of rock weathering."
+  },
+  {
+    "id": "c5_science_ch7_8_q266",
+    "qNum": 266,
+    "question": "According to page 114, soil is composed of small broken rock particles along with:",
+    "options": [
+      "Only salt and ice",
+      "Only iron and nickel",
+      "Minerals, water, and air",
+      "Only lava and ash"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 114 states soil is composed of small broken rock particles, minerals, water, and air."
+  },
+  {
+    "id": "c5_science_ch7_8_q267",
+    "qNum": 267,
+    "question": "Why is soil erosion a serious environmental problem in light of the 'Do you know?' fact on page 113?",
+    "options": [
+      "Because soil forms overnight during every rainstorm",
+      "Because forming just 5 cm of new soil by rock weathering takes about 1000 years",
+      "Because soil is made in glass factories",
+      "Because soil comes from the core"
+    ],
+    "answerIndex": 1,
+    "reason": "Because 5 cm of soil takes ~1000 years to form, lost topsoil cannot be quickly replaced (p. 113)."
+  },
+  {
+    "id": "c5_science_ch7_8_q268",
+    "qNum": 268,
+    "question": "In Activity 8.3, why is the garden soil spread on a sheet of WHITE paper before examination?",
+    "options": [
+      "To provide contrast so dark humus, mineral grains, moisture, and tiny insects are easily visible",
+      "To dissolve the rocks",
+      "To turn sand into clay",
+      "To heat the soil"
+    ],
+    "answerIndex": 0,
+    "reason": "White paper makes fine soil grains, dark organic matter, moisture marks, and tiny insects stand out clearly (p. 115)."
+  },
+  {
+    "id": "c5_science_ch7_8_q269",
+    "qNum": 269,
+    "question": "What makes up the major solid part of the Earth from which soil originally forms?",
+    "options": [
+      "Clouds",
+      "Plastic",
+      "Humus only",
+      "Rocks"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 114 states that the major part of the Earth is rocks, whose weathering produces soil."
+  },
+  {
+    "id": "c5_science_ch7_8_q270",
+    "qNum": 270,
+    "question": "Which part of the Earth directly supports the growth of crops and natural vegetation?",
+    "options": [
+      "The molten external core",
+      "The 3,900 km mantle",
+      "Soil (the upper part of the crust)",
+      "The oceanic floor"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 115 states that the upper part of Earth's crust is soil, which supports crops and vegetation."
+  },
+  {
+    "id": "c5_science_ch7_8_q271",
+    "qNum": 271,
+    "question": "Which of the following would you NOT normally expect to find as a natural component of fertile garden soil in Activity 8.3?",
+    "options": [
+      "Dead vegetation matter",
+      "Molten nickel",
+      "Moisture and tiny living insects",
+      "Small rock and mineral grains"
+    ],
+    "answerIndex": 1,
+    "reason": "Garden soil contains mineral grains, dead vegetation, moisture, air, and organisms — not molten nickel (p. 115)."
+  },
+  {
+    "id": "c5_science_ch7_8_q272",
+    "qNum": 272,
+    "question": "What is important in the natural manure?",
+    "options": [
+      "minerals",
+      "the decayed matter",
+      "sand",
+      "salts"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.vi (p. 121): Natural manure (humus) depends on decayed organic matter (note: book misprints 'c)' twice for option d)."
+  },
+  {
+    "id": "c5_science_ch7_8_q273",
+    "qNum": 273,
+    "question": "What is humus, and what are its two main benefits for soil?",
+    "options": [
+      "Organic matter from decayed vegetables, plants, and dead animals; it retains moisture and makes soil fertile",
+      "Crushed gravel that drains water quickly",
+      "Grey silica grains used for making glass",
+      "Hard baked clay used for bricks"
+    ],
+    "answerIndex": 0,
+    "reason": "For your Information (p. 115): Humus is decayed plant/vegetable/animal organic matter that retains moisture and makes soil fertile."
+  },
+  {
+    "id": "c5_science_ch7_8_q274",
+    "qNum": 274,
+    "question": "In Activity 8.4, soil and water are shaken in a glass jar and left undisturbed for 2 hours. What is the correct order of layers from BOTTOM to TOP?",
+    "options": [
+      "Sand → gravel → dead vegetation → clay",
+      "Clay → gravel → sand → dead vegetation",
+      "Gravel → sand → sticky soil (clay) in muddy water → dead vegetation floating on top",
+      "Dead vegetation → clay → sand → gravel"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 8.4 (p. 115): Bottom to top = gravel → sand → sticky clay in muddy water → floating dead vegetation."
+  },
+  {
+    "id": "c5_science_ch7_8_q275",
+    "qNum": 275,
+    "question": "Which process produces humus in the soil?",
+    "options": [
+      "Grinding of glass into powder",
+      "Decay of vegetables, plants, and dead animal matter",
+      "Melting of rocks by lava",
+      "Freezing of ocean water"
+    ],
+    "answerIndex": 1,
+    "reason": "Humus is formed by the decay of vegetables, plants, and dead animal matter (p. 115)."
+  },
+  {
+    "id": "c5_science_ch7_8_q276",
+    "qNum": 276,
+    "question": "In Activity 8.4, how long is the shaken jar of soil and water left undisturbed so the layers can settle?",
+    "options": [
+      "2 hours",
+      "10 minutes",
+      "30 minutes",
+      "24 hours"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 115 specifies leaving the shaken glass jar undisturbed for 2 hours."
+  },
+  {
+    "id": "c5_science_ch7_8_q277",
+    "qNum": 277,
+    "question": "What name is given to the dark organic matter formed by the decay of dead plants and insects in the soil?",
+    "options": [
+      "Gravel",
+      "Lava",
+      "Silica",
+      "Humus"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise Q2.iii (p. 121) & p. 115: Matter formed from decayed plants and animals/insects is called humus."
+  },
+  {
+    "id": "c5_science_ch7_8_q278",
+    "qNum": 278,
+    "question": "In the natural soil profile described on page 116, what is the colour and key content of the TOP layer of soil?",
+    "options": [
+      "Black molten iron",
+      "Reddish colour with pure gravel",
+      "Grey colour with sufficient humus",
+      "White colour with pure salt"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 116 states the top layer has sufficient humus and is grey in colour."
+  },
+  {
+    "id": "c5_science_ch7_8_q279",
+    "qNum": 279,
+    "question": "In the soil profile, what lies directly below the humus-rich top layer?",
+    "options": [
+      "Pure floating dead leaves",
+      "Subsoil containing clay, which is brown or reddish in colour",
+      "Molten lava",
+      "Ocean water"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 116 describes the subsoil below topsoil as containing clay and being brown or reddish."
+  },
+  {
+    "id": "c5_science_ch7_8_q280",
+    "qNum": 280,
+    "question": "In both the natural soil profile and the Activity 8.4 jar test, which material forms the LOWEST layer?",
+    "options": [
+      "Gravel",
+      "Clay",
+      "Dead vegetation",
+      "Humus"
+    ],
+    "answerIndex": 0,
+    "reason": "Gravel consists of the largest, heaviest rock fragments and forms the lowest layer (pp. 115–116)."
+  },
+  {
+    "id": "c5_science_ch7_8_q281",
+    "qNum": 281,
+    "question": "Why do farmers add compost and decayed plant/animal matter to their fields?",
+    "options": [
+      "To make the soil dry and sandy",
+      "To turn the field into solid gravel",
+      "To stop air from entering the soil",
+      "To increase humus, which retains moisture and makes the soil fertile"
+    ],
+    "answerIndex": 3,
+    "reason": "Adding decayed organic matter builds humus, retaining moisture and boosting fertility (p. 115)."
+  },
+  {
+    "id": "c5_science_ch7_8_q282",
+    "qNum": 282,
+    "question": "In Activity 8.4, why does dead vegetation matter float on top of the water in the glass jar while gravel settles at the very bottom?",
+    "options": [
+      "Gravel dissolves in water",
+      "Dead vegetation is magnetic",
+      "Dead vegetation is lightest, whereas gravel particles are largest and heaviest",
+      "Water pushes gravel upward"
+    ],
+    "answerIndex": 2,
+    "reason": "Heaviest particles (gravel) sink first to the bottom; lightest organic matter floats at the top (p. 115)."
+  },
+  {
+    "id": "c5_science_ch7_8_q283",
+    "qNum": 283,
+    "question": "Which component gives natural manure its ability to enrich soil fertility and hold moisture?",
+    "options": [
+      "Table salt",
+      "Decayed organic matter (humus)",
+      "Crushed glass",
+      "Coarse silica sand"
+    ],
+    "answerIndex": 1,
+    "reason": "Decayed organic matter (humus) is the essential fertile component of natural manure (pp. 115, 121)."
+  },
+  {
+    "id": "c5_science_ch7_8_q284",
+    "qNum": 284,
+    "question": "In Activity 8.4, which soil layer remains suspended in the muddy water above the sand layer?",
+    "options": [
+      "Sticky soil (clay)",
+      "Dry leaves",
+      "Gravel",
+      "Large pebbles"
+    ],
+    "answerIndex": 0,
+    "reason": "Fine sticky clay particles remain suspended in muddy water above the sand layer (p. 115)."
+  },
+  {
+    "id": "c5_science_ch7_8_q285",
+    "qNum": 285,
+    "question": "From surface downward, which order correctly lists the three layers of the soil profile on page 116?",
+    "options": [
+      "Gravel → Subsoil (clay) → Top layer (humus)",
+      "Subsoil → Top layer → Gravel",
+      "Top layer → Gravel → Subsoil",
+      "Top layer (grey, humus) → Subsoil (brown/reddish, clay) → Lowest layer (gravel)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 116 orders the profile downward as: Top layer (humus, grey) → Subsoil (clay, brown/reddish) → Gravel."
+  },
+  {
+    "id": "c5_science_ch7_8_q286",
+    "qNum": 286,
+    "question": "In Activity 8.5, students compare three soil samples across a table of properties. Which set of characteristics is tested in that table?",
+    "options": [
+      "Electrical conductivity and brightness",
+      "Distance from Sun and diameter",
+      "Texture, colour, size of particles, weight, and place of sample",
+      "Melting point, boiling point, and magnetism"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 8.5 (p. 116) compares texture, colour, particle size, weight, and place of sample."
+  },
+  {
+    "id": "c5_science_ch7_8_q287",
+    "qNum": 287,
+    "question": "Point to Ponder!: A brick wall is made of clay. How is soft wet clay turned into strong bricks?",
+    "options": [
+      "Clay is mixed with salt water",
+      "Wet clay is moulded into brick shapes and then dried/baked so it becomes very hard",
+      "Dry sand is glued with water",
+      "Clay is frozen in glaciers"
+    ],
+    "answerIndex": 1,
+    "reason": "Wet clay can be moulded into any shape and becomes very hard when dried/baked (pp. 117–118)."
+  },
+  {
+    "id": "c5_science_ch7_8_q288",
+    "qNum": 288,
+    "question": "Which type of soil is used to plaster the walls of village houses, and why?",
+    "options": [
+      "Clay, because it is sticky, smooth to mould when wet, and hardens strongly when dry",
+      "Sand, because it is gritty and drains fast",
+      "Gravel, because its stones are large",
+      "Humus alone, because it floats"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise Q3.ii (p. 121) & p. 117: Clay is sticky and mouldable when wet and hardens firmly upon drying."
+  },
+  {
+    "id": "c5_science_ch7_8_q289",
+    "qNum": 289,
+    "question": "In Activity 8.5, which three places are listed as example collection sites for soil samples?",
+    "options": [
+      "Moon, Sun, and Mars",
+      "Classroom, roof, and road",
+      "Volcano, glacier, and ocean floor",
+      "Garden, barren land, and canal side"
+    ],
+    "answerIndex": 3,
+    "reason": "Row vi of Activity 8.5 (p. 116) lists garden, barren, and canal side as example sample locations."
+  },
+  {
+    "id": "c5_science_ch7_8_q290",
+    "qNum": 290,
+    "question": "Which property of clay makes it ideal for manufacturing bricks and pottery?",
+    "options": [
+      "It is made purely of silica",
+      "Its particles are huge and gritty",
+      "When wet it can be moulded into any shape, and it becomes very hard on drying",
+      "Water drains through it instantly"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 117 & p. 118: Wet clay moulds easily and hardens strongly when dried/baked."
+  },
+  {
+    "id": "c5_science_ch7_8_q291",
+    "qNum": 291,
+    "question": "Which type of soil is used to make pottery, and what are its particle size and texture?",
+    "options": [
+      "Sand; big gritty silica particles",
+      "Clay; very small particles, soft and sticky when wet",
+      "Gravel; coarse stones",
+      "Silt; dry rocky fragments"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise Q2.ii (p. 121) & pp. 117, 119: Clay has very small particles, is soft and sticky, and is used for pottery."
+  },
+  {
+    "id": "c5_science_ch7_8_q292",
+    "qNum": 292,
+    "question": "Why is sandy soil NOT suitable for plastering village house walls?",
+    "options": [
+      "Sand has coarse loose particles that do not stick together or harden into a smooth coat",
+      "Sand absorbs too much water",
+      "Sand is too expensive",
+      "Sand is too sticky and heavy"
+    ],
+    "answerIndex": 0,
+    "reason": "Unlike sticky clay, sand particles are loose and gritty and cannot be moulded or dried into a hard plaster (pp. 117, 121)."
+  },
+  {
+    "id": "c5_science_ch7_8_q293",
+    "qNum": 293,
+    "question": "Which of the following is a characteristic property of clay soil?",
+    "options": [
+      "Lightest in weight and loose",
+      "Gritty, coarse, and grey",
+      "Large silica grains that drain rapidly",
+      "Soft, sticky, and brownish"
+    ],
+    "answerIndex": 3,
+    "reason": "Past paper PST Malakand Ph. 1 (2025) #32 & p. 117: Clay is soft, sticky, and brownish."
+  },
+  {
+    "id": "c5_science_ch7_8_q294",
+    "qNum": 294,
+    "question": "Why is dry clay soil difficult to plough?",
+    "options": [
+      "Because it floats away in the wind",
+      "Because it turns into liquid",
+      "Because it becomes very hard when dry",
+      "Because it has no particles"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 117 states that clay becomes very hard when dry, making it difficult to plough."
+  },
+  {
+    "id": "c5_science_ch7_8_q295",
+    "qNum": 295,
+    "question": "Among clay, sand, and silt, which soil has the SMALLEST particles and holds the MOST water?",
+    "options": [
+      "Silt",
+      "Clay",
+      "Gravel",
+      "Sand"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 117 states clay has very small particles and holds more water than sand or silt."
+  },
+  {
+    "id": "c5_science_ch7_8_q296",
+    "qNum": 296,
+    "question": "According to the 'Interesting Information' box on page 119, what is clay primarily used for?",
+    "options": [
+      "Making pottery",
+      "Filtering ocean salt",
+      "Making glass",
+      "Cultivation of all crops"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 119 states: Clay = pottery, Sand = glass, Silt = cultivation."
+  },
+  {
+    "id": "c5_science_ch7_8_q297",
+    "qNum": 297,
+    "question": "In Activity 8.5, if a soil sample feels sticky and soapy with the smallest particles, which type of soil is it?",
+    "options": [
+      "Sand",
+      "Gravel",
+      "Pure humus",
+      "Clay"
+    ],
+    "answerIndex": 3,
+    "reason": "Sticky texture and smallest particle size identify clay soil (pp. 116–117)."
+  },
+  {
+    "id": "c5_science_ch7_8_q298",
+    "qNum": 298,
+    "question": "Which pair of construction and craft products is made from clay soil?",
+    "options": [
+      "Iron rods and wire",
+      "Paper and rubber",
+      "Bricks and pottery",
+      "Glass and mirrors"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 117 specifically states clay is used to make bricks and pottery."
+  },
+  {
+    "id": "c5_science_ch7_8_q299",
+    "qNum": 299,
+    "question": "When wet clay dries in the sun, what physical change makes it useful for village walls, toys, and pots?",
+    "options": [
+      "It evaporates",
+      "It hardens firmly and keeps its moulded shape",
+      "It melts into water",
+      "It turns into grey sand"
+    ],
+    "answerIndex": 1,
+    "reason": "Wet clay retains its moulded shape and becomes very hard upon drying (pp. 117, 121–122)."
+  },
+  {
+    "id": "c5_science_ch7_8_q300",
+    "qNum": 300,
+    "question": "Which properties differ from one soil to another according to page 116?",
+    "options": [
+      "Particle size, weight, moisture, colour, and texture",
+      "Only temperature",
+      "Only depth beneath the ocean",
+      "Only magnetic poles"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 116 lists particle size, weight, moisture, colour, and texture as characteristics that vary among soils."
+  },
+  {
+    "id": "c5_science_ch7_8_q301",
+    "qNum": 301,
+    "question": "What are the main types of the soil?",
+    "options": [
+      "silt, sand and rock",
+      "clay, humus, sand",
+      "sand, silt and clay",
+      "silt, humus and clay"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Exercise Q1.ii (p. 120) & p. 117: The three main types of soil are sand, silt, and clay."
+  },
+  {
+    "id": "c5_science_ch7_8_q302",
+    "qNum": 302,
+    "question": "Which type of soil is used to make glass?",
+    "options": [
+      "Humus",
+      "Clay",
+      "Silt",
+      "Sand"
+    ],
+    "answerIndex": 3,
+    "reason": "Past paper DM Mardan (08-07-2025) #60 & p. 119: Sand is used to make glass (Clay = pottery, Silt = cultivation)."
+  },
+  {
+    "id": "c5_science_ch7_8_q303",
+    "qNum": 303,
+    "question": "Which matching correctly pairs each soil type with its main use from page 119?",
+    "options": [
+      "Clay = glass, Sand = pottery, Silt = bricks",
+      "Clay = pottery, Sand = glass, Silt = cultivation",
+      "Clay = cultivation, Sand = pottery, Silt = glass",
+      "Clay = glass, Sand = cultivation, Silt = pottery"
+    ],
+    "answerIndex": 1,
+    "reason": "Interesting Information (p. 119): Clay = pottery, Sand = glass, Silt = cultivation."
+  },
+  {
+    "id": "c5_science_ch7_8_q304",
+    "qNum": 304,
+    "question": "Sand particles are mostly made of which mineral grains?",
+    "options": [
+      "Silica grains",
+      "Humus grains",
+      "Salt grains",
+      "Iron grains"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 117 states that sand consists mostly of silica grains."
+  },
+  {
+    "id": "c5_science_ch7_8_q305",
+    "qNum": 305,
+    "question": "How does sandy soil feel when rubbed between the fingers?",
+    "options": [
+      "Soapy and wet",
+      "Soft and sticky",
+      "Smooth and silky",
+      "Gritty and coarse"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 117 states that sand feels gritty and coarse."
+  },
+  {
+    "id": "c5_science_ch7_8_q306",
+    "qNum": 306,
+    "question": "What are the particle size, colour, and weight of sandy soil according to page 117?",
+    "options": [
+      "Very small particles, brownish, heavy",
+      "Smallest particles, dark black, sticky",
+      "Bigger particles, grey colour, light in weight",
+      "Medium particles, reddish, soapy"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 117 describes sand as having bigger particles, grey colour, and being light in weight."
+  },
+  {
+    "id": "c5_science_ch7_8_q307",
+    "qNum": 307,
+    "question": "Where is sandy soil commonly found according to Chapter 8?",
+    "options": [
+      "Inside the Earth's mantle",
+      "On coastal areas or river beds",
+      "Only in school gardens",
+      "Only on high snowy peaks"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 117 notes that sand is found on coastal areas or river beds."
+  },
+  {
+    "id": "c5_science_ch7_8_q308",
+    "qNum": 308,
+    "question": "Why do most plants NOT grow well in sandy soil?",
+    "options": [
+      "Because water drains through it rapidly and it cannot hold enough water/nutrients",
+      "Because it blocks air completely",
+      "Because it is too sticky and hard",
+      "Because it contains too much humus"
+    ],
+    "answerIndex": 0,
+    "reason": "Water drains rapidly through sand's bigger particles, so plants do not grow well in it (p. 117)."
+  },
+  {
+    "id": "c5_science_ch7_8_q309",
+    "qNum": 309,
+    "question": "A glass factory needs a raw material rich in silica grains from river beds or coastal areas. Which soil type should it use?",
+    "options": [
+      "Clay",
+      "Silt",
+      "Humus",
+      "Sand"
+    ],
+    "answerIndex": 3,
+    "reason": "Sand is rich in silica grains and is used to make glass (pp. 117, 119)."
+  },
+  {
+    "id": "c5_science_ch7_8_q310",
+    "qNum": 310,
+    "question": "Compared to clay, how quickly does water pass through sandy soil?",
+    "options": [
+      "At the exact same rate",
+      "Water cannot pass through sand",
+      "Much more rapidly",
+      "Much more slowly"
+    ],
+    "answerIndex": 2,
+    "reason": "Water drains rapidly through sandy soil due to its larger particles and wide spaces (pp. 117–119)."
+  },
+  {
+    "id": "c5_science_ch7_8_q311",
+    "qNum": 311,
+    "question": "Which of the following is NOT a property of sandy soil?",
+    "options": [
+      "Rapid water drainage",
+      "Soft, sticky, and easily moulded into pottery",
+      "Gritty and coarse texture",
+      "Mostly silica grains"
+    ],
+    "answerIndex": 1,
+    "reason": "Soft, sticky, and mouldable for pottery describes clay, not sand (p. 117)."
+  },
+  {
+    "id": "c5_science_ch7_8_q312",
+    "qNum": 312,
+    "question": "Why is 'humus' NOT counted as one of the three main types of soil in Exercise Q1.ii?",
+    "options": [
+      "Because humus is an organic component mixed into soil, whereas the three main soil types are sand, silt, and clay",
+      "Because humus is a type of rock",
+      "Because humus only exists in oceans",
+      "Because humus is a metal"
+    ],
+    "answerIndex": 0,
+    "reason": "The three main soil types are sand, silt, and clay; humus is decayed organic matter within soil (pp. 115, 117, 120)."
+  },
+  {
+    "id": "c5_science_ch7_8_q313",
+    "qNum": 313,
+    "question": "Which type of soil is good for growth of plants?",
+    "options": [
+      "sandy",
+      "silty",
+      "clay",
+      "rock"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Exercise Q1.iii (p. 120) & p. 117: Silty soil is best for gardening and plant growth."
+  },
+  {
+    "id": "c5_science_ch7_8_q314",
+    "qNum": 314,
+    "question": "In Activity 8.6, student groups make charts of similarities and differences among soils. Which similarity is shared by clay, sand, and silt?",
+    "options": [
+      "All three drain water at the exact same speed",
+      "All three are used to make glass",
+      "All three are formed from weathered rock particles and belong to Earth's upper crust",
+      "All three are soft and sticky"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 8.6 (p. 118): All three soil types originate from weathered rocks on Earth's crust, though they differ in particle size, texture, and drainage."
+  },
+  {
+    "id": "c5_science_ch7_8_q315",
+    "qNum": 315,
+    "question": "According to the pie chart of fertile silt soil in Exercise Q3.iv, what are the percentage shares of its four components?",
+    "options": [
+      "Humus 45%, Sand 25%, Air 25%, Water 5%",
+      "Water 70%, Air 20%, Sand 5%, Humus 5%",
+      "Sand 97%, Water 2%, Air 1%, Humus 0%",
+      "Sand & minerals 45%, Air 25%, Water 25%, Humus 5%"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise Q3.iv (p. 122): Fertile silt soil consists of ~45% sand & other minerals, 25% air, 25% water, and 5% humus."
+  },
+  {
+    "id": "c5_science_ch7_8_q316",
+    "qNum": 316,
+    "question": "In Project Q5, when you mix water separately with sand, clay, and silt, which soil forms a lump that can be shaped into toys or pots and dried in the sun?",
+    "options": [
+      "Clay",
+      "Gravel",
+      "Dry pebbles",
+      "Sand"
+    ],
+    "answerIndex": 0,
+    "reason": "Project Q5.ii (p. 122): Clay becomes sticky when mixed with water and can be moulded into toys or pots that harden in the sun."
+  },
+  {
+    "id": "c5_science_ch7_8_q317",
+    "qNum": 317,
+    "question": "In Activity 8.6 comparing soil types, which key difference separates silt from both sand and clay?",
+    "options": [
+      "Silt is made of pure gravel",
+      "Silt has no minerals",
+      "Silt cannot hold any water",
+      "Silt is a balanced mixture of sand, clay, and humus with a smooth, silky texture"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 117 defines silt as a mixture of sand, clay, and humus with a smooth, silky texture."
+  },
+  {
+    "id": "c5_science_ch7_8_q318",
+    "qNum": 318,
+    "question": "In the fertile silt soil pie chart, what percentage is made up of humus (organic matter)?",
+    "options": [
+      "25%",
+      "45%",
+      "5%",
+      "70%"
+    ],
+    "answerIndex": 2,
+    "reason": "The pie chart on p. 122 shows humus makes up 5% of fertile silt soil."
+  },
+  {
+    "id": "c5_science_ch7_8_q319",
+    "qNum": 319,
+    "question": "In Project Q5.i, which type of soil do plant nurseries use in pots to grow healthy plants?",
+    "options": [
+      "Crushed gravel only",
+      "Fertile silty/loamy soil rich in humus",
+      "Baked brick powder",
+      "Pure dry coastal sand"
+    ],
+    "answerIndex": 1,
+    "reason": "Nurseries use fertile silty soil containing sand, clay, and humus so roots get water, air, and minerals (pp. 117, 122)."
+  },
+  {
+    "id": "c5_science_ch7_8_q320",
+    "qNum": 320,
+    "question": "Which statement about soil types is TRUE according to the Grade 5 textbook?",
+    "options": [
+      "Silt is good for cultivation and gardening",
+      "Silt is useless for crops",
+      "Sand is the best soil for making pottery",
+      "Clay drains water faster than sand"
+    ],
+    "answerIndex": 0,
+    "reason": "Past paper PST Hazara (2025) #25 & pp. 117, 119: Silt is best for cultivation, gardening, and plant growth."
+  },
+  {
+    "id": "c5_science_ch7_8_q321",
+    "qNum": 321,
+    "question": "Which of the following statements is NOT true about silty soil?",
+    "options": [
+      "It is a mixture of sand, clay, and humus",
+      "Its texture is smooth and silky",
+      "It holds plant roots strongly",
+      "It is NOT useful for gardening and growth of crops"
+    ],
+    "answerIndex": 3,
+    "reason": "Past paper PET (27-04-2025) #50 & p. 117: Silt IS very useful for gardening, plants, and crops."
+  },
+  {
+    "id": "c5_science_ch7_8_q322",
+    "qNum": 322,
+    "question": "What three components make up silty soil according to page 117?",
+    "options": [
+      "Salt, ice, and gravel",
+      "Glass, bricks, and chalk",
+      "Sand, clay, and humus",
+      "Iron, nickel, and lava"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 117 defines silt as a mixture of sand, clay, and humus."
+  },
+  {
+    "id": "c5_science_ch7_8_q323",
+    "qNum": 323,
+    "question": "How does silty soil feel to the touch?",
+    "options": [
+      "Hard as brick when wet",
+      "Smooth and silky",
+      "Gritty and coarse",
+      "Sharp and rocky"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 117 states that the texture of silty soil is smooth and silky."
+  },
+  {
+    "id": "c5_science_ch7_8_q324",
+    "qNum": 324,
+    "question": "How does silty soil support plant roots and water supply compared to sandy soil?",
+    "options": [
+      "It holds MORE water than sandy soil, provides minerals, and holds plant roots strongly",
+      "It holds LESS water than sandy soil",
+      "It prevents roots from breathing",
+      "It contains no minerals"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 117 states silt holds more water than sand, supplies water and minerals, and holds plant roots strongly."
+  },
+  {
+    "id": "c5_science_ch7_8_q325",
+    "qNum": 325,
+    "question": "If a farmer wants high crop yields, why should they choose silty soil over sandy or pure clay soil?",
+    "options": [
+      "Silt is made of glass",
+      "Silt is impossible to plough",
+      "Silt has no water at all",
+      "Silt balances water retention, minerals, humus, and strong root support without becoming too hard or draining too fast"
+    ],
+    "answerIndex": 3,
+    "reason": "Silt combines sand's aeration, clay's water-holding, and humus's fertility for optimal crop growth (p. 117)."
+  },
+  {
+    "id": "c5_science_ch7_8_q326",
+    "qNum": 326,
+    "question": "In the fertile silt soil pie chart, what combined percentage do AIR and WATER make up together?",
+    "options": [
+      "75%",
+      "25%",
+      "50%",
+      "45%"
+    ],
+    "answerIndex": 2,
+    "reason": "Air (25%) + Water (25%) = 50% of fertile silt soil (p. 122)."
+  },
+  {
+    "id": "c5_science_ch7_8_q327",
+    "qNum": 327,
+    "question": "When equal water is mixed with sand in Project Q5.ii, why can sand NOT be shaped into a solid pot like clay?",
+    "options": [
+      "Sand dissolves completely in water",
+      "Sand grains are coarse and lack stickiness, so they fall apart instead of holding a moulded shape",
+      "Sand is too smooth and silky",
+      "Sand turns into humus"
+    ],
+    "answerIndex": 1,
+    "reason": "Only sticky clay holds a moulded shape and hardens on drying; coarse sand crumbles (pp. 117, 122)."
+  },
+  {
+    "id": "c5_science_ch7_8_q328",
+    "qNum": 328,
+    "question": "According to the fertile silt soil pie chart, which single component forms the largest share (45%)?",
+    "options": [
+      "Sand and other minerals",
+      "Water",
+      "Humus",
+      "Air"
+    ],
+    "answerIndex": 0,
+    "reason": "Sand and other minerals make up the largest slice (45%) of fertile silt soil (p. 122)."
+  },
+  {
+    "id": "c5_science_ch7_8_q329",
+    "qNum": 329,
+    "question": "What is the role of living organisms in the soil?",
+    "options": [
+      "making soil soft and airy",
+      "making soil hard",
+      "make soil unfit for cultivation",
+      "making the air dry"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Exercise Q1.iv (p. 121): Living organisms burrow and mix soil, making it soft and airy."
+  },
+  {
+    "id": "c5_science_ch7_8_q330",
+    "qNum": 330,
+    "question": "According to 'Do you know?' (1) on page 118, which animals make their home in soil?",
+    "options": [
+      "Whales, sharks, and dolphins",
+      "Eagles, crows, and parrots",
+      "Earthworms, insects, beetles, rats, and rabbits",
+      "Polar bears and penguins"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 118 lists earthworms, insects, beetles, rats, and rabbits as animals living in soil."
+  },
+  {
+    "id": "c5_science_ch7_8_q331",
+    "qNum": 331,
+    "question": "According to 'Do you know?' (2) on page 118, how do bacteria and microorganisms increase soil fertility?",
+    "options": [
+      "By blocking rainwater from entering soil",
+      "By converting animal wastes and dead plants into useful nutrients",
+      "By making the soil hard like rock",
+      "By turning sand into glass"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 118 states bacteria and microorganisms convert animal wastes and dead plants into useful nutrients, increasing fertility."
+  },
+  {
+    "id": "c5_science_ch7_8_q332",
+    "qNum": 332,
+    "question": "In Activity 8.7, equal water is poured into three perforated cups containing sand, silt, and clay and left for 10 minutes. What is observed?",
+    "options": [
+      "No water passes through sand",
+      "Water drains rapidly through clay and is absorbed most by sand",
+      "Equal amounts of water drip out of all three cups",
+      "Water drains rapidly through sand, moderately through silt, and clay absorbs the most water"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 8.7 (pp. 118–119): Water drains rapidly through sand, less through silt, while clay absorbs the most water."
+  },
+  {
+    "id": "c5_science_ch7_8_q333",
+    "qNum": 333,
+    "question": "How do plant roots and living creatures under the soil respire (breathe)?",
+    "options": [
+      "They come out of the soil every minute",
+      "They breathe molten lava",
+      "They do not need oxygen",
+      "They use the air trapped in the spaces (pores) between soil particles"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise Q3.iii (p. 121) & pp. 114, 118: Soil contains air trapped between particles, enabling roots and organisms to respire."
+  },
+  {
+    "id": "c5_science_ch7_8_q334",
+    "qNum": 334,
+    "question": "In Exercise Q4, how can surplus flood water be turned from a destructive hazard into a useful resource?",
+    "options": [
+      "By covering all soil with concrete",
+      "By stopping the water cycle",
+      "By storing it in dams and reservoirs for irrigation, drinking, and electricity generation",
+      "By letting all of it wash topsoil into the sea"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise Q4 (p. 122): Building dams and reservoirs stores surplus flood water for agriculture, drinking, and power."
+  },
+  {
+    "id": "c5_science_ch7_8_q335",
+    "qNum": 335,
+    "question": "Which two non-living essentials trapped in soil allow earthworms, beetles, and plant roots to survive underground?",
+    "options": [
+      "Iron and nickel",
+      "Water and air",
+      "Lava and salt",
+      "Glass and bricks"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 118 states soil contains water and air, supporting earthworms, insects, beetles, rats, and rabbits."
+  },
+  {
+    "id": "c5_science_ch7_8_q336",
+    "qNum": 336,
+    "question": "Which tiny living things decompose dead plants and animal waste into useful soil nutrients?",
+    "options": [
+      "Bacteria and microorganisms",
+      "Rabbits and rats",
+      "Silica grains",
+      "Gravel stones"
+    ],
+    "answerIndex": 0,
+    "reason": "Bacteria and microorganisms decompose organic wastes into nutrients that boost soil fertility (p. 118)."
+  },
+  {
+    "id": "c5_science_ch7_8_q337",
+    "qNum": 337,
+    "question": "In Activity 8.7, how long are the three soil-filled cups left undisturbed before measuring the dripped water in a graduated cylinder?",
+    "options": [
+      "2 hours",
+      "12 hours",
+      "1 minute",
+      "10 minutes"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 119 instructs leaving the three cups undisturbed for 10 minutes before measuring drained water."
+  },
+  {
+    "id": "c5_science_ch7_8_q338",
+    "qNum": 338,
+    "question": "What happens to plant roots if waterlogging completely fills all air spaces in the soil for a long time?",
+    "options": [
+      "Soil turns into lava",
+      "Roots grow twice as fast without air",
+      "Roots struggle to respire due to lack of trapped air in the soil",
+      "Roots turn into silica"
+    ],
+    "answerIndex": 2,
+    "reason": "Plant roots need air trapped in soil spaces to respire (pp. 118, 121)."
+  },
+  {
+    "id": "c5_science_ch7_8_q339",
+    "qNum": 339,
+    "question": "Which of the following is a major natural cause of floods in rivers and plains?",
+    "options": [
+      "Dry desert winds",
+      "Heavy torrential rains and rapid melting of mountain glaciers/snow",
+      "Lack of humus in clay",
+      "Cooling of the Earth's core"
+    ],
+    "answerIndex": 1,
+    "reason": "Heavy rains and rapid snow/glacier melt overflow rivers, causing floods (p. 122)."
+  },
+  {
+    "id": "c5_science_ch7_8_q340",
+    "qNum": 340,
+    "question": "Why are earthworms and burrowing insects beneficial to farmers?",
+    "options": [
+      "They make soil soft and airy and help mix organic matter",
+      "They harden the soil into bricks",
+      "They remove all moisture from the soil",
+      "They eat all the soil minerals"
+    ],
+    "answerIndex": 0,
+    "reason": "Earthworms and soil organisms loosen soil, making it soft and airy for roots (pp. 118, 121)."
+  },
+  {
+    "id": "c5_science_ch7_8_q341",
+    "qNum": 341,
+    "question": "In Activity 8.7, which graduated cylinder collects the LEAST amount of drained water after 10 minutes?",
+    "options": [
+      "All three cylinders collect zero water",
+      "The cylinder under sandy soil",
+      "The cylinder under silty soil",
+      "The cylinder under clay soil"
+    ],
+    "answerIndex": 3,
+    "reason": "Clay absorbs and retains the most water, so the least water drips into its cylinder (pp. 118–119)."
+  },
+  {
+    "id": "c5_science_ch7_8_q342",
+    "qNum": 342,
+    "question": "Which animal is NOT listed on page 118 as making its home in soil?",
+    "options": [
+      "Earthworm",
+      "Beetle",
+      "Dolphin",
+      "Rabbit"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 118 lists earthworms, insects, beetles, rats, and rabbits — dolphins live in water."
+  },
+  {
+    "id": "c5_science_ch7_8_q343",
+    "qNum": 343,
+    "question": "If all bacteria and microorganisms disappeared from farmland soil, what would happen to soil fertility?",
+    "options": [
+      "Soil would turn into pure gold",
+      "Fertility would decline because dead plants and animal wastes would not be converted into useful nutrients",
+      "Nothing would change",
+      "Fertility would double immediately"
+    ],
+    "answerIndex": 1,
+    "reason": "Microorganisms recycle dead organic matter into nutrients essential for fertility (p. 118)."
+  },
+  {
+    "id": "c5_science_ch7_8_q344",
+    "qNum": 344,
+    "question": "In Activity 8.7, which graduated cylinder collects the MOST drained water after 10 minutes?",
+    "options": [
+      "The cylinder under sandy soil",
+      "None of them",
+      "The cylinder under silty soil",
+      "The cylinder under clay soil"
+    ],
+    "answerIndex": 0,
+    "reason": "Water drains rapidly through sandy soil, so its cylinder collects the most dripped water (pp. 118–119)."
+  },
+  {
+    "id": "c5_science_ch7_8_q345",
+    "qNum": 345,
+    "question": "Why do gardeners loosen compacted soil around potted plants?",
+    "options": [
+      "To remove all humus",
+      "To turn silt into bricks",
+      "To stop earthworms from living",
+      "To allow air and water to enter soil pores so plant roots can respire easily"
+    ],
+    "answerIndex": 3,
+    "reason": "Loosening soil increases air spaces so roots and organisms can respire (pp. 118, 121)."
+  },
+  {
+    "id": "c5_science_ch7_8_q346",
+    "qNum": 346,
+    "question": "Which destructive impact is commonly caused by severe floods?",
+    "options": [
+      "Cooling of the Sun",
+      "Freezing of oceans",
+      "Damage to crops, homes, roads, and washing away of fertile topsoil",
+      "Instant formation of 5 cm of new topsoil"
+    ],
+    "answerIndex": 2,
+    "reason": "Floods devastate crops, settlements, infrastructure, and fertile topsoil unless managed (p. 122)."
+  },
+  {
+    "id": "c5_science_ch7_8_q347",
+    "qNum": 347,
+    "question": "What laboratory instrument is used in Activity 8.7 to measure the volume of water that drips through each soil cup?",
+    "options": [
+      "Thermometer",
+      "Graduated cylinder",
+      "Bar magnet",
+      "Compass needle"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 8.7 (p. 119) uses a graduated cylinder to measure the drained water from each cup."
+  },
+  {
+    "id": "c5_science_ch7_8_q348",
+    "qNum": 348,
+    "question": "In Activity 8.7, order the three soils from FASTEST water drainage to SLOWEST water drainage:",
+    "options": [
+      "Sand → Silt → Clay",
+      "Clay → Silt → Sand",
+      "Silt → Clay → Sand",
+      "Sand → Clay → Silt"
+    ],
+    "answerIndex": 0,
+    "reason": "Water drains fastest through sand, moderately through silt, and slowest through clay (pp. 118–119)."
+  },
+  {
+    "id": "c5_science_ch7_8_q349",
+    "qNum": 349,
+    "question": "In Activity 8.7, why must EQUAL amounts of water be poured into all three cups of sand, silt, and clay?",
+    "options": [
+      "To make clay drain faster than sand",
+      "To create humus",
+      "To melt the plastic cups",
+      "To make it a fair test so differences in drained water depend only on soil type"
+    ],
+    "answerIndex": 3,
+    "reason": "Keeping water volume equal ensures a fair comparison of water absorption across soil types (pp. 118–119)."
+  }
+]

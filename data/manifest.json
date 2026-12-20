@@ -127,6 +127,12 @@
               "title": "Chapter 5: Physical and Chemical Changes of Matter & Chapter 6: Light and Sound",
               "file": "data/class5/science/ch5-6.json",
               "count": 353
+            },
+            {
+              "id": "c5_science_ch7_8",
+              "title": "Chapter 7: Electricity and Magnetism & Chapter 8: Structure of the Earth",
+              "file": "data/class5/science/ch7-8.json",
+              "count": 349
             }
           ]
         }
