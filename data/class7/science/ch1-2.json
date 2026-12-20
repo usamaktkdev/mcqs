@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "c7_science_ch1_2_q1",
+    "qNum": 1,
+    "question": "Which of the following is not an organ of plant?",
+    "options": [
+      "Epidermis",
+      "Root",
+      "Stem",
+      "Leaf"
+    ],
+    "answerIndex": 0,
+    "reason": "Root, stem, and leaf are plant organs; epidermis is an outermost protective tissue layer (p. 11)."
+  },
+  {
+    "id": "c7_science_ch1_2_q2",
+    "qNum": 2,
+    "question": "The protective layer around plant parts is:",
+    "options": [
+      "Epidermis",
+      "Cortex",
+      "Mesophyll",
+      "Vascular bundle"
+    ],
+    "answerIndex": 0,
+    "reason": "Epidermis forms the outermost protective layer around roots, stems, and leaves (pp. 2, 4, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q3",
+    "qNum": 3,
+    "question": "The statement 'Root hairs protect the roots from damage' is:",
+    "options": [
+      "True, because root hairs form a hard woody bark",
+      "True, because root hairs secrete waxy cuticle",
+      "False, because root hairs only perform photosynthesis",
+      "False, because root hairs absorb water and minerals from soil"
+    ],
+    "answerIndex": 3,
+    "reason": "Root hairs are tiny extensions of root epidermal cells specialized for absorbing water and minerals (pp. 2, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q4",
+    "qNum": 4,
+    "question": "In a cross-section of a plant root, where is the vascular bundle located compared to a stem?",
+    "options": [
+      "At the center of the root, whereas in a stem vascular bundles lie just beneath the epidermis",
+      "Only in the root hairs, and absent from the stem",
+      "Outside the epidermis in both root and stem",
+      "Just beneath the epidermis in the root, and at the center of the stem"
+    ],
+    "answerIndex": 0,
+    "reason": "In roots the vascular bundle is central; in stems vascular bundles are arranged just beneath the epidermis (pp. 2–3, 13)."
+  },
+  {
+    "id": "c7_science_ch1_2_q5",
+    "qNum": 5,
+    "question": "Which sequence correctly lists the three main internal layers of a root from outside to inside?",
+    "options": [
+      "Cuticle → Mesophyll → Vascular bundle",
+      "Vascular bundle → Cortex → Epidermis",
+      "Cortex → Epidermis → Pith",
+      "Epidermis → Cortex → Vascular bundle"
+    ],
+    "answerIndex": 3,
+    "reason": "Moving inward from the root surface: epidermis (with root hairs), then cortex, then central vascular bundle (p. 2)."
+  },
+  {
+    "id": "c7_science_ch1_2_q6",
+    "qNum": 6,
+    "question": "In a root system, the cortex is present between the:",
+    "options": [
+      "Xylem and phloem",
+      "Cuticle and mesophyll",
+      "Pith and root cap",
+      "Epidermis and vascular bundle"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim ETEA PET #63 match: cortex lies between the outer epidermis and the central vascular bundle (p. 2)."
+  },
+  {
+    "id": "c7_science_ch1_2_q7",
+    "qNum": 7,
+    "question": "By which physical process do root hairs absorb water and dissolved minerals from the soil?",
+    "options": [
+      "Diffusion",
+      "Respiration",
+      "Combustion",
+      "Transpiration"
+    ],
+    "answerIndex": 0,
+    "reason": "Root hairs on the epidermis absorb water and minerals from soil into the root by diffusion (p. 2)."
+  },
+  {
+    "id": "c7_science_ch1_2_q8",
+    "qNum": 8,
+    "question": "A flowering plant's body is organized into which two main organ systems?",
+    "options": [
+      "Root system and shoot system",
+      "Epidermal system and cortical system",
+      "Xylem system and phloem system",
+      "Leaf system and flower system"
+    ],
+    "answerIndex": 0,
+    "reason": "Plants have two main systems: the underground root system and the above-ground shoot system (p. 2)."
+  },
+  {
+    "id": "c7_science_ch1_2_q9",
+    "qNum": 9,
+    "question": "Which of the following groups consists ONLY of plant organs?",
+    "options": [
+      "Epidermis, cortex, xylem, and phloem",
+      "Chloroplast, mitochondria, and guard cell",
+      "Cuticle, stomata, and pith",
+      "Root, stem, leaf, and flower"
+    ],
+    "answerIndex": 3,
+    "reason": "Root, stem, leaf, and flower are plant organs; epidermis, cortex, xylem, and phloem are tissues (pp. 2, 11)."
+  },
+  {
+    "id": "c7_science_ch1_2_q10",
+    "qNum": 10,
+    "question": "If a plant's outer epidermis were stripped away, which primary function would be lost first?",
+    "options": [
+      "Release of energy in mitochondria",
+      "Transport of sugar up and down",
+      "Protection of internal tissues",
+      "Absorption of sunlight by chlorophyll"
+    ],
+    "answerIndex": 2,
+    "reason": "Epidermis is the outermost protective layer surrounding root, stem, and leaf tissues (pp. 2, 4, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q11",
+    "qNum": 11,
+    "question": "How do root hairs increase a plant's ability to take in water from soil?",
+    "options": [
+      "They open and close like leaf stomata",
+      "They greatly increase the surface area of the root epidermis for absorption",
+      "They pump oxygen directly into the air",
+      "They store starch in the central pith"
+    ],
+    "answerIndex": 1,
+    "reason": "Tiny hair-like extensions on the root epidermis maximize surface area for water and mineral uptake (p. 2)."
+  },
+  {
+    "id": "c7_science_ch1_2_q12",
+    "qNum": 12,
+    "question": "A student examines a plant cross-section under a microscope and sees a single vascular bundle right at the center surrounded by a wide cortex. Which organ is it?",
+    "options": [
+      "Root",
+      "Stem",
+      "Leaf blade",
+      "Flower petal"
+    ],
+    "answerIndex": 0,
+    "reason": "A central vascular bundle surrounded by cortex is diagnostic of a root cross-section (p. 2)."
+  },
+  {
+    "id": "c7_science_ch1_2_q13",
+    "qNum": 13,
+    "question": "Besides absorbing water and minerals, what is the other primary function of the root system?",
+    "options": [
+      "Releasing water vapour through stomata",
+      "Producing pollen and seeds",
+      "Manufacturing glucose using sunlight",
+      "Anchoring the plant firmly in the soil"
+    ],
+    "answerIndex": 3,
+    "reason": "Roots anchor the plant in the soil and absorb water and dissolved minerals (p. 2)."
+  },
+  {
+    "id": "c7_science_ch1_2_q14",
+    "qNum": 14,
+    "question": "Which of the following parts does NOT belong to the shoot system of a plant?",
+    "options": [
+      "Buds and flowers",
+      "Stem",
+      "Root hairs",
+      "Leaves"
+    ],
+    "answerIndex": 2,
+    "reason": "The shoot system includes stem, leaves, buds, flowers, and fruits; root hairs belong to the root system (p. 2)."
+  },
+  {
+    "id": "c7_science_ch1_2_q15",
+    "qNum": 15,
+    "question": "What are roots that grow above the ground—such as those of a Banyan tree that mature into thick woody trunks—called?",
+    "options": [
+      "Fibrous roots",
+      "Aerial roots",
+      "Storage tubers",
+      "Taproot nodules"
+    ],
+    "answerIndex": 1,
+    "reason": "DO YOU KNOW? (p. 3): Aerial roots grow above ground and in Banyan mature into woody trunks."
+  },
+  {
+    "id": "c7_science_ch1_2_q16",
+    "qNum": 16,
+    "question": "The root system which can get water from deep underground sources is:",
+    "options": [
+      "Fibrous roots",
+      "Tap roots",
+      "Storage roots",
+      "Root nodules"
+    ],
+    "answerIndex": 1,
+    "reason": "Taproots grow a single main primary root deep downward to reach deep underground water (pp. 2, 11)."
+  },
+  {
+    "id": "c7_science_ch1_2_q17",
+    "qNum": 17,
+    "question": "A root system consisting of one thick main primary root growing straight downward with smaller secondary and tertiary branches is a:",
+    "options": [
+      "Herbaceous system",
+      "Fibrous root system",
+      "Aerial root system",
+      "Taproot system"
+    ],
+    "answerIndex": 3,
+    "reason": "Taproots consist of one main primary root plus secondary and tertiary side roots (p. 2, Fig. 1.3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q18",
+    "qNum": 18,
+    "question": "A root system made of many thin, thread-like roots spreading out from the base of the stem with no single main root is a:",
+    "options": [
+      "Taproot system",
+      "Primary root system",
+      "Fibrous root system",
+      "Woody trunk system"
+    ],
+    "answerIndex": 2,
+    "reason": "Fibrous roots are thread-like roots growing directly from the base of the stem (p. 3, Fig. 1.4)."
+  },
+  {
+    "id": "c7_science_ch1_2_q19",
+    "qNum": 19,
+    "question": "Which pair of plants is given in the textbook as having fibrous roots?",
+    "options": [
+      "Grasses and wheat",
+      "Banyan and cactus",
+      "Mango and rose",
+      "Trees and woody shrubs"
+    ],
+    "answerIndex": 0,
+    "reason": "Grasses and wheat have thread-like fibrous roots spreading near the soil surface (p. 3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q20",
+    "qNum": 20,
+    "question": "Large trees and shrubs typically possess which type of root system for strong anchorage and deep water uptake?",
+    "options": [
+      "Taproot system",
+      "Unbranched hairless roots",
+      "Fibrous root system",
+      "Floating root system"
+    ],
+    "answerIndex": 0,
+    "reason": "Trees and shrubs generally have deep taproot systems (p. 2)."
+  },
+  {
+    "id": "c7_science_ch1_2_q21",
+    "qNum": 21,
+    "question": "In a taproot system, the smaller branches that grow directly off the primary root are called:",
+    "options": [
+      "Fibrous roots",
+      "Aerial roots",
+      "Vascular rings",
+      "Secondary roots"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 1.3 (p. 2) labels the main root as primary root, its branches as secondary roots, and finer branches as tertiary roots."
+  },
+  {
+    "id": "c7_science_ch1_2_q22",
+    "qNum": 22,
+    "question": "During a prolonged dry season when surface soil dries out completely, which plant is most likely to survive by drawing deep groundwater?",
+    "options": [
+      "A wheat seedling with surface roots",
+      "A plant whose root hairs were removed",
+      "A tree with a deep taproot",
+      "A grass with shallow fibrous roots"
+    ],
+    "answerIndex": 2,
+    "reason": "Deep taproots penetrate far underground to access deeper water reserves (pp. 2, 11)."
+  },
+  {
+    "id": "c7_science_ch1_2_q23",
+    "qNum": 23,
+    "question": "Why are fibrous roots like those of grass especially effective at preventing topsoil erosion?",
+    "options": [
+      "They perform photosynthesis underground",
+      "Their dense mat of thread-like roots spreads widely and binds surface soil particles",
+      "They grow a single thick pole straight down 20 metres",
+      "They have no epidermis or cortex"
+    ],
+    "answerIndex": 1,
+    "reason": "Thread-like fibrous roots form a dense surface network from the stem base that holds topsoil together (p. 3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q24",
+    "qNum": 24,
+    "question": "In Fig. 1.3 of a taproot, the finest branches growing off the secondary roots are called:",
+    "options": [
+      "Tertiary roots",
+      "Primary roots",
+      "Aerial roots",
+      "Midribs"
+    ],
+    "answerIndex": 0,
+    "reason": "Taproot branching progresses from primary root → secondary roots → tertiary roots (p. 2)."
+  },
+  {
+    "id": "c7_science_ch1_2_q25",
+    "qNum": 25,
+    "question": "From which exact part of the plant do fibrous roots grow?",
+    "options": [
+      "The lower surface of leaves",
+      "The upper branches of the shoot",
+      "The tip of a single deep primary root",
+      "The base of the stem"
+    ],
+    "answerIndex": 3,
+    "reason": "Fibrous roots are thread-like roots arising directly from the base of the stem (p. 3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q26",
+    "qNum": 26,
+    "question": "How do the aerial roots of a Banyan tree help the tree spread over a very wide area?",
+    "options": [
+      "They dissolve into compost fertilizer",
+      "They detach and float away on wind currents",
+      "They grow downward from branches and mature into thick woody supporting trunks",
+      "They turn into green leaves for extra photosynthesis"
+    ],
+    "answerIndex": 2,
+    "reason": "Banyan aerial roots grow above ground and mature into thick woody trunks supporting the spreading canopy (p. 3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q27",
+    "qNum": 27,
+    "question": "Which feature is NOT characteristic of a fibrous root system?",
+    "options": [
+      "Thin, thread-like appearance",
+      "A single dominant primary root penetrating deep underground",
+      "Growth from the base of the stem",
+      "Presence in grasses and wheat"
+    ],
+    "answerIndex": 1,
+    "reason": "A single dominant deep primary root defines a taproot, not a fibrous root system (pp. 2–3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q28",
+    "qNum": 28,
+    "question": "A farmer pulls up a wheat plant and sees dozens of thin, equally sized roots radiating from the stem base. This plant has:",
+    "options": [
+      "Fibrous roots",
+      "Aerial trunks",
+      "Woody pith roots",
+      "A taproot"
+    ],
+    "answerIndex": 0,
+    "reason": "Wheat is a textbook example of a fibrous root system (p. 3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q29",
+    "qNum": 29,
+    "question": "Which statement accurately contrasts taproots and fibrous roots?",
+    "options": [
+      "Only fibrous roots absorb minerals by diffusion",
+      "Fibrous roots are always woody, while taproots are always green",
+      "Taproots lack vascular bundles, while fibrous roots contain them",
+      "Taproots reach deeper underground water, while fibrous roots spread thinly from the stem base"
+    ],
+    "answerIndex": 3,
+    "reason": "Both root types have vascular bundles and absorb water/minerals, but differ in branching depth and origin (pp. 2–3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q30",
+    "qNum": 30,
+    "question": "In the internal structure of a plant stem, the central region used for storage is called the:",
+    "options": [
+      "Cuticle",
+      "Mesophyll",
+      "Pith",
+      "Root hair"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim ETEA CT Peshawar 2025 #68 match: pith sits in the center of the stem for storage (p. 3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q31",
+    "qNum": 31,
+    "question": "Where are the vascular bundles arranged inside a plant stem?",
+    "options": [
+      "On the outer surface of the cuticle",
+      "Just beneath the epidermis",
+      "Inside the central pith cavity",
+      "Fused into one solid core at the very center"
+    ],
+    "answerIndex": 1,
+    "reason": "In stems, vascular bundles are arranged in a ring just beneath the epidermis, surrounding the central pith (p. 3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q32",
+    "qNum": 32,
+    "question": "Stems are classified into which two main types based on hardness and flexibility?",
+    "options": [
+      "Herbaceous stems and woody stems",
+      "Epidermal stems and cortical stems",
+      "Tap stems and fibrous stems",
+      "Aerobic stems and anaerobic stems"
+    ],
+    "answerIndex": 0,
+    "reason": "Plants have either soft, green, flexible herbaceous stems or hard, strong woody stems (p. 3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q33",
+    "qNum": 33,
+    "question": "Daisies, grasses, and cereals all possess which type of stem?",
+    "options": [
+      "Woody (hard and strong)",
+      "Aerial woody trunks",
+      "Subterranean tap stems",
+      "Herbaceous (green and flexible)"
+    ],
+    "answerIndex": 3,
+    "reason": "Textbook examples of herbaceous stems are daisies, grass, and cereals (p. 3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q34",
+    "qNum": 34,
+    "question": "How is the stem of a desert Cactus adapted to survive in dry habitats?",
+    "options": [
+      "Its stem grows deep underground as a taproot",
+      "Its stem lacks epidermis so water evaporates faster",
+      "Its thick green stem stores water and performs photosynthesis",
+      "Its thin woody stem drops all chlorophyll"
+    ],
+    "answerIndex": 2,
+    "reason": "DO YOU KNOW? (p. 4) & ETEA PST CBT C7: Cactus thick stems store water and are green to perform photosynthesis."
+  },
+  {
+    "id": "c7_science_ch1_2_q35",
+    "qNum": 35,
+    "question": "What are the two main functions of a plant stem?",
+    "options": [
+      "Clotting sap and fighting germs",
+      "Supporting the plant and transporting substances between roots and leaves",
+      "Anchoring in soil and absorbing nitrates by diffusion",
+      "Producing oxygen at night and absorbing glucose"
+    ],
+    "answerIndex": 1,
+    "reason": "The stem supports leaves/flowers/fruits and transports water, minerals, and food (p. 3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q36",
+    "qNum": 36,
+    "question": "Which structural difference correctly distinguishes a stem cross-section from a root cross-section?",
+    "options": [
+      "A stem has a central pith with vascular bundles beneath the epidermis, whereas a root has a central vascular bundle",
+      "A root has a central pith, whereas a stem has root hairs",
+      "Both root and stem have vascular bundles only on the outside of the epidermis",
+      "Stems contain only phloem, whereas roots contain only xylem"
+    ],
+    "answerIndex": 0,
+    "reason": "Stems have pith at the center and vascular bundles just beneath the epidermis; roots have central vascular bundles (pp. 2–3, 13)."
+  },
+  {
+    "id": "c7_science_ch1_2_q37",
+    "qNum": 37,
+    "question": "Which parts together make up the shoot system of a plant?",
+    "options": [
+      "Root hairs, root cap, and cortex",
+      "Soil, compost, and sand",
+      "Primary, secondary, and tertiary roots",
+      "Stem, leaves, buds, flowers, and fruits"
+    ],
+    "answerIndex": 3,
+    "reason": "The shoot system consists of the above-ground stem, leaves, buds, flowers, and fruits (pp. 2–3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q38",
+    "qNum": 38,
+    "question": "According to the textbook's 'Interesting Facts' box, where is the largest tree in Pakistan (a Banyan tree covering about 3 acres) located?",
+    "options": [
+      "Karachi",
+      "Peshawar",
+      "Sargodha",
+      "Quetta"
+    ],
+    "answerIndex": 2,
+    "reason": "INTERESTING FACTS (p. 4): Sargodha has the largest tree in Pakistan — a Banyan tree with over 1,000 roots covering ~3 acres."
+  },
+  {
+    "id": "c7_science_ch1_2_q39",
+    "qNum": 39,
+    "question": "Approximately how many roots does the famous giant Banyan tree in Sargodha have?",
+    "options": [
+      "About 50 roots",
+      "Over 1,000 roots",
+      "Exactly 100 roots",
+      "Fewer than 20 roots"
+    ],
+    "answerIndex": 1,
+    "reason": "INTERESTING FACTS (p. 4): The Sargodha Banyan tree has over 1,000 roots and covers ~3 acres."
+  },
+  {
+    "id": "c7_science_ch1_2_q40",
+    "qNum": 40,
+    "question": "Trees and shrubs have which type of stem?",
+    "options": [
+      "Hard and strong woody stems",
+      "Non-vascular spongy stems",
+      "Hollow chlorophyll-free stems",
+      "Soft and flexible herbaceous stems"
+    ],
+    "answerIndex": 0,
+    "reason": "Trees and shrubs have hard, strong woody stems (p. 3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q41",
+    "qNum": 41,
+    "question": "What is the primary role of the pith located at the center of a stem?",
+    "options": [
+      "Root anchorage",
+      "Photosynthesis",
+      "Water evaporation",
+      "Storage"
+    ],
+    "answerIndex": 3,
+    "reason": "The textbook explicitly states that pith is in the center of the stem for storage (p. 3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q42",
+    "qNum": 42,
+    "question": "Why can a desert cactus still make food by photosynthesis even though it lacks broad green leaves?",
+    "options": [
+      "Its roots absorb glucose directly from desert sand",
+      "It converts moonlight into proteins without chlorophyll",
+      "Its thick green stem contains chlorophyll and performs photosynthesis",
+      "Its spines absorb carbon dioxide to make water"
+    ],
+    "answerIndex": 2,
+    "reason": "Cactus stems are green and perform photosynthesis in addition to storing water (p. 4)."
+  },
+  {
+    "id": "c7_science_ch1_2_q43",
+    "qNum": 43,
+    "question": "Which of the following pairs correctly matches stem type with a textbook example?",
+    "options": [
+      "Herbaceous — shrubs; Woody — grass",
+      "Herbaceous — cereals; Woody — trees",
+      "Herbaceous — Banyan trunk; Woody — wheat",
+      "Herbaceous — trees; Woody — daisies"
+    ],
+    "answerIndex": 1,
+    "reason": "Cereals, grasses, and daisies have herbaceous stems; trees and shrubs have woody stems (p. 3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q44",
+    "qNum": 44,
+    "question": "Which layer forms the outermost protective boundary of a stem, just outside the vascular bundles?",
+    "options": [
+      "Epidermis",
+      "Guard cell layer",
+      "Pith",
+      "Mesophyll"
+    ],
+    "answerIndex": 0,
+    "reason": "In stems, the epidermis is the outermost layer and vascular bundles lie just beneath it (p. 3)."
+  },
+  {
+    "id": "c7_science_ch1_2_q45",
+    "qNum": 45,
+    "question": "The statement 'Stomata are present along the margins of leaves' is:",
+    "options": [
+      "True, because guard cells only grow along the sharp edges",
+      "True, because the midrib is located on the leaf margin",
+      "False, because stomata are found only inside the stem pith",
+      "False, because stomata are tiny holes on the leaf surfaces (mostly the lower surface)"
+    ],
+    "answerIndex": 3,
+    "reason": "Stomata are tiny openings in the leaf epidermis (especially abundant on the lower surface), not along margins (pp. 4, 7, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q46",
+    "qNum": 46,
+    "question": "In which internal tissue of a leaf does photosynthesis primarily take place?",
+    "options": [
+      "Xylem",
+      "Pith",
+      "Mesophyll",
+      "Cuticle"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim ETEA CT Mardan 2022 #20 & PST #198 match: photosynthesis occurs in the mesophyll of leaves (p. 4)."
+  },
+  {
+    "id": "c7_science_ch1_2_q47",
+    "qNum": 47,
+    "question": "What would most likely happen if the waxy cuticle layer of a leaf were removed?",
+    "options": [
+      "The roots would stop absorbing minerals by diffusion",
+      "The leaf would lose excessive water by evaporation",
+      "The leaf would immediately produce twice as much chlorophyll",
+      "The stem would turn from woody to herbaceous"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim ETEA CT Malakand 2025 #86/#89 match: the cuticle is a waterproof covering that prevents excess water loss (p. 4)."
+  },
+  {
+    "id": "c7_science_ch1_2_q48",
+    "qNum": 48,
+    "question": "What are the two main external parts of a typical leaf?",
+    "options": [
+      "Leaf blade and leaf stalk",
+      "Cortex and pith",
+      "Primary root and secondary root",
+      "Xylem and guard cell"
+    ],
+    "answerIndex": 0,
+    "reason": "A leaf has two main external parts: the flat green leaf blade and the leaf stalk (p. 4)."
+  },
+  {
+    "id": "c7_science_ch1_2_q49",
+    "qNum": 49,
+    "question": "Each tiny pore (stoma) on a leaf epidermis is surrounded by a pair of:",
+    "options": [
+      "Xylem vessels",
+      "Mesophyll veins",
+      "Root hairs",
+      "Guard cells"
+    ],
+    "answerIndex": 3,
+    "reason": "Each stoma is flanked by a pair of guard cells that control its opening and closing (p. 4)."
+  },
+  {
+    "id": "c7_science_ch1_2_q50",
+    "qNum": 50,
+    "question": "Under normal well-watered conditions, when are stomata open and when are they closed?",
+    "options": [
+      "Permanently closed except during rain",
+      "Closed during daytime and open at night",
+      "Open during daytime and closed at night",
+      "Permanently open 24 hours a day"
+    ],
+    "answerIndex": 2,
+    "reason": "Guard cells normally open stomata in daytime for gas exchange and close them at night (p. 4)."
+  },
+  {
+    "id": "c7_science_ch1_2_q51",
+    "qNum": 51,
+    "question": "What is the central line running down the middle of a leaf blade, which is an extension of the leaf stalk?",
+    "options": [
+      "Cuticle",
+      "Midrib",
+      "Stoma",
+      "Cortex"
+    ],
+    "answerIndex": 1,
+    "reason": "The midrib is the central extension of the leaf stalk running through the leaf blade, branching into veins (p. 4)."
+  },
+  {
+    "id": "c7_science_ch1_2_q52",
+    "qNum": 52,
+    "question": "Where on a typical leaf would a student find the highest concentration of stomata under a microscope?",
+    "options": [
+      "On the lower epidermis (underside of the leaf)",
+      "Inside the waterproof waxy cuticle",
+      "Inside the dead xylem tubes of the stalk",
+      "Along the outer toothed margin only"
+    ],
+    "answerIndex": 0,
+    "reason": "Stomata are located on leaf surfaces, with far more on the lower surface than the upper surface (pp. 4, 7)."
+  },
+  {
+    "id": "c7_science_ch1_2_q53",
+    "qNum": 53,
+    "question": "What do the branching veins inside a leaf blade contain?",
+    "options": [
+      "Root hairs and cortex",
+      "Only dead air spaces",
+      "Only guard cells",
+      "Vascular bundles (xylem and phloem)"
+    ],
+    "answerIndex": 3,
+    "reason": "Leaf veins contain vascular bundles (xylem and phloem) to deliver water and carry away food (p. 4)."
+  },
+  {
+    "id": "c7_science_ch1_2_q54",
+    "qNum": 54,
+    "question": "What is the primary role of the cuticle covering the leaf epidermis?",
+    "options": [
+      "It absorbs carbon dioxide directly into the roots",
+      "It conducts sugar solution down to the stem",
+      "It acts as a waterproof covering to reduce water loss",
+      "It splits glucose to release energy"
+    ],
+    "answerIndex": 2,
+    "reason": "The cuticle is a waterproof waxy covering over the epidermis that reduces unwanted water loss (p. 4)."
+  },
+  {
+    "id": "c7_science_ch1_2_q55",
+    "qNum": 55,
+    "question": "Which two processes rely directly on gases and water vapour passing through stomata?",
+    "options": [
+      "Wood formation and annual ring growth",
+      "Gas exchange (CO₂/O₂) and transpiration",
+      "Compost breakdown by bacteria",
+      "Mineral uptake from soil and root anchorage"
+    ],
+    "answerIndex": 1,
+    "reason": "Stomata allow CO₂/O₂ exchange for photosynthesis/respiration and release water vapour during transpiration (pp. 4–5)."
+  },
+  {
+    "id": "c7_science_ch1_2_q56",
+    "qNum": 56,
+    "question": "Which of the following is NOT part of the internal structure of a leaf?",
+    "options": [
+      "Root hairs",
+      "Cuticle",
+      "Epidermis",
+      "Mesophyll"
+    ],
+    "answerIndex": 0,
+    "reason": "Leaves have cuticle, epidermis, mesophyll, veins, and stomata; root hairs belong only to roots (pp. 2, 4)."
+  },
+  {
+    "id": "c7_science_ch1_2_q57",
+    "qNum": 57,
+    "question": "Why is the leaf blade described as the 'flat green portion' of the leaf?",
+    "options": [
+      "It needs to be flat to anchor the plant in soil",
+      "It stores water inside a thick central pith",
+      "It blocks all light from entering the epidermis",
+      "Its flat shape exposes maximum chlorophyll-rich mesophyll to sunlight"
+    ],
+    "answerIndex": 3,
+    "reason": "The flat green leaf blade maximizes surface area for light absorption by mesophyll cells (pp. 4, 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q58",
+    "qNum": 58,
+    "question": "How do the midrib and veins support the leaf blade structurally and functionally?",
+    "options": [
+      "They replace the epidermis as a waterproof wax",
+      "They close stomata at night",
+      "They hold the blade flat to light and carry water in / food out through vascular bundles",
+      "They trap insects for mineral nitrogen"
+    ],
+    "answerIndex": 2,
+    "reason": "The midrib and veins form a structural skeleton containing vascular bundles (xylem + phloem) (pp. 4, 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q59",
+    "qNum": 59,
+    "question": "Which structure attaches the leaf blade to the stem?",
+    "options": [
+      "Cortex",
+      "Leaf stalk",
+      "Cuticle",
+      "Guard cell"
+    ],
+    "answerIndex": 1,
+    "reason": "The leaf stalk connects the leaf blade to the stem and continues into the blade as the midrib (p. 4)."
+  },
+  {
+    "id": "c7_science_ch1_2_q60",
+    "qNum": 60,
+    "question": "Vascular bundles are present in every part of the plant. They are made up of:",
+    "options": [
+      "Xylem only",
+      "Phloem only",
+      "Xylem and phloem",
+      "Xylem, phloem and root hair cells"
+    ],
+    "answerIndex": 2,
+    "reason": "Vascular bundles throughout roots, stems, and leaves consist of xylem and phloem (pp. 5, 11)."
+  },
+  {
+    "id": "c7_science_ch1_2_q61",
+    "qNum": 61,
+    "question": "The statement 'Xylem is dead tissue while phloem is living tissue' is:",
+    "options": [
+      "False, xylem is living while phloem is dead",
+      "False, both xylem and phloem are living tissues",
+      "False, both xylem and phloem are dead tissues",
+      "True"
+    ],
+    "answerIndex": 3,
+    "reason": "Xylem is dead thick-walled tissue; phloem is living tissue (pp. 5, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q62",
+    "qNum": 62,
+    "question": "How does the direction of transport in xylem differ from that in phloem?",
+    "options": [
+      "Phloem carries water upward, whereas xylem carries sugar sideways",
+      "Xylem carries food downward only, whereas phloem carries water upward only",
+      "Xylem carries water and minerals upward only, whereas phloem carries food up and down at the same time",
+      "Both xylem and phloem carry water only downward"
+    ],
+    "answerIndex": 2,
+    "reason": "Xylem moves water/minerals upward from roots to leaves; phloem moves food (sugar solution) up and down simultaneously (p. 5)."
+  },
+  {
+    "id": "c7_science_ch1_2_q63",
+    "qNum": 63,
+    "question": "When a white flower twig is placed in a glass of coloured water (Try it out, p. 5), its petals turn coloured. What does this prove?",
+    "options": [
+      "Phloem carries dry minerals downward into the glass",
+      "Xylem vessels transport water upward through the stem to the flower",
+      "Stomata absorb dye directly from the air",
+      "Root hairs are required for petals to change colour"
+    ],
+    "answerIndex": 1,
+    "reason": "Coloured water rises through xylem tubes in the stem into the petals, proving upward water transport (p. 5)."
+  },
+  {
+    "id": "c7_science_ch1_2_q64",
+    "qNum": 64,
+    "question": "Which plant tissue conducts water and dissolved minerals from the roots up to the leaves?",
+    "options": [
+      "Xylem",
+      "Mesophyll",
+      "Cuticle",
+      "Phloem"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim ETEA DM 2022 #112 match: xylem transports water and dissolved minerals from roots to leaves (p. 5)."
+  },
+  {
+    "id": "c7_science_ch1_2_q65",
+    "qNum": 65,
+    "question": "Which plant tissue transports prepared food (sugar solution) from the leaves to all other parts of the plant?",
+    "options": [
+      "Cortex",
+      "Xylem",
+      "Epidermis",
+      "Phloem"
+    ],
+    "answerIndex": 3,
+    "reason": "Phloem is living vascular tissue that transports sugar solution from leaves to all plant parts (p. 5)."
+  },
+  {
+    "id": "c7_science_ch1_2_q66",
+    "qNum": 66,
+    "question": "In a tree trunk, which thick-walled dead vascular tissue forms wood and annual rings?",
+    "options": [
+      "Phloem",
+      "Mesophyll",
+      "Xylem",
+      "Pith"
+    ],
+    "answerIndex": 2,
+    "reason": "Xylem has thick, strong dead walls that support the plant and form wood and annual rings in tree trunks (p. 5)."
+  },
+  {
+    "id": "c7_science_ch1_2_q67",
+    "qNum": 67,
+    "question": "In what form does phloem transport food made in the leaves?",
+    "options": [
+      "Pure oxygen gas",
+      "Sugar solution",
+      "Liquid chlorophyll",
+      "Solid starch grains"
+    ],
+    "answerIndex": 1,
+    "reason": "Phloem transports prepared food as a sugar solution both up and down the plant (p. 5)."
+  },
+  {
+    "id": "c7_science_ch1_2_q68",
+    "qNum": 68,
+    "question": "Which structure is NOT a component of a plant's vascular bundle?",
+    "options": [
+      "Root hair cell",
+      "Water-conducting tube",
+      "Xylem",
+      "Phloem"
+    ],
+    "answerIndex": 0,
+    "reason": "Vascular bundles consist solely of xylem and phloem; root hair cells are epidermal cells (pp. 2, 5, 11)."
+  },
+  {
+    "id": "c7_science_ch1_2_q69",
+    "qNum": 69,
+    "question": "Why is xylem able to provide strong mechanical support to tall trees in addition to conducting water?",
+    "options": [
+      "Xylem is filled with living guard cells that inflate",
+      "Xylem is coated with waxy cuticle on the inside",
+      "Xylem contains flexible herbaceous pith",
+      "Xylem consists of dead cells with thick, strong walls that form wood"
+    ],
+    "answerIndex": 3,
+    "reason": "Dead xylem vessels have thick strong walls that form woody support and annual rings (p. 5)."
+  },
+  {
+    "id": "c7_science_ch1_2_q70",
+    "qNum": 70,
+    "question": "If a ring of phloem (bark) is damaged around a stem while the inner xylem stays intact, which process is disrupted first?",
+    "options": [
+      "Absorption of sunlight by chloroplasts",
+      "Opening of stomata in daytime",
+      "Transport of sugar solution from leaves to roots",
+      "Upward flow of water from roots to leaves"
+    ],
+    "answerIndex": 2,
+    "reason": "Phloem transports food (sugar solution) from leaves; intact xylem still carries water upward (p. 5)."
+  },
+  {
+    "id": "c7_science_ch1_2_q71",
+    "qNum": 71,
+    "question": "In the coloured-water flower experiment, if you slice the stem crosswise afterward, which tissue will be stained by the dye?",
+    "options": [
+      "Only the stomata",
+      "Xylem inside the vascular bundles",
+      "Only the outer cuticle",
+      "Only the central pith"
+    ],
+    "answerIndex": 1,
+    "reason": "The coloured water travels specifically inside xylem vessels of the vascular bundles (p. 5)."
+  },
+  {
+    "id": "c7_science_ch1_2_q72",
+    "qNum": 72,
+    "question": "Why can a botanist estimate the age of a felled tree by counting rings in its trunk?",
+    "options": [
+      "Each year, thick-walled dead xylem forms a new annual ring of wood",
+      "Phloem forms a solid stone ring every winter",
+      "The pith doubles in colour every month",
+      "Root hairs turn into rings around the bark"
+    ],
+    "answerIndex": 0,
+    "reason": "Xylem forms wood and annual rings in tree trunks (p. 5)."
+  },
+  {
+    "id": "c7_science_ch1_2_q73",
+    "qNum": 73,
+    "question": "Which row correctly matches tissue, living status, and substance transported?",
+    "options": [
+      "Xylem — dead — oxygen; Phloem — dead — carbon dioxide",
+      "Xylem — living — water; Phloem — living — minerals only",
+      "Xylem — living — food; Phloem — dead — water & minerals",
+      "Xylem — dead — water & minerals; Phloem — living — food (sugar solution)"
+    ],
+    "answerIndex": 3,
+    "reason": "Xylem is dead (water & dissolved minerals upward); phloem is living (sugar solution up and down) (p. 5)."
+  },
+  {
+    "id": "c7_science_ch1_2_q74",
+    "qNum": 74,
+    "question": "Why must phloem be able to transport food both upward and downward at the same time?",
+    "options": [
+      "Dead wood requires sugar to stay rigid",
+      "Water must evaporate downward through roots",
+      "Growing buds/flowers above and roots/storage organs below both need sugar from leaves",
+      "Oxygen must be pumped into soil"
+    ],
+    "answerIndex": 2,
+    "reason": "Phloem distributes sugar solution from leaves simultaneously up to shoots/flowers and down to roots (p. 5)."
+  },
+  {
+    "id": "c7_science_ch1_2_q75",
+    "qNum": 75,
+    "question": "If water available to plants become less, then stomata are closed even at daytime. This protects plants from:",
+    "options": [
+      "Photosynthesis",
+      "Respiration",
+      "Wilting",
+      "Transport of water"
+    ],
+    "answerIndex": 2,
+    "reason": "Closing stomata reduces transpiration when soil water is scarce, preventing excessive water loss and wilting (pp. 6, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q76",
+    "qNum": 76,
+    "question": "Two clear polythene bags are tied over two branches of a plant: one leafy branch and one leafless branch. After a few hours in sunlight, water droplets appear inside the bag on the leafy branch only. What does this demonstrate?",
+    "options": [
+      "Water is lost as vapour through the leaves by transpiration",
+      "Polythene bags generate water from oxygen",
+      "Roots pump liquid water directly onto the outside of stems",
+      "Stem bark produces water droplets without leaves"
+    ],
+    "answerIndex": 0,
+    "reason": "Try it out (p. 6): Droplets condense inside the bag covering the leafy branch, proving transpiration occurs via leaves."
+  },
+  {
+    "id": "c7_science_ch1_2_q77",
+    "qNum": 77,
+    "question": "The loss of water in the form of vapour from the stomata of plant leaves is called:",
+    "options": [
+      "Diffusion",
+      "Transpiration",
+      "Respiration",
+      "Photosynthesis"
+    ],
+    "answerIndex": 1,
+    "reason": "Transpiration is the loss of water from stomata in leaves (p. 5)."
+  },
+  {
+    "id": "c7_science_ch1_2_q78",
+    "qNum": 78,
+    "question": "What is the main upward force that pulls water from the roots through the xylem all the way to the top of tall trees?",
+    "options": [
+      "Gravity",
+      "Phloem pressure",
+      "Transpiration pull",
+      "Root hair contraction"
+    ],
+    "answerIndex": 2,
+    "reason": "Water evaporating from leaves creates a suction force called transpiration pull (p. 5)."
+  },
+  {
+    "id": "c7_science_ch1_2_q79",
+    "qNum": 79,
+    "question": "When does a plant begin to wilt?",
+    "options": [
+      "When stomata close at night in moist soil",
+      "When water loss by transpiration exceeds water intake by the roots",
+      "When magnesium is added to compost",
+      "When water intake by roots exceeds water loss"
+    ],
+    "answerIndex": 1,
+    "reason": "Wilting occurs on hot, dry, sunny days when transpiration loses water faster than roots can absorb it (p. 6, Fig. 1.10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q80",
+    "qNum": 80,
+    "question": "Which five environmental factors are listed in Unit 1 as affecting the rate of transpiration?",
+    "options": [
+      "Light intensity, temperature, humidity, wind, and water supply",
+      "Stem height, flower colour, seed size, bark thickness, and age",
+      "Gravity, magnetism, sound, pressure, and soil colour",
+      "Nitrogen, argon, neon, helium, and ozone"
+    ],
+    "answerIndex": 0,
+    "reason": "Section 1.6 (p. 6) lists light intensity, temperature, humidity, wind, and water supply."
+  },
+  {
+    "id": "c7_science_ch1_2_q81",
+    "qNum": 81,
+    "question": "How does high atmospheric humidity affect the rate of transpiration?",
+    "options": [
+      "It increases transpiration rapidly",
+      "It stops roots from absorbing nitrates",
+      "It turns dry cobalt chloride paper blue",
+      "It decreases transpiration because the air is already moist"
+    ],
+    "answerIndex": 3,
+    "reason": "High humidity (moist air) lowers the water-vapour gradient, decreasing transpiration (pp. 6, 14)."
+  },
+  {
+    "id": "c7_science_ch1_2_q82",
+    "qNum": 82,
+    "question": "On a scorching dry afternoon, a potted plant's guard cells close its stomata. What is the immediate trade-off of this survival response?",
+    "options": [
+      "Respiration stops completely inside mitochondria",
+      "Xylem turns into living phloem",
+      "Water loss is reduced to prevent wilting, though CO₂ entry for photosynthesis also slows",
+      "Transpiration pull speeds up dramatically"
+    ],
+    "answerIndex": 2,
+    "reason": "Closing stomata prevents wilting by cutting water loss, while temporarily restricting CO₂ intake (pp. 6, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q83",
+    "qNum": 83,
+    "question": "Besides pulling water upward, how else does transpiration benefit a plant on a hot sunny day?",
+    "options": [
+      "It thickens the woody bark",
+      "Evaporation of water cools the plant leaves",
+      "It turns glucose back into carbon dioxide",
+      "It increases soil salinity around root hairs"
+    ],
+    "answerIndex": 1,
+    "reason": "Transpiration pulls water and minerals upward and provides a cooling effect as water evaporates (pp. 5–6)."
+  },
+  {
+    "id": "c7_science_ch1_2_q84",
+    "qNum": 84,
+    "question": "How does an increase in wind speed (moving air) affect the rate of transpiration?",
+    "options": [
+      "It increases transpiration by blowing away humid air around the leaf",
+      "It decreases transpiration by closing all stomata",
+      "It has zero effect on transpiration",
+      "It reverses xylem flow downward"
+    ],
+    "answerIndex": 0,
+    "reason": "Moving air removes moisture from the leaf surface, increasing transpiration (pp. 6, 14)."
+  },
+  {
+    "id": "c7_science_ch1_2_q85",
+    "qNum": 85,
+    "question": "How does higher light intensity affect transpiration?",
+    "options": [
+      "It stops xylem transport completely",
+      "It makes air humidity reach 100%",
+      "It decreases transpiration because chlorophyll absorbs water",
+      "It increases transpiration because light stimulates stomata to open"
+    ],
+    "answerIndex": 3,
+    "reason": "Bright light opens stomata for photosynthesis, increasing water vapour loss by transpiration (pp. 6, 14)."
+  },
+  {
+    "id": "c7_science_ch1_2_q86",
+    "qNum": 86,
+    "question": "How does higher temperature affect the rate of transpiration?",
+    "options": [
+      "It converts xylem into pith",
+      "It decreases transpiration because stomata freeze shut",
+      "It increases transpiration because water evaporates faster in warm air",
+      "It stops diffusion in root hairs"
+    ],
+    "answerIndex": 2,
+    "reason": "Warm air speeds up evaporation from leaf cells, increasing transpiration rate (pp. 6, 14)."
+  },
+  {
+    "id": "c7_science_ch1_2_q87",
+    "qNum": 87,
+    "question": "Why does a wilted potted plant usually recover and stand upright again shortly after being watered?",
+    "options": [
+      "Water dissolves the waxy cuticle",
+      "Roots absorb water to restore cell firmness once water intake exceeds water loss",
+      "Water turns phloem into rigid dead wood",
+      "Water stops cellular respiration"
+    ],
+    "answerIndex": 1,
+    "reason": "Restoring soil water allows intake to exceed transpiration loss, reversing wilting (p. 6)."
+  },
+  {
+    "id": "c7_science_ch1_2_q88",
+    "qNum": 88,
+    "question": "Which condition will NOT increase the rate of transpiration?",
+    "options": [
+      "High humidity (moist air)",
+      "Moving air (wind)",
+      "Warm temperature",
+      "Bright sunlight"
+    ],
+    "answerIndex": 0,
+    "reason": "Moist air (high humidity) slows evaporation and decreases transpiration (pp. 6, 14)."
+  },
+  {
+    "id": "c7_science_ch1_2_q89",
+    "qNum": 89,
+    "question": "In which combination of weather conditions will a plant transpire the FASTEST?",
+    "options": [
+      "Dark room with saturated air",
+      "Cold, humid, dark, and still night with dry soil",
+      "Cool, rainy, windless afternoon",
+      "Hot, dry, sunny, and windy day with moist soil"
+    ],
+    "answerIndex": 3,
+    "reason": "Warm, dry, bright, windy air with ample soil water maximizes every transpiration factor (pp. 6, 14)."
+  },
+  {
+    "id": "c7_science_ch1_2_q90",
+    "qNum": 90,
+    "question": "To demonstrate transpiration from leaves in Activity 1.1, which indicator paper is taped to the leaf surfaces?",
+    "options": [
+      "Copper chloride paper",
+      "Litmus paper",
+      "Cobalt chloride paper",
+      "Filter paper"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim ETEA CT2 2025 #55 & CT Hazara 2025 #27 match: cobalt chloride paper demonstrates transpiration (pp. 6–7)."
+  },
+  {
+    "id": "c7_science_ch1_2_q91",
+    "qNum": 91,
+    "question": "In the Exercise E Q2 transpiration table (Darkness 1, Bright light 17, Still air 9, Moving air 21, Dry air 11, Moist air 5, Warm air 16, Cold air 6, Dry soil 2, Moist soil 18 mm/min), under which condition is transpiration FASTEST?",
+    "options": [
+      "Moist soil (18 mm/min)",
+      "Moving air (21 mm/min)",
+      "Warm air (16 mm/min)",
+      "Bright light (17 mm/min)"
+    ],
+    "answerIndex": 1,
+    "reason": "Moving air records the highest rate in the table at 21 mm/min (p. 14)."
+  },
+  {
+    "id": "c7_science_ch1_2_q92",
+    "qNum": 92,
+    "question": "According to the Exercise E Q2 transpiration table, under which condition is transpiration SLOWEST?",
+    "options": [
+      "Darkness (1 mm/min)",
+      "Cold air (6 mm/min)",
+      "Dry soil (2 mm/min)",
+      "Moist air (5 mm/min)"
+    ],
+    "answerIndex": 0,
+    "reason": "Darkness shows the lowest transpiration rate in the table at 1 mm/ min because stomata close in the dark (p. 14)."
+  },
+  {
+    "id": "c7_science_ch1_2_q93",
+    "qNum": 93,
+    "question": "Which list from the Exercise E Q2 table contains ONLY conditions that INCREASE transpiration?",
+    "options": [
+      "Darkness, still air, moist air, cold air, and dry soil",
+      "Bright light, moist air, cold air, and dry soil",
+      "Moving air, darkness, warm air, and still air",
+      "Bright light, moving air, dry air, warm air, and moist soil"
+    ],
+    "answerIndex": 3,
+    "reason": "All five high-rate conditions are bright light (17), moving air (21), dry air (11), warm air (16), and moist soil (18) (p. 14)."
+  },
+  {
+    "id": "c7_science_ch1_2_q94",
+    "qNum": 94,
+    "question": "Which list from the Exercise E Q2 table contains ONLY conditions that DECREASE transpiration?",
+    "options": [
+      "Darkness, moving air, dry air, and moist soil",
+      "Still air, bright light, warm air, and cold air",
+      "Darkness, still air, moist air, cold air, and dry soil",
+      "Bright light, moving air, dry air, warm air, and moist soil"
+    ],
+    "answerIndex": 2,
+    "reason": "The five low-rate conditions are darkness (1), still air (9), moist air (5), cold air (6), and dry soil (2) (p. 14)."
+  },
+  {
+    "id": "c7_science_ch1_2_q95",
+    "qNum": 95,
+    "question": "What colour is dry cobalt chloride paper, and what colour does it turn when exposed to water vapour?",
+    "options": [
+      "White when dry, turning black with water vapour",
+      "Blue when dry, turning pink with water vapour",
+      "Pink when dry, turning blue with water vapour",
+      "Green when dry, turning yellow with water vapour"
+    ],
+    "answerIndex": 1,
+    "reason": "Cobalt chloride paper is blue when dry and turns pink upon absorbing moisture (pp. 6–7)."
+  },
+  {
+    "id": "c7_science_ch1_2_q96",
+    "qNum": 96,
+    "question": "In Activity 1.1, why must the cobalt chloride paper strips be sealed completely onto the leaf with broad scotch tape instead of using pins?",
+    "options": [
+      "Broad tape seals out outside air moisture and avoids piercing/damaging the leaf",
+      "Pins would turn the cobalt chloride paper green",
+      "Scotch tape produces extra water vapour",
+      "Pins cannot hold paper onto a woody stem"
+    ],
+    "answerIndex": 0,
+    "reason": "Sealing completely with broad scotch tape prevents atmospheric moisture from affecting the paper and avoids puncturing the leaf (pp. 6–7)."
+  },
+  {
+    "id": "c7_science_ch1_2_q97",
+    "qNum": 97,
+    "question": "In Activity 1.1, cobalt chloride paper is taped to both the upper and lower surfaces of a leaf. Which strip turns pink FIRST, and why?",
+    "options": [
+      "Both turn pink at the exact same second",
+      "Neither turns pink because the cuticle blocks all pores",
+      "The upper surface strip, because sunlight hits it directly",
+      "The lower surface strip, because the lower epidermis has more stomata"
+    ],
+    "answerIndex": 3,
+    "reason": "The lower leaf surface contains more stomata, releasing water vapour faster so its paper turns pink first (p. 7)."
+  },
+  {
+    "id": "c7_science_ch1_2_q98",
+    "qNum": 98,
+    "question": "Cobalt chloride paper is used in school science experiments to demonstrate which plant process?",
+    "options": [
+      "Mineral diffusion",
+      "Photosynthesis",
+      "Transpiration",
+      "Cellular respiration"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim ETEA CT Hazara 2025 #27 match: cobalt chloride paper demonstrates transpiration (pp. 6–7)."
+  },
+  {
+    "id": "c7_science_ch1_2_q99",
+    "qNum": 99,
+    "question": "In the Exercise E Q2 transpiration table, what unit is used to measure the rate of transpiration?",
+    "options": [
+      "kg/m³",
+      "mm/min",
+      "bpm",
+      "L/hour"
+    ],
+    "answerIndex": 1,
+    "reason": "The table column header records transpiration rate in mm/min (p. 14)."
+  },
+  {
+    "id": "c7_science_ch1_2_q100",
+    "qNum": 100,
+    "question": "From the Exercise E Q2 table (Bright light = 17 mm/min; Darkness = 1 mm/min), by how much does bright light increase the transpiration rate compared to darkness?",
+    "options": [
+      "16 mm/min (17 times higher)",
+      "21 mm/min",
+      "5 mm/min",
+      "8 mm/min (twice as high)"
+    ],
+    "answerIndex": 0,
+    "reason": "17 − 1 = 16 mm/min increase, or 17× the rate in darkness (p. 14)."
+  },
+  {
+    "id": "c7_science_ch1_2_q101",
+    "qNum": 101,
+    "question": "From the Exercise E Q2 table (Moist soil = 18 mm/min; Dry soil = 2 mm/min), how many times faster is transpiration in moist soil than in dry soil?",
+    "options": [
+      "4 times faster",
+      "2 times faster",
+      "16 times faster",
+      "9 times faster"
+    ],
+    "answerIndex": 3,
+    "reason": "18 ÷ 2 = 9 times faster in moist soil than in dry soil (p. 14)."
+  },
+  {
+    "id": "c7_science_ch1_2_q102",
+    "qNum": 102,
+    "question": "If a student accidentally uses pink (moist) cobalt chloride paper at the start of Activity 1.1, what must they do before taping it to the leaf?",
+    "options": [
+      "Soak it in coloured water",
+      "Freeze it in ice",
+      "Dry it thoroughly until it turns blue",
+      "Coat it with compost"
+    ],
+    "answerIndex": 2,
+    "reason": "Cobalt chloride paper must start dry and blue so that moisture from stomata produces a clear blue-to-pink change (p. 6)."
+  },
+  {
+    "id": "c7_science_ch1_2_q103",
+    "qNum": 103,
+    "question": "In the Exercise E Q2 table, moving air gives 21 mm/min while still air gives 9 mm/min. What is the difference caused by air movement?",
+    "options": [
+      "6 mm/min",
+      "12 mm/min",
+      "10 mm/min",
+      "30 mm/min"
+    ],
+    "answerIndex": 1,
+    "reason": "21 − 9 = 12 mm/min increase due to moving air (p. 14)."
+  },
+  {
+    "id": "c7_science_ch1_2_q104",
+    "qNum": 104,
+    "question": "In the Exercise E Q2 table, warm air gives 16 mm/min and cold air gives 6 mm/min. What does this pair prove?",
+    "options": [
+      "Higher temperature increases the rate of transpiration",
+      "Transpiration stops completely in cold air",
+      "Cold air opens stomata wider",
+      "Temperature has no effect on transpiration"
+    ],
+    "answerIndex": 0,
+    "reason": "Warm air (16 mm/min) produces 10 mm/min faster transpiration than cold air (6 mm/min) (p. 14)."
+  },
+  {
+    "id": "c7_science_ch1_2_q105",
+    "qNum": 105,
+    "question": "If the concentration of carbon dioxide increases in the air during daytime the process of",
+    "options": [
+      "photosynthesis will decrease.",
+      "respiration will decrease.",
+      "photosynthesis will increase.",
+      "respiration will increase."
+    ],
+    "answerIndex": 2,
+    "reason": "Carbon dioxide is a raw material for photosynthesis, so increasing daytime CO₂ increases photosynthesis (pp. 7, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q106",
+    "qNum": 106,
+    "question": "The statement 'Plants with variegated (partly non-green) leaves perform photosynthesis slowly because they have maximum chlorophyll' is:",
+    "options": [
+      "True, because too much chlorophyll blocks sunlight",
+      "False, because variegated leaves do not need light",
+      "True, because white patches contain extra chlorophyll",
+      "False, because variegated leaves have LESS chlorophyll than fully green leaves"
+    ],
+    "answerIndex": 3,
+    "reason": "Variegated leaves have non-green patches lacking chlorophyll, so they have less chlorophyll and photosynthesize slower (p. 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q107",
+    "qNum": 107,
+    "question": "Which is the correct word equation for photosynthesis?",
+    "options": [
+      "Glucose + Water → Carbon dioxide + Sunlight",
+      "Carbon dioxide + Water --(sunlight / chlorophyll)--> Glucose + Oxygen",
+      "Glucose + Oxygen → Carbon dioxide + Water + Energy",
+      "Carbon dioxide + Oxygen → Glucose + Water"
+    ],
+    "answerIndex": 1,
+    "reason": "Photosynthesis converts carbon dioxide and water into glucose and oxygen using sunlight and chlorophyll (p. 7; ETEA PST #90)."
+  },
+  {
+    "id": "c7_science_ch1_2_q108",
+    "qNum": 108,
+    "question": "What is the green pigment inside chloroplasts that absorbs light energy for photosynthesis?",
+    "options": [
+      "Chlorophyll",
+      "Haemoglobin",
+      "Cuticle",
+      "Nitrates"
+    ],
+    "answerIndex": 0,
+    "reason": "Chlorophyll is the green pigment located in chloroplasts that traps sunlight (p. 7)."
+  },
+  {
+    "id": "c7_science_ch1_2_q109",
+    "qNum": 109,
+    "question": "In which specific cell organelle does photosynthesis take place?",
+    "options": [
+      "Nucleus",
+      "Ribosome",
+      "Mitochondria",
+      "Chloroplast"
+    ],
+    "answerIndex": 3,
+    "reason": "Photosynthesis takes place inside chloroplasts containing chlorophyll (pp. 7, 10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q110",
+    "qNum": 110,
+    "question": "According to the Teaching Point on p. 7, why is photosynthesis essential for all aerobic life on Earth?",
+    "options": [
+      "It releases lactic acid into the atmosphere",
+      "It is the only source of nitrogen in soil",
+      "It is the only natural source of oxygen gas on Earth",
+      "It removes all water vapour from the oceans"
+    ],
+    "answerIndex": 2,
+    "reason": "Teaching Point (p. 7): Photosynthesis is the only source of oxygen on Earth."
+  },
+  {
+    "id": "c7_science_ch1_2_q111",
+    "qNum": 111,
+    "question": "What are the two raw materials (reactants) used by plants in photosynthesis?",
+    "options": [
+      "Glucose and oxygen",
+      "Carbon dioxide and water",
+      "Oxygen and nitrates",
+      "Lactic acid and water"
+    ],
+    "answerIndex": 1,
+    "reason": "Carbon dioxide (from air via stomata) and water (from soil via roots/ xylem) are the reactants (p. 7)."
+  },
+  {
+    "id": "c7_science_ch1_2_q112",
+    "qNum": 112,
+    "question": "If a greenhouse grower raises carbon dioxide levels at NIGHT when all lights are off, what happens to photosynthesis?",
+    "options": [
+      "Photosynthesis does not occur because sunlight is absent",
+      "Chlorophyll turns into mitochondria",
+      "Oxygen production reaches its peak",
+      "Photosynthesis doubles immediately"
+    ],
+    "answerIndex": 0,
+    "reason": "Photosynthesis requires sunlight in addition to CO₂, water, and chlorophyll; it cannot run in darkness (pp. 7, 10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q113",
+    "qNum": 113,
+    "question": "Why do the white (non-green) patches of a variegated leaf fail to make glucose?",
+    "options": [
+      "They cannot receive water from xylem",
+      "They lack epidermis",
+      "They have too many stomata",
+      "They lack chlorophyll needed to absorb light energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Without chlorophyll, non-green areas cannot trap sunlight for photosynthesis (pp. 7, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q114",
+    "qNum": 114,
+    "question": "What are the two products formed during photosynthesis?",
+    "options": [
+      "Carbon dioxide and water",
+      "Alcohol and lactic acid",
+      "Glucose and oxygen",
+      "Nitrates and magnesium"
+    ],
+    "answerIndex": 2,
+    "reason": "Photosynthesis produces glucose (food) and oxygen gas (p. 7)."
+  },
+  {
+    "id": "c7_science_ch1_2_q115",
+    "qNum": 115,
+    "question": "During photosynthesis, light energy from the Sun is converted into which form of energy stored in glucose?",
+    "options": [
+      "Magnetic energy",
+      "Chemical energy",
+      "Nuclear energy",
+      "Sound energy"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA BPS-15 Batch 1 match: Photosynthesis converts light energy into chemical energy stored in glucose (p. 7)."
+  },
+  {
+    "id": "c7_science_ch1_2_q116",
+    "qNum": 116,
+    "question": "Which of the following factors is NOT necessary for photosynthesis to occur?",
+    "options": [
+      "Oxygen",
+      "Carbon dioxide and water",
+      "Sunlight",
+      "Chlorophyll"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA BPS-15 Batch 5 #88 match: Oxygen is a product, not a requirement, of photosynthesis (p. 7)."
+  },
+  {
+    "id": "c7_science_ch1_2_q117",
+    "qNum": 117,
+    "question": "How does carbon dioxide enter a leaf for photosynthesis?",
+    "options": [
+      "By rising up dead xylem tubes from soil",
+      "By soaking through the waterproof cuticle",
+      "By flowing down phloem from flowers",
+      "By diffusing from the air through open stomata"
+    ],
+    "answerIndex": 3,
+    "reason": "CO₂ enters leaves from the air through stomata (pp. 4, 7–8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q118",
+    "qNum": 118,
+    "question": "How does water reach the mesophyll cells of a leaf for photosynthesis?",
+    "options": [
+      "Carried down by phloem from the flower",
+      "Manufactured by mitochondria during respiration",
+      "Absorbed by root hairs and transported upward through xylem into leaf veins",
+      "Absorbed directly from air through the cuticle"
+    ],
+    "answerIndex": 2,
+    "reason": "Root hairs absorb soil water, and xylem vessels carry it up the stem and leaf veins to mesophyll cells (pp. 2, 5, 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q119",
+    "qNum": 119,
+    "question": "In which parts of a plant does photosynthesis normally take place?",
+    "options": [
+      "Non-green flower petals at night",
+      "Only green parts containing chlorophyll (mainly leaves)",
+      "All cells including underground roots",
+      "Dead woody xylem rings only"
+    ],
+    "answerIndex": 1,
+    "reason": "Photosynthesis occurs only in green parts containing chloroplasts/ chlorophyll, chiefly leaves (pp. 7, 10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q120",
+    "qNum": 120,
+    "question": "Why are leaves broad and flat in shape?",
+    "options": [
+      "To provide a large surface area to absorb maximum sunlight",
+      "To trap soil water directly on top of the blade",
+      "To prevent any carbon dioxide from entering",
+      "To store heavy woody rings"
+    ],
+    "answerIndex": 0,
+    "reason": "A broad, flat leaf blade maximizes surface area for absorbing sunlight (pp. 8, 13)."
+  },
+  {
+    "id": "c7_science_ch1_2_q121",
+    "qNum": 121,
+    "question": "Why is a leaf blade very thin?",
+    "options": [
+      "So water cannot evaporate from stomata",
+      "So mitochondria can leave the cell",
+      "So the leaf has no veins or epidermis",
+      "So sunlight and carbon dioxide can quickly reach all internal mesophyll cells"
+    ],
+    "answerIndex": 3,
+    "reason": "Thinness shortens the diffusion distance for CO₂ and lets light penetrate easily to mesophyll cells (p. 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q122",
+    "qNum": 122,
+    "question": "What is the role of the large air spaces between mesophyll cells inside a leaf?",
+    "options": [
+      "To pump blood through capillaries",
+      "To store solid compost fertilizer",
+      "To allow carbon dioxide and oxygen to diffuse easily to and from cells",
+      "To block light from reaching chloroplasts"
+    ],
+    "answerIndex": 2,
+    "reason": "Large internal air spaces permit rapid diffusion of CO₂ and O₂ inside the leaf (p. 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q123",
+    "qNum": 123,
+    "question": "Why is the upper epidermis of a leaf transparent?",
+    "options": [
+      "To make the leaf invisible to insects",
+      "To allow sunlight to pass straight through to the chlorophyll-rich mesophyll below",
+      "To let water vapour escape freely without stomata",
+      "To store starch grains on the surface"
+    ],
+    "answerIndex": 1,
+    "reason": "A transparent epidermis lets sunlight penetrate into the mesophyll layer for photosynthesis (p. 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q124",
+    "qNum": 124,
+    "question": "How does the dense network of veins inside a leaf assist photosynthesis?",
+    "options": [
+      "Xylem delivers water to every part of the leaf, and phloem carries away the glucose made",
+      "Veins close stomata during bright light",
+      "Veins create air spaces by dissolving mesophyll",
+      "Veins absorb sunlight instead of chlorophyll"
+    ],
+    "answerIndex": 0,
+    "reason": "The vein network supplies water via xylem and exports food via phloem (p. 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q125",
+    "qNum": 125,
+    "question": "Why do leaf mesophyll cells contain a very large number of chloroplasts?",
+    "options": [
+      "To stop transpiration pull",
+      "To increase cellular respiration at night",
+      "To make the leaf heavier and thicker",
+      "To maximize light absorption and the rate of photosynthesis"
+    ],
+    "answerIndex": 3,
+    "reason": "Abundant chloroplasts packed with chlorophyll maximize light capture for photosynthesis (p. 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q126",
+    "qNum": 126,
+    "question": "How does the waxy cuticle on a leaf surface support photosynthesis indirectly?",
+    "options": [
+      "By absorbing carbon dioxide through solid wax",
+      "By producing magnesium inside the epidermis",
+      "By preventing excessive water loss so the leaf stays hydrated and does not wilt",
+      "By blocking sunlight from entering"
+    ],
+    "answerIndex": 2,
+    "reason": "The waterproof waxy cuticle conserves water needed as a reactant and to keep cells turgid (pp. 4, 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q127",
+    "qNum": 127,
+    "question": "Why does a leaf have numerous stomata (especially on its underside)?",
+    "options": [
+      "To form annual rings of wood",
+      "To allow abundant carbon dioxide to enter and oxygen to leave during photosynthesis",
+      "To anchor the leaf to the stem",
+      "To absorb minerals from rainwater"
+    ],
+    "answerIndex": 1,
+    "reason": "Many stomata ensure rapid gas exchange (CO₂ in, O₂ out) for photosynthesis (p. 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q128",
+    "qNum": 128,
+    "question": "Which of the following is NOT one of the leaf adaptations for photosynthesis listed on page 8?",
+    "options": [
+      "Thick, opaque woody epidermis",
+      "Dense network of veins",
+      "Broad and flat blade",
+      "Large internal air spaces"
+    ],
+    "answerIndex": 0,
+    "reason": "Leaves have a thin, transparent epidermis—not a thick opaque woody one (p. 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q129",
+    "qNum": 129,
+    "question": "Which adaptation is correctly paired with its function in photosynthesis?",
+    "options": [
+      "Waxy cuticle — absorbs carbon dioxide",
+      "Air spaces — transport sugar to roots",
+      "Stomata — form dead woody support",
+      "Transparent epidermis — lets sunlight reach mesophyll"
+    ],
+    "answerIndex": 3,
+    "reason": "Transparent epidermis lets light pass through to chlorophyll in the mesophyll (p. 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q130",
+    "qNum": 130,
+    "question": "Which pair correctly matches a leaf feature with its role?",
+    "options": [
+      "Thinness — prevents light from reaching inner cells",
+      "Few chloroplasts — speeds up glucose production",
+      "Large air spaces — easy diffusion of gases inside the leaf",
+      "Broad flat shape — reduces sunlight exposure"
+    ],
+    "answerIndex": 2,
+    "reason": "Large air spaces speed internal diffusion of CO₂ and O₂ between stomata and mesophyll cells (p. 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q131",
+    "qNum": 131,
+    "question": "If a mutant plant developed leaves that were completely opaque (non-transparent) on the upper epidermis, what would happen?",
+    "options": [
+      "Veins would disappear",
+      "Light would fail to reach the mesophyll, sharply reducing photosynthesis",
+      "Transpiration would double",
+      "Nitrates would turn into chlorophyll automatically"
+    ],
+    "answerIndex": 1,
+    "reason": "Sunlight must pass through the transparent upper epidermis to reach chloroplasts in mesophyll (p. 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q132",
+    "qNum": 132,
+    "question": "If a leaf had no internal air spaces and its mesophyll cells were packed solidly with zero gaps, which step of photosynthesis would suffer most?",
+    "options": [
+      "Diffusion of carbon dioxide to the inner mesophyll cells",
+      "Upward water flow in root hairs",
+      "Waterproof protection by the cuticle",
+      "Formation of pith in the stem"
+    ],
+    "answerIndex": 0,
+    "reason": "Air spaces allow CO₂ entering stomata to diffuse rapidly to mesophyll cells (p. 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q133",
+    "qNum": 133,
+    "question": "Which two adaptations together ensure that a leaf gets both raw materials (CO₂ and water) efficiently?",
+    "options": [
+      "Pith (for CO₂) and woody bark (for water)",
+      "Guard cells (for water) and chloroplasts (for CO₂)",
+      "Waxy cuticle (for CO₂) and root hairs (for water)",
+      "Many stomata (for CO₂) and a network of veins (for water)"
+    ],
+    "answerIndex": 3,
+    "reason": "Stomata admit CO₂ from air, while xylem in leaf veins delivers water (p. 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q134",
+    "qNum": 134,
+    "question": "Why is a leaf often called the 'food factory' of a plant?",
+    "options": [
+      "It is the only organ that performs respiration",
+      "It stores all the plant's water in woody rings",
+      "Its flat shape, transparency, stomata, veins, air spaces, and abundant chloroplasts are all specialized for photosynthesis",
+      "It absorbs minerals directly from soil"
+    ],
+    "answerIndex": 2,
+    "reason": "Every structural feature of a leaf on p. 8 is adapted to maximize food production via photosynthesis."
+  },
+  {
+    "id": "c7_science_ch1_2_q135",
+    "qNum": 135,
+    "question": "Amna liked to grow plants on her terrace. The plants were getting light and water everyday but they were not growing properly. What suggestion can you give her to improve plant growth?",
+    "options": [
+      "Add sugar to plant pots",
+      "Give water once a week",
+      "Add compost fertilizer to plant pots",
+      "Shift them indoors"
+    ],
+    "answerIndex": 2,
+    "reason": "Plants also need mineral nutrients (like nitrates and magnesium) supplied by compost fertilizer for healthy growth (pp. 8–9, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q136",
+    "qNum": 136,
+    "question": "Why do plants specifically require nitrates and magnesium from the soil?",
+    "options": [
+      "Nitrates to make proteins for new cells/tissues, and magnesium to make chlorophyll",
+      "Nitrates to close stomata, and magnesium to form wood",
+      "Both minerals are used only to produce oxygen at night",
+      "Nitrates to make chlorophyll, and magnesium to make proteins"
+    ],
+    "answerIndex": 0,
+    "reason": "SLO 4 & §1.9 (pp. 1, 8): Nitrates are needed to make proteins; magnesium is needed to make chlorophyll."
+  },
+  {
+    "id": "c7_science_ch1_2_q137",
+    "qNum": 137,
+    "question": "In Activity 1.2 (2-liter cut bottles with fabric wicks), identical seeds are grown for 2 weeks in plain sand vs. soil mixed with compost. Why do the seedlings in compost-rich soil grow much healthier?",
+    "options": [
+      "Sand stops seeds from performing cellular respiration",
+      "Plain sand blocks all sunlight from reaching the leaves",
+      "Compost removes all water from the bottle",
+      "Compost supplies essential mineral nutrients (such as nitrates and magnesium) that plain sand lacks"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 1.2 (pp. 8–9) proves that mineral-rich compost promotes healthy growth compared to mineral-poor sand."
+  },
+  {
+    "id": "c7_science_ch1_2_q138",
+    "qNum": 138,
+    "question": "Which mineral is essential for plants to manufacture chlorophyll?",
+    "options": [
+      "Nitrate",
+      "Sodium chloride",
+      "Magnesium",
+      "Calcium carbonate"
+    ],
+    "answerIndex": 2,
+    "reason": "Plants require magnesium specifically to make chlorophyll (pp. 1, 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q139",
+    "qNum": 139,
+    "question": "Which mineral is essential for plants to make proteins needed for new cells and tissues?",
+    "options": [
+      "Sand",
+      "Nitrates",
+      "Carbon dioxide",
+      "Magnesium"
+    ],
+    "answerIndex": 1,
+    "reason": "Plants require nitrates to make proteins for growth of new cells and tissues (pp. 1, 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q140",
+    "qNum": 140,
+    "question": "According to the Note in Activity 1.2, what is compost?",
+    "options": [
+      "A natural fertilizer made from rotting plants and vegetable waste broken down by bacteria",
+      "A dead xylem tissue found in tree trunks",
+      "A synthetic chemical sprayed onto leaves to remove cuticle",
+      "Pure washed river sand mixed with sugar"
+    ],
+    "answerIndex": 0,
+    "reason": "Note (p. 9): Compost is a fertilizer made from rotting plants/ vegetable waste broken down by bacteria."
+  },
+  {
+    "id": "c7_science_ch1_2_q141",
+    "qNum": 141,
+    "question": "If a plant's soil is deficient in magnesium, what symptom is most directly expected?",
+    "options": [
+      "Instant death of all root hairs",
+      "Conversion of fibrous roots into taproots",
+      "Excessive protein buildup in flowers",
+      "Poor chlorophyll production (yellowing leaves) and reduced photosynthesis"
+    ],
+    "answerIndex": 3,
+    "reason": "Without magnesium, plants cannot make enough chlorophyll, impairing photosynthesis (p. 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q142",
+    "qNum": 142,
+    "question": "Why would adding table sugar directly to potted soil (as in the distractor of Ex. A Q4) NOT fix poor plant growth?",
+    "options": [
+      "Sugar melts the waxy cuticle of leaves",
+      "Roots only absorb sugar at night",
+      "Plants make their own glucose by photosynthesis; they absorb inorganic minerals (not sugar) through roots",
+      "Sugar turns into poisonous carbon dioxide immediately"
+    ],
+    "answerIndex": 2,
+    "reason": "Plants synthesize glucose via photosynthesis and require soil minerals like nitrates and magnesium via roots (pp. 7–8, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q143",
+    "qNum": 143,
+    "question": "A farmer's crop shows stunted growth and fails to build new cells and tissues properly. Which mineral deficiency most directly causes this?",
+    "options": [
+      "Too much sunlight",
+      "Nitrate deficiency (impaired protein synthesis)",
+      "Oxygen deficiency in air",
+      "Excess compost fertilizer"
+    ],
+    "answerIndex": 1,
+    "reason": "Nitrates are needed to build proteins for new cells and tissues; deficiency stunts growth (p. 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q144",
+    "qNum": 144,
+    "question": "In Activity 1.2, what is the purpose of the fabric strip (wick) hanging from the upper cut bottle into the water in the lower bottle?",
+    "options": [
+      "To draw water steadily upward into the sand or soil",
+      "To add nitrates directly into the air",
+      "To block light from the roots",
+      "To measure transpiration in mm/min"
+    ],
+    "answerIndex": 0,
+    "reason": "The fabric wick keeps both the sand and compost-soil pots evenly watered from the bottom reservoir (pp. 8–9)."
+  },
+  {
+    "id": "c7_science_ch1_2_q145",
+    "qNum": 145,
+    "question": "Which organisms break down rotting plants and vegetable waste to form compost?",
+    "options": [
+      "Guard cells",
+      "Red blood cells",
+      "Viruses",
+      "Bacteria"
+    ],
+    "answerIndex": 3,
+    "reason": "Note (p. 9): Bacteria break down rotting plants and vegetable waste to form compost."
+  },
+  {
+    "id": "c7_science_ch1_2_q146",
+    "qNum": 146,
+    "question": "How do dissolved nitrates and magnesium enter a plant from the soil?",
+    "options": [
+      "Through phloem downward from flowers",
+      "Through leaf stomata from the air",
+      "Through root hairs by diffusion, then upward through xylem",
+      "Through the waxy cuticle during rain"
+    ],
+    "answerIndex": 2,
+    "reason": "Minerals dissolve in soil water, enter via root hairs by diffusion, and travel upward in xylem (pp. 2, 5, 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q147",
+    "qNum": 147,
+    "question": "In Activity 1.2, why must both the sand bottle and the compost-soil bottle receive the same amount of light and water?",
+    "options": [
+      "Because sand evaporates sunlight faster",
+      "To make it a fair test where only mineral availability differs between the two setups",
+      "Because compost only works in total darkness",
+      "To prevent bacteria from growing"
+    ],
+    "answerIndex": 1,
+    "reason": "Keeping light and water equal isolates minerals (compost vs. plain sand) as the tested variable (pp. 8–9)."
+  },
+  {
+    "id": "c7_science_ch1_2_q148",
+    "qNum": 148,
+    "question": "For how long are the seedlings observed in Activity 1.2 before comparing their growth in sand versus compost soil?",
+    "options": [
+      "2 weeks",
+      "2 days",
+      "2 years",
+      "2 hours"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 1.2 (p. 9) instructs observing the plants over 2 weeks."
+  },
+  {
+    "id": "c7_science_ch1_2_q149",
+    "qNum": 149,
+    "question": "Which matching of mineral to biological molecule is CORRECT?",
+    "options": [
+      "Magnesium → oxygen; Nitrates → carbon dioxide",
+      "Magnesium → glucose; Nitrates → water",
+      "Magnesium → proteins; Nitrates → chlorophyll",
+      "Magnesium → chlorophyll; Nitrates → proteins"
+    ],
+    "answerIndex": 3,
+    "reason": "Magnesium builds chlorophyll; nitrates build proteins (pp. 1, 8)."
+  },
+  {
+    "id": "c7_science_ch1_2_q150",
+    "qNum": 150,
+    "question": "Plants perform respiration all the time. The purpose of respiration in plants is to",
+    "options": [
+      "prepare food.",
+      "release energy.",
+      "absorb energy.",
+      "maintain healthy growth."
+    ],
+    "answerIndex": 1,
+    "reason": "Cellular respiration breaks down glucose to release energy for life processes (pp. 9, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q151",
+    "qNum": 151,
+    "question": "If you stay under trees at night, you can feel dizziness due to",
+    "options": [
+      "high level of oxygen and low level of carbon dioxide.",
+      "low level of oxygen and high level of carbon dioxide.",
+      "poisonous gases released by trees.",
+      "ghosts living in trees."
+    ],
+    "answerIndex": 1,
+    "reason": "At night photosynthesis stops while respiration continues, consuming O₂ and releasing CO₂ under the tree (pp. 10, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q152",
+    "qNum": 152,
+    "question": "Which of the following is the correct word equation for respiration?",
+    "options": [
+      "Carbon Dioxide + Water → Glucose + Oxygen",
+      "Carbon Dioxide + Water + Sunlight → Glucose + Oxygen",
+      "Glucose + Oxygen → Carbon Dioxide + Water",
+      "Glucose + Oxygen → Carbon Dioxide + Water + Energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Respiration releases energy: Glucose + Oxygen → Carbon dioxide + Water + Energy (pp. 9, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q153",
+    "qNum": 153,
+    "question": "The statement 'Respiration occurs only in animal cells' is:",
+    "options": [
+      "True, because plants only perform photosynthesis",
+      "False, because respiration occurs in all living cells of both plants and animals",
+      "True, because plant cells lack mitochondria",
+      "False, because respiration occurs only in plant roots"
+    ],
+    "answerIndex": 1,
+    "reason": "All living plant and animal cells perform cellular respiration continuously to release energy (pp. 9–10, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q154",
+    "qNum": 154,
+    "question": "In which cell organelle does cellular respiration occur in plants?",
+    "options": [
+      "Cuticle",
+      "Vacuole",
+      "Mitochondria",
+      "Chloroplast"
+    ],
+    "answerIndex": 2,
+    "reason": "Cellular respiration takes place inside mitochondria (pp. 9–10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q155",
+    "qNum": 155,
+    "question": "When do plants perform cellular respiration?",
+    "options": [
+      "Only when soil is dry",
+      "All the time (both day and night)",
+      "Only at night",
+      "Only during bright daylight"
+    ],
+    "answerIndex": 1,
+    "reason": "Plants respire continuously day and night because living cells always need energy (pp. 9–10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q156",
+    "qNum": 156,
+    "question": "Which gas is consumed and which gas is released during cellular respiration in plants?",
+    "options": [
+      "Oxygen is consumed and carbon dioxide is released",
+      "Carbon dioxide is consumed and oxygen is released",
+      "Nitrogen is consumed and oxygen is released",
+      "Oxygen is consumed and glucose is released"
+    ],
+    "answerIndex": 0,
+    "reason": "Respiration uses oxygen to break down glucose and releases carbon dioxide, water, and energy (p. 9)."
+  },
+  {
+    "id": "c7_science_ch1_2_q157",
+    "qNum": 157,
+    "question": "Which statement about plant respiration is INCORRECT?",
+    "options": [
+      "It takes place in mitochondria",
+      "It produces carbon dioxide and water",
+      "It releases energy from glucose",
+      "It occurs only in green leaf cells during daylight"
+    ],
+    "answerIndex": 3,
+    "reason": "Respiration occurs in ALL living plant cells (green and non-green) day and night (pp. 9–10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q158",
+    "qNum": 158,
+    "question": "Why is it safe and refreshing to sit under a shady tree during the daytime, unlike sleeping under it at night?",
+    "options": [
+      "Stomata stay closed all day",
+      "Trees stop respiring during the daytime",
+      "During daytime photosynthesis produces more oxygen than respiration consumes",
+      "Trees release nitrogen during the daytime"
+    ],
+    "answerIndex": 2,
+    "reason": "In daylight, photosynthesis releases abundant O₂ and absorbs CO₂; at night only respiration runs (pp. 10, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q159",
+    "qNum": 159,
+    "question": "Why is Option C ('Glucose + Oxygen → Carbon Dioxide + Water') in Exercise A Q10 incomplete as the word equation for respiration?",
+    "options": [
+      "It omits '+ Sunlight'",
+      "It omits '+ Energy', which is the main purpose of respiration",
+      "It omits '+ Chlorophyll'",
+      "It reverses the reactants and products"
+    ],
+    "answerIndex": 1,
+    "reason": "The complete word equation must include '+ Energy' on the product side (pp. 9, 12)."
+  },
+  {
+    "id": "c7_science_ch1_2_q160",
+    "qNum": 160,
+    "question": "Do underground root cells—which are non-green and live in darkness—perform cellular respiration?",
+    "options": [
+      "Yes, because all living plant cells respire to get energy",
+      "No, because they have no sunlight",
+      "Only during the daytime",
+      "No, because they lack chlorophyll"
+    ],
+    "answerIndex": 0,
+    "reason": "All living cells, including root cells, contain mitochondria and respire continuously (pp. 9–10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q161",
+    "qNum": 161,
+    "question": "Which food substance is broken down with oxygen during cellular respiration to release energy?",
+    "options": [
+      "Magnesium",
+      "Water",
+      "Carbon dioxide",
+      "Glucose"
+    ],
+    "answerIndex": 3,
+    "reason": "Glucose reacts with oxygen in mitochondria to yield CO₂, water, and energy (p. 9)."
+  },
+  {
+    "id": "c7_science_ch1_2_q162",
+    "qNum": 162,
+    "question": "Which of the following is true of cellular respiration in plants?",
+    "options": [
+      "Chlorophyll is required",
+      "Sunlight is absorbed",
+      "Carbon dioxide is produced and energy is released",
+      "Oxygen is produced"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA BPS-15 Batch 4 match: Respiration produces carbon dioxide and releases energy (pp. 9–10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q163",
+    "qNum": 163,
+    "question": "In plants, what is the relationship between glucose made in photosynthesis and cellular respiration?",
+    "options": [
+      "Glucose is only released into the air through stomata",
+      "Glucose made during photosynthesis serves as the fuel broken down during respiration to release energy",
+      "Respiration turns carbon dioxide into glucose",
+      "Respiration destroys chlorophyll to make glucose"
+    ],
+    "answerIndex": 1,
+    "reason": "Photosynthesis stores energy in glucose; respiration breaks down that glucose to release usable energy (pp. 9–10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q164",
+    "qNum": 164,
+    "question": "If a plant is kept in complete darkness for 24 hours, which gas will it continuously release?",
+    "options": [
+      "Carbon dioxide",
+      "Hydrogen",
+      "Oxygen",
+      "Chlorophyll vapour"
+    ],
+    "answerIndex": 0,
+    "reason": "In darkness photosynthesis halts, so only respiration continues, releasing CO₂ (pp. 9–10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q165",
+    "qNum": 165,
+    "question": "According to the comparison table on p. 10, how do photosynthesis and respiration differ in terms of energy?",
+    "options": [
+      "Photosynthesis releases energy, whereas respiration absorbs energy",
+      "Both processes only absorb energy",
+      "Neither process involves energy",
+      "Photosynthesis absorbs light energy, whereas respiration releases energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Table p. 10: Energy is absorbed in photosynthesis and released in cellular respiration."
+  },
+  {
+    "id": "c7_science_ch1_2_q166",
+    "qNum": 166,
+    "question": "In Exercise E Q1, a diagram shows sunlight entering a chloroplast to produce glucose and oxygen, which then enter mitochondria to produce carbon dioxide, water, and energy. What process occurs in the chloroplast?",
+    "options": [
+      "Transpiration",
+      "Diffusion",
+      "Photosynthesis",
+      "Cellular respiration"
+    ],
+    "answerIndex": 2,
+    "reason": "Exercise E Q1a (p. 13): The process occurring inside the chloroplast using sunlight is photosynthesis."
+  },
+  {
+    "id": "c7_science_ch1_2_q167",
+    "qNum": 167,
+    "question": "In the Exercise E Q1 chloroplast-mitochondria cycle, what process occurs inside the mitochondria?",
+    "options": [
+      "Wilting",
+      "Cellular respiration",
+      "Photosynthesis",
+      "Transpiration pull"
+    ],
+    "answerIndex": 1,
+    "reason": "Exercise E Q1b (p. 13): The process occurring in mitochondria that releases energy is cellular respiration."
+  },
+  {
+    "id": "c7_science_ch1_2_q168",
+    "qNum": 168,
+    "question": "In the Exercise E Q1 cycle, which process requires sunlight AND produces oxygen?",
+    "options": [
+      "Photosynthesis",
+      "Cellular respiration",
+      "Transpiration",
+      "Anaerobic fermentation"
+    ],
+    "answerIndex": 0,
+    "reason": "Exercise E Q1c & Q1d (p. 13): Photosynthesis both needs sunlight and releases oxygen."
+  },
+  {
+    "id": "c7_science_ch1_2_q169",
+    "qNum": 169,
+    "question": "In the Exercise E Q1 diagram, which organelle contains chlorophyll and converts CO₂ and water into glucose?",
+    "options": [
+      "Ribosome",
+      "Nucleus",
+      "Mitochondria",
+      "Chloroplast"
+    ],
+    "answerIndex": 3,
+    "reason": "Exercise E Q1e (p. 13): Chloroplast is the organelle containing chlorophyll for photosynthesis."
+  },
+  {
+    "id": "c7_science_ch1_2_q170",
+    "qNum": 170,
+    "question": "Which row correctly compares the 'Occurs in' column of the p. 10 table for photosynthesis vs. respiration?",
+    "options": [
+      "Photosynthesis: animals only; Respiration: plants only",
+      "Photosynthesis: all living cells; Respiration: green parts only",
+      "Photosynthesis: green parts of plants; Respiration: all living cells",
+      "Photosynthesis: roots only; Respiration: leaves only"
+    ],
+    "answerIndex": 2,
+    "reason": "Table p. 10: Photosynthesis occurs in green parts of plants; respiration occurs in all living cells."
+  },
+  {
+    "id": "c7_science_ch1_2_q171",
+    "qNum": 171,
+    "question": "Which row correctly compares the 'When' column of the p. 10 table for photosynthesis vs. respiration?",
+    "options": [
+      "Photosynthesis: night only; Respiration: daytime only",
+      "Photosynthesis: daytime (in light) only; Respiration: all the time (day and night)",
+      "Photosynthesis: all the time; Respiration: night only",
+      "Both occur only during daytime"
+    ],
+    "answerIndex": 1,
+    "reason": "Table p. 10: Photosynthesis runs in light (daytime); respiration runs continuously day and night."
+  },
+  {
+    "id": "c7_science_ch1_2_q172",
+    "qNum": 172,
+    "question": "Which row correctly compares the organelles of photosynthesis and respiration?",
+    "options": [
+      "Photosynthesis: Chloroplast; Respiration: Mitochondria",
+      "Both occur in Chloroplasts",
+      "Both occur in Mitochondria",
+      "Photosynthesis: Mitochondria; Respiration: Chloroplast"
+    ],
+    "answerIndex": 0,
+    "reason": "Table p. 10: Chloroplast for photosynthesis; mitochondria for cellular respiration."
+  },
+  {
+    "id": "c7_science_ch1_2_q173",
+    "qNum": 173,
+    "question": "How are the reactants and products of photosynthesis related to those of cellular respiration?",
+    "options": [
+      "Respiration uses sunlight to make glucose",
+      "Both processes have the exact same reactants and products",
+      "Neither process uses water or carbon dioxide",
+      "The products of photosynthesis (glucose + O₂) are the reactants of respiration, and vice versa"
+    ],
+    "answerIndex": 3,
+    "reason": "Photosynthesis and respiration are complementary opposite chemical equations (p. 10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q174",
+    "qNum": 174,
+    "question": "According to Fig. 1.12 (Day vs. Night gas exchange, p. 10), what is the net gas exchange of a green plant during the DAYTIME?",
+    "options": [
+      "Oxygen is taken in and carbon dioxide is given out",
+      "No gas enters or leaves the leaf",
+      "Carbon dioxide is taken in and oxygen is given out",
+      "Only nitrogen is absorbed"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 1.12 (p. 10): In daytime, photosynthesis exceeds respiration, so net CO₂ enters and net O₂ exits."
+  },
+  {
+    "id": "c7_science_ch1_2_q175",
+    "qNum": 175,
+    "question": "Which statement is FALSE when comparing photosynthesis and respiration?",
+    "options": [
+      "Respiration releases energy from glucose",
+      "Plants stop respiring whenever sunlight is available",
+      "Carbon dioxide is a reactant of photosynthesis and a product of respiration",
+      "Photosynthesis takes place in chloroplasts"
+    ],
+    "answerIndex": 1,
+    "reason": "Plants respire all the time, including during daytime alongside photosynthesis (p. 10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q176",
+    "qNum": 176,
+    "question": "In the chloroplast-mitochondria diagram, which two molecules leave the mitochondria and travel back to the chloroplast as raw materials?",
+    "options": [
+      "Carbon dioxide and water",
+      "Chlorophyll and energy",
+      "Glucose and oxygen",
+      "Nitrates and magnesium"
+    ],
+    "answerIndex": 0,
+    "reason": "Respiration in mitochondria yields CO₂ and water, which are the reactants for photosynthesis in chloroplasts (p. 13)."
+  },
+  {
+    "id": "c7_science_ch1_2_q177",
+    "qNum": 177,
+    "question": "According to Fig. 1.12, what is the net gas exchange of a plant at NIGHT?",
+    "options": [
+      "Carbon dioxide is taken in and oxygen is given out",
+      "Both oxygen and carbon dioxide are only given out",
+      "All gas exchange stops completely",
+      "Oxygen is taken in and carbon dioxide is given out"
+    ],
+    "answerIndex": 3,
+    "reason": "At night only respiration occurs, so plants take in O₂ and release CO₂ (p. 10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q178",
+    "qNum": 178,
+    "question": "Why is the balance between photosynthesis and respiration vital for Earth's atmosphere?",
+    "options": [
+      "Photosynthesis destroys all atmospheric water",
+      "Both processes consume oxygen equally",
+      "Photosynthesis replenishes oxygen and removes carbon dioxide, offsetting respiration",
+      "Respiration creates all the Earth's oxygen"
+    ],
+    "answerIndex": 2,
+    "reason": "Photosynthesis consumes CO₂ and releases O₂, balancing the O₂ consumption and CO₂ release of respiration (pp. 7, 10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q179",
+    "qNum": 179,
+    "question": "Which process builds food (glucose) and which process breaks down food (glucose)?",
+    "options": [
+      "Both processes break down glucose",
+      "Photosynthesis builds glucose; respiration breaks down glucose",
+      "Respiration builds glucose; photosynthesis breaks down glucose",
+      "Both processes build glucose"
+    ],
+    "answerIndex": 1,
+    "reason": "Photosynthesis synthesizes glucose; respiration breaks it down to release energy (p. 10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q180",
+    "qNum": 180,
+    "question": "A green potted plant is placed in a sealed clear glass jar in bright sunlight. Compared to the same jar in a dark cupboard, the sunlit jar will show:",
+    "options": [
+      "Higher oxygen and lower carbon dioxide",
+      "Lower oxygen and higher carbon dioxide",
+      "Zero water vapour",
+      "Complete cessation of respiration"
+    ],
+    "answerIndex": 0,
+    "reason": "In bright sunlight, photosynthesis consumes CO₂ and releases O₂ faster than respiration uses O₂ (p. 10)."
+  },
+  {
+    "id": "c7_science_ch1_2_q181",
+    "qNum": 181,
+    "question": "Cellular respiration always requires",
+    "options": [
+      "glucose and oxygen.",
+      "glucose.",
+      "glucose, oxygen and carbon dioxide.",
+      "alcohol, Lactic acid and carbon dioxide."
+    ],
+    "answerIndex": 1,
+    "reason": "Both aerobic and anaerobic respiration require glucose; only aerobic respiration requires oxygen (pp. 16, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q182",
+    "qNum": 182,
+    "question": "The statement 'Anaerobic respiration releases a large amount of energy' is:",
+    "options": [
+      "False, because anaerobic respiration releases zero energy",
+      "True, because oxygen slows down energy release",
+      "False, because anaerobic respiration releases only a small amount of energy",
+      "True, because lactic acid contains more energy than oxygen"
+    ],
+    "answerIndex": 2,
+    "reason": "Aerobic respiration releases a large amount of energy; anaerobic respiration releases a small amount (pp. 16, 26)."
+  },
+  {
+    "id": "c7_science_ch1_2_q183",
+    "qNum": 183,
+    "question": "What is the fundamental difference between aerobic and anaerobic respiration?",
+    "options": [
+      "Aerobic respiration occurs without glucose; anaerobic requires glucose",
+      "Aerobic produces lactic acid; anaerobic produces carbon dioxide and water",
+      "Aerobic occurs only in plants; anaerobic occurs only in humans",
+      "Aerobic respiration requires oxygen and yields large energy; anaerobic occurs without oxygen and yields small energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Aerobic uses O₂ (large energy); anaerobic occurs without O₂ (small energy) (pp. 16, 26)."
+  },
+  {
+    "id": "c7_science_ch1_2_q184",
+    "qNum": 184,
+    "question": "Which word equation represents aerobic cellular respiration?",
+    "options": [
+      "Glucose + Oxygen → Carbon dioxide + Water + Energy",
+      "Carbon dioxide + Water → Glucose + Oxygen",
+      "Glucose → Alcohol + Carbon dioxide",
+      "Glucose → Lactic acid + Small energy"
+    ],
+    "answerIndex": 0,
+    "reason": "Aerobic respiration oxidizes glucose with oxygen to yield CO₂, water, and large energy (p. 16)."
+  },
+  {
+    "id": "c7_science_ch1_2_q185",
+    "qNum": 185,
+    "question": "Which two word equations are given in Unit 2 for anaerobic respiration?",
+    "options": [
+      "Lactic acid + Oxygen → Glucose + Alcohol",
+      "Glucose + Oxygen → Carbon dioxide + Water",
+      "Carbon dioxide + Water → Glucose + Oxygen",
+      "Glucose → Lactic acid (or) Glucose → Alcohol + Carbon dioxide"
+    ],
+    "answerIndex": 3,
+    "reason": "Section 2.1 (p. 16) gives both anaerobic pathways: Glucose → Lactic acid, and Glucose → Alcohol + Carbon dioxide."
+  },
+  {
+    "id": "c7_science_ch1_2_q186",
+    "qNum": 186,
+    "question": "In which cell organelle does aerobic respiration take place?",
+    "options": [
+      "Chloroplast",
+      "Cuticle",
+      "Mitochondria",
+      "Alveolus"
+    ],
+    "answerIndex": 2,
+    "reason": "Aerobic cellular respiration takes place in mitochondria (p. 16)."
+  },
+  {
+    "id": "c7_science_ch1_2_q187",
+    "qNum": 187,
+    "question": "How does cellular respiration release energy from glucose inside living cells?",
+    "options": [
+      "Only during sleep",
+      "Slowly and continuously throughout life",
+      "Only when body temperature drops below 0 °C",
+      "In a single sudden explosion once a day"
+    ],
+    "answerIndex": 1,
+    "reason": "Section 2.1 (p. 16) states cellular respiration releases energy slowly from glucose continuously throughout life."
+  },
+  {
+    "id": "c7_science_ch1_2_q188",
+    "qNum": 188,
+    "question": "Why is 'glucose and oxygen' NOT the correct answer to 'Cellular respiration always requires...'?",
+    "options": [
+      "Because anaerobic cellular respiration takes place without oxygen",
+      "Because lungs do not absorb oxygen",
+      "Because aerobic respiration does not use glucose",
+      "Because oxygen is a product of cellular respiration"
+    ],
+    "answerIndex": 0,
+    "reason": "Glucose is universal to both types, whereas oxygen is only needed for aerobic respiration (pp. 16, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q189",
+    "qNum": 189,
+    "question": "Compared to aerobic respiration of the same amount of glucose, anaerobic respiration releases:",
+    "options": [
+      "Twice as much energy",
+      "The exact same amount of energy",
+      "Only light energy",
+      "Much less (a small amount of) energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Incomplete breakdown of glucose without oxygen yields only a small amount of energy (p. 16)."
+  },
+  {
+    "id": "c7_science_ch1_2_q190",
+    "qNum": 190,
+    "question": "Which product is formed when human muscle cells respire anaerobically during intense exercise?",
+    "options": [
+      "Haemoglobin",
+      "Chlorophyll",
+      "Lactic acid",
+      "Oxygen"
+    ],
+    "answerIndex": 2,
+    "reason": "Anaerobic respiration in muscles produces lactic acid (p. 16; ETEA BPS-15 Batch 4 match)."
+  },
+  {
+    "id": "c7_science_ch1_2_q191",
+    "qNum": 191,
+    "question": "Which pair of products is formed during alcoholic anaerobic respiration (fermentation)?",
+    "options": [
+      "Oxygen and nitrogen",
+      "Alcohol and carbon dioxide",
+      "Lactic acid and oxygen",
+      "Water and glucose"
+    ],
+    "answerIndex": 1,
+    "reason": "Anaerobic pathway 2 on p. 16: Glucose → Alcohol + Carbon dioxide."
+  },
+  {
+    "id": "c7_science_ch1_2_q192",
+    "qNum": 192,
+    "question": "Although Fig. 2.3 points an arrow toward mitochondria for anaerobic respiration, where does anaerobic breakdown of glucose (glycolysis) scientifically occur in a cell?",
+    "options": [
+      "Cytoplasm",
+      "Cell wall",
+      "Chloroplast",
+      "Nucleolus"
+    ],
+    "answerIndex": 0,
+    "reason": "Scientifically anaerobic respiration occurs in cytoplasm, while aerobic respiration completes in mitochondria."
+  },
+  {
+    "id": "c7_science_ch1_2_q193",
+    "qNum": 193,
+    "question": "Which substance is NOT a product of aerobic respiration?",
+    "options": [
+      "Water",
+      "Energy",
+      "Carbon dioxide",
+      "Lactic acid"
+    ],
+    "answerIndex": 3,
+    "reason": "Lactic acid is a product of anaerobic respiration, not aerobic respiration (p. 16)."
+  },
+  {
+    "id": "c7_science_ch1_2_q194",
+    "qNum": 194,
+    "question": "Which substance is NOT required for anaerobic respiration?",
+    "options": [
+      "Respiratory enzymes",
+      "Glucose",
+      "Oxygen",
+      "Living cells"
+    ],
+    "answerIndex": 2,
+    "reason": "Anaerobic respiration takes place in the absence of oxygen (p. 16)."
+  },
+  {
+    "id": "c7_science_ch1_2_q195",
+    "qNum": 195,
+    "question": "Why is cellular respiration considered a biochemical process?",
+    "options": [
+      "It only moves air in and out of the nose",
+      "It involves enzyme-controlled chemical reactions inside cells that break down glucose to release energy",
+      "It requires no chemical change to glucose",
+      "It occurs outside the body"
+    ],
+    "answerIndex": 1,
+    "reason": "Cellular respiration is a biochemical reaction catalyzed by respiratory enzymes inside cells (pp. 16, 18)."
+  },
+  {
+    "id": "c7_science_ch1_2_q196",
+    "qNum": 196,
+    "question": "Which sequence shows the CORRECT path of inhaled air from outside the body to the site of gas exchange?",
+    "options": [
+      "Nostrils → Nasal cavity → Larynx → Trachea → Bronchi → Bronchioles → Alveoli",
+      "Nasal cavity → Bronchi → Trachea → Larynx → Alveoli",
+      "Nostrils → Esophagus → Trachea → Bronchioles → Alveoli",
+      "Nostrils → Trachea → Larynx → Alveoli → Bronchi → Bronchioles"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 2.4 (p. 17) & Ex. C Q2 (p. 26): Nostrils → Nasal cavity → Larynx → Trachea → Bronchi → Bronchioles → Alveoli."
+  },
+  {
+    "id": "c7_science_ch1_2_q197",
+    "qNum": 197,
+    "question": "What happens to inhaled air as it passes through the nasal cavity?",
+    "options": [
+      "It becomes dry, cold, and dusty",
+      "It loses all its nitrogen and turns into liquid",
+      "It is converted directly into glucose",
+      "It becomes clean, warm, and moist"
+    ],
+    "answerIndex": 3,
+    "reason": "The nasal cavity cleans, warms, and moistens incoming air before it enters the lower airways (p. 17)."
+  },
+  {
+    "id": "c7_science_ch1_2_q198",
+    "qNum": 198,
+    "question": "What are the two tubes called that form when the trachea divides at its lower end?",
+    "options": [
+      "Alveoli",
+      "Capillaries",
+      "Bronchi",
+      "Esophagus"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim ETEA PET #14 match: the trachea divides into two tubes called bronchi (p. 17)."
+  },
+  {
+    "id": "c7_science_ch1_2_q199",
+    "qNum": 199,
+    "question": "Which respiratory organ is also known as the 'voice box'?",
+    "options": [
+      "Bronchiole",
+      "Larynx",
+      "Alveolus",
+      "Trachea"
+    ],
+    "answerIndex": 1,
+    "reason": "Larynx is the voice box located between the nasal cavity/pharynx and the trachea (p. 17)."
+  },
+  {
+    "id": "c7_science_ch1_2_q200",
+    "qNum": 200,
+    "question": "Which respiratory tube is commonly known as the 'windpipe'?",
+    "options": [
+      "Trachea",
+      "Vena cava",
+      "Larynx",
+      "Aorta"
+    ],
+    "answerIndex": 0,
+    "reason": "The trachea is the windpipe leading air from the larynx down to the two bronchi (p. 17; ETEA BPS-15 Batch 1 match)."
+  },
+  {
+    "id": "c7_science_ch1_2_q201",
+    "qNum": 201,
+    "question": "Inside the lungs, each bronchus branches into many smaller, narrower tubes called:",
+    "options": [
+      "Ventricles",
+      "Atria",
+      "Cuticles",
+      "Bronchioles"
+    ],
+    "answerIndex": 3,
+    "reason": "Bronchi subdivide inside the lungs into fine tubes called bronchioles (p. 17)."
+  },
+  {
+    "id": "c7_science_ch1_2_q202",
+    "qNum": 202,
+    "question": "At the tiny tips of the bronchioles inside the lungs are clusters of microscopic thin-walled air sacs called:",
+    "options": [
+      "Valves",
+      "Stomata",
+      "Alveoli",
+      "Platelets"
+    ],
+    "answerIndex": 2,
+    "reason": "Bronchioles terminate in millions of tiny air sacs called alveoli (p. 17)."
+  },
+  {
+    "id": "c7_science_ch1_2_q203",
+    "qNum": 203,
+    "question": "Which sequence shows the CORRECT path of EXHALED air leaving the body?",
+    "options": [
+      "Larynx → Trachea → Bronchioles → Alveoli",
+      "Alveoli → Bronchioles → Bronchi → Trachea → Larynx → Nasal cavity → Nostrils",
+      "Nostrils → Trachea → Bronchi → Alveoli",
+      "Alveoli → Trachea → Bronchi → Bronchioles → Larynx"
+    ],
+    "answerIndex": 1,
+    "reason": "Exhaled air reverses the inhalation pathway from alveoli back out through nostrils (pp. 17, 26)."
+  },
+  {
+    "id": "c7_science_ch1_2_q204",
+    "qNum": 204,
+    "question": "Why is breathing through the nose healthier than breathing through the mouth?",
+    "options": [
+      "The nasal cavity cleans, warms, and moistens air before it reaches delicate lung tissues",
+      "The nose adds extra oxygen gas to the air",
+      "The mouth connects only to the bronchioles",
+      "The nose prevents carbon dioxide from leaving"
+    ],
+    "answerIndex": 0,
+    "reason": "Nasal cavity conditions incoming air (clean, warm, moist), protecting the trachea and lungs (p. 17)."
+  },
+  {
+    "id": "c7_science_ch1_2_q205",
+    "qNum": 205,
+    "question": "Which organ sits immediately AFTER the larynx and immediately BEFORE the bronchi along the path of inhaled air?",
+    "options": [
+      "Alveoli",
+      "Bronchioles",
+      "Nostrils",
+      "Trachea"
+    ],
+    "answerIndex": 3,
+    "reason": "Air travels from larynx → trachea → bronchi (p. 17)."
+  },
+  {
+    "id": "c7_science_ch1_2_q206",
+    "qNum": 206,
+    "question": "Which structure sits immediately AFTER the bronchi and immediately BEFORE the alveoli?",
+    "options": [
+      "Trachea",
+      "Larynx",
+      "Bronchioles",
+      "Nasal cavity"
+    ],
+    "answerIndex": 2,
+    "reason": "Bronchi divide into bronchioles, which open into alveoli (p. 17)."
+  },
+  {
+    "id": "c7_science_ch1_2_q207",
+    "qNum": 207,
+    "question": "How many lungs do humans have, and what is their texture?",
+    "options": [
+      "One muscular lung",
+      "Two spongy lungs",
+      "Four woody lungs",
+      "Two solid bony lungs"
+    ],
+    "answerIndex": 1,
+    "reason": "Humans have a pair of spongy lungs housing millions of alveoli (pp. 17–18)."
+  },
+  {
+    "id": "c7_science_ch1_2_q208",
+    "qNum": 208,
+    "question": "Which of the following is NOT part of the human respiratory system?",
+    "options": [
+      "Aorta",
+      "Trachea",
+      "Bronchioles",
+      "Larynx"
+    ],
+    "answerIndex": 0,
+    "reason": "The aorta is the main artery of the circulatory system, not the respiratory system (pp. 17, 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q209",
+    "qNum": 209,
+    "question": "Which pair correctly matches a respiratory organ with its common name or description?",
+    "options": [
+      "Nostrils — blood capillaries; Lungs — muscles",
+      "Larynx — windpipe; Trachea — voice box",
+      "Bronchi — air sacs; Alveoli — voice box",
+      "Larynx — voice box; Trachea — windpipe"
+    ],
+    "answerIndex": 3,
+    "reason": "Larynx is the voice box and trachea is the windpipe (p. 17)."
+  },
+  {
+    "id": "c7_science_ch1_2_q210",
+    "qNum": 210,
+    "question": "Through which external openings does air first enter the human respiratory system?",
+    "options": [
+      "Alveoli",
+      "Bronchi",
+      "Nostrils",
+      "Stomata"
+    ],
+    "answerIndex": 2,
+    "reason": "Air enters the body through the nostrils into the nasal cavity (p. 17)."
+  },
+  {
+    "id": "c7_science_ch1_2_q211",
+    "qNum": 211,
+    "question": "A team of climbers was climbing a high mountain. When they reached near top they felt difficulty in breathing because at high altitude there is",
+    "options": [
+      "more oxygen.",
+      "less oxygen.",
+      "more carbon dioxide.",
+      "low temperatures."
+    ],
+    "answerIndex": 1,
+    "reason": "Air is thinner at high altitude, providing less oxygen for gas exchange in the alveoli (p. 24)."
+  },
+  {
+    "id": "c7_science_ch1_2_q212",
+    "qNum": 212,
+    "question": "The exchange of gases between blood and air takes place at:",
+    "options": [
+      "Trachea",
+      "Bronchi",
+      "Bronchioles",
+      "Alveoli"
+    ],
+    "answerIndex": 3,
+    "reason": "Verbatim ETEA DM #69 match: gas exchange between air and blood capillaries occurs in alveoli (pp. 17–18, 24)."
+  },
+  {
+    "id": "c7_science_ch1_2_q213",
+    "qNum": 213,
+    "question": "The statement 'Thick walls of alveoli help in exchange of gases' is:",
+    "options": [
+      "True, because thick walls protect against blood pressure",
+      "False, because alveoli have very thin (1-cell thick) walls to allow rapid diffusion",
+      "True, because thick walls hold more nitrogen",
+      "False, because alveoli have no walls at all"
+    ],
+    "answerIndex": 1,
+    "reason": "Alveoli walls are only one cell thick so O₂ and CO₂ diffuse across rapidly (pp. 18, 26)."
+  },
+  {
+    "id": "c7_science_ch1_2_q214",
+    "qNum": 214,
+    "question": "By which process are oxygen and carbon dioxide exchanged between alveoli and blood capillaries?",
+    "options": [
+      "Clotting",
+      "Photosynthesis",
+      "Diffusion",
+      "Transpiration"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim ETEA PET #84 match: gases exchange across alveolar and capillary walls by diffusion (p. 17)."
+  },
+  {
+    "id": "c7_science_ch1_2_q215",
+    "qNum": 215,
+    "question": "How thick is the wall of an alveolus?",
+    "options": [
+      "Covered by a waxy cuticle",
+      "Only one cell thick",
+      "Ten cells thick",
+      "As thick as an artery wall"
+    ],
+    "answerIndex": 1,
+    "reason": "DO YOU KNOW? (p. 18): Alveoli have 1-cell-thick walls for fast gas diffusion."
+  },
+  {
+    "id": "c7_science_ch1_2_q216",
+    "qNum": 216,
+    "question": "According to the textbook's 'Interesting Facts' box, if all the alveoli in human lungs were flattened out, their combined surface area would equal the size of a:",
+    "options": [
+      "Tennis court",
+      "Classroom desk",
+      "Postage stamp",
+      "Football stadium"
+    ],
+    "answerIndex": 0,
+    "reason": "INTERESTING FACTS (p. 18): Flattened alveoli have a total surface area about the size of a tennis court."
+  },
+  {
+    "id": "c7_science_ch1_2_q217",
+    "qNum": 217,
+    "question": "Which set lists the key features of alveoli that make gas exchange highly efficient (DO YOU KNOW?, p. 18)?",
+    "options": [
+      "Woody rings, small surface area, and stagnant air",
+      "Impermeable cuticle and high blood pressure",
+      "Thick muscular wall, dry surface, zero capillaries, and one-way valves",
+      "One-cell-thick wall, large surface area, moist surface, rich capillary network, and fresh air supply"
+    ],
+    "answerIndex": 3,
+    "reason": "DO YOU KNOW? (p. 18) highlights all five features: thin wall, large area, moisture, capillaries, fresh air."
+  },
+  {
+    "id": "c7_science_ch1_2_q218",
+    "qNum": 218,
+    "question": "Why do mountaineers climbing very high peaks often carry oxygen cylinders?",
+    "options": [
+      "To stop anaerobic lactic acid from turning into glucose",
+      "To warm their nasal cavity",
+      "To compensate for the reduced oxygen concentration in high-altitude air",
+      "To increase nitrogen levels in their blood"
+    ],
+    "answerIndex": 2,
+    "reason": "High altitude has less oxygen, so supplemental O₂ supports alveolar diffusion and aerobic respiration (p. 24)."
+  },
+  {
+    "id": "c7_science_ch1_2_q219",
+    "qNum": 219,
+    "question": "At the alveoli, in which directions do oxygen and carbon dioxide diffuse?",
+    "options": [
+      "Carbon dioxide diffuses from alveoli into blood; oxygen diffuses from blood into alveoli",
+      "Oxygen diffuses from alveoli into blood capillaries; carbon dioxide diffuses from blood into alveoli",
+      "Both gases diffuse from blood into alveoli",
+      "Both gases diffuse from alveoli into blood"
+    ],
+    "answerIndex": 1,
+    "reason": "O₂ moves into blood for transport to body cells, while waste CO₂ moves out of blood into alveoli to be exhaled (p. 17)."
+  },
+  {
+    "id": "c7_science_ch1_2_q220",
+    "qNum": 220,
+    "question": "If a lung disease thickened the walls of the alveoli, what would be the immediate effect?",
+    "options": [
+      "Gas diffusion between air and blood would slow down, reducing oxygen delivery",
+      "Alveoli would turn into arteries",
+      "Lungs would become muscular",
+      "Oxygen diffusion would double"
+    ],
+    "answerIndex": 0,
+    "reason": "Thin 1-cell walls are essential for rapid diffusion; thicker walls impede gas exchange (pp. 18, 26)."
+  },
+  {
+    "id": "c7_science_ch1_2_q221",
+    "qNum": 221,
+    "question": "Approximately how many alveoli are present inside human lungs?",
+    "options": [
+      "About 55",
+      "About 100",
+      "Exactly 4",
+      "Millions"
+    ],
+    "answerIndex": 3,
+    "reason": "Human lungs contain millions of tiny alveoli creating a massive gas-exchange surface (pp. 17–18)."
+  },
+  {
+    "id": "c7_science_ch1_2_q222",
+    "qNum": 222,
+    "question": "Why must the inner lining of alveoli stay moist?",
+    "options": [
+      "Moisture hardens the alveolar wall",
+      "Dry air would turn blood into plasma",
+      "Gases dissolve in the thin moisture layer before diffusing across the alveolar wall",
+      "Moisture traps nitrogen for haemoglobin"
+    ],
+    "answerIndex": 2,
+    "reason": "A moist surface helps O₂ and CO₂ dissolve and diffuse efficiently across the 1-cell wall (p. 18)."
+  },
+  {
+    "id": "c7_science_ch1_2_q223",
+    "qNum": 223,
+    "question": "Which tiny blood vessels wrap closely around every alveolus to pick up oxygen and drop off carbon dioxide?",
+    "options": [
+      "Venae cavae",
+      "Capillaries",
+      "Woody veins",
+      "Aortas"
+    ],
+    "answerIndex": 1,
+    "reason": "Networks of 1-cell-thick blood capillaries surround the alveoli for gas exchange (pp. 17–18)."
+  },
+  {
+    "id": "c7_science_ch1_2_q224",
+    "qNum": 224,
+    "question": "Which of the following does NOT occur in the alveoli?",
+    "options": [
+      "Pumping of blood by cardiac muscles",
+      "Contact between fresh inhaled air and moist thin membranes",
+      "Diffusion of oxygen into capillaries",
+      "Diffusion of carbon dioxide into air sacs"
+    ],
+    "answerIndex": 0,
+    "reason": "Pumping of blood is performed by the heart's cardiac muscles, not by alveoli (pp. 17–18, 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q225",
+    "qNum": 225,
+    "question": "Why does having millions of tiny alveoli work far better than having two large hollow empty sacs of the same lung volume?",
+    "options": [
+      "Tiny sacs have thicker muscular walls",
+      "Large sacs cannot connect to the trachea",
+      "Tiny sacs do not need blood capillaries",
+      "Millions of tiny sacs create a vastly larger total surface area (tennis-court size) for gas exchange"
+    ],
+    "answerIndex": 3,
+    "reason": "Subdividing the lungs into millions of tiny alveoli maximizes surface area for diffusion (p. 18)."
+  },
+  {
+    "id": "c7_science_ch1_2_q226",
+    "qNum": 226,
+    "question": "The statement 'Breathing is a chemical process while respiration is a physical process' is:",
+    "options": [
+      "True, because respiration happens outside cells",
+      "False, because both are purely physical processes",
+      "False, because breathing is a physical process while respiration is a biochemical process",
+      "True, because breathing uses respiratory enzymes"
+    ],
+    "answerIndex": 2,
+    "reason": "Table p. 18 & Ex. B Q1 (p. 26): Breathing is physical; cellular respiration is biochemical."
+  },
+  {
+    "id": "c7_science_ch1_2_q227",
+    "qNum": 227,
+    "question": "According to the Breathing vs. Respiration table, which statement is TRUE?",
+    "options": [
+      "Neither breathing nor respiration involves oxygen",
+      "Breathing occurs outside cells with no energy release or enzymes; respiration occurs inside cells using enzymes and releases energy",
+      "Breathing releases large energy inside mitochondria; respiration moves air through the nose",
+      "Both breathing and respiration require respiratory enzymes"
+    ],
+    "answerIndex": 1,
+    "reason": "All four rows of the p. 18 table contrast physical/outside/no-energy/ no-enzymes (breathing) with biochemical/inside/energy/enzymes (respiration)."
+  },
+  {
+    "id": "c7_science_ch1_2_q228",
+    "qNum": 228,
+    "question": "In Structured Q1, inhaled air contains 21% oxygen and exhaled air contains 16% oxygen. Why is oxygen lower in exhaled air?",
+    "options": [
+      "Some inhaled oxygen diffused into blood at the alveoli and was used by body cells for respiration",
+      "Oxygen was converted into nitrogen inside the trachea",
+      "Lungs permanently store 5% of oxygen as liquid",
+      "Nostrils filtered out 5% of the oxygen"
+    ],
+    "answerIndex": 0,
+    "reason": "Body cells consume O₂ during cellular respiration, lowering exhaled O₂ from 21% to 16% (p. 27)."
+  },
+  {
+    "id": "c7_science_ch1_2_q229",
+    "qNum": 229,
+    "question": "In Structured Q1, carbon dioxide rises from 0.04% in inhaled air to 4% in exhaled air. Where does this extra carbon dioxide come from?",
+    "options": [
+      "It is converted from atmospheric nitrogen",
+      "It leaks from the stomach into the larynx",
+      "It is manufactured by the nasal cavity",
+      "It is produced as a waste gas by body cells during cellular respiration"
+    ],
+    "answerIndex": 3,
+    "reason": "Cellular respiration produces CO₂, which diffuses from blood into alveoli and is exhaled (4% vs. 0.04%) (p. 27)."
+  },
+  {
+    "id": "c7_science_ch1_2_q230",
+    "qNum": 230,
+    "question": "In the Inhaled vs. Exhaled air table, which gas stays unchanged at 78% in both inhaled and exhaled air?",
+    "options": [
+      "Water vapour",
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide"
+    ],
+    "answerIndex": 2,
+    "reason": "Nitrogen (78%) is neither used nor produced by human respiration, so its percentage stays constant (p. 27)."
+  },
+  {
+    "id": "c7_science_ch1_2_q231",
+    "qNum": 231,
+    "question": "In the plastic bottle-and-balloon breathing model (Try it out, p. 18), what happens to the inner balloon (lung) when you pull DOWN on the bottom rubber sheet (diaphragm)?",
+    "options": [
+      "The inner balloon collapses completely",
+      "The inner balloon inflates (simulating inhalation) as space inside the bottle increases",
+      "The bottle fills with water",
+      "Nothing happens because balloons are non-muscular"
+    ],
+    "answerIndex": 1,
+    "reason": "Pulling down the bottom diaphragm sheet expands the chest/bottle cavity, drawing air into the inner lung balloon (p. 18)."
+  },
+  {
+    "id": "c7_science_ch1_2_q232",
+    "qNum": 232,
+    "question": "Why are human lungs unable to expand or contract on their own during breathing?",
+    "options": [
+      "They are spongy and non-muscular",
+      "They are sealed with waxy cuticle",
+      "They are made of dead xylem",
+      "They are filled with solid bone"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim ETEA CT Peshawar 2025 #69 match: lungs are spongy and non-muscular; surrounding muscles move them (p. 18)."
+  },
+  {
+    "id": "c7_science_ch1_2_q233",
+    "qNum": 233,
+    "question": "What are the two phases of the physical process of breathing?",
+    "options": [
+      "Transpiration and diffusion",
+      "Aerobic and anaerobic",
+      "Clotting and immunity",
+      "Inhalation (taking air in) and exhalation (pushing air out)"
+    ],
+    "answerIndex": 3,
+    "reason": "Breathing consists of inhalation (lungs expand) and exhalation (lungs compress) (p. 18)."
+  },
+  {
+    "id": "c7_science_ch1_2_q234",
+    "qNum": 234,
+    "question": "How does the water vapour content of exhaled air compare with inhaled air?",
+    "options": [
+      "Inhaled air is saturated, whereas exhaled air has zero water vapour",
+      "Both have 0.04% water vapour",
+      "Inhaled air has variable water vapour, whereas exhaled air is saturated with water vapour",
+      "Exhaled air contains no water vapour at all"
+    ],
+    "answerIndex": 2,
+    "reason": "Table p. 27: Water vapour changes from 'variable' in inhaled air to 'saturated' in exhaled air."
+  },
+  {
+    "id": "c7_science_ch1_2_q235",
+    "qNum": 235,
+    "question": "Which process requires respiratory enzymes?",
+    "options": [
+      "Both breathing and inhalation",
+      "Cellular respiration only",
+      "Neither breathing nor respiration",
+      "Breathing only"
+    ],
+    "answerIndex": 1,
+    "reason": "Table p. 18: Cellular respiration requires respiratory enzymes; breathing does not."
+  },
+  {
+    "id": "c7_science_ch1_2_q236",
+    "qNum": 236,
+    "question": "At what biological level does breathing occur compared to cellular respiration?",
+    "options": [
+      "Breathing occurs at the organism/organ-system level (outside cells); respiration occurs inside cells",
+      "Both occur outside the body",
+      "Breathing occurs inside mitochondria; respiration occurs in nostrils",
+      "Both occur only inside red blood cells"
+    ],
+    "answerIndex": 0,
+    "reason": "Breathing is an organism-level physical process; cellular respiration is an intracellular biochemical process (p. 18)."
+  },
+  {
+    "id": "c7_science_ch1_2_q237",
+    "qNum": 237,
+    "question": "Based on the p. 27 table (CO₂: 0.04% inhaled → 4% exhaled), exhaled air contains how many times more carbon dioxide than inhaled air?",
+    "options": [
+      "4 times more",
+      "10 times more",
+      "21 times more",
+      "100 times more"
+    ],
+    "answerIndex": 3,
+    "reason": "4% ÷ 0.04% = 100 times higher CO₂ concentration in exhaled air (p. 27)."
+  },
+  {
+    "id": "c7_science_ch1_2_q238",
+    "qNum": 238,
+    "question": "In Activity 2.1, a student exhales through a rubber tube into an inverted water-filled bottle standing in a water tub. What does the volume of displaced water measure?",
+    "options": [
+      "The student's pulse rate in bpm",
+      "The thickness of alveolar walls",
+      "The student's lung air capacity (exhaled air volume)",
+      "The percentage of nitrogen in air"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 2.1 (p. 19) measures lung air capacity by water displacement."
+  },
+  {
+    "id": "c7_science_ch1_2_q239",
+    "qNum": 239,
+    "question": "What causes the spongy, non-muscular lungs to expand during inhalation and compress during exhalation?",
+    "options": [
+      "Opening and closing of stomata",
+      "The action of surrounding chest and diaphragm muscles",
+      "Pumping of blood by the left ventricle",
+      "Contraction of the trachea windpipe"
+    ],
+    "answerIndex": 1,
+    "reason": "Surrounding respiratory muscles expand and compress the spongy non-muscular lungs (p. 18)."
+  },
+  {
+    "id": "c7_science_ch1_2_q240",
+    "qNum": 240,
+    "question": "How much percentage of oxygen is absorbed by the body from inhaled air according to the p. 27 table (21% inhaled vs. 16% exhaled)?",
+    "options": [
+      "5%",
+      "16%",
+      "21%",
+      "4%"
+    ],
+    "answerIndex": 0,
+    "reason": "21% − 16% = 5% of the air volume is absorbed as oxygen (p. 27)."
+  },
+  {
+    "id": "c7_science_ch1_2_q241",
+    "qNum": 241,
+    "question": "Which component of blood is liquid?",
+    "options": [
+      "Plasma",
+      "Red blood cell",
+      "White blood cell",
+      "Platelets"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim ETEA CT #87/#90 match: plasma is the pale-yellow liquid component making up 55% of blood (pp. 20, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q242",
+    "qNum": 242,
+    "question": "According to Fig. 2.7, what are the exact textbook percentages of plasma, red blood cells, and white blood cells + platelets in human blood?",
+    "options": [
+      "50% plasma, 25% RBCs, and 25% WBCs",
+      "44% plasma, 55% red blood cells, and 1% platelets",
+      "78% plasma, 21% red blood cells, and 1% white blood cells",
+      "55% plasma, 44% red blood cells, and 1% white blood cells + platelets"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 2.7 (p. 20) & ETEA PST #132: Blood = 55% plasma, 44% RBCs, 1% WBCs + platelets."
+  },
+  {
+    "id": "c7_science_ch1_2_q243",
+    "qNum": 243,
+    "question": "Which three main components make up the human circulatory system?",
+    "options": [
+      "Trachea, bronchi, and alveoli",
+      "Blood, blood vessels, and heart",
+      "Root, stem, and leaves",
+      "Plasma, xylem, and phloem"
+    ],
+    "answerIndex": 1,
+    "reason": "The human circulatory system consists of the heart, blood vessels, and blood (pp. 19, 28)."
+  },
+  {
+    "id": "c7_science_ch1_2_q244",
+    "qNum": 244,
+    "question": "Why is the human circulatory system called a 'closed circulatory system'?",
+    "options": [
+      "Because blood always remains confined inside blood vessels and the heart",
+      "Because the heart has no openings or valves",
+      "Because blood never reaches the capillaries",
+      "Because blood stops flowing at night"
+    ],
+    "answerIndex": 0,
+    "reason": "In a closed circulatory system, blood is always enclosed inside vessels (p. 19)."
+  },
+  {
+    "id": "c7_science_ch1_2_q245",
+    "qNum": 245,
+    "question": "Which four categories of things are transported throughout the body by the circulatory system (SLO 9 & §2.3)?",
+    "options": [
+      "Sand, compost, nitrates, and magnesium",
+      "Light, sound, gravity, and magnetism",
+      "Starch, chlorophyll, cuticle, and wood",
+      "Gases, nutrients, wastes, and heat"
+    ],
+    "answerIndex": 3,
+    "reason": "Blood transports gases (O₂/CO₂), nutrients, wastes, and heat across the body (pp. 15, 19)."
+  },
+  {
+    "id": "c7_science_ch1_2_q246",
+    "qNum": 246,
+    "question": "Approximately how much blood does an average adult human body contain?",
+    "options": [
+      "About 1 litre",
+      "About 15 litres",
+      "About 5 litres",
+      "About 0.5 litre"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim ETEA CT #140 match & DO YOU KNOW? (p. 23): the human body has about 5 litres of blood."
+  },
+  {
+    "id": "c7_science_ch1_2_q247",
+    "qNum": 247,
+    "question": "What is the colour of blood plasma, and what substances does it carry?",
+    "options": [
+      "Dark blue gas carrying only nitrogen",
+      "Pale-yellow liquid carrying water, ions, proteins, nutrients, wastes, gases, and hormones",
+      "Colourless wax protecting blood vessels",
+      "Bright red solid carrying only haemoglobin"
+    ],
+    "answerIndex": 1,
+    "reason": "Plasma is a pale-yellow liquid (55% of blood) carrying water, ions, proteins, nutrients, wastes, gases, and hormones (p. 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q248",
+    "qNum": 248,
+    "question": "In a centrifuged test tube of blood (Fig. 2.7, p. 20), which component forms the largest (55%) top liquid layer?",
+    "options": [
+      "Plasma",
+      "Platelets",
+      "Red blood cells",
+      "White blood cells"
+    ],
+    "answerIndex": 0,
+    "reason": "Plasma makes up 55% of blood volume and sits as the pale-yellow liquid layer on top (p. 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q249",
+    "qNum": 249,
+    "question": "If red blood cells make up 44% of blood and plasma makes up 55%, what percentage is made up of white blood cells and platelets combined?",
+    "options": [
+      "11%",
+      "45%",
+      "10%",
+      "1%"
+    ],
+    "answerIndex": 3,
+    "reason": "100% − (55% + 44%) = 1% for WBCs and platelets combined (p. 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q250",
+    "qNum": 250,
+    "question": "How do the human respiratory and circulatory systems work together directly?",
+    "options": [
+      "The respiratory system pumps blood through the aorta",
+      "Both systems operate completely independently with no connection",
+      "The respiratory system brings O₂ into alveoli and removes CO₂, while the circulatory system transports O₂ to cells and brings CO₂ back to lungs",
+      "The circulatory system filters dust in the nostrils"
+    ],
+    "answerIndex": 2,
+    "reason": "Alveoli and pulmonary capillaries link the two systems so O₂ reaches cells and CO₂ is exhaled (pp. 17–23, 28)."
+  },
+  {
+    "id": "c7_science_ch1_2_q251",
+    "qNum": 251,
+    "question": "Which component of blood is responsible for transporting hormones and dissolved nutrients from the digestive system?",
+    "options": [
+      "Valves",
+      "Plasma",
+      "Platelets",
+      "Haemoglobin"
+    ],
+    "answerIndex": 1,
+    "reason": "Plasma carries water, ions, proteins, nutrients, wastes, gases, and hormones (p. 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q252",
+    "qNum": 252,
+    "question": "Which of the following is NOT a cellular/solid component of blood?",
+    "options": [
+      "Plasma",
+      "Red blood cells",
+      "White blood cells",
+      "Platelets"
+    ],
+    "answerIndex": 0,
+    "reason": "Plasma is the liquid matrix; RBCs, WBCs, and platelets are the cellular/fragment components (pp. 20, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q253",
+    "qNum": 253,
+    "question": "Besides gases, nutrients, and wastes, what physical quantity does circulating blood distribute to help regulate body temperature?",
+    "options": [
+      "Sound",
+      "Electricity",
+      "Sunlight",
+      "Heat"
+    ],
+    "answerIndex": 3,
+    "reason": "The circulatory system transports gases, nutrients, wastes, and heat (pp. 15, 19)."
+  },
+  {
+    "id": "c7_science_ch1_2_q254",
+    "qNum": 254,
+    "question": "Together, all solid/cellular elements (RBCs + WBCs + platelets) make up what percentage of blood volume?",
+    "options": [
+      "99%",
+      "55%",
+      "45%",
+      "1%"
+    ],
+    "answerIndex": 2,
+    "reason": "44% RBCs + 1% WBCs & platelets = 45% cellular fraction, with 55% liquid plasma (p. 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q255",
+    "qNum": 255,
+    "question": "Why is blood considered a transport medium rather than a single type of cell?",
+    "options": [
+      "It is made only of pure water",
+      "It consists of liquid plasma suspending three distinct cellular components (RBCs, WBCs, platelets)",
+      "It contains only dead tissue",
+      "It is stored inside the alveoli"
+    ],
+    "answerIndex": 1,
+    "reason": "Blood is a complex fluid tissue of 55% plasma plus RBCs, WBCs, and platelets (p. 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q256",
+    "qNum": 256,
+    "question": "A person affected with anaemia looks pale and feels tired. All his body cells are getting",
+    "options": [
+      "less food.",
+      "less oxygen.",
+      "less water.",
+      "less carbon dioxide."
+    ],
+    "answerIndex": 1,
+    "reason": "Anaemia is a deficiency of RBCs/haemoglobin, so body cells receive less oxygen for energy release (pp. 20, 24)."
+  },
+  {
+    "id": "c7_science_ch1_2_q257",
+    "qNum": 257,
+    "question": "The diagram shows different types of blood cells (A = large granulocyte WBC, B = numerous red biconcave disc cells, C = curved-nucleus WBC, D = tiny irregular fragments). Which cell is filled with haemoglobin?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answerIndex": 1,
+    "reason": "In the p. 25 diagram, B points to the round red biconcave disc-shaped red blood cells filled with haemoglobin."
+  },
+  {
+    "id": "c7_science_ch1_2_q258",
+    "qNum": 258,
+    "question": "Deficiency of red blood cells (or haemoglobin) causes which medical condition?",
+    "options": [
+      "Dengue fever",
+      "AIDS",
+      "Anaemia",
+      "Tuberculosis"
+    ],
+    "answerIndex": 2,
+    "reason": "Verbatim ETEA PET #64 match & Table p. 20: deficiency of RBCs causes anaemia."
+  },
+  {
+    "id": "c7_science_ch1_2_q259",
+    "qNum": 259,
+    "question": "What is the exact shape of a human red blood cell as described in the p. 20 table?",
+    "options": [
+      "Long branching fibrous threads",
+      "Square flat plates",
+      "Irregular-shaped tiny fragments",
+      "Disc-shaped with a depression on each side"
+    ],
+    "answerIndex": 3,
+    "reason": "Table p. 20 describes RBCs as disc-shaped with a depression on each side (biconcave disc)."
+  },
+  {
+    "id": "c7_science_ch1_2_q260",
+    "qNum": 260,
+    "question": "Which iron-rich red protein inside red blood cells binds and carries oxygen?",
+    "options": [
+      "Haemoglobin",
+      "Lactic acid",
+      "Chlorophyll",
+      "Plasma"
+    ],
+    "answerIndex": 0,
+    "reason": "Haemoglobin inside RBCs binds oxygen in the lungs and carries it to body cells (p. 20; ETEA BPS-15 Batch 4 match)."
+  },
+  {
+    "id": "c7_science_ch1_2_q261",
+    "qNum": 261,
+    "question": "Red blood cells make up approximately what percentage of total blood volume?",
+    "options": [
+      "55%",
+      "1%",
+      "21%",
+      "44%"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 2.7 (p. 20): Red blood cells constitute 44% of blood volume."
+  },
+  {
+    "id": "c7_science_ch1_2_q262",
+    "qNum": 262,
+    "question": "What is the primary function of red blood cells?",
+    "options": [
+      "Destroying bacteria and viruses",
+      "Pumping blood through the aorta",
+      "Carrying oxygen from the lungs to all body cells",
+      "Clotting blood at wounds"
+    ],
+    "answerIndex": 2,
+    "reason": "RBCs contain haemoglobin specifically to transport oxygen throughout the body (p. 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q263",
+    "qNum": 263,
+    "question": "Why does receiving less oxygen make an anaemic person feel constantly tired and weak?",
+    "options": [
+      "Their lungs become muscular",
+      "Body cells cannot perform enough aerobic respiration to release sufficient energy",
+      "Their plasma freezes in veins",
+      "Their platelets stop clotting"
+    ],
+    "answerIndex": 1,
+    "reason": "Less O₂ means slower aerobic respiration in mitochondria and therefore less energy released (pp. 16, 20, 24)."
+  },
+  {
+    "id": "c7_science_ch1_2_q264",
+    "qNum": 264,
+    "question": "In the blood-smear diagram of Exercise A Q9, why are the cells labelled B by far the most numerous cells visible?",
+    "options": [
+      "Because red blood cells make up 44% of blood, whereas WBCs and platelets together make up only 1%",
+      "Because plasma is made of cells labelled B",
+      "Because WBCs are never found in blood",
+      "Because platelets are larger than RBCs"
+    ],
+    "answerIndex": 0,
+    "reason": "RBCs account for 44% of blood volume and vastly outnumber WBCs and platelets (1% combined) (pp. 20, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q265",
+    "qNum": 265,
+    "question": "How does the biconcave disc shape (depression on each side) of a red blood cell help its function?",
+    "options": [
+      "It lets the cell engulf germs",
+      "It stores large quantities of nitrogen",
+      "It allows the cell to clot wounds",
+      "It increases surface area for faster oxygen uptake and release"
+    ],
+    "answerIndex": 3,
+    "reason": "The disc shape with depressions on both sides maximizes surface area for oxygen diffusion (p. 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q266",
+    "qNum": 266,
+    "question": "Which pigment gives human blood its characteristic red colour?",
+    "options": [
+      "Plasma protein",
+      "Chlorophyll",
+      "Haemoglobin",
+      "Cobalt chloride"
+    ],
+    "answerIndex": 2,
+    "reason": "Haemoglobin inside red blood cells gives blood its red colour and binds oxygen (p. 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q267",
+    "qNum": 267,
+    "question": "How do red blood cells pass through the narrowest blood capillaries?",
+    "options": [
+      "Ten abreast at high speed",
+      "In a single line (one behind another)",
+      "They cannot enter capillaries",
+      "They dissolve into plasma first"
+    ],
+    "answerIndex": 1,
+    "reason": "Capillaries are so narrow that RBCs pass through them in a single line (p. 21)."
+  },
+  {
+    "id": "c7_science_ch1_2_q268",
+    "qNum": 268,
+    "question": "Which of the following is NOT true of red blood cells?",
+    "options": [
+      "They clot blood to stop bleeding",
+      "They contain haemoglobin",
+      "Their deficiency causes anaemia",
+      "They are disc-shaped with a depression on each side"
+    ],
+    "answerIndex": 0,
+    "reason": "Blood clotting is the function of platelets, not red blood cells (p. 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q269",
+    "qNum": 269,
+    "question": "Just as chlorophyll is the key pigment in plant chloroplasts, which protein is the key oxygen-carrying pigment in human red blood cells?",
+    "options": [
+      "Nitrates",
+      "Plasma",
+      "Lactic acid",
+      "Haemoglobin"
+    ],
+    "answerIndex": 3,
+    "reason": "Haemoglobin in RBCs binds O₂, analogous to chlorophyll's specialized pigment role in plants (pp. 7, 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q270",
+    "qNum": 270,
+    "question": "A blood test shows a patient has a normal platelet count and normal WBC count, but a very low RBC count. Which symptoms are most likely?",
+    "options": [
+      "Uncontrolled bleeding from Dengue",
+      "Complete immune failure from AIDS",
+      "Pale skin and fatigue (anaemia)",
+      "Increased oxygen delivery to muscles"
+    ],
+    "answerIndex": 2,
+    "reason": "Low RBC count causes anaemia, characterized by paleness and tiredness (pp. 20, 24)."
+  },
+  {
+    "id": "c7_science_ch1_2_q271",
+    "qNum": 271,
+    "question": "The statement 'Blood clotting requires platelets' is:",
+    "options": [
+      "False, blood clotting requires haemoglobin",
+      "True",
+      "False, blood clotting is performed only by plasma",
+      "False, blood clotting requires red blood cells"
+    ],
+    "answerIndex": 1,
+    "reason": "Platelets stop bleeding by forming blood clots at injured vessels (pp. 20, 26)."
+  },
+  {
+    "id": "c7_science_ch1_2_q272",
+    "qNum": 272,
+    "question": "Platelets are irregular-shaped cell fragments in blood. Which disease is specifically associated with a sharp decline in the number of platelets?",
+    "options": [
+      "Dengue fever",
+      "Asthma",
+      "Anaemia",
+      "Tuberculosis"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim ETEA CT Mardan 2025 #100/#3 match & Table p. 20: Dengue fever virus reduces the number of platelets."
+  },
+  {
+    "id": "c7_science_ch1_2_q273",
+    "qNum": 273,
+    "question": "What is the structure of platelets as described in the p. 20 table?",
+    "options": [
+      "Disc-shaped cells with a depression on each side",
+      "Pale-yellow liquid droplets",
+      "Long thick-walled dead tubes",
+      "Irregular-shaped small pieces (fragments) of cells"
+    ],
+    "answerIndex": 3,
+    "reason": "Table p. 20: Platelets are irregular-shaped small pieces of cells."
+  },
+  {
+    "id": "c7_science_ch1_2_q274",
+    "qNum": 274,
+    "question": "What is the main function of white blood cells (WBCs)?",
+    "options": [
+      "Stopping bleeding by clotting",
+      "Transporting heat and hormones as a liquid",
+      "Protecting the body from germs (forming the immune system)",
+      "Carrying oxygen with haemoglobin"
+    ],
+    "answerIndex": 2,
+    "reason": "WBCs defend the body against disease-causing germs as part of the immune system (p. 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q275",
+    "qNum": 275,
+    "question": "Which virus attacks white blood cells, leading to failure of the body's immune system?",
+    "options": [
+      "Haemoglobin",
+      "AIDS virus (HIV)",
+      "Dengue fever virus",
+      "Bacteria in compost"
+    ],
+    "answerIndex": 1,
+    "reason": "Table p. 20: The AIDS virus attacks WBCs, causing immune system failure."
+  },
+  {
+    "id": "c7_science_ch1_2_q276",
+    "qNum": 276,
+    "question": "How does the textbook describe the appearance of white blood cells?",
+    "options": [
+      "Different types, sizes, and shapes",
+      "All identical biconcave red discs",
+      "All tiny irregular colourless fragments",
+      "Completely liquid with no cell boundary"
+    ],
+    "answerIndex": 0,
+    "reason": "Table p. 20: WBCs exist in different types, sizes, and shapes."
+  },
+  {
+    "id": "c7_science_ch1_2_q277",
+    "qNum": 277,
+    "question": "Why is a dangerously low platelet count in a Dengue fever patient life-threatening?",
+    "options": [
+      "Lungs stop exchanging oxygen",
+      "Heart valves disappear",
+      "Red blood cells lose their haemoglobin",
+      "Blood cannot clot properly, increasing the risk of serious bleeding"
+    ],
+    "answerIndex": 3,
+    "reason": "Because platelets are required for clotting, a sharp drop in platelets causes bleeding risk (pp. 20, 26)."
+  },
+  {
+    "id": "c7_science_ch1_2_q278",
+    "qNum": 278,
+    "question": "Which triple correctly pairs each blood component with its associated disease from p. 20?",
+    "options": [
+      "Plasma — Anaemia; Platelets — Asthma; WBCs — Dengue",
+      "RBCs — Dengue fever; Platelets — AIDS; WBCs — Anaemia",
+      "RBCs — Anaemia; Platelets — Dengue fever; WBCs — AIDS",
+      "RBCs — AIDS; Platelets — Anaemia; WBCs — Dengue fever"
+    ],
+    "answerIndex": 2,
+    "reason": "Table p. 20 links RBC deficiency → Anaemia, Dengue virus → low Platelets, and AIDS virus → WBC immune failure."
+  },
+  {
+    "id": "c7_science_ch1_2_q279",
+    "qNum": 279,
+    "question": "All of the following statements are correct regarding platelets EXCEPT:",
+    "options": [
+      "They are irregular-shaped small cell fragments",
+      "They contain haemoglobin to carry oxygen",
+      "They help stop bleeding by clotting",
+      "Their number declines in Dengue fever"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA PST Batch 2 #68 match: haemoglobin belongs to RBCs, not platelets (p. 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q280",
+    "qNum": 280,
+    "question": "If a patient's white blood cells are destroyed by the AIDS virus, what happens to their body?",
+    "options": [
+      "The immune system fails, leaving the body unable to fight off germs and infections",
+      "Platelets double in size",
+      "Arteries lose their muscular walls",
+      "Blood immediately turns pale yellow"
+    ],
+    "answerIndex": 0,
+    "reason": "WBCs form the immune defense; attacking them causes immune failure (p. 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q281",
+    "qNum": 281,
+    "question": "Together, platelets and white blood cells account for what percentage of blood volume?",
+    "options": [
+      "25%",
+      "44%",
+      "55%",
+      "1%"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 2.7 (p. 20): WBCs and platelets together make up 1% of blood."
+  },
+  {
+    "id": "c7_science_ch1_2_q282",
+    "qNum": 282,
+    "question": "In the Exercise A Q9 blood-smear diagram, label D points to tiny irregular fragments scattered between red blood cells. What are they?",
+    "options": [
+      "Red blood cells",
+      "White blood cells",
+      "Platelets",
+      "Alveoli"
+    ],
+    "answerIndex": 2,
+    "reason": "Tiny irregular fragments in a blood smear are platelets (pp. 20, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q283",
+    "qNum": 283,
+    "question": "In the Exercise A Q9 blood-smear diagram, labels A and C point to larger cells with prominent purple-stained nuclei. What type of blood cells are A and C?",
+    "options": [
+      "Platelets",
+      "White blood cells (of different shapes/types)",
+      "Plasma droplets",
+      "Red blood cells"
+    ],
+    "answerIndex": 1,
+    "reason": "WBCs come in different types, sizes, and shapes with visible nuclei (pp. 20, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q284",
+    "qNum": 284,
+    "question": "When you accidentally cut your finger, which blood component acts immediately to plug the wound and stop blood loss?",
+    "options": [
+      "Platelets",
+      "Guard cells",
+      "Red blood cells",
+      "Alveoli"
+    ],
+    "answerIndex": 0,
+    "reason": "Platelets initiate clotting to seal cuts and stop bleeding (p. 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q285",
+    "qNum": 285,
+    "question": "How do WBCs and platelets differ in function?",
+    "options": [
+      "WBCs clot blood, whereas platelets fight germs",
+      "Both carry oxygen via haemoglobin",
+      "Both are non-cellular liquids",
+      "WBCs fight germs (immunity), whereas platelets clot blood to stop bleeding"
+    ],
+    "answerIndex": 3,
+    "reason": "WBCs = immune defense against germs; Platelets = clotting to stop bleeding (p. 20)."
+  },
+  {
+    "id": "c7_science_ch1_2_q286",
+    "qNum": 286,
+    "question": "Which blood vessels have the thickest, most muscular walls?",
+    "options": [
+      "Capillaries",
+      "Bronchioles",
+      "Arteries",
+      "Veins"
+    ],
+    "answerIndex": 2,
+    "reason": "Arteries have thick muscular walls to withstand high blood pressure from the heart (pp. 21, 26; ETEA CT #17 match)."
+  },
+  {
+    "id": "c7_science_ch1_2_q287",
+    "qNum": 287,
+    "question": "In Structured Q2, in which type of blood vessel can a pulse be felt?",
+    "options": [
+      "All three blood vessels equally",
+      "Arteries only",
+      "Veins only",
+      "Capillaries only"
+    ],
+    "answerIndex": 1,
+    "reason": "Pulse is the rhythmic stretching and thumping of elastic muscular artery walls with each heartbeat (pp. 21, 28)."
+  },
+  {
+    "id": "c7_science_ch1_2_q288",
+    "qNum": 288,
+    "question": "In which direction do ALL arteries carry blood?",
+    "options": [
+      "Away from the heart",
+      "Toward the heart",
+      "Only between lungs and nostrils",
+      "In both directions simultaneously"
+    ],
+    "answerIndex": 0,
+    "reason": "By definition, arteries carry blood away from the heart (p. 21)."
+  },
+  {
+    "id": "c7_science_ch1_2_q289",
+    "qNum": 289,
+    "question": "Most arteries carry oxygenated blood. Which artery is the famous EXCEPTION that carries deoxygenated blood?",
+    "options": [
+      "Pulmonary vein",
+      "Vena cava",
+      "Aorta",
+      "Pulmonary artery"
+    ],
+    "answerIndex": 3,
+    "reason": "The pulmonary artery carries deoxygenated blood from the right ventricle to the lungs (pp. 21, 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q290",
+    "qNum": 290,
+    "question": "What causes the rhythmic thump called a 'pulse' that you can feel in an artery?",
+    "options": [
+      "The clotting of platelets",
+      "The closing of valves inside capillaries",
+      "The stretching and recoiling of muscular artery walls as the heart pumps surges of blood",
+      "The movement of air through the trachea"
+    ],
+    "answerIndex": 2,
+    "reason": "Each heartbeat surges blood into arteries, stretching their walls and creating a palpable pulse (p. 21)."
+  },
+  {
+    "id": "c7_science_ch1_2_q291",
+    "qNum": 291,
+    "question": "Why do arteries need thick, strong muscular walls?",
+    "options": [
+      "To allow gases to diffuse directly through them",
+      "To withstand the high blood pressure generated when the heart pumps blood directly into them",
+      "To hold valves that prevent backflow",
+      "To slow blood down so RBCs walk single-file"
+    ],
+    "answerIndex": 1,
+    "reason": "Blood leaves the heart at high pressure, requiring thick muscular arterial walls (p. 21)."
+  },
+  {
+    "id": "c7_science_ch1_2_q292",
+    "qNum": 292,
+    "question": "According to 'Interesting Facts', if all the blood vessels of one human body were laid end-to-end, how far would they stretch?",
+    "options": [
+      "More than twice around the Earth",
+      "The length of a tennis court",
+      "Halfway across Pakistan",
+      "About 100 metres"
+    ],
+    "answerIndex": 0,
+    "reason": "INTERESTING FACTS (p. 22): Human blood vessels laid end-to-end stretch around Earth more than twice."
+  },
+  {
+    "id": "c7_science_ch1_2_q293",
+    "qNum": 293,
+    "question": "Which feature is NOT found in arteries?",
+    "options": [
+      "Blood flowing away from the heart",
+      "Thick muscular walls",
+      "High blood pressure",
+      "One-way valves along their length"
+    ],
+    "answerIndex": 3,
+    "reason": "Valves are present in veins and the heart, not along arteries (pp. 21–22, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q294",
+    "qNum": 294,
+    "question": "In a cross-section diagram comparing an artery, a vein, and a capillary, how do you immediately recognize the artery?",
+    "options": [
+      "It is only one cell thick",
+      "It has internal flap-like valves and very thin walls",
+      "It has a noticeably thicker muscular wall and a narrower round opening than the vein",
+      "It contains stomata"
+    ],
+    "answerIndex": 2,
+    "reason": "Arteries show thick muscular walls and a smaller lumen compared to veins (pp. 21, 27)."
+  },
+  {
+    "id": "c7_science_ch1_2_q295",
+    "qNum": 295,
+    "question": "What is the force exerted by circulating blood against the walls of arteries called?",
+    "options": [
+      "Lung capacity",
+      "Blood pressure",
+      "Anaemia",
+      "Transpiration pull"
+    ],
+    "answerIndex": 1,
+    "reason": "The force of blood pushing against artery walls is blood pressure (p. 21)."
+  },
+  {
+    "id": "c7_science_ch1_2_q296",
+    "qNum": 296,
+    "question": "What is the name of the largest artery that carries oxygenated blood from the left ventricle to the entire body?",
+    "options": [
+      "Aorta",
+      "Pulmonary vein",
+      "Pulmonary artery",
+      "Vena cava"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA PST #106 match & §2.4 (p. 23): The aorta carries oxygenated blood from the left ventricle to the body."
+  },
+  {
+    "id": "c7_science_ch1_2_q297",
+    "qNum": 297,
+    "question": "Why is a deep cut to a major artery much more dangerous than a cut to a capillary?",
+    "options": [
+      "Arteries contain no platelets",
+      "Arteries carry only carbon dioxide",
+      "Arteries have no walls",
+      "Blood in arteries flows under high pressure and spurts out rapidly"
+    ],
+    "answerIndex": 3,
+    "reason": "High arterial blood pressure causes rapid blood loss if a major artery is severed (p. 21)."
+  },
+  {
+    "id": "c7_science_ch1_2_q298",
+    "qNum": 298,
+    "question": "Which statement accurately compares blood speed and pressure in arteries versus capillaries?",
+    "options": [
+      "Pressure is identical in all vessels",
+      "Arteries have zero blood pressure",
+      "Blood flows fastest and at highest pressure in arteries, and slowest at lowest pressure in capillaries",
+      "Blood flows fastest in capillaries and slowest in arteries"
+    ],
+    "answerIndex": 2,
+    "reason": "Blood pressure and speed are highest in arteries leaving the heart and slow down in capillaries for exchange (p. 21)."
+  },
+  {
+    "id": "c7_science_ch1_2_q299",
+    "qNum": 299,
+    "question": "Why do doctors NOT usually draw routine blood samples from deep arteries?",
+    "options": [
+      "Arteries are only one cell thick",
+      "Arteries have thick walls and high-pressure fast blood flow, whereas veins are larger, thinner-walled, and slower-flowing",
+      "Arteries contain no plasma",
+      "Arteries contain only white blood cells"
+    ],
+    "answerIndex": 1,
+    "reason": "INTERESTING FACTS (p. 22): Blood samples are taken from veins because they are larger, thinner-walled, and have slower blood flow."
+  },
+  {
+    "id": "c7_science_ch1_2_q300",
+    "qNum": 300,
+    "question": "As arteries branch repeatedly into smaller and smaller vessels inside body tissues, what tiny vessels do they eventually form?",
+    "options": [
+      "Capillaries",
+      "Alveoli",
+      "Ventricles",
+      "Bronchi"
+    ],
+    "answerIndex": 0,
+    "reason": "Arteries branch into microscopic capillaries, which then merge into veins (p. 21)."
+  },
+  {
+    "id": "c7_science_ch1_2_q301",
+    "qNum": 301,
+    "question": "The exchange of substances between blood and body cells can take place at the:",
+    "options": [
+      "Capillaries",
+      "Veins",
+      "Arteries",
+      "Heart"
+    ],
+    "answerIndex": 0,
+    "reason": "Capillaries have 1-cell-thick walls and slow flow, enabling exchange of gases, nutrients, and wastes with cells (pp. 21, 24)."
+  },
+  {
+    "id": "c7_science_ch1_2_q302",
+    "qNum": 302,
+    "question": "Valves are flaps that keep blood flowing in one direction. Valves are found in:",
+    "options": [
+      "Artery and vein",
+      "Artery, vein and capillary",
+      "Vein and heart",
+      "Artery, vein, capillary and heart"
+    ],
+    "answerIndex": 2,
+    "reason": "One-way valves are present in veins and inside the heart to prevent backward blood flow (pp. 21–23, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q303",
+    "qNum": 303,
+    "question": "The statement 'Most veins carry blood rich in oxygen and food' is:",
+    "options": [
+      "True, because all veins leave the left ventricle",
+      "False, because most veins carry deoxygenated blood back to the heart (except the pulmonary vein)",
+      "True, because veins have thick muscular walls",
+      "False, because veins carry only plasma"
+    ],
+    "answerIndex": 1,
+    "reason": "Most veins return deoxygenated blood from body tissues to the heart; only the pulmonary vein carries oxygenated blood (pp. 21, 26)."
+  },
+  {
+    "id": "c7_science_ch1_2_q304",
+    "qNum": 304,
+    "question": "In Structured Q2, which blood vessel can ONLY be seen through a microscope, and which vessel holds MORE blood because of its wider lumen?",
+    "options": [
+      "Capillaries (microscopic only); Veins (wider lumen holding more blood)",
+      "Veins (microscopic only); Arteries (hold most blood)",
+      "Capillaries (microscopic only); Arteries (wider lumen)",
+      "Arteries (microscopic only); Capillaries (hold most blood)"
+    ],
+    "answerIndex": 0,
+    "reason": "Structured Q2a–b (pp. 27–28): Capillaries are microscopic; veins have thinner walls and a wider space holding more blood."
+  },
+  {
+    "id": "c7_science_ch1_2_q305",
+    "qNum": 305,
+    "question": "In 'Try it out', pulling down your lower eyelid while looking in a mirror lets you directly observe tiny red lines. What are these?",
+    "options": [
+      "Xylem veins",
+      "Aortas",
+      "Bronchioles",
+      "Capillaries"
+    ],
+    "answerIndex": 3,
+    "reason": "Try it out (p. 22): Pulling down the lower eyelid reveals fine blood capillaries near the surface."
+  },
+  {
+    "id": "c7_science_ch1_2_q306",
+    "qNum": 306,
+    "question": "How thick are the walls of blood capillaries?",
+    "options": [
+      "Thick and muscular",
+      "Covered with bone",
+      "Only one cell thick",
+      "Five cells thick"
+    ],
+    "answerIndex": 2,
+    "reason": "Capillaries are 1-cell thick so oxygen, nutrients, and wastes diffuse easily (p. 21)."
+  },
+  {
+    "id": "c7_science_ch1_2_q307",
+    "qNum": 307,
+    "question": "In which direction do ALL veins carry blood?",
+    "options": [
+      "Only from heart to lungs",
+      "Back toward the heart",
+      "Only from left ventricle to body",
+      "Away from the heart"
+    ],
+    "answerIndex": 1,
+    "reason": "Veins carry blood from body tissues (and lungs) back to the heart (p. 21)."
+  },
+  {
+    "id": "c7_science_ch1_2_q308",
+    "qNum": 308,
+    "question": "Most veins carry deoxygenated blood. Which vein is the EXCEPTION that carries oxygenated blood from the lungs to the heart?",
+    "options": [
+      "Pulmonary vein",
+      "Aorta",
+      "Vena cava",
+      "Pulmonary artery"
+    ],
+    "answerIndex": 0,
+    "reason": "The pulmonary vein carries oxygen-rich blood from the lungs to the left atrium (pp. 21, 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q309",
+    "qNum": 309,
+    "question": "Why are medical blood samples normally taken from veins rather than arteries?",
+    "options": [
+      "Veins have higher blood pressure",
+      "Veins contain more haemoglobin",
+      "Veins have no valves",
+      "Veins are larger, have thinner walls, and have slower blood flow"
+    ],
+    "answerIndex": 3,
+    "reason": "INTERESTING FACTS (p. 22): Blood samples are drawn from veins due to larger size, thinner walls, and slower flow."
+  },
+  {
+    "id": "c7_science_ch1_2_q310",
+    "qNum": 310,
+    "question": "Why CANNOT oxygen and nutrients diffuse directly from arteries or veins into body cells?",
+    "options": [
+      "Blood stops moving in arteries",
+      "Body cells only touch the heart",
+      "Artery and vein walls are too thick, whereas capillary walls are only one cell thick",
+      "Arteries and veins contain no nutrients"
+    ],
+    "answerIndex": 2,
+    "reason": "Only 1-cell-thick capillaries permit rapid diffusion between blood and body cells (pp. 21, 24)."
+  },
+  {
+    "id": "c7_science_ch1_2_q311",
+    "qNum": 311,
+    "question": "Why do veins need one-way valves while arteries do not?",
+    "options": [
+      "Valves in veins produce the pulse",
+      "Blood in veins flows at lower pressure and slower speed, so valves prevent it from flowing backward",
+      "Veins pump blood using cardiac muscles",
+      "Arteries carry blood at zero pressure"
+    ],
+    "answerIndex": 1,
+    "reason": "Low-pressure venous blood needs flap-like valves to prevent backflow on its way back to the heart (pp. 21–22, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q312",
+    "qNum": 312,
+    "question": "Which pair of vessels BOTH carry OXYGENATED blood?",
+    "options": [
+      "Aorta and pulmonary vein",
+      "Pulmonary artery and vena cava",
+      "Pulmonary artery and pulmonary vein",
+      "Vena cava and right atrium"
+    ],
+    "answerIndex": 0,
+    "reason": "The pulmonary vein brings oxygenated blood from lungs to heart, and the aorta carries it from heart to body (pp. 21, 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q313",
+    "qNum": 313,
+    "question": "Why is slow blood flow in capillaries advantageous for the body?",
+    "options": [
+      "It prevents blood from clotting",
+      "It thickens capillary walls",
+      "It creates a strong pulse in the wrist",
+      "It gives sufficient time for gases, nutrients, and wastes to exchange between blood and body cells"
+    ],
+    "answerIndex": 3,
+    "reason": "Slow single-file movement through 1-cell-thick capillaries maximizes exchange time (p. 21)."
+  },
+  {
+    "id": "c7_science_ch1_2_q314",
+    "qNum": 314,
+    "question": "Which blood vessel connects arterioles/arteries to venules/veins inside organs and tissues?",
+    "options": [
+      "Vena cava",
+      "Aorta",
+      "Capillaries",
+      "Trachea"
+    ],
+    "answerIndex": 2,
+    "reason": "Capillaries form the microscopic bridge between arteries and veins (p. 21)."
+  },
+  {
+    "id": "c7_science_ch1_2_q315",
+    "qNum": 315,
+    "question": "Which row correctly summarizes wall thickness across the three blood vessels?",
+    "options": [
+      "Artery: one cell thick; Vein: thick muscular; Capillary: thinner",
+      "Artery: thick muscular; Vein: thinner; Capillary: one cell thick",
+      "All three vessels have identical wall thickness",
+      "Vein: thickest; Artery: one cell thick; Capillary: muscular"
+    ],
+    "answerIndex": 1,
+    "reason": "Wall thickness decreases from thick muscular arteries → thinner veins → 1-cell-thick capillaries (pp. 21, 27)."
+  },
+  {
+    "id": "c7_science_ch1_2_q316",
+    "qNum": 316,
+    "question": "Oxygenated blood is found in two chambers of heart including:",
+    "options": [
+      "Right and left atrium",
+      "Right and left ventricle",
+      "Right atrium and right ventricle",
+      "Left atrium and left ventricle"
+    ],
+    "answerIndex": 3,
+    "reason": "The left side of the heart (left atrium and left ventricle) handles oxygenated blood from the lungs (pp. 22–23, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q317",
+    "qNum": 317,
+    "question": "Why do the lower chambers (ventricles) of the heart have thicker, more powerful muscular walls than the upper chambers (atria)?",
+    "options": [
+      "Because atria have no valves",
+      "Because atria are made of dead tissue",
+      "Because ventricles receive blood directly from alveoli",
+      "Because ventricles must pump blood out to the lungs and the entire body, whereas atria only push blood into the ventricles below them"
+    ],
+    "answerIndex": 3,
+    "reason": "Ventricles are pumping chambers requiring thicker muscular walls than the receiving atria (pp. 22–23, 26)."
+  },
+  {
+    "id": "c7_science_ch1_2_q318",
+    "qNum": 318,
+    "question": "How many chambers does the human heart have, and what are the upper and lower pairs called?",
+    "options": [
+      "2 chambers: 1 upper vein and 1 lower artery",
+      "4 chambers: 2 upper ventricles and 2 lower atria",
+      "4 chambers: 2 upper receiving atria and 2 lower pumping ventricles",
+      "3 chambers: 2 lungs and 1 aorta"
+    ],
+    "answerIndex": 2,
+    "reason": "The heart has 4 chambers: 2 upper atria (Right & Left) and 2 lower ventricles (Right & Left) (pp. 22–23, 26)."
+  },
+  {
+    "id": "c7_science_ch1_2_q319",
+    "qNum": 319,
+    "question": "What special type of muscle forms the human heart, and what is its remarkable property?",
+    "options": [
+      "Cardiac muscle, which never gets tired",
+      "Spongy non-muscular tissue like lungs",
+      "Voluntary skeletal muscle controlled by conscious thought",
+      "Smooth muscle, which sleeps for 8 hours every night"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p. 23): The heart is made of cardiac muscles that work continuously and never get tired."
+  },
+  {
+    "id": "c7_science_ch1_2_q320",
+    "qNum": 320,
+    "question": "Approximately how many times does the human heart beat in one year?",
+    "options": [
+      "About 42 million times",
+      "About 100 thousand times",
+      "About 42 thousand times",
+      "About 5 million times"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p. 23): The human heart beats approximately 42 million times per year."
+  },
+  {
+    "id": "c7_science_ch1_2_q321",
+    "qNum": 321,
+    "question": "What is the function of the valves located inside the human heart?",
+    "options": [
+      "To add oxygen to deoxygenated blood",
+      "To manufacture red blood cells",
+      "To measure pulse rate",
+      "To keep blood flowing in one direction and prevent backward flow"
+    ],
+    "answerIndex": 3,
+    "reason": "Heart valves act as one-way flaps preventing blood from flowing backward between chambers (pp. 23, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q322",
+    "qNum": 322,
+    "question": "Which two chambers of the heart are the 'receiving chambers'?",
+    "options": [
+      "Right atrium and right ventricle",
+      "Left atrium and left ventricle",
+      "Right atrium and left atrium",
+      "Right ventricle and left ventricle"
+    ],
+    "answerIndex": 2,
+    "reason": "The two upper chambers (right and left atria) receive incoming blood from veins (pp. 22–23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q323",
+    "qNum": 323,
+    "question": "Deoxygenated blood is found in which two chambers of the human heart?",
+    "options": [
+      "Right ventricle and left ventricle",
+      "Right atrium and right ventricle",
+      "Left atrium and left ventricle",
+      "Right atrium and left atrium"
+    ],
+    "answerIndex": 1,
+    "reason": "The right side of the heart (right atrium and right ventricle) handles deoxygenated blood (pp. 22–23, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q324",
+    "qNum": 324,
+    "question": "Between the right ventricle and the left ventricle, which chamber must pump blood the farthest (to the entire body via the aorta) and therefore has the thickest wall?",
+    "options": [
+      "Left ventricle",
+      "Right ventricle",
+      "Right atrium",
+      "Left atrium"
+    ],
+    "answerIndex": 0,
+    "reason": "The left ventricle pumps oxygenated blood through the aorta to the entire body (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q325",
+    "qNum": 325,
+    "question": "Why is the human heart divided completely into a left side and a right side?",
+    "options": [
+      "To let blood flow backward into veins",
+      "To allow platelets to dissolve",
+      "To store 5 litres of air inside the heart",
+      "To prevent oxygenated blood and deoxygenated blood from mixing"
+    ],
+    "answerIndex": 3,
+    "reason": "Separating right (deoxygenated) and left (oxygenated) sides prevents mixing of oxygen-rich and oxygen-poor blood (pp. 22–23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q326",
+    "qNum": 326,
+    "question": "Which two chambers of the heart are the 'pumping chambers'?",
+    "options": [
+      "Aorta and vena cava",
+      "Right atrium and left atrium",
+      "Right ventricle and left ventricle",
+      "Left atrium and right ventricle"
+    ],
+    "answerIndex": 2,
+    "reason": "The two lower ventricles pump blood out of the heart into the pulmonary artery and aorta (pp. 22–23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q327",
+    "qNum": 327,
+    "question": "If a valve between the left atrium and left ventricle fails to close properly, what will happen when the left ventricle contracts?",
+    "options": [
+      "Oxygen will turn into carbon dioxide inside the valve",
+      "Some blood will leak backward into the left atrium instead of moving purely into the aorta",
+      "The lungs will turn muscular",
+      "Platelets will stop forming clots"
+    ],
+    "answerIndex": 1,
+    "reason": "Valves enforce one-way flow; a faulty valve allows backward leakage (pp. 23, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q328",
+    "qNum": 328,
+    "question": "Which of the following is NOT one of the four chambers of the human heart?",
+    "options": [
+      "Aorta",
+      "Left atrium",
+      "Right ventricle",
+      "Right atrium"
+    ],
+    "answerIndex": 0,
+    "reason": "The aorta is the main artery leaving the left ventricle, not a heart chamber (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q329",
+    "qNum": 329,
+    "question": "What is the overall role of the heart in the circulatory system?",
+    "options": [
+      "It manufactures antibodies against viruses",
+      "It exchanges oxygen with air directly",
+      "It digests food into glucose",
+      "It acts as a muscular double pump driving blood continuously through the vessels"
+    ],
+    "answerIndex": 3,
+    "reason": "The heart pumps blood continuously through pulmonary and systemic blood vessels (pp. 22–23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q330",
+    "qNum": 330,
+    "question": "How do the muscles of the heart differ from the muscles of your arms and legs?",
+    "options": [
+      "Heart muscles are spongy and non-muscular like lungs",
+      "Heart muscles only work during exercise",
+      "Heart cardiac muscles contract automatically and never get tired, unlike limb muscles",
+      "Heart muscles contain chlorophyll"
+    ],
+    "answerIndex": 2,
+    "reason": "Cardiac muscles beat tirelessly ~42 million times a year without fatiguing (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q331",
+    "qNum": 331,
+    "question": "The diagram shows blood flow through a human heart (A = upper right atrium [blue], B = upper left atrium [red], C = lower right ventricle [blue, pumping upward to lungs], D = lower left ventricle [red, pumping upward to body]). Which chamber pumps the blood to lungs?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answerIndex": 2,
+    "reason": "In the p. 25 heart diagram, C is the right ventricle, which pumps deoxygenated blood via the pulmonary artery to the lungs."
+  },
+  {
+    "id": "c7_science_ch1_2_q332",
+    "qNum": 332,
+    "question": "After oxygenation of blood in the lungs, it comes back to which heart chamber through the pulmonary vein?",
+    "options": [
+      "Right ventricle",
+      "Left atrium",
+      "Right atrium",
+      "Left ventricle"
+    ],
+    "answerIndex": 1,
+    "reason": "Verbatim ETEA CT #93 match: oxygenated blood returns from the lungs via the pulmonary vein into the left atrium (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q333",
+    "qNum": 333,
+    "question": "Which blood vessel carries deoxygenated blood from the right ventricle to the lungs?",
+    "options": [
+      "Pulmonary vein",
+      "Aorta",
+      "Vena cava",
+      "Pulmonary artery"
+    ],
+    "answerIndex": 3,
+    "reason": "The right ventricle pumps deoxygenated blood into the pulmonary artery to the lungs (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q334",
+    "qNum": 334,
+    "question": "Which blood vessel delivers deoxygenated blood from the body into the right atrium?",
+    "options": [
+      "Pulmonary vein",
+      "Pulmonary artery",
+      "Vena cava (veins)",
+      "Aorta"
+    ],
+    "answerIndex": 2,
+    "reason": "Deoxygenated blood returns from the body via veins (vena cava) into the right atrium (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q335",
+    "qNum": 335,
+    "question": "Which chamber pumps oxygenated blood into the aorta to be distributed to the entire body?",
+    "options": [
+      "Right atrium",
+      "Left ventricle",
+      "Right ventricle",
+      "Left atrium"
+    ],
+    "answerIndex": 1,
+    "reason": "The left ventricle pumps oxygenated blood out through the aorta to the rest of the body (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q336",
+    "qNum": 336,
+    "question": "Which sequence shows the CORRECT path of deoxygenated blood on the right side of the heart?",
+    "options": [
+      "Body → Vena cava → Right atrium → Right ventricle → Pulmonary artery → Lungs",
+      "Lungs → Pulmonary vein → Right atrium → Right ventricle → Aorta",
+      "Body → Aorta → Right ventricle → Right atrium → Lungs",
+      "Body → Pulmonary artery → Right atrium → Right ventricle → Vena cava"
+    ],
+    "answerIndex": 0,
+    "reason": "Right-side path: Body → veins/vena cava → right atrium → right ventricle → pulmonary artery → lungs (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q337",
+    "qNum": 337,
+    "question": "Which sequence shows the CORRECT path of oxygenated blood on the left side of the heart?",
+    "options": [
+      "Lungs → Pulmonary artery → Left ventricle → Left atrium → Aorta",
+      "Lungs → Aorta → Left atrium → Left ventricle → Pulmonary vein",
+      "Body → Vena cava → Left atrium → Left ventricle → Pulmonary artery → Lungs",
+      "Lungs → Pulmonary vein → Left atrium → Left ventricle → Aorta → Body"
+    ],
+    "answerIndex": 3,
+    "reason": "Left-side path: Lungs → pulmonary vein → left atrium → left ventricle → aorta → body (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q338",
+    "qNum": 338,
+    "question": "In the Exercise A Q10 heart diagram, which chamber pumps oxygenated blood to the entire body?",
+    "options": [
+      "B (Left atrium)",
+      "C (Right ventricle)",
+      "D (Left ventricle)",
+      "A (Right atrium)"
+    ],
+    "answerIndex": 2,
+    "reason": "Chamber D is the left ventricle, which pumps red oxygenated blood out via the aorta to the body (pp. 23, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q339",
+    "qNum": 339,
+    "question": "In the Exercise A Q10 heart diagram, why are chambers A and C shaded blue/purple while chambers B and D are shaded red?",
+    "options": [
+      "Blue represents plasma; red represents platelets",
+      "Blue represents deoxygenated blood on the right side; red represents oxygenated blood on the left side",
+      "Blue represents arteries; red represents veins",
+      "Blue represents upper chambers; red represents lower chambers"
+    ],
+    "answerIndex": 1,
+    "reason": "Standard anatomical diagrams colour deoxygenated blood blue (right side: A, C) and oxygenated blood red (left side: B, D) (pp. 23, 25)."
+  },
+  {
+    "id": "c7_science_ch1_2_q340",
+    "qNum": 340,
+    "question": "After blood leaves the right atrium, which chamber does it enter next?",
+    "options": [
+      "Right ventricle",
+      "Left ventricle",
+      "Aorta",
+      "Left atrium"
+    ],
+    "answerIndex": 0,
+    "reason": "Blood flows from the right atrium down through a one-way valve into the right ventricle (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q341",
+    "qNum": 341,
+    "question": "After blood leaves the left atrium, which chamber does it enter next?",
+    "options": [
+      "Pulmonary artery",
+      "Right ventricle",
+      "Right atrium",
+      "Left ventricle"
+    ],
+    "answerIndex": 3,
+    "reason": "Blood flows from the left atrium down through a one-way valve into the left ventricle (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q342",
+    "qNum": 342,
+    "question": "How many times does blood pass through the heart during one complete circuit of the human body (body → heart → lungs → heart → body)?",
+    "options": [
+      "Once",
+      "Four times",
+      "Twice",
+      "Zero times"
+    ],
+    "answerIndex": 2,
+    "reason": "Blood passes through the right side (to lungs) and then through the left side (to body)—two passes per full circuit (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q343",
+    "qNum": 343,
+    "question": "Which pair of blood vessels BOTH carry DEOXYGENATED blood?",
+    "options": [
+      "Aorta and pulmonary artery",
+      "Vena cava and pulmonary artery",
+      "Vena cava and pulmonary vein",
+      "Aorta and pulmonary vein"
+    ],
+    "answerIndex": 1,
+    "reason": "Vena cava returns deoxygenated blood to the right atrium, and pulmonary artery takes it from right ventricle to lungs (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q344",
+    "qNum": 344,
+    "question": "Where does deoxygenated blood pumped by the right ventricle go to pick up fresh oxygen and release carbon dioxide?",
+    "options": [
+      "The lungs (alveoli)",
+      "The wrist capillaries",
+      "The stomach",
+      "The left atrium directly without leaving the heart"
+    ],
+    "answerIndex": 0,
+    "reason": "The pulmonary artery carries deoxygenated blood to the lungs for gas exchange at the alveoli (pp. 17, 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q345",
+    "qNum": 345,
+    "question": "Which statement about blood flow through the heart is FALSE?",
+    "options": [
+      "Right atrium receives deoxygenated blood from the body",
+      "Left atrium receives oxygenated blood from the lungs",
+      "Left ventricle pumps blood into the aorta",
+      "Blood flows directly from the right ventricle into the left ventricle"
+    ],
+    "answerIndex": 3,
+    "reason": "A solid wall separates the right and left ventricles; blood goes from right ventricle to lungs first, then to left atrium (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q346",
+    "qNum": 346,
+    "question": "In Activity 2.2, where on your wrist should you place two fingers to feel your pulse clearly?",
+    "options": [
+      "On the tip of the little finger",
+      "Across the fingernails",
+      "Just below the base of the thumb",
+      "On the back of the elbow"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 2.2 (p. 23): Place fingers on the inner wrist just below the base of the thumb to feel the radial artery pulse."
+  },
+  {
+    "id": "c7_science_ch1_2_q347",
+    "qNum": 347,
+    "question": "In Structured Q3 (Anum's pulse rate graph, p. 28), what was Anum's resting pulse rate before she began exercising at t = 10 minutes?",
+    "options": [
+      "20 beats per minute (bpm)",
+      "60 beats per minute (bpm)",
+      "140 beats per minute (bpm)",
+      "100 beats per minute (bpm)"
+    ],
+    "answerIndex": 1,
+    "reason": "Anum's graph (p. 28) stays flat at 60 bpm from 0 to 10 minutes before exercise begins."
+  },
+  {
+    "id": "c7_science_ch1_2_q348",
+    "qNum": 348,
+    "question": "In Anum's pulse rate graph, what peak pulse rate did she reach during exercise (between 20 and 30 minutes)?",
+    "options": [
+      "140 beats per minute (bpm)",
+      "60 beats per minute (bpm)",
+      "80 beats per minute (bpm)",
+      "200 beats per minute (bpm)"
+    ],
+    "answerIndex": 0,
+    "reason": "The plateau on Anum's graph between 20 and 30 minutes is at 140 bpm (p. 28)."
+  },
+  {
+    "id": "c7_science_ch1_2_q349",
+    "qNum": 349,
+    "question": "In Anum's pulse rate graph, she stops exercising at 30 minutes and her pulse returns to its normal 60 bpm at 50 minutes. How long did her pulse take to return to normal after stopping exercise?",
+    "options": [
+      "30 minutes",
+      "50 minutes",
+      "10 minutes",
+      "20 minutes"
+    ],
+    "answerIndex": 3,
+    "reason": "50 min − 30 min = 20 minutes for Anum's pulse to return from 140 bpm back to 60 bpm (p. 28)."
+  },
+  {
+    "id": "c7_science_ch1_2_q350",
+    "qNum": 350,
+    "question": "What happens to BOTH pulse rate and breathing rate during vigorous physical exercise?",
+    "options": [
+      "Neither changes during exercise",
+      "Pulse rate increases while breathing rate stops",
+      "Both pulse rate and breathing rate increase",
+      "Both pulse rate and breathing rate decrease"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 2.2 (p. 23): Exercise increases both heart/pulse rate and breathing rate."
+  },
+  {
+    "id": "c7_science_ch1_2_q351",
+    "qNum": 351,
+    "question": "Why do pulse rate and breathing rate increase during exercise?",
+    "options": [
+      "Lungs become smaller during exercise",
+      "Working muscles need more oxygen and glucose delivered faster for aerobic respiration to release extra energy",
+      "Red blood cells lose haemoglobin during running",
+      "Arteries turn into veins during exercise"
+    ],
+    "answerIndex": 1,
+    "reason": "Faster breathing brings in more O₂ and faster heartbeats deliver O₂/ glucose rapidly to active muscles (pp. 16, 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q352",
+    "qNum": 352,
+    "question": "In Activity 2.2, what happens to a student's elevated pulse rate after resting quietly for 5 minutes?",
+    "options": [
+      "It slows down and returns toward its normal resting rate",
+      "It drops to zero",
+      "It stays permanently at 140 bpm",
+      "It climbs even higher"
+    ],
+    "answerIndex": 0,
+    "reason": "After exercise stops and muscles rest, O₂ demand falls and pulse returns to normal (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q353",
+    "qNum": 353,
+    "question": "What is the relationship between a person's heart rate and their wrist pulse rate?",
+    "options": [
+      "They are completely unrelated",
+      "Pulse rate is always half the heart rate",
+      "Pulse rate is always double the heart rate",
+      "They are equal, because each heartbeat sends one pressure wave through the arteries"
+    ],
+    "answerIndex": 3,
+    "reason": "Every contraction of the left ventricle produces one arterial pulse beat (pp. 21, 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q354",
+    "qNum": 354,
+    "question": "By how many beats per minute did Anum's pulse rate increase from rest (60 bpm) to peak exercise (140 bpm) in Structured Q3?",
+    "options": [
+      "60 bpm",
+      "200 bpm",
+      "80 bpm",
+      "40 bpm"
+    ],
+    "answerIndex": 2,
+    "reason": "140 − 60 = 80 bpm increase above her resting pulse rate (p. 28)."
+  },
+  {
+    "id": "c7_science_ch1_2_q355",
+    "qNum": 355,
+    "question": "In Anum's pulse graph, at what exact time did her pulse rate begin to fall?",
+    "options": [
+      "At 20 minutes",
+      "At 30 minutes (when she stopped exercising)",
+      "At 0 minutes",
+      "At 10 minutes (when she started exercising)"
+    ],
+    "answerIndex": 1,
+    "reason": "Her pulse stays at 140 bpm until t = 30 min, then declines steadily back to 60 bpm by t = 50 min (p. 28)."
+  },
+  {
+    "id": "c7_science_ch1_2_q356",
+    "qNum": 356,
+    "question": "When measuring pulse rate in Activity 2.2, why do you press gently with index and middle fingers rather than using your thumb?",
+    "options": [
+      "Because the thumb has its own noticeable pulse that can confuse the count",
+      "Because veins only run under the thumb",
+      "Because the thumb has no skin",
+      "Because arteries stop beating under a thumb"
+    ],
+    "answerIndex": 0,
+    "reason": "Standard pulse-taking uses index and middle fingers below the thumb base to avoid counting the thumb's own pulse (p. 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q357",
+    "qNum": 357,
+    "question": "If a student measures their pulse rate during 15 seconds and counts 20 beats, what is their pulse rate in beats per minute (bpm)?",
+    "options": [
+      "20 bpm",
+      "60 bpm",
+      "100 bpm",
+      "80 bpm"
+    ],
+    "answerIndex": 3,
+    "reason": "20 beats in 15 s × 4 = 80 beats per minute (SLO 5, p. 15)."
+  },
+  {
+    "id": "c7_science_ch1_2_q358",
+    "qNum": 358,
+    "question": "Which activity order ranks a healthy student's pulse rate from LOWEST to HIGHEST?",
+    "options": [
+      "Slow walking → Sitting at rest → High-intensity sprinting → Brisk jogging",
+      "All four activities give the exact same pulse rate",
+      "Sitting at rest → Slow walking → Brisk jogging → High-intensity sprinting",
+      "High-intensity sprinting → Brisk jogging → Sitting at rest → Slow walking"
+    ],
+    "answerIndex": 2,
+    "reason": "Higher exercise intensity demands more O₂/energy, progressively raising pulse rate (SLO 5, pp. 15, 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q359",
+    "qNum": 359,
+    "question": "During very intense sprinting when oxygen delivery temporarily lags behind muscle demand, what may happen inside muscle cells?",
+    "options": [
+      "Plasma turns into solid platelets",
+      "Cells briefly perform anaerobic respiration, producing lactic acid and a small amount of energy",
+      "Cells switch to photosynthesis",
+      "Heart valves close permanently"
+    ],
+    "answerIndex": 1,
+    "reason": "When O₂ supply cannot fully meet peak demand, muscles supplement with anaerobic respiration producing lactic acid (pp. 16, 23)."
+  },
+  {
+    "id": "c7_science_ch1_2_q360",
+    "qNum": 360,
+    "question": "In Anum's graph, during which time interval was Anum exercising continuously at peak pulse rate (140 bpm)?",
+    "options": [
+      "Between 20 and 30 minutes",
+      "Between 0 and 10 minutes",
+      "Between 30 and 50 minutes",
+      "Between 50 and 60 minutes"
+    ],
+    "answerIndex": 0,
+    "reason": "Anum's pulse rose from 10 to 20 min, plateaued at 140 bpm from 20 to 30 min, and recovered from 30 to 50 min (p. 28)."
+  }
+]

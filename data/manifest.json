@@ -191,6 +191,24 @@
           ]
         }
       ]
+    },
+    {
+      "id": "class7",
+      "name": "Class 7",
+      "subjects": [
+        {
+          "id": "science",
+          "name": "Science",
+          "chapters": [
+            {
+              "id": "c7_science_ch1_2",
+              "title": "Unit 1: Plant Systems & Unit 2: Human Respiratory and Circulatory System",
+              "file": "data/class7/science/ch1-2.json",
+              "count": 360
+            }
+          ]
+        }
+      ]
     }
   ]
 }
