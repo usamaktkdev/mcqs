@@ -169,6 +169,12 @@
               "title": "Unit 5: Matter as Particles & Unit 6: Elements and Compounds",
               "file": "data/class6/science/ch5-6.json",
               "count": 364
+            },
+            {
+              "id": "c6_science_ch7_8",
+              "title": "Unit 7: Mixtures & Unit 8: Energy",
+              "file": "data/class6/science/ch7-8.json",
+              "count": 362
             }
           ]
         }

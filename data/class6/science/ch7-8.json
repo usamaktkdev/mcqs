@@ -1,0 +1,4708 @@
+[
+  {
+    "id": "c6_science_ch7_8_q1",
+    "qNum": 1,
+    "question": "When sugar is mixed in water it becomes:",
+    "options": [
+      "Element",
+      "Compound",
+      "Alloy",
+      "Mixture"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex.A Q1 (p.89): sugar dissolves physically in water without forming a new chemical substance, creating a mixture."
+  },
+  {
+    "id": "c6_science_ch7_8_q2",
+    "qNum": 2,
+    "question": "Which of the following is the property of mixtures?",
+    "options": [
+      "The substance lose their original properties",
+      "The substances are mixed in a fixed amount",
+      "The substances can be separated by physical methods",
+      "Only one type of substance is mixed"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex.A Q6 (p.89): components of a mixture are physically combined and can be separated by physical methods."
+  },
+  {
+    "id": "c6_science_ch7_8_q3",
+    "qNum": 3,
+    "question": "Which pair correctly represents a gas-in-liquid mixture from daily life?",
+    "options": [
+      "Air (nitrogen and oxygen)",
+      "Brass (copper and zinc)",
+      "Sand and pebbles",
+      "Soft drink (carbon dioxide in water)"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.B Q1d (p.90): carbonated soft drinks are mixtures of a gas (CO₂) dissolved in a liquid (water)."
+  },
+  {
+    "id": "c6_science_ch7_8_q4",
+    "qNum": 4,
+    "question": "In Activity 7.1, a bowl of vegetable salad, jelly beans, and cereal with milk are all classified as mixtures because their parts:",
+    "options": [
+      "Are always mixed in a fixed mathematical ratio",
+      "Can only be separated by strong heating",
+      "Are physically combined and retain their own properties",
+      "Have reacted chemically to form a new compound"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 7.1 (p.76): salad, jelly beans, and cereal with milk are physical combinations whose components keep their identities."
+  },
+  {
+    "id": "c6_science_ch7_8_q5",
+    "qNum": 5,
+    "question": "A mixture is formed when two or more substances are combined:",
+    "options": [
+      "Only by burning them at high temperature",
+      "Chemically with a permanent colour change",
+      "Only in exact atomic ratios",
+      "Physically without forming a new substance"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.1 (p.76): mixtures are physical combinations of two or more substances without forming a new substance."
+  },
+  {
+    "id": "c6_science_ch7_8_q6",
+    "qNum": 6,
+    "question": "In a mixture, the quantities of the mixed substances:",
+    "options": [
+      "Must always be equal by mass",
+      "Are locked in a fixed whole-number ratio",
+      "May vary and do not need to be in a fixed proportion",
+      "Cannot be changed once mixed"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.1 (p.76): components of a mixture may or may not be in a fixed proportion and can vary in quantity."
+  },
+  {
+    "id": "c6_science_ch7_8_q7",
+    "qNum": 7,
+    "question": "Which types of substances can combine physically to form a mixture?",
+    "options": [
+      "Only pure compounds",
+      "Only liquids and gases",
+      "Only pure elements",
+      "Elements, compounds, or both together"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.1 (p.76): a mixture may consist of two or more elements, compounds, or both."
+  },
+  {
+    "id": "c6_science_ch7_8_q8",
+    "qNum": 8,
+    "question": "Which statement is NOT true about a mixture?",
+    "options": [
+      "Its components lose their original properties",
+      "No new substance is formed",
+      "Its components are not chemically combined",
+      "It can be separated by physical methods"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.1 (p.76): every substance in a mixture retains its own original properties."
+  },
+  {
+    "id": "c6_science_ch7_8_q9",
+    "qNum": 9,
+    "question": "Dissolving common salt in a glass of water is a physical change that produces a:",
+    "options": [
+      "Pure element",
+      "New chemical compound",
+      "Metallic alloy",
+      "Mixture"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B1 & ETEA PST 2022 #81: dissolving salt in water is a physical change forming a mixture (solution)."
+  },
+  {
+    "id": "c6_science_ch7_8_q10",
+    "qNum": 10,
+    "question": "A student mixes sand and iron nails in a tray. Which observation proves it is a mixture?",
+    "options": [
+      "The sand and iron must be in a 1:1 mass ratio",
+      "Iron loses its magnetic property immediately",
+      "Iron nails can still be pulled out using a magnet without chemical reaction",
+      "A new solid with a fixed melting point forms"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B6: physical separation (e.g., magnet) and retention of properties prove it is a mixture."
+  },
+  {
+    "id": "c6_science_ch7_8_q11",
+    "qNum": 11,
+    "question": "Which of the following is an example of a solid-in-gas mixture?",
+    "options": [
+      "Salt dissolved in water",
+      "Smoke or dust particles in air",
+      "Vinegar (acetic acid in water)",
+      "Air (nitrogen and oxygen)"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B11 (Ex.B Q1f): smoke/dust suspended in air is a solid-in-gas mixture."
+  },
+  {
+    "id": "c6_science_ch7_8_q12",
+    "qNum": 12,
+    "question": "Why is a bowl of fruit salad considered a mixture rather than a compound?",
+    "options": [
+      "Each fruit piece keeps its own taste and can be picked out by hand",
+      "The fruits chemically bond into one new nutrient",
+      "It has a single sharp melting point",
+      "It contains only one type of atom"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B20: retaining original properties and easy physical separation define a mixture."
+  },
+  {
+    "id": "c6_science_ch7_8_q13",
+    "qNum": 13,
+    "question": "When two liquids like water and vinegar are mixed, no new substance forms. This shows that mixing is a:",
+    "options": [
+      "Nuclear reaction",
+      "Combustion process",
+      "Chemical reaction",
+      "Physical process"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.1 (p.76): forming a mixture is a physical combination, not a chemical reaction."
+  },
+  {
+    "id": "c6_science_ch7_8_q14",
+    "qNum": 14,
+    "question": "A cook adds 1 spoon of salt to one pot of soup and 3 spoons of salt to another. Both pots remain mixtures because:",
+    "options": [
+      "Soup is an element",
+      "Salt chemically destroys water molecules",
+      "Mixture components can be combined in variable proportions",
+      "Only solid mixtures have fixed ratios"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.1 (p.76): mixtures have variable composition rather than fixed ratios."
+  },
+  {
+    "id": "c6_science_ch7_8_q15",
+    "qNum": 15,
+    "question": "Which pair of statements both describe a mixture correctly?",
+    "options": [
+      "Fixed composition and chemical separation",
+      "Variable composition and physical separation",
+      "New substance formed and fixed boiling point",
+      "Original properties lost and fixed melting point"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.1 & §7.3 (pp.76, 78): mixtures have variable composition and are separated by physical methods."
+  },
+  {
+    "id": "c6_science_ch7_8_q16",
+    "qNum": 16,
+    "question": "A mixture of sugar and grains is an example of:",
+    "options": [
+      "Homogenous mixture",
+      "Heterogeneous mixture",
+      "Colloids",
+      "Solutions"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex.A Q9 (p.89): sugar crystals and grains remain clearly visible and non-uniform, making a heterogeneous mixture."
+  },
+  {
+    "id": "c6_science_ch7_8_q17",
+    "qNum": 17,
+    "question": "In Activity 7.2, mixing 2 tablespoons of rice, sugar, and beans produces a heterogeneous mixture, whereas dissolving 2 tablespoons of salt in water produces a:",
+    "options": [
+      "Suspension",
+      "Pure element",
+      "Chemical compound",
+      "Homogeneous mixture"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.2 (p.77): salt dissolves uniformly in water with no visible separate particles, forming a homogeneous mixture."
+  },
+  {
+    "id": "c6_science_ch7_8_q18",
+    "qNum": 18,
+    "question": "In the Exercise B Q6 classification table, which of the following mixtures is clearly heterogeneous?",
+    "options": [
+      "Honey and water",
+      "Salt and water",
+      "Oil and water",
+      "Sugar and water"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.B Q6 (p.90) & p.77: oil does not dissolve in water and forms a visible separate layer (heterogeneous)."
+  },
+  {
+    "id": "c6_science_ch7_8_q19",
+    "qNum": 19,
+    "question": "According to the 'DO YOU KNOW?' box on page 78, mineral water is scientifically classified as:",
+    "options": [
+      "A mixture of different substances",
+      "A pure single compound with no dissolved minerals",
+      "A metallic alloy",
+      "A pure element"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p.78): mineral water contains dissolved mineral salts and is a mixture of different substances."
+  },
+  {
+    "id": "c6_science_ch7_8_q20",
+    "qNum": 20,
+    "question": "A mixture that has a uniform composition throughout and whose separate particles are not visible is called a:",
+    "options": [
+      "Homogeneous mixture",
+      "Mechanical suspension",
+      "Heterogeneous mixture",
+      "Pure element"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.2 (p.77): homogeneous mixtures have uniform composition throughout with invisible separate particles."
+  },
+  {
+    "id": "c6_science_ch7_8_q21",
+    "qNum": 21,
+    "question": "Homogeneous mixtures are most commonly called:",
+    "options": [
+      "Compounds",
+      "Suspensions",
+      "Residues",
+      "Solutions"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.2 (p.77) & ETEA CT Hazara 2022 #93: homogeneous mixtures are mostly called solutions."
+  },
+  {
+    "id": "c6_science_ch7_8_q22",
+    "qNum": 22,
+    "question": "A mixture that has non-uniform composition and whose constituent materials can be easily seen is called a:",
+    "options": [
+      "Pure compound",
+      "Distillate",
+      "Heterogeneous mixture",
+      "Homogeneous mixture"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.2 (p.77): heterogeneous mixtures have non-uniform composition with easily visible components."
+  },
+  {
+    "id": "c6_science_ch7_8_q23",
+    "qNum": 23,
+    "question": "A mixture of sulphur and iron filings is an example of a:",
+    "options": [
+      "Pure compound",
+      "Heterogeneous mixture",
+      "Homogeneous mixture",
+      "True solution"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.2 (p.77) & ETEA PET Malakand Ph.1 2025 #90 verbatim: sulphur and iron filings form a heterogeneous mixture."
+  },
+  {
+    "id": "c6_science_ch7_8_q24",
+    "qNum": 24,
+    "question": "Which of the following pairs consists ONLY of heterogeneous mixtures?",
+    "options": [
+      "Pebbles in sand, and oil in water",
+      "Lemonade, and salt water",
+      "Air, and sugar water",
+      "Soft drink, and vinegar"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B9 (§7.2, p.77): pebbles in sand and oil in water both have clearly visible, non-uniform parts."
+  },
+  {
+    "id": "c6_science_ch7_8_q25",
+    "qNum": 25,
+    "question": "Why is a glass of lemonade classified as a homogeneous mixture in the textbook?",
+    "options": [
+      "It contains only pure water molecules",
+      "It has a fixed boiling point like pure water",
+      "Its lemon juice floats in a separate layer on top",
+      "Its composition is uniform throughout and separate particles are not visible"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B21 (§7.2, p.77): lemonade is listed as a homogeneous mixture with uniform composition."
+  },
+  {
+    "id": "c6_science_ch7_8_q26",
+    "qNum": 26,
+    "question": "When wheat flour is stirred into water, the particles remain cloudy and visible and later settle. This makes flour and water a:",
+    "options": [
+      "Metallic alloy",
+      "Homogeneous solution",
+      "Heterogeneous mixture",
+      "Pure compound"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B16 (Ex.B Q6): flour does not dissolve in water, forming a heterogeneous mixture."
+  },
+  {
+    "id": "c6_science_ch7_8_q27",
+    "qNum": 27,
+    "question": "Why is bottled mineral water considered a mixture rather than pure water?",
+    "options": [
+      "It is made by chemically burning hydrogen and oxygen",
+      "It contains water mixed with various dissolved minerals",
+      "It has visible pebbles floating inside",
+      "It contains only one kind of atom"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B30 (p.78): mineral water contains dissolved minerals physically mixed with water."
+  },
+  {
+    "id": "c6_science_ch7_8_q28",
+    "qNum": 28,
+    "question": "Which of the following is NOT a homogeneous mixture?",
+    "options": [
+      "Oil and water",
+      "Salt water",
+      "Soft drink water",
+      "Air"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.2 (p.77): oil and water form two separate layers (heterogeneous), whereas air, salt water, and soft drink are homogeneous."
+  },
+  {
+    "id": "c6_science_ch7_8_q29",
+    "qNum": 29,
+    "question": "If you scoop a spoonful from the top and another from the bottom of a well-stirred sugar solution, both taste equally sweet because a homogeneous mixture has:",
+    "options": [
+      "Chemically bonded sugar-water atoms",
+      "Different densities in every drop",
+      "Visible sugar lumps at the bottom",
+      "Uniform composition throughout"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.2 (p.77): uniform composition means every sample has the same proportion of components."
+  },
+  {
+    "id": "c6_science_ch7_8_q30",
+    "qNum": 30,
+    "question": "Which mixture from the textbook can be identified as heterogeneous simply by looking at it with the naked eye?",
+    "options": [
+      "Air in a room",
+      "Sugar dissolved in water",
+      "Pebbles in sand",
+      "Clear salt water"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.2 (p.77): pebbles in sand are easily seen as distinct components."
+  },
+  {
+    "id": "c6_science_ch7_8_q31",
+    "qNum": 31,
+    "question": "Which property clearly distinguishes a compound from a mixture?",
+    "options": [
+      "A compound is easily separated by physical methods",
+      "A compound has a fixed melting and boiling point, whereas a mixture does not",
+      "A mixture always contains only one kind of atom",
+      "A mixture always forms a new substance, whereas a compound does not"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.C Q1 & Table p.78: compounds have fixed MP and BP, while mixtures do not."
+  },
+  {
+    "id": "c6_science_ch7_8_q32",
+    "qNum": 32,
+    "question": "In Activity 7.3, which group of items from the sorting list consists ONLY of elements?",
+    "options": [
+      "Mercury, Aluminum, and Iron filing",
+      "Table salt, Aluminum, and Juice",
+      "Water, Table salt, and Juice",
+      "Juice, Mercury, and Water"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 7.3 (p.79): Mercury (Hg), Aluminum (Al), and Iron filing (Fe) are elements; Water & Table salt are compounds; Juice is a mixture."
+  },
+  {
+    "id": "c6_science_ch7_8_q33",
+    "qNum": 33,
+    "question": "When a mixture of iron filings and sulphur powder is heated strongly, what new compound is formed?",
+    "options": [
+      "Iron oxide",
+      "Sulphuric acid",
+      "Cast iron",
+      "Iron sulphide"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.3 Fig. 7.4 (p.78): heating iron filings and sulphur causes them to combine chemically into iron sulphide."
+  },
+  {
+    "id": "c6_science_ch7_8_q34",
+    "qNum": 34,
+    "question": "Which type of matter consists of only one type of atoms and cannot be broken down into simpler substances?",
+    "options": [
+      "Homogeneous mixture",
+      "Heterogeneous mixture",
+      "Element",
+      "Compound"
+    ],
+    "answerIndex": 2,
+    "reason": "Table p.78: an element is made of the same type of atoms and cannot be broken down further."
+  },
+  {
+    "id": "c6_science_ch7_8_q35",
+    "qNum": 35,
+    "question": "How do the properties of a compound compare with the properties of its constituent elements?",
+    "options": [
+      "It can be separated by simple hand sorting",
+      "Its properties are completely different from its constituent elements",
+      "It keeps the exact properties of each element",
+      "It has no fixed melting or boiling point"
+    ],
+    "answerIndex": 1,
+    "reason": "Table p.78: elements in a compound combine chemically and form a new substance with different properties."
+  },
+  {
+    "id": "c6_science_ch7_8_q36",
+    "qNum": 36,
+    "question": "According to the 'DO YOU KNOW?' box on page 79, the temperature at which a solid melts and turns into a liquid is called its:",
+    "options": [
+      "Melting point",
+      "Boiling point",
+      "Freezing point",
+      "Condensation point"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p.79): melting point is the temperature where a solid melts into a liquid."
+  },
+  {
+    "id": "c6_science_ch7_8_q37",
+    "qNum": 37,
+    "question": "The fixed temperature at which a pure liquid boils and changes into a gas is called its:",
+    "options": [
+      "Solubility point",
+      "Distillation point",
+      "Melting point",
+      "Boiling point"
+    ],
+    "answerIndex": 3,
+    "reason": "DO YOU KNOW? (p.79): boiling point is the temperature at which a liquid boils to form a gas."
+  },
+  {
+    "id": "c6_science_ch7_8_q38",
+    "qNum": 38,
+    "question": "Which statement correctly compares elements, compounds, and mixtures?",
+    "options": [
+      "Elements are always made of two different kinds of atoms",
+      "Only mixtures have fixed MP & BP",
+      "Elements and compounds have fixed MP & BP, while mixtures do not",
+      "Compounds are easy to separate physically, while mixtures are difficult"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B17 (Table p.78): elements and compounds are pure substances with fixed MP and BP; mixtures lack fixed MP/BP."
+  },
+  {
+    "id": "c6_science_ch7_8_q39",
+    "qNum": 39,
+    "question": "From Activity 7.3, which pair consists ONLY of compounds?",
+    "options": [
+      "Mercury and Aluminum",
+      "Water and Table salt",
+      "Juice and Iron filing",
+      "Aluminum and Table salt"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B22 (p.79): Water (H₂O) and Table salt (NaCl) are compounds."
+  },
+  {
+    "id": "c6_science_ch7_8_q40",
+    "qNum": 40,
+    "question": "Before heating, iron filings in an iron-sulphur mixture are attracted to a magnet. After heating to form iron sulphide, why is the product no longer separated by a magnet?",
+    "options": [
+      "Iron and sulphur have chemically combined into a new compound with different properties",
+      "Heating turns iron into liquid mercury",
+      "Sulphur coats the magnet",
+      "The magnet loses its magnetism near sulphur"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.3 (p.78): iron sulphide is a compound whose properties differ from its constituent elements iron and sulphur."
+  },
+  {
+    "id": "c6_science_ch7_8_q41",
+    "qNum": 41,
+    "question": "In Activity 7.3, fruit juice belongs to which category of matter?",
+    "options": [
+      "Pure metal",
+      "Element",
+      "Compound",
+      "Mixture"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.3 (p.79): fruit juice is a mixture of water, sugars, vitamins, and other substances."
+  },
+  {
+    "id": "c6_science_ch7_8_q42",
+    "qNum": 42,
+    "question": "Which of the following is difficult to separate into its components?",
+    "options": [
+      "A mixture of sand and pebbles",
+      "A mixture of iron filings and sulphur",
+      "A chemical compound",
+      "A bowl of salad"
+    ],
+    "answerIndex": 2,
+    "reason": "Table p.78: compounds are difficult to separate (require chemical methods), whereas mixtures separate easily by physical methods."
+  },
+  {
+    "id": "c6_science_ch7_8_q43",
+    "qNum": 43,
+    "question": "An element can exist in nature as:",
+    "options": [
+      "Two different kinds of chemically bonded atoms",
+      "An atom or a molecule of identical atoms",
+      "A liquid solution only",
+      "Only a heterogeneous mixture"
+    ],
+    "answerIndex": 1,
+    "reason": "Table p.78: an element exists as an atom or a molecule made of the same type of atoms."
+  },
+  {
+    "id": "c6_science_ch7_8_q44",
+    "qNum": 44,
+    "question": "Which of the following is NOT a property of a compound?",
+    "options": [
+      "No fixed melting or boiling point",
+      "Difficult to separate into elements",
+      "Elements are chemically combined",
+      "New substance is formed"
+    ],
+    "answerIndex": 0,
+    "reason": "Table p.78 & ETEA DM 2025 #93: compounds have fixed melting and boiling points."
+  },
+  {
+    "id": "c6_science_ch7_8_q45",
+    "qNum": 45,
+    "question": "A sample melts gradually over a wide range of temperatures instead of one sharp temperature. This sample is most likely a:",
+    "options": [
+      "Pure element",
+      "Pure compound",
+      "Single atom",
+      "Mixture"
+    ],
+    "answerIndex": 3,
+    "reason": "Table p.78: mixtures do not have a fixed melting point."
+  },
+  {
+    "id": "c6_science_ch7_8_q46",
+    "qNum": 46,
+    "question": "A form of matter that has the same composition and properties throughout is called a:",
+    "options": [
+      "Impure dump",
+      "Mechanical suspension",
+      "Pure substance",
+      "Heterogeneous mixture"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.4 (p.80): a pure substance has the same composition and properties throughout the matter."
+  },
+  {
+    "id": "c6_science_ch7_8_q47",
+    "qNum": 47,
+    "question": "According to Figure 7.5, matter is divided at the first level into:",
+    "options": [
+      "Solutions and Compounds only",
+      "Pure substances and Impure (Mixtures)",
+      "Elements and Alloys only",
+      "Solids and Liquids only"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 7.5 (p.80): Matter branches into Pure substances (Elements, Compounds) and Impure/Mixtures (Homogeneous, Heterogeneous)."
+  },
+  {
+    "id": "c6_science_ch7_8_q48",
+    "qNum": 48,
+    "question": "Which two categories of matter are classified as Pure Substances in Figure 7.5?",
+    "options": [
+      "Elements and Compounds",
+      "Elements and Alloys",
+      "Solutions and Compounds",
+      "Homogeneous and Heterogeneous mixtures"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.4 & Fig. 7.5 (p.80): elements and compounds are both pure substances."
+  },
+  {
+    "id": "c6_science_ch7_8_q49",
+    "qNum": 49,
+    "question": "In Figure 7.5, which three examples are listed under Pure Compounds?",
+    "options": [
+      "Salt water, Mouthwash, and All alloys",
+      "Pizza, Italian salad dressing, and Solid waste dump",
+      "Oxygen, Hydrogen, and Iron",
+      "Water, Table salt, and Ammonia"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 7.5 (p.80): Compounds listed are Water, Table salt, and Ammonia."
+  },
+  {
+    "id": "c6_science_ch7_8_q50",
+    "qNum": 50,
+    "question": "In Figure 7.5, which three examples are listed under Pure Elements?",
+    "options": [
+      "Salt water, Mouthwash, and Pizza",
+      "Water, Table salt, and Ammonia",
+      "Oxygen, Hydrogen, and Iron",
+      "Brass, Steel, and Bronze"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 7.5 (p.80): Elements listed are Oxygen, Hydrogen, and Iron."
+  },
+  {
+    "id": "c6_science_ch7_8_q51",
+    "qNum": 51,
+    "question": "In Figure 7.5, 'All alloys', 'Mouthwash', and 'Salt water' are placed under:",
+    "options": [
+      "Heterogeneous mixtures",
+      "Homogeneous mixtures (solutions)",
+      "Pure compounds",
+      "Pure elements"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 7.5 (p.80): Homogeneous mixtures (solutions) include Salt water, Mouthwash, and All alloys."
+  },
+  {
+    "id": "c6_science_ch7_8_q52",
+    "qNum": 52,
+    "question": "In Figure 7.5, Pizza, Italian salad dressing, and a solid waste dump are examples of:",
+    "options": [
+      "Heterogeneous mixtures",
+      "Pure compounds",
+      "Pure elements",
+      "Homogeneous mixtures"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 7.5 (p.80): Heterogeneous mixtures listed are Pizza, Italian salad dressing, and Solid waste dump."
+  },
+  {
+    "id": "c6_science_ch7_8_q53",
+    "qNum": 53,
+    "question": "Which of the following is a pure substance, NOT a mixture?",
+    "options": [
+      "Salt water",
+      "Mouthwash",
+      "Brass",
+      "Ammonia"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 7.5 (p.80): Ammonia is a pure compound; mouthwash, brass (alloy), and salt water are homogeneous mixtures."
+  },
+  {
+    "id": "c6_science_ch7_8_q54",
+    "qNum": 54,
+    "question": "Which of the following is classified as impure matter (a mixture) in Figure 7.5?",
+    "options": [
+      "Table salt",
+      "Water",
+      "Mouthwash",
+      "Iron"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 7.5 (p.80): Mouthwash is a homogeneous mixture (impure); table salt, water, and iron are pure substances."
+  },
+  {
+    "id": "c6_science_ch7_8_q55",
+    "qNum": 55,
+    "question": "Why is table salt (NaCl) a pure substance while salt water is an impure mixture?",
+    "options": [
+      "Salt water cannot be separated physically",
+      "Table salt is a single compound with fixed composition, whereas salt water is a physical blend of two compounds",
+      "Table salt has no fixed melting point",
+      "Table salt is an element, whereas salt water is a compound"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.4 (p.80): table salt is a pure compound; salt water combines salt and water physically."
+  },
+  {
+    "id": "c6_science_ch7_8_q56",
+    "qNum": 56,
+    "question": "Italian salad dressing separates into oil, vinegar, and herbs when left standing. Figure 7.5 classifies it as a:",
+    "options": [
+      "Heterogeneous mixture",
+      "Pure element",
+      "Homogeneous solution",
+      "Pure compound"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 7.5 (p.80): Italian salad dressing is a heterogeneous mixture."
+  },
+  {
+    "id": "c6_science_ch7_8_q57",
+    "qNum": 57,
+    "question": "A solid waste dump contains plastics, metals, paper, and food scraps. Why is it a heterogeneous mixture?",
+    "options": [
+      "It has the same composition throughout",
+      "Its components are chemically bonded",
+      "It is a pure compound",
+      "Its composition is non-uniform and its separate components are easily visible"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 7.5 & §7.2 (pp.77, 80): non-uniform composition with visible components defines a heterogeneous mixture."
+  },
+  {
+    "id": "c6_science_ch7_8_q58",
+    "qNum": 58,
+    "question": "In chemistry, calling air or mouthwash 'impure' means that it:",
+    "options": [
+      "Contains only radioactive elements",
+      "Has a fixed boiling point",
+      "Contains two or more substances not chemically combined",
+      "Is dirty and unsafe to touch"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 7.5 (p.80): 'impure' in matter classification simply means a mixture of 2+ substances."
+  },
+  {
+    "id": "c6_science_ch7_8_q59",
+    "qNum": 59,
+    "question": "Which pair contains one pure element and one pure compound?",
+    "options": [
+      "Oxygen and Hydrogen",
+      "Iron and Ammonia",
+      "Salt water and Mouthwash",
+      "Pizza and Alloys"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 7.5 (p.80): Iron is an element and Ammonia is a compound."
+  },
+  {
+    "id": "c6_science_ch7_8_q60",
+    "qNum": 60,
+    "question": "Which one is Not an example of alloy?",
+    "options": [
+      "Brass",
+      "Steel",
+      "Iron",
+      "Bronze"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex.A Q3 (p.89): Iron is a pure metallic element, whereas brass, steel, and bronze are alloys."
+  },
+  {
+    "id": "c6_science_ch7_8_q61",
+    "qNum": 61,
+    "question": "Brass is an alloy. According to Activity 7.4, it is a mixture of:",
+    "options": [
+      "Iron and Carbon",
+      "Iron and Zinc",
+      "Copper and Tin",
+      "Copper and Zinc"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.4 (p.81) & ETEA PST Hazara 2025 #24 / PST Malakand 2022 #31 verbatim: Brass = Copper + Zinc."
+  },
+  {
+    "id": "c6_science_ch7_8_q62",
+    "qNum": 62,
+    "question": "Alloys are homogeneous mixtures of a metal with:",
+    "options": [
+      "Only gases",
+      "Only non-metals",
+      "Another element, either a metal or a non-metal",
+      "Only liquids"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.5 (p.80): alloys are mixtures of a metal with another element (metal or non-metal)."
+  },
+  {
+    "id": "c6_science_ch7_8_q63",
+    "qNum": 63,
+    "question": "Cast iron is an alloy. It is a mixture of:",
+    "options": [
+      "Copper and zinc",
+      "Iron and carbon",
+      "Copper and tin",
+      "Aluminium and oxygen"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.5 (p.80) & ETEA PST CBT 29-06-2025 C4 verbatim: cast iron is an alloy of iron and carbon."
+  },
+  {
+    "id": "c6_science_ch7_8_q64",
+    "qNum": 64,
+    "question": "In an alloy, the most important metallic component present in a large quantity is called the:",
+    "options": [
+      "Main metal or base metal",
+      "Solute",
+      "Filtrate",
+      "Alloying agent"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.5 (p.80): the large-quantity metallic component of an alloy is called the main metal or base metal."
+  },
+  {
+    "id": "c6_science_ch7_8_q65",
+    "qNum": 65,
+    "question": "Alloys are mixtures of metal with another element. The component present in smaller quantity (often a non-metal) is called the:",
+    "options": [
+      "Universal solvent",
+      "Base metal",
+      "Main metal",
+      "Alloying agent"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.5 (p.80) & ETEA PST Malakand Ph.1 2025 #72 verbatim: smaller component is the alloying agent."
+  },
+  {
+    "id": "c6_science_ch7_8_q66",
+    "qNum": 66,
+    "question": "How do alloys compare with pure metals in strength and hardness?",
+    "options": [
+      "Pure metals are always harder than alloys",
+      "Alloys are softer and break more easily",
+      "Alloys are stronger and harder because pure metals are mostly soft",
+      "Strength does not change when alloying"
+    ],
+    "answerIndex": 2,
+    "reason": "Characteristics of Alloys I (p.81): alloys are stronger and harder compared to pure metals, which are mostly soft."
+  },
+  {
+    "id": "c6_science_ch7_8_q67",
+    "qNum": 67,
+    "question": "Compared to pure metals, alloys are generally:",
+    "options": [
+      "More easily rusted and softer",
+      "More resistant to corrosion and lower in conductivity",
+      "Higher in electrical conductivity and softer",
+      "Less resistant to corrosion and higher in conductivity"
+    ],
+    "answerIndex": 1,
+    "reason": "Characteristics of Alloys II & III (p.81): alloys resist corrosion better and have lower conductivity than pure metals."
+  },
+  {
+    "id": "c6_science_ch7_8_q68",
+    "qNum": 68,
+    "question": "Which of the following is an alloy rather than a pure element?",
+    "options": [
+      "Steel",
+      "Aluminium",
+      "Copper",
+      "Zinc"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B3 (pp.80, 89): steel is an alloy (mixture), while copper, zinc, and aluminium are pure elements."
+  },
+  {
+    "id": "c6_science_ch7_8_q69",
+    "qNum": 69,
+    "question": "In brass (a mixture of copper and zinc), why is brass classified as a homogeneous mixture?",
+    "options": [
+      "Zinc floats on top of copper as a separate layer",
+      "Copper and zinc react chemically to form a gas",
+      "Brass has only one kind of atom",
+      "Copper and zinc are uniformly mixed throughout without forming a new chemical compound"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B23 & Fig. 7.5 (pp.80–81): all alloys are homogeneous metallic mixtures (ETEA Batch 4 CBT C8)."
+  },
+  {
+    "id": "c6_science_ch7_8_q70",
+    "qNum": 70,
+    "question": "According to page 81, alloys are commonly used to manufacture:",
+    "options": [
+      "Pure oxygen cylinders only",
+      "Plastic polythene bags",
+      "Ornaments, utensils, aircrafts, and surgical instruments",
+      "Wooden furniture and paper books"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.5 (p.81): alloys are used to make ornaments, utensils, aircrafts, and surgical instruments."
+  },
+  {
+    "id": "c6_science_ch7_8_q71",
+    "qNum": 71,
+    "question": "In cast iron (iron + carbon), which substance is the base metal and which is the alloying agent?",
+    "options": [
+      "Neither is a metal",
+      "Iron is the base metal and carbon is the alloying agent",
+      "Carbon is the base metal and iron is the alloying agent",
+      "Both are non-metallic alloying agents"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.5 (p.80): iron is the metallic component in large quantity (base metal); carbon is the non-metal in smaller quantity (alloying agent)."
+  },
+  {
+    "id": "c6_science_ch7_8_q72",
+    "qNum": 72,
+    "question": "Why are surgical instruments made from alloys rather than pure iron?",
+    "options": [
+      "Alloys are harder and more resistant to corrosion (rusting)",
+      "Alloys rust faster than pure iron",
+      "Alloys are softer and bend easily",
+      "Alloys have higher electrical conductivity than pure copper"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.5 (p.81): higher hardness and corrosion resistance make alloys ideal for surgical instruments."
+  },
+  {
+    "id": "c6_science_ch7_8_q73",
+    "qNum": 73,
+    "question": "Which of the following is NOT a characteristic of alloys listed on page 81?",
+    "options": [
+      "More resistant to corrosion than pure metals",
+      "Lower conductivity than pure metals",
+      "Stronger and harder than pure metals",
+      "Higher electrical conductivity than pure metals"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.5 (p.81): Characteristic III explicitly states that the conductivity of alloys is LOWER than that of pure metals."
+  },
+  {
+    "id": "c6_science_ch7_8_q74",
+    "qNum": 74,
+    "question": "Page 80 asks: 'Is steel an element, compound or mixture?' The correct scientific answer is:",
+    "options": [
+      "Heterogeneous suspension",
+      "Pure element",
+      "Mixture (an alloy)",
+      "Chemical compound"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.5 (p.80): steel is an alloy, which is a homogeneous mixture."
+  },
+  {
+    "id": "c6_science_ch7_8_q75",
+    "qNum": 75,
+    "question": "Which everyday item uses brass (copper + zinc) because of its strength, golden appearance, and corrosion resistance?",
+    "options": [
+      "Paper towels and cardboard",
+      "Door locks, musical instruments, and decorative ornaments",
+      "Drinking water and vinegar",
+      "Rubber tyres"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 7.4 (p.81): brass is widely used in locks, fittings, musical instruments, and ornaments."
+  },
+  {
+    "id": "c6_science_ch7_8_q76",
+    "qNum": 76,
+    "question": "According to page 82, milk is a mixture mainly composed of:",
+    "options": [
+      "Water, proteins, and fats",
+      "Acetic acid and water",
+      "Iron and carbon",
+      "Only pure water and salt"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.6 (p.82): milk is a mixture of water, proteins, and fats."
+  },
+  {
+    "id": "c6_science_ch7_8_q77",
+    "qNum": 77,
+    "question": "A concrete road is made from a mixture of:",
+    "options": [
+      "Nitrogen, oxygen, and dust",
+      "Iron, carbon, and copper",
+      "Acetic acid, water, and sugar",
+      "Cement, water, sand, and gravels"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.6 (p.82): concrete is a mixture of cement, water, sand, and gravels."
+  },
+  {
+    "id": "c6_science_ch7_8_q78",
+    "qNum": 78,
+    "question": "Vinegar is a homogeneous mixture of:",
+    "options": [
+      "Sulphuric acid and water",
+      "Alcohol and sand",
+      "Acetic acid and water",
+      "Oil and salt"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.6 (p.82): vinegar is a homogeneous mixture of acetic acid and water."
+  },
+  {
+    "id": "c6_science_ch7_8_q79",
+    "qNum": 79,
+    "question": "Cylinder gas (LPG) used for cooking is a mixture of:",
+    "options": [
+      "Iron and carbon",
+      "Hydrocarbons",
+      "Acetic acid and water",
+      "Pure oxygen and nitrogen"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.6 (p.83): cylinder gas / LPG is a mixture of hydrocarbons."
+  },
+  {
+    "id": "c6_science_ch7_8_q80",
+    "qNum": 80,
+    "question": "According to the 'DO YOU KNOW?' box on page 83, hydrocarbons are organic compounds made up of:",
+    "options": [
+      "Carbon and hydrogen",
+      "Carbon and chlorine",
+      "Carbon and oxygen",
+      "Hydrogen and nitrogen"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p.83): hydrocarbons are organic compounds consisting entirely of carbon and hydrogen."
+  },
+  {
+    "id": "c6_science_ch7_8_q81",
+    "qNum": 81,
+    "question": "Stainless steel, used to make sinks, kitchen utensils, and medical instruments, is described on page 83 as a mixture of:",
+    "options": [
+      "Copper and zinc",
+      "Aluminium and sand",
+      "Water and proteins",
+      "Iron and carbon"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.6 (p.83): textbook describes stainless steel as a mixture of iron and carbon (used in sinks, utensils, medical instruments)."
+  },
+  {
+    "id": "c6_science_ch7_8_q82",
+    "qNum": 82,
+    "question": "In Unit 7 (§7.6, p. 82), black coffee (made from coffee beans and water) is classified as a:",
+    "options": [
+      "Chemical compound",
+      "Metallic alloy",
+      "Homogeneous mixture",
+      "Pure element"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.6 (p.82): textbook explicitly calls black coffee a homogeneous mixture (note: ETEA PST Malakand Ph.2 2025 #79 keyed heterogeneous)."
+  },
+  {
+    "id": "c6_science_ch7_8_q83",
+    "qNum": 83,
+    "question": "According to page 82, milk coffee is a mixture of:",
+    "options": [
+      "Hydrocarbons and air",
+      "Milk and black coffee",
+      "Vinegar and water",
+      "Cement and water"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.6 (p.82): milk coffee combines milk and black coffee."
+  },
+  {
+    "id": "c6_science_ch7_8_q84",
+    "qNum": 84,
+    "question": "Which daily-life mixture is used in construction to build durable roads and bridges?",
+    "options": [
+      "Concrete (cement, water, sand, and gravels)",
+      "Vinegar (acetic acid and water)",
+      "Black coffee",
+      "Mineral water"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.6 (p.82): concrete is used to build roads and structures."
+  },
+  {
+    "id": "c6_science_ch7_8_q85",
+    "qNum": 85,
+    "question": "Which daily-life mixture is chosen for kitchen sinks and medical instruments because it resists rusting?",
+    "options": [
+      "Concrete",
+      "Vinegar",
+      "Pure soft iron",
+      "Stainless steel"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.6 (p.83): stainless steel is used for sinks, kitchen utensils, and medical instruments."
+  },
+  {
+    "id": "c6_science_ch7_8_q86",
+    "qNum": 86,
+    "question": "Which pair matches each daily-life mixture with its correct components?",
+    "options": [
+      "Stainless steel → copper + zinc; Brass → iron + carbon",
+      "Vinegar → iron + carbon; Milk → cement + sand",
+      "Vinegar → acetic acid + water; Milk → water + proteins + fats",
+      "LPG → acetic acid + water; Concrete → copper + zinc"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.6 (pp.82–83): vinegar = acetic acid + water; milk = water + proteins + fats."
+  },
+  {
+    "id": "c6_science_ch7_8_q87",
+    "qNum": 87,
+    "question": "Why is LPG (cylinder gas) classified as a mixture rather than a single pure compound?",
+    "options": [
+      "It contains only pure carbon atoms",
+      "It is a blend of different hydrocarbon gases not chemically combined with one another",
+      "It is a solid metal alloy",
+      "It is made of pure water vapour"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.6 (p.83): LPG is a mixture of hydrocarbon gases."
+  },
+  {
+    "id": "c6_science_ch7_8_q88",
+    "qNum": 88,
+    "question": "A student adds vinegar to a salad dressing. Because vinegar has uniform composition throughout, vinegar itself is a:",
+    "options": [
+      "Homogeneous mixture (solution)",
+      "Pure element",
+      "Suspension",
+      "Heterogeneous mixture"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.6 (p.82): vinegar is a homogeneous mixture of acetic acid and water."
+  },
+  {
+    "id": "c6_science_ch7_8_q89",
+    "qNum": 89,
+    "question": "Which of the following is NOT one of the four ingredients of concrete listed on page 82?",
+    "options": [
+      "Gravels",
+      "Cement",
+      "Sand",
+      "Acetic acid"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.6 (p.82): concrete contains cement, water, sand, and gravels — not acetic acid."
+  },
+  {
+    "id": "c6_science_ch7_8_q90",
+    "qNum": 90,
+    "question": "Which two elements make up every hydrocarbon found in cylinder gas (LPG)?",
+    "options": [
+      "Nitrogen and Oxygen",
+      "Iron and Carbon",
+      "Carbon and Hydrogen",
+      "Copper and Zinc"
+    ],
+    "answerIndex": 2,
+    "reason": "DO YOU KNOW? (p.83): hydrocarbons consist of carbon and hydrogen."
+  },
+  {
+    "id": "c6_science_ch7_8_q91",
+    "qNum": 91,
+    "question": "The percentage of Nitrogen in air is:",
+    "options": [
+      "35%",
+      "78%",
+      "87%",
+      "21%"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex.A Q4 (p.89) & ETEA CT #25 verbatim: Nitrogen makes up 78% of air."
+  },
+  {
+    "id": "c6_science_ch7_8_q92",
+    "qNum": 92,
+    "question": "Air is a mixture of different gases. This combination is an example of",
+    "options": [
+      "Chemical combination",
+      "no chemical combination",
+      "no physical combination",
+      "both chemical and physical combination"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex.A Q8 (p.89): gases in air are physically mixed with no chemical combination."
+  },
+  {
+    "id": "c6_science_ch7_8_q93",
+    "qNum": 93,
+    "question": "Why is air considered a mixture and NOT a compound?",
+    "options": [
+      "Its gases are not chemically combined, retain their own properties, and can be separated physically",
+      "It contains only one single element",
+      "Its gases react permanently to form a new solid",
+      "Its composition is strictly identical everywhere on Earth"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.B Q5 & §7.6 (pp.83, 90): air's gases are not chemically combined, retain properties, and separate physically."
+  },
+  {
+    "id": "c6_science_ch7_8_q94",
+    "qNum": 94,
+    "question": "Point to Ponder: What happens if the percentage of carbon (carbon dioxide) increases excessively in air?",
+    "options": [
+      "It increases oxygen concentration on high mountains",
+      "It traps more heat, causing global warming, air pollution, and breathing problems",
+      "It lowers Earth's temperature to freezing",
+      "It turns air into a pure element"
+    ],
+    "answerIndex": 1,
+    "reason": "Point to Ponder (p.83): excess carbon/CO₂ in air contributes to global warming and poor air quality."
+  },
+  {
+    "id": "c6_science_ch7_8_q95",
+    "qNum": 95,
+    "question": "Which gas is the largest component of air (78%), colourless, odourless, and does not combine easily with other gases?",
+    "options": [
+      "Hydrogen",
+      "Nitrogen",
+      "Oxygen",
+      "Carbon dioxide"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.6 (p.83): Nitrogen is 78% of air, colourless, odourless, and does not combine easily."
+  },
+  {
+    "id": "c6_science_ch7_8_q96",
+    "qNum": 96,
+    "question": "Besides nitrogen, oxygen, and carbon dioxide, page 83 notes that air also contains:",
+    "options": [
+      "Smoke and dust particles",
+      "Liquid mercury droplets",
+      "Pure copper filings",
+      "Table salt crystals"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.6 (p.83): air contains nitrogen, oxygen, carbon dioxide, smoke, and dust particles."
+  },
+  {
+    "id": "c6_science_ch7_8_q97",
+    "qNum": 97,
+    "question": "According to the 'DO YOU KNOW?' box on page 83, why do mountain climbers carry oxygen cylinders on high mountains?",
+    "options": [
+      "Because air turns into a solid at high mountains",
+      "Because carbon dioxide replaces all other gases",
+      "Because nitrogen disappears completely above clouds",
+      "Because the concentration of oxygen is very low at high altitudes"
+    ],
+    "answerIndex": 3,
+    "reason": "DO YOU KNOW? (p.83): on high mountains oxygen concentration is very low, so climbers carry oxygen cylinders."
+  },
+  {
+    "id": "c6_science_ch7_8_q98",
+    "qNum": 98,
+    "question": "If nitrogen makes up 78% of air, approximately what percentage of air is made up of oxygen and all other gases combined?",
+    "options": [
+      "10%",
+      "78%",
+      "22%",
+      "50%"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B4 (p.83): 100% − 78% = 22% (mostly oxygen ~21% plus CO₂ and other gases ~1%)."
+  },
+  {
+    "id": "c6_science_ch7_8_q99",
+    "qNum": 99,
+    "question": "Oxygen in air still supports burning and respiration just as pure oxygen does. This proves that the gases in air:",
+    "options": [
+      "Have chemically combined into a single new compound",
+      "Retain their original properties because there is no chemical combination",
+      "Exist as a metallic alloy",
+      "Have a single fixed melting point"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B8 (p.83): retaining original properties confirms air is a physical mixture."
+  },
+  {
+    "id": "c6_science_ch7_8_q100",
+    "qNum": 100,
+    "question": "Which statement is FALSE about air?",
+    "options": [
+      "The gases in air are chemically combined in a fixed ratio",
+      "Gases in air can be separated by physical methods",
+      "Nitrogen is the most abundant gas in air",
+      "Air is a mixture of gases"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B15 (p.83): gases in air are NOT chemically combined."
+  },
+  {
+    "id": "c6_science_ch7_8_q101",
+    "qNum": 101,
+    "question": "Air in a polluted industrial city has more smoke and carbon dioxide than air in a forest. This variation in composition confirms that air is a:",
+    "options": [
+      "Fixed-ratio crystal",
+      "Pure compound",
+      "Pure element",
+      "Mixture"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B24 (p.83): variable composition from place to place proves air is a mixture."
+  },
+  {
+    "id": "c6_science_ch7_8_q102",
+    "qNum": 102,
+    "question": "Which property of nitrogen explains why it does not react with oxygen in ordinary air?",
+    "options": [
+      "It is a heavy solid metal",
+      "It is absent from Earth's atmosphere",
+      "It does not combine easily with other gases",
+      "It is strongly acidic"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.6 (p.83): nitrogen is colourless, odourless, and does not combine easily."
+  },
+  {
+    "id": "c6_science_ch7_8_q103",
+    "qNum": 103,
+    "question": "Clean dry air is usually classified as a homogeneous mixture of gases because:",
+    "options": [
+      "Its gases are chemically bonded",
+      "Its constituent gases are evenly mixed and cannot be seen separately",
+      "It has a fixed boiling point",
+      "It contains only nitrogen"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.2 & §7.6 (pp.77, 83): clean air has uniform gas composition throughout."
+  },
+  {
+    "id": "c6_science_ch7_8_q104",
+    "qNum": 104,
+    "question": "As a climber ascends from sea level to the top of K2, what happens to the oxygen concentration in the air?",
+    "options": [
+      "It becomes very low",
+      "It turns into liquid oxygen",
+      "It rises to 78%",
+      "It stays completely constant"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p.83): oxygen concentration is very low on high mountains."
+  },
+  {
+    "id": "c6_science_ch7_8_q105",
+    "qNum": 105,
+    "question": "Which gas pair represents the two largest components of Earth's air?",
+    "options": [
+      "Carbon dioxide (78%) and Nitrogen (21%)",
+      "Hydrogen (78%) and Oxygen (21%)",
+      "Argon (78%) and Carbon dioxide (21%)",
+      "Nitrogen (78%) and Oxygen (~21%)"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.6 (p.83) & Ex.A Q4: Nitrogen is 78% and Oxygen is ~21%."
+  },
+  {
+    "id": "c6_science_ch7_8_q106",
+    "qNum": 106,
+    "question": "In Activity 7.5, picking out pebbles from rice or sorting different coloured marbles by hand is an example of:",
+    "options": [
+      "Chromatography",
+      "Evaporation",
+      "Hand sorting",
+      "Distillation"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 7.5 (p.84): hand sorting separates visible solid items of different sizes, shapes, or colours."
+  },
+  {
+    "id": "c6_science_ch7_8_q107",
+    "qNum": 107,
+    "question": "In Activity 7.6, passing a mixture of sand and pebbles through a mesh screen so fine sand falls through while larger pebbles remain on top is called:",
+    "options": [
+      "Decantation",
+      "Sieving",
+      "Filtration",
+      "Distillation"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 7.6 (pp.84–85): sieving separates solid particles of different sizes using a sieve."
+  },
+  {
+    "id": "c6_science_ch7_8_q108",
+    "qNum": 108,
+    "question": "The traditional farming method that uses wind to separate lighter chaff (husk) from heavier grain is called:",
+    "options": [
+      "Winnowing",
+      "Sieving",
+      "Decantation",
+      "Chromatography"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p.85) & ETEA CT Malakand Ph.2 2025 #48 verbatim: winnowing separates lighter chaff from heavier grain by wind."
+  },
+  {
+    "id": "c6_science_ch7_8_q109",
+    "qNum": 109,
+    "question": "Hand sorting works best when the mixed components are:",
+    "options": [
+      "A dissolved salt in water",
+      "Invisible gases in air",
+      "Two miscible liquids",
+      "Solid pieces large enough to see and pick apart easily"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.7 (p.84): hand sorting is used for easily visible solid components."
+  },
+  {
+    "id": "c6_science_ch7_8_q110",
+    "qNum": 110,
+    "question": "Sieving separates a solid-solid mixture based on a difference in:",
+    "options": [
+      "Magnetic attraction",
+      "Boiling point",
+      "Particle size",
+      "Solubility in alcohol"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.7 (p.84): a sieve allows smaller particles to pass through its holes while trapping larger particles."
+  },
+  {
+    "id": "c6_science_ch7_8_q111",
+    "qNum": 111,
+    "question": "Winnowing separates grain from chaff based on a difference in:",
+    "options": [
+      "Boiling point",
+      "Weight / heaviness (mass) in moving air",
+      "Colour on filter paper",
+      "Solubility in water"
+    ],
+    "answerIndex": 1,
+    "reason": "DO YOU KNOW? (p.85): wind blows away lighter chaff while heavier grain falls straight down."
+  },
+  {
+    "id": "c6_science_ch7_8_q112",
+    "qNum": 112,
+    "question": "All separation techniques in Section 7.7 (hand sorting, sieving, filtration, evaporation, distillation, chromatography) are:",
+    "options": [
+      "Physical methods",
+      "Nuclear processes",
+      "Biological fermentations",
+      "Chemical reactions"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.7 (pp.83–87) & ETEA CT Peshawar 2022 #2: mixtures are separated by physical methods."
+  },
+  {
+    "id": "c6_science_ch7_8_q113",
+    "qNum": 113,
+    "question": "A shopkeeper removes a few small stones from a tray of dry lentils. Which separation method is being used?",
+    "options": [
+      "Chromatography",
+      "Evaporation",
+      "Distillation",
+      "Hand sorting"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B25 (p.84): picking stones from lentils by hand is hand sorting."
+  },
+  {
+    "id": "c6_science_ch7_8_q114",
+    "qNum": 114,
+    "question": "At a construction site, workers throw sand against a slanted wire mesh to remove stones and pebbles. This process is:",
+    "options": [
+      "Winnowing",
+      "Filtration",
+      "Sieving",
+      "Decantation"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B26 (pp.84–85): separating sand from pebbles with a mesh is sieving."
+  },
+  {
+    "id": "c6_science_ch7_8_q115",
+    "qNum": 115,
+    "question": "Why is winnowing ineffective if there is no wind or moving air?",
+    "options": [
+      "The sieve holes will clog",
+      "Without moving air, the lighter chaff cannot be blown away from the heavier grain",
+      "The chaff will melt",
+      "The grain will dissolve in the air"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B30 (p.85): winnowing relies on wind to carry lighter chaff aside."
+  },
+  {
+    "id": "c6_science_ch7_8_q116",
+    "qNum": 116,
+    "question": "A baker sifts flour through a fine strainer to remove coarse bran and lumps. Which method is this?",
+    "options": [
+      "Sieving",
+      "Chromatography",
+      "Winnowing",
+      "Distillation"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.7 (p.84): separating fine flour from larger lumps/bran by size is sieving."
+  },
+  {
+    "id": "c6_science_ch7_8_q117",
+    "qNum": 117,
+    "question": "Why can sieving NOT separate salt dissolved in water?",
+    "options": [
+      "Salt is heavier than pebbles",
+      "Water cannot pass through a sieve",
+      "Salt is a pure element",
+      "Dissolved salt particles are tiny and pass right through the sieve along with the water"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.7 (pp.84–86): sieving separates dry solids of different sizes, not dissolved solutes."
+  },
+  {
+    "id": "c6_science_ch7_8_q118",
+    "qNum": 118,
+    "question": "Which method is best for separating a small quantity of mixed dry beans and peanuts of similar weight?",
+    "options": [
+      "Distillation",
+      "Evaporation",
+      "Hand sorting",
+      "Winnowing"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.7 (p.84): hand sorting separates small amounts of visibly distinct solids."
+  },
+  {
+    "id": "c6_science_ch7_8_q119",
+    "qNum": 119,
+    "question": "During winnowing, which component falls closer to the farmer's feet?",
+    "options": [
+      "Neither falls to the ground",
+      "The heavier grain",
+      "The lighter chaff",
+      "Both fall equally far away"
+    ],
+    "answerIndex": 1,
+    "reason": "DO YOU KNOW? (p.85): heavier grain falls straight down, while wind carries lighter chaff further away."
+  },
+  {
+    "id": "c6_science_ch7_8_q120",
+    "qNum": 120,
+    "question": "Which of the following mixtures CANNOT be separated by either hand sorting or sieving?",
+    "options": [
+      "Sugar dissolved in water",
+      "Pebbles and sand",
+      "Rice and beans",
+      "Flour and coarse husk"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.7 (pp.84–86): sugar dissolved in water is a homogeneous solution requiring evaporation or distillation."
+  },
+  {
+    "id": "c6_science_ch7_8_q121",
+    "qNum": 121,
+    "question": "The solid particles which are left on filter paper while filtration are called:",
+    "options": [
+      "Residue",
+      "Filtrate",
+      "Solvent",
+      "Solute"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex.A Q7 (p.89): insoluble solid remaining on filter paper is called the residue."
+  },
+  {
+    "id": "c6_science_ch7_8_q122",
+    "qNum": 122,
+    "question": "Which separation method is best to separate a mixture of sand and water (Ex. B Q2a)?",
+    "options": [
+      "Winnowing",
+      "Distillation only",
+      "Filtration",
+      "Chromatography"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.B Q2a (p.90) & p.85: sand is an insoluble solid in water, so filtration separates sand (residue) from water (filtrate)."
+  },
+  {
+    "id": "c6_science_ch7_8_q123",
+    "qNum": 123,
+    "question": "Why can a polythene bag NOT be used in place of filter paper for filtration (Ex. B Q4)?",
+    "options": [
+      "A polythene bag dissolves in cold water",
+      "A polythene bag has huge holes that let sand pass through",
+      "A polythene bag reacts chemically with sand",
+      "A polythene bag has no tiny pores, so liquid cannot pass through it"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.B Q4 & p.85: filter paper works because it has tiny pores allowing liquid to pass while trapping solid; polythene is non-porous."
+  },
+  {
+    "id": "c6_science_ch7_8_q124",
+    "qNum": 124,
+    "question": "Point to Ponder: Why do firefighters wear a protective mask while fighting a fire?",
+    "options": [
+      "To filter out harmful smoke, soot, and toxic dust particles from the air they breathe",
+      "To convert carbon dioxide into solid salt",
+      "To perform distillation of water",
+      "To increase their body weight"
+    ],
+    "answerIndex": 0,
+    "reason": "Point to Ponder (p.86): firefighter masks filter out solid smoke/ash particles and protect lungs from toxic gases."
+  },
+  {
+    "id": "c6_science_ch7_8_q125",
+    "qNum": 125,
+    "question": "Which trio of separation methods correctly matches: (1) sand + water, (2) salt + water (recovering salt), and (3) mud settled at bottom of water?",
+    "options": [
+      "(1) Winnowing, (2) Filtration, (3) Hand sorting",
+      "(1) Evaporation, (2) Sieving, (3) Winnowing",
+      "(1) Chromatography, (2) Hand sorting, (3) Sieving",
+      "(1) Filtration, (2) Evaporation, (3) Decantation"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.C Q2 & pp.85–86: filtration (insoluble solid), evaporation (soluble solid), decantation (pouring off liquid from settled solid)."
+  },
+  {
+    "id": "c6_science_ch7_8_q126",
+    "qNum": 126,
+    "question": "During filtration of muddy water, the clear liquid that passes through the filter paper into the beaker is called the:",
+    "options": [
+      "Residue",
+      "Solute",
+      "Filtrate",
+      "Distillate"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.7 (p.85): liquid passing through filter paper is the filtrate; solid left behind is the residue."
+  },
+  {
+    "id": "c6_science_ch7_8_q127",
+    "qNum": 127,
+    "question": "Filtration is specifically used to separate:",
+    "options": [
+      "Two miscible liquids",
+      "An insoluble solid from a liquid",
+      "Two gases in air",
+      "A soluble solid from a liquid"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.7 (p.85): filtration separates insoluble solids (like sand) from liquids."
+  },
+  {
+    "id": "c6_science_ch7_8_q128",
+    "qNum": 128,
+    "question": "Evaporation is used to separate:",
+    "options": [
+      "A soluble solid (like salt) from a liquid (like water)",
+      "Chaff from grain",
+      "An insoluble solid from a liquid",
+      "Pebbles from sand"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.7 (p.86): heating a salt-water solution evaporates water as vapour and leaves solid salt behind."
+  },
+  {
+    "id": "c6_science_ch7_8_q129",
+    "qNum": 129,
+    "question": "Allowing a heavy insoluble solid to settle at the bottom of a liquid and then carefully pouring off the upper liquid layer is called:",
+    "options": [
+      "Chromatography",
+      "Distillation",
+      "Winnowing",
+      "Decantation"
+    ],
+    "answerIndex": 3,
+    "reason": "DO YOU KNOW? (p.86): decantation pours off the liquid layer after the solid settles at the bottom."
+  },
+  {
+    "id": "c6_science_ch7_8_q130",
+    "qNum": 130,
+    "question": "When a mixture of chalk powder and water is poured through filter paper, the chalk left on the paper is the and the water collected below is the ____. ____",
+    "options": [
+      "Solute; Distillate",
+      "Solvent; Chromatogram",
+      "Residue; Filtrate",
+      "Filtrate; Residue"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B7 (p.85): chalk trapped on paper = residue; water passing through = filtrate."
+  },
+  {
+    "id": "c6_science_ch7_8_q131",
+    "qNum": 131,
+    "question": "Why does filtration fail to separate dissolved table salt from water?",
+    "options": [
+      "Salt turns into a gas during filtration",
+      "Dissolved salt particles are small enough to pass through the tiny pores of filter paper",
+      "Salt blocks all pores immediately",
+      "Water cannot pass through filter paper"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B12 (pp.85–86): filtration only traps insoluble solids; dissolved salt passes through as part of the filtrate."
+  },
+  {
+    "id": "c6_science_ch7_8_q132",
+    "qNum": 132,
+    "question": "What structural feature of filter paper makes it suitable for filtration?",
+    "options": [
+      "It has tiny pores that let liquid pass through while holding back insoluble solid particles",
+      "It is completely waterproof like plastic",
+      "It dissolves insoluble sand",
+      "It heats the liquid to boiling"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B14 (p.85): tiny pores in filter paper let liquid molecules through and trap solid grains."
+  },
+  {
+    "id": "c6_science_ch7_8_q133",
+    "qNum": 133,
+    "question": "A tea strainer separating tea leaves from liquid tea works on the same physical principle as:",
+    "options": [
+      "Distillation",
+      "Chromatography",
+      "Evaporation",
+      "Filtration"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B27 (p.85): both masks and tea strainers trap insoluble solid particles while letting fluid pass."
+  },
+  {
+    "id": "c6_science_ch7_8_q134",
+    "qNum": 134,
+    "question": "If 2 tablespoons of salt are dissolved in 1 glass of water and heated until all water escapes as vapour, what remains in the dish?",
+    "options": [
+      "Liquid alcohol",
+      "Pure distilled water",
+      "Dry solid salt",
+      "Sand residue"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B18 (§7.7, p.86): evaporation removes the liquid solvent and leaves the soluble solid (salt) behind."
+  },
+  {
+    "id": "c6_science_ch7_8_q135",
+    "qNum": 135,
+    "question": "What is a disadvantage of simple evaporation compared to distillation when separating salt water?",
+    "options": [
+      "The salt disappears with the steam",
+      "The water vapour escapes into the air and is not recovered",
+      "Evaporation cannot separate dissolved salt",
+      "Evaporation requires filter paper"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.7 (p.86): evaporation recovers only the solid solute; distillation recovers pure water too."
+  },
+  {
+    "id": "c6_science_ch7_8_q136",
+    "qNum": 136,
+    "question": "Decantation can also separate two immiscible liquids (like oil and water) because:",
+    "options": [
+      "They form two distinct layers and the top layer can be poured off",
+      "They dissolve completely into each other",
+      "Both evaporate at the same instant",
+      "They have identical colours"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p.86): decantation pours off the upper liquid layer once separation into layers occurs."
+  },
+  {
+    "id": "c6_science_ch7_8_q137",
+    "qNum": 137,
+    "question": "The process used to purify oil is called:",
+    "options": [
+      "Evaporation",
+      "Distillation",
+      "Filtration",
+      "Winnowing"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex.A Q2 (p.89): distillation is used to purify oil and separate miscible liquids."
+  },
+  {
+    "id": "c6_science_ch7_8_q138",
+    "qNum": 138,
+    "question": "Which separation method is used to separate (b) alcohol and water, or (c) vinegar (acetic acid and water)?",
+    "options": [
+      "Filtration",
+      "Sieving",
+      "Distillation",
+      "Hand sorting"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.B Q2b-c (p.90) & p.86: miscible liquids with different boiling points are separated by distillation."
+  },
+  {
+    "id": "c6_science_ch7_8_q139",
+    "qNum": 139,
+    "question": "In Activity 7.7, a dot of black ink is placed near the bottom of a strip of filter paper dipped in water, and separate coloured bands appear. This method is:",
+    "options": [
+      "Decantation",
+      "Chromatography",
+      "Winnowing",
+      "Distillation"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 7.7 (p.87): paper chromatography separates different coloured dyes in ink."
+  },
+  {
+    "id": "c6_science_ch7_8_q140",
+    "qNum": 140,
+    "question": "Distillation combines which two changes of state in sequence?",
+    "options": [
+      "Decantation followed by winnowing",
+      "Melting followed by freezing",
+      "Filtration followed by sieving",
+      "Evaporation (boiling) followed by condensation"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.7 Fig. 7.14 (p.86): distillation heats a liquid to evaporate it, then cools the vapour to condense it back to liquid."
+  },
+  {
+    "id": "c6_science_ch7_8_q141",
+    "qNum": 141,
+    "question": "In distillation (Fig. 7.14, p. 86), the clear pure liquid collected in the receiving flask after condensation is called the:",
+    "options": [
+      "Residue",
+      "Filtrate",
+      "Chromatogram",
+      "Distillate"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.7 (p.86) & ETEA PST Peshawar 2022 #7: purified liquid collected by distillation is the distillate."
+  },
+  {
+    "id": "c6_science_ch7_8_q142",
+    "qNum": 142,
+    "question": "The resulting filter paper showing separated coloured bands after paper chromatography is called a:",
+    "options": [
+      "Filtrate",
+      "Residue",
+      "Chromatogram",
+      "Distillate"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.7 (p.87): the finished paper showing separated dye bands is called a chromatogram."
+  },
+  {
+    "id": "c6_science_ch7_8_q143",
+    "qNum": 143,
+    "question": "Paper chromatography separates the dyes in ink because the different dyes:",
+    "options": [
+      "Are blown apart by wind",
+      "Are soluble in water or alcohol and move up the filter paper at different rates",
+      "Have different magnetic strengths",
+      "Are insoluble pebbles of different sizes"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.7 (p.87): dyes dissolve in solvent (water/alcohol) and travel along filter paper at different speeds."
+  },
+  {
+    "id": "c6_science_ch7_8_q144",
+    "qNum": 144,
+    "question": "To obtain pure drinking water from salty seawater (recovering the water itself), which method must be used?",
+    "options": [
+      "Distillation",
+      "Filtration",
+      "Sieving",
+      "Winnowing"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B2 & ETEA PST Peshawar 2022 #7: distillation evaporates and condenses pure water (distillate) from salt water."
+  },
+  {
+    "id": "c6_science_ch7_8_q145",
+    "qNum": 145,
+    "question": "In Activity 7.7 (chromatography), which solvent is commonly used to carry ink dyes up the filter paper?",
+    "options": [
+      "Solid salt",
+      "Crude oil",
+      "Sand",
+      "Water or alcohol"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B28 (§7.7, p.87): ink dyes are soluble in water or alcohol."
+  },
+  {
+    "id": "c6_science_ch7_8_q146",
+    "qNum": 146,
+    "question": "What is the role of the condenser (cold-water jacket) in a distillation apparatus?",
+    "options": [
+      "To blow chaff away",
+      "To heat the salt water to boiling",
+      "To cool the hot vapour back into pure liquid (condensation)",
+      "To trap sand on filter paper"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 7.14 (p.86): the condenser cools vapour so it condenses into pure liquid distillate."
+  },
+  {
+    "id": "c6_science_ch7_8_q147",
+    "qNum": 147,
+    "question": "Alcohol boils at a lower temperature than water. During distillation of an alcohol-water mixture, which liquid evaporates and collects first?",
+    "options": [
+      "Water",
+      "Alcohol",
+      "Neither evaporates",
+      "Both freeze"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.7 & Ex.B Q2b (pp.86, 90): the liquid with the lower boiling point (alcohol) vapourises and condenses first."
+  },
+  {
+    "id": "c6_science_ch7_8_q148",
+    "qNum": 148,
+    "question": "A forensic scientist wants to check whether two black pens contain the exact same mixture of coloured dyes. Which method should be used?",
+    "options": [
+      "Chromatography",
+      "Sieving",
+      "Decantation",
+      "Winnowing"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.7 (p.87): chromatography separates and identifies ink dyes."
+  },
+  {
+    "id": "c6_science_ch7_8_q149",
+    "qNum": 149,
+    "question": "In paper chromatography, why should the ink spot be placed ABOVE the water level in the beaker?",
+    "options": [
+      "So the dyes turn into salt",
+      "So the paper stays completely dry",
+      "So the water boils faster",
+      "So the ink does not dissolve directly into the beaker water before rising up the paper"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 7.15 & Activity 7.7 (p.87): solvent must rise through the paper to carry dyes upward, not wash the spot into the beaker."
+  },
+  {
+    "id": "c6_science_ch7_8_q150",
+    "qNum": 150,
+    "question": "Which pair matches the separation method with its collected product?",
+    "options": [
+      "Distillation → Residue; Filtration → Chromatogram",
+      "Filtration → Distillate; Chromatography → Filtrate",
+      "Distillation → Distillate; Chromatography → Chromatogram",
+      "Evaporation → Filtrate; Winnowing → Distillate"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.7 (pp.85–87): Distillation produces distillate; Chromatography produces chromatogram; Filtration produces residue & filtrate."
+  },
+  {
+    "id": "c6_science_ch7_8_q151",
+    "qNum": 151,
+    "question": "Which of the following are ALL valid physical methods for separating mixtures?",
+    "options": [
+      "Rusting, Burning, and Fermentation",
+      "Filtration, Distillation, and Chromatography",
+      "Melting, Freezing, and Rusting",
+      "Photosynthesis, Respiration, and Digestion"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.7 (pp.83–87) & ETEA CT Peshawar 2022 #2: filtration, distillation, and chromatography are physical separation methods."
+  },
+  {
+    "id": "c6_science_ch7_8_q152",
+    "qNum": 152,
+    "question": "Soup powder is mixed with water, in this soup powder is an example of:",
+    "options": [
+      "Solute",
+      "Solvent",
+      "Solution",
+      "Mixture"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex.A Q10 (p.89): soup powder is the substance being dissolved, so it is the solute."
+  },
+  {
+    "id": "c6_science_ch7_8_q153",
+    "qNum": 153,
+    "question": "Why is water called the 'universal solvent' (Ex. B Q3 & p. 87)?",
+    "options": [
+      "Because it can dissolve a wider range of solutes than any other liquid, as its molecules bind to many substances",
+      "Because it dissolves every single substance on Earth including rocks and oil",
+      "Because it is found only in outer space",
+      "Because it is a heterogeneous suspension"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.B Q3 & §7.8 (pp.87, 90): water dissolves a wide range of solutes because its molecules stick/bind to other substances."
+  },
+  {
+    "id": "c6_science_ch7_8_q154",
+    "qNum": 154,
+    "question": "Point to Ponder: Do all substances dissolve in water?",
+    "options": [
+      "Only metals dissolve in water",
+      "Nothing dissolves in water",
+      "No — substances like sand, chalk, and oil do not dissolve in water",
+      "Yes — every solid, liquid, and gas dissolves in water"
+    ],
+    "answerIndex": 2,
+    "reason": "Point to Ponder (p.88): despite being the universal solvent, water does not dissolve insoluble substances like sand, chalk, or oil."
+  },
+  {
+    "id": "c6_science_ch7_8_q155",
+    "qNum": 155,
+    "question": "The substance that dissolves another substance to form a solution is called the:",
+    "options": [
+      "Suspension",
+      "Solvent",
+      "Solute",
+      "Residue"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.8 (p.87): the solvent dissolves other molecules; the dissolved substance is the solute."
+  },
+  {
+    "id": "c6_science_ch7_8_q156",
+    "qNum": 156,
+    "question": "The substance that gets dissolved in a solvent is called the:",
+    "options": [
+      "Solute",
+      "Solvent",
+      "Filtrate",
+      "Distillate"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.8 (p.87): solute is the dissolved compound/substance."
+  },
+  {
+    "id": "c6_science_ch7_8_q157",
+    "qNum": 157,
+    "question": "A homogeneous mixture of a solute and a solvent is called a:",
+    "options": [
+      "Residue",
+      "Compound",
+      "Suspension",
+      "Solution"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.8 (p.87) & ETEA CT Hazara 2022 #93 verbatim: homogeneous mixture of solute + solvent = solution."
+  },
+  {
+    "id": "c6_science_ch7_8_q158",
+    "qNum": 158,
+    "question": "According to the 'DO YOU KNOW?' box on page 87, a mixture in which solid particles do not dissolve, stay suspended for a while, and then settle down is called a:",
+    "options": [
+      "Distillate",
+      "Solution",
+      "Suspension",
+      "Alloy"
+    ],
+    "answerIndex": 2,
+    "reason": "DO YOU KNOW? (p.87): suspension = insoluble solid particles stay suspended and later settle (e.g., water and chalk)."
+  },
+  {
+    "id": "c6_science_ch7_8_q159",
+    "qNum": 159,
+    "question": "Which example of a suspension is explicitly given in the 'DO YOU KNOW?' box on page 87?",
+    "options": [
+      "Salt and water",
+      "Water and chalk",
+      "Sugar and water",
+      "Vinegar and water"
+    ],
+    "answerIndex": 1,
+    "reason": "DO YOU KNOW? (p.87): water and chalk form a suspension."
+  },
+  {
+    "id": "c6_science_ch7_8_q160",
+    "qNum": 160,
+    "question": "When a spoon of sugar is dissolved in a cup of hot tea, the sugar is the ____ and the water in the tea is the ____.",
+    "options": [
+      "Solute; Solvent",
+      "Suspension; Residue",
+      "Alloy; Filtrate",
+      "Solvent; Solute"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B10 (p.87): sugar dissolves (solute) in water (solvent)."
+  },
+  {
+    "id": "c6_science_ch7_8_q161",
+    "qNum": 161,
+    "question": "Page 87 gives a natural example of water acting as a universal solvent: flowing rivers and lakes dissolve from rocks. ____",
+    "options": [
+      "Air bubbles only",
+      "Plastic bags",
+      "Pure gold bars only",
+      "Minerals"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B13 (§7.8, p.87): rivers and lakes dissolve minerals from rocks as they flow."
+  },
+  {
+    "id": "c6_science_ch7_8_q162",
+    "qNum": 162,
+    "question": "Which of the following substances will NOT form a true solution when stirred into water?",
+    "options": [
+      "Table salt",
+      "Sugar",
+      "Chalk powder",
+      "Soup powder"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B29 (pp.87–88): chalk powder is insoluble in water and forms a suspension."
+  },
+  {
+    "id": "c6_science_ch7_8_q163",
+    "qNum": 163,
+    "question": "How does a suspension differ from a true solution?",
+    "options": [
+      "Suspensions are always homogeneous",
+      "Suspension particles are visible and settle down on standing, while solution particles do not settle",
+      "Solutions can be separated by simple filtration",
+      "Solution particles settle at the bottom within seconds"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.8 (p.87): suspension particles stay suspended temporarily then settle; solution particles stay uniformly dissolved."
+  },
+  {
+    "id": "c6_science_ch7_8_q164",
+    "qNum": 164,
+    "question": "In a solution, which component is usually present in the larger quantity?",
+    "options": [
+      "The solvent",
+      "The chromatogram",
+      "The solute",
+      "The residue"
+    ],
+    "answerIndex": 0,
+    "reason": "§7.8 (p.87): the solvent is the dissolving medium present in larger amount."
+  },
+  {
+    "id": "c6_science_ch7_8_q165",
+    "qNum": 165,
+    "question": "Why is a bottle of liquid medicine often labelled 'Shake well before use'?",
+    "options": [
+      "It is a pure element",
+      "It is a gas-gas mixture",
+      "Shaking turns it into an alloy",
+      "It is a suspension whose solid particles settle at the bottom on standing"
+    ],
+    "answerIndex": 3,
+    "reason": "DO YOU KNOW? (p.87): suspensions settle on standing and need shaking to redistribute particles."
+  },
+  {
+    "id": "c6_science_ch7_8_q166",
+    "qNum": 166,
+    "question": "Solute + Solvent =?",
+    "options": [
+      "Compound",
+      "Residue",
+      "Solution",
+      "Element"
+    ],
+    "answerIndex": 2,
+    "reason": "§7.8 (p.87): Solute + Solvent = Solution."
+  },
+  {
+    "id": "c6_science_ch7_8_q167",
+    "qNum": 167,
+    "question": "The maximum amount of solute that can be dissolve in a solvent at specific temperature is called:",
+    "options": [
+      "Solubility",
+      "Solution",
+      "Concentration",
+      "Mixture"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex.A Q5 (p.89): maximum solute dissolved in a specific solvent at a specific temperature = solubility."
+  },
+  {
+    "id": "c6_science_ch7_8_q168",
+    "qNum": 168,
+    "question": "To separate a mixture of salt and sand (Project Work, p. 90), what is the correct sequence of steps?",
+    "options": [
+      "Add water to dissolve salt → Filter to remove sand → Evaporate filtrate to recover salt",
+      "Evaporate first → Sieve → Add oil",
+      "Use a magnet → Winnow → Freeze",
+      "Filter dry mixture → Add sand → Decant"
+    ],
+    "answerIndex": 0,
+    "reason": "Project Work (p.90): dissolve salt in water, filter out insoluble sand (residue), then evaporate water to get dry salt."
+  },
+  {
+    "id": "c6_science_ch7_8_q169",
+    "qNum": 169,
+    "question": "During the formation of a solution (Fig. 7.17, p. 88), how do solvent and solute particles arrange themselves?",
+    "options": [
+      "Solvent particles push all solute particles to the bottom",
+      "Solute particles evaporate into the air",
+      "Solid particles chemically fuse into a new metal",
+      "Liquid solvent particles move into the spaces among the solid solute particles and spread them uniformly"
+    ],
+    "answerIndex": 3,
+    "reason": "§7.8 Fig. 7.17 (p.88): liquid particles take spaces among solid particles to form a uniform solution."
+  },
+  {
+    "id": "c6_science_ch7_8_q170",
+    "qNum": 170,
+    "question": "According to the 'DO YOU KNOW?' box on page 88, a solution that contains a very little amount of solute is called a:",
+    "options": [
+      "Pure solvent",
+      "Dilute solution",
+      "Concentrated solution",
+      "Suspension"
+    ],
+    "answerIndex": 1,
+    "reason": "DO YOU KNOW? (p.88) & ETEA CT Kohat 2025 #84 verbatim: dilute solution = small amount of solute in solvent."
+  },
+  {
+    "id": "c6_science_ch7_8_q171",
+    "qNum": 171,
+    "question": "A solution that contains a greater amount of dissolved solute in a given amount of solvent is called a:",
+    "options": [
+      "Dilute solution",
+      "Concentrated solution",
+      "Suspension",
+      "Distillate"
+    ],
+    "answerIndex": 1,
+    "reason": "DO YOU KNOW? (p.88) & ETEA PET 2025 #48 / PST 2022 #29: concentrated solution has a relatively large amount of solute."
+  },
+  {
+    "id": "c6_science_ch7_8_q172",
+    "qNum": 172,
+    "question": "The definition of solubility specifies 'at a particular temperature' because:",
+    "options": [
+      "Solubility of a solute depends on temperature (usually increasing with temperature for solids in liquids)",
+      "Water freezes at 100°C",
+      "Solutes only dissolve at 0°C",
+      "Temperature never affects dissolving"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p.88) & ETEA PST #57: solubility depends on temperature."
+  },
+  {
+    "id": "c6_science_ch7_8_q173",
+    "qNum": 173,
+    "question": "A solution that cannot dissolve any more solute at a given temperature has reached its solubility limit and is called a:",
+    "options": [
+      "Heterogeneous suspension",
+      "Dilute solution",
+      "Pure solvent",
+      "Saturated solution"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B5 & ETEA PET 2019 #27: at maximum solubility, a solution cannot dissolve more solute (saturated)."
+  },
+  {
+    "id": "c6_science_ch7_8_q174",
+    "qNum": 174,
+    "question": "In the salt-and-sand separation project, why does adding water allow sand and salt to be separated?",
+    "options": [
+      "Both salt and sand dissolve in water",
+      "Sand dissolves while salt floats",
+      "Salt is soluble in water while sand is insoluble in water",
+      "Water turns sand into salt"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B19 (p.90): exploiting the solubility difference lets filtration trap sand while salt passes in the filtrate."
+  },
+  {
+    "id": "c6_science_ch7_8_q175",
+    "qNum": 175,
+    "question": "Which of the following sugar-water solutions is the MOST concentrated (ETEA PET 2025 #48 style)?",
+    "options": [
+      "400 g of sugar in 4 L of water (100 g/L)",
+      "30 g of sugar in 0.1 L of water (300 g/L)",
+      "50 g of sugar in 0.5 L of water (100 g/L)",
+      "120 g of sugar in 1 L of water (120 g/L)"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA PET 2025 #48 & p.88: 30 g / 0.1 L = 300 g/L is the highest solute-to-solvent ratio."
+  },
+  {
+    "id": "c6_science_ch7_8_q176",
+    "qNum": 176,
+    "question": "Glass A has 1 teaspoon of salt in 1 cup of water; Glass B has 4 teaspoons of salt in 1 cup of water. Compared to Glass B, Glass A is:",
+    "options": [
+      "More dilute",
+      "A pure element",
+      "More concentrated",
+      "A suspension"
+    ],
+    "answerIndex": 0,
+    "reason": "DO YOU KNOW? (p.88): less solute in the same volume of solvent = more dilute solution."
+  },
+  {
+    "id": "c6_science_ch7_8_q177",
+    "qNum": 177,
+    "question": "By decreasing the size of solid solute particles (crushing lumps into fine powder), the rate of dissolving in a liquid will:",
+    "options": [
+      "Decrease",
+      "Stop completely",
+      "Turn the solution into a solid",
+      "Increase"
+    ],
+    "answerIndex": 3,
+    "reason": "ETEA PST #28 & §7.8 (p.88): smaller particles expose more surface area to solvent particles, dissolving faster."
+  },
+  {
+    "id": "c6_science_ch7_8_q178",
+    "qNum": 178,
+    "question": "How can you make a concentrated sugar syrup more dilute?",
+    "options": [
+      "Add more sugar (solute)",
+      "Filter it through a sieve",
+      "Add more water (solvent)",
+      "Evaporate half the water"
+    ],
+    "answerIndex": 2,
+    "reason": "DO YOU KNOW? (p.88): adding more solvent lowers the solute-to-solvent ratio, making the solution more dilute."
+  },
+  {
+    "id": "c6_science_ch7_8_q179",
+    "qNum": 179,
+    "question": "In the salt-and-sand separation project, if you also want to collect the pure water instead of losing it to the air, which final step replaces evaporation?",
+    "options": [
+      "Sieving",
+      "Distillation",
+      "Winnowing",
+      "Hand sorting"
+    ],
+    "answerIndex": 1,
+    "reason": "§7.7–7.8 (pp.86, 90): distillation condenses and recovers the pure water (distillate) while leaving salt behind."
+  },
+  {
+    "id": "c6_science_ch7_8_q180",
+    "qNum": 180,
+    "question": "Which statement summarizes Key Point 8 about solutions?",
+    "options": [
+      "A solution is a homogeneous mixture of solute and solvent, with water acting as the universal solvent",
+      "A solution is a heterogeneous mixture of insoluble solids",
+      "A solution can only be made from two metals",
+      "A solution is always separated by hand sorting"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Points (p.88): solutions are homogeneous mixtures of solute + solvent; water is the universal solvent."
+  },
+  {
+    "id": "c6_science_ch7_8_q181",
+    "qNum": 181,
+    "question": "A student adds extra salt to a beaker of salt water until it tastes much saltier. The student has made the solution more:",
+    "options": [
+      "Heterogeneous",
+      "Gaseous",
+      "Dilute",
+      "Concentrated"
+    ],
+    "answerIndex": 3,
+    "reason": "DO YOU KNOW? (p.88): adding more solute increases concentration."
+  },
+  {
+    "id": "c6_science_ch7_8_q182",
+    "qNum": 182,
+    "question": "In science, energy is defined as the:",
+    "options": [
+      "Temperature of a solid",
+      "Mass of an object per unit volume",
+      "Ability to do work",
+      "Push or pull applied without movement"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.C Q1 & §8.1 (p.92): energy is defined as 'the ability to do work'."
+  },
+  {
+    "id": "c6_science_ch7_8_q183",
+    "qNum": 183,
+    "question": "What is the SI (International System) unit of energy?",
+    "options": [
+      "Newton",
+      "Joule",
+      "Watt",
+      "Pascal"
+    ],
+    "answerIndex": 1,
+    "reason": "§8.1 (p.92) & ETEA PET 2025 #80 / Batch 4 #85: SI unit of energy is the Joule (J)."
+  },
+  {
+    "id": "c6_science_ch7_8_q184",
+    "qNum": 184,
+    "question": "Why is energy classified as a physical quantity?",
+    "options": [
+      "Because it can be measured quantitatively (in joules)",
+      "Because it has a definite solid shape",
+      "Because it only exists inside machines",
+      "Because it can be seen with the naked eye"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.1 (p.92): any quantity that can be measured is a physical quantity; energy is measurable."
+  },
+  {
+    "id": "c6_science_ch7_8_q185",
+    "qNum": 185,
+    "question": "According to page 92, work is said to be done when a force:",
+    "options": [
+      "Stops all motion permanently",
+      "Is applied to a wall that does not budge",
+      "Changes the colour of a liquid",
+      "Causes an object to move"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.1 (p.92): work is done when a force causes movement."
+  },
+  {
+    "id": "c6_science_ch7_8_q186",
+    "qNum": 186,
+    "question": "Which trio of everyday examples is shown in Figures 8.1–8.3 to illustrate energy doing work?",
+    "options": [
+      "A sleeping cat, a parked truck, and a stone",
+      "Salt water, brass, and vinegar",
+      "A walking man, blowing wind, and a spinning clock hand",
+      "A solid waste dump, pizza, and mouthwash"
+    ],
+    "answerIndex": 2,
+    "reason": "Figs. 8.1–8.3 (p.92): walking man, blowing wind, and spinning clock hand all show energy doing work."
+  },
+  {
+    "id": "c6_science_ch7_8_q187",
+    "qNum": 187,
+    "question": "Joule is the SI unit of energy and also of:",
+    "options": [
+      "Electric current and voltage",
+      "Heat and work",
+      "Mass and length",
+      "Force and pressure"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B46 & ETEA PET 2025 #80: Joule is the unit of energy, heat, and work."
+  },
+  {
+    "id": "c6_science_ch7_8_q188",
+    "qNum": 188,
+    "question": "Which of the following is NOT a form of energy (ETEA PST Malakand 2022 #34)?",
+    "options": [
+      "Lamp",
+      "Heat",
+      "Light",
+      "Sound"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA PST Malakand 2022 #34 verbatim: a lamp is a device that converts energy, not a form of energy itself."
+  },
+  {
+    "id": "c6_science_ch7_8_q189",
+    "qNum": 189,
+    "question": "A student pushes hard against a heavy brick wall for 5 minutes, but the wall does not move at all. Scientifically, how much work is done on the wall?",
+    "options": [
+      "Maximum work",
+      "100 Joules",
+      "Equal to the wall's weight",
+      "Zero, because there is no movement"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.1 (p.92): work requires a force to cause movement."
+  },
+  {
+    "id": "c6_science_ch7_8_q190",
+    "qNum": 190,
+    "question": "Which pair matches each physical quantity with its correct SI unit?",
+    "options": [
+      "Energy → Pascal; Pressure → Joule",
+      "Energy → Watt; Power → Joule",
+      "Energy → Joule; Force → Newton",
+      "Energy → Newton; Force → Joule"
+    ],
+    "answerIndex": 2,
+    "reason": "§8.1 (p.92): Energy = Joule (J); Force = Newton (N); Pressure = Pascal (Pa); Power = Watt (W)."
+  },
+  {
+    "id": "c6_science_ch7_8_q191",
+    "qNum": 191,
+    "question": "Whenever you walk to school, lift a schoolbag, or pedal a bicycle, what makes all these actions possible?",
+    "options": [
+      "Chromatography",
+      "Energy",
+      "Zero force",
+      "Absence of motion"
+    ],
+    "answerIndex": 1,
+    "reason": "§8.1 (p.92): energy is required to do any work."
+  },
+  {
+    "id": "c6_science_ch7_8_q192",
+    "qNum": 192,
+    "question": "What is the standard symbol for the SI unit of energy, the Joule?",
+    "options": [
+      "J",
+      "N",
+      "W",
+      "Pa"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.1 (p.92): Joule is denoted by capital J."
+  },
+  {
+    "id": "c6_science_ch7_8_q193",
+    "qNum": 193,
+    "question": "When wind blows and pushes dry leaves across a road, the wind is doing work because:",
+    "options": [
+      "It keeps the leaves motionless",
+      "It destroys energy",
+      "It has zero energy",
+      "It exerts a force that moves the leaves"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.1 Fig. 8.2 (p.92): blowing wind applies force and causes movement."
+  },
+  {
+    "id": "c6_science_ch7_8_q194",
+    "qNum": 194,
+    "question": "A clock hand spins continuously around the dial. This demonstrates that the clock mechanism uses:",
+    "options": [
+      "Only non-measurable quantities",
+      "Only zero kinetic energy",
+      "Energy to do work",
+      "No force at all"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 8.3 (p.92): spinning clock hand illustrates energy doing work."
+  },
+  {
+    "id": "c6_science_ch7_8_q195",
+    "qNum": 195,
+    "question": "Which of the following statements about energy is INCORRECT?",
+    "options": [
+      "Energy is the ability to do work",
+      "Energy cannot be measured and is not a physical quantity",
+      "Energy is measured in Joules",
+      "Energy exists in many interchangeable forms"
+    ],
+    "answerIndex": 1,
+    "reason": "§8.1 (p.92): energy IS measurable and IS a physical quantity."
+  },
+  {
+    "id": "c6_science_ch7_8_q196",
+    "qNum": 196,
+    "question": "Kamran is sitting motionless on a chair; his kinetic energy is",
+    "options": [
+      "Maximum",
+      "Minimum",
+      "Zero",
+      "Twice"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex.A Q3 (p.104): an object at rest (motionless) has zero kinetic energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q197",
+    "qNum": 197,
+    "question": "Evaluate the textbook statement (Ex. B Q1): 'A moving car has potential energy.' This statement is:",
+    "options": [
+      "False — a moving car has zero energy",
+      "True — motion always produces potential energy",
+      "True — only stationary cars have kinetic energy",
+      "False — a moving car has kinetic energy due to its motion"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.B Q1 (p.105) & §8.2 (p.92): energy due to motion is kinetic energy, not potential energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q198",
+    "qNum": 198,
+    "question": "What is the fundamental difference between Kinetic Energy (KE) and Potential Energy (PE)?",
+    "options": [
+      "PE is energy due to motion, whereas KE is stored energy",
+      "KE exists only in solids, whereas PE exists only in gases",
+      "KE is energy due to motion, whereas PE is stored energy due to position or state",
+      "KE is measured in Newtons, whereas PE is measured in Joules"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.C Q2 & §8.2 (pp.92–93): KE = motion; PE = stored energy of position/state."
+  },
+  {
+    "id": "c6_science_ch7_8_q199",
+    "qNum": 199,
+    "question": "According to page 92 (and ETEA PST Malakand 2022 #17), light is a form of:",
+    "options": [
+      "Kinetic energy",
+      "Nuclear energy",
+      "Elastic energy",
+      "Potential energy"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.2 (p.92) & ETEA PST Malakand 2022 #17 verbatim: light is listed as a form of kinetic energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q200",
+    "qNum": 200,
+    "question": "Which group of energy forms are ALL classified under Kinetic Energy on page 92?",
+    "options": [
+      "Heat/thermal, light, sound, electrical, wind, and motion",
+      "Elastic, nuclear, and sound only",
+      "Gravitational, elastic, chemical, and nuclear",
+      "Chemical, nuclear, and gravitational only"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.2 (p.92): KE forms include heat/thermal, light, sound, electrical, wind, and motion."
+  },
+  {
+    "id": "c6_science_ch7_8_q201",
+    "qNum": 201,
+    "question": "A truck and a small car are moving at the exact same speed. Which has more kinetic energy, and why?",
+    "options": [
+      "The car, because it is smaller",
+      "Both have identical kinetic energy",
+      "Neither has kinetic energy",
+      "The truck, because it has greater mass"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.2 (p.93): KE depends on mass; at the same speed, the heavier truck has more KE than the car."
+  },
+  {
+    "id": "c6_science_ch7_8_q202",
+    "qNum": 202,
+    "question": "According to the textbook examples on page 92, a parked truck at rest has ____ kinetic energy, while running horses have ____ energy.",
+    "options": [
+      "Elastic; nuclear",
+      "Potential; zero",
+      "Zero; kinetic",
+      "Maximum; zero"
+    ],
+    "answerIndex": 2,
+    "reason": "§8.2 (p.92): truck at rest → KE = 0; running horses → possess KE."
+  },
+  {
+    "id": "c6_science_ch7_8_q203",
+    "qNum": 203,
+    "question": "A heavy loaded truck is parked motionless on a level road. Its kinetic energy is:",
+    "options": [
+      "Negative",
+      "Zero",
+      "Greater than a moving bicycle",
+      "Maximum"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B33 (p.92): regardless of large mass, speed = 0 means KE = 0."
+  },
+  {
+    "id": "c6_science_ch7_8_q204",
+    "qNum": 204,
+    "question": "A football rolling across a grassy field possesses energy mainly because of its motion. This energy is:",
+    "options": [
+      "Kinetic energy",
+      "Gravitational potential energy",
+      "Nuclear energy",
+      "Elastic potential energy"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B41 (p.92): energy of a moving object is kinetic energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q205",
+    "qNum": 205,
+    "question": "Which two factors determine the amount of kinetic energy an object has?",
+    "options": [
+      "Its shape and temperature only",
+      "Its chemical formula",
+      "Its colour and height",
+      "Its mass and its speed (motion)"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B47 (§8.2, pp.92–93): greater mass and greater speed both increase KE."
+  },
+  {
+    "id": "c6_science_ch7_8_q206",
+    "qNum": 206,
+    "question": "Which of the following is NOT classified as a form of kinetic energy on page 92?",
+    "options": [
+      "Thermal (heat) energy",
+      "Sound energy",
+      "Chemical energy",
+      "Electrical energy"
+    ],
+    "answerIndex": 2,
+    "reason": "§8.2 (pp.92–93): chemical energy is a form of stored potential energy, not kinetic energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q207",
+    "qNum": 207,
+    "question": "Two identical cars travel down a highway: Car A at 40 km/h and Car B at 80 km/h. Which car has greater kinetic energy?",
+    "options": [
+      "Car A, because it moves slower",
+      "Car B, because it moves faster",
+      "Both have equal kinetic energy",
+      "Both have zero kinetic energy"
+    ],
+    "answerIndex": 1,
+    "reason": "§8.2 (pp.92–93): for equal masses, faster motion means greater kinetic energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q208",
+    "qNum": 208,
+    "question": "Why is sound energy grouped under kinetic energy in Section 8.2?",
+    "options": [
+      "Because sound is produced by vibrating (moving) particles",
+      "Because sound has zero motion",
+      "Because sound is a chemical compound",
+      "Because sound is stored inside rocks"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.2 & §8.4 (pp.92, 97): sound involves moving vibrations of particles."
+  },
+  {
+    "id": "c6_science_ch7_8_q209",
+    "qNum": 209,
+    "question": "All forms of energy are grouped into which two main categories in Section 8.2?",
+    "options": [
+      "Hot energy and Cold energy",
+      "Solar energy and Nuclear energy",
+      "Solid energy and Liquid energy",
+      "Kinetic energy and Potential energy"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.2 (p.92): the two main categories of energy are Kinetic Energy and Potential Energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q210",
+    "qNum": 210,
+    "question": "Flowing river water turning a turbine possesses:",
+    "options": [
+      "Zero energy",
+      "Only nuclear energy",
+      "Kinetic energy",
+      "Elastic potential energy"
+    ],
+    "answerIndex": 2,
+    "reason": "§8.2 (p.92): moving water has kinetic energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q211",
+    "qNum": 211,
+    "question": "Evaluate the textbook statement (Ex. B Q5): 'A loose spring has elastic potential energy.' This statement is:",
+    "options": [
+      "True — loose springs have nuclear energy",
+      "False — a spring has elastic potential energy only when stretched or compressed",
+      "False — springs can never store energy",
+      "True — every unstretched spring stores maximum elastic energy"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.B Q5 (p.105) & §8.2 (p.93): elastic PE exists only when an elastic object is stretched, compressed, or bent."
+  },
+  {
+    "id": "c6_science_ch7_8_q212",
+    "qNum": 212,
+    "question": "Two identical buckets of water are placed on the 1st floor and the 2nd floor of a building (Ex. D Q3). Which bucket has greater gravitational potential energy?",
+    "options": [
+      "The bucket on the 2nd floor, because it is at a greater height",
+      "Neither has any potential energy",
+      "The bucket on the 1st floor, because it is closer to the ground",
+      "Both have identical gravitational potential energy"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.D Q3 & §8.2 (pp.93, 105): GPE increases with height above the ground."
+  },
+  {
+    "id": "c6_science_ch7_8_q213",
+    "qNum": 213,
+    "question": "Energy stored in an object because of its position, height, or state is called:",
+    "options": [
+      "Kinetic energy",
+      "Sound energy",
+      "Thermal energy",
+      "Potential energy"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.2 (p.93): potential energy is stored energy due to position or state."
+  },
+  {
+    "id": "c6_science_ch7_8_q214",
+    "qNum": 214,
+    "question": "In Figure 8.6, a brick resting on the roof of a house is an example of:",
+    "options": [
+      "Electrical energy",
+      "Sound energy",
+      "Gravitational potential energy",
+      "Elastic potential energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 8.6 (p.93): a brick elevated on a roof possesses gravitational potential energy (GPE)."
+  },
+  {
+    "id": "c6_science_ch7_8_q215",
+    "qNum": 215,
+    "question": "In Figure 8.7, a stretched bow ready to shoot an arrow stores:",
+    "options": [
+      "Thermal energy",
+      "Elastic potential energy",
+      "Gravitational potential energy",
+      "Nuclear energy"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 8.7 (p.93): a stretched bow stores elastic potential energy (EPE)."
+  },
+  {
+    "id": "c6_science_ch7_8_q216",
+    "qNum": 216,
+    "question": "Which four forms of energy are listed as types of Potential Energy on page 93?",
+    "options": [
+      "Gravitational, Elastic, Chemical, and Nuclear",
+      "Light, Sound, Heat, and Wind",
+      "Electrical, Thermal, Sound, and Motion",
+      "Wind, Light, Chemical, and Sound"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.2 (p.93): PE includes gravitational, elastic, chemical (batteries/ cells), and nuclear energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q217",
+    "qNum": 217,
+    "question": "Dry cells and batteries store energy in the form of:",
+    "options": [
+      "Sound energy",
+      "Wind energy",
+      "Elastic potential energy",
+      "Chemical potential energy"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.2 (p.93): batteries/cells store chemical energy (a form of potential energy)."
+  },
+  {
+    "id": "c6_science_ch7_8_q218",
+    "qNum": 218,
+    "question": "Which of the following objects currently stores elastic potential energy?",
+    "options": [
+      "A burning candle",
+      "A loose, unstretched rubber band lying on a desk",
+      "A stretched rubber band",
+      "A brick sitting on the ground"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B45 (p.93): stretching a rubber band stores elastic potential energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q219",
+    "qNum": 219,
+    "question": "A 5 kg stone and a 2 kg stone are both placed on the same 10-metre roof. Which has greater gravitational potential energy?",
+    "options": [
+      "The 2 kg stone, because it is lighter",
+      "The 5 kg stone, because GPE also increases with mass",
+      "Both have zero GPE",
+      "Both have identical GPE"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B53 (p.93): at the same height, greater mass gives greater GPE."
+  },
+  {
+    "id": "c6_science_ch7_8_q220",
+    "qNum": 220,
+    "question": "Water stored behind a tall hydroelectric dam possesses a large amount of:",
+    "options": [
+      "Gravitational potential energy",
+      "Light energy",
+      "Sound energy",
+      "Elastic potential energy"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.2 & §8.7 (pp.93, 100): elevated water behind a dam stores GPE."
+  },
+  {
+    "id": "c6_science_ch7_8_q221",
+    "qNum": 221,
+    "question": "Food stored in your lunchbox contains which form of potential energy?",
+    "options": [
+      "Sound energy",
+      "Elastic energy",
+      "Gravitational energy only",
+      "Chemical energy"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.2 & §8.4 (pp.93, 96): food stores chemical energy in its molecular bonds."
+  },
+  {
+    "id": "c6_science_ch7_8_q222",
+    "qNum": 222,
+    "question": "Which of the following does NOT represent potential energy?",
+    "options": [
+      "A stretched bowstring",
+      "A brick on a rooftop",
+      "A blowing wind",
+      "A charged battery"
+    ],
+    "answerIndex": 2,
+    "reason": "§8.2 (pp.92–93): blowing wind is moving air (kinetic energy)."
+  },
+  {
+    "id": "c6_science_ch7_8_q223",
+    "qNum": 223,
+    "question": "When a archer releases a stretched bowstring, the stored elastic potential energy of the bow converts into:",
+    "options": [
+      "Chemical energy",
+      "Kinetic energy of the flying arrow",
+      "Zero energy",
+      "Nuclear energy"
+    ],
+    "answerIndex": 1,
+    "reason": "§8.2–8.3 (pp.93–94): releasing a stretched bow converts EPE into KE of the arrow."
+  },
+  {
+    "id": "c6_science_ch7_8_q224",
+    "qNum": 224,
+    "question": "A compressed spring inside a toy gun stores:",
+    "options": [
+      "Elastic potential energy",
+      "Electrical energy",
+      "Thermal energy",
+      "Light energy"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.2 (p.93): compressing a spring stores elastic potential energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q225",
+    "qNum": 225,
+    "question": "If a brick falls from a roof to the ground, its gravitational potential energy:",
+    "options": [
+      "Increases as it falls",
+      "Stays unchanged",
+      "Turns into nuclear energy",
+      "Decreases as its height decreases"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.2–8.3 (pp.93–94): as height drops, GPE decreases and converts to KE."
+  },
+  {
+    "id": "c6_science_ch7_8_q226",
+    "qNum": 226,
+    "question": "In the 'Try It Out' activity, when an inflated balloon is released and air rushes out, pushing the balloon forward, what energy conversion occurs?",
+    "options": [
+      "Nuclear energy → Sound energy",
+      "Electrical energy → Thermal energy",
+      "Elastic potential energy → Kinetic energy",
+      "Light energy → Chemical energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Try It Out (p.94): stretched balloon rubber + compressed air (PE) converts into motion (KE)."
+  },
+  {
+    "id": "c6_science_ch7_8_q227",
+    "qNum": 227,
+    "question": "In Activity 8.1 (bouncing ball), what energy conversion takes place during Stage 1 as the ball falls from your hand toward the floor?",
+    "options": [
+      "Kinetic energy → Nuclear energy",
+      "Gravitational potential energy → Kinetic energy",
+      "Elastic potential energy → Gravitational potential energy",
+      "Chemical energy → Light energy"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 8.1 Stage 1 (p.95): falling ball loses height (GPE) and gains speed (KE)."
+  },
+  {
+    "id": "c6_science_ch7_8_q228",
+    "qNum": 228,
+    "question": "When a book slips and falls off a high shelf, its stored energy transforms as:",
+    "options": [
+      "Gravitational potential energy → Kinetic energy",
+      "Kinetic energy → Chemical energy",
+      "Electrical energy → Light energy",
+      "Sound energy → Elastic energy"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.D Q2 & §8.3 (p.94): falling book converts GPE into KE."
+  },
+  {
+    "id": "c6_science_ch7_8_q229",
+    "qNum": 229,
+    "question": "During Stage 2 of the bouncing ball (Activity 8.1), when the ball hits and squashes against the floor, its kinetic energy converts into:",
+    "options": [
+      "Only light energy",
+      "100% gravitational potential energy with zero loss",
+      "Only nuclear energy",
+      "Elastic potential energy plus some heat and sound energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 8.1 Stage 2 (p.95): impact compresses the ball (EPE) and loses some energy as heat and sound."
+  },
+  {
+    "id": "c6_science_ch7_8_q230",
+    "qNum": 230,
+    "question": "During Stage 3 of the bouncing ball (Activity 8.1), as the squashed ball springs back off the floor, its energy converts from:",
+    "options": [
+      "Light energy → Electrical energy",
+      "Gravitational potential energy → Heat only",
+      "Elastic potential energy → Kinetic energy",
+      "Sound energy → Chemical energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 8.1 Stage 3 (p.95): the compressed ball snaps back, converting EPE into upward KE."
+  },
+  {
+    "id": "c6_science_ch7_8_q231",
+    "qNum": 231,
+    "question": "During Stage 4 of the bouncing ball (Activity 8.1), as the ball rises back into the air and slows down, its energy converts from:",
+    "options": [
+      "Gravitational potential energy → Sound only",
+      "Kinetic energy → Gravitational potential energy",
+      "Chemical energy → Electrical energy",
+      "Elastic potential energy → Nuclear energy"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 8.1 Stage 4 (p.95): rising ball loses speed (KE) and regains height (GPE)."
+  },
+  {
+    "id": "c6_science_ch7_8_q232",
+    "qNum": 232,
+    "question": "Why does a bouncing ball rebound to a slightly lower height after each bounce?",
+    "options": [
+      "Because part of its mechanical energy is converted into heat and sound on impact",
+      "Because energy is destroyed in the floor",
+      "Because the ball loses half its mass",
+      "Because gravity disappears after the first bounce"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 8.1 (p.95): energy lost as thermal (heat) and sound waves leaves less mechanical energy for GPE."
+  },
+  {
+    "id": "c6_science_ch7_8_q233",
+    "qNum": 233,
+    "question": "In 'Try It Out', a toy car rolls down a sloped ramp. Which energy transformation drives it down?",
+    "options": [
+      "Sound energy → Light energy",
+      "Kinetic energy → Nuclear energy",
+      "Electrical energy → Chemical energy",
+      "Potential energy (GPE) → Kinetic energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B59 (p.94): rolling down a ramp converts GPE into KE."
+  },
+  {
+    "id": "c6_science_ch7_8_q234",
+    "qNum": 234,
+    "question": "Which chain correctly summarizes all 4 stages of a single bounce of a rubber ball?",
+    "options": [
+      "KE → Nuclear → Light → Sound",
+      "Chemical → Electrical → GPE → EPE",
+      "GPE → KE → EPE (+ heat/sound) → KE → GPE",
+      "EPE → GPE → Chemical → KE"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B60 (Activity 8.1, p.95): full 4-stage bouncing-ball transfer chain."
+  },
+  {
+    "id": "c6_science_ch7_8_q235",
+    "qNum": 235,
+    "question": "When a carpenter swings a hammer down to drive a nail into wood (Try It Out p. 94 & Fig. 8.14 p. 99), kinetic energy converts into:",
+    "options": [
+      "Chemical energy",
+      "Work/deformation of the nail, sound, and heat",
+      "Nuclear energy",
+      "Only light energy"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B52 (pp.94, 99): hammering converts kinetic energy into deformation/work, sound, and heat."
+  },
+  {
+    "id": "c6_science_ch7_8_q236",
+    "qNum": 236,
+    "question": "At the exact instant a bouncing ball reaches its highest point after rebounding, its upward speed momentarily becomes zero. At that instant:",
+    "options": [
+      "Its GPE is maximum (for that bounce) and its KE is zero",
+      "Both GPE and KE are zero",
+      "Its KE is maximum and GPE is zero",
+      "Its EPE is maximum"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 8.1 (p.95): at the peak height, motion stops briefly (KE = 0) and GPE is at its peak."
+  },
+  {
+    "id": "c6_science_ch7_8_q237",
+    "qNum": 237,
+    "question": "Where in its fall does a dropped ball have its maximum kinetic energy?",
+    "options": [
+      "At the moment it is held still in your hand",
+      "When it is completely stopped on the floor",
+      "Halfway up on the second bounce",
+      "Just before hitting the floor"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 8.1 (p.95): just before impact, nearly all GPE has converted to KE."
+  },
+  {
+    "id": "c6_science_ch7_8_q238",
+    "qNum": 238,
+    "question": "In 'Try It Out', a hanging weight attached to a pulley falls downward and lifts a lighter object. This converts:",
+    "options": [
+      "Chemical energy → Nuclear energy",
+      "Thermal energy → Elastic energy",
+      "Gravitational potential energy → Kinetic energy",
+      "Light energy → Sound energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Try It Out (p.94): falling weight converts GPE to KE."
+  },
+  {
+    "id": "c6_science_ch7_8_q239",
+    "qNum": 239,
+    "question": "When a falling book hits the floor with a loud thud, what happens to its kinetic energy?",
+    "options": [
+      "It becomes chemical energy in the paper",
+      "It converts into sound energy and heat energy",
+      "It vanishes completely from the universe",
+      "It turns into elastic rubber"
+    ],
+    "answerIndex": 1,
+    "reason": "§8.3 & §8.5 (pp.94, 99): impact converts KE into sound and heat."
+  },
+  {
+    "id": "c6_science_ch7_8_q240",
+    "qNum": 240,
+    "question": "Does the bouncing ball losing height violate the Law of Conservation of Energy?",
+    "options": [
+      "No — the 'missing' mechanical energy was converted into heat and sound, not destroyed",
+      "Yes — energy is destroyed every time a ball bounces",
+      "Yes — gravity destroys kinetic energy",
+      "No — the ball creates new energy on the floor"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 8.1 & §8.5 (pp.95, 99): total energy stays constant; some simply transfers into heat and sound."
+  },
+  {
+    "id": "c6_science_ch7_8_q241",
+    "qNum": 241,
+    "question": "In an automobile, how much portion of the chemical energy of gasoline is converted into useful energy that actually moves the car?",
+    "options": [
+      "50%",
+      "90%",
+      "1%",
+      "10%"
+    ],
+    "answerIndex": 3,
+    "reason": "Point to Ponder (p.95) & ETEA PST Mardan 09-07-2025 #26 verbatim: only 10% moves the car."
+  },
+  {
+    "id": "c6_science_ch7_8_q242",
+    "qNum": 242,
+    "question": "Evaluate the textbook statement (Ex. B Q3): 'Petrol is a fuel that provides energy to move a car.' This statement is:",
+    "options": [
+      "True — petrol is a renewable source",
+      "False — petrol has no stored energy",
+      "True — petrol stores chemical energy that the engine converts to mechanical energy",
+      "False — cars run only on elastic potential energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.B Q3 (p.105) & p.95: petrol (gasoline) is a fuel whose chemical energy drives a car."
+  },
+  {
+    "id": "c6_science_ch7_8_q243",
+    "qNum": 243,
+    "question": "In an automobile engine, approximately what percentage of gasoline's chemical energy is lost as waste heat and other non-moving forms?",
+    "options": [
+      "10%",
+      "90%",
+      "5%",
+      "50%"
+    ],
+    "answerIndex": 1,
+    "reason": "Point to Ponder (p.95): 10% moves the car, so 90% is wasted as heat and other forms."
+  },
+  {
+    "id": "c6_science_ch7_8_q244",
+    "qNum": 244,
+    "question": "What form of energy is stored inside gasoline (petrol) before it burns in a car engine?",
+    "options": [
+      "Chemical energy",
+      "Nuclear energy",
+      "Sound energy",
+      "Electrical energy"
+    ],
+    "answerIndex": 0,
+    "reason": "Point to Ponder (p.95) & Fig. 8.10 (p.99): gasoline stores chemical energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q245",
+    "qNum": 245,
+    "question": "In a car engine (Fig. 8.10, p. 99), the chemical energy of fuel is converted into:",
+    "options": [
+      "Pure elastic potential energy",
+      "Only light energy",
+      "Only nuclear energy",
+      "Mechanical energy, heat, and sound"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 8.10 (p.99): car engine converts chemical energy → mechanical + heat + sound."
+  },
+  {
+    "id": "c6_science_ch7_8_q246",
+    "qNum": 246,
+    "question": "If a car burns petrol containing 1000 Joules of chemical energy, about how many Joules actually go into moving the car (at 10% efficiency)?",
+    "options": [
+      "900 Joules",
+      "500 Joules",
+      "100 Joules",
+      "10 Joules"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B61 (p.95): 10% of 1000 J = 100 J useful motion; 900 J lost as heat/sound."
+  },
+  {
+    "id": "c6_science_ch7_8_q247",
+    "qNum": 247,
+    "question": "Why does a car's hood feel very hot after a long drive?",
+    "options": [
+      "Because all 100% of fuel energy turns into cold air",
+      "Because about 90% of the fuel's chemical energy is released as waste heat",
+      "Because tyres produce nuclear fusion",
+      "Because petrol absorbs heat from the road"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B43 & p.95: most of the engine's chemical energy becomes waste thermal energy (heat)."
+  },
+  {
+    "id": "c6_science_ch7_8_q248",
+    "qNum": 248,
+    "question": "Why is the 90% of fuel energy not used to move the car considered 'lost' rather than 'destroyed'?",
+    "options": [
+      "It still exists as heat and sound dispersed into the surroundings, obeying conservation of energy",
+      "It turns back into liquid petrol",
+      "It disappears out of existence",
+      "It stays unburned in the tyres"
+    ],
+    "answerIndex": 0,
+    "reason": "Point to Ponder (p.95) & §8.5 (p.99): energy is never destroyed; wasted energy becomes heat/sound."
+  },
+  {
+    "id": "c6_science_ch7_8_q249",
+    "qNum": 249,
+    "question": "If 500 J of chemical energy is used in a car engine (10% efficiency), how much energy is wasted as heat and sound?",
+    "options": [
+      "50 J",
+      "250 J",
+      "500 J",
+      "450 J"
+    ],
+    "answerIndex": 3,
+    "reason": "Point to Ponder (p.95): 90% of 500 J = 450 J wasted as heat/other forms."
+  },
+  {
+    "id": "c6_science_ch7_8_q250",
+    "qNum": 250,
+    "question": "In almost all real-world machines (like car engines, mixers, and bulbs), which form of energy is the most common unwanted 'waste' output?",
+    "options": [
+      "Gravitational energy",
+      "Chemical energy",
+      "Heat (thermal energy)",
+      "Nuclear energy"
+    ],
+    "answerIndex": 2,
+    "reason": "pp.95, 99: friction and inefficiency turn much input energy into waste heat."
+  },
+  {
+    "id": "c6_science_ch7_8_q251",
+    "qNum": 251,
+    "question": "Why do car engines need a radiator and cooling fan?",
+    "options": [
+      "To freeze the petrol tank",
+      "To carry away the large amount of waste heat produced when burning gasoline",
+      "To create more chemical energy",
+      "To increase sound production"
+    ],
+    "answerIndex": 1,
+    "reason": "Point to Ponder (p.95): 90% waste heat would overheat the engine without cooling."
+  },
+  {
+    "id": "c6_science_ch7_8_q252",
+    "qNum": 252,
+    "question": "In a car engine, the ratio of useful motion energy (10%) to wasted heat/other energy (90%) is:",
+    "options": [
+      "1: 9",
+      "9: 1",
+      "1: 1",
+      "1: 10"
+    ],
+    "answerIndex": 0,
+    "reason": "Point to Ponder (p.95): 10%: 90% simplifies to 1: 9."
+  },
+  {
+    "id": "c6_science_ch7_8_q253",
+    "qNum": 253,
+    "question": "Which energy conversion is the DESIRED (useful) output of a moving automobile?",
+    "options": [
+      "Mechanical energy → Sound energy",
+      "Heat energy → Chemical energy",
+      "Chemical energy → Heat energy",
+      "Chemical energy → Mechanical (kinetic) energy"
+    ],
+    "answerIndex": 3,
+    "reason": "p.95 & Fig. 8.10 (p.99): moving the car requires mechanical/kinetic energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q254",
+    "qNum": 254,
+    "question": "Which of the following is NOT an output of burning gasoline in a car engine (Fig. 8.10)?",
+    "options": [
+      "Sound energy",
+      "Mechanical energy",
+      "Nuclear energy",
+      "Heat energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 8.10 (p.99): car engine outputs mechanical, heat, and sound energy — not nuclear."
+  },
+  {
+    "id": "c6_science_ch7_8_q255",
+    "qNum": 255,
+    "question": "Rida lit a matchstick, what form of energy did she use?",
+    "options": [
+      "Electrical",
+      "Chemical",
+      "Elastic",
+      "Light"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex.A Q2 (p.104) & p.96: a matchstick stores chemical energy in its head."
+  },
+  {
+    "id": "c6_science_ch7_8_q256",
+    "qNum": 256,
+    "question": "In Figure 8.9, how many distinct types of energy are shown on the energy-balloon diagram?",
+    "options": [
+      "15 types",
+      "8 types",
+      "2 types",
+      "3 types"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.D Q1 & Fig. 8.9 (pp.96–97): 8 types — Gravitational, Elastic, Chemical, Nuclear, Mechanical, Electrical, Light, Sound (+ Thermal on p.97)."
+  },
+  {
+    "id": "c6_science_ch7_8_q257",
+    "qNum": 257,
+    "question": "Chemical energy is stored inside the:",
+    "options": [
+      "Vibrating guitar strings",
+      "Moving wind currents",
+      "Stretched rubber bands",
+      "Bonds of chemical compounds (such as food, fuel, and matchsticks)"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.4 (p.96): chemical energy is stored in the bonds of chemical compounds."
+  },
+  {
+    "id": "c6_science_ch7_8_q258",
+    "qNum": 258,
+    "question": "Nuclear energy is the energy stored inside the ____ of an atom.",
+    "options": [
+      "Outer electron shell only",
+      "Chemical bond between molecules",
+      "Nucleus",
+      "Surface of a mirror"
+    ],
+    "answerIndex": 2,
+    "reason": "§8.4 (p.96): nuclear energy is released from the nucleus of an atom."
+  },
+  {
+    "id": "c6_science_ch7_8_q259",
+    "qNum": 259,
+    "question": "According to page 96, an atom bomb releases nuclear energy through which nuclear process?",
+    "options": [
+      "Chemical evaporation",
+      "Nuclear fission",
+      "Elastic stretching",
+      "Nuclear fusion"
+    ],
+    "answerIndex": 1,
+    "reason": "§8.4 (p.96): fission (splitting a heavy nucleus) powers an atom bomb."
+  },
+  {
+    "id": "c6_science_ch7_8_q260",
+    "qNum": 260,
+    "question": "According to page 96, the Sun produces huge amounts of light and heat through which nuclear process?",
+    "options": [
+      "Nuclear fusion",
+      "Electrolysis",
+      "Nuclear fission",
+      "Combustion of coal"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.4 (p.96): nuclear fusion (joining light nuclei) powers the Sun."
+  },
+  {
+    "id": "c6_science_ch7_8_q261",
+    "qNum": 261,
+    "question": "Nuclear fission releases energy from an atom's nucleus when it is bombarded by a slow-moving atomic particle called a (ETEA PST Mardan 2025 #24):",
+    "options": [
+      "Proton",
+      "Electron",
+      "Positron",
+      "Neutron"
+    ],
+    "answerIndex": 3,
+    "reason": "ETEA PST Mardan 09-07-2025 #24 verbatim & §8.4 (p.96): a slow-moving neutron triggers nuclear fission."
+  },
+  {
+    "id": "c6_science_ch7_8_q262",
+    "qNum": 262,
+    "question": "When Rida strikes and lights a matchstick, its stored chemical energy converts mainly into:",
+    "options": [
+      "Electrical and wind energy",
+      "Gravitational energy",
+      "Heat (thermal) and light energy",
+      "Nuclear and elastic energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B32 (§8.4, p.96): burning a matchstick releases heat and light from chemical energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q263",
+    "qNum": 263,
+    "question": "Which pair correctly matches each nuclear process with its textbook example on page 96?",
+    "options": [
+      "Fission → Windmill; Fusion → Water wheel",
+      "Fission → Atom bomb; Fusion → The Sun",
+      "Fission → The Sun; Fusion → Atom bomb",
+      "Fission → Matchstick; Fusion → Stretched bow"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B51 (§8.4, p.96): Fission = atom bomb; Fusion = Sun."
+  },
+  {
+    "id": "c6_science_ch7_8_q264",
+    "qNum": 264,
+    "question": "Which of the following everyday items all store chemical energy?",
+    "options": [
+      "Coal, natural gas, food, and batteries",
+      "A stretched bow, a spring, and a trampoline",
+      "Sunlight, laser beams, and X-rays",
+      "Sound waves, thunder, and music"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.4 (p.96): coal, gas, food, and batteries store chemical energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q265",
+    "qNum": 265,
+    "question": "Why is a stretched catapult (slingshot) classified under elastic energy rather than gravitational energy?",
+    "options": [
+      "It contains chemical batteries",
+      "It only works underground",
+      "It relies on nuclear fusion",
+      "Its energy comes from stretching an elastic material, not from height above Earth"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.4 (p.96): elastic energy comes from deforming/stretching elastic objects."
+  },
+  {
+    "id": "c6_science_ch7_8_q266",
+    "qNum": 266,
+    "question": "In a nuclear power plant, which non-renewable fuel is used to produce nuclear energy (ETEA PET 2025 #66)?",
+    "options": [
+      "Solar light",
+      "Water",
+      "Uranium",
+      "Biomass"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA PET 2025 #66 & §8.4/§8.8: Uranium is used in nuclear power plants."
+  },
+  {
+    "id": "c6_science_ch7_8_q267",
+    "qNum": 267,
+    "question": "What is the difference between nuclear fission and nuclear fusion?",
+    "options": [
+      "Fusion splits a heavy nucleus, whereas fission combines light nuclei",
+      "Fission splits a heavy nucleus, whereas fusion combines light nuclei",
+      "Both occur only in chemical batteries",
+      "Neither involves atomic nuclei"
+    ],
+    "answerIndex": 1,
+    "reason": "§8.4 (p.96) & ETEA PST #67: fission = splitting; fusion = joining."
+  },
+  {
+    "id": "c6_science_ch7_8_q268",
+    "qNum": 268,
+    "question": "A ripe apple hanging high on a tree branch possesses BOTH:",
+    "options": [
+      "Gravitational potential energy (due to height) and chemical energy (as food)",
+      "Elastic energy and sound energy",
+      "Zero potential energy",
+      "Nuclear fusion and electrical energy"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.2 & §8.4 (pp.93, 96): height gives GPE; food bonds give chemical energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q269",
+    "qNum": 269,
+    "question": "Which of the following does NOT involve chemical energy?",
+    "options": [
+      "A working dry cell battery",
+      "Digesting food in the body",
+      "Burning wood in a stove",
+      "A stretched metal spring"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.4 (p.96): a stretched spring stores elastic potential energy, not chemical energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q270",
+    "qNum": 270,
+    "question": "When ice-cream is melting down, what type of energy is melting it?",
+    "options": [
+      "Electrical",
+      "Thermal",
+      "Chemical",
+      "Light"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex.A Q4 (p.104) & ETEA DM 04-07-2021 #79 verbatim: thermal (heat) energy melts ice-cream."
+  },
+  {
+    "id": "c6_science_ch7_8_q271",
+    "qNum": 271,
+    "question": "The energy used to cook food in a microwave oven is a form of",
+    "options": [
+      "Electrical energy",
+      "Thermal energy",
+      "Elastic energy",
+      "Light energy"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex.A Q5 (p.104): keyed A (Electrical energy) as the Grade 6 textbook power input."
+  },
+  {
+    "id": "c6_science_ch7_8_q272",
+    "qNum": 272,
+    "question": "Of the following choices, which best describes or defines electrical energy?",
+    "options": [
+      "Moving charges",
+      "Moving water",
+      "Electric meter",
+      "Light source"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex.A Q9 (p.105) & §8.4 (p.97): electrical energy is caused by moving electric charges."
+  },
+  {
+    "id": "c6_science_ch7_8_q273",
+    "qNum": 273,
+    "question": "In Activity 8.2, a glowing electric ceiling fan, a ringing alarm bell, and a warm campfire respectively demonstrate:",
+    "options": [
+      "Electrical/Mechanical, Sound, and Thermal/Light energy",
+      "Nuclear, Elastic, and Gravitational energy",
+      "Only Chemical energy",
+      "Only Potential energy"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 8.2 (p.98): identifying everyday forms of energy from photographs."
+  },
+  {
+    "id": "c6_science_ch7_8_q274",
+    "qNum": 274,
+    "question": "Mechanical energy is defined on page 97 as the sum of:",
+    "options": [
+      "Nuclear energy and Chemical energy",
+      "Thermal energy and Electrical energy",
+      "Kinetic energy and Potential energy",
+      "Light energy and Sound energy"
+    ],
+    "answerIndex": 2,
+    "reason": "§8.4 (p.97): Mechanical energy = KE + PE (examples: wind, flowing river, moving car, running person)."
+  },
+  {
+    "id": "c6_science_ch7_8_q275",
+    "qNum": 275,
+    "question": "According to page 97, light is a form of electromagnetic radiation that consists of tiny packets called:",
+    "options": [
+      "Alloys",
+      "Photons",
+      "Neutrons",
+      "Residues"
+    ],
+    "answerIndex": 1,
+    "reason": "§8.4 (p.97): light is electromagnetic radiation consisting of photons (behaving as waves and particles)."
+  },
+  {
+    "id": "c6_science_ch7_8_q276",
+    "qNum": 276,
+    "question": "Sound energy is produced by ____ and travels through a medium in the form of waves.",
+    "options": [
+      "Vibrations",
+      "Photons",
+      "Static charges",
+      "Nuclear fission"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.4 (p.97): sound energy comes from vibrations travelling through a medium as waves."
+  },
+  {
+    "id": "c6_science_ch7_8_q277",
+    "qNum": 277,
+    "question": "According to page 97, when the thermal energy (temperature) of an object increases, its particles:",
+    "options": [
+      "Shrink into zero mass",
+      "Turn into photons",
+      "Stop moving completely",
+      "Move faster"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.4 (p.97) & ETEA DM Malakand Ph.2 2025 #19: higher temperature increases particle motion (thermal energy)."
+  },
+  {
+    "id": "c6_science_ch7_8_q278",
+    "qNum": 278,
+    "question": "Butter placed in a hot frying pan melts quickly because it absorbs ____ energy from the stove.",
+    "options": [
+      "Nuclear",
+      "Sound",
+      "Thermal",
+      "Elastic"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B34 (p.97): thermal energy causes melting."
+  },
+  {
+    "id": "c6_science_ch7_8_q279",
+    "qNum": 279,
+    "question": "Home appliances such as fans, lights, and refrigerators all operate using:",
+    "options": [
+      "Nuclear energy",
+      "Electrical energy",
+      "Elastic potential energy",
+      "Wind energy directly"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B35 (§8.4, p.97): fans, lights, and refrigerators run on electrical energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q280",
+    "qNum": 280,
+    "question": "When electric charges flow through a copper wire to power a television, the energy carried is:",
+    "options": [
+      "Electrical energy",
+      "Chemical energy",
+      "Sound energy",
+      "Gravitational energy"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B39 (p.97): moving electric charges produce electrical energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q281",
+    "qNum": 281,
+    "question": "A person running in a race and a flowing river are both textbook examples of:",
+    "options": [
+      "Light energy",
+      "Nuclear energy",
+      "Chemical energy only",
+      "Mechanical energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B62 (§8.4, p.97): running person, moving car, wind, and flowing river illustrate mechanical energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q282",
+    "qNum": 282,
+    "question": "Page 97 notes that light has a dual nature, behaving as both:",
+    "options": [
+      "Solids and liquids",
+      "Acids and bases",
+      "Waves and particles (photons)",
+      "Metals and alloys"
+    ],
+    "answerIndex": 2,
+    "reason": "§8.4 (p.97): light consists of photons and exhibits wave and particle properties."
+  },
+  {
+    "id": "c6_science_ch7_8_q283",
+    "qNum": 283,
+    "question": "Thermal energy of a substance is scientifically defined (ETEA DM Malakand Ph.2 2025 #19) as the:",
+    "options": [
+      "Only light emitted by the substance",
+      "Total kinetic and potential energy of all particles in the substance",
+      "Only electrical charge of wires",
+      "Only potential energy of stationary atoms"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA DM Malakand Ph.2 2025 #19 & §8.4 (p.97): thermal energy = total KE + PE of all particles."
+  },
+  {
+    "id": "c6_science_ch7_8_q284",
+    "qNum": 284,
+    "question": "Why can sound NOT travel through outer space (vacuum), unlike light?",
+    "options": [
+      "Sound requires a material medium for vibrations to travel, whereas light is electromagnetic radiation",
+      "Light needs air to travel",
+      "Sound is made of heavy photons",
+      "Space is too bright for sound"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.4 (p.97): sound travels through a medium via vibrations; light is electromagnetic radiation."
+  },
+  {
+    "id": "c6_science_ch7_8_q285",
+    "qNum": 285,
+    "question": "Which form of energy makes a guitar string audible when plucked?",
+    "options": [
+      "Nuclear energy",
+      "Chemical energy",
+      "Light energy",
+      "Sound energy (from vibrations)"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.4 (p.97): vibrating strings create sound waves."
+  },
+  {
+    "id": "c6_science_ch7_8_q286",
+    "qNum": 286,
+    "question": "Which of the following energy conversions take place in a battery-operated flashlight?",
+    "options": [
+      "Electrical → Mechanical → Light",
+      "Chemical → Mechanical → Light",
+      "Chemical → Electrical → Light",
+      "Thermal → Electrical → Light"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex.A Q6 (p.104): battery (Chemical) → current (Electrical) → bulb (Light)."
+  },
+  {
+    "id": "c6_science_ch7_8_q287",
+    "qNum": 287,
+    "question": "Evaluate the textbook statement (Ex. B Q2): 'A thunderbolt converts light energy into sound and electricity.' This statement is:",
+    "options": [
+      "False — thunderbolts involve no energy conversion",
+      "False — a thunderbolt converts electrical energy into light, sound, and heat",
+      "True — lightning starts as pure light and creates electricity",
+      "True — sound creates electrical clouds"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.B Q2 (p.105): lightning/thunderbolt is an electrical discharge converting electrical energy into light, sound, and heat."
+  },
+  {
+    "id": "c6_science_ch7_8_q288",
+    "qNum": 288,
+    "question": "The Law of Conservation of Energy states that energy:",
+    "options": [
+      "Is created every time a machine turns on",
+      "Is permanently destroyed when fuel burns",
+      "Can neither be created nor destroyed, only converted from one form to another",
+      "Always decreases to zero in the universe"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.C Q3 & §8.5 (p.99): energy can neither be created nor destroyed, only transformed."
+  },
+  {
+    "id": "c6_science_ch7_8_q289",
+    "qNum": 289,
+    "question": "According to the Law of Conservation of Energy (ETEA PST Hazara 17-04-2022 #13), the total energy in the universe is:",
+    "options": [
+      "Variable",
+      "Zero",
+      "Reducing",
+      "Constant"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.5 (p.99) & ETEA PST Hazara 17-04-2022 #13 verbatim: total energy in the universe remains constant."
+  },
+  {
+    "id": "c6_science_ch7_8_q290",
+    "qNum": 290,
+    "question": "According to Figure 8.12 and ETEA PET CBT (2025) C11, green trees convert light energy into:",
+    "options": [
+      "Sound energy",
+      "Nuclear energy",
+      "Chemical energy (via photosynthesis)",
+      "Electrical energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 8.12 (p.99) & ETEA PET CBT 2025 C11 verbatim: trees convert light energy → chemical energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q291",
+    "qNum": 291,
+    "question": "When electric current passes through an electric lamp/bulb (Fig. 8.15, p. 99 & ETEA PET 2022 #11), it converts electrical energy into:",
+    "options": [
+      "Only light energy with zero heat",
+      "Both light energy and heat energy",
+      "Chemical energy",
+      "Nuclear energy"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 8.15 (p.99) & ETEA PET 27-03-2022 #11 verbatim: bulb converts electrical energy → light + heat."
+  },
+  {
+    "id": "c6_science_ch7_8_q292",
+    "qNum": 292,
+    "question": "According to Figure 8.13, an electric kitchen mixer converts electrical energy into:",
+    "options": [
+      "Mechanical energy and heat",
+      "Nuclear energy and sound",
+      "Gravitational potential energy",
+      "Chemical energy and light"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 8.13 (p.99): electric mixer converts electrical energy → mechanical energy + heat."
+  },
+  {
+    "id": "c6_science_ch7_8_q293",
+    "qNum": 293,
+    "question": "According to Figure 8.11, a nuclear reaction converts nuclear energy into:",
+    "options": [
+      "Zero energy",
+      "Only elastic potential energy",
+      "Only chemical energy",
+      "Light, heat, and sound energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 8.11 (p.99): nuclear reaction converts nuclear energy → light + heat + sound."
+  },
+  {
+    "id": "c6_science_ch7_8_q294",
+    "qNum": 294,
+    "question": "In a battery-powered toy car that moves and plays music, what energy conversion occurs?",
+    "options": [
+      "Light → Chemical → Nuclear",
+      "Sound → Electrical → Chemical",
+      "Chemical → Electrical → Mechanical + Sound",
+      "Thermal → Nuclear → Mechanical"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B36 (p.104): battery chemical → electrical → motion (mechanical) + sound."
+  },
+  {
+    "id": "c6_science_ch7_8_q295",
+    "qNum": 295,
+    "question": "During a thunderstorm, you see a flash of lightning and hear thunder because electrical energy converts into:",
+    "options": [
+      "Nuclear and wind energy",
+      "Light, sound, and heat energy",
+      "Gravitational energy",
+      "Chemical and elastic energy"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B42 (p.105): lightning converts electrical energy into light, sound, and heat."
+  },
+  {
+    "id": "c6_science_ch7_8_q296",
+    "qNum": 296,
+    "question": "A toaster uses 500 J of electrical energy and produces heat and a slight glow of light. By the Law of Conservation of Energy, the total heat + light energy produced equals:",
+    "options": [
+      "500 J",
+      "100 J",
+      "Zero",
+      "1000 J"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B48 (§8.5, p.99): total output energy equals total input energy (energy is conserved)."
+  },
+  {
+    "id": "c6_science_ch7_8_q297",
+    "qNum": 297,
+    "question": "In Figure 8.14, hammering a nail into wood converts kinetic energy into:",
+    "options": [
+      "Light and chemical energy",
+      "Electrical and nuclear energy",
+      "Only elastic potential energy",
+      "Deformation (work), sound, and heat"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 8.14 (p.99): hammering nail converts kinetic energy → deformation + sound + heat."
+  },
+  {
+    "id": "c6_science_ch7_8_q298",
+    "qNum": 298,
+    "question": "When you eat rice and then run a race, your body converts:",
+    "options": [
+      "Nuclear energy → Sound energy",
+      "Sound energy → Chemical energy",
+      "Chemical energy → Mechanical (kinetic) energy + heat",
+      "Light energy → Electrical energy"
+    ],
+    "answerIndex": 2,
+    "reason": "§8.5 (p.99): food chemical energy converts to body motion and heat."
+  },
+  {
+    "id": "c6_science_ch7_8_q299",
+    "qNum": 299,
+    "question": "An electric iron used to press clothes converts electrical energy primarily into:",
+    "options": [
+      "Chemical energy",
+      "Thermal (heat) energy",
+      "Sound energy",
+      "Nuclear energy"
+    ],
+    "answerIndex": 1,
+    "reason": "§8.5 (p.99): an electric iron converts electrical energy into thermal energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q300",
+    "qNum": 300,
+    "question": "A loudspeaker converts electrical energy primarily into:",
+    "options": [
+      "Sound energy",
+      "Chemical energy",
+      "Nuclear energy",
+      "Gravitational energy"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.5 (p.99): speakers convert electrical signals into sound waves."
+  },
+  {
+    "id": "c6_science_ch7_8_q301",
+    "qNum": 301,
+    "question": "Why is it scientifically inaccurate to say 'we used up all the energy' after a battery dies?",
+    "options": [
+      "Energy can be destroyed in small batteries",
+      "Batteries do not contain energy",
+      "The battery still has infinite energy",
+      "The battery's chemical energy was converted into other forms (light/heat/motion), not destroyed"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.5 (p.99): energy only changes form; it is never destroyed."
+  },
+  {
+    "id": "c6_science_ch7_8_q302",
+    "qNum": 302,
+    "question": "If you are using biomass as a source of energy you might be heating with",
+    "options": [
+      "Coal",
+      "Natural gas",
+      "Petroleum",
+      "Wood"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex.A Q8 (p.105): wood comes from living/recently living plants (biomass), whereas coal, gas, and petroleum are fossil fuels."
+  },
+  {
+    "id": "c6_science_ch7_8_q303",
+    "qNum": 303,
+    "question": "Which of the following has nothing to do with hydropower?",
+    "options": [
+      "Burning",
+      "Gravity",
+      "Sun",
+      "Water cycle"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex.A Q10 (p.105): hydropower uses the Sun-driven water cycle and gravity on flowing water — NO burning."
+  },
+  {
+    "id": "c6_science_ch7_8_q304",
+    "qNum": 304,
+    "question": "Which of the following is a major advantage of renewable energy resources (Ex. C Q5)?",
+    "options": [
+      "They are constantly replenished naturally and cause little or no air pollution",
+      "They release huge amounts of CO₂ and smog",
+      "They will run out within a few decades",
+      "They take millions of years to form"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.C Q5 & §8.7 (pp.100–101): renewable resources replenish naturally and are clean/eco-friendly."
+  },
+  {
+    "id": "c6_science_ch7_8_q305",
+    "qNum": 305,
+    "question": "According to page 100, any matter that stores energy for use is called a:",
+    "options": [
+      "Photon",
+      "Fuel",
+      "Filtrate",
+      "Residue"
+    ],
+    "answerIndex": 1,
+    "reason": "§8.6 (p.100): matter that stores energy is called a fuel."
+  },
+  {
+    "id": "c6_science_ch7_8_q306",
+    "qNum": 306,
+    "question": "According to page 100, modern humans consume approximately how many times more energy per person than early humans?",
+    "options": [
+      "10 times",
+      "2 times",
+      "110 times",
+      "1000 times"
+    ],
+    "answerIndex": 2,
+    "reason": "§8.6 (p.100): modern humans consume 110 times more energy per person than early humans."
+  },
+  {
+    "id": "c6_science_ch7_8_q307",
+    "qNum": 307,
+    "question": "Solar panels convert sunlight into electricity using special devices called:",
+    "options": [
+      "Distillation flasks",
+      "Photovoltaic (solar) cells",
+      "Nuclear reactors",
+      "Winnowing fans"
+    ],
+    "answerIndex": 1,
+    "reason": "§8.7 (p.100): solar panels use photovoltaic cells (made of silicon, ETEA DM 2021 #10)."
+  },
+  {
+    "id": "c6_science_ch7_8_q308",
+    "qNum": 308,
+    "question": "Geothermal energy is renewable heat energy obtained from:",
+    "options": [
+      "The hot core/interior of the Earth a few kilometres below the surface",
+      "Moving wind turbines",
+      "Burning coal underground",
+      "Ocean waves at the surface"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.7 (p.101): geothermal energy comes from Earth's hot interior a few km below the surface."
+  },
+  {
+    "id": "c6_science_ch7_8_q309",
+    "qNum": 309,
+    "question": "Biomass energy is derived from plant and animal materials and can be used to produce:",
+    "options": [
+      "Crude oil and uranium",
+      "Pure iron and carbon",
+      "Salt and sand",
+      "Biodiesel and biogas"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.7 (p.101): biomass produces fuels such as biodiesel and biogas (in biogas plants)."
+  },
+  {
+    "id": "c6_science_ch7_8_q310",
+    "qNum": 310,
+    "question": "Animal dung and crop waste fed into a rural biogas plant are examples of which renewable energy source?",
+    "options": [
+      "Hydroelectric",
+      "Nuclear",
+      "Biomass",
+      "Geothermal"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B38 (§8.7, p.101): plant and animal waste used for biogas is biomass."
+  },
+  {
+    "id": "c6_science_ch7_8_q311",
+    "qNum": 311,
+    "question": "Which of the following is a renewable energy source (ETEA AT 2025 #66 & CT Malakand Ph.2 2025 #49)?",
+    "options": [
+      "Natural gas",
+      "Water (Hydropower)",
+      "Crude oil",
+      "Uranium"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B40 & ETEA AT 2025 #66 / CT 2025 #49: water/ hydropower is renewable."
+  },
+  {
+    "id": "c6_science_ch7_8_q312",
+    "qNum": 312,
+    "question": "Although solar energy is free and unlimited, what practical limitation is noted on page 100?",
+    "options": [
+      "It depends on daylight, clouds, and weather conditions",
+      "It releases thick black smog",
+      "It runs out after one year",
+      "It requires burning natural gas"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B50 (§8.7, p.100): solar power depends on sunlight availability (daylight/clouds/weather)."
+  },
+  {
+    "id": "c6_science_ch7_8_q313",
+    "qNum": 313,
+    "question": "Wind turbines are most effectively installed in:",
+    "options": [
+      "Closed windowless rooms",
+      "Bottoms of still ponds",
+      "Deep underground caves",
+      "Windy regions where air blows strongly and steadily"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.7 (p.100): wind turbines generate electricity in windy regions."
+  },
+  {
+    "id": "c6_science_ch7_8_q314",
+    "qNum": 314,
+    "question": "Solar (photovoltaic) cells are commonly made from which semiconductor element (ETEA DM 2021 #10)?",
+    "options": [
+      "Aluminium",
+      "Tin",
+      "Silicon",
+      "Silver"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA DM 04-07-2021 #10 verbatim & §8.7 (p.100): solar cells are made of silicon."
+  },
+  {
+    "id": "c6_science_ch7_8_q315",
+    "qNum": 315,
+    "question": "In Unit 8 Key Points, renewable energy resources are also referred to as:",
+    "options": [
+      "Conventional energy resources",
+      "Non-conventional energy resources",
+      "Fossil resources",
+      "Finite resources"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Points (p.104): renewable = non-conventional; non-renewable = conventional."
+  },
+  {
+    "id": "c6_science_ch7_8_q316",
+    "qNum": 316,
+    "question": "Which list contains ONLY renewable energy resources?",
+    "options": [
+      "Solar, Wind, Hydroelectric, Biomass, and Geothermal",
+      "Solar, Coal, Wind, and Natural gas",
+      "Biomass, Petroleum, Hydro, and Nuclear",
+      "Coal, Oil, Natural gas, and Uranium"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.7 (pp.100–101): all five listed in option A are renewable."
+  },
+  {
+    "id": "c6_science_ch7_8_q317",
+    "qNum": 317,
+    "question": "Why is the Sun indirectly linked to hydropower (Ex. A Q10)?",
+    "options": [
+      "The Sun creates uranium in rivers",
+      "The Sun burns water into steam inside dams",
+      "The Sun turns water into coal",
+      "The Sun drives evaporation in the water cycle that replenishes rivers and dams"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.A Q10 & §8.7 (pp.100, 105): solar heat drives the water cycle, and gravity moves river water."
+  },
+  {
+    "id": "c6_science_ch7_8_q318",
+    "qNum": 318,
+    "question": "Which of the following is a non-renewable resource?",
+    "options": [
+      "Wind",
+      "Water",
+      "Wild life",
+      "Natural gas"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex.A Q1 (p.104): natural gas is a finite fossil fuel (non-renewable)."
+  },
+  {
+    "id": "c6_science_ch7_8_q319",
+    "qNum": 319,
+    "question": "'Fossils fuel' is regarded as an energy resource which is",
+    "options": [
+      "Renewable",
+      "Non renewable",
+      "Generating",
+      "Producing"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex.A Q7 (p.104): fossil fuels are non-renewable energy resources."
+  },
+  {
+    "id": "c6_science_ch7_8_q320",
+    "qNum": 320,
+    "question": "Evaluate the textbook statement (Ex. B Q4): 'Coal is a renewable energy resource.' This statement is:",
+    "options": [
+      "False — coal is not a fuel",
+      "True — coal regrows every summer like trees",
+      "False — coal is a non-renewable fossil fuel that takes millions of years to form",
+      "True — coal is a form of geothermal energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.B Q4 (p.105) & §8.8 (p.101): coal is a non-renewable fossil fuel."
+  },
+  {
+    "id": "c6_science_ch7_8_q321",
+    "qNum": 321,
+    "question": "Which statement accurately compares renewable and non-renewable energy sources (Table p. 101)?",
+    "options": [
+      "Non-renewable sources replenish daily; renewable sources take millions of years",
+      "Both release equal amounts of CO₂ and smog",
+      "Non-renewable sources are called non-conventional",
+      "Renewable sources replenish naturally and cause little pollution; non-renewable sources are finite and pollute"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.C Q4 & Comparison Table (p.101): renewables replenish and are clean; non-renewables are finite and polluting."
+  },
+  {
+    "id": "c6_science_ch7_8_q322",
+    "qNum": 322,
+    "question": "Burning fossil fuels releases carbon dioxide (CO₂) and pollutants that cause (Ex. D Q4 & p. 101):",
+    "options": [
+      "Instant replenishment of coal",
+      "Increased ozone layer thickness",
+      "Global warming, air pollution, smog, and acid rain",
+      "Cleaner air and cooler climates"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.D Q4 & §8.8 (p.101): fossil fuel combustion releases CO₂ causing global warming, smog, air pollution, and acid rain."
+  },
+  {
+    "id": "c6_science_ch7_8_q323",
+    "qNum": 323,
+    "question": "Renewable energy comes from sources constantly replenished. Which one of the following is NOT a renewable energy source (ETEA DM 2025 #82)?",
+    "options": [
+      "Geothermal energy",
+      "Nuclear energy",
+      "Solar energy",
+      "Biomass energy"
+    ],
+    "answerIndex": 1,
+    "reason": "§8.8 (p.101) & ETEA DM Batch 2 2025 #82 verbatim: nuclear energy is non-renewable."
+  },
+  {
+    "id": "c6_science_ch7_8_q324",
+    "qNum": 324,
+    "question": "Which three fuels together are called fossil fuels?",
+    "options": [
+      "Coal, oil (petroleum), and natural gas",
+      "Wood, biogas, and biodiesel",
+      "Solar, wind, and hydro",
+      "Uranium, silicon, and copper"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.8 (p.101): fossil fuels = coal, oil/petroleum, and natural gas."
+  },
+  {
+    "id": "c6_science_ch7_8_q325",
+    "qNum": 325,
+    "question": "How long do non-renewable fossil fuels take to form underground?",
+    "options": [
+      "One year",
+      "A few hours",
+      "A few weeks",
+      "Millions of years"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.8 (p.101): non-renewable sources take millions of years to develop."
+  },
+  {
+    "id": "c6_science_ch7_8_q326",
+    "qNum": 326,
+    "question": "All of the following are sources of renewable energy EXCEPT (ETEA PET 27-03-2022 #46):",
+    "options": [
+      "Sun",
+      "Tide",
+      "Fossil fuel",
+      "Wind"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B31 & ETEA PET 2022 #46 verbatim: fossil fuel is non-renewable."
+  },
+  {
+    "id": "c6_science_ch7_8_q327",
+    "qNum": 327,
+    "question": "Fossil fuels are formed from the buried remains of ancient plants and animals in the (ETEA DM 2021 #9):",
+    "options": [
+      "Presence of bright sunlight",
+      "Absence of oxygen",
+      "Presence of abundant oxygen",
+      "Absence of heat and pressure"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B37 & ETEA DM 04-07-2021 #9 verbatim: fossil fuels form in the absence of oxygen over millions of years."
+  },
+  {
+    "id": "c6_science_ch7_8_q328",
+    "qNum": 328,
+    "question": "In Unit 8 Key Points, non-renewable sources like coal, oil, and natural gas are also called:",
+    "options": [
+      "Conventional energy resources",
+      "Biomass resources",
+      "Geothermal resources",
+      "Non-conventional energy resources"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B44 & Key Points (p.104): non-renewable = conventional energy resources."
+  },
+  {
+    "id": "c6_science_ch7_8_q329",
+    "qNum": 329,
+    "question": "Non-renewable resources are finite and cannot be restored quickly. Which one is NOT a non-renewable resource (ETEA CT Malakand Ph.2 2025 #49)?",
+    "options": [
+      "Natural gas",
+      "Coal",
+      "Nuclear",
+      "Hydropower"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B49 & ETEA CT Malakand Ph.2 2025 #49 verbatim: hydropower is renewable (not non-renewable)."
+  },
+  {
+    "id": "c6_science_ch7_8_q330",
+    "qNum": 330,
+    "question": "Smog is produced by using which of the following energy sources (ETEA PET 2022 #97)?",
+    "options": [
+      "Wind",
+      "Water",
+      "Fossil fuels",
+      "Sun"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B54 & ETEA PET 2022 #97 verbatim: burning fossil fuels produces smog."
+  },
+  {
+    "id": "c6_science_ch7_8_q331",
+    "qNum": 331,
+    "question": "According to page 100, most of the world's energy today still comes from:",
+    "options": [
+      "Biogas plants",
+      "Fossil fuels",
+      "Tidal waves",
+      "Geothermal vents"
+    ],
+    "answerIndex": 1,
+    "reason": "§8.6 (p.100) & Fig. 8.23 (p.102): fossil fuels (petroleum, gas, coal = 71%) supply most global energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q332",
+    "qNum": 332,
+    "question": "Which greenhouse gas released by burning fossil fuels is explicitly linked to global warming on page 101?",
+    "options": [
+      "Carbon dioxide (CO₂)",
+      "Helium (He)",
+      "Oxygen (O₂)",
+      "Nitrogen (N₂)"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.8 (p.101): burning fossil fuels releases CO₂, driving global warming."
+  },
+  {
+    "id": "c6_science_ch7_8_q333",
+    "qNum": 333,
+    "question": "Why is nuclear energy placed in the non-renewable category alongside fossil fuels?",
+    "options": [
+      "Because nuclear plants burn coal",
+      "Because nuclear energy comes from wind",
+      "Because uranium grows on trees",
+      "Because nuclear fuels (like uranium) are finite minerals that cannot be naturally replenished quickly"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.8 (p.101): uranium reserves are finite, making nuclear energy non-renewable."
+  },
+  {
+    "id": "c6_science_ch7_8_q334",
+    "qNum": 334,
+    "question": "In Activity 8.3, a solar panel operates a small electric fan. What is the complete energy conversion sequence?",
+    "options": [
+      "Mechanical energy → Nuclear energy → Light energy",
+      "Sound energy → Electrical energy → Chemical energy",
+      "Light energy → Electrical energy → Mechanical energy",
+      "Chemical energy → Thermal energy → Light energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 8.3 (p.102): sunlight (light) → solar panel (electrical) → spinning fan (mechanical)."
+  },
+  {
+    "id": "c6_science_ch7_8_q335",
+    "qNum": 335,
+    "question": "When designing a school renewable-energy project (Ex. F & Activity 8.4), why is the rubber water pipe painted black?",
+    "options": [
+      "Black paint cools the water down",
+      "Black surfaces absorb maximum solar heat energy",
+      "Black surfaces reflect all sunlight away",
+      "Black paint turns water into petrol"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.F & Activity 8.4 (pp.103, 106): black is the best absorber of radiant heat from the Sun."
+  },
+  {
+    "id": "c6_science_ch7_8_q336",
+    "qNum": 336,
+    "question": "According to Figure 8.23 (Global Energy Review 2021, p. 102), what percentage of global energy consumption comes from Petroleum & Natural gas?",
+    "options": [
+      "36%",
+      "29%",
+      "35%",
+      "11%"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 8.23 (p.102): Petroleum & Natural gas = 36%, Coal = 35%, Renewable = 29%."
+  },
+  {
+    "id": "c6_science_ch7_8_q337",
+    "qNum": 337,
+    "question": "According to Figure 8.23, what percentage of global energy consumption comes from Renewable sources?",
+    "options": [
+      "35%",
+      "44%",
+      "36%",
+      "29%"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 8.23 (p.102): Renewable sources account for 29% of global energy consumption."
+  },
+  {
+    "id": "c6_science_ch7_8_q338",
+    "qNum": 338,
+    "question": "According to Figure 8.23, what percentage of global energy consumption comes from Coal?",
+    "options": [
+      "22%",
+      "29%",
+      "35%",
+      "36%"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 8.23 (p.102): Coal = 35% (36% Petroleum & Gas + 35% Coal + 29% Renewable = 100%)."
+  },
+  {
+    "id": "c6_science_ch7_8_q339",
+    "qNum": 339,
+    "question": "In the Renewable breakdown pie chart of Figure 8.23, which renewable source has the LARGEST share (44%)?",
+    "options": [
+      "Solar",
+      "Wind",
+      "Hydro",
+      "Biofuel"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 8.23 (p.102): Renewable breakdown = Wind 44%, Solar 23%, Hydro 22%, Biofuel 11%."
+  },
+  {
+    "id": "c6_science_ch7_8_q340",
+    "qNum": 340,
+    "question": "In the Renewable breakdown pie chart of Figure 8.23, what are the shares of Solar, Hydro, and Biofuel respectively?",
+    "options": [
+      "Solar 23%, Hydro 22%, Biofuel 11%",
+      "Solar 11%, Hydro 44%, Biofuel 22%",
+      "Solar 29%, Hydro 36%, Biofuel 35%",
+      "Solar 44%, Hydro 11%, Biofuel 23%"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 8.23 (p.102): Wind 44%, Solar 23%, Hydro 22%, Biofuel 11%."
+  },
+  {
+    "id": "c6_science_ch7_8_q341",
+    "qNum": 341,
+    "question": "In Activity 8.4 (solar water heater), what is the purpose of placing a shiny silver reflective sunshade behind the coiled pipe?",
+    "options": [
+      "To cool the pipe by evaporation",
+      "To block sunlight from reaching the pipe",
+      "To filter sand out of the water",
+      "To reflect additional sunlight onto the black pipe so the water heats up faster"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 8.4 (p.103): shiny silver surface reflects and concentrates sunlight onto the black pipe."
+  },
+  {
+    "id": "c6_science_ch7_8_q342",
+    "qNum": 342,
+    "question": "In Activity 8.4 (solar water heater), why is the rubber pipe coiled into many loops rather than kept short and straight?",
+    "options": [
+      "Coiling stops water from flowing through the tap",
+      "Coiling turns light into sound",
+      "Coiling increases the pipe length and surface area exposed to sunlight, heating more water effectively",
+      "Coiling decreases heat absorption"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B63 (Activity 8.4, p.103): a long coiled pipe maximizes surface area and exposure time to sunlight."
+  },
+  {
+    "id": "c6_science_ch7_8_q343",
+    "qNum": 343,
+    "question": "In Activity 8.3, if you cover the solar panel with a thick piece of cardboard, what happens to the small fan?",
+    "options": [
+      "The panel switches to coal power",
+      "The fan stops spinning because light energy can no longer reach the photovoltaic cells",
+      "The fan heats up the cardboard",
+      "The fan spins twice as fast"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B58 & Activity 8.3 (p.102): blocking sunlight cuts off electrical output to the fan."
+  },
+  {
+    "id": "c6_science_ch7_8_q344",
+    "qNum": 344,
+    "question": "Combining Petroleum & Natural gas (36%) and Coal (35%) from Figure 8.23, what total percentage of global energy comes from non-renewable fossil fuels?",
+    "options": [
+      "71%",
+      "50%",
+      "29%",
+      "65%"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 8.23 (p.102): 36% + 35% = 71% non-renewable fossil fuels."
+  },
+  {
+    "id": "c6_science_ch7_8_q345",
+    "qNum": 345,
+    "question": "In the Renewable breakdown of Figure 8.23, which renewable source has the SMALLEST share?",
+    "options": [
+      "Wind (44%)",
+      "Solar (23%)",
+      "Hydro (22%)",
+      "Biofuel (11%)"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 8.23 (p.102): Biofuel is 11%, the smallest of the four renewable slices."
+  },
+  {
+    "id": "c6_science_ch7_8_q346",
+    "qNum": 346,
+    "question": "In Activity 8.4, after leaving the solar water heater in direct sunlight for 1 hour and opening the tap, the water coming out is:",
+    "options": [
+      "Unchanged at 0°C",
+      "Converted into petrol",
+      "Warm/hot because solar (light) energy converted into thermal energy",
+      "Frozen solid"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 8.4 (p.103): 1 hour of sunlight heats the water in the black coiled pipe."
+  },
+  {
+    "id": "c6_science_ch7_8_q347",
+    "qNum": 347,
+    "question": "Which energy conversion takes place inside a solar water heater (Activity 8.4)?",
+    "options": [
+      "Mechanical energy → Light energy",
+      "Light (solar) energy → Thermal (heat) energy",
+      "Electrical energy → Sound energy",
+      "Chemical energy → Nuclear energy"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 8.4 (p.103): solar water heaters convert sunlight directly into thermal energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q348",
+    "qNum": 348,
+    "question": "What is the data source cited beneath Figure 8.23 on page 102?",
+    "options": [
+      "Global energy review 2021, IE, Paris",
+      "ETEA Peshawar 2019",
+      "World Health Report 2010",
+      "NASA Mars Survey 2020"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 8.23 caption (p.102): Source: Global energy review 2021, IE, Paris."
+  },
+  {
+    "id": "c6_science_ch7_8_q349",
+    "qNum": 349,
+    "question": "Structured Q1: When wind passes through a windmill and spins its blades, the wind speed behind the windmill becomes slower because:",
+    "options": [
+      "Air turns into solid ice behind the blades",
+      "Gravity stops the wind",
+      "The windmill destroys energy",
+      "Part of the wind's kinetic energy is transferred to the spinning windmill blades"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.E Q1 (p.105): wind transfers part of its KE to rotate the windmill blades, so the wind slows down."
+  },
+  {
+    "id": "c6_science_ch7_8_q350",
+    "qNum": 350,
+    "question": "Structured Q2: Water stored in an overhead tank falls down a pipe and rotates a water wheel. What is the energy conversion?",
+    "options": [
+      "Electrical energy → Chemical energy",
+      "Chemical energy → Light energy → Sound energy",
+      "Gravitational potential energy → Kinetic energy (water) → Mechanical/rotational KE (wheel)",
+      "Nuclear energy → Thermal energy → Elastic energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.E Q2 (p.106): elevated water (GPE) falls (KE) and spins the water wheel (mechanical KE)."
+  },
+  {
+    "id": "c6_science_ch7_8_q351",
+    "qNum": 351,
+    "question": "Structured Q3: A biker rides on a curved track through Positions 1 (top left), 2 (going down), 3 (lowest bottom), and 4 (rising right). At which position is the biker's GPE MAXIMUM and KE MINIMUM?",
+    "options": [
+      "Position 3 (lowest point)",
+      "Position 1 (highest point)",
+      "Position 2 (mid-slope)",
+      "Position 4 (halfway up)"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.E Q3 (p.106): Position 1 is the highest point → maximum GPE, minimum KE."
+  },
+  {
+    "id": "c6_science_ch7_8_q352",
+    "qNum": 352,
+    "question": "On the biker's curved track (Ex. E Q3, p. 106), at which position is the biker's Kinetic Energy MAXIMUM and GPE MINIMUM?",
+    "options": [
+      "Position 3 (lowest point at the bottom of the track)",
+      "Position 4 (high on the right)",
+      "Before starting at rest",
+      "Position 1 (top of the track)"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.E Q3 (p.106): at the lowest point (Position 3), GPE is minimum and converted into maximum KE."
+  },
+  {
+    "id": "c6_science_ch7_8_q353",
+    "qNum": 353,
+    "question": "As the biker moves from Position 1 down through Position 2 toward Position 3, what energy conversion occurs?",
+    "options": [
+      "GPE increases while KE decreases",
+      "Kinetic energy converts into Nuclear energy",
+      "Sound energy converts into GPE",
+      "Gravitational potential energy converts into Kinetic energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.E Q3 (p.106): going downhill converts GPE → KE."
+  },
+  {
+    "id": "c6_science_ch7_8_q354",
+    "qNum": 354,
+    "question": "As the biker climbs from Position 3 up toward Position 4 on the curved track, what energy conversion occurs?",
+    "options": [
+      "GPE converts into KE",
+      "Chemical energy turns into nuclear energy",
+      "Kinetic energy converts back into Gravitational potential energy",
+      "Both KE and GPE become zero"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.E Q3 (p.106): climbing uphill slows the biker (KE decreases) and raises height (GPE increases)."
+  },
+  {
+    "id": "c6_science_ch7_8_q355",
+    "qNum": 355,
+    "question": "Both a windmill (Ex. E Q1) and a water wheel (Ex. E Q2) demonstrate which broad principle?",
+    "options": [
+      "Fossil fuels are needed to turn every wheel",
+      "Energy from moving fluids (air or water) can be transferred into useful mechanical work",
+      "Potential energy never converts to kinetic energy",
+      "Energy can be created from nothing"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.E Q1–Q2 (pp.105–106): moving air and falling water transfer mechanical energy to rotate blades/wheels."
+  },
+  {
+    "id": "c6_science_ch7_8_q356",
+    "qNum": 356,
+    "question": "If the wind blows twice as fast toward a wind turbine, the blades spin faster because:",
+    "options": [
+      "Faster wind carries much more kinetic energy to transfer to the blades",
+      "Wind speed does not affect KE",
+      "Faster wind has less energy",
+      "The turbine creates extra wind"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B55 (p.105): higher wind speed means greater KE available for the turbine."
+  },
+  {
+    "id": "c6_science_ch7_8_q357",
+    "qNum": 357,
+    "question": "In the overhead water-tank wheel setup (Ex. E Q2), how could you make the water wheel spin faster?",
+    "options": [
+      "Lower the water tank to ground level",
+      "Freeze the water inside the tank",
+      "Block the pipe completely",
+      "Raise the water tank to a greater height so the water has more GPE"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B56 (p.106): raising tank height increases GPE, producing more KE in the falling water."
+  },
+  {
+    "id": "c6_science_ch7_8_q358",
+    "qNum": 358,
+    "question": "A pendulum swinging back and forth behaves just like the biker on the curved track (Ex. E Q3): at the lowest middle point of its swing, the pendulum has:",
+    "options": [
+      "Zero kinetic and zero potential energy",
+      "Only chemical energy",
+      "Maximum kinetic energy and minimum potential energy",
+      "Maximum potential energy and zero kinetic energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B57 (p.106): lowest point of a track or pendulum = max KE, min GPE."
+  },
+  {
+    "id": "c6_science_ch7_8_q359",
+    "qNum": 359,
+    "question": "In an ideal frictionless curved track (Ex. E Q3), the sum of the biker's GPE + KE at Position 1, Position 2, Position 3, and Position 4:",
+    "options": [
+      "Doubles at Position 4",
+      "Remains constant at every position",
+      "Is highest at Position 3 only",
+      "Drops to zero at Position 2"
+    ],
+    "answerIndex": 1,
+    "reason": "§8.5 & Ex.E Q3 (pp.99, 106): by conservation of energy, total mechanical energy (GPE + KE) stays constant without friction."
+  },
+  {
+    "id": "c6_science_ch7_8_q360",
+    "qNum": 360,
+    "question": "In real life, why does a coasting biker on a U-shaped track eventually slow down and stop if they do not pedal?",
+    "options": [
+      "Friction and air resistance convert mechanical energy into heat and sound",
+      "Gravity stops working",
+      "Energy is destroyed by the wheels",
+      "The bike loses its mass"
+    ],
+    "answerIndex": 0,
+    "reason": "§8.3 & §8.5 (pp.95, 99): friction converts KE into thermal energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q361",
+    "qNum": 361,
+    "question": "A large hydroelectric power station at Tarbela Dam works on the exact same principle as Ex. E Q2, adding a generator to convert the wheel's mechanical KE into:",
+    "options": [
+      "Nuclear energy",
+      "Fossil fuel",
+      "Chemical energy",
+      "Electrical energy"
+    ],
+    "answerIndex": 3,
+    "reason": "§8.7 & Ex.E Q2 (pp.100, 106): falling water spins turbines connected to generators to produce electrical energy."
+  },
+  {
+    "id": "c6_science_ch7_8_q362",
+    "qNum": 362,
+    "question": "Which pair of energy resources both use a spinning turbine driven by a renewable moving fluid?",
+    "options": [
+      "Solar panels and Batteries",
+      "Coal and Natural gas",
+      "Wind energy and Hydroelectric energy",
+      "Nuclear and Petroleum"
+    ],
+    "answerIndex": 2,
+    "reason": "§8.7 & Ex.E Q1–Q2 (pp.100, 105–106): wind turbines and hydro turbines are driven by moving air and moving water."
+  }
+]
