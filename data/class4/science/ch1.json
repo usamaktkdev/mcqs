@@ -1,0 +1,2329 @@
+[
+  {
+    "id": "c4_science_ch1_q1",
+    "qNum": 1,
+    "question": "Why are plants essential for life on Earth?",
+    "options": [
+      "They move faster than animals",
+      "They provide oxygen and food for living things",
+      "They have bones and muscles",
+      "They increase Earth's temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Plants make food and provide oxygen to the environment (pp. 1, 4, 15–16)."
+  },
+  {
+    "id": "c4_science_ch1_q2",
+    "qNum": 2,
+    "question": "Which set of characteristics of a vehicle is also found in living things?",
+    "options": [
+      "Moving, using fuel/energy, and releasing waste gases",
+      "Growing taller and reproducing new vehicles",
+      "Breathing oxygen through lungs and sensing heat",
+      "Making food in green leaves"
+    ],
+    "answerIndex": 0,
+    "reason": "A vehicle moves, uses fuel for energy, and gives off waste gases, yet remains non-living (p. 2)."
+  },
+  {
+    "id": "c4_science_ch1_q3",
+    "qNum": 3,
+    "question": "Which group lists four true characteristics of living things?",
+    "options": [
+      "Rust, melt, freeze, and break",
+      "Use food, breathe, grow, and reproduce",
+      "Need petrol, roll, shine, and sink",
+      "Stay fixed in size, never sense, never breathe, never move"
+    ],
+    "answerIndex": 1,
+    "reason": "Living things use food, breathe, move on their own, reproduce, grow, and sense (p. 2)."
+  },
+  {
+    "id": "c4_science_ch1_q4",
+    "qNum": 4,
+    "question": "According to the opening questions of Chapter 1, how do leaves at the top of a plant get water?",
+    "options": [
+      "By absorbing rain directly through petals",
+      "By pulling water from the air through seeds",
+      "Through roots absorbing water and the stem transporting it upward",
+      "Through flowers pumping water downward"
+    ],
+    "answerIndex": 2,
+    "reason": "Roots absorb water from soil and the stem transports it to the leaves (pp. 1, 14)."
+  },
+  {
+    "id": "c4_science_ch1_q5",
+    "qNum": 5,
+    "question": "A car moves on a road and uses petrol, yet it is classified as non-living because it CANNOT:",
+    "options": [
+      "Grow, breathe, reproduce, or sense on its own",
+      "Use an energy source",
+      "Move from place to place",
+      "Release exhaust gases"
+    ],
+    "answerIndex": 0,
+    "reason": "Non-living things like vehicles lack growth, respiration, reproduction, and sensitivity (p. 2)."
+  },
+  {
+    "id": "c4_science_ch1_q6",
+    "qNum": 6,
+    "question": "On page 2, pulling a hand back from a hot frying pan illustrates which characteristic of living things?",
+    "options": [
+      "Ability to reproduce",
+      "Ability to sense",
+      "Ability to make food",
+      "Ability to grow taller"
+    ],
+    "answerIndex": 1,
+    "reason": "The p. 2 figure of a person touching a hot pan demonstrates that living things have the ability to sense."
+  },
+  {
+    "id": "c4_science_ch1_q7",
+    "qNum": 7,
+    "question": "How many main characteristics of living things are illustrated on page 2 of Grade 4 General Science?",
+    "options": [
+      "Four",
+      "Five",
+      "Six",
+      "Eight"
+    ],
+    "answerIndex": 2,
+    "reason": "Six traits are shown on p. 2: use food, breathe, move on their own, reproduce, grow, and sense."
+  },
+  {
+    "id": "c4_science_ch1_q8",
+    "qNum": 8,
+    "question": "Which of the following is NOT one of the six illustrated characteristics of living things on page 2?",
+    "options": [
+      "Living things are always green in colour",
+      "Living things produce living things of their kinds",
+      "Living things have the ability to sense",
+      "Living things breathe"
+    ],
+    "answerIndex": 0,
+    "reason": "Being green applies mostly to plants, not to all living things (pp. 2–3)."
+  },
+  {
+    "id": "c4_science_ch1_q9",
+    "qNum": 9,
+    "question": "Why do living things use food?",
+    "options": [
+      "Only to change their colour",
+      "To remain alive",
+      "To stop growing",
+      "To become non-living"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 2 states verbatim: 'Living things use food to remain alive.'"
+  },
+  {
+    "id": "c4_science_ch1_q10",
+    "qNum": 10,
+    "question": "A chick hatching from an egg and growing into a hen best demonstrates which pair of living characteristics?",
+    "options": [
+      "Sensing and breathing",
+      "Photosynthesis and transpiration",
+      "Reproducing their own kind and growing",
+      "Rusting and melting"
+    ],
+    "answerIndex": 2,
+    "reason": "Producing offspring of their own kind is reproduction; increasing in size is growth (p. 2)."
+  },
+  {
+    "id": "c4_science_ch1_q11",
+    "qNum": 11,
+    "question": "Which feature distinguishes a living horse from a moving motorcycle?",
+    "options": [
+      "Only the horse can grow and produce offspring of its kind",
+      "Both use a source of energy",
+      "Both move from place to place",
+      "Only the motorcycle moves on land"
+    ],
+    "answerIndex": 0,
+    "reason": "Vehicles share motion and fuel use with animals, but only living things grow and reproduce (p. 2)."
+  },
+  {
+    "id": "c4_science_ch1_q12",
+    "qNum": 12,
+    "question": "Which statement would be FALSE if all green plants disappeared from Earth?",
+    "options": [
+      "Animals would lose a major source of food",
+      "Non-living rocks would start respiring",
+      "Oxygen supply to the environment would drop",
+      "Ecosystem beauty and rainfall would be harmed"
+    ],
+    "answerIndex": 1,
+    "reason": "Rocks are non-living and never respire; plants supply food, oxygen, and support rainfall (pp. 1, 4, 15)."
+  },
+  {
+    "id": "c4_science_ch1_q13",
+    "qNum": 13,
+    "question": "A ceiling fan moves when switched on. Why is it still a non-living thing?",
+    "options": [
+      "It moves too slowly",
+      "It is made of metal only",
+      "It does not move on its own, breathe, grow, or reproduce",
+      "It has no wheels"
+    ],
+    "answerIndex": 2,
+    "reason": "Living things move on their own, breathe, grow, reproduce, use food, and sense (p. 2)."
+  },
+  {
+    "id": "c4_science_ch1_q14",
+    "qNum": 14,
+    "question": "Odd one out — which of the following is NOT a characteristic of living things?",
+    "options": [
+      "Growth",
+      "Respiration",
+      "Reproduction",
+      "Erosion"
+    ],
+    "answerIndex": 3,
+    "reason": "Erosion is a physical wearing process of non-living rock/soil, not a life process (p. 2)."
+  },
+  {
+    "id": "c4_science_ch1_q15",
+    "qNum": 15,
+    "question": "In the six illustrations on page 2, a small potted seedling turning into a taller leafy plant represents:",
+    "options": [
+      "Growth",
+      "Respiration",
+      "Sensing",
+      "Locomotion"
+    ],
+    "answerIndex": 0,
+    "reason": "The p. 2 figure shows a seedling increasing in height to illustrate 'Living things have the characteristic to grow.'"
+  },
+  {
+    "id": "c4_science_ch1_q16",
+    "qNum": 16,
+    "question": "In the page 2 illustration of a cow standing next to its calf, which life process is being shown?",
+    "options": [
+      "Living things breathe",
+      "Living things produce living things of their kinds",
+      "Living things use food",
+      "Living things sense heat"
+    ],
+    "answerIndex": 1,
+    "reason": "The cow and calf picture on p. 2 illustrates reproduction."
+  },
+  {
+    "id": "c4_science_ch1_q17",
+    "qNum": 17,
+    "question": "Which of the following pairs lists the two broad groups of living things introduced in SLO 1?",
+    "options": [
+      "Vertebrates and fungi",
+      "Rocks and minerals",
+      "Plants and animals",
+      "Herbs and insects"
+    ],
+    "answerIndex": 2,
+    "reason": "SLO 1 and Key Point 1 divide living things into plants and animals (pp. 1, 3, 16)."
+  },
+  {
+    "id": "c4_science_ch1_q18",
+    "qNum": 18,
+    "question": "Which sequence correctly pairs three living traits from page 2 with everyday examples?",
+    "options": [
+      "Reproduce → car using fuel; Grow → chair standing; Breathe → table",
+      "Grow → pulling hand from hot pan; Sense → cow with calf; Breathe → car moving",
+      "Breathe → seedling growing; Move → rock rolling; Sense → water boiling",
+      "Sense → pulling hand from hot pan; Grow → seedling becoming taller; Reproduce → cow with calf"
+    ],
+    "answerIndex": 3,
+    "reason": "Matches the exact p. 2 illustrations for sensing, growth, and reproduction."
+  },
+  {
+    "id": "c4_science_ch1_q19",
+    "qNum": 19,
+    "question": "Looking at a mango tree and a goat (Activity 1.1, p. 3), which statement correctly compares them?",
+    "options": [
+      "The mango tree makes its own food, while the goat depends on plants for food",
+      "Both make their own food",
+      "Both move freely from place to place",
+      "Only the goat can grow and reproduce"
+    ],
+    "answerIndex": 0,
+    "reason": "Plants (mango tree) make their own food; animals (goat) depend on plants/other animals (p. 3)."
+  },
+  {
+    "id": "c4_science_ch1_q20",
+    "qNum": 20,
+    "question": "In the Activity 1.1 Venn diagram on page 3, which three traits are written in the overlapping centre?",
+    "options": [
+      "Green colour, roots, leaves",
+      "Grow, respire, reproduce",
+      "Move freely, eat plants, varied colours",
+      "Backbone, wings, fins"
+    ],
+    "answerIndex": 1,
+    "reason": "The Venn diagram centre on p. 3 lists: Grow, Respire, Reproduce."
+  },
+  {
+    "id": "c4_science_ch1_q21",
+    "qNum": 21,
+    "question": "In a Venn diagram, where are similarities and differences shown?",
+    "options": [
+      "Similarities on the sides and differences in the centre",
+      "Both similarities and differences only at the top",
+      "Similarities in the centre and differences on the sides",
+      "Only differences are shown"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 3 Interesting Information: 'Similarities are shown in its centre and differences are shown on its sides.'"
+  },
+  {
+    "id": "c4_science_ch1_q22",
+    "qNum": 22,
+    "question": "Which characteristic belongs ONLY to the 'Plants' side of the page 3 Venn diagram?",
+    "options": [
+      "Grow",
+      "Respire",
+      "Usually found in various colours",
+      "Make their own food"
+    ],
+    "answerIndex": 3,
+    "reason": "Plants make their own food, are usually green, and generally cannot move from place to place (p. 3)."
+  },
+  {
+    "id": "c4_science_ch1_q23",
+    "qNum": 23,
+    "question": "Which characteristic belongs ONLY to the 'Animals' side of the page 3 Venn diagram?",
+    "options": [
+      "Generally can move from one place to another",
+      "Reproduce",
+      "Usually green in colour",
+      "Make their own food"
+    ],
+    "answerIndex": 0,
+    "reason": "Animals are in varied colours, depend on others for food, and generally move from place to place (p. 3)."
+  },
+  {
+    "id": "c4_science_ch1_q24",
+    "qNum": 24,
+    "question": "According to the 'Do you know?' box on page 4, both plants and animals need:",
+    "options": [
+      "Soil, petrol, wind, and rocks",
+      "Food, sunlight, water, and air",
+      "Only water and minerals",
+      "Only darkness and oxygen"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 4 'Do you know?' & Key Point 3: Both plants and animals need food, sunlight, water, and air."
+  },
+  {
+    "id": "c4_science_ch1_q25",
+    "qNum": 25,
+    "question": "Which gas do plants provide to the environment according to page 4 and Key Point 12?",
+    "options": [
+      "Nitrogen",
+      "Hydrogen",
+      "Oxygen",
+      "Carbon monoxide"
+    ],
+    "answerIndex": 2,
+    "reason": "Plants provide oxygen (O₂ ) to the environment (pp. 4, 16)."
+  },
+  {
+    "id": "c4_science_ch1_q26",
+    "qNum": 26,
+    "question": "Which of the following is NOT a difference between plants and animals on page 3?",
+    "options": [
+      "Way of obtaining food",
+      "Ability to move from one place to another",
+      "Typical body colour",
+      "Ability to grow and reproduce"
+    ],
+    "answerIndex": 3,
+    "reason": "Growing and reproducing are similarities shared by both plants and animals (p. 3)."
+  },
+  {
+    "id": "c4_science_ch1_q27",
+    "qNum": 27,
+    "question": "Which statement about plants and animals is TRUE?",
+    "options": [
+      "Plants generally cannot move from place to place, whereas animals generally can",
+      "Animals make their own food while plants eat animals",
+      "Plants do not respire",
+      "Animals do not need sunlight"
+    ],
+    "answerIndex": 0,
+    "reason": "Movement from place to place is a key difference; both respire and need sunlight (pp. 3–4)."
+  },
+  {
+    "id": "c4_science_ch1_q28",
+    "qNum": 28,
+    "question": "A potted plant kept inside a dark sealed box with no water eventually dies because it lacks:",
+    "options": [
+      "Backbone and muscles",
+      "Sunlight, water, and air",
+      "Teeth and stomach",
+      "Fins and wings"
+    ],
+    "answerIndex": 1,
+    "reason": "Plants require sunlight, water, air, and food to survive (p. 4)."
+  },
+  {
+    "id": "c4_science_ch1_q29",
+    "qNum": 29,
+    "question": "A student places 'Respire' on the Animals-only side of the Plant–Animal Venn diagram. Why is this wrong?",
+    "options": [
+      "Animals do not respire",
+      "Only flowering plants respire",
+      "Both plants and animals respire, so it belongs in the centre",
+      "Respiration is a non-living trait"
+    ],
+    "answerIndex": 2,
+    "reason": "Respire is in the overlapping centre of the p. 3 Venn diagram."
+  },
+  {
+    "id": "c4_science_ch1_q30",
+    "qNum": 30,
+    "question": "How many vertebrae are in the human backbone?",
+    "options": [
+      "14",
+      "26",
+      "206",
+      "33"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 1.2 (p. 4) asks for the number of vertebrae in the backbone; standard human count is 33 vertebrae."
+  },
+  {
+    "id": "c4_science_ch1_q31",
+    "qNum": 31,
+    "question": "Which pair correctly places a vertebrate first and an invertebrate second (Activity 1.3, pp. 4– 5)?",
+    "options": [
+      "Cat and Butterfly",
+      "Cockroach and Snail",
+      "Starfish and Honey bee",
+      "Frog and Pigeon"
+    ],
+    "answerIndex": 0,
+    "reason": "Cat has a backbone (vertebrate); butterfly has no backbone (invertebrate) (p. 4)."
+  },
+  {
+    "id": "c4_science_ch1_q32",
+    "qNum": 32,
+    "question": "Which one is common among butterfly, bird and bat?",
+    "options": [
+      "Teeth",
+      "Hair",
+      "Bones",
+      "Wings"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact Exercise Q1.i (p. 17): Butterfly (invertebrate), bird, and bat all possess wings."
+  },
+  {
+    "id": "c4_science_ch1_q33",
+    "qNum": 33,
+    "question": "Fish are vertebrate and swim in water. Which one of the following is true?",
+    "options": [
+      "Have fur on the body",
+      "Have feathers and a tail",
+      "Have four legs",
+      "Have fins and a tail"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact Exercise Q1.iii (p. 17): Fish are aquatic vertebrates equipped with fins and a tail."
+  },
+  {
+    "id": "c4_science_ch1_q34",
+    "qNum": 34,
+    "question": "Which statement is correct for all the vertebrates?",
+    "options": [
+      "Have fur",
+      "Have more than four legs",
+      "Have backbone",
+      "Can fly in air"
+    ],
+    "answerIndex": 2,
+    "reason": "Exact Exercise Q1.vi (p. 17): Every vertebrate has a backbone (vertebral column)."
+  },
+  {
+    "id": "c4_science_ch1_q35",
+    "qNum": 35,
+    "question": "When you run your fingers down the centre of your back from the neck (Activity 1.2, p. 4), the bony column you feel is the:",
+    "options": [
+      "Ribcage",
+      "Vertebral column (backbone)",
+      "Skull",
+      "Hipbone"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 1.2 directs students to feel the backbone or vertebral column down the back from the neck (p. 4)."
+  },
+  {
+    "id": "c4_science_ch1_q36",
+    "qNum": 36,
+    "question": "Which group consists ENTIRELY of invertebrates pictured on page 4?",
+    "options": [
+      "Fish, frog, lizard",
+      "Pigeon, cat, butterfly",
+      "Cockroach, honey bee, starfish, snail",
+      "Frog, snail, cockroach"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 4 pictures five invertebrates: cockroach, honey bee, butterfly, starfish, and snail."
+  },
+  {
+    "id": "c4_science_ch1_q37",
+    "qNum": 37,
+    "question": "Why is 'Bones' NOT common among a butterfly, a bird, and a bat?",
+    "options": [
+      "Birds have no bones",
+      "Bats have no bones",
+      "All three are invertebrates",
+      "A butterfly is an invertebrate and has no bones"
+    ],
+    "answerIndex": 3,
+    "reason": "Butterfly is an invertebrate without bones; birds and bats are vertebrates (pp. 4, 17)."
+  },
+  {
+    "id": "c4_science_ch1_q38",
+    "qNum": 38,
+    "question": "Which body structures help a fish swim in water?",
+    "options": [
+      "Fins and a tail",
+      "Wings and feathers",
+      "Four legs and claws",
+      "Fur and whiskers"
+    ],
+    "answerIndex": 0,
+    "reason": "Fish swim using fins and a tail (p. 17)."
+  },
+  {
+    "id": "c4_science_ch1_q39",
+    "qNum": 39,
+    "question": "On what basis are animals divided into vertebrates and invertebrates?",
+    "options": [
+      "Colour of skin",
+      "Presence or absence of a backbone (vertebral column)",
+      "Number of wings",
+      "Type of food eaten"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 4: Animals are divided into two major groups on the basis of vertebral column or backbone."
+  },
+  {
+    "id": "c4_science_ch1_q40",
+    "qNum": 40,
+    "question": "Animals that have a backbone in their body are called:",
+    "options": [
+      "Invertebrates",
+      "Conifers",
+      "Vertebrates",
+      "Non-flowering organisms"
+    ],
+    "answerIndex": 2,
+    "reason": "Vertebrates are animals having a backbone (p. 4)."
+  },
+  {
+    "id": "c4_science_ch1_q41",
+    "qNum": 41,
+    "question": "Animals that do NOT have a backbone are called:",
+    "options": [
+      "Vertebrates",
+      "Mammals",
+      "Amphibians",
+      "Invertebrates"
+    ],
+    "answerIndex": 3,
+    "reason": "Invertebrates are animals having no backbone (p. 4)."
+  },
+  {
+    "id": "c4_science_ch1_q42",
+    "qNum": 42,
+    "question": "Which of the following is NOT a vertebrate?",
+    "options": [
+      "Starfish",
+      "Lizard",
+      "Frog",
+      "Pigeon"
+    ],
+    "answerIndex": 0,
+    "reason": "Starfish is an invertebrate (echinoderm) despite the word 'fish' in its name (p. 4)."
+  },
+  {
+    "id": "c4_science_ch1_q43",
+    "qNum": 43,
+    "question": "Which of the following is NOT an invertebrate?",
+    "options": [
+      "Cockroach",
+      "Lizard",
+      "Honey bee",
+      "Snail"
+    ],
+    "answerIndex": 1,
+    "reason": "Lizard has a backbone and is pictured under Vertebrates on p. 4."
+  },
+  {
+    "id": "c4_science_ch1_q44",
+    "qNum": 44,
+    "question": "Which set contains ONLY vertebrates pictured on page 4?",
+    "options": [
+      "Pigeon, butterfly, cat, lizard, frog",
+      "Fish, starfish, snail, frog, cat",
+      "Fish, frog, lizard, pigeon, cat",
+      "Honey bee, cockroach, snail, starfish, butterfly"
+    ],
+    "answerIndex": 2,
+    "reason": "The 5 vertebrates on p. 4 are fish, frog, lizard, pigeon, and cat."
+  },
+  {
+    "id": "c4_science_ch1_q45",
+    "qNum": 45,
+    "question": "Which animal would you NOT feel a vertebral column in if you ran your fingers along its back?",
+    "options": [
+      "Cat",
+      "Pigeon",
+      "Lizard",
+      "Snail"
+    ],
+    "answerIndex": 3,
+    "reason": "A snail is an invertebrate and has no vertebral column (p. 4)."
+  },
+  {
+    "id": "c4_science_ch1_q46",
+    "qNum": 46,
+    "question": "Odd one out based on backbone presence:",
+    "options": [
+      "Honey bee",
+      "Fish",
+      "Cat",
+      "Frog"
+    ],
+    "answerIndex": 0,
+    "reason": "Honey bee is an invertebrate; frog, fish, and cat are vertebrates (p. 4)."
+  },
+  {
+    "id": "c4_science_ch1_q47",
+    "qNum": 47,
+    "question": "Which feature is shared by a fish, a frog, and a pigeon?",
+    "options": [
+      "Feathers",
+      "Backbone",
+      "Fins",
+      "Fur"
+    ],
+    "answerIndex": 1,
+    "reason": "All three are vertebrates, so all three have a backbone (pp. 4, 17)."
+  },
+  {
+    "id": "c4_science_ch1_q48",
+    "qNum": 48,
+    "question": "Both a fish and a starfish live in water. How do they differ?",
+    "options": [
+      "Fish is an invertebrate; starfish is a vertebrate",
+      "Both have fins and fur",
+      "Fish is a vertebrate with a backbone; starfish is an invertebrate without a backbone",
+      "Neither is an animal"
+    ],
+    "answerIndex": 2,
+    "reason": "Fish is a vertebrate; starfish is an invertebrate (p. 4)."
+  },
+  {
+    "id": "c4_science_ch1_q49",
+    "qNum": 49,
+    "question": "Which statement is TRUE for all invertebrates?",
+    "options": [
+      "They all can fly",
+      "They all live in water",
+      "They have four legs",
+      "They have no backbone"
+    ],
+    "answerIndex": 3,
+    "reason": "Absence of a backbone defines all invertebrates (p. 4)."
+  },
+  {
+    "id": "c4_science_ch1_q50",
+    "qNum": 50,
+    "question": "In ETEA past papers (CT Hazara 2022), starfish — an invertebrate shown on page 4 — belongs to which group?",
+    "options": [
+      "Echinoderms",
+      "Molluscs",
+      "Fishes",
+      "Sponges"
+    ],
+    "answerIndex": 0,
+    "reason": "Starfish is an invertebrate belonging to Echinoderms (p. 4; CT Hazara 2022 #75)."
+  },
+  {
+    "id": "c4_science_ch1_q51",
+    "qNum": 51,
+    "question": "In ETEA past papers (PST D.I. Khan 2022), snail — an invertebrate shown on page 4 — belongs to which group?",
+    "options": [
+      "Protozoans",
+      "Molluscs",
+      "Sponges",
+      "Echinoderms"
+    ],
+    "answerIndex": 1,
+    "reason": "Snail is an invertebrate belonging to Molluscs (p. 4; PST D.I. Khan 2022 #49)."
+  },
+  {
+    "id": "c4_science_ch1_q52",
+    "qNum": 52,
+    "question": "How many vertebrate examples and how many invertebrate examples are pictured on page 4?",
+    "options": [
+      "3 vertebrates and 3 invertebrates",
+      "6 vertebrates and 4 invertebrates",
+      "5 vertebrates and 5 invertebrates",
+      "10 vertebrates and 2 invertebrates"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 4 shows 5 vertebrates (fish, frog, lizard, pigeon, cat) and 5 invertebrates (cockroach, honey bee, butterfly, starfish, snail)."
+  },
+  {
+    "id": "c4_science_ch1_q53",
+    "qNum": 53,
+    "question": "Which invertebrate pictured on page 4 has no head? (ETEA DM CBT 2025 #13)",
+    "options": [
+      "Cockroach",
+      "Honey bee",
+      "Butterfly",
+      "Starfish"
+    ],
+    "answerIndex": 3,
+    "reason": "Starfish (an echinoderm invertebrate on p. 4) has radial symmetry and no head (DM CBT 2025 #13)."
+  },
+  {
+    "id": "c4_science_ch1_q54",
+    "qNum": 54,
+    "question": "In a Venn diagram of flowering and non-flowering plants (Activity 1.4, p. 6), what belongs in the centre?",
+    "options": [
+      "Both make their own food and grow",
+      "Both produce flowers",
+      "Both produce pine cones",
+      "Both have backbones"
+    ],
+    "answerIndex": 0,
+    "reason": "Both flowering and non-flowering plants are green plants that make food, grow, respire, and reproduce (pp. 3, 5–6)."
+  },
+  {
+    "id": "c4_science_ch1_q55",
+    "qNum": 55,
+    "question": "Which part of a plant is absent in non-flowering plants?",
+    "options": [
+      "Root",
+      "Shoot",
+      "Leaf",
+      "Flower"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact Exercise Q1.iv (p. 17): Non-flowering plants do not grow flowers."
+  },
+  {
+    "id": "c4_science_ch1_q56",
+    "qNum": 56,
+    "question": "Which one of the following is a non- flowering plant?",
+    "options": [
+      "Apple",
+      "Rose",
+      "Mango",
+      "Pine"
+    ],
+    "answerIndex": 3,
+    "reason": "Exact Exercise Q1.v (p. 17): Pine is a non-flowering conifer; apple, rose, and mango are flowering plants."
+  },
+  {
+    "id": "c4_science_ch1_q57",
+    "qNum": 57,
+    "question": "Which pair lists one flowering plant and one non-flowering plant found in Pakistan?",
+    "options": [
+      "Mustard and Rose",
+      "Sunflower and Fern",
+      "Pine and Juniper",
+      "Moss and Thuja"
+    ],
+    "answerIndex": 1,
+    "reason": "Sunflower is a flowering plant (p. 5); fern is a non-flowering plant (p. 6)."
+  },
+  {
+    "id": "c4_science_ch1_q58",
+    "qNum": 58,
+    "question": "Plants on which flowers do NOT grow are called:",
+    "options": [
+      "Flowering plants",
+      "Herbs only",
+      "Non-flowering plants",
+      "Shrubs only"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 6 definition: 'The plants on which flowers do not grow are called non-flowering plants.'"
+  },
+  {
+    "id": "c4_science_ch1_q59",
+    "qNum": 59,
+    "question": "Which one of the following is NOT a non-flowering plant? (ETEA DM 2025 #83 pattern)",
+    "options": [
+      "Sago palm",
+      "Fern",
+      "Thuja",
+      "Guava"
+    ],
+    "answerIndex": 3,
+    "reason": "Guava is a flowering plant (p. 5); fern, thuja, and sago palm are non-flowering (p. 6)."
+  },
+  {
+    "id": "c4_science_ch1_q60",
+    "qNum": 60,
+    "question": "Which list contains ONLY flowering plants named or pictured on page 5?",
+    "options": [
+      "Mustard, sunflower, rose, guava, lemon, apple",
+      "Moss, fern, pine, juniper, thuja",
+      "Rose, fern, lemon, moss",
+      "Apple, pine, guava, thuja"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 5 names mustard, sunflower, rose, guava, lemon and also pictures apple as flowering plants."
+  },
+  {
+    "id": "c4_science_ch1_q61",
+    "qNum": 61,
+    "question": "Which list contains ONLY non-flowering plants pictured on page 6?",
+    "options": [
+      "Moss, mustard, fern, rose",
+      "Moss, fern, pine, juniper, thuja, sago palm",
+      "Pine, apple, juniper, lemon",
+      "Fern, guava, thuja, sunflower"
+    ],
+    "answerIndex": 1,
+    "reason": "All six non-flowering plants pictured on p. 6 are moss, fern, pine, juniper, thuja, and sago palm."
+  },
+  {
+    "id": "c4_science_ch1_q62",
+    "qNum": 62,
+    "question": "In Pakistan, conifer forests are found in which northern areas listed on page 6?",
+    "options": [
+      "Karachi, Hyderabad, Sukkur, Thatta",
+      "Multan, Bahawalpur, Rahim Yar Khan",
+      "Murree, Swat, Kaghan, and Chilas",
+      "Gwadar, Turbat, Pasni"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 6 Interesting Information lists Murree, Swat, Kaghan, and Chilas."
+  },
+  {
+    "id": "c4_science_ch1_q63",
+    "qNum": 63,
+    "question": "According to page 6, conifer wood is used for furniture, construction materials, ornamental things, and:",
+    "options": [
+      "Making plastic",
+      "Making steel",
+      "Making glass",
+      "Making paper"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 6 states conifer wood is used for furniture, construction materials, ornamental things, and making paper."
+  },
+  {
+    "id": "c4_science_ch1_q64",
+    "qNum": 64,
+    "question": "Which dry fruit comes from the seeds of certain conifer trees mentioned on page 6?",
+    "options": [
+      "Pine nut (chilghoza)",
+      "Walnut",
+      "Almond",
+      "Cashew"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 6: 'The seeds of some conifers are used as dry fruit such as pine nut (chilghoza).'"
+  },
+  {
+    "id": "c4_science_ch1_q65",
+    "qNum": 65,
+    "question": "Flowering plants may grow in which of the following forms?",
+    "options": [
+      "Only as small herbs",
+      "As herbs, shrubs, and trees",
+      "Only as tall trees",
+      "Only as underwater mosses"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 5 states flowering plants 'may be herbs, shrubs and trees' of various colours and sizes."
+  },
+  {
+    "id": "c4_science_ch1_q66",
+    "qNum": 66,
+    "question": "Which plant part IS typically present in a pine tree even though it is non-flowering?",
+    "options": [
+      "Flower",
+      "Petals",
+      "Root and stem",
+      "Rosebud"
+    ],
+    "answerIndex": 2,
+    "reason": "Non-flowering plants lack flowers but still possess roots and stems (pp. 6, 17)."
+  },
+  {
+    "id": "c4_science_ch1_q67",
+    "qNum": 67,
+    "question": "Odd one out — three are flowering plants and one is non-flowering:",
+    "options": [
+      "Mustard",
+      "Lemon",
+      "Guava",
+      "Juniper"
+    ],
+    "answerIndex": 3,
+    "reason": "Juniper is a non-flowering conifer (p. 6); mustard, lemon, and guava are flowering plants (p. 5)."
+  },
+  {
+    "id": "c4_science_ch1_q68",
+    "qNum": 68,
+    "question": "Which plant is grouped with pine, juniper, and thuja under conifers on page 6, though botanically it is a cycad?",
+    "options": [
+      "Sago palm",
+      "Fern",
+      "Moss",
+      "Apple"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 6 writes '(for example pine, juniper, thuja, sago palm)' under conifers; botanically sago palm is a cycad."
+  },
+  {
+    "id": "c4_science_ch1_q69",
+    "qNum": 69,
+    "question": "Why are conifers described as important for Pakistan's economy on page 6?",
+    "options": [
+      "They grow only in deserts",
+      "Their wood supports furniture, construction, ornaments, and paper, and their seeds yield chilghoza",
+      "They are the main source of cotton",
+      "They produce apples and mangoes"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 6 lists timber uses (furniture, construction, ornamental items, paper) and chilghoza dry fruit."
+  },
+  {
+    "id": "c4_science_ch1_q70",
+    "qNum": 70,
+    "question": "Which of the following is NOT listed on page 6 as a use of conifer wood?",
+    "options": [
+      "Furniture",
+      "Construction materials",
+      "Making edible cooking oil",
+      "Making paper"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 6 lists furniture, construction materials, ornamental things, and making paper (plus chilghoza from seeds)."
+  },
+  {
+    "id": "c4_science_ch1_q71",
+    "qNum": 71,
+    "question": "How many flowering plant pictures and non-flowering plant pictures are shown in the chapter?",
+    "options": [
+      "4 flowering and 4 non-flowering",
+      "10 flowering and 2 non-flowering",
+      "3 flowering and 8 non-flowering",
+      "6 flowering and 6 non-flowering"
+    ],
+    "answerIndex": 3,
+    "reason": "6 flowering (mustard, rose, sunflower, apple, lemon, guava) and 6 non-flowering (moss, fern, pine, juniper, thuja, sago palm)."
+  },
+  {
+    "id": "c4_science_ch1_q72",
+    "qNum": 72,
+    "question": "Do all living things on Earth look alike? Why or why not?",
+    "options": [
+      "No, because there are many diverse types of living things (biodiversity)",
+      "Yes, all living things have the same shape",
+      "Yes, except in winter",
+      "No, only because of Changa Manga"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 7 explains there is vast variety (biodiversity) of living things on Earth, so they do not look alike."
+  },
+  {
+    "id": "c4_science_ch1_q73",
+    "qNum": 73,
+    "question": "Why is biodiversity important for life on Earth?",
+    "options": [
+      "It increases global temperature",
+      "It keeps ecosystems balanced and supplies varied food, oxygen, and resources",
+      "It causes water shortage",
+      "It destroys animal habitats"
+    ],
+    "answerIndex": 1,
+    "reason": "Protecting biodiversity preserves living species, habitats, food chains, and environmental balance (pp. 7, 18)."
+  },
+  {
+    "id": "c4_science_ch1_q74",
+    "qNum": 74,
+    "question": "According to page 7, what do scientists know about the exact total number of kinds of living things on Earth?",
+    "options": [
+      "Every single species has already been counted",
+      "There are exactly 206 species on Earth",
+      "The actual number and kinds of living things on Earth are still unknown",
+      "Only 10 kinds of plants exist"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 7 states that the actual number/kinds of living things on Earth are still unknown."
+  },
+  {
+    "id": "c4_science_ch1_q75",
+    "qNum": 75,
+    "question": "How are invertebrates such as honey bees and butterflies useful for humans (Exercise Q4.i, p. 18)?",
+    "options": [
+      "They produce bone marrow",
+      "They cause habitat destruction",
+      "They build conifer timber",
+      "Honey bees produce honey and both pollinate flowering plants"
+    ],
+    "answerIndex": 3,
+    "reason": "Invertebrates like honey bees give honey and pollinate crops/flowers (p. 18)."
+  },
+  {
+    "id": "c4_science_ch1_q76",
+    "qNum": 76,
+    "question": "The number of various types of living things found at a particular place is called:",
+    "options": [
+      "Biodiversity",
+      "Germination",
+      "Respiration",
+      "Skeleton"
+    ],
+    "answerIndex": 0,
+    "reason": "Verbatim definition on p. 7 & Key Point 6 (p. 16): Biodiversity."
+  },
+  {
+    "id": "c4_science_ch1_q77",
+    "qNum": 77,
+    "question": "Organisms that once lived on Earth but no longer exist anywhere are said to have become:",
+    "options": [
+      "Vertebrates",
+      "Extinct",
+      "Flowering",
+      "Hollow"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 7 states that many living things have become extinct."
+  },
+  {
+    "id": "c4_science_ch1_q78",
+    "qNum": 78,
+    "question": "Which of the following is NOT one of the four threats to biodiversity listed on page 7?",
+    "options": [
+      "Destruction of habitat",
+      "Change of climate",
+      "Planting billions of trees",
+      "Shortage of water"
+    ],
+    "answerIndex": 2,
+    "reason": "Planting trees protects biodiversity; the 4 threats on p. 7 are habitat destruction, climate change, rising Earth temperature, and water shortage."
+  },
+  {
+    "id": "c4_science_ch1_q79",
+    "qNum": 79,
+    "question": "Why has the Government of Pakistan initiated planting billions of trees?",
+    "options": [
+      "To increase Earth's temperature",
+      "To dry up rivers",
+      "To remove all flowering plants",
+      "To stop climate change"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 7 'Do you know?': Government of Pakistan initiated planting billions of trees to stop climate change."
+  },
+  {
+    "id": "c4_science_ch1_q80",
+    "qNum": 80,
+    "question": "Changa Manga, located near Lahore, is famous for being:",
+    "options": [
+      "One of the largest man-made forests",
+      "A natural desert",
+      "A northern conifer glacier",
+      "An ocean reef"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 7 'Do you know?': Near Lahore, Changa Manga is among one of the largest man-made forests."
+  },
+  {
+    "id": "c4_science_ch1_q81",
+    "qNum": 81,
+    "question": "Which human action would MOST increase the danger of extinction for local wildlife?",
+    "options": [
+      "Protecting forests",
+      "Destroying natural habitats and wasting water",
+      "Planting native trees",
+      "Conserving clean water"
+    ],
+    "answerIndex": 1,
+    "reason": "Destruction of habitat and water shortage are direct threats to living things on p. 7."
+  },
+  {
+    "id": "c4_science_ch1_q82",
+    "qNum": 82,
+    "question": "What is the primary importance of a flower to a flowering plant (Exercise Q4.iii, p. 18)?",
+    "options": [
+      "It absorbs water from soil",
+      "It pumps blood",
+      "It produces fruits and seeds so new plants can grow",
+      "It anchors the plant in soil"
+    ],
+    "answerIndex": 2,
+    "reason": "Flowers form fruits and seeds, enabling reproduction of new plants (pp. 15–16, 18)."
+  },
+  {
+    "id": "c4_science_ch1_q83",
+    "qNum": 83,
+    "question": "Changa Manga man-made forest is situated near which major city of Pakistan?",
+    "options": [
+      "Peshawar",
+      "Quetta",
+      "Karachi",
+      "Lahore"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 7 states Changa Manga is near Lahore."
+  },
+  {
+    "id": "c4_science_ch1_q84",
+    "qNum": 84,
+    "question": "An increase in Earth's temperature and shortage of water directly cause:",
+    "options": [
+      "Greater danger to the existence of living things and loss of biodiversity",
+      "Instant formation of new man-made forests",
+      "Elimination of all vertebrates' backbones",
+      "Conversion of non-flowering plants into animals"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 7 lists increase of Earth's temperature and shortage of water among the 4 threats to biodiversity."
+  },
+  {
+    "id": "c4_science_ch1_q85",
+    "qNum": 85,
+    "question": "What is the normal number of permanent teeth in an adult human?",
+    "options": [
+      "20",
+      "32",
+      "24",
+      "40"
+    ],
+    "answerIndex": 1,
+    "reason": "Adult humans have 32 permanent teeth (children have 20 milk teeth) (p. 9 Do you know?)."
+  },
+  {
+    "id": "c4_science_ch1_q86",
+    "qNum": 86,
+    "question": "Which list correctly names all four types of human teeth (p. 9, Exercise Q2.iv)?",
+    "options": [
+      "Midrib, vein, petiole, lamina",
+      "Skull, ribs, backbone, hipbone",
+      "Incisors, canines, premolars, molars",
+      "Lungs, heart, stomach, brain"
+    ],
+    "answerIndex": 2,
+    "reason": "The four types of teeth on p. 9 are incisors, canines, premolars, and molars."
+  },
+  {
+    "id": "c4_science_ch1_q87",
+    "qNum": 87,
+    "question": "What does a tiger do with its large canines (Exercise Q3a, pp. 9 & 18)?",
+    "options": [
+      "Chews grass slowly",
+      "Absorbs water",
+      "Pumps blood",
+      "Pierces and tears its prey"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 9 Interesting Information & Q3a (p. 18): Tiger has large canines for piercing prey."
+  },
+  {
+    "id": "c4_science_ch1_q88",
+    "qNum": 88,
+    "question": "Which group lists three human body parts that occur in pairs (p. 9 Do you know?)?",
+    "options": [
+      "Lungs, kidneys, eyes",
+      "Heart, stomach, brain",
+      "Nose, windpipe, liver",
+      "Skull, backbone, stomach"
+    ],
+    "answerIndex": 0,
+    "reason": "Lungs, kidneys, eyes (as well as ears, hands, legs) are paired body parts (pp. 8–9)."
+  },
+  {
+    "id": "c4_science_ch1_q89",
+    "qNum": 89,
+    "question": "What function do bones and muscles perform together (Exercise Q2.v, pp. 12–13, 17)?",
+    "options": [
+      "Digesting food with acid",
+      "Moving body parts such as hands, arms, feet, and legs",
+      "Exchanging oxygen in air sacs",
+      "Making food from sunlight"
+    ],
+    "answerIndex": 1,
+    "reason": "Muscles work with bones and joints to move the body — sitting, walking, running, jumping (pp. 12– 13)."
+  },
+  {
+    "id": "c4_science_ch1_q90",
+    "qNum": 90,
+    "question": "What does a rat do with its large incisors (Exercise Q3b, pp. 9 & 18)?",
+    "options": [
+      "Breathes underwater",
+      "Grinds tough bones at the back of the jaw",
+      "Bites food or kills prey",
+      "Stores digestive juice"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 9 Interesting Information & Q3b (p. 18): Rat has large incisors for biting food or killing prey."
+  },
+  {
+    "id": "c4_science_ch1_q91",
+    "qNum": 91,
+    "question": "What is the main function of incisors?",
+    "options": [
+      "Piercing and tearing food",
+      "Swallowing whole meat",
+      "Chewing and grinding food",
+      "Biting and cutting food"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 9 table: Incisors = biting and cutting food."
+  },
+  {
+    "id": "c4_science_ch1_q92",
+    "qNum": 92,
+    "question": "Which type of teeth is specialized for piercing and tearing food?",
+    "options": [
+      "Canines",
+      "Incisors",
+      "Premolars",
+      "Molars"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 9 table: Canines = piercing and tearing food."
+  },
+  {
+    "id": "c4_science_ch1_q93",
+    "qNum": 93,
+    "question": "Which two types of teeth share the function of chewing and grinding food on page 9?",
+    "options": [
+      "Incisors and canines",
+      "Premolars and molars",
+      "Canines and premolars",
+      "Incisors and molars"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 9 table lists 'Chewing and grinding food' for both Premolar and Molar."
+  },
+  {
+    "id": "c4_science_ch1_q94",
+    "qNum": 94,
+    "question": "In the two skull diagrams on page 9, the tiger skull highlights large ______, while the rat skull highlights large ______.",
+    "options": [
+      "incisors; canines",
+      "molars; premolars",
+      "canines; incisors",
+      "premolars; molars"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 9 diagrams: Skull of Tiger highlights canines; Skull of Rat highlights incisors."
+  },
+  {
+    "id": "c4_science_ch1_q95",
+    "qNum": 95,
+    "question": "How do molars differ from premolars (p. 9 Do you know?)?",
+    "options": [
+      "Molars are sharper for piercing prey",
+      "Molars are used only for biting front pieces",
+      "Premolars are absent in humans",
+      "Molars are larger and wider at the back for heavy grinding, while premolars sit between canines and molars"
+    ],
+    "answerIndex": 3,
+    "reason": "Molars sit at the back and are broader for heavy grinding; premolars sit ahead of them (p. 9)."
+  },
+  {
+    "id": "c4_science_ch1_q96",
+    "qNum": 96,
+    "question": "Do all human teeth have the same shape (p. 9 Do you know?)?",
+    "options": [
+      "No, teeth have different shapes suited to cutting, tearing, and grinding",
+      "Yes, all 32 teeth are identical",
+      "Yes, except in tigers",
+      "No, humans have only two teeth"
+    ],
+    "answerIndex": 0,
+    "reason": "Human teeth have 4 distinct shapes for different mechanical jobs (p. 9)."
+  },
+  {
+    "id": "c4_science_ch1_q97",
+    "qNum": 97,
+    "question": "Which pair correctly matches the functions of the lungs and the heart (Exercise Q2.vi)?",
+    "options": [
+      "Lungs digest food; heart controls thinking",
+      "Lungs take air in and exchange oxygen; heart pumps and circulates blood",
+      "Lungs pump blood; heart stores urine",
+      "Lungs make blood; heart breaks down bread"
+    ],
+    "answerIndex": 1,
+    "reason": "Lungs handle breathing/oxygen exchange; heart circulates blood like a pump (pp. 11–12, 17)."
+  },
+  {
+    "id": "c4_science_ch1_q98",
+    "qNum": 98,
+    "question": "If a person loses their front incisors, which action becomes hardest?",
+    "options": [
+      "Pumping blood",
+      "Grinding nuts at the back of the jaw",
+      "Biting into an apple",
+      "Inhaling air"
+    ],
+    "answerIndex": 2,
+    "reason": "Incisors are front teeth specialized for biting and cutting food (p. 9)."
+  },
+  {
+    "id": "c4_science_ch1_q99",
+    "qNum": 99,
+    "question": "Which organ is labelled in the page 8 'Major Human Body Parts' diagram even though it is NOT one of the 7 organs described in detail in Chapter 1?",
+    "options": [
+      "Stomach",
+      "Heart",
+      "Lungs",
+      "Liver"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 8 labels 13 parts including liver, kidney, windpipe, small & large intestine, while the chapter studies 7 main parts."
+  },
+  {
+    "id": "c4_science_ch1_q100",
+    "qNum": 100,
+    "question": "How many major human body parts are listed in the opening text of page 8 and Key Point 7?",
+    "options": [
+      "Seven",
+      "Five",
+      "Ten",
+      "Fourteen"
+    ],
+    "answerIndex": 0,
+    "reason": "The 7 parts are teeth, bones, lungs, heart, stomach, muscles, and brain (pp. 8, 16)."
+  },
+  {
+    "id": "c4_science_ch1_q101",
+    "qNum": 101,
+    "question": "When you eat a piece of tough meat, which teeth first tear it apart and which teeth then grind it?",
+    "options": [
+      "Molars tear; incisors grind",
+      "Canines tear; premolars and molars grind",
+      "Incisors grind; canines bite",
+      "Premolars pierce; incisors grind"
+    ],
+    "answerIndex": 1,
+    "reason": "Canines pierce/tear food; premolars and molars chew and grind food (p. 9)."
+  },
+  {
+    "id": "c4_science_ch1_q102",
+    "qNum": 102,
+    "question": "How many milk (temporary) teeth do young children normally have?",
+    "options": [
+      "14",
+      "28",
+      "20",
+      "32"
+    ],
+    "answerIndex": 2,
+    "reason": "Children have 20 milk teeth; adults have 32 permanent teeth (linked to p. 9 Do you know?)."
+  },
+  {
+    "id": "c4_science_ch1_q103",
+    "qNum": 103,
+    "question": "What would happen if there were no bones in a human body?",
+    "options": [
+      "Teeth would turn into leaves",
+      "The body would grow taller",
+      "The heart would stop needing blood",
+      "The body would have no frame, shape, support, or protection for soft organs"
+    ],
+    "answerIndex": 3,
+    "reason": "Bones form the skeleton that supports the body, gives it shape, and protects internal organs (pp. 10–11)."
+  },
+  {
+    "id": "c4_science_ch1_q104",
+    "qNum": 104,
+    "question": "In Activity 1.6, which pair correctly matches the Skull and Ribs to their functions?",
+    "options": [
+      "Skull protects the brain; ribs protect the heart and lungs",
+      "Skull protects the stomach; ribs protect the brain",
+      "Skull helps walking; ribs help grasping",
+      "Skull digests food; ribs pump blood"
+    ],
+    "answerIndex": 0,
+    "reason": "Skull protects the brain (pp. 11, 13); ribs surround and protect the heart and lungs (pp. 11–12)."
+  },
+  {
+    "id": "c4_science_ch1_q105",
+    "qNum": 105,
+    "question": "Bones united with one another at joints form a frame called the:",
+    "options": [
+      "Digestive tract",
+      "Skeleton",
+      "Windpipe",
+      "Lamina"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 10: Bones are united at joints forming a frame called the skeleton."
+  },
+  {
+    "id": "c4_science_ch1_q106",
+    "qNum": 106,
+    "question": "According to Activity 1.6, what are the main functions of the bones of the hand and leg?",
+    "options": [
+      "Both only digest food",
+      "Hand bones protect the lungs; leg bones protect the brain",
+      "Hand bones hold/grasp objects; leg bones help stand, walk, and run",
+      "Both exchange oxygen"
+    ],
+    "answerIndex": 2,
+    "reason": "Hand bones enable grasping/holding; leg bones support standing, walking, and running (p. 11)."
+  },
+  {
+    "id": "c4_science_ch1_q107",
+    "qNum": 107,
+    "question": "How many bones are present in a human skeleton? (ETEA PET 2022 #43)",
+    "options": [
+      "204",
+      "600",
+      "208",
+      "206"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 11 'For Your Information': There are 206 bones in the human skeleton."
+  },
+  {
+    "id": "c4_science_ch1_q108",
+    "qNum": 108,
+    "question": "Which bones in the human body are described on page 11 as hollow?",
+    "options": [
+      "Bones of the arm and leg",
+      "Skull and teeth",
+      "Ribs only",
+      "Finger nails"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 11 'For Your Information': The bones of the arm and leg are hollow."
+  },
+  {
+    "id": "c4_science_ch1_q109",
+    "qNum": 109,
+    "question": "What substance is found inside hollow arm and leg bones, and what is its function?",
+    "options": [
+      "Digestive juice — breaks down food",
+      "Bone marrow — helps produce blood",
+      "Oxygen gas — helps breathing",
+      "Red ink — colours muscles"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 11: Hollow arm and leg bones contain bone marrow, which helps to produce blood."
+  },
+  {
+    "id": "c4_science_ch1_q110",
+    "qNum": 110,
+    "question": "Which statement about human bones on page 10 is TRUE?",
+    "options": [
+      "All bones have the exact same size and shape",
+      "Bones are soft and pink",
+      "Most bones are hard and vary in size and shape (arm bones are longer than finger bones)",
+      "Bones are not connected at joints"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 10 states most bones are hard and vary in size and shape, e.g. arm bones are longer than finger bones."
+  },
+  {
+    "id": "c4_science_ch1_q111",
+    "qNum": 111,
+    "question": "Which of the following is labelled in the 'Bones of the Human Body' diagram on page 10?",
+    "options": [
+      "Petiole",
+      "Windpipe",
+      "Stomach",
+      "Hipbone"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 10 labels 9 parts: Skull, Bone of Arm, Ribs, Backbone, Hipbone, Bone of Hand, Bone of Leg, Bone of Knee Joint, Bone of Ankle."
+  },
+  {
+    "id": "c4_science_ch1_q112",
+    "qNum": 112,
+    "question": "Comparing bones and muscles (pp. 10 & 12), most bones are ______, whereas muscles are ______.",
+    "options": [
+      "hard; soft",
+      "soft; hard",
+      "pink; green",
+      "liquid; solid"
+    ],
+    "answerIndex": 0,
+    "reason": "Bones are mostly hard (p. 10); muscles are soft and pink or red (p. 12)."
+  },
+  {
+    "id": "c4_science_ch1_q113",
+    "qNum": 113,
+    "question": "Which organ is NOT protected by the ribcage?",
+    "options": [
+      "Heart",
+      "Brain",
+      "Left lung",
+      "Right lung"
+    ],
+    "answerIndex": 1,
+    "reason": "The brain is protected by the skull; the heart and lungs are protected by the ribs (pp. 11–13)."
+  },
+  {
+    "id": "c4_science_ch1_q114",
+    "qNum": 114,
+    "question": "Which joint is specifically labelled in the page 10 human skeleton diagram?",
+    "options": [
+      "Neck joint",
+      "Jaw joint",
+      "Bone of Knee Joint",
+      "Toe joint"
+    ],
+    "answerIndex": 2,
+    "reason": "The p. 10 diagram labels 'Bone of Knee Joint' and 'Bone of Ankle' among its 9 labels."
+  },
+  {
+    "id": "c4_science_ch1_q115",
+    "qNum": 115,
+    "question": "If bone marrow stopped functioning, which body process would be directly affected?",
+    "options": [
+      "Germination of seeds",
+      "Chewing of food",
+      "Release of oxygen by leaves",
+      "Production of blood"
+    ],
+    "answerIndex": 3,
+    "reason": "Bone marrow inside hollow bones helps produce blood (p. 11)."
+  },
+  {
+    "id": "c4_science_ch1_q116",
+    "qNum": 116,
+    "question": "Comparing the bones of the arm and the bones of the fingers, arm bones are:",
+    "options": [
+      "Longer than finger bones and hollow with bone marrow",
+      "Shorter than finger bones",
+      "Softer than muscles",
+      "Not part of the skeleton"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 10 notes arm bones are longer than finger bones; p. 11 adds arm and leg bones are hollow with bone marrow."
+  },
+  {
+    "id": "c4_science_ch1_q117",
+    "qNum": 117,
+    "question": "Which three bones are ALL labelled on the page 10 'Bones of the Human Body' diagram?",
+    "options": [
+      "Incisor, Canine, Molar",
+      "Skull, Backbone, Hipbone",
+      "Midrib, Petiole, Lamina",
+      "Windpipe, Liver, Kidney"
+    ],
+    "answerIndex": 1,
+    "reason": "Skull, Backbone, and Hipbone are all among the 9 labels on the p. 10 skeleton diagram."
+  },
+  {
+    "id": "c4_science_ch1_q118",
+    "qNum": 118,
+    "question": "When we breathe, which part of our body is filled with air?",
+    "options": [
+      "Stomach",
+      "Heart",
+      "Lungs",
+      "Bones"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 11: When we breathe in, air enters and fills the lungs."
+  },
+  {
+    "id": "c4_science_ch1_q119",
+    "qNum": 119,
+    "question": "Through which path does air enter the lungs when we breathe in? (ETEA PET CBT 2025 #5)",
+    "options": [
+      "Mouth → Stomach → Heart",
+      "Brain → Ribs → Lungs",
+      "Bones → Muscles → Lungs",
+      "Nose → Windpipe → Lungs"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 11 states air enters the lungs through the nose and windpipe."
+  },
+  {
+    "id": "c4_science_ch1_q120",
+    "qNum": 120,
+    "question": "What key gas exchange takes place inside the lungs?",
+    "options": [
+      "Exchange of oxygen between blood and air",
+      "Exchange of digestive juice and water",
+      "Production of bone marrow",
+      "Transport of minerals from soil"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 11: Exchange of oxygen between blood and air takes place in the lungs."
+  },
+  {
+    "id": "c4_science_ch1_q121",
+    "qNum": 121,
+    "question": "When the lungs expand, we ______ air; when they contract, we ______ air.",
+    "options": [
+      "exhale; inhale",
+      "inhale; exhale",
+      "digest; pump",
+      "swallow; chew"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 11: Lungs expand to inhale air and contract to exhale air."
+  },
+  {
+    "id": "c4_science_ch1_q122",
+    "qNum": 122,
+    "question": "Which four labels appear on the breathing system diagram on page 11?",
+    "options": [
+      "Brain, Teeth, Liver, Kidney",
+      "Skull, Ribs, Heart, Stomach",
+      "Nose, Mouth, Windpipe, Lungs",
+      "Root, Stem, Leaf, Flower"
+    ],
+    "answerIndex": 2,
+    "reason": "The p. 11 diagram labels Nose, Mouth, Windpipe, and Lungs."
+  },
+  {
+    "id": "c4_science_ch1_q123",
+    "qNum": 123,
+    "question": "How do the lungs expand and contract during breathing (p. 12; CT Peshawar 2025 #66)?",
+    "options": [
+      "By pushing against the stomach alone",
+      "By pumping red blood out of the nose",
+      "By hardening into bone",
+      "With the help of surrounding muscles"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 12 notes that lungs expand and contract due to muscles (lungs themselves are spongy and non-muscular)."
+  },
+  {
+    "id": "c4_science_ch1_q124",
+    "qNum": 124,
+    "question": "Which bony structure surrounds and protects the lungs?",
+    "options": [
+      "Ribs",
+      "Skull",
+      "Hipbone",
+      "Ankle bones"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 11 states the lungs are surrounded by ribs."
+  },
+  {
+    "id": "c4_science_ch1_q125",
+    "qNum": 125,
+    "question": "Trace the reverse path of exhaled air leaving the lungs:",
+    "options": [
+      "Nose → Lungs → Stomach",
+      "Lungs → Windpipe → Nose/Mouth",
+      "Heart → Blood vessels → Windpipe",
+      "Brain → Skull → Nose"
+    ],
+    "answerIndex": 1,
+    "reason": "Air enters via nose → windpipe → lungs and exits in reverse when lungs contract (p. 11)."
+  },
+  {
+    "id": "c4_science_ch1_q126",
+    "qNum": 126,
+    "question": "Which organ is made up of air-carrying tubes and tiny sacs for gas exchange? (ETEA PET Ex- FATA 2021 #98)",
+    "options": [
+      "Brain",
+      "Stomach",
+      "Lungs",
+      "Heart"
+    ],
+    "answerIndex": 2,
+    "reason": "Lungs consist of air-carrying tubes and tiny sacs where oxygen exchange occurs (p. 11; PET 2021 #98)."
+  },
+  {
+    "id": "c4_science_ch1_q127",
+    "qNum": 127,
+    "question": "Which organ works continuously like a pump throughout life to circulate blood through blood vessels?",
+    "options": [
+      "Lungs",
+      "Brain",
+      "Stomach",
+      "Heart"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 12: The heart works continuously like a pump and circulates blood all over the body through blood vessels."
+  },
+  {
+    "id": "c4_science_ch1_q128",
+    "qNum": 128,
+    "question": "Where is the sac-like stomach located in the human body?",
+    "options": [
+      "On the left side below the heart",
+      "Inside the skull",
+      "Inside the arm bones",
+      "Above the windpipe"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 12: Stomach is a sac-like organ present on the left side below the heart."
+  },
+  {
+    "id": "c4_science_ch1_q129",
+    "qNum": 129,
+    "question": "How does the stomach digest food according to page 12?",
+    "options": [
+      "It exchanges oxygen with air",
+      "Its muscles move the food and its digestive juice digests the food",
+      "It pumps blood through vessels",
+      "It presses leaves for three days"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 12: Stomach secretes digestive juice; stomach muscles move food and digestive juice digests it."
+  },
+  {
+    "id": "c4_science_ch1_q130",
+    "qNum": 130,
+    "question": "Page 12 describes the stomach as the 'biggest part of digestive track'. What is the scientific note on this textbook line?",
+    "options": [
+      "It is completely identical to the lungs",
+      "The stomach has 206 bones",
+      "'Track' is a typo for 'tract', and while the stomach is the widest J-shaped sac, the small intestine is actually the longest part",
+      "The stomach is located inside the skull"
+    ],
+    "answerIndex": 2,
+    "reason": "Flagged : p. 12 prints 'biggest part of digestive track'; scientifically 'tract' and small intestine is longest."
+  },
+  {
+    "id": "c4_science_ch1_q131",
+    "qNum": 131,
+    "question": "Through which tubes does the heart circulate blood all over the body?",
+    "options": [
+      "Windpipe",
+      "Joints",
+      "Leaf veins",
+      "Blood vessels"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 12: The heart circulates blood all over the body through blood vessels."
+  },
+  {
+    "id": "c4_science_ch1_q132",
+    "qNum": 132,
+    "question": "How does the heart pump blood continuously throughout life?",
+    "options": [
+      "By heart muscles contracting and relaxing",
+      "By bone marrow pushing air",
+      "By teeth grinding blood",
+      "By the skull expanding"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 12: Heart muscles contract and relax continuously to pump blood."
+  },
+  {
+    "id": "c4_science_ch1_q133",
+    "qNum": 133,
+    "question": "Both the heart and lungs are surrounded by ribs (pp. 11–12), whereas the stomach lies:",
+    "options": [
+      "Inside the skull",
+      "On the left side below the heart",
+      "Inside the leg bones",
+      "Above the nose"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 12 specifies the stomach is on the left side below the heart."
+  },
+  {
+    "id": "c4_science_ch1_q134",
+    "qNum": 134,
+    "question": "What colour are human muscles (like the meat of a cow, goat, or hen on p. 12)?",
+    "options": [
+      "Green or yellow",
+      "Blue or black",
+      "Pink or red",
+      "Transparent white"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 12 states muscles are soft and pink or red in colour."
+  },
+  {
+    "id": "c4_science_ch1_q135",
+    "qNum": 135,
+    "question": "Which pair of properties correctly describes muscles on page 12?",
+    "options": [
+      "Hard and white",
+      "Green and woody",
+      "Hollow and brittle",
+      "Soft and pink or red"
+    ],
+    "answerIndex": 3,
+    "reason": "Muscles cover and attach to bones and are soft and pink or red in colour (p. 12)."
+  },
+  {
+    "id": "c4_science_ch1_q136",
+    "qNum": 136,
+    "question": "Which organ sits within the skull, controls all functions of the body, collects information, and decides responses?",
+    "options": [
+      "Brain",
+      "Heart",
+      "Stomach",
+      "Lungs"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 13: The brain is the most important part, present within the skull, controlling all functions and decisions."
+  },
+  {
+    "id": "c4_science_ch1_q137",
+    "qNum": 137,
+    "question": "How many muscles are needed when we smile? (ETEA PST Hazara 2025 #93)",
+    "options": [
+      "3",
+      "14",
+      "7",
+      "25"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 13 Interesting Information & PST Hazara 2025 #93: 14 muscles are needed to smile."
+  },
+  {
+    "id": "c4_science_ch1_q138",
+    "qNum": 138,
+    "question": "Almost how many muscles are present in the human body? (ETEA PST Bannu 2025 #30; PET 2022 #22)",
+    "options": [
+      "206",
+      "360",
+      "600",
+      "1230"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 13 Interesting Information: Almost 600 muscles are present in a human body."
+  },
+  {
+    "id": "c4_science_ch1_q139",
+    "qNum": 139,
+    "question": "Almost half of the human body weight is due to which one of the following? (ETEA CT Bannu 2025 #85)",
+    "options": [
+      "Bones",
+      "Lungs",
+      "Teeth",
+      "Muscles"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 13 Interesting Information & CT Bannu 2025 #85: Almost half of the body weight is due to muscles."
+  },
+  {
+    "id": "c4_science_ch1_q140",
+    "qNum": 140,
+    "question": "How do skeletal muscles work to move bones at a joint (p. 13 Do you know?)?",
+    "options": [
+      "They work in pairs — when one muscle contracts, the other relaxes",
+      "They work alone by pushing bones",
+      "Both muscles harden into bone",
+      "They dissolve the joint"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 13 'Do you know?': Muscles work in pairs; when one contracts, the other relaxes, pulling bones at joints."
+  },
+  {
+    "id": "c4_science_ch1_q141",
+    "qNum": 141,
+    "question": "Which three joints are given as examples on page 13 where bones are connected and moved by muscles?",
+    "options": [
+      "Skull, teeth, and ribs",
+      "Elbow, wrist, and knee",
+      "Lungs, heart, and stomach",
+      "Nose, ear, and tongue"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 13 'Do you know?' names elbow, wrist, and knee as example joints."
+  },
+  {
+    "id": "c4_science_ch1_q142",
+    "qNum": 142,
+    "question": "Which of the following body actions does NOT involve muscles?",
+    "options": [
+      "Heart pumping blood",
+      "Food moving through the digestive system",
+      "Teeth growing hard enamel from sunlight",
+      "Lungs expanding and contracting"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 12 explicitly states muscles help move limbs, pump blood, move food in digestion, and expand/contract lungs."
+  },
+  {
+    "id": "c4_science_ch1_q143",
+    "qNum": 143,
+    "question": "Just as the brain controls all functions of the human body, which organelle controls the activities of a cell? (ETEA PST 2022 #79)",
+    "options": [
+      "Ribosomes",
+      "Cytoplasm",
+      "Mitochondria",
+      "Nucleus"
+    ],
+    "answerIndex": 3,
+    "reason": "Brain controls the body just as the nucleus controls cell activities (p. 13; PST 2022 #79)."
+  },
+  {
+    "id": "c4_science_ch1_q144",
+    "qNum": 144,
+    "question": "When you bend your arm upward at the elbow (p. 13 'Working of muscles'), what happens to the paired muscles?",
+    "options": [
+      "One muscle contracts and pulls the bone while the opposite muscle relaxes",
+      "Both muscles relax completely",
+      "The elbow bone disappears",
+      "Both muscles detach from the bone"
+    ],
+    "answerIndex": 0,
+    "reason": "Antagonistic muscle pairs move the forearm at the elbow joint by one contracting while the other relaxes (p. 13)."
+  },
+  {
+    "id": "c4_science_ch1_q145",
+    "qNum": 145,
+    "question": "The place where two or more bones are connected is called a:",
+    "options": [
+      "Marrow",
+      "Joint",
+      "Vein",
+      "Lamina"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 13 'Do you know?' defines a joint as the place where bones are connected."
+  },
+  {
+    "id": "c4_science_ch1_q146",
+    "qNum": 146,
+    "question": "Which structure covers, attaches to, and gives support and movement to bones? (ETEA PET 2022 #23)",
+    "options": [
+      "Windpipe",
+      "Blood vessels",
+      "Muscles",
+      "Digestive juice"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 12 & PET 2022 #23: Bones are attached to and covered/supported by muscles."
+  },
+  {
+    "id": "c4_science_ch1_q147",
+    "qNum": 147,
+    "question": "Which pair of human body numbers from Chapter 1 is CORRECT?",
+    "options": [
+      "206 muscles and 600 bones",
+      "32 bones and 14 teeth",
+      "14 bones and 206 smile muscles",
+      "206 bones and ~600 muscles"
+    ],
+    "answerIndex": 3,
+    "reason": "Human skeleton has 206 bones (p. 11); human body has almost 600 muscles (p. 13)."
+  },
+  {
+    "id": "c4_science_ch1_q148",
+    "qNum": 148,
+    "question": "In Activity 1.8, a white Petunia plant is placed overnight in water mixed with red ink. What do you observe?",
+    "options": [
+      "The white flower turns pink/red and the cut stem shows red colour inside",
+      "The roots turn green and fall off",
+      "The water freezes into ice",
+      "The leaves turn into seeds"
+    ],
+    "answerIndex": 0,
+    "reason": "Red-ink water travels upward through the stem into the white Petunia flower, tinting it pink/red (p. 14)."
+  },
+  {
+    "id": "c4_science_ch1_q149",
+    "qNum": 149,
+    "question": "What does Activity 1.8 (white Petunia in red-ink water, p. 14) prove about the stem?",
+    "options": [
+      "The stem makes food by photosynthesis",
+      "The stem transports water from roots to leaves and flowers",
+      "The stem produces seeds",
+      "The stem absorbs oxygen from soil"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 1.8 is titled 'Transportation of water from roots to leaves' and demonstrates stem transport (p. 14)."
+  },
+  {
+    "id": "c4_science_ch1_q150",
+    "qNum": 150,
+    "question": "Which list names the five important parts of a flowering plant stated on pages 13 and 16?",
+    "options": [
+      "Skull, ribs, heart, lungs, brain",
+      "Midrib, vein, petiole, lamina, ink",
+      "Root, stem, leaf, flower, seed",
+      "Moss, fern, pine, juniper, thuja"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 13 & 16 (Key Point 9): Root, stem, leaf, flower, and seed."
+  },
+  {
+    "id": "c4_science_ch1_q151",
+    "qNum": 151,
+    "question": "What are the two main functions of a plant's root (pp. 14, 16)?",
+    "options": [
+      "Make food and attract insects",
+      "Pump blood and exchange oxygen",
+      "Produce fruits and seeds",
+      "Anchor the plant in soil and absorb water and minerals"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 14 & Key Point 10: Roots anchor plants in soil and absorb water and minerals."
+  },
+  {
+    "id": "c4_science_ch1_q152",
+    "qNum": 152,
+    "question": "What are the main functions of a plant's stem (pp. 14, 16)?",
+    "options": [
+      "Support the plant and transport water, minerals, and food",
+      "Anchor the plant underground only",
+      "Produce seeds inside petals",
+      "Absorb minerals directly from air"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 14 & Key Point 11: The stem supports the plant and transports water, minerals, and food."
+  },
+  {
+    "id": "c4_science_ch1_q153",
+    "qNum": 153,
+    "question": "In Activity 1.8, why are TWO glasses used — one with plain water and one with red-ink water?",
+    "options": [
+      "To waste extra water",
+      "To compare the control plant (unchanged white flower & stem) with the red-ink plant",
+      "Because Petunia cannot survive in plain water",
+      "To grow two different fruits"
+    ],
+    "answerIndex": 1,
+    "reason": "Cutting both stems and comparing them confirms the red colour came from water transported up the stem (p. 14)."
+  },
+  {
+    "id": "c4_science_ch1_q154",
+    "qNum": 154,
+    "question": "Which six labels appear on the 'A Flowering Plant' diagram on page 14?",
+    "options": [
+      "Pine, moss, fern, rose, apple, guava",
+      "Midrib, vein, petiole, lamina, root, soil",
+      "Flower, leaf, fruit, stem, seed, root",
+      "Skull, ribs, arm, leg, hand, ankle"
+    ],
+    "answerIndex": 2,
+    "reason": "The p. 14 flowering plant figure labels flower, leaf, fruit, stem, seed, and root."
+  },
+  {
+    "id": "c4_science_ch1_q155",
+    "qNum": 155,
+    "question": "Which specific white-flowered plant is suggested as an example in Activity 1.8 on page 14?",
+    "options": [
+      "Sunflower",
+      "Juniper",
+      "Mustard",
+      "Petunia"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 1.8 (p. 14) specifically names Petunia as an example soft plant with white flowers."
+  },
+  {
+    "id": "c4_science_ch1_q156",
+    "qNum": 156,
+    "question": "Which part of a flowering plant usually grows underground while another usually grows above ground with branches and leaves?",
+    "options": [
+      "Root underground; stem above ground",
+      "Stem underground; root above ground",
+      "Flower underground; seed above ground",
+      "Leaf underground; fruit above ground"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 14 states roots are usually underground and stems are usually above ground with branches and leaves."
+  },
+  {
+    "id": "c4_science_ch1_q157",
+    "qNum": 157,
+    "question": "If a plant's roots are completely cut off, which two problems happen immediately?",
+    "options": [
+      "It turns into an animal and starts walking",
+      "It loses anchorage in soil and cannot absorb water and minerals",
+      "Its flowers turn into bones",
+      "Its leaves stop being green instantly"
+    ],
+    "answerIndex": 1,
+    "reason": "Roots anchor the plant in soil and absorb water and minerals (p. 14)."
+  },
+  {
+    "id": "c4_science_ch1_q158",
+    "qNum": 158,
+    "question": "In Activity 1.10, how does a tiny plant form from a sown seed before it has leaves to make food?",
+    "options": [
+      "The flower feeds it from afar",
+      "The soil turns into leaves overnight",
+      "The seed uses food stored inside it to germinate",
+      "It does not need any food"
+    ],
+    "answerIndex": 2,
+    "reason": "Seeds contain stored food that nourishes the baby plant until it germinates and forms leaves (p. 15)."
+  },
+  {
+    "id": "c4_science_ch1_q159",
+    "qNum": 159,
+    "question": "Many plants produce fruits:",
+    "options": [
+      "to protect seeds.",
+      "to produce food for the seeds.",
+      "to store water for the seed germination.",
+      "to stop seeds from dispersal."
+    ],
+    "answerIndex": 0,
+    "reason": "Exact Exercise Q1.ii (p. 17): Many plants produce fruits to protect seeds."
+  },
+  {
+    "id": "c4_science_ch1_q160",
+    "qNum": 160,
+    "question": "In Activity 1.9, for how many days is a leaf pressed between newspapers under a heavy book before pasting it into a scrapbook?",
+    "options": [
+      "One day",
+      "Fourteen days",
+      "Seven days",
+      "Three days"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 1.9 (p. 14) instructs pressing the leaf between newspapers under a heavy book for three days."
+  },
+  {
+    "id": "c4_science_ch1_q161",
+    "qNum": 161,
+    "question": "Which part of a flower ripens into a fruit?",
+    "options": [
+      "The area surrounding the seed within the flower",
+      "The petiole",
+      "The underground root",
+      "The midrib of a leaf"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 15: The area surrounding the seed within the flower ripens into a fruit."
+  },
+  {
+    "id": "c4_science_ch1_q162",
+    "qNum": 162,
+    "question": "Which four parts of a leaf are labelled in the diagram on page 14?",
+    "options": [
+      "Root, stem, flower, seed",
+      "Midrib, vein, petiole, lamina",
+      "Incisor, canine, premolar, molar",
+      "Nose, mouth, windpipe, lung"
+    ],
+    "answerIndex": 1,
+    "reason": "The p. 14 Leaf diagram labels Midrib, Vein, Petiole, and Lamina."
+  },
+  {
+    "id": "c4_science_ch1_q163",
+    "qNum": 163,
+    "question": "What is the most important function of green leaves? (ETEA PST Malakand 2022 #24)",
+    "options": [
+      "To anchor the plant",
+      "To absorb minerals from rocks",
+      "To make food (and produce oxygen)",
+      "To protect the brain"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 15 & Key Point 12 (p. 16): Leaves make food and produce oxygen."
+  },
+  {
+    "id": "c4_science_ch1_q164",
+    "qNum": 164,
+    "question": "In Activity 1.10, after watering sown seeds in soil, how long are students asked to wait to observe tiny plants?",
+    "options": [
+      "One hour",
+      "One month",
+      "One year",
+      "One week"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 1.10 (p. 15): Observe the sown seeds after one week to see tiny plants germinating."
+  },
+  {
+    "id": "c4_science_ch1_q165",
+    "qNum": 165,
+    "question": "Which group contains ONLY one-seed fruits listed on page 15?",
+    "options": [
+      "Mango, apricot, peach",
+      "Watermelon, papaya, guava",
+      "Mango, watermelon, guava",
+      "Papaya, apricot, watermelon"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 15 lists one-seed fruits: mango, apricot, peach; many-seed fruits: watermelon, papaya, guava."
+  },
+  {
+    "id": "c4_science_ch1_q166",
+    "qNum": 166,
+    "question": "Which group contains ONLY many-seed fruits listed on page 15?",
+    "options": [
+      "Mango, apricot, peach",
+      "Watermelon, papaya, guava",
+      "Peach, papaya, apricot",
+      "Mango, guava, peach"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 15 lists watermelon, papaya, and guava as many-seed fruits."
+  },
+  {
+    "id": "c4_science_ch1_q167",
+    "qNum": 167,
+    "question": "When a seed is sown in soil and grows into a new plant, the process is called:",
+    "options": [
+      "Extinction",
+      "Exhalation",
+      "Germination",
+      "Circulation"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 15: When a seed is sown, a new plant germinates from it."
+  },
+  {
+    "id": "c4_science_ch1_q168",
+    "qNum": 168,
+    "question": "Why do many flowering plants have colourful flowers (p. 15 question)?",
+    "options": [
+      "To stop germination",
+      "To hide from sunlight",
+      "To absorb red ink from soil",
+      "To attract insects/pollinators that help in producing fruits and seeds"
+    ],
+    "answerIndex": 3,
+    "reason": "Colourful flowers attract insects/pollinators for reproduction so fruits and seeds form (p. 15)."
+  },
+  {
+    "id": "c4_science_ch1_q169",
+    "qNum": 169,
+    "question": "Activity 1.11 asks what would happen if all plants dried up. Which consequence is hinted in the box?",
+    "options": [
+      "Loss of environment beauty, animal food, oxygen, forests, and rainfall",
+      "Increase in oxygen and rainfall",
+      "Faster germination of seeds",
+      "Growth of more man-made forests"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 1.11 hints: beauty of environment, food for animals, oxygen, forests & rainfall, need of water & oxygen."
+  },
+  {
+    "id": "c4_science_ch1_q170",
+    "qNum": 170,
+    "question": "In the page 14 leaf diagram, the flat broad blade of the leaf is called the ______, and the stalk attaching it to the stem is the ______.",
+    "options": [
+      "petiole; lamina",
+      "lamina; petiole",
+      "midrib; seed",
+      "vein; fruit"
+    ],
+    "answerIndex": 1,
+    "reason": "Lamina is the flat green blade; petiole is the leaf stalk (p. 14)."
+  },
+  {
+    "id": "c4_science_ch1_q171",
+    "qNum": 171,
+    "question": "Odd one out — three fruits have many seeds and one has only a single seed:",
+    "options": [
+      "Watermelon",
+      "Papaya",
+      "Apricot",
+      "Guava"
+    ],
+    "answerIndex": 2,
+    "reason": "Apricot (with mango and peach) is a one-seed fruit; watermelon, papaya, and guava have many seeds (p. 15)."
+  },
+  {
+    "id": "c4_science_ch1_q172",
+    "qNum": 172,
+    "question": "Odd one out — three fruits have only one seed and one has many seeds:",
+    "options": [
+      "Mango",
+      "Apricot",
+      "Peach",
+      "Watermelon"
+    ],
+    "answerIndex": 3,
+    "reason": "Watermelon has many seeds; mango, apricot, and peach have one seed (p. 15)."
+  },
+  {
+    "id": "c4_science_ch1_q173",
+    "qNum": 173,
+    "question": "In the page 19 Project ('Pumping of blood by the heart'), how many materials are listed to build the heart model?",
+    "options": [
+      "Seven",
+      "Five",
+      "Three",
+      "Twelve"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 19 lists 7 materials: balloon, red color, jar, water, scissors, tape, and straw (one blue, one pink)."
+  },
+  {
+    "id": "c4_science_ch1_q174",
+    "qNum": 174,
+    "question": "In the page 19 heart-pumping project, how far apart are the two holes made in the stretched balloon covering the jar?",
+    "options": [
+      "About 10 inches apart",
+      "About 1 inch apart",
+      "Touching each other",
+      "At the bottom of the jar"
+    ],
+    "answerIndex": 1,
+    "reason": "Step 4 of p. 19 specifies making two holes approximately 1 inch apart to insert the blue and pink straws."
+  },
+  {
+    "id": "c4_science_ch1_q175",
+    "qNum": 175,
+    "question": "In the page 19 heart model, the opening of which straw is covered with tape before pressing the balloon?",
+    "options": [
+      "Pink straw",
+      "Both straws",
+      "Blue straw",
+      "Neither straw"
+    ],
+    "answerIndex": 2,
+    "reason": "Step 5 (p. 19): Seal around straws with tape and cover the opening of the blue straw with tape."
+  },
+  {
+    "id": "c4_science_ch1_q176",
+    "qNum": 176,
+    "question": "When you push the middle of the balloon between the two straws in the page 19 project, what happens?",
+    "options": [
+      "Air enters through the taped blue straw only",
+      "Water turns blue",
+      "The jar shatters",
+      "Red liquid comes out of the pink straw, demonstrating how the heart pumps blood"
+    ],
+    "answerIndex": 3,
+    "reason": "Steps 6–7 (p. 19): Pushing the balloon forces red liquid out of the pink straw, modelling heart pumping."
+  },
+  {
+    "id": "c4_science_ch1_q177",
+    "qNum": 177,
+    "question": "Which statement accurately summarizes Key Points 10–13 on page 16?",
+    "options": [
+      "Roots anchor & absorb water/minerals; stem transports water/food; leaves make food & O₂; flowers produce seeds",
+      "Roots make food; stems produce seeds; leaves anchor plants",
+      "Flowers absorb soil minerals; roots produce oxygen",
+      "Seeds transport blood; stems make bone marrow"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Points 10–13 (p. 16) assign exact functions to roots, stem, leaves, flowers, and seeds."
+  },
+  {
+    "id": "c4_science_ch1_q178",
+    "qNum": 178,
+    "question": "Which statement is INCORRECT according to the Chapter 1 Key Points?",
+    "options": [
+      "Plants make their own food while animals depend on plants or other animals",
+      "Biodiversity is the number of non-living rocks at a place",
+      "Animals are divided into vertebrates and invertebrates",
+      "Heart circulates blood and brain controls body functions"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 6 defines biodiversity as the number of various types of living things at a particular place (p. 16)."
+  },
+  {
+    "id": "c4_science_ch1_q179",
+    "qNum": 179,
+    "question": "Which pairing of human organ to plant part shows the CLOSEST functional analogy?",
+    "options": [
+      "Skull ↔ Flower (producing seeds)",
+      "Teeth ↔ Root (anchoring in soil)",
+      "Heart + blood vessels ↔ Stem (transporting fluid through the organism)",
+      "Stomach ↔ Petiole (attaching leaf blade)"
+    ],
+    "answerIndex": 2,
+    "reason": "Heart/blood vessels circulate blood throughout the body just as the stem transports water and food through the plant (pp. 12, 14)."
+  }
+]

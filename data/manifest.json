@@ -57,6 +57,18 @@
               "count": 148
             }
           ]
+        },
+        {
+          "id": "science",
+          "name": "Science",
+          "chapters": [
+            {
+              "id": "c4_science_ch1",
+              "title": "Chapter 1: Characteristics and Life Processes of Organisms",
+              "file": "data/class4/science/ch1.json",
+              "count": 179
+            }
+          ]
         }
       ]
     }

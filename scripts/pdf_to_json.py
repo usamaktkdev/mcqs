@@ -216,6 +216,18 @@ def join_wrapped_lines(line_texts: Sequence[str]) -> str:
     return out.strip()
 
 
+def normalize_science_subscripts(text: str) -> str:
+    """Rejoin common chemical subscripts split by PDF extraction (e.g., 'O 2' -> 'O₂', 'CO 2' -> 'CO₂', 'H 2 O' -> 'H₂O')."""
+    if not text:
+        return ""
+    text = re.sub(r"\bH\s*2\s*O\b", "H₂O", text)
+    text = re.sub(r"\bCO\s*2\b", "CO₂", text)
+    text = re.sub(r"\bO\s*2\b", "O₂", text)
+    text = re.sub(r"\bN\s*2\b", "N₂", text)
+    text = re.sub(r"\bH\s*2\b", "H₂", text)
+    return text
+
+
 def clean_question_text(raw: str) -> str:
     text = normalize_whitespace(raw)
     if not text:
@@ -257,6 +269,7 @@ def clean_question_text(raw: str) -> str:
             break
 
     # Tidy spacing before punctuation (keep "..." ellipses and leading decimals like ".5" intact)
+    text = normalize_science_subscripts(text)
     text = re.sub(r"\s+([?,;:])", r"\1", text)
     text = re.sub(r"(?<!\.)\s+\.(?![.\d])", ".", text)
     return text.strip()
@@ -269,7 +282,10 @@ def clean_option_text(raw: str) -> str:
     # Strip any stray bracketed verify/page tag on an option
     text = _BRACKET_META_RE.sub(" ", text)
     text = _PAREN_META_RE.sub(" ", text)
-    return normalize_whitespace(text)
+    text = normalize_whitespace(text)
+    text = normalize_science_subscripts(text)
+    text = re.sub(r"\s+([,;:])", r"\1", text)
+    return text.strip()
 
 
 def clean_reason_text(raw: str) -> str:
@@ -277,7 +293,9 @@ def clean_reason_text(raw: str) -> str:
     text = _BRACKET_META_RE.sub(" ", text)
     text = _VARIANT_CODE_RE.sub(" ", text)
     text = re.sub(r"^(?:[|•·—–\-:]+)\s*", "", text)
-    return normalize_whitespace(text)
+    text = normalize_whitespace(text)
+    text = normalize_science_subscripts(text)
+    return text.strip()
 
 
 # ============================================================================
@@ -418,14 +436,22 @@ _ANSWER_KEY_HEADING_RE = re.compile(
 
 _POST_ANSWER_KEY_HEADING_RE = re.compile(
     r"^\s*(?:(?:section\s*)?(?:\d+|[IVX]+)\s*[\.\):\-–—]\s*)?"
-    r"(?:final\s+audit|audit\s+summary|completeness\s+(?:audit|verification)|summary\s*(?:&|and)\s*audit"
+    r"(?:final\s+(?:[\w&/\-]+\s+){0,4}audit|audit\s+summary|completeness\s+(?:audit|verification)|summary\s*(?:&|and)\s*audit"
     r"|verification\s+summary|quality\s+(?:audit|check)|coverage\s+(?:audit|summary|table)|appendix|verify\s+notes?)\b",
     re.IGNORECASE,
 )
 
-# Primary group banners (C1:, R8 [RULE]:, G1:, T1:, Coverage Item ...) always flush cleanly.
+# Primary group banners (C1:, C2 (pp. 3–4):, C5 :, R8 [RULE]:, G1:, T1:, Coverage Item ...) always flush cleanly.
 _COVERAGE_BANNER_RE = re.compile(
-    r"^(?:[CRGT]\d+(?:\s*\[[^\]]+\])?\s*:|Coverage\s+Item\s+C?\d+\b|Rule\s+\d+\s*:|Topic\s+\d+\s*:)",
+    r"^(?:[CRGT]\d+(?:\s*\([^)]+\))?(?:\s*\[[^\]]+\])?\s*:|Coverage\s+Item\s+C?\d+\b|Rule\s+\d+\s*:|Topic\s+\d+\s*:)",
+    re.IGNORECASE,
+)
+
+# Standalone metadata badge lines placed ABOVE each Q#. in Science/other-subject PDFs:
+# e.g., "[BOOK-ORIG] p. 2, Point to Ponder! (options added) · C1 · B2 · P11-v1"
+# or    "[NEW] p. 13, Brain (Past-Paper Link) · C10 · P8-v11"
+_PRE_QUESTION_META_LINE_RE = re.compile(
+    r"^\[\s*(?:BOOK[^\]]*|RULE|VARIANT|NEW|STANDARD|ORIG[^\]]*|CONCEPT|FACT|DEF(?:INITION)?|GRAMMAR|VOCAB(?:ULARY)?|SLO[^\]]*|ETEA[^\]]*|PAST[^\]]*)\s*\]",
     re.IGNORECASE,
 )
 
@@ -856,19 +882,22 @@ def extract_questions_from_lines(
                 current_words = list(ln.words)
                 continue
 
-            # Coverage/Rule/Topic banners (e.g., "C2: ...", "R12 [STANDARD]: ...") and
-            # combined-chapter section dividers ("Unit 2: ...", "Chapter 3: ...") end the
-            # preceding question cleanly and skip wrapped lines until the next Q#. begins.
+            # Coverage/Rule/Topic banners (e.g., "C2 (pp. 3–4): ...", "R12 [STANDARD]: ..."),
+            # combined-chapter section dividers ("Unit 2: ..."), and pre-question metadata badge lines
+            # ("[BOOK-ORIG] p. 2 ... · C1 · B2 · P11-v1" appearing right before the next Q#.)
+            # end the preceding question cleanly and skip wrapped lines until the next Q#. begins.
             is_primary_banner = bool(ln.x0 < ln.page_width * 0.25 and _COVERAGE_BANNER_RE.match(txt))
-            is_section_banner = False
-            if not is_primary_banner and ln.x0 < ln.page_width * 0.25 and _SECTION_DIVIDER_BANNER_RE.match(txt):
+            is_post_opt_boundary = False
+            if not is_primary_banner and ln.x0 < ln.page_width * 0.25 and (
+                _SECTION_DIVIDER_BANNER_RE.match(txt) or _PRE_QUESTION_META_LINE_RE.match(txt)
+            ):
                 has_opts = any(
                     match_option_marker(w.text, allow_dot=False) is not None
                     for w in split_glued_option_tokens(current_words)
                 )
-                is_section_banner = current_q_num is None or has_opts
+                is_post_opt_boundary = current_q_num is None or has_opts
 
-            if is_primary_banner or is_section_banner:
+            if is_primary_banner or is_post_opt_boundary:
                 if current_q_num is not None:
                     questions.append(parse_single_question_boxes(current_q_num, current_words))
                     current_q_num = None
@@ -974,7 +1003,7 @@ def parse_plain_text_document(full_text: str) -> Tuple[List[RawQuestion], Dict[i
             cur_buf = [stripped]
             continue
         if _COVERAGE_BANNER_RE.match(stripped) or (
-            _SECTION_DIVIDER_BANNER_RE.match(stripped)
+            (_SECTION_DIVIDER_BANNER_RE.match(stripped) or _PRE_QUESTION_META_LINE_RE.match(stripped))
             and (cur_q is None or any(re.search(r"(?:^|\s)\(?[A-D]\)", b) for b in cur_buf))
         ):
             if cur_q is not None:
@@ -1160,7 +1189,9 @@ def parse_answer_key_tables(
                     if _is_q_header(q_val) or _is_key_header(k_val):
                         continue
 
-                    m_q = _Q_CELL_RE.match(q_val)
+                    # Rejoin Q# digits split across lines inside narrow cells (e.g., "Q10 9" -> "Q109")
+                    q_compact = re.sub(r"\s+", "", q_val)
+                    m_q = _Q_CELL_RE.match(q_compact)
                     m_k = _KEY_CELL_RE.match(k_val)
 
                     if m_q and m_k:
@@ -1223,7 +1254,26 @@ def parse_answer_key_word_columns(
     answers: Dict[int, AnswerEntry] = {}
     # Active column X-boundaries: (q_x0, key_x0, key_x1, reason_x0)
     col_bounds: Optional[Tuple[float, float, float, float]] = None
-    last_q: Optional[int] = None
+
+    # Buffered active row so narrow-column wrapped Q# digits (e.g. "Q10" on line 1 + "9" on line 2 -> Q109)
+    # are concatenated BEFORE committing and never overwrite an earlier Q10..Q17 entry.
+    buf_q: Optional[str] = None
+    buf_key: Optional[str] = None
+    buf_reasons: List[str] = []
+
+    def flush_buffered_row() -> None:
+        nonlocal buf_q, buf_key, buf_reasons
+        if buf_q is not None and buf_key is not None:
+            m_q = _Q_CELL_RE.match(re.sub(r"\s+", "", buf_q))
+            m_k = _KEY_CELL_RE.match(buf_key)
+            if m_q and m_k:
+                q_num = int(m_q.group(1))
+                key_letter = m_k.group(1).upper()
+                reason_text = clean_reason_text(join_wrapped_lines(buf_reasons))
+                answers[q_num] = AnswerEntry(q_num=q_num, key_letter=key_letter, reason=reason_text)
+        buf_q = None
+        buf_key = None
+        buf_reasons = []
 
     def extract_header_bounds(ln: LineBox) -> Optional[Tuple[float, float, float, float]]:
         q_w = None
@@ -1269,8 +1319,7 @@ def parse_answer_key_word_columns(
                 new_bounds = extract_header_bounds(ln)
                 if new_bounds is not None:
                     col_bounds = new_bounds
-                    # Preserve last_q across repeated page-break headers so split rows
-                    # (e.g. Q# at bottom of page N, wrapped reason at top of page N+1) attach cleanly.
+                    # Preserve buffered row across repeated page-break headers so split rows attach cleanly.
                 continue
 
             if col_bounds is None:
@@ -1285,22 +1334,22 @@ def parse_answer_key_word_columns(
             key_str = " ".join(key_tokens).strip()
             reason_str = " ".join(reason_tokens).strip()
 
-            m_q = _Q_CELL_RE.match(q_str)
+            m_q = _Q_CELL_RE.match(re.sub(r"\s+", "", q_str))
             m_k = _KEY_CELL_RE.match(key_str)
 
             if m_q and m_k:
-                q_num = int(m_q.group(1))
-                key_letter = m_k.group(1).upper()
-                answers[q_num] = AnswerEntry(
-                    q_num=q_num,
-                    key_letter=key_letter,
-                    reason=clean_reason_text(reason_str),
-                )
-                last_q = q_num
-            elif not q_str and not key_str and reason_str and last_q is not None and last_q in answers:
-                combined = join_wrapped_lines([answers[last_q].reason, clean_reason_text(reason_str)])
-                answers[last_q].reason = combined
+                flush_buffered_row()
+                buf_q = q_str
+                buf_key = key_str
+                buf_reasons = [reason_str] if reason_str else []
+            elif buf_q is not None:
+                # Wrapped trailing digit(s) of a 3- or 4-digit Q# (e.g., "Q10" + "9" -> "Q109")
+                if q_str and re.match(r"^\d+$", q_str) and not key_str:
+                    buf_q = buf_q + q_str
+                if reason_str and not key_str:
+                    buf_reasons.append(reason_str)
 
+    flush_buffered_row()
     return answers
 
 
