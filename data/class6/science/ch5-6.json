@@ -1,0 +1,4734 @@
+[
+  {
+    "id": "c6_science_ch5_6_q1",
+    "qNum": 1,
+    "question": "In Fig. 5.1 (States of Matter), ice, tap water, and steam from a boiling pot represent respectively:",
+    "options": [
+      "Gas, liquid, solid",
+      "Solid, gas, liquid",
+      "Liquid, solid, gas",
+      "Solid, liquid, gas"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 5.1 illustrates ice (solid), tap water (liquid), and steam (gas) (p. 46)."
+  },
+  {
+    "id": "c6_science_ch5_6_q2",
+    "qNum": 2,
+    "question": "Anything that occupies space and has mass is defined as:",
+    "options": [
+      "Temperature",
+      "Energy",
+      "Force",
+      "Matter"
+    ],
+    "answerIndex": 3,
+    "reason": "Matter is anything that occupies space and has mass (p. 46, KP2)."
+  },
+  {
+    "id": "c6_science_ch5_6_q3",
+    "qNum": 3,
+    "question": "According to 'Do You Remember?', the space occupied by an object is called its:",
+    "options": [
+      "Volume",
+      "Mass",
+      "Density",
+      "Weight"
+    ],
+    "answerIndex": 0,
+    "reason": "Volume is the space occupied by an object (p. 46)."
+  },
+  {
+    "id": "c6_science_ch5_6_q4",
+    "qNum": 4,
+    "question": "The amount of substance that makes up an object is known as its:",
+    "options": [
+      "Mass",
+      "Area",
+      "Pressure",
+      "Volume"
+    ],
+    "answerIndex": 0,
+    "reason": "Mass is the amount of substance that makes up an object (p. 46)."
+  },
+  {
+    "id": "c6_science_ch5_6_q5",
+    "qNum": 5,
+    "question": "Matter exists in how many primary states discussed in Unit 5?",
+    "options": [
+      "Five",
+      "Two",
+      "Four",
+      "Three"
+    ],
+    "answerIndex": 3,
+    "reason": "Unit 5 covers three states of matter: solid, liquid, and gas (pp. 46, 57)."
+  },
+  {
+    "id": "c6_science_ch5_6_q6",
+    "qNum": 6,
+    "question": "Which of the following classroom examples is matter even though it is invisible?",
+    "options": [
+      "Light from a bulb",
+      "Air inside the room",
+      "Heat from a heater",
+      "Sound of a bell"
+    ],
+    "answerIndex": 1,
+    "reason": "Invisible air occupies space and has mass, so it is matter (p. 46)."
+  },
+  {
+    "id": "c6_science_ch5_6_q7",
+    "qNum": 7,
+    "question": "All of the following are examples of matter mentioned on p. 46 EXCEPT:",
+    "options": [
+      "Water bottle",
+      "Sunlight",
+      "Invisible air",
+      "Whiteboard"
+    ],
+    "answerIndex": 1,
+    "reason": "Tables, chairs, whiteboard, water bottle, water, and air are matter; sunlight has no mass (p. 46)."
+  },
+  {
+    "id": "c6_science_ch5_6_q8",
+    "qNum": 8,
+    "question": "Two blocks have the exact same size (space occupied), but one is made of iron and the other of wood. They have the same:",
+    "options": [
+      "Volume",
+      "Weight",
+      "Mass",
+      "Attractive force"
+    ],
+    "answerIndex": 0,
+    "reason": "Same space occupied means identical volume, even if their masses differ (p. 46)."
+  },
+  {
+    "id": "c6_science_ch5_6_q9",
+    "qNum": 9,
+    "question": "Which pair of terms is matched correctly?",
+    "options": [
+      "Mass = space occupied; Volume = amount of matter",
+      "Mass = particle speed; Volume = particle mass",
+      "Mass = shape of container; Volume = force of attraction",
+      "Mass = amount of substance; Volume = space occupied"
+    ],
+    "answerIndex": 3,
+    "reason": "Mass is the amount of substance and volume is the space occupied (p. 46)."
+  },
+  {
+    "id": "c6_science_ch5_6_q10",
+    "qNum": 10,
+    "question": "Water is unique in daily life because on Earth it is easily observed in:",
+    "options": [
+      "Liquid state only",
+      "Gas and solid states only",
+      "All three states: ice, liquid water, and steam",
+      "Solid state only"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 5.1 shows water as solid ice, liquid water, and gaseous steam (p. 46)."
+  },
+  {
+    "id": "c6_science_ch5_6_q11",
+    "qNum": 11,
+    "question": "A student claims air is not matter because we cannot see it. The best counter-argument using the definition of matter is that air:",
+    "options": [
+      "Contains only solids",
+      "Has mass and occupies space",
+      "Produces sound",
+      "Is always cold"
+    ],
+    "answerIndex": 1,
+    "reason": "Anything with mass that occupies space is matter, including invisible air (p. 46)."
+  },
+  {
+    "id": "c6_science_ch5_6_q12",
+    "qNum": 12,
+    "question": "Which of the following is NOT one of the three states of matter listed in Key Points?",
+    "options": [
+      "Energy",
+      "Solid",
+      "Liquid",
+      "Gas"
+    ],
+    "answerIndex": 0,
+    "reason": "Solid, liquid, and gas are states of matter; energy is not a state of matter (p. 57)."
+  },
+  {
+    "id": "c6_science_ch5_6_q13",
+    "qNum": 13,
+    "question": "When a brick is placed in a measuring cylinder of water, the water level rises because the brick:",
+    "options": [
+      "Changes into a gas",
+      "Has zero mass",
+      "Creates new water",
+      "Occupies space (has volume)"
+    ],
+    "answerIndex": 3,
+    "reason": "Displacing water shows that solid matter occupies space (volume, p. 46)."
+  },
+  {
+    "id": "c6_science_ch5_6_q14",
+    "qNum": 14,
+    "question": "Which property is shared by solids, liquids, and gases alike?",
+    "options": [
+      "High compressibility",
+      "Definite shape",
+      "Having mass and occupying space",
+      "Definite volume"
+    ],
+    "answerIndex": 2,
+    "reason": "All three states are forms of matter, so all have mass and occupy space (pp. 46, 57)."
+  },
+  {
+    "id": "c6_science_ch5_6_q15",
+    "qNum": 15,
+    "question": "Which statement about the particle theory of matter is true?",
+    "options": [
+      "Arrangement of particles in matter determine the state of matter",
+      "When a solid melts, its particles no longer exist",
+      "A solid object cannot move because its particles are at rest",
+      "Particles in liquids are the farthest apart."
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex.A Q3 (p. 57): Particle arrangement determines whether matter is solid, liquid, or gas."
+  },
+  {
+    "id": "c6_science_ch5_6_q16",
+    "qNum": 16,
+    "question": "In which state of matter are the particles closest together?",
+    "options": [
+      "Solid",
+      "Liquid",
+      "Steam",
+      "Gas"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.E Q4 (p. 59): Solid particles are tightly packed and closest together (p. 47)."
+  },
+  {
+    "id": "c6_science_ch5_6_q17",
+    "qNum": 17,
+    "question": "Which of the following is a core postulate of the Particle Theory of Matter?",
+    "options": [
+      "Particles disappear when matter changes state",
+      "Matter is continuous with no spaces",
+      "Only gases contain moving particles",
+      "All matter is made up of small particles with spaces between them in constant motion"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.F Q1 / §5.2 (p. 46): All matter consists of tiny particles with spaces in constant motion."
+  },
+  {
+    "id": "c6_science_ch5_6_q18",
+    "qNum": 18,
+    "question": "Using the particle theory, a wooden chair keeps its shape because its particles are:",
+    "options": [
+      "Far apart with no attraction",
+      "Tightly packed with very strong forces of attraction",
+      "Sliding freely past each other",
+      "Moving at high speed throughout the room"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.E Q2 / p. 47: Solids have tightly packed particles held by very strong attractive forces."
+  },
+  {
+    "id": "c6_science_ch5_6_q19",
+    "qNum": 19,
+    "question": "Which combination of shape and volume describes a solid?",
+    "options": [
+      "Definite shape and no definite volume",
+      "Definite shape and definite volume",
+      "No definite shape and no definite volume",
+      "No definite shape and definite volume"
+    ],
+    "answerIndex": 1,
+    "reason": "Solids have both a definite shape and a definite volume (pp. 47, 57)."
+  },
+  {
+    "id": "c6_science_ch5_6_q20",
+    "qNum": 20,
+    "question": "How much energy is required to break the forces of attraction between solid particles compared to liquids and gases?",
+    "options": [
+      "More energy",
+      "Same energy as gases",
+      "Zero energy",
+      "Less energy"
+    ],
+    "answerIndex": 0,
+    "reason": "Solids have very strong attractive forces, so more energy is required to break them (p. 47)."
+  },
+  {
+    "id": "c6_science_ch5_6_q21",
+    "qNum": 21,
+    "question": "Why are solids very hard to compress?",
+    "options": [
+      "They have no particles inside",
+      "Their particles repel air",
+      "They have weak attractive forces",
+      "Their particles are already tightly packed with minimal space between them"
+    ],
+    "answerIndex": 3,
+    "reason": "Tightly packed solid particles leave almost no room to squeeze closer (p. 47)."
+  },
+  {
+    "id": "c6_science_ch5_6_q22",
+    "qNum": 22,
+    "question": "According to the particle theory of matter, particles in a solid:",
+    "options": [
+      "Fly freely across the container",
+      "Vanish when cooled",
+      "Vibrate/remain in constant motion in fixed positions",
+      "Are completely motionless"
+    ],
+    "answerIndex": 2,
+    "reason": "All matter particles are in constant motion; solid particles vibrate in fixed positions (pp. 46–47)."
+  },
+  {
+    "id": "c6_science_ch5_6_q23",
+    "qNum": 23,
+    "question": "Which group contains ONLY solid examples listed in Unit 5?",
+    "options": [
+      "Blood, wood, air, milk",
+      "Book, wood, metals, metallic nail",
+      "Oil, mercury, water, milk",
+      "Helium, steam, air, oxygen"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 47 lists book, wood, metals, metallic nail, table, and chair as solids."
+  },
+  {
+    "id": "c6_science_ch5_6_q24",
+    "qNum": 24,
+    "question": "Which statement about the particle theory of matter is FALSE?",
+    "options": [
+      "When a solid melts, its particles cease to exist",
+      "All matter is made of tiny particles",
+      "There are spaces between particles",
+      "Particles are in constant motion"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.A Q3: Melting rearranges particles; it never destroys them."
+  },
+  {
+    "id": "c6_science_ch5_6_q25",
+    "qNum": 25,
+    "question": "Arranging states of matter from SMALLEST space between particles to LARGEST space gives:",
+    "options": [
+      "Liquid → Solid → Gas",
+      "Solid → Gas → Liquid",
+      "Gas → Liquid → Solid",
+      "Solid → Liquid → Gas"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex.E Q4: Spacing increases from solid (tightest) to liquid to gas (farthest)."
+  },
+  {
+    "id": "c6_science_ch5_6_q26",
+    "qNum": 26,
+    "question": "What determines whether a substance is a solid, liquid, or gas at a given temperature?",
+    "options": [
+      "Whether it is visible to the naked eye",
+      "Only its colour",
+      "Arrangement, spacing, and forces of attraction between its particles",
+      "The size of the container only"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex.F Q1: Particle arrangement and attraction determine the state of matter."
+  },
+  {
+    "id": "c6_science_ch5_6_q27",
+    "qNum": 27,
+    "question": "A metal nail cannot be poured into a cup like water because its particles:",
+    "options": [
+      "Are too light",
+      "Cannot slide past one another due to very strong attractive forces",
+      "Are farther apart than water particles",
+      "Have no spaces between them at all"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex.E Q2: Strong forces lock solid particles so solids cannot flow."
+  },
+  {
+    "id": "c6_science_ch5_6_q28",
+    "qNum": 28,
+    "question": "All of the following are properties of solids EXCEPT:",
+    "options": [
+      "Easily compressed",
+      "Definite volume",
+      "Very strong intermolecular forces",
+      "Definite shape"
+    ],
+    "answerIndex": 0,
+    "reason": "Solids are hard to compress, not easily compressed (p. 47)."
+  },
+  {
+    "id": "c6_science_ch5_6_q29",
+    "qNum": 29,
+    "question": "If you move a wooden block from a square box into a round jar, its shape:",
+    "options": [
+      "Turns into a liquid",
+      "Becomes round like the jar",
+      "Expands to fill the jar",
+      "Remains unchanged"
+    ],
+    "answerIndex": 3,
+    "reason": "Solids have a definite shape and do not take the shape of their container (pp. 47, 57)."
+  },
+  {
+    "id": "c6_science_ch5_6_q30",
+    "qNum": 30,
+    "question": "In Fig. 5.2, the particles of a solid are drawn in:",
+    "options": [
+      "Widely scattered random dots",
+      "Loose clusters with large gaps",
+      "A regular, tightly packed arrangement",
+      "Empty space with no particles"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 5.2 shows solid particles tightly packed in a regular arrangement (p. 47)."
+  },
+  {
+    "id": "c6_science_ch5_6_q31",
+    "qNum": 31,
+    "question": "When the same amount of drink is poured from a bottle into a cup and then into a glass (Points to ponder, p. 48), what changes?",
+    "options": [
+      "Only its mass changes",
+      "Only its shape changes; its volume stays the same",
+      "Neither shape nor volume changes",
+      "Both its shape and volume double"
+    ],
+    "answerIndex": 1,
+    "reason": "Points to ponder (p. 48): Liquids take the container's shape while keeping a definite volume."
+  },
+  {
+    "id": "c6_science_ch5_6_q32",
+    "qNum": 32,
+    "question": "Sand can be poured through an hourglass like a liquid, yet sand is actually a:",
+    "options": [
+      "Solid",
+      "Solution",
+      "Liquid",
+      "Gas"
+    ],
+    "answerIndex": 0,
+    "reason": "Points to ponder (p. 48): Each sand grain is a tiny solid; sand can be poured but remains a solid."
+  },
+  {
+    "id": "c6_science_ch5_6_q33",
+    "qNum": 33,
+    "question": "How do particles in a liquid move compared to particles in a solid?",
+    "options": [
+      "They are completely fixed",
+      "They are separated by huge empty spaces",
+      "They move only when frozen",
+      "They continuously move and slide past one another"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.E Q3 / p. 47: Liquid particles are close together and continuously slide onto one another."
+  },
+  {
+    "id": "c6_science_ch5_6_q34",
+    "qNum": 34,
+    "question": "Which statement correctly describes the shape and volume of a liquid?",
+    "options": [
+      "Definite shape, no definite volume",
+      "No definite shape, no definite volume",
+      "No definite shape, definite volume",
+      "Definite shape, definite volume"
+    ],
+    "answerIndex": 2,
+    "reason": "Liquids have no definite shape (take container shape) but have a definite volume (pp. 47, 57)."
+  },
+  {
+    "id": "c6_science_ch5_6_q35",
+    "qNum": 35,
+    "question": "Which group lists ONLY examples of liquids given on p. 48 of Unit 5?",
+    "options": [
+      "Milk, sand, water, oil, chalk",
+      "Oil, mercury, water, milk, blood",
+      "Oil, wood, milk, helium, blood",
+      "Mercury, brick, water, steam, blood"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 48 explicitly gives Oil, Mercury, Water, Milk, and Blood as liquid examples."
+  },
+  {
+    "id": "c6_science_ch5_6_q36",
+    "qNum": 36,
+    "question": "Why can liquids flow easily?",
+    "options": [
+      "Their weaker attractive forces allow particles to slide past one another",
+      "They have zero forces of attraction",
+      "Their particles are locked in a rigid grid",
+      "They have no mass"
+    ],
+    "answerIndex": 0,
+    "reason": "Weaker attractive forces let liquid particles slide over each other, enabling flow (p. 47)."
+  },
+  {
+    "id": "c6_science_ch5_6_q37",
+    "qNum": 37,
+    "question": "Regarding compressibility, liquids are:",
+    "options": [
+      "More compressible than air",
+      "Compressible to zero volume",
+      "As easily compressed as gases",
+      "Not easy to compress, like solids"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 47 notes liquids are close together and 'also not easier to compress like solids'."
+  },
+  {
+    "id": "c6_science_ch5_6_q38",
+    "qNum": 38,
+    "question": "Compared to solids, the energy required to break the forces of attraction between liquid particles is:",
+    "options": [
+      "Unrelated to forces",
+      "More",
+      "Less",
+      "Infinite"
+    ],
+    "answerIndex": 2,
+    "reason": "Liquid attractive forces are weaker than in solids, so less energy is required to break them (p. 47)."
+  },
+  {
+    "id": "c6_science_ch5_6_q39",
+    "qNum": 39,
+    "question": "In a sand castle, sand acts as a solid; in an hourglass, it flows like a liquid; in a dust storm, it moves like a gas. Fundamentally, sand is a:",
+    "options": [
+      "Gas",
+      "Solid",
+      "Liquid",
+      "Mixture of liquids"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Points to ponder (p. 48): Sand is a granular solid."
+  },
+  {
+    "id": "c6_science_ch5_6_q40",
+    "qNum": 40,
+    "question": "Which statement best contrasts particle motion in liquids and gases?",
+    "options": [
+      "Liquid particles slide past each other while staying close; gas particles move rapidly far apart",
+      "Liquid particles are farther apart than gas particles",
+      "Both liquid and gas particles are tightly locked",
+      "Liquid particles are motionless; gas particles vibrate in place"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.E Q3: Liquids slide while close; gases move fast and far apart (pp. 47–49)."
+  },
+  {
+    "id": "c6_science_ch5_6_q41",
+    "qNum": 41,
+    "question": "Which metal is listed among the liquid examples on p. 48?",
+    "options": [
+      "Gold",
+      "Iron",
+      "Copper",
+      "Mercury"
+    ],
+    "answerIndex": 3,
+    "reason": "Mercury is listed as a liquid example on p. 48 (and liquid metal at room temp in Unit 6 p. 64)."
+  },
+  {
+    "id": "c6_science_ch5_6_q42",
+    "qNum": 42,
+    "question": "Which biological fluid is listed as a liquid example on p. 48?",
+    "options": [
+      "Saliva",
+      "Sweat",
+      "Blood",
+      "Bile"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 48 illustrates Oil, Mercury, Water, Milk, and Blood."
+  },
+  {
+    "id": "c6_science_ch5_6_q43",
+    "qNum": 43,
+    "question": "All of the following are true of liquids EXCEPT:",
+    "options": [
+      "They have a definite volume",
+      "They are very easy to compress",
+      "Their particles slide past one another",
+      "They acquire the shape of their container"
+    ],
+    "answerIndex": 1,
+    "reason": "Liquids are hardly compressible because their particles are still close together (p. 47)."
+  },
+  {
+    "id": "c6_science_ch5_6_q44",
+    "qNum": 44,
+    "question": "500 mL of milk is poured from a tall bottle into a wide bowl. Its new volume is:",
+    "options": [
+      "Still 500 mL",
+      "Zero",
+      "Less than 500 mL",
+      "Greater than 500 mL"
+    ],
+    "answerIndex": 0,
+    "reason": "Liquids retain a definite volume even when their shape changes (pp. 47–48, 57)."
+  },
+  {
+    "id": "c6_science_ch5_6_q45",
+    "qNum": 45,
+    "question": "Why does oil spread across a flat pan when poured?",
+    "options": [
+      "Oil is a gas",
+      "Oil loses mass on a pan",
+      "Oil has a definite shape",
+      "Oil particles have weak attraction and slide past one another"
+    ],
+    "answerIndex": 3,
+    "reason": "Liquids flow because particles slide past one another (pp. 47–48)."
+  },
+  {
+    "id": "c6_science_ch5_6_q46",
+    "qNum": 46,
+    "question": "A gas",
+    "options": [
+      "has a definite volume but no definite shape.",
+      "has a definite shape but no definite volume.",
+      "has fast moving particles.",
+      "has a definite volume and shape."
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex.A Q2 (p. 57): Gases have fast-moving particles and neither definite shape nor volume."
+  },
+  {
+    "id": "c6_science_ch5_6_q47",
+    "qNum": 47,
+    "question": "Why does an inflated rubber balloon deflate slowly over a few days even when tied tightly?",
+    "options": [
+      "The balloon absorbs water",
+      "Air turns into solid rubber",
+      "Tiny fast-moving gas particles slowly escape through microscopic pores in the rubber",
+      "Gravity destroys the air particles"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.F Q2 (p. 59): Tiny moving gas particles gradually diffuse/escape through microscopic pores."
+  },
+  {
+    "id": "c6_science_ch5_6_q48",
+    "qNum": 48,
+    "question": "Which combination describes the shape and volume of a gas?",
+    "options": [
+      "No definite shape, no definite volume",
+      "Definite shape, definite volume",
+      "No definite shape, definite volume",
+      "Definite shape, no definite volume"
+    ],
+    "answerIndex": 0,
+    "reason": "Gases have neither definite shape nor definite volume (pp. 48–49, 57)."
+  },
+  {
+    "id": "c6_science_ch5_6_q49",
+    "qNum": 49,
+    "question": "When continuously moving gas particles strike the inner surface of a container, they exert:",
+    "options": [
+      "Gravity",
+      "Friction only",
+      "Magnetism",
+      "Pressure"
+    ],
+    "answerIndex": 3,
+    "reason": "Gas particles striking the container surface exert pressure on it (p. 48)."
+  },
+  {
+    "id": "c6_science_ch5_6_q50",
+    "qNum": 50,
+    "question": "Why can gases be easily compressed?",
+    "options": [
+      "Their particles do not move",
+      "Their particles are tightly packed",
+      "Their particles are far away from each other with large empty spaces",
+      "They have strong attractive forces"
+    ],
+    "answerIndex": 2,
+    "reason": "Large spaces between gas particles allow them to be pushed much closer together (p. 48)."
+  },
+  {
+    "id": "c6_science_ch5_6_q51",
+    "qNum": 51,
+    "question": "Which one of the following is NOT a characteristic of gases?",
+    "options": [
+      "They adopt the shape of the container",
+      "Gas molecules move in a straight line without colliding",
+      "They move continuously",
+      "Less energy is required to break force of attraction between gas molecules"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA PST 2025 #24 / U5 pp. 48–49: Gas particles move continuously and collide randomly, not in unbroken straight lines."
+  },
+  {
+    "id": "c6_science_ch5_6_q52",
+    "qNum": 52,
+    "question": "Why does pumping extra air into a basketball make it bounce properly (Do You Know?, p. 49)?",
+    "options": [
+      "More air particles strike the inner walls, increasing internal air pressure",
+      "Air makes the ball heavier like iron",
+      "The rubber shrinks",
+      "Air freezes inside the ball"
+    ],
+    "answerIndex": 0,
+    "reason": "Do You Know? (p. 49): Added air particles exert pressure on the inner wall for proper bounce."
+  },
+  {
+    "id": "c6_science_ch5_6_q53",
+    "qNum": 53,
+    "question": "Which statement is TRUE about a gas?",
+    "options": [
+      "Its particles are closer than in a solid",
+      "It keeps a fixed volume in any container",
+      "It keeps a fixed shape",
+      "It expands to fill the entire shape and volume of its container"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex.A Q2: Gases take both the shape and volume of any container (pp. 48–49, 57)."
+  },
+  {
+    "id": "c6_science_ch5_6_q54",
+    "qNum": 54,
+    "question": "When you blow air from your lungs into a flexible balloon (Do You Know?, p. 49), the balloon expands because:",
+    "options": [
+      "Air particles shrink inside the balloon",
+      "Rubber melts on contact with breath",
+      "Air particles exert outward pressure against the flexible walls",
+      "Air has a definite solid shape"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex.F Q2 / p. 49: Moving air particles push outward on flexible balloon walls."
+  },
+  {
+    "id": "c6_science_ch5_6_q55",
+    "qNum": 55,
+    "question": "Which noble gas element (atomic mass 4.0026) is shown in the gas illustration on p. 48–49?",
+    "options": [
+      "Neon (Ne)",
+      "Helium (He)",
+      "Oxygen (O)",
+      "Hydrogen (H)"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 48–49 gas illustration labels He 4.0026 (Helium)."
+  },
+  {
+    "id": "c6_science_ch5_6_q56",
+    "qNum": 56,
+    "question": "Compared to solids and liquids, the force of attraction between gas particles is:",
+    "options": [
+      "Weakest (very small)",
+      "Magnetic",
+      "Strongest",
+      "Equal to solids"
+    ],
+    "answerIndex": 0,
+    "reason": "Gas particles are far apart with minimal attractive forces, requiring less energy to break (p. 49)."
+  },
+  {
+    "id": "c6_science_ch5_6_q57",
+    "qNum": 57,
+    "question": "If 1 litre of helium gas is transferred from a 1-litre cylinder into an empty 5-litre tank, the gas will occupy:",
+    "options": [
+      "1 litre at the bottom",
+      "2.5 litres",
+      "0.5 litres",
+      "The entire 5-litre tank"
+    ],
+    "answerIndex": 3,
+    "reason": "Gases have no definite volume and expand to fill the entire container (pp. 48–49, 57)."
+  },
+  {
+    "id": "c6_science_ch5_6_q58",
+    "qNum": 58,
+    "question": "Both liquids and gases are called fluids because they:",
+    "options": [
+      "Have definite volume",
+      "Are impossible to compress",
+      "Can flow easily and take the shape of their container",
+      "Are always invisible"
+    ],
+    "answerIndex": 2,
+    "reason": "SLO3–4 (pp. 45, 47–48): Liquids and gases flow easily and take container shapes."
+  },
+  {
+    "id": "c6_science_ch5_6_q59",
+    "qNum": 59,
+    "question": "Why can cooking gas (LPG) be stored in large quantities inside a small metal cylinder?",
+    "options": [
+      "Metal cylinders absorb gas",
+      "Gases have large spaces between particles and can be easily compressed",
+      "Gases have no mass",
+      "Gas particles are tightly packed naturally"
+    ],
+    "answerIndex": 1,
+    "reason": "High compressibility of gases lets large amounts fit into small cylinders (p. 48)."
+  },
+  {
+    "id": "c6_science_ch5_6_q60",
+    "qNum": 60,
+    "question": "In Fig. 5.4, gas particles are shown:",
+    "options": [
+      "Far apart moving in all directions",
+      "Tightly packed in neat rows",
+      "Close together touching each other",
+      "Stuck only to the bottom"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 5.4 depicts gas particles far apart and moving rapidly in all directions (p. 48)."
+  },
+  {
+    "id": "c6_science_ch5_6_q61",
+    "qNum": 61,
+    "question": "In Activity 5.1, three syringes are filled with chalk powder, water, and air, and their nozzles are closed with corks. Which syringe plunger pushes in easily?",
+    "options": [
+      "Water syringe",
+      "All three equally",
+      "Chalk powder syringe",
+      "Air syringe"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 5.1 (p. 49): Only air (gas) compresses easily; chalk powder and water resist."
+  },
+  {
+    "id": "c6_science_ch5_6_q62",
+    "qNum": 62,
+    "question": "In Activity 5.1, why is the syringe nozzle sealed with a cork before pressing the plunger?",
+    "options": [
+      "To dissolve the chalk",
+      "To heat the substance",
+      "To prevent the substance from escaping so compressibility can be tested",
+      "To freeze the water"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 5.1 (p. 49): Closing the nozzle traps the sample to test compression."
+  },
+  {
+    "id": "c6_science_ch5_6_q63",
+    "qNum": 63,
+    "question": "In 1827, which scientist observed the movement of pollen grains in water under a microscope?",
+    "options": [
+      "Robert Hooke",
+      "Robert Brown",
+      "Zacharias Janssen",
+      "Robert Whittaker"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA CT Mardan 2025 #7 / U5 p. 49: Botanist Robert Brown observed pollen grains in 1827."
+  },
+  {
+    "id": "c6_science_ch5_6_q64",
+    "qNum": 64,
+    "question": "In Brownian motion, particles move in a:",
+    "options": [
+      "Zigzag pattern",
+      "Straight vertical line",
+      "Square grid",
+      "Circular orbit"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA PET CBT 2025 C6 / U5 p. 49: Brownian motion follows a random zigzag pattern."
+  },
+  {
+    "id": "c6_science_ch5_6_q65",
+    "qNum": 65,
+    "question": "The continuous random movement of particles in both gases and liquids is called:",
+    "options": [
+      "Condensation",
+      "Evaporation",
+      "Sublimation",
+      "Brownian motion"
+    ],
+    "answerIndex": 3,
+    "reason": "Interesting Facts (p. 49): Continuous particle movement in gases and liquids is Brownian motion."
+  },
+  {
+    "id": "c6_science_ch5_6_q66",
+    "qNum": 66,
+    "question": "In which year did botanist Robert Brown observe the movement of pollen grains in water?",
+    "options": [
+      "1665",
+      "1869",
+      "1827",
+      "1905"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 49: Robert Brown made his observation in 1827."
+  },
+  {
+    "id": "c6_science_ch5_6_q67",
+    "qNum": 67,
+    "question": "What scientific theory is directly supported by the zigzag pattern of Brownian motion?",
+    "options": [
+      "Plate tectonics",
+      "Particle theory of matter",
+      "Cell division",
+      "Theory of gravity"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 49: The zigzag pattern of Brownian motion supports the particle theory of matter."
+  },
+  {
+    "id": "c6_science_ch5_6_q68",
+    "qNum": 68,
+    "question": "In Activity 5.1, the syringe filled with chalk powder represents a solid, the water syringe represents a liquid, and the air syringe represents a:",
+    "options": [
+      "Gas",
+      "Solution",
+      "Plasma",
+      "Compound"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Activity 5.1 (p. 49): Chalk = solid, water = liquid, air = gas."
+  },
+  {
+    "id": "c6_science_ch5_6_q69",
+    "qNum": 69,
+    "question": "When you press the plunger of an air-filled sealed syringe, the air volume decreases because:",
+    "options": [
+      "Air particles are destroyed",
+      "Air turns into chalk",
+      "The syringe stretches",
+      "Air particles are forced closer into the empty spaces between them"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Activity 5.1 (p. 49): Compression reduces the empty space between gas particles."
+  },
+  {
+    "id": "c6_science_ch5_6_q70",
+    "qNum": 70,
+    "question": "What profession was Robert Brown, after whom Brownian motion is named?",
+    "options": [
+      "Geologist",
+      "Engineer",
+      "Botanist",
+      "Astronomer"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 49 identifies Robert Brown as a Botanist."
+  },
+  {
+    "id": "c6_science_ch5_6_q71",
+    "qNum": 71,
+    "question": "What tiny biological specimens did Robert Brown observe suspended in water under a microscope?",
+    "options": [
+      "Starch crystals",
+      "Pollen grains",
+      "Red blood cells",
+      "Bacterial spores"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 49: Robert Brown observed pollen grains suspended in water."
+  },
+  {
+    "id": "c6_science_ch5_6_q72",
+    "qNum": 72,
+    "question": "Why do pollen grains jiggle in a zigzag pattern in still water?",
+    "options": [
+      "Invisible, constantly moving water particles collide with them from all sides",
+      "Pollen grains are alive and swimming",
+      "Gravity pulls them sideways",
+      "Light pushes them in circles"
+    ],
+    "answerIndex": 0,
+    "reason": "Brownian motion is caused by random collisions with moving fluid particles (p. 49)."
+  },
+  {
+    "id": "c6_science_ch5_6_q73",
+    "qNum": 73,
+    "question": "Brownian motion is observed in which states of matter?",
+    "options": [
+      "Solids and liquids",
+      "Solids and gases",
+      "Solids only",
+      "Liquids and gases"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 49: Continuous movement of particles in both gases and liquids is Brownian motion."
+  },
+  {
+    "id": "c6_science_ch5_6_q74",
+    "qNum": 74,
+    "question": "Which of the following is NOT listed in SLO 5 as daily-life evidence for the existence of particles?",
+    "options": [
+      "Dissolving sugar in water",
+      "Adding air to expand a basketball",
+      "Magnetizing an iron bar",
+      "Compressing air in a syringe"
+    ],
+    "answerIndex": 2,
+    "reason": "SLO 5 (p. 45) lists basketball air, syringe compression, dissolving sugar, and evaporating salt water."
+  },
+  {
+    "id": "c6_science_ch5_6_q75",
+    "qNum": 75,
+    "question": "Which instrument did Robert Brown use in 1827 to observe pollen grains in water?",
+    "options": [
+      "Telescope",
+      "Microscope",
+      "Thermometer",
+      "Barometer"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 49: Robert Brown observed pollen grains under a microscope."
+  },
+  {
+    "id": "c6_science_ch5_6_q76",
+    "qNum": 76,
+    "question": "In Activity 5.2, when sugar is stirred into water, it seems to disappear because:",
+    "options": [
+      "Sugar particles get trapped in the spaces between water particles",
+      "Sugar turns into air",
+      "Water freezes around the sugar",
+      "Sugar particles are destroyed"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 5.2 (p. 50): Sugar particles fit into spaces between water particles."
+  },
+  {
+    "id": "c6_science_ch5_6_q77",
+    "qNum": 77,
+    "question": "In Activity 5.3, spraying air freshener in one corner of a room causes the scent to spread everywhere by:",
+    "options": [
+      "Sublimation",
+      "Freezing",
+      "Condensation",
+      "Diffusion"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 5.3 (p. 51): Air freshener molecules spread evenly through air by diffusion."
+  },
+  {
+    "id": "c6_science_ch5_6_q78",
+    "qNum": 78,
+    "question": "Why does diffusion take place in liquids and gases but NOT in solids (Stop and Check, p. 51)?",
+    "options": [
+      "Solids have no particles",
+      "Solids are always colder than liquids",
+      "Solid particles are tightly packed with strong forces and cannot move freely past each other",
+      "Diffusion requires sunlight"
+    ],
+    "answerIndex": 2,
+    "reason": "Stop and Check (p. 51): Tightly locked solid particles cannot migrate from high to low concentration."
+  },
+  {
+    "id": "c6_science_ch5_6_q79",
+    "qNum": 79,
+    "question": "Dipping a tea bag into a cup of hot water turns the water brown without stirring because of:",
+    "options": [
+      "Freezing of water",
+      "Diffusion of tea particles from high to low concentration",
+      "Sublimation of tea leaves",
+      "Condensation of steam"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.G Q2 & Activity 5.3 (pp. 51, 59): Tea particles diffuse from the bag into surrounding water."
+  },
+  {
+    "id": "c6_science_ch5_6_q80",
+    "qNum": 80,
+    "question": "Diffusion is the phenomenon in which particles move from an area of:",
+    "options": [
+      "High concentration to low concentration",
+      "Cold to hot only",
+      "Low concentration to high concentration",
+      "Solid to solid only"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 50: Diffusion is movement of particles from high concentration to low concentration."
+  },
+  {
+    "id": "c6_science_ch5_6_q81",
+    "qNum": 81,
+    "question": "When a drop of coloured dye is added to water (Fig. 5.5), diffusion continues until the particles reach:",
+    "options": [
+      "Freezing point",
+      "Zero motion",
+      "Sublimation",
+      "Equilibrium (even distribution)"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 5.5 (p. 50): Dye spreads from high to low concentration until evenly distributed (equilibrium)."
+  },
+  {
+    "id": "c6_science_ch5_6_q82",
+    "qNum": 82,
+    "question": "Which one of the following is NOT a chemical change?",
+    "options": [
+      "Milk into curd",
+      "Photosynthesis",
+      "Dissolving sugar in water",
+      "Burning"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA PST #47 / U5 p. 50: Dissolving sugar in water is a physical change (particles occupy spaces)."
+  },
+  {
+    "id": "c6_science_ch5_6_q83",
+    "qNum": 83,
+    "question": "Dissolving sugar in water without a noticeable increase in water level provides evidence that:",
+    "options": [
+      "Water is a solid",
+      "There are spaces between water particles",
+      "Water has no mass",
+      "Sugar has zero volume"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 5.2 (p. 50): Sugar particles slip into spaces between water particles."
+  },
+  {
+    "id": "c6_science_ch5_6_q84",
+    "qNum": 84,
+    "question": "Why does the aroma of cooked food become weaker as you walk farther away from the kitchen?",
+    "options": [
+      "The concentration of diffusing aroma particles decreases with distance",
+      "Food particles turn into solids",
+      "Air stops moving outside the kitchen",
+      "Diffusion only happens downward"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 50: Aroma particles spread out from high concentration near food to lower concentration farther away."
+  },
+  {
+    "id": "c6_science_ch5_6_q85",
+    "qNum": 85,
+    "question": "In the sugar-coated candy part of Activity 5.2, after about 1 minute in room-temperature water, what appears first beneath the coloured sugar coating?",
+    "options": [
+      "Ice crystals",
+      "Gas bubbles only",
+      "A green metal layer",
+      "A white layer and then the brown chocolate underneath"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Activity 5.2 (p. 50): Coloured coating dissolves in a circular pattern, exposing white layer then brown chocolate."
+  },
+  {
+    "id": "c6_science_ch5_6_q86",
+    "qNum": 86,
+    "question": "Comparing the two parts of Activity 5.3 (air freshener in air vs. tea bag in water), diffusion is generally faster in:",
+    "options": [
+      "Equal speed in solids and gases",
+      "Liquids than in gases",
+      "Gases (air) than in liquids (water)",
+      "Solids than in gases"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Activity 5.3: Gas particles move faster with larger spaces, so diffusion is fastest in gases."
+  },
+  {
+    "id": "c6_science_ch5_6_q87",
+    "qNum": 87,
+    "question": "Diffusion takes place in:",
+    "options": [
+      "Solids only",
+      "Both gases and liquids",
+      "Liquids only",
+      "Gases only"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Stop & Check (pp. 50–51): Diffusion occurs in gases and liquids, not solids."
+  },
+  {
+    "id": "c6_science_ch5_6_q88",
+    "qNum": 88,
+    "question": "A bottle of perfume is opened at the front of a classroom. Students in the back row smell it last because perfume particles:",
+    "options": [
+      "Must diffuse from high concentration at the bottle to low concentration at the back",
+      "Move from low to high concentration",
+      "Require freezing to spread",
+      "Travel only through the floor"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.G Q2: Diffusion spreads scent down the concentration gradient."
+  },
+  {
+    "id": "c6_science_ch5_6_q89",
+    "qNum": 89,
+    "question": "After dissolving sugar in water, how can you confirm the sugar particles are still present even though you cannot see them?",
+    "options": [
+      "They are gone forever",
+      "By freezing the glass",
+      "By shaking the glass harder",
+      "By tasting the sweet water (or evaporating the water to recover sugar)"
+    ],
+    "answerIndex": 3,
+    "reason": "Sugar particles remain intact between water particles (p. 50)."
+  },
+  {
+    "id": "c6_science_ch5_6_q90",
+    "qNum": 90,
+    "question": "Why does a tea bag diffuse colour faster in HOT water than in cold water?",
+    "options": [
+      "Cold water has no spaces",
+      "Hot water turns tea into gas",
+      "Hot water particles have more energy and move faster",
+      "Cold water blocks gravity"
+    ],
+    "answerIndex": 2,
+    "reason": "Added heat increases particle speed, accelerating diffusion (pp. 51, 53)."
+  },
+  {
+    "id": "c6_science_ch5_6_q91",
+    "qNum": 91,
+    "question": "All of the following are examples of diffusion EXCEPT:",
+    "options": [
+      "Tea colour spreading from a tea bag in water",
+      "A wooden block sitting motionless on a desk",
+      "Food aroma travelling from a kitchen",
+      "Perfume scent spreading in a room"
+    ],
+    "answerIndex": 1,
+    "reason": "Diffusion occurs in liquids and gases, not in a solid block (pp. 50–51)."
+  },
+  {
+    "id": "c6_science_ch5_6_q92",
+    "qNum": 92,
+    "question": "What happen when ice cream changes from solid to liquid?",
+    "options": [
+      "Freezing",
+      "Melting",
+      "Burning",
+      "Evaporation"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex.A Q1 (p. 57): Solid to liquid change is melting."
+  },
+  {
+    "id": "c6_science_ch5_6_q93",
+    "qNum": 93,
+    "question": "Butter melts because it (i)_______ heat and an ice cube melts because it (ii)_______ heat.",
+    "options": [
+      "i) absorbs ii) releases",
+      "i) releases ii) absorbs",
+      "i) absorbs ii) also absorbs",
+      "i) releases ii) also releases"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex.A Q5 (p. 58): All melting requires absorbing (gaining) heat."
+  },
+  {
+    "id": "c6_science_ch5_6_q94",
+    "qNum": 94,
+    "question": "In Exercise B (Match the column, p. 58), Melting matches with:",
+    "options": [
+      "Conversion of vapor to liquid",
+      "Conversion of liquid into vapour or gas",
+      "Conversion of solid into a liquid on heating",
+      "Conversion of liquid into solid"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.B a (p. 58): Melting = conversion of solid into a liquid on heating."
+  },
+  {
+    "id": "c6_science_ch5_6_q95",
+    "qNum": 95,
+    "question": "Crossword Clue 2: 'Change of ice into water on heating' is:",
+    "options": [
+      "EVAPORATION",
+      "MELTING",
+      "FREEZING",
+      "CONDENSATION"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.D 2 (p. 59): Change of ice into water on heating = MELTING."
+  },
+  {
+    "id": "c6_science_ch5_6_q96",
+    "qNum": 96,
+    "question": "What happens to atoms/particles of a substance when heat energy is added to it (Ex.E Q5, p. 59)?",
+    "options": [
+      "They gain energy, move faster, and push farther apart",
+      "They stop moving",
+      "They shrink and vanish",
+      "Their attractive forces become stronger"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.E Q5 / pp. 53–54: Added heat makes particles move faster and push apart."
+  },
+  {
+    "id": "c6_science_ch5_6_q97",
+    "qNum": 97,
+    "question": "All physical changes in the state of matter (melting, freezing, evaporation, condensation, sublimation) are:",
+    "options": [
+      "Nuclear changes",
+      "Permanent colour changes",
+      "Irreversible chemical changes",
+      "Reversible physical changes"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 52 (Fig. 5.7): Physical changes in state are reversible changes."
+  },
+  {
+    "id": "c6_science_ch5_6_q98",
+    "qNum": 98,
+    "question": "According to Key Point 7, a change in state of matter depends simply on:",
+    "options": [
+      "Whether the substance is magnetic",
+      "The colour of the container",
+      "How much heat is gained or lost",
+      "The shape of the room"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point 7 (p. 57): State change depends simply on how much heat is gained or lost."
+  },
+  {
+    "id": "c6_science_ch5_6_q99",
+    "qNum": 99,
+    "question": "Which three state changes occur due to HEAT GAIN (adding energy, Fig. 5.6)?",
+    "options": [
+      "Freezing, condensation, melting",
+      "Melting, evaporation, sublimation",
+      "Condensation, freezing, sublimation",
+      "Evaporation, freezing, condensation"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 5.6 (p. 51): Heat gain drives melting, evaporation, and sublimation."
+  },
+  {
+    "id": "c6_science_ch5_6_q100",
+    "qNum": 100,
+    "question": "The process of change of solid state into liquid state by absorption of heat is called:",
+    "options": [
+      "Melting",
+      "Evaporation",
+      "Boiling",
+      "Condensation"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA PST #54 / U5 p. 53: Solid → liquid by absorbing heat is melting."
+  },
+  {
+    "id": "c6_science_ch5_6_q101",
+    "qNum": 101,
+    "question": "On a hot summer day, an ice cream cone turns runny because solid ice cream:",
+    "options": [
+      "Undergoes condensation",
+      "Releases heat to the air",
+      "Freezes further",
+      "Absorbs heat from warmer air, breaking bonds so particles move faster"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex.A Q1 / p. 53: Ice cream absorbs heat from warmer air and melts."
+  },
+  {
+    "id": "c6_science_ch5_6_q102",
+    "qNum": 102,
+    "question": "Both wax in a burning candle and solid chocolate in a warm hand melt because both:",
+    "options": [
+      "Lose heat energy",
+      "Undergo condensation",
+      "Absorb heat energy",
+      "Become gases directly"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex.A Q5: Melting always involves absorbing heat."
+  },
+  {
+    "id": "c6_science_ch5_6_q103",
+    "qNum": 103,
+    "question": "When ice cubes absorb heat from warmer air (Fig. 5.9, p. 53), what happens to the bonds between ice molecules?",
+    "options": [
+      "Molecules disappear",
+      "Bonds break and molecules move faster and push apart",
+      "Molecules freeze solid",
+      "Bonds tighten and molecules lock in place"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex.B a / p. 53: Absorbed heat breaks bonds so molecules move faster and push apart."
+  },
+  {
+    "id": "c6_science_ch5_6_q104",
+    "qNum": 104,
+    "question": "Which pair of state changes are exact opposites of each other?",
+    "options": [
+      "Melting and freezing",
+      "Freezing and evaporation",
+      "Melting and evaporation",
+      "Condensation and sublimation"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.D 2 / p. 52: Melting (solid → liquid) and freezing (liquid → solid) are reverse processes."
+  },
+  {
+    "id": "c6_science_ch5_6_q105",
+    "qNum": 105,
+    "question": "All of the following processes require heat to be ADDED except:",
+    "options": [
+      "Melting",
+      "Evaporation",
+      "Sublimation",
+      "Condensation"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex.E Q5 / p. 51: Condensation occurs on heat loss, not heat gain."
+  },
+  {
+    "id": "c6_science_ch5_6_q106",
+    "qNum": 106,
+    "question": "If you melt an ice cube into water and then place that water back in the freezer to make ice again, this demonstrates that state changes are:",
+    "options": [
+      "Chemical reactions",
+      "Permanent",
+      "Reversible",
+      "Irreversible"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 52 (Fig. 5.7): Solid ↔ liquid changes are reversible physical changes."
+  },
+  {
+    "id": "c6_science_ch5_6_q107",
+    "qNum": 107,
+    "question": "In Exercise B (Match the column, p. 58), Freezing matches with:",
+    "options": [
+      "Conversion of liquid into vapour or gas",
+      "Conversion of liquid into solid",
+      "Conversion of solid into a liquid on heating",
+      "Conversion of vapor to liquid"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.B d (p. 58): Freezing = conversion of liquid into solid."
+  },
+  {
+    "id": "c6_science_ch5_6_q108",
+    "qNum": 108,
+    "question": "Crossword Clue 4: 'Change of substance from liquid to solid state' is:",
+    "options": [
+      "FREEZING",
+      "MELTING",
+      "EVAPORATION",
+      "CONDENSATION"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.D 4 (p. 59): Liquid to solid state = FREEZING."
+  },
+  {
+    "id": "c6_science_ch5_6_q109",
+    "qNum": 109,
+    "question": "In Structured Question G.1, the arrow from Liquid particles back to tightly packed Solid particles represents:",
+    "options": [
+      "Evaporation (heat gain)",
+      "Sublimation (heat gain)",
+      "Melting (heat gain)",
+      "Freezing (heat loss)"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.G Q1 (p. 59): Liquid → Solid arrow represents freezing (heat loss)."
+  },
+  {
+    "id": "c6_science_ch5_6_q110",
+    "qNum": 110,
+    "question": "What happens to the particles of water during freezing?",
+    "options": [
+      "They gain energy and move faster.",
+      "They expand and move apart.",
+      "They lose energy and come closer together.",
+      "They stay the same."
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA PET 2025 #91 / U5 p. 53: During freezing, water particles lose energy and move closer together."
+  },
+  {
+    "id": "c6_science_ch5_6_q111",
+    "qNum": 111,
+    "question": "When liquid water is placed in a freezer (Fig. 5.8, p. 53), heat flows:",
+    "options": [
+      "From the colder freezer air into the water",
+      "From the water to the colder freezer air",
+      "Nowhere; no heat moves",
+      "Only into the plastic tray"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 53: Water loses heat to the colder air in the freezer and freezes into ice."
+  },
+  {
+    "id": "c6_science_ch5_6_q112",
+    "qNum": 112,
+    "question": "Which two state changes occur due to HEAT LOSS (removing energy, Fig. 5.6)?",
+    "options": [
+      "Condensation and freezing",
+      "Sublimation and melting",
+      "Evaporation and sublimation",
+      "Melting and evaporation"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 5.6 (p. 51): Heat loss drives condensation and freezing."
+  },
+  {
+    "id": "c6_science_ch5_6_q113",
+    "qNum": 113,
+    "question": "As liquid particles lose enough heat energy during freezing, they:",
+    "options": [
+      "Diffuse faster",
+      "Fly away as steam",
+      "Break all attractive forces",
+      "Become fixed in place forming a solid"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 53: Particles lose energy, move closer, and become fixed in place as solid ice."
+  },
+  {
+    "id": "c6_science_ch5_6_q114",
+    "qNum": 114,
+    "question": "Molten wax dripping down a candle cools and hardens back into solid wax. This change is:",
+    "options": [
+      "Melting",
+      "Evaporation",
+      "Freezing",
+      "Sublimation"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex.B d: Liquid wax turning into solid wax on cooling is freezing."
+  },
+  {
+    "id": "c6_science_ch5_6_q115",
+    "qNum": 115,
+    "question": "During freezing, the speed of particles in a liquid:",
+    "options": [
+      "Becomes infinite",
+      "Decreases as they lose heat energy",
+      "Turns into light",
+      "Increases rapidly"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex.D 4 / p. 53: Losing heat slows particles down until they lock into a solid."
+  },
+  {
+    "id": "c6_science_ch5_6_q116",
+    "qNum": 116,
+    "question": "In Structured Question G.1, the arrow from tightly packed Solid particles to looser Liquid particles represents:",
+    "options": [
+      "Melting",
+      "Sublimation",
+      "Freezing",
+      "Condensation"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.G Q1: Solid → Liquid arrow represents melting (heat gain)."
+  },
+  {
+    "id": "c6_science_ch5_6_q117",
+    "qNum": 117,
+    "question": "Liquid water in an ice tray turns into ice cubes overnight in a freezer. Compared to the liquid water, the ice particles have:",
+    "options": [
+      "More kinetic energy",
+      "Larger spaces between them like a gas",
+      "No attractive forces",
+      "Less energy and stronger fixed arrangement"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 53: Freezing removes energy so particles lock into fixed solid positions."
+  },
+  {
+    "id": "c6_science_ch5_6_q118",
+    "qNum": 118,
+    "question": "Freezing is classified as a:",
+    "options": [
+      "Nuclear change",
+      "Heat-absorbing change",
+      "Physical and reversible change",
+      "Chemical and irreversible change"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 52–53: Freezing is a reversible physical change driven by heat loss."
+  },
+  {
+    "id": "c6_science_ch5_6_q119",
+    "qNum": 119,
+    "question": "All of the following occur during freezing EXCEPT:",
+    "options": [
+      "Particles become fixed in place",
+      "Particles absorb heat and move faster",
+      "Heat is released to colder surroundings",
+      "Particles slow down"
+    ],
+    "answerIndex": 1,
+    "reason": "Absorbing heat and moving faster describes melting/evaporation, not freezing (p. 53)."
+  },
+  {
+    "id": "c6_science_ch5_6_q120",
+    "qNum": 120,
+    "question": "When liquid jelly mixture is placed in a refrigerator and sets into a firm solid (Activity 5.4, p. 57), it undergoes:",
+    "options": [
+      "Freezing / solidification by heat loss",
+      "Evaporation",
+      "Sublimation",
+      "Boiling"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 5.4 (p. 57): Cooling liquid jelly in the fridge turns it from liquid to solid."
+  },
+  {
+    "id": "c6_science_ch5_6_q121",
+    "qNum": 121,
+    "question": "What happens when a liquid becomes a gas?",
+    "options": [
+      "Particles slow down",
+      "Particles push away each other",
+      "Particles move closer together",
+      "Particles make a pattern"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex.A Q4 (p. 58): When a liquid becomes a gas, particles gain heat and push away from each other."
+  },
+  {
+    "id": "c6_science_ch5_6_q122",
+    "qNum": 122,
+    "question": "In Exercise B (Match the column, p. 58), Evaporation matches with:",
+    "options": [
+      "Conversion of solid into a liquid on heating",
+      "Conversion of liquid into solid",
+      "Conversion of vapor to liquid",
+      "Conversion of liquid into vapour or gas"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.B b (p. 58): Evaporation = conversion of liquid into vapour or gas."
+  },
+  {
+    "id": "c6_science_ch5_6_q123",
+    "qNum": 123,
+    "question": "Crossword Clue 3: 'Change of water into gas on heating' is:",
+    "options": [
+      "CONDENSATION",
+      "EVAPORATION",
+      "FREEZING",
+      "MELTING"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.D 3 (p. 59): Change of water into gas on heating = EVAPORATION."
+  },
+  {
+    "id": "c6_science_ch5_6_q124",
+    "qNum": 124,
+    "question": "According to 'Do You Know?', what percentage of water on Earth is saline (salty)?",
+    "options": [
+      "97%",
+      "50%",
+      "78%",
+      "3%"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 55: 97% of water on Earth is saline (contains high amounts of dissolved salts)."
+  },
+  {
+    "id": "c6_science_ch5_6_q125",
+    "qNum": 125,
+    "question": "In the oldest method of salt harvesting, seawater is collected in salt marshes and salt is extracted by:",
+    "options": [
+      "Condensation of salt",
+      "Freezing the seawater",
+      "Filtration only",
+      "Evaporation of water"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 55: Seawater in salt marshes evaporates, leaving solid salt behind."
+  },
+  {
+    "id": "c6_science_ch5_6_q126",
+    "qNum": 126,
+    "question": "Why are wet clothes hung in a sunny place for quick drying?",
+    "options": [
+      "Sunlight freezes the water",
+      "Sunlight condenses water into cloth",
+      "Heat from the sun gives water particles energy to evaporate faster",
+      "Clothes shrink in sunlight"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 54: Sun's heat speeds up evaporation of liquid water from wet clothes."
+  },
+  {
+    "id": "c6_science_ch5_6_q127",
+    "qNum": 127,
+    "question": "When water is heated in a pot (Fig. 5.10, p. 54), liquid water exits as steam/water vapours because particles:",
+    "options": [
+      "Turn into solid ice",
+      "Gain heat energy, move faster, and push far apart",
+      "Stop colliding",
+      "Lose energy and lock together"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 54: Heated water particles gain energy, move faster, push apart, and escape as gas."
+  },
+  {
+    "id": "c6_science_ch5_6_q128",
+    "qNum": 128,
+    "question": "During evaporation, the space between water particles:",
+    "options": [
+      "Increases greatly as particles push apart",
+      "Becomes zero",
+      "Decreases",
+      "Stays identical to ice"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.A Q4: Liquid → gas causes particles to push far apart."
+  },
+  {
+    "id": "c6_science_ch5_6_q129",
+    "qNum": 129,
+    "question": "Recovering solid salt from salt water by heating (SLO 5 & p. 55) works because:",
+    "options": [
+      "Salt evaporates faster than water",
+      "Both salt and water disappear",
+      "Water freezes into salt",
+      "Water evaporates as a gas while salt remains behind"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex.B b / p. 55: Water evaporates leaving dissolved salt crystals behind."
+  },
+  {
+    "id": "c6_science_ch5_6_q130",
+    "qNum": 130,
+    "question": "Besides sunlight, which other method helps wet clothes dry faster?",
+    "options": [
+      "Putting them in a freezer",
+      "Sealing them in a plastic bag",
+      "Spreading them wide in windy/warm air to increase surface area and airflow",
+      "Folding them tightly in a dark box"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex.D 3 / p. 54: Wind, warmth, and spreading out accelerate evaporation."
+  },
+  {
+    "id": "c6_science_ch5_6_q131",
+    "qNum": 131,
+    "question": "If 97% of Earth's water is saline, approximately what percentage of Earth's water is fresh (non-saline)?",
+    "options": [
+      "97%",
+      "3%",
+      "22%",
+      "50%"
+    ],
+    "answerIndex": 1,
+    "reason": "100% − 97% saline = 3% non-saline/fresh water (p. 55)."
+  },
+  {
+    "id": "c6_science_ch5_6_q132",
+    "qNum": 132,
+    "question": "In traditional salt harvesting, shallow coastal areas where seawater is collected for evaporation are called:",
+    "options": [
+      "Salt marshes",
+      "Glaciers",
+      "Hot springs",
+      "Aquifers"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 55: Seawater is collected in salt marshes for evaporation."
+  },
+  {
+    "id": "c6_science_ch5_6_q133",
+    "qNum": 133,
+    "question": "A puddle of rainwater on a road disappears on a warm, breezy afternoon. This happened due to:",
+    "options": [
+      "Freezing",
+      "Sublimation",
+      "Condensation",
+      "Evaporation"
+    ],
+    "answerIndex": 3,
+    "reason": "Liquid water turning into water vapour on warming is evaporation (p. 54)."
+  },
+  {
+    "id": "c6_science_ch5_6_q134",
+    "qNum": 134,
+    "question": "All of the following increase the rate of evaporation of wet clothes EXCEPT:",
+    "options": [
+      "Spreading clothes wide",
+      "Bright sunlight (heat)",
+      "High cold humidity in a sealed box",
+      "Moving wind/fan"
+    ],
+    "answerIndex": 2,
+    "reason": "Heat, airflow, and wide surface speed evaporation; cold sealed air slows it (p. 54)."
+  },
+  {
+    "id": "c6_science_ch5_6_q135",
+    "qNum": 135,
+    "question": "Evaporation is accompanied by:",
+    "options": [
+      "Heat loss (energy removed)",
+      "Heat gain (energy added)",
+      "No energy change",
+      "Destruction of atoms"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 5.6 & p. 54: Evaporation requires heat gain."
+  },
+  {
+    "id": "c6_science_ch5_6_q136",
+    "qNum": 136,
+    "question": "In Exercise B (Match the column, p. 58), Condensation matches with:",
+    "options": [
+      "Conversion of vapor to liquid",
+      "Conversion of solid into a liquid on heating",
+      "Conversion of liquid into vapour or gas",
+      "Conversion of liquid into solid"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.B c (p. 58): Condensation = conversion of vapor to liquid."
+  },
+  {
+    "id": "c6_science_ch5_6_q137",
+    "qNum": 137,
+    "question": "Crossword Clue 1: 'Change of water vapour into water' is:",
+    "options": [
+      "FREEZING",
+      "EVAPORATION",
+      "MELTING",
+      "CONDENSATION"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.D 1 (p. 59): Change of water vapour into water = CONDENSATION."
+  },
+  {
+    "id": "c6_science_ch5_6_q138",
+    "qNum": 138,
+    "question": "Why does a bathroom mirror fog up with tiny water droplets during a hot shower (Fig. 5.11, p. 54)?",
+    "options": [
+      "Glass melts into water",
+      "Cold water freezes on the mirror",
+      "Hot water vapours hit the colder mirror, lose heat, and condense into liquid droplets",
+      "Soap sublimes onto the mirror"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 54 (Fig. 5.11): Warm water vapour cools on the cold mirror and condenses into droplets."
+  },
+  {
+    "id": "c6_science_ch5_6_q139",
+    "qNum": 139,
+    "question": "When clouds pass through a colder region, they turn into rain or snow. This process is called:",
+    "options": [
+      "Evaporation",
+      "Condensation",
+      "Sublimation",
+      "Transpiration"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA PST #42 / U5 p. 55: Cooling water vapour in clouds turns to droplets via condensation."
+  },
+  {
+    "id": "c6_science_ch5_6_q140",
+    "qNum": 140,
+    "question": "In the 9-step water cycle, what is the FIRST step that starts the cycle from a lake or stream?",
+    "options": [
+      "Liquid water absorbs the sun's heat and evaporates into water vapour",
+      "Salt precipitates",
+      "Water vapours freeze instantly",
+      "Rain falls upward"
+    ],
+    "answerIndex": 0,
+    "reason": "Water cycle Step 1–2 (p. 55): Lake/stream water absorbs sun's heat and evaporates."
+  },
+  {
+    "id": "c6_science_ch5_6_q141",
+    "qNum": 141,
+    "question": "In the water cycle, as water vapour rises higher into the atmosphere, the temperature:",
+    "options": [
+      "Increases",
+      "Stays constant",
+      "Causes sublimation",
+      "Drops, causing vapours to lose heat and condense into droplets"
+    ],
+    "answerIndex": 3,
+    "reason": "Water cycle Steps 4–7 (p. 55): Going up, temperature drops, vapours lose heat and condense."
+  },
+  {
+    "id": "c6_science_ch5_6_q142",
+    "qNum": 142,
+    "question": "During condensation, gas particles:",
+    "options": [
+      "Turn directly into a solid",
+      "Disappear",
+      "Lose heat energy, slow down, and come closer to form a liquid",
+      "Gain energy and push farther apart"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 54: Cooling gas particles lose energy and move closer to form liquid droplets."
+  },
+  {
+    "id": "c6_science_ch5_6_q143",
+    "qNum": 143,
+    "question": "Water droplets forming on the outside of a chilled cold-drink glass on a humid day is an example of:",
+    "options": [
+      "Sublimation",
+      "Condensation",
+      "Evaporation",
+      "Melting"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex.B c: Water vapour in air cools on the cold glass and condenses."
+  },
+  {
+    "id": "c6_science_ch5_6_q144",
+    "qNum": 144,
+    "question": "Which two state changes drive the continuous water cycle described on p. 55?",
+    "options": [
+      "Evaporation and condensation",
+      "Melting and sublimation",
+      "Freezing and sublimation",
+      "Melting and diffusion"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.D 1 / p. 55: Evaporation (sun's heat) and condensation (cooling aloft) drive the water cycle."
+  },
+  {
+    "id": "c6_science_ch5_6_q145",
+    "qNum": 145,
+    "question": "In the water cycle, once condensed water droplets grow heavy in clouds, they fall to Earth as:",
+    "options": [
+      "Dry ice",
+      "Salt",
+      "Steam",
+      "Rain"
+    ],
+    "answerIndex": 3,
+    "reason": "Water cycle Step 8 (p. 55): Condensed droplets form rain."
+  },
+  {
+    "id": "c6_science_ch5_6_q146",
+    "qNum": 146,
+    "question": "Condensation is the exact reverse process of:",
+    "options": [
+      "Sublimation",
+      "Freezing",
+      "Evaporation",
+      "Melting"
+    ],
+    "answerIndex": 2,
+    "reason": "Evaporation (liquid → gas) and condensation (gas→ liquid) are opposite processes (pp. 51, 54)."
+  },
+  {
+    "id": "c6_science_ch5_6_q147",
+    "qNum": 147,
+    "question": "Which energy change occurs during condensation?",
+    "options": [
+      "Heat gain",
+      "Heat loss",
+      "No heat change",
+      "Chemical combustion"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 5.6 & p. 54: Condensation occurs when gas loses heat."
+  },
+  {
+    "id": "c6_science_ch5_6_q148",
+    "qNum": 148,
+    "question": "Dew drops found on grass early on a cool morning form because water vapour in the air:",
+    "options": [
+      "Cooled and condensed into liquid droplets",
+      "Sublimed from the soil",
+      "Melted from rocks",
+      "Evaporated from the grass"
+    ],
+    "answerIndex": 0,
+    "reason": "Cooling water vapour turning into liquid droplets is condensation (p. 54)."
+  },
+  {
+    "id": "c6_science_ch5_6_q149",
+    "qNum": 149,
+    "question": "Which sequence correctly orders the main steps of the water cycle?",
+    "options": [
+      "Rain → Evaporation → Melting → Condensation",
+      "Condensation → Rain → Sun's heat → Evaporation",
+      "Freezing → Sublimation → Melting → Rain",
+      "Sun's heat → Evaporation → Rising & cooling → Condensation → Rain"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 55 water cycle: Sun's heat → evaporation → temperature drops → condensation → rain."
+  },
+  {
+    "id": "c6_science_ch5_6_q150",
+    "qNum": 150,
+    "question": "All of the following are examples of condensation EXCEPT:",
+    "options": [
+      "Fog on a bathroom mirror after a hot shower",
+      "Cloud droplets forming rain",
+      "Wet clothes drying in bright sunlight",
+      "Water droplets on a cold glass lid over a hot pot"
+    ],
+    "answerIndex": 2,
+    "reason": "Drying clothes is evaporation, not condensation (p. 54)."
+  },
+  {
+    "id": "c6_science_ch5_6_q151",
+    "qNum": 151,
+    "question": "The process in which a solid converts directly into a gas without becoming a liquid is called:",
+    "options": [
+      "Condensation",
+      "Sublimation",
+      "Melting",
+      "Evaporation"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.E Q1 / p. 56: Direct solid → gas conversion without liquid phase is sublimation."
+  },
+  {
+    "id": "c6_science_ch5_6_q152",
+    "qNum": 152,
+    "question": "In Activity 5.4 (Changes in three states of matter, pp. 56–57), which food item is dissolved in boiling water and then chilled in a fridge to observe all three states?",
+    "options": [
+      "Jelly powder",
+      "Cooking oil",
+      "Table salt",
+      "Wheat flour"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 5.4 (pp. 56–57) uses jelly powder, hot water, pot, large bowl, and wooden spoon."
+  },
+  {
+    "id": "c6_science_ch5_6_q153",
+    "qNum": 153,
+    "question": "Which everyday example of sublimation is highlighted in Fig. 5.12?",
+    "options": [
+      "Ice cream",
+      "Butter",
+      "Tap water",
+      "Dry ice"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 5.12 (p. 56): Dry ice sublimes directly from solid to gas."
+  },
+  {
+    "id": "c6_science_ch5_6_q154",
+    "qNum": 154,
+    "question": "Which one of the following is NOT a chemical change?",
+    "options": [
+      "Burning of wood",
+      "Cooking of egg",
+      "Dry ice sublimation",
+      "Rusting of iron"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA CT2 2025 #83 / U5 pp. 52, 56: Dry ice sublimation is a physical change of state."
+  },
+  {
+    "id": "c6_science_ch5_6_q155",
+    "qNum": 155,
+    "question": "At the particle level, sublimation occurs when solid particles gain sufficient energy to:",
+    "options": [
+      "Shrink into smaller atoms",
+      "Completely overcome/finish the force of attraction between them and escape directly as gas",
+      "Slow down and lock tighter",
+      "Turn into a liquid first"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 56: Sufficient energy completely finishes attraction between solid particles, forming gas directly."
+  },
+  {
+    "id": "c6_science_ch5_6_q156",
+    "qNum": 156,
+    "question": "The direct conversion between solid and gas states without passing through the liquid state is called:",
+    "options": [
+      "Sublimation",
+      "Fusion",
+      "Condensation",
+      "Solidification"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA PET 2019 #6 / U5 p. 56: Direct solid ↔ gas transition is called sublimation."
+  },
+  {
+    "id": "c6_science_ch5_6_q157",
+    "qNum": 157,
+    "question": "When dry ice sublimes into gas (Fig. 5.6, p. 51), it undergoes:",
+    "options": [
+      "Freezing",
+      "Condensation",
+      "Heat loss",
+      "Heat gain (adding energy)"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 5.6 (p. 51): Sublimation (solid → gas) is a heat-gain process."
+  },
+  {
+    "id": "c6_science_ch5_6_q158",
+    "qNum": 158,
+    "question": "Which state of matter is SKIPPED during sublimation?",
+    "options": [
+      "None",
+      "Solid",
+      "Liquid",
+      "Gas"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex.E Q1 / p. 56: Sublimation skips the liquid state completely."
+  },
+  {
+    "id": "c6_science_ch5_6_q159",
+    "qNum": 159,
+    "question": "In Activity 5.4, boiling water in the pot produces steam (gas), dissolving jelly powder produces liquid jelly, and placing it in the fridge produces:",
+    "options": [
+      "Gas jelly",
+      "Solid jelly",
+      "Dry ice",
+      "Salt crystals"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Activity 5.4 (p. 57): Cooling liquid jelly in the fridge turns it into a solid."
+  },
+  {
+    "id": "c6_science_ch5_6_q160",
+    "qNum": 160,
+    "question": "Dry ice is solid carbon dioxide. When left in a warm room, why does no wet puddle form underneath it?",
+    "options": [
+      "It sublimes directly from solid to gas without becoming a liquid",
+      "The table absorbs the liquid",
+      "It freezes the air",
+      "It evaporates after melting slowly"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 56: Dry ice changes directly from solid to gas without melting into liquid."
+  },
+  {
+    "id": "c6_science_ch5_6_q161",
+    "qNum": 161,
+    "question": "Which one of the following is a chemical change?",
+    "options": [
+      "Cutting hair",
+      "Dry ice sublimation",
+      "Breaking an egg",
+      "Baking a cake"
+    ],
+    "answerIndex": 3,
+    "reason": "ETEA CT Hazara 2025 #23: Dry ice sublimation is physical; baking a cake is a chemical change."
+  },
+  {
+    "id": "c6_science_ch5_6_q162",
+    "qNum": 162,
+    "question": "Naphthalene mothballs shrinking in a wardrobe without leaving liquid stains is another everyday example of:",
+    "options": [
+      "Freezing",
+      "Condensation",
+      "Sublimation",
+      "Melting"
+    ],
+    "answerIndex": 2,
+    "reason": "Solid turning directly into gas without becoming liquid is sublimation (p. 56)."
+  },
+  {
+    "id": "c6_science_ch5_6_q163",
+    "qNum": 163,
+    "question": "Which equipment list matches Activity 5.4?",
+    "options": [
+      "Tea bag, air freshener, cup",
+      "Large bowl, jelly powder, hot water, pot, wooden spoon",
+      "Sugar candy, white paper, magnifying glass",
+      "3 syringes, chalk powder, cork"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 56 Activity 5.4 lists Large Bowl, Jelly Powder, Hot water, Pot, Wooden Spoon."
+  },
+  {
+    "id": "c6_science_ch5_6_q164",
+    "qNum": 164,
+    "question": "Which of the following involves a liquid phase at some point?",
+    "options": [
+      "Sublimation",
+      "Evaporation",
+      "Melting",
+      "Freezing"
+    ],
+    "answerIndex": 0,
+    "reason": "Sublimation goes directly from solid to gas, bypassing the liquid phase (p. 56)."
+  },
+  {
+    "id": "c6_science_ch5_6_q165",
+    "qNum": 165,
+    "question": "During sublimation of dry ice, the distance between its particles:",
+    "options": [
+      "Decreases slightly",
+      "Remains unchanged",
+      "Becomes zero",
+      "Increases enormously from tightly packed to far apart"
+    ],
+    "answerIndex": 3,
+    "reason": "Solid (tightly packed) → gas (far apart) massively increases particle spacing (pp. 47–48, 56)."
+  },
+  {
+    "id": "c6_science_ch5_6_q166",
+    "qNum": 166,
+    "question": "In Exercise C, which group contains ONLY items belonging in the SOLIDS column?",
+    "options": [
+      "Air, nitrogen, hydrogen, oxygen, steam",
+      "Sand, milk, oxygen, brick, rain",
+      "Rock, rope, brick, spoon, wire",
+      "Pepsi, water, milk, sweat, rain"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.C (p. 58): Rock, rope, brick, spoon, and wire are all solids."
+  },
+  {
+    "id": "c6_science_ch5_6_q167",
+    "qNum": 167,
+    "question": "In Exercise C, which group contains ONLY items belonging in the LIQUIDS column?",
+    "options": [
+      "Sand, water, wire, oxygen",
+      "Pepsi, tomato juice, milk, rain, sweat",
+      "Rock, chicken, spoon, football",
+      "Steam, smoke, air, nitrogen"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.C (p. 58): Pepsi, water, tomato juice, milk, rain, and sweat are liquids."
+  },
+  {
+    "id": "c6_science_ch5_6_q168",
+    "qNum": 168,
+    "question": "In Exercise C, which group contains ONLY items belonging in the GASES column?",
+    "options": [
+      "Nitrogen, hydrogen, oxygen, steam, smell of popcorn",
+      "Water, rain, sweat, tomato juice, pepsi",
+      "Brick, wire, vacuum cleaner, football, sand",
+      "Chicken, rope, steam, milk, rock"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.C (p. 58): Nitrogen, hydrogen, oxygen, steam, air, and smell of popcorn go under Gases."
+  },
+  {
+    "id": "c6_science_ch5_6_q169",
+    "qNum": 169,
+    "question": "In Structured Question G.3, what state of matter results from: 'Solid + Heat gain →?' and 'Liquid + Heat loss →?'?",
+    "options": [
+      "Solid; Liquid",
+      "Gas; Solid",
+      "Gas; Gas",
+      "Liquid; Solid"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.G Q3 (p. 60): Solid + Heat gain → Liquid (melting); Liquid + Heat loss → Solid (freezing)."
+  },
+  {
+    "id": "c6_science_ch5_6_q170",
+    "qNum": 170,
+    "question": "In Structured Question G.3, what state of matter results from: 'Liquid + Heat gain →?' and 'Gas + Heat loss →?'?",
+    "options": [
+      "Solid; Liquid",
+      "Solid; Gas",
+      "Gas; Liquid",
+      "Liquid; Solid"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.G Q3 (p. 60): Liquid + Heat gain → Gas (evaporation); Gas + Heat loss → Liquid (condensation)."
+  },
+  {
+    "id": "c6_science_ch5_6_q171",
+    "qNum": 171,
+    "question": "From the Exercise C list, which item is a solid even though it can be poured from a cup?",
+    "options": [
+      "Tomato juice",
+      "Sand",
+      "Sweat",
+      "Pepsi"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex.C & p. 48: Sand is a solid even though its grains pour."
+  },
+  {
+    "id": "c6_science_ch5_6_q172",
+    "qNum": 172,
+    "question": "Which pairing of (Initial State + Energy Change → Process) is INCORRECT?",
+    "options": [
+      "Gas + Heat gain → Condensation",
+      "Liquid + Heat loss → Freezing",
+      "Liquid + Heat gain → Evaporation",
+      "Solid + Heat gain → Melting"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.G Q3: Condensation is Gas + Heat LOSS, not heat gain."
+  },
+  {
+    "id": "c6_science_ch5_6_q173",
+    "qNum": 173,
+    "question": "From the Exercise C list, all of the following are liquids EXCEPT:",
+    "options": [
+      "Sweat",
+      "Pepsi",
+      "Tomato juice",
+      "Steam"
+    ],
+    "answerIndex": 3,
+    "reason": "Steam is gaseous water vapour, not a liquid (p. 58)."
+  },
+  {
+    "id": "c6_science_ch5_6_q174",
+    "qNum": 174,
+    "question": "From the Exercise C list, all of the following are solids EXCEPT:",
+    "options": [
+      "Vacuum cleaner",
+      "Football",
+      "Rain",
+      "Chicken"
+    ],
+    "answerIndex": 2,
+    "reason": "Rain is liquid water; vacuum cleaner, football, and chicken are solids (p. 58)."
+  },
+  {
+    "id": "c6_science_ch5_6_q175",
+    "qNum": 175,
+    "question": "If a student builds 2D particle models of three states (Project work, p. 60) using marbles in three boxes, the box for GAS should have:",
+    "options": [
+      "Marbles touching closely at the bottom",
+      "Very few marbles spaced far apart across the whole box",
+      "No marbles at all",
+      "Marbles packed wall-to-wall in neat rows"
+    ],
+    "answerIndex": 1,
+    "reason": "Gas particles are far apart and fill the entire container (pp. 48, 60)."
+  },
+  {
+    "id": "c6_science_ch5_6_q176",
+    "qNum": 176,
+    "question": "Which row correctly summarizes (Shape | Volume | Compressibility) for a SOLID?",
+    "options": [
+      "Definite | Definite | Hard to compress",
+      "Definite | Indefinite | Hard to compress",
+      "Indefinite | Definite | Easily compressed",
+      "Indefinite | Indefinite | Easily compressed"
+    ],
+    "answerIndex": 0,
+    "reason": "Solids: definite shape, definite volume, hard to compress (pp. 47, 57)."
+  },
+  {
+    "id": "c6_science_ch5_6_q177",
+    "qNum": 177,
+    "question": "Which row correctly summarizes (Shape | Volume | Compressibility) for a LIQUID?",
+    "options": [
+      "Definite | Definite | Hard to compress",
+      "Container shape | Indefinite | Easily compressed",
+      "Definite | Indefinite | Easily compressed",
+      "Container shape | Definite | Hardly compressible"
+    ],
+    "answerIndex": 3,
+    "reason": "Liquids: take container shape, definite volume, hardly compressible (pp. 47, 57)."
+  },
+  {
+    "id": "c6_science_ch5_6_q178",
+    "qNum": 178,
+    "question": "Which row correctly summarizes (Shape | Volume | Compressibility) for a GAS?",
+    "options": [
+      "Container shape | Definite | Hard to compress",
+      "Definite | Container volume | Hard to compress",
+      "Container shape | Container volume | Easily compressed",
+      "Definite | Definite | Hard to compress"
+    ],
+    "answerIndex": 2,
+    "reason": "Gases: no definite shape, no definite volume, easily compressed (pp. 48–49, 57)."
+  },
+  {
+    "id": "c6_science_ch5_6_q179",
+    "qNum": 179,
+    "question": "Which pair correctly links a phenomenon to its particle explanation?",
+    "options": [
+      "Sublimation — gas condensing to liquid",
+      "Diffusion — particles moving from high to low concentration",
+      "Brownian motion — solid particles locked in place",
+      "Freezing — particles gaining heat and pushing apart"
+    ],
+    "answerIndex": 1,
+    "reason": "Diffusion is particle movement from high to low concentration (p. 50)."
+  },
+  {
+    "id": "c6_science_ch5_6_q180",
+    "qNum": 180,
+    "question": "A kettle of water boils on a stove and the rising steam forms droplets on a cool windowpane. The two state changes occurring in sequence are:",
+    "options": [
+      "Evaporation then condensation",
+      "Melting then freezing",
+      "Sublimation then melting",
+      "Condensation then freezing"
+    ],
+    "answerIndex": 0,
+    "reason": "Boiling/steam = evaporation (liquid → gas); droplets on cool glass = condensation (gas→ liquid) (p. 54)."
+  },
+  {
+    "id": "c6_science_ch5_6_q181",
+    "qNum": 181,
+    "question": "A combination of atoms is called:",
+    "options": [
+      "Atom",
+      "Molecule",
+      "Element",
+      "Gas"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex.A Q7 (p. 72): Grouping/combining atoms forms a molecule."
+  },
+  {
+    "id": "c6_science_ch5_6_q182",
+    "qNum": 182,
+    "question": "The smallest unit into which matter can be divided is called:",
+    "options": [
+      "Mixture",
+      "Molecule",
+      "Atom",
+      "Compound"
+    ],
+    "answerIndex": 2,
+    "reason": "Try it & p. 62 (KP2): An atom is the smallest unit of matter."
+  },
+  {
+    "id": "c6_science_ch5_6_q183",
+    "qNum": 183,
+    "question": "Why can an individual atom NOT be seen with the naked eye or a regular school light microscope (Try it, p. 62)?",
+    "options": [
+      "Atoms are transparent gas",
+      "Atoms only exist in space",
+      "Atoms disappear in light",
+      "Atoms are extremely tiny and require a special microscope (e.g., electron/scanning tunneling microscope)"
+    ],
+    "answerIndex": 3,
+    "reason": "Try it (p. 62): Atoms are so tiny they cannot be seen without a special microscope."
+  },
+  {
+    "id": "c6_science_ch5_6_q184",
+    "qNum": 184,
+    "question": "In Exercise B, a Molecule is best defined as:",
+    "options": [
+      "Two or more atoms joined together",
+      "Any shiny metallic solid",
+      "A shorthand letter for an element",
+      "The smallest single particle of matter"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.B 3 & p. 68: A molecule consists of two or more atoms joined together."
+  },
+  {
+    "id": "c6_science_ch5_6_q185",
+    "qNum": 185,
+    "question": "In 1869, which Russian scientist arranged the elements in the periodic table in order of increasing atomic mass?",
+    "options": [
+      "Isaac Newton",
+      "Marie Curie",
+      "John Dalton",
+      "Dimitri Mendeleev"
+    ],
+    "answerIndex": 3,
+    "reason": "ETEA CT Kohat 2025 #11 / U6 p. 62: Dimitri Mendeleev arranged the periodic table in 1869."
+  },
+  {
+    "id": "c6_science_ch5_6_q186",
+    "qNum": 186,
+    "question": "In which year did Dimitri Mendeleev start arranging elements in the periodic table?",
+    "options": [
+      "1827",
+      "1911",
+      "1869",
+      "1945"
+    ],
+    "answerIndex": 2,
+    "reason": "Interesting Facts (p. 62): Mendeleev began arranging the periodic table in 1869."
+  },
+  {
+    "id": "c6_science_ch5_6_q187",
+    "qNum": 187,
+    "question": "Why did Dimitri Mendeleev leave open spaces (gaps) in his 1869 periodic table?",
+    "options": [
+      "To separate metals from water",
+      "He predicted the discovery of other elements yet to be found",
+      "He ran out of ink",
+      "He forgot some element names"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 62: Mendeleev predicted undiscovered elements and left open spaces for them."
+  },
+  {
+    "id": "c6_science_ch5_6_q188",
+    "qNum": 188,
+    "question": "Dimitri Mendeleev arranged the elements in his periodic table in order of:",
+    "options": [
+      "Increasing atomic mass",
+      "Colour",
+      "Alphabetical order",
+      "Decreasing density"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 62: Mendeleev arranged elements by increasing atomic mass."
+  },
+  {
+    "id": "c6_science_ch5_6_q189",
+    "qNum": 189,
+    "question": "According to 'Do You Know?', approximately how many water molecules are present in ONE tablespoon of water?",
+    "options": [
+      "6 thousand",
+      "6 million",
+      "600",
+      "6 hundred billion trillion (6 × 10²³)"
+    ],
+    "answerIndex": 3,
+    "reason": "Do You Know? (p. 62): About 6-hundred billion trillion (6 × 10²³) water molecules per tablespoon."
+  },
+  {
+    "id": "c6_science_ch5_6_q190",
+    "qNum": 190,
+    "question": "When atoms group together to form larger structures such as H₂O, O₂, or CO₂, those structures are called:",
+    "options": [
+      "Alloys",
+      "Metals",
+      "Molecules",
+      "Mixtures"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex.A Q7 / SLO2 (pp. 61–62): H₂O, O₂, and CO₂ are molecules."
+  },
+  {
+    "id": "c6_science_ch5_6_q191",
+    "qNum": 191,
+    "question": "Which statement accurately compares an atom and a molecule?",
+    "options": [
+      "Only liquids contain atoms",
+      "Atoms are the tiny building blocks that combine to form molecules",
+      "An atom is larger than a molecule",
+      "Molecules can exist without atoms"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Try it / p. 62: Atoms are the smallest units; molecules are groups of atoms."
+  },
+  {
+    "id": "c6_science_ch5_6_q192",
+    "qNum": 192,
+    "question": "Which of the following is an example of a molecule explicitly listed in SLO 2?",
+    "options": [
+      "H₂O, O₂, CO₂",
+      "Na, Fe, Cu",
+      "He, Ne, Ar",
+      "Sand, wood, rock"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.B 3 / SLO 2 (p. 61): H₂O, O₂, and CO₂ are examples of molecules."
+  },
+  {
+    "id": "c6_science_ch5_6_q193",
+    "qNum": 193,
+    "question": "Dimitri Mendeleev, creator of the early periodic table, belonged to which country?",
+    "options": [
+      "Germany",
+      "England",
+      "France",
+      "Russia"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 62: Dimitri Mendeleev was a Russian scientist."
+  },
+  {
+    "id": "c6_science_ch5_6_q194",
+    "qNum": 194,
+    "question": "The word 'atom' is derived from the Greek word:",
+    "options": [
+      "Atomes",
+      "Atamos",
+      "Atomos",
+      "Atoms"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA PST 2022 #56: 'Atom' comes from Greek 'atomos' (indivisible)."
+  },
+  {
+    "id": "c6_science_ch5_6_q195",
+    "qNum": 195,
+    "question": "The huge number of water molecules (6 × 10²³) in a single tablespoon of water proves that molecules are:",
+    "options": [
+      "Visible to the naked eye",
+      "Unimaginably tiny",
+      "Made of metal",
+      "Heavier than rocks"
+    ],
+    "answerIndex": 1,
+    "reason": "Do You Know? (p. 62): Fitting 6 × 10²³ molecules in one tablespoon shows their extreme tininess."
+  },
+  {
+    "id": "c6_science_ch5_6_q196",
+    "qNum": 196,
+    "question": "The symbol of Sodium is",
+    "options": [
+      "Ni",
+      "Ne",
+      "N",
+      "Na"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex.A Q2 (p. 72): Sodium's symbol is Na (from Latin Natrium)."
+  },
+  {
+    "id": "c6_science_ch5_6_q197",
+    "qNum": 197,
+    "question": "Which of the following is an element?",
+    "options": [
+      "Carbon dioxide",
+      "Water",
+      "Copper",
+      "Salt"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex.A Q3 (p. 72): Copper (Cu) is an element; CO₂, water, and salt are compounds."
+  },
+  {
+    "id": "c6_science_ch5_6_q198",
+    "qNum": 198,
+    "question": "Which of these is the correct symbol for aluminium?",
+    "options": [
+      "Al",
+      "aL",
+      "AL",
+      "al"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex.A Q9 (p. 72) & ETEA PET Malakand Ph. 1 2025 #22: First letter capital, second lowercase → Al."
+  },
+  {
+    "id": "c6_science_ch5_6_q199",
+    "qNum": 199,
+    "question": "How many elements have been discovered so far?",
+    "options": [
+      "100",
+      "118",
+      "112",
+      "114"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex.A Q10 (p. 72) & p. 63: 118 elements have been discovered so far."
+  },
+  {
+    "id": "c6_science_ch5_6_q200",
+    "qNum": 200,
+    "question": "An element is defined as matter that consists of:",
+    "options": [
+      "Only one type of atom",
+      "At least three different elements",
+      "Two or more different compounds",
+      "A mixture of metals and liquids"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.B 1 & p. 63: An element consists of the same/only one type of atom."
+  },
+  {
+    "id": "c6_science_ch5_6_q201",
+    "qNum": 201,
+    "question": "A chemical symbol (Ex.B 5, p. 73) is a:",
+    "options": [
+      "Full paragraph describing a metal",
+      "Picture of a microscope",
+      "Recipe for a compound",
+      "Short one- or two-letter representation of an element"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.B 5 & p. 63: A symbol is a short representation of an element's name."
+  },
+  {
+    "id": "c6_science_ch5_6_q202",
+    "qNum": 202,
+    "question": "In Exercise C Q4, the correct chemical symbols for Sodium, Calcium, Cobalt, Gold, and Mercury are respectively:",
+    "options": [
+      "Na, Cl, Co, Ag, Hg",
+      "S, Ca, C, Au, Mg",
+      "Na, Ca, Co, Au, Hg",
+      "So, Ca, Cb, Go, Me"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.C Q4 (p. 73): Sodium = Na, Calcium = Ca, Cobalt = Co, Gold = Au, Mercury = Hg."
+  },
+  {
+    "id": "c6_science_ch5_6_q203",
+    "qNum": 203,
+    "question": "The symbol 'Na' for Sodium is derived from its Latin/old name:",
+    "options": [
+      "Neonium",
+      "Natrium",
+      "Nitrogenium",
+      "Niccolum"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 63: Sodium's symbol Na comes from its Latin name Natrium."
+  },
+  {
+    "id": "c6_science_ch5_6_q204",
+    "qNum": 204,
+    "question": "Which list gives the FIRST FIVE elements of the Periodic Table in exact order?",
+    "options": [
+      "Hydrogen, Helium, Lithium, Beryllium, Boron",
+      "Hydrogen, Oxygen, Carbon, Nitrogen, Neon",
+      "Helium, Hydrogen, Boron, Carbon, Lithium",
+      "Lithium, Beryllium, Boron, Carbon, Nitrogen"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 63 Table: 1 H, 2 He, 3 Li, 4 Be, 5 B."
+  },
+  {
+    "id": "c6_science_ch5_6_q205",
+    "qNum": 205,
+    "question": "Which list gives elements 6 to 10 of the Periodic Table in exact order?",
+    "options": [
+      "Carbon, Oxygen, Nitrogen, Neon, Fluorine",
+      "Nitrogen, Carbon, Fluorine, Oxygen, Neon",
+      "Boron, Carbon, Oxygen, Nitrogen, Neon",
+      "Carbon, Nitrogen, Oxygen, Fluorine, Neon"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 63 Table: 6 C, 7 N, 8 O, 9 F, 10 Ne."
+  },
+  {
+    "id": "c6_science_ch5_6_q206",
+    "qNum": 206,
+    "question": "Which element–symbol pair is INCORRECT?",
+    "options": [
+      "Neon — Ne",
+      "Carbon — C",
+      "Sodium — So",
+      "Calcium — Ca"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex.A Q2: Sodium is Na, not So (p. 63)."
+  },
+  {
+    "id": "c6_science_ch5_6_q207",
+    "qNum": 207,
+    "question": "If you hammer a pure gold bar into thinner and thinner pieces, what remains?",
+    "options": [
+      "It turns into silver",
+      "It still remains gold because it is an element made of gold atoms only",
+      "It breaks into water and carbon",
+      "It becomes a compound"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex.A Q3 / p. 63: Hammering an element never changes its atom type."
+  },
+  {
+    "id": "c6_science_ch5_6_q208",
+    "qNum": 208,
+    "question": "When a chemical symbol consists of two letters (such as Ca, He, Li, or Al), the correct formatting rule is:",
+    "options": [
+      "First letter uppercase, second letter lowercase (Al)",
+      "Both letters lowercase (al)",
+      "First letter lowercase, second uppercase (aL)",
+      "Both letters uppercase (AL)"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.A Q9: Two-letter symbols always use Capital + lowercase."
+  },
+  {
+    "id": "c6_science_ch5_6_q209",
+    "qNum": 209,
+    "question": "Among the 118 elements discovered so far:",
+    "options": [
+      "Only 10 exist on Earth",
+      "All 118 occur naturally",
+      "All 118 are artificial",
+      "Most occur naturally while some are created in laboratories"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex.A Q10 / p. 63: Most elements are natural, some are lab-created."
+  },
+  {
+    "id": "c6_science_ch5_6_q210",
+    "qNum": 210,
+    "question": "What are the symbols for Beryllium, Boron, and Fluorine from the first 10 elements?",
+    "options": [
+      "B, Be, Fl",
+      "Br, Bo, F",
+      "Be, B, F",
+      "Be, Br, Fl"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex.C Q4 / p. 63: Beryllium = Be (4), Boron = B (5), Fluorine = F (9)."
+  },
+  {
+    "id": "c6_science_ch5_6_q211",
+    "qNum": 211,
+    "question": "Why is a pure copper wire classified as an element rather than a compound?",
+    "options": [
+      "It contains two different gases",
+      "It is made of only one type of atom (copper atoms)",
+      "It is a mixture of metals",
+      "It conducts water"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex.B 1 (p. 73): An element consists of only one type of atom."
+  },
+  {
+    "id": "c6_science_ch5_6_q212",
+    "qNum": 212,
+    "question": "Which of the following correctly uses a one-letter chemical symbol derived from the element's first letter?",
+    "options": [
+      "Carbon = C; Oxygen = O; Nitrogen = N",
+      "Gold = G; Mercury = M; Cobalt = C",
+      "Sodium = S; Calcium = C; Helium = H",
+      "Aluminium = A; Neon = N; Boron = B"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.B 5 / p. 63: C, O, and N are single-letter symbols from their first letters."
+  },
+  {
+    "id": "c6_science_ch5_6_q213",
+    "qNum": 213,
+    "question": "Which element has atomic number 10 in the Periodic Table?",
+    "options": [
+      "Fluorine (F)",
+      "Oxygen (O)",
+      "Lithium (Li)",
+      "Neon (Ne)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 63 Table: Element #10 is Neon (Ne)."
+  },
+  {
+    "id": "c6_science_ch5_6_q214",
+    "qNum": 214,
+    "question": "From the Human Body Elements Table (Ex.E a, p. 74), which three elements are the MOST abundant in the human body?",
+    "options": [
+      "Nitrogen, Phosphorus, Sodium",
+      "Chlorine, Magnesium, Potassium",
+      "Oxygen, Carbon, Hydrogen",
+      "Calcium, Iron, Copper"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.E a (p. 74): Oxygen (65.0%), Carbon (18.5%), and Hydrogen (9.5%) are top three."
+  },
+  {
+    "id": "c6_science_ch5_6_q215",
+    "qNum": 215,
+    "question": "From Table E, which METAL has the highest percentage in the human body?",
+    "options": [
+      "Magnesium (0.1%)",
+      "Calcium (1.5%)",
+      "Potassium (0.4%)",
+      "Sodium (0.2%)"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.E b (p. 74): Calcium (1.5%) is the most abundant metal in the human body."
+  },
+  {
+    "id": "c6_science_ch5_6_q216",
+    "qNum": 216,
+    "question": "From Table E, which group lists ONLY NON-METALS present in the human body?",
+    "options": [
+      "Oxygen, Carbon, Hydrogen, Nitrogen, Phosphorus, Sulphur, Chlorine",
+      "Calcium, Potassium, Sodium, Magnesium, Copper",
+      "Oxygen, Calcium, Sodium, Copper",
+      "Carbon, Potassium, Magnesium, Chlorine"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.E c (p. 74): O, C, H, N, P, S, Cl are the 7 non-metals listed in Table E."
+  },
+  {
+    "id": "c6_science_ch5_6_q217",
+    "qNum": 217,
+    "question": "From Table E, which elements in the human body are GASEOUS in their pure elemental state at room temperature?",
+    "options": [
+      "Sodium, Potassium, Magnesium, Copper",
+      "Carbon, Oxygen, Calcium, Copper",
+      "Carbon, Sulphur, Phosphorus, Calcium",
+      "Oxygen, Hydrogen, Nitrogen, Chlorine"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.E d (p. 74): O, H, N, and Cl are gases at room temperature."
+  },
+  {
+    "id": "c6_science_ch5_6_q218",
+    "qNum": 218,
+    "question": "99% of the human body is made up of six elements (H, N, C, O, Ca, P). Which one makes up 65% of the human body?",
+    "options": [
+      "Hydrogen",
+      "Carbon",
+      "Oxygen",
+      "Nitrogen"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA CT 2025 #47 / U6 pp. 63, 74: Oxygen makes up 65% of the human body."
+  },
+  {
+    "id": "c6_science_ch5_6_q219",
+    "qNum": 219,
+    "question": "The percentage of carbon present in the human body is:",
+    "options": [
+      "1.5%",
+      "18.5%",
+      "9.5%",
+      "65%"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA CT 2025 #87 / U6 pp. 63, 74: Carbon is 18.5% of the human body."
+  },
+  {
+    "id": "c6_science_ch5_6_q220",
+    "qNum": 220,
+    "question": "How many elements make up approximately 99% of the mass of the human body?",
+    "options": [
+      "Six",
+      "Four",
+      "Twelve",
+      "Three"
+    ],
+    "answerIndex": 0,
+    "reason": "Interesting Facts (p. 63): Six elements (O, C, H, N, Ca, P) make up 99% of the human body."
+  },
+  {
+    "id": "c6_science_ch5_6_q221",
+    "qNum": 221,
+    "question": "What percentage of the human body is made up of Hydrogen?",
+    "options": [
+      "1.5%",
+      "3.2%",
+      "18.5%",
+      "9.5%"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 63 & 74: Hydrogen accounts for 9.5% of the human body."
+  },
+  {
+    "id": "c6_science_ch5_6_q222",
+    "qNum": 222,
+    "question": "According to Table E, what percentages of the human body are Nitrogen and Phosphorus respectively?",
+    "options": [
+      "Nitrogen 9.5%, Phosphorus 18.5%",
+      "Nitrogen 65.0%, Phosphorus 1.5%",
+      "Nitrogen 3.2%, Phosphorus 1.0%",
+      "Nitrogen 0.4%, Phosphorus 0.3%"
+    ],
+    "answerIndex": 2,
+    "reason": "Table E (p. 74): Nitrogen = 3.2% (3% on p. 63 graphic), Phosphorus = 1.0%."
+  },
+  {
+    "id": "c6_science_ch5_6_q223",
+    "qNum": 223,
+    "question": "Which of the following is NOT among the six elements making up 99% of the human body?",
+    "options": [
+      "Carbon",
+      "Copper",
+      "Phosphorus",
+      "Oxygen"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex.E a: The 6 elements are O, C, H, N, Ca, P; Copper is <1%."
+  },
+  {
+    "id": "c6_science_ch5_6_q224",
+    "qNum": 224,
+    "question": "Which list contains ALL FIVE metals shown in the Human Body Table (Ex.E, p. 74)?",
+    "options": [
+      "Calcium, Potassium, Sodium, Magnesium, Copper",
+      "Iron, Gold, Silver, Mercury, Aluminium",
+      "Oxygen, Carbon, Hydrogen, Nitrogen, Chlorine",
+      "Sulphur, Phosphorus, Calcium, Sodium, Carbon"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.E b (p. 74): Metals listed are Ca (1.5%), K (0.4%), Na (0.2%), Mg (0.1%), Cu (<1%)."
+  },
+  {
+    "id": "c6_science_ch5_6_q225",
+    "qNum": 225,
+    "question": "In Table E, which two trace non-metals are listed at 0.3% and 0.2% respectively?",
+    "options": [
+      "Potassium (0.4%) and Sodium (0.2%)",
+      "Calcium (1.5%) and Phosphorus (1.0%)",
+      "Oxygen (65%) and Carbon (18.5%)",
+      "Sulphur (0.3%) and Chlorine (0.2%)"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex.E c (p. 74): Sulphur = 0.3%, Chlorine = 0.2%."
+  },
+  {
+    "id": "c6_science_ch5_6_q226",
+    "qNum": 226,
+    "question": "Which element in Table E is listed as making up 'Less than 1%' (trace metal)?",
+    "options": [
+      "Carbon",
+      "Calcium",
+      "Copper",
+      "Oxygen"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex.E d / Table E (p. 74): Copper (Cu) is listed as Less than 1%."
+  },
+  {
+    "id": "c6_science_ch5_6_q227",
+    "qNum": 227,
+    "question": "Adding the percentages of the top two elements in the human body (Oxygen 65.0% + Carbon 18.5%) gives:",
+    "options": [
+      "99.0%",
+      "83.5%",
+      "74.5%",
+      "93.0%"
+    ],
+    "answerIndex": 1,
+    "reason": "65.0% + 18.5% = 83.5% (Table E, p. 74)."
+  },
+  {
+    "id": "c6_science_ch5_6_q228",
+    "qNum": 228,
+    "question": "Which metal in Table E has a body percentage of 0.4% (second-highest metal after Calcium)?",
+    "options": [
+      "Potassium (K)",
+      "Sodium (Na)",
+      "Magnesium (Mg)",
+      "Copper (Cu)"
+    ],
+    "answerIndex": 0,
+    "reason": "Table E (p. 74): Potassium (K) = 0.4%, Na = 0.2%, Mg = 0.1%."
+  },
+  {
+    "id": "c6_science_ch5_6_q229",
+    "qNum": 229,
+    "question": "Which set of physical properties characterizes a METAL (Ex.B 4, pp. 64–65, 73)?",
+    "options": [
+      "Always gaseous, low melting point, dull",
+      "Soft, liquid at room temp, non-conductive",
+      "Dull, brittle, poor conductor, non-sonorous",
+      "Shiny, hard, good conductor of heat and electricity, sonorous"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.B 4 & pp. 64–65: Metals are lustrous, hard, good conductors, and sonorous."
+  },
+  {
+    "id": "c6_science_ch5_6_q230",
+    "qNum": 230,
+    "question": "What does it mean to say that metals are 'sonorous'?",
+    "options": [
+      "They break easily into powder",
+      "They melt at room temperature",
+      "They produce a ringing sound when beaten/struck",
+      "They float on water"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.C Q7 & pp. 64–65: Sonorous means producing sound when beaten."
+  },
+  {
+    "id": "c6_science_ch5_6_q231",
+    "qNum": 231,
+    "question": "Mercury is the only elemental metal that at room temperature is:",
+    "options": [
+      "Solid",
+      "Liquid",
+      "Gas",
+      "Plasma"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA DM Mardan 2025 #59 / U6 p. 64 (Do You Know?): Mercury is liquid at room temperature."
+  },
+  {
+    "id": "c6_science_ch5_6_q232",
+    "qNum": 232,
+    "question": "All metals are solids EXCEPT:",
+    "options": [
+      "Mercury",
+      "Iron",
+      "Aluminium",
+      "Copper"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA PST #67 / U6 p. 64: Mercury is the only liquid elemental metal at room temperature."
+  },
+  {
+    "id": "c6_science_ch5_6_q233",
+    "qNum": 233,
+    "question": "Which of the following are sonorous?",
+    "options": [
+      "Wood",
+      "Carbon",
+      "Phosphorus",
+      "Metals"
+    ],
+    "answerIndex": 3,
+    "reason": "ETEA PST Hazara 2025 #19 / U6 pp. 64–65: Metals are sonorous."
+  },
+  {
+    "id": "c6_science_ch5_6_q234",
+    "qNum": 234,
+    "question": "All of the following are properties of metals EXCEPT:",
+    "options": [
+      "They are malleable",
+      "They are ductile",
+      "They are non-sonorous",
+      "They are sonorous"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA PST 2025 #71 / U6 pp. 64–65: Metals are sonorous, not non-sonorous."
+  },
+  {
+    "id": "c6_science_ch5_6_q235",
+    "qNum": 235,
+    "question": "When metals are mixed together as mixtures to improve their properties, the resulting mixtures are called:",
+    "options": [
+      "Non-metals",
+      "Alloys",
+      "Gases",
+      "Compounds"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 64: Metals can be mixed together as mixtures known as alloys."
+  },
+  {
+    "id": "c6_science_ch5_6_q236",
+    "qNum": 236,
+    "question": "Which group contains ONLY metal examples listed on p. 64?",
+    "options": [
+      "Iron, zinc, copper, gold",
+      "Oxygen, nitrogen, hydrogen, chlorine",
+      "Chlorine, sulphur, oxygen, carbon",
+      "Bromine, phosphorus, helium, neon"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 64 lists iron, zinc, copper, and gold as examples of metals."
+  },
+  {
+    "id": "c6_science_ch5_6_q237",
+    "qNum": 237,
+    "question": "Compared to non-metals, metals generally have:",
+    "options": [
+      "Low melting and boiling points",
+      "Zero melting point",
+      "No boiling point",
+      "High melting and boiling points"
+    ],
+    "answerIndex": 3,
+    "reason": "Pages 64–65: Metals have high melting and boiling points."
+  },
+  {
+    "id": "c6_science_ch5_6_q238",
+    "qNum": 238,
+    "question": "Metal is a substance that is:",
+    "options": [
+      "Lustrous",
+      "Malleable",
+      "All of the above",
+      "Opaque"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex.B 4 / ETEA CT #38: Metals are opaque, lustrous (shiny), and malleable."
+  },
+  {
+    "id": "c6_science_ch5_6_q239",
+    "qNum": 239,
+    "question": "Why are school bells made of metal rather than wood or plastic?",
+    "options": [
+      "Metals are poor conductors",
+      "Metals are sonorous and produce a clear ringing sound when struck",
+      "Metals are brittle",
+      "Metals have low melting points"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex.C Q7 / pp. 64–65: Sonority makes metals ideal for bells."
+  },
+  {
+    "id": "c6_science_ch5_6_q240",
+    "qNum": 240,
+    "question": "Why is copper widely used for electrical wiring and cooking pots?",
+    "options": [
+      "Copper is a good conductor of both heat and electricity",
+      "Copper is a dull non-metal",
+      "Copper is a gas at room temperature",
+      "Copper is brittle"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 64–65: Metals like copper conduct heat and electricity well."
+  },
+  {
+    "id": "c6_science_ch5_6_q241",
+    "qNum": 241,
+    "question": "The shiny appearance of freshly polished metals is called:",
+    "options": [
+      "Sublimation",
+      "Diffusion",
+      "Brittleness",
+      "Lustre"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 64: Metals are mostly shiny (possess lustre)."
+  },
+  {
+    "id": "c6_science_ch5_6_q242",
+    "qNum": 242,
+    "question": "In standard chemistry (note on p. 64 wording), the ability of a metal to be hammered into thin sheets is called _____, and to be drawn into wires is called _____:",
+    "options": [
+      "Diffusion; Fusion",
+      "Sonority; Lustre",
+      "Malleability; Ductility",
+      "Brittleness; Conductivity"
+    ],
+    "answerIndex": 2,
+    "reason": "Standard terms: malleable = hammered into sheets; ductile = drawn into wires (see note for p. 64)."
+  },
+  {
+    "id": "c6_science_ch5_6_q243",
+    "qNum": 243,
+    "question": "Which metal is the most malleable (able to be hammered into the thinnest sheets)?",
+    "options": [
+      "Iron",
+      "Gold",
+      "Zinc",
+      "Mercury"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA PST 2025 #29: Gold is the most malleable metal."
+  },
+  {
+    "id": "c6_science_ch5_6_q244",
+    "qNum": 244,
+    "question": "Which statement accurately describes the physical states of non-metals at room temperature?",
+    "options": [
+      "Non-metals can be solids, liquids (e.g., Bromine), or gases (e.g., Chlorine, Oxygen, Hydrogen)",
+      "All non-metals are gases",
+      "All non-metals are liquids",
+      "All non-metals are solids"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.D Q3 & pp. 64–65: Non-metals occur as solids, liquid (bromine), and gases."
+  },
+  {
+    "id": "c6_science_ch5_6_q245",
+    "qNum": 245,
+    "question": "Which non-metal is a LIQUID at room temperature?",
+    "options": [
+      "Carbon",
+      "Chlorine",
+      "Sulphur",
+      "Bromine"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 64: Bromine is a liquid non-metal at room temperature."
+  },
+  {
+    "id": "c6_science_ch5_6_q246",
+    "qNum": 246,
+    "question": "Which very light and inactive non-metal gas is used to fill airships and balloons?",
+    "options": [
+      "Chlorine",
+      "Sulphur",
+      "Helium",
+      "Carbon"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 64: Helium is very light and inactive, used to fill airships and balloons."
+  },
+  {
+    "id": "c6_science_ch5_6_q247",
+    "qNum": 247,
+    "question": "Which group contains ONLY non-metal examples listed on p. 64?",
+    "options": [
+      "Lithium, beryllium, aluminium, copper",
+      "Chlorine, sulphur, oxygen, carbon, phosphorus, bromine",
+      "Gold, sulphur, iron, oxygen",
+      "Iron, zinc, copper, gold, mercury"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 64 lists chlorine, sulphur, oxygen, carbon, phosphorus, and bromine as non-metals."
+  },
+  {
+    "id": "c6_science_ch5_6_q248",
+    "qNum": 248,
+    "question": "Compared to metals, non-metals generally have:",
+    "options": [
+      "Low melting and boiling points",
+      "High malleability",
+      "High melting and boiling points",
+      "Strong sonority"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 64–65: Non-metals have low melting and boiling points."
+  },
+  {
+    "id": "c6_science_ch5_6_q249",
+    "qNum": 249,
+    "question": "Solid non-metals are brittle, which scientifically means they:",
+    "options": [
+      "Easily bend into wires",
+      "Ring like a bell",
+      "Conduct electricity well",
+      "Shatter or break into pieces when hammered rather than bending"
+    ],
+    "answerIndex": 3,
+    "reason": "Brittle solids break when hammered (note typo on p. 64 missing 'not')."
+  },
+  {
+    "id": "c6_science_ch5_6_q250",
+    "qNum": 250,
+    "question": "Among the first 10 elements of the Periodic Table (H, He, Li, Be, B, C, N, O, F, Ne), which TWO are classified as METALS (SLO 9)?",
+    "options": [
+      "Carbon and Nitrogen",
+      "Fluorine and Neon",
+      "Lithium (Li) and Beryllium (Be)",
+      "Hydrogen and Helium"
+    ],
+    "answerIndex": 2,
+    "reason": "SLO 9 / pp. 63–65: Only Lithium (3) and Beryllium (4) are metals among the first 10 elements."
+  },
+  {
+    "id": "c6_science_ch5_6_q251",
+    "qNum": 251,
+    "question": "Among the first 10 elements of the Periodic Table, which are NON-METALS (excluding Boron, a metalloid)?",
+    "options": [
+      "He, Li, Be, Ne",
+      "H, He, C, N, O, F, Ne",
+      "Li, Be, B",
+      "Li, Be, C, N"
+    ],
+    "answerIndex": 1,
+    "reason": "SLO 9: H, He, C, N, O, F, and Ne are non-metals; Li and Be are metals; B is a metalloid."
+  },
+  {
+    "id": "c6_science_ch5_6_q252",
+    "qNum": 252,
+    "question": "All of the following are general physical properties of non-metals EXCEPT:",
+    "options": [
+      "High malleability and ductility",
+      "Dull appearance (no lustre)",
+      "Poor conductors of heat and electricity",
+      "Non-sonorous"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.D Q3 / pp. 64–65: Non-metals are brittle, not malleable or ductile."
+  },
+  {
+    "id": "c6_science_ch5_6_q253",
+    "qNum": 253,
+    "question": "Why is Helium safer than Hydrogen for filling passenger airships and party balloons?",
+    "options": [
+      "Helium is heavier than iron",
+      "Helium is magnetic",
+      "Helium is a solid metal",
+      "Helium is an inactive (non-flammable) gas while Hydrogen is flammable"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 64: Helium is very light and inactive, making it safe for balloons and airships."
+  },
+  {
+    "id": "c6_science_ch5_6_q254",
+    "qNum": 254,
+    "question": "Which pair matches the ONLY liquid metal and the ONLY liquid non-metal at room temperature?",
+    "options": [
+      "Copper and Sulphur",
+      "Iron and Oxygen",
+      "Mercury and Bromine",
+      "Gold and Chlorine"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 64: Mercury = liquid metal; Bromine = liquid non-metal."
+  },
+  {
+    "id": "c6_science_ch5_6_q255",
+    "qNum": 255,
+    "question": "Solid non-metals generally do NOT conduct:",
+    "options": [
+      "Gravity",
+      "Electricity",
+      "Weight",
+      "Volume"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 64: Solid non-metals are poor conductors of heat and electricity."
+  },
+  {
+    "id": "c6_science_ch5_6_q256",
+    "qNum": 256,
+    "question": "Which element among the first 10 sits on the border between metals and non-metals (a metalloid)?",
+    "options": [
+      "Boron",
+      "Neon (Ne)",
+      "Oxygen (O)",
+      "Lithium (Li)"
+    ],
+    "answerIndex": 0,
+    "reason": "Element #5 Boron (B) is a metalloid between metals (Li, Be) and non-metals (C–Ne)."
+  },
+  {
+    "id": "c6_science_ch5_6_q257",
+    "qNum": 257,
+    "question": "Which of the following is NOT a gaseous non-metal at room temperature?",
+    "options": [
+      "Chlorine",
+      "Oxygen",
+      "Hydrogen",
+      "Sulphur"
+    ],
+    "answerIndex": 3,
+    "reason": "Sulphur is a solid non-metal at room temperature (p. 64)."
+  },
+  {
+    "id": "c6_science_ch5_6_q258",
+    "qNum": 258,
+    "question": "Which non-metal (allotrope of carbon) has unusually high density and hardness?",
+    "options": [
+      "Graphite",
+      "Hydrogen",
+      "Diamond",
+      "Helium"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA CT #39 & U6 p. 65: Diamond is a very hard, dense form of carbon used in jewellery."
+  },
+  {
+    "id": "c6_science_ch5_6_q259",
+    "qNum": 259,
+    "question": "According to §6.3, Carbon is used in all of the following EXCEPT:",
+    "options": [
+      "Fuels, plastics, and paints",
+      "Filling weather balloons as a lighter-than-air gas",
+      "Water treatment and air decontamination",
+      "Lead pencils and diamond jewellery"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.D Q1 / pp. 65–66: Weather balloons use Hydrogen/Helium, not Carbon."
+  },
+  {
+    "id": "c6_science_ch5_6_q260",
+    "qNum": 260,
+    "question": "The most abundant element found in the universe (~75% of total mass) is:",
+    "options": [
+      "Hydrogen",
+      "Nitrogen",
+      "Carbon",
+      "Oxygen"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA CT2 2025 #32 / U6 p. 66: Hydrogen makes up ~75% of the universe's total mass."
+  },
+  {
+    "id": "c6_science_ch5_6_q261",
+    "qNum": 261,
+    "question": "Approximately what percentage of the universe's total mass is Hydrogen?",
+    "options": [
+      "18%",
+      "65%",
+      "97%",
+      "75%"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 66: Hydrogen makes up about 75% of the total mass of the universe."
+  },
+  {
+    "id": "c6_science_ch5_6_q262",
+    "qNum": 262,
+    "question": "According to 'Do You Know?', which element is present in your favourite fizzy drinks?",
+    "options": [
+      "Mercury",
+      "Gold",
+      "Carbon",
+      "Aluminium"
+    ],
+    "answerIndex": 2,
+    "reason": "Do You Know? (p. 66): Carbon (as carbon dioxide) is present in fizzy drinks."
+  },
+  {
+    "id": "c6_science_ch5_6_q263",
+    "qNum": 263,
+    "question": "According to 'Do You Know?', Hydrogen has been used in meteorologists' _____ and WWI _____:",
+    "options": [
+      "Compasses; ships",
+      "Weather balloons; balloon airships",
+      "Thermometers; submarines",
+      "Microscopes; tanks"
+    ],
+    "answerIndex": 1,
+    "reason": "Do You Know? (p. 66): Hydrogen is used in weather balloons and WWI balloon airships."
+  },
+  {
+    "id": "c6_science_ch5_6_q264",
+    "qNum": 264,
+    "question": "Carbon is found in all living things and accounts for roughly what percentage of human body mass?",
+    "options": [
+      "18% (18.5%)",
+      "3%",
+      "65%",
+      "78%"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 65 prints 18% (pp. 63, 74 print 18.5%) of human body mass."
+  },
+  {
+    "id": "c6_science_ch5_6_q265",
+    "qNum": 265,
+    "question": "Which major industrial uses of Hydrogen are listed on p. 66?",
+    "options": [
+      "Lead pencils and jewellery",
+      "Table salt and baking",
+      "Window frames and aircraft bodies",
+      "Fertilizers, rocket fuels, and processing industries"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 66: Hydrogen is used in fertilizers, rocket fuels, and processing industries."
+  },
+  {
+    "id": "c6_science_ch5_6_q266",
+    "qNum": 266,
+    "question": "Which element–use pairing from §6.3 is CORRECT?",
+    "options": [
+      "Hydrogen — diamond jewellery",
+      "Hydrogen — window frames",
+      "Carbon — diamond in jewellery & lead pencils",
+      "Carbon — weather balloons"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex.D Q1 / p. 65: Diamond and pencil graphite are forms of Carbon."
+  },
+  {
+    "id": "c6_science_ch5_6_q267",
+    "qNum": 267,
+    "question": "Despite its name, the writing core of a 'lead pencil' is actually made using which element?",
+    "options": [
+      "Lead",
+      "Carbon",
+      "Nitrogen",
+      "Aluminium"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 65: Carbon (graphite) is used in lead pencils."
+  },
+  {
+    "id": "c6_science_ch5_6_q268",
+    "qNum": 268,
+    "question": "Which element is used as a catalyst, in water treatment, air decontamination, pharmacy, and automobile industries?",
+    "options": [
+      "Carbon",
+      "Mercury",
+      "Neon",
+      "Helium"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 65–66 list food, pharmacy, automobile, water treatment, catalyst, and air decontamination for Carbon."
+  },
+  {
+    "id": "c6_science_ch5_6_q269",
+    "qNum": 269,
+    "question": "Which element is used as a high-energy rocket fuel?",
+    "options": [
+      "Sulphur",
+      "Nitrogen",
+      "Helium",
+      "Hydrogen"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 66: Hydrogen is used in rocket fuels."
+  },
+  {
+    "id": "c6_science_ch5_6_q270",
+    "qNum": 270,
+    "question": "Currently, most industrial hydrogen is produced through a reforming process from:",
+    "options": [
+      "Carboxylic acid",
+      "Alcohol",
+      "Natural gas",
+      "Benzene"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA PET 2025 #92: Most industrial hydrogen is made by reforming natural gas."
+  },
+  {
+    "id": "c6_science_ch5_6_q271",
+    "qNum": 271,
+    "question": "Why is Carbon considered the backbone element of all living organisms?",
+    "options": [
+      "It makes up 78% of the air",
+      "It is present in all living things and forms ~18–18.5% of human body mass",
+      "It is the only liquid element",
+      "It is the heaviest metal"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 65: Carbon is present in all living things (~18– 18.5% of body mass)."
+  },
+  {
+    "id": "c6_science_ch5_6_q272",
+    "qNum": 272,
+    "question": "A fuel cell combines Hydrogen and Oxygen to produce electricity, heat, and:",
+    "options": [
+      "Water",
+      "Nitrogen oxide",
+      "Coal",
+      "Carbon"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA PST 2025 #12: Hydrogen + Oxygen → Water (H₂O)."
+  },
+  {
+    "id": "c6_science_ch5_6_q273",
+    "qNum": 273,
+    "question": "Which of the following is NOT a use of Hydrogen mentioned on p. 66?",
+    "options": [
+      "Fertilizers",
+      "Rocket fuels",
+      "Weather balloons",
+      "Making window frames"
+    ],
+    "answerIndex": 3,
+    "reason": "Window frames are made of Aluminium (p. 67), not Hydrogen."
+  },
+  {
+    "id": "c6_science_ch5_6_q274",
+    "qNum": 274,
+    "question": "Which list gives THREE uses of Aluminium explicitly mentioned on p. 67 (Ex.C Q3, p. 73)?",
+    "options": [
+      "Fertilizers, dyes, and explosives",
+      "Weather balloons, rocket fuel, and table salt",
+      "Window frames, aircraft/spacecraft, and household/industrial appliances",
+      "Fizzy drinks, lead pencils, and jewellery"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.C Q3 / p. 67: Aluminium is used in window frames, aircraft/spacecraft, cars, ships, buildings, and appliances."
+  },
+  {
+    "id": "c6_science_ch5_6_q275",
+    "qNum": 275,
+    "question": "Air is a mixture of different gases. Identify the share of Nitrogen in Earth's atmosphere:",
+    "options": [
+      "80%",
+      "78%",
+      "70%",
+      "75%"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA CT #25 / U6 p. 67: Nitrogen makes up 78% of Earth's atmosphere."
+  },
+  {
+    "id": "c6_science_ch5_6_q276",
+    "qNum": 276,
+    "question": "What are the colour and odour of pure Nitrogen gas?",
+    "options": [
+      "Colourless and odourless",
+      "Yellow and pungent",
+      "Green and sweet",
+      "Brown and smoky"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 67: Nitrogen is a colourless, odourless gas."
+  },
+  {
+    "id": "c6_science_ch5_6_q277",
+    "qNum": 277,
+    "question": "According to p. 67, Nitrogen is used in the manufacture of:",
+    "options": [
+      "Diamond jewellery and pencils",
+      "Weather balloons",
+      "Window frames and ships",
+      "Dyes, foods, fertilizers, and explosives"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 67: Nitrogen is used in dyes, foods, fertilizers, and explosives."
+  },
+  {
+    "id": "c6_science_ch5_6_q278",
+    "qNum": 278,
+    "question": "According to Fig. 6.7, how do Nitrogen fertilizers differ from Organic fertilizers?",
+    "options": [
+      "Organic fertilizers contain no carbon",
+      "Nitrogen fertilizers feed rocks; Organic fertilizers feed air",
+      "Nitrogen fertilizers feed the plant directly; Organic fertilizers feed the soil",
+      "Both are identical metals"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 67 graphic: Nitrogen fertilizers feed the plant; organic fertilizers feed the soil."
+  },
+  {
+    "id": "c6_science_ch5_6_q279",
+    "qNum": 279,
+    "question": "Aluminium (Al) is described on p. 67 as a:",
+    "options": [
+      "Heavy dark-red non-metal",
+      "Lightweight silver-white metal naturally abundant in Earth's crust",
+      "Colourless inactive gas",
+      "Liquid metal at room temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 67: Aluminium is a lightweight silver-white metal abundant in Earth's crust."
+  },
+  {
+    "id": "c6_science_ch5_6_q280",
+    "qNum": 280,
+    "question": "Why is Aluminium preferred over heavier metals like iron for building aircraft and spacecraft?",
+    "options": [
+      "Aluminium is lightweight yet strong",
+      "Aluminium has a very low abundance",
+      "Aluminium is brittle like chalk",
+      "Aluminium is a gas"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.C Q3 / p. 67: Aluminium's lightweight property makes it ideal for aircraft and spacecraft."
+  },
+  {
+    "id": "c6_science_ch5_6_q281",
+    "qNum": 281,
+    "question": "Although Nitrogen is vital for life and crops, p. 67 warns that:",
+    "options": [
+      "Plants cannot absorb nitrogen",
+      "Nitrogen is completely absent from air",
+      "Nitrogen is a liquid metal",
+      "Excessive use of nitrogen fertilizers can be dangerous/harmful"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 67: Nitrogen is vital for life, but excessive use is dangerous."
+  },
+  {
+    "id": "c6_science_ch5_6_q282",
+    "qNum": 282,
+    "question": "All of the following are uses of Nitrogen gas EXCEPT:",
+    "options": [
+      "It slows burning, rusting, and decay",
+      "Used by plants in the form of fertilizers",
+      "It is used in the baking industry to leaven bread",
+      "Animals use it in the form of proteins"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA DM 2025 #9: Baking uses CO₂ (from yeast/baking soda), not nitrogen gas."
+  },
+  {
+    "id": "c6_science_ch5_6_q283",
+    "qNum": 283,
+    "question": "Aluminium is naturally abundant in which layer of the Earth?",
+    "options": [
+      "Outer space only",
+      "Earth's crust",
+      "Ocean clouds",
+      "Earth's atmosphere"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 67: Aluminium is naturally abundant in Earth's crust."
+  },
+  {
+    "id": "c6_science_ch5_6_q284",
+    "qNum": 284,
+    "question": "All of the following are uses of Aluminium listed on p. 67 EXCEPT:",
+    "options": [
+      "Manufacturing explosives and fertilizers",
+      "Window frames and household appliances",
+      "High-rise buildings and structural units",
+      "Motor cars, aircraft, spacecraft, and ships"
+    ],
+    "answerIndex": 0,
+    "reason": "Explosives and fertilizers are listed under Nitrogen (p. 67), not Aluminium."
+  },
+  {
+    "id": "c6_science_ch5_6_q285",
+    "qNum": 285,
+    "question": "The atomic mass of Aluminium is 27 and its atomic number is 13. How many neutrons are in an Aluminium atom?",
+    "options": [
+      "13",
+      "15",
+      "27",
+      "14"
+    ],
+    "answerIndex": 3,
+    "reason": "ETEA PST 2022 #1: Neutrons = Mass number (27) − Atomic number (13) = 14."
+  },
+  {
+    "id": "c6_science_ch5_6_q286",
+    "qNum": 286,
+    "question": "Which pair correctly matches the element with its highest-abundance domain?",
+    "options": [
+      "Carbon — Atmosphere (78%); Aluminium — Human body (65%); Hydrogen — Crust",
+      "Oxygen — Universe (75%); Carbon — Atmosphere (78%); Nitrogen — Human body (65%)",
+      "Hydrogen — Universe (75%); Nitrogen — Atmosphere (78%); Oxygen — Human body (65%)",
+      "Nitrogen — Universe (75%); Oxygen — Atmosphere (78%); Hydrogen — Human body (65%)"
+    ],
+    "answerIndex": 2,
+    "reason": "Cross-unit synthesis (pp. 63, 66–67): H = universe 75%, N = air 78%, O = body 65%."
+  },
+  {
+    "id": "c6_science_ch5_6_q287",
+    "qNum": 287,
+    "question": "What colour is pure Aluminium metal?",
+    "options": [
+      "Jet black",
+      "Silver-white",
+      "Golden yellow",
+      "Reddish brown"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 67: Aluminium is a lightweight silver-white metal."
+  },
+  {
+    "id": "c6_science_ch5_6_q288",
+    "qNum": 288,
+    "question": "Which element is used in high-rise buildings, window frames, and structural units because it is lightweight and durable?",
+    "options": [
+      "Aluminium",
+      "Sodium",
+      "Sulphur",
+      "Mercury"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 67 lists high-rise buildings, window frames, and structural units for Aluminium."
+  },
+  {
+    "id": "c6_science_ch5_6_q289",
+    "qNum": 289,
+    "question": "According to the comparison table on p. 68 (Ex.D Q2), which definition is matched CORRECTLY?",
+    "options": [
+      "Atoms = alloys; Elements = compounds; Molecules = metals",
+      "Atoms = gases; Elements = liquids; Molecules = solids",
+      "Atoms = two or more elements; Elements = smallest unit; Molecules = one atom only",
+      "Atoms = smallest particle of matter; Elements = one type of atom; Molecules = two or more atoms joined together"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.D Q2 & p. 68 Table: Atoms = smallest particle; Elements = one atom type; Molecules = 2+ atoms joined."
+  },
+  {
+    "id": "c6_science_ch5_6_q290",
+    "qNum": 290,
+    "question": "Ozone (O₃) is a gas made up of how many atoms of oxygen?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA CT 2022 #26 / U6 p. 68: Ozone (O₃) consists of 3 oxygen atoms."
+  },
+  {
+    "id": "c6_science_ch5_6_q291",
+    "qNum": 291,
+    "question": "Sulphur existing as a molecule (S₈) contains how many atoms?",
+    "options": [
+      "1",
+      "8",
+      "5",
+      "14"
+    ],
+    "answerIndex": 1,
+    "reason": "ETEA PET 2025 #92 / U6 p. 68: A sulphur molecule (S₈) contains 8 sulphur atoms."
+  },
+  {
+    "id": "c6_science_ch5_6_q292",
+    "qNum": 292,
+    "question": "Which element exists as single uncombined atoms (a monoatomic element, p. 68)?",
+    "options": [
+      "Helium (He)",
+      "Hydrogen (H₂)",
+      "Chlorine (Cl₂)",
+      "Oxygen (O₂)"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 68: Helium (He) exists as single atoms (monoatomic element)."
+  },
+  {
+    "id": "c6_science_ch5_6_q293",
+    "qNum": 293,
+    "question": "Elements that naturally exist as molecules of TWO identical atoms (such as H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂) are called:",
+    "options": [
+      "Alloys",
+      "Monoatomic elements",
+      "Compounds",
+      "Diatomic elements"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 68: Elements forming two-atom molecules are diatomic elements."
+  },
+  {
+    "id": "c6_science_ch5_6_q294",
+    "qNum": 294,
+    "question": "Why is Oxygen gas (O₂) classified as a molecule of an ELEMENT rather than a compound?",
+    "options": [
+      "It is invisible",
+      "It has only one atom",
+      "Both atoms in O₂ are of the SAME element (oxygen)",
+      "It is a metal"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 68: O₂ has 2 identical oxygen atoms, so it is an elemental molecule, not a compound."
+  },
+  {
+    "id": "c6_science_ch5_6_q295",
+    "qNum": 295,
+    "question": "Which of the following is BOTH a molecule AND an element?",
+    "options": [
+      "NaCl",
+      "O₂",
+      "H₂O",
+      "He"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex.D Q2 / p. 68: O₂ has 2 joined atoms (molecule) of one type (element)."
+  },
+  {
+    "id": "c6_science_ch5_6_q296",
+    "qNum": 296,
+    "question": "All of the following are diatomic elements listed on p. 68 EXCEPT:",
+    "options": [
+      "Helium (He)",
+      "Chlorine (Cl₂)",
+      "Hydrogen (H₂)",
+      "Nitrogen (N₂)"
+    ],
+    "answerIndex": 0,
+    "reason": "Helium (He) is monoatomic; H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂, At₂ are diatomic (p. 68)."
+  },
+  {
+    "id": "c6_science_ch5_6_q297",
+    "qNum": 297,
+    "question": "In addition to the 7 standard diatomic elements (H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂), which 8th halogen is also listed as diatomic on p. 68?",
+    "options": [
+      "Neon (Ne₂)",
+      "Boron (B₂)",
+      "Carbon (C₂)",
+      "Astatine (At₂)"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 68 lists H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂, and Astatine (At₂)."
+  },
+  {
+    "id": "c6_science_ch5_6_q298",
+    "qNum": 298,
+    "question": "What is the chemical formula of an Ozone molecule?",
+    "options": [
+      "O₂",
+      "CO₂",
+      "O₃",
+      "O"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 68: Ozone has 3 oxygen atoms, written O₃."
+  },
+  {
+    "id": "c6_science_ch5_6_q299",
+    "qNum": 299,
+    "question": "What is the chemical formula of a Sulphur molecule shown on p. 68?",
+    "options": [
+      "S₆",
+      "S₈",
+      "S₂",
+      "S₄"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 68: Sulphur exists as an 8-atom ring molecule, S₈."
+  },
+  {
+    "id": "c6_science_ch5_6_q300",
+    "qNum": 300,
+    "question": "How do O₂ (oxygen gas) and O₃ (ozone) differ despite both being made ONLY of oxygen atoms (SLO 4)?",
+    "options": [
+      "They have different numbers of oxygen atoms per molecule and therefore different properties",
+      "O₃ is a metal while O₂ is a liquid",
+      "O₂ is a compound while O₃ is an atom",
+      "They have identical properties"
+    ],
+    "answerIndex": 0,
+    "reason": "SLO 4 & p. 68: Different molecular groupings of the same element have different properties."
+  },
+  {
+    "id": "c6_science_ch5_6_q301",
+    "qNum": 301,
+    "question": "Which statement is ALWAYS true?",
+    "options": [
+      "Every element is a single atom",
+      "Every atom is a compound",
+      "Every molecule is a compound",
+      "Every compound consists of two or more different elements"
+    ],
+    "answerIndex": 3,
+    "reason": "Elemental molecules like O₂ or S₈ are molecules but NOT compounds; compounds always have 2+ different elements (pp. 68–69)."
+  },
+  {
+    "id": "c6_science_ch5_6_q302",
+    "qNum": 302,
+    "question": "Which of the following is a monoatomic noble gas besides Helium (He)?",
+    "options": [
+      "Ozone (O₃)",
+      "Nitrogen (N₂)",
+      "Neon (Ne)",
+      "Fluorine (F₂)"
+    ],
+    "answerIndex": 2,
+    "reason": "Neon (Ne) is monoatomic like Helium (He)."
+  },
+  {
+    "id": "c6_science_ch5_6_q303",
+    "qNum": 303,
+    "question": "Which pairing of (Formula — Atom Count per Molecule) is CORRECT?",
+    "options": [
+      "O₂ — 3 atoms",
+      "O₃ — 3 atoms",
+      "S₈ — 6 atoms",
+      "H₂ — 4 atoms"
+    ],
+    "answerIndex": 1,
+    "reason": "O₃ has 3 oxygen atoms; O₂ has 2; S₈ has 8; H₂ has 2 (p. 68)."
+  },
+  {
+    "id": "c6_science_ch5_6_q304",
+    "qNum": 304,
+    "question": "CO₂ is the chemical formula of carbon dioxide. What is the ratio of carbon and oxygen in carbon dioxide?",
+    "options": [
+      "3:1",
+      "2:1",
+      "1:2",
+      "1:1"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex.A Q1 (p. 72): CO₂ has 1 Carbon atom and 2 Oxygen atoms → ratio 1:2."
+  },
+  {
+    "id": "c6_science_ch5_6_q305",
+    "qNum": 305,
+    "question": "Which of the following is a compound?",
+    "options": [
+      "Cl",
+      "C",
+      "NaCl",
+      "O₂"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex.A Q5 (p. 72) & ETEA CT #152: NaCl combines two different elements (Na and Cl)."
+  },
+  {
+    "id": "c6_science_ch5_6_q306",
+    "qNum": 306,
+    "question": "Sodium and Chlorine combine to form",
+    "options": [
+      "Sand",
+      "Chalk",
+      "Sugar",
+      "Salt"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex.A Q6 (p. 72) & p. 69: Sodium + Chlorine → Sodium chloride (common salt)."
+  },
+  {
+    "id": "c6_science_ch5_6_q307",
+    "qNum": 307,
+    "question": "What type of matter is made up by combining elements?",
+    "options": [
+      "Solid",
+      "Element",
+      "Molecule",
+      "Atom"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex.A Q8 (p. 72): Keyed C (Molecule) from printed options."
+  },
+  {
+    "id": "c6_science_ch5_6_q308",
+    "qNum": 308,
+    "question": "A compound is a pure substance formed when two or more different elements combine:",
+    "options": [
+      "Chemically in a fixed ratio by weight, forming a new substance",
+      "Without changing their original properties",
+      "Physically in any random ratio",
+      "Only by freezing"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex.B 2 & pp. 69, 71 (KP6): Compounds form chemically in a fixed ratio by weight."
+  },
+  {
+    "id": "c6_science_ch5_6_q309",
+    "qNum": 309,
+    "question": "What is the fundamental difference between C (Carbon) and CO₂ (Carbon dioxide) (Ex.C Q1, p. 73)?",
+    "options": [
+      "C is a compound and CO₂ is an element",
+      "Both are mixtures",
+      "Both are metals",
+      "C is an element (one type of atom) while CO₂ is a compound (carbon and oxygen chemically combined in 1:2 ratio)"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex.C Q1 (p. 73): C is an element; CO₂ is a compound of C and O."
+  },
+  {
+    "id": "c6_science_ch5_6_q310",
+    "qNum": 310,
+    "question": "How does a compound differ from its constituent elements (Ex.C Q5, p. 73)?",
+    "options": [
+      "A compound can be separated by hand-picking",
+      "A compound has only one type of atom",
+      "A compound is a new substance with completely different properties from the elements that formed it",
+      "A compound always keeps the exact properties of its elements"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.C Q5 & SLO 5 (pp. 61, 69): Chemical combination produces a new substance with new properties."
+  },
+  {
+    "id": "c6_science_ch5_6_q311",
+    "qNum": 311,
+    "question": "Complete the word equation from p. 69: Magnesium + Oxygen → _____",
+    "options": [
+      "Carbon dioxide",
+      "Magnesium oxide",
+      "Magnesium chloride",
+      "Magnesium hydride"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 69 Word Equation 1: Magnesium + oxygen → Magnesium oxide."
+  },
+  {
+    "id": "c6_science_ch5_6_q312",
+    "qNum": 312,
+    "question": "Complete the word equation from p. 69: Hydrogen + Oxygen → _____ (common name: water)",
+    "options": [
+      "Dihydrogen monoxide",
+      "Hydrogen peroxide",
+      "Carbon dioxide",
+      "Sodium chloride"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 69 Word Equation 3: Hydrogen + oxygen → dihydrogen monoxide (water)."
+  },
+  {
+    "id": "c6_science_ch5_6_q313",
+    "qNum": 313,
+    "question": "Complete the word equation from p. 69: Carbon + Oxygen → _____",
+    "options": [
+      "Sugar",
+      "Magnesium oxide",
+      "Carbon monoxide only",
+      "Carbon dioxide"
+    ],
+    "answerIndex": 3,
+    "reason": "Page 69 Word Equation 4: Carbon + oxygen → Carbon dioxide."
+  },
+  {
+    "id": "c6_science_ch5_6_q314",
+    "qNum": 314,
+    "question": "Compound is a pure form of substance. Which of the following is NOT a property of a compound?",
+    "options": [
+      "Components do not retain their original properties",
+      "Elements are chemically combined",
+      "Variable melting or boiling point",
+      "Cannot be separated easily by physical means"
+    ],
+    "answerIndex": 2,
+    "reason": "ETEA DM 2025 #93: Pure compounds have sharp/fixed melting and boiling points, not variable ones."
+  },
+  {
+    "id": "c6_science_ch5_6_q315",
+    "qNum": 315,
+    "question": "How many total atoms are in one molecule of Carbon dioxide (CO₂)?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex.A Q1: 1 C + 2 O = 3 atoms total."
+  },
+  {
+    "id": "c6_science_ch5_6_q316",
+    "qNum": 316,
+    "question": "All of the following are compounds EXCEPT:",
+    "options": [
+      "O₂",
+      "H₂O",
+      "CO₂",
+      "NaCl"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.A Q5: O₂ is an element (one atom type); NaCl, H₂O, CO₂ are compounds."
+  },
+  {
+    "id": "c6_science_ch5_6_q317",
+    "qNum": 317,
+    "question": "What is the chemical name of common table salt formed from Sodium + Chlorine?",
+    "options": [
+      "Hydrogen chloride",
+      "Sodium oxide",
+      "Calcium chloride",
+      "Sodium chloride"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex.A Q6 / p. 69: Sodium + Chlorine → Sodium chloride."
+  },
+  {
+    "id": "c6_science_ch5_6_q318",
+    "qNum": 318,
+    "question": "Which one of the following statements is TRUE regarding compounds?",
+    "options": [
+      "They are always in gaseous form",
+      "They are never decomposed",
+      "They can be decomposed into simpler substances chemically",
+      "They are always made of only one element"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of Ex.A Q8 / ETEA DM 2025 #75: Compounds can be decomposed into simpler substances by chemical means."
+  },
+  {
+    "id": "c6_science_ch5_6_q319",
+    "qNum": 319,
+    "question": "In Key Point 6, elements in a compound are chemically combined in a fixed ratio by:",
+    "options": [
+      "Temperature",
+      "Weight",
+      "Container shape",
+      "Colour"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex.C Q1 / KP6 (p. 71): Combined in a fixed ratio by weight."
+  },
+  {
+    "id": "c6_science_ch5_6_q320",
+    "qNum": 320,
+    "question": "Which statement accurately describes a compound?",
+    "options": [
+      "Two or more different elements chemically combined in a fixed ratio",
+      "A liquid that cannot freeze",
+      "A single type of atom only",
+      "Any two solids mixed together by hand"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.B 2 / pp. 69, 71: Compounds combine 2+ different elements chemically in a fixed ratio."
+  },
+  {
+    "id": "c6_science_ch5_6_q321",
+    "qNum": 321,
+    "question": "Which key property distinguishes an element from a compound (Ex.C Q5, p. 73)?",
+    "options": [
+      "Elements are always liquids; compounds are always solids",
+      "Elements have fixed ratios; compounds have random ratios",
+      "Elements are always artificial; compounds are always natural",
+      "Elements have one type of atom and cannot be broken down chemically; compounds have 2+ different elements chemically joined"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex.C Q5 (p. 73): Elements contain one atom type; compounds combine 2+ different elements chemically."
+  },
+  {
+    "id": "c6_science_ch5_6_q322",
+    "qNum": 322,
+    "question": "Which set lists common compounds used at home every day?",
+    "options": [
+      "Nitrogen (N₂), Oxygen (O₂), Neon (Ne)",
+      "Iron (Fe), Zinc (Zn), Mercury (Hg)",
+      "Water (H₂O), Table salt (NaCl), Sugar (C₁₂H₂₂O₁₁)",
+      "Gold (Au), Copper (Cu), Helium (He)"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.C Q6 & pp. 70–71: Water, table salt, and sugar are key household compounds."
+  },
+  {
+    "id": "c6_science_ch5_6_q323",
+    "qNum": 323,
+    "question": "What is the chemical formula and atom count of ONE molecule of Water (Table p. 70)?",
+    "options": [
+      "HO — 1 Hydrogen and 1 Oxygen atom",
+      "H₂O — 2 Hydrogen atoms and 1 Oxygen atom (3 atoms total)",
+      "HO₂ — 1 Hydrogen atom and 2 Oxygen atoms",
+      "H₂O₂ — 2 Hydrogen and 2 Oxygen atoms"
+    ],
+    "answerIndex": 1,
+    "reason": "Table (p. 70): Water = H₂O (H: 2, O: 1 → 3 atoms)."
+  },
+  {
+    "id": "c6_science_ch5_6_q324",
+    "qNum": 324,
+    "question": "The most abundant compound found in all living organisms / cells is:",
+    "options": [
+      "Water",
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA DM 2025 #73 & U6 p. 70: Water is the most important and abundant compound in living organisms."
+  },
+  {
+    "id": "c6_science_ch5_6_q325",
+    "qNum": 325,
+    "question": "What is the chemical formula and atom count of Table Salt (Table p. 70)?",
+    "options": [
+      "NaCl₂ — 1 Sodium and 2 Chlorine",
+      "KCl — 1 Potassium and 1 Chlorine",
+      "Na₂Cl — 2 Sodium and 1 Chlorine",
+      "NaCl — 1 Sodium and 1 Chlorine (2 atoms)"
+    ],
+    "answerIndex": 3,
+    "reason": "Table (p. 70): Table salt = NaCl (Na: 1, Cl: 1)."
+  },
+  {
+    "id": "c6_science_ch5_6_q326",
+    "qNum": 326,
+    "question": "In nature, Table Salt (NaCl) occurs mainly as:",
+    "options": [
+      "Clay or sand",
+      "Diamond or graphite",
+      "Rock salt or sea salt",
+      "Dry ice or steam"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 70: Table salt occurs naturally as rock salt or sea salt."
+  },
+  {
+    "id": "c6_science_ch5_6_q327",
+    "qNum": 327,
+    "question": "Which uses of Table Salt (NaCl) are highlighted on p. 70?",
+    "options": [
+      "Building aircraft and window frames",
+      "Taste, human and animal health, and food preservation",
+      "Generating electricity in dams",
+      "Filling weather balloons"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 70: Table salt is used for taste, human/animal health, and food preservation."
+  },
+  {
+    "id": "c6_science_ch5_6_q328",
+    "qNum": 328,
+    "question": "At room temperature, pure Water (H₂O) is a:",
+    "options": [
+      "Tasteless, odourless liquid",
+      "Salty white solid",
+      "Coloured metallic liquid",
+      "Sweet yellow gas"
+    ],
+    "answerIndex": 0,
+    "reason": "Page 70: Water is liquid at room temperature, tasteless, and odourless."
+  },
+  {
+    "id": "c6_science_ch5_6_q329",
+    "qNum": 329,
+    "question": "Why is Water (H₂O) called an extraordinary solvent on p. 70?",
+    "options": [
+      "It cannot be made in a laboratory",
+      "It never evaporates",
+      "It exists only as a liquid",
+      "It dissolves many different substances"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex.C Q6 / p. 70: Water dissolves many substances."
+  },
+  {
+    "id": "c6_science_ch5_6_q330",
+    "qNum": 330,
+    "question": "Which statement about Water is TRUE?",
+    "options": [
+      "Water exists only naturally and can never be made in a lab",
+      "Water exists only in liquid and solid states, never as gas",
+      "Water is a natural resource and can also be made in a laboratory",
+      "Water is an element"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 70: Water is a natural resource and can also be made in the laboratory (H + O)."
+  },
+  {
+    "id": "c6_science_ch5_6_q331",
+    "qNum": 331,
+    "question": "All of the following uses of Water are listed on p. 70 EXCEPT:",
+    "options": [
+      "Growing food and industry",
+      "Filling party balloons to make them float",
+      "Generating electricity",
+      "Drinking, washing, cleaning, and cooking"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 70 lists drinking, washing, cleaning, cooking, growing food, industry, and generating electricity."
+  },
+  {
+    "id": "c6_science_ch5_6_q332",
+    "qNum": 332,
+    "question": "What is the ratio of Hydrogen atoms to Oxygen atoms in Water (H₂O)?",
+    "options": [
+      "2:1",
+      "3:1",
+      "1:2",
+      "1:1"
+    ],
+    "answerIndex": 0,
+    "reason": "H₂O has 2 Hydrogen atoms to 1 Oxygen atom → 2:1 (contrast with CO₂ which is 1:2)."
+  },
+  {
+    "id": "c6_science_ch5_6_q333",
+    "qNum": 333,
+    "question": "What is the ratio of Sodium to Chlorine in Table Salt (NaCl)?",
+    "options": [
+      "1:2",
+      "2:1",
+      "1:3",
+      "1:1"
+    ],
+    "answerIndex": 3,
+    "reason": "Table (p. 70): NaCl has 1 Na and 1 Cl → ratio 1:1."
+  },
+  {
+    "id": "c6_science_ch5_6_q334",
+    "qNum": 334,
+    "question": "Pure sodium is a reactive metal and chlorine is a toxic greenish gas, yet NaCl is safe to eat because:",
+    "options": [
+      "Chlorine disappears when mixed",
+      "Sodium turns into sugar",
+      "Compounds have completely new properties different from their constituent elements",
+      "Table salt is a physical mixture"
+    ],
+    "answerIndex": 2,
+    "reason": "Chemical combination creates a new substance with new properties (pp. 69–70)."
+  },
+  {
+    "id": "c6_science_ch5_6_q335",
+    "qNum": 335,
+    "question": "What is the systematic chemical name for water given in the word equation on p. 69?",
+    "options": [
+      "Carbon monoxide",
+      "Dihydrogen monoxide",
+      "Hydrogen oxide",
+      "Sodium hydroxide"
+    ],
+    "answerIndex": 1,
+    "reason": "Page 69: Hydrogen + oxygen → dihydrogen monoxide (common name: water)."
+  },
+  {
+    "id": "c6_science_ch5_6_q336",
+    "qNum": 336,
+    "question": "Sugar is a compound of",
+    "options": [
+      "Carbon, Hydrogen, Oxygen",
+      "Hydrogen, Oxygen, Sodium",
+      "Calcium, Carbon, Oxygen",
+      "Molecule, Atom, Compound"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex.A Q4 (p. 72): Sugar (C₁₂H₂₂O₁₁) is made of Carbon, Hydrogen, and Oxygen."
+  },
+  {
+    "id": "c6_science_ch5_6_q337",
+    "qNum": 337,
+    "question": "Sugar is made by plants in the process called:",
+    "options": [
+      "Sucrosynthesis",
+      "Chemosynthesis",
+      "Glucosynthesis",
+      "Photosynthesis"
+    ],
+    "answerIndex": 3,
+    "reason": "ETEA PET 2025 #52 / U6 p. 71: Plants make sugar via photosynthesis."
+  },
+  {
+    "id": "c6_science_ch5_6_q338",
+    "qNum": 338,
+    "question": "What is the chemical formula of table sugar (sucrose) given on pp. 70–71?",
+    "options": [
+      "NaCl",
+      "C₆H₁₂O₆",
+      "C₁₂H₂₂O₁₁",
+      "CO₂"
+    ],
+    "answerIndex": 2,
+    "reason": "Pages 70–71: Sucrose (table sugar) has formula C₁₂H₂₂O₁₁."
+  },
+  {
+    "id": "c6_science_ch5_6_q339",
+    "qNum": 339,
+    "question": "According to the Table on p. 70, one molecule of Sugar (C₁₂H₂₂O₁₁) contains how many Carbon, Hydrogen, and Oxygen atoms respectively?",
+    "options": [
+      "C: 6, H: 12, O: 6",
+      "C: 12, H: 22, O: 11",
+      "C: 11, H: 22, O: 12",
+      "C: 12, H: 11, O: 22"
+    ],
+    "answerIndex": 1,
+    "reason": "Table (p. 70): C = 12, H = 22, O = 11."
+  },
+  {
+    "id": "c6_science_ch5_6_q340",
+    "qNum": 340,
+    "question": "What is the TOTAL number of atoms in one molecule of sucrose (C₁₂H₂₂O₁₁)?",
+    "options": [
+      "45",
+      "34",
+      "55",
+      "24"
+    ],
+    "answerIndex": 0,
+    "reason": "12 + 22 + 11 = 45 atoms total in C₁₂H₂₂O₁₁ (p. 70)."
+  },
+  {
+    "id": "c6_science_ch5_6_q341",
+    "qNum": 341,
+    "question": "According to 'Did You Know?', the sugar we use at home mainly comes from which plant?",
+    "options": [
+      "Pine tree",
+      "Wheat",
+      "Cotton",
+      "Sugarcane"
+    ],
+    "answerIndex": 3,
+    "reason": "Did You Know? (p. 71): Household sugar comes from sugarcane."
+  },
+  {
+    "id": "c6_science_ch5_6_q342",
+    "qNum": 342,
+    "question": "What general formula for sugars/carbohydrates is printed on p. 71?",
+    "options": [
+      "NaₙClₙ",
+      "HₙOₙ",
+      "Cₙ(H₂O)ₙ",
+      "CₙNₙ"
+    ],
+    "answerIndex": 2,
+    "reason": "Page 71 prints the general formula Cₙ(H₂O)ₙ for sugars."
+  },
+  {
+    "id": "c6_science_ch5_6_q343",
+    "qNum": 343,
+    "question": "Which chemical name is given on p. 71 for common table sugar (C₁₂H₂₂O₁₁)?",
+    "options": [
+      "Sodium chloride",
+      "Sucrose",
+      "Methane",
+      "Lactose"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of Ex.A Q4 / p. 71: Table sugar is sucrose (note: disaccharide, not simplest sugar)."
+  },
+  {
+    "id": "c6_science_ch5_6_q344",
+    "qNum": 344,
+    "question": "In C₁₂H₂₂O₁₁ (sucrose), what is the ratio of Hydrogen atoms to Oxygen atoms?",
+    "options": [
+      "2:1",
+      "3:1",
+      "1:1",
+      "1:2"
+    ],
+    "answerIndex": 0,
+    "reason": "22 H: 11 O simplifies to 2:1 (matching water H₂O in Cₙ(H₂O)ₙ)."
+  },
+  {
+    "id": "c6_science_ch5_6_q345",
+    "qNum": 345,
+    "question": "Sugar found in milk is commonly in the form of:",
+    "options": [
+      "Sucrose",
+      "Fructose",
+      "Starch",
+      "Lactose"
+    ],
+    "answerIndex": 3,
+    "reason": "ETEA PET 2025 #29: Milk sugar is lactose (whereas cane/table sugar is sucrose)."
+  },
+  {
+    "id": "c6_science_ch5_6_q346",
+    "qNum": 346,
+    "question": "Why is sugar classified as a compound rather than an element?",
+    "options": [
+      "It dissolves in water",
+      "It comes from plants",
+      "It consists of three different elements (C, H, O) chemically combined in fixed proportions",
+      "It is sweet"
+    ],
+    "answerIndex": 2,
+    "reason": "Sugar combines C, H, and O chemically in fixed proportions (p. 71)."
+  },
+  {
+    "id": "c6_science_ch5_6_q347",
+    "qNum": 347,
+    "question": "Which element is NOT present in a molecule of sugar (C₁₂H₂₂O₁₁)?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon",
+      "Hydrogen"
+    ],
+    "answerIndex": 1,
+    "reason": "Sugar contains only C, H, and O — no Nitrogen (pp. 70–72)."
+  },
+  {
+    "id": "c6_science_ch5_6_q348",
+    "qNum": 348,
+    "question": "Ranking the three compounds in the Table on p. 70 from FEWEST atoms per molecule to MOST atoms per molecule gives:",
+    "options": [
+      "Table salt (2) → Water (3) → Sugar (45)",
+      "Sugar → Water → Table salt",
+      "Water (3) → Table salt (2) → Sugar (45)",
+      "Table salt → Sugar → Water"
+    ],
+    "answerIndex": 0,
+    "reason": "Table (p. 70): NaCl = 2 atoms, H₂O = 3 atoms, C₁₂H₂₂O₁₁ = 45 atoms."
+  },
+  {
+    "id": "c6_science_ch5_6_q349",
+    "qNum": 349,
+    "question": "Which element is most numerous by atom count in a single molecule of sucrose (C₁₂H₂₂O₁₁)?",
+    "options": [
+      "Oxygen (11)",
+      "All are equal",
+      "Carbon (12)",
+      "Hydrogen (22)"
+    ],
+    "answerIndex": 3,
+    "reason": "Hydrogen has 22 atoms per sucrose molecule, more than C (12) or O (11) (p. 70)."
+  },
+  {
+    "id": "c6_science_ch5_6_q350",
+    "qNum": 350,
+    "question": "In Exercise C Q2, classifying items into Elements vs. Compounds places which group strictly under ELEMENTS?",
+    "options": [
+      "Sugar, Carbon dioxide, Oxygen, Salt",
+      "Water, Salt, Sugar, Carbon dioxide",
+      "Copper, Gold, Oxygen, Carbon",
+      "Water, Copper, Salt, Gold"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.C Q2 (p. 73): Copper, Gold, Oxygen, and Carbon are elements."
+  },
+  {
+    "id": "c6_science_ch5_6_q351",
+    "qNum": 351,
+    "question": "In Project Work F, building 3D models of H₂O, CO₂, and CH₄ requires how many atoms for Methane (CH₄)?",
+    "options": [
+      "4 carbon and 4 hydrogen",
+      "1 carbon and 4 hydrogen",
+      "1 carbon and 1 hydrogen",
+      "4 carbon and 1 hydrogen"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex.F Project (p. 74) & ETEA CT #15: Methane (CH₄) has 1 Carbon atom and 4 Hydrogen atoms."
+  },
+  {
+    "id": "c6_science_ch5_6_q352",
+    "qNum": 352,
+    "question": "Which group contains ONLY COMPOUNDS?",
+    "options": [
+      "H₂O, CO₂, NaCl, C₁₂H₂₂O₁₁",
+      "Cu, Al, Au, Hg",
+      "He, Ne, O₃, Cl₂",
+      "H₂, O₂, N₂, S₈"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of Ex.C Q2: H₂O, CO₂, NaCl, and C₁₂H₂₂O₁₁ each combine 2+ different elements."
+  },
+  {
+    "id": "c6_science_ch5_6_q353",
+    "qNum": 353,
+    "question": "If a student uses plasticine balls and straws (Project Work F, p. 74) to build one model each of H₂O, CO₂, and CH₄, how many total balls (atoms) are needed?",
+    "options": [
+      "6",
+      "8",
+      "15",
+      "11"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of Ex.F Project: H₂O (3) + CO₂ (3) + CH₄ (5) = 11 atoms total."
+  },
+  {
+    "id": "c6_science_ch5_6_q354",
+    "qNum": 354,
+    "question": "Which Latin-derived symbol pair is matched CORRECTLY?",
+    "options": [
+      "Gold = Ag; Mercury = Hg",
+      "Sodium = S; Gold = Au",
+      "Gold = Au; Mercury = Hg",
+      "Mercury = Mg; Sodium = Na"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex.C Q4 (p. 73): Gold = Au (Aurum), Mercury = Hg (Hydrargyrum), Sodium = Na (Natrium)."
+  },
+  {
+    "id": "c6_science_ch5_6_q355",
+    "qNum": 355,
+    "question": "What is the difference between 'Co' and 'CO'?",
+    "options": [
+      "Both mean Carbon monoxide",
+      "Co is the element Cobalt; CO is the compound Carbon monoxide",
+      "Co is Copper; CO is Calcium oxide",
+      "Both mean Cobalt"
+    ],
+    "answerIndex": 1,
+    "reason": "Capitalization matters: Co = element Cobalt; CO = compound of C and O."
+  },
+  {
+    "id": "c6_science_ch5_6_q356",
+    "qNum": 356,
+    "question": "Which row correctly contrasts METALS vs. NON-METALS?",
+    "options": [
+      "Metals: shiny, good conductors, sonorous | Non-metals: dull, poor conductors, non-sonorous",
+      "Metals: never form alloys | Non-metals: always form alloys",
+      "Metals: dull, brittle | Non-metals: shiny, sonorous",
+      "Metals: low MP/BP | Non-metals: high MP/BP"
+    ],
+    "answerIndex": 0,
+    "reason": "Pages 64–65: Metals = shiny/conductive/sonorous; Non-metals = dull/poor conductors/non-sonorous."
+  },
+  {
+    "id": "c6_science_ch5_6_q357",
+    "qNum": 357,
+    "question": "Arranging from SIMPLEST/SMALLEST building block to MORE COMPLEX gives:",
+    "options": [
+      "Compound → Molecule → Atom",
+      "Element → Atom → Subatomic",
+      "Alloy → Atom → Element",
+      "Atom → Molecule → Compound (of different elements)"
+    ],
+    "answerIndex": 3,
+    "reason": "Atoms combine into molecules; different elements combine into compounds (pp. 62, 68–69)."
+  },
+  {
+    "id": "c6_science_ch5_6_q358",
+    "qNum": 358,
+    "question": "Which of the following is NOT among the first 10 elements of the Periodic Table?",
+    "options": [
+      "Boron",
+      "Fluorine (F)",
+      "Sodium (Na)",
+      "Beryllium (Be)"
+    ],
+    "answerIndex": 2,
+    "reason": "Sodium (Na) is element #11; the first 10 end at Neon (Ne, #10) (p. 63)."
+  },
+  {
+    "id": "c6_science_ch5_6_q359",
+    "qNum": 359,
+    "question": "Which formula represents a molecule of an ELEMENT (not a compound) containing 8 identical atoms?",
+    "options": [
+      "NaCl",
+      "S₈",
+      "O₃",
+      "CH₄"
+    ],
+    "answerIndex": 1,
+    "reason": "Sulphur (S₈) is an 8-atom elemental molecule (p. 68)."
+  },
+  {
+    "id": "c6_science_ch5_6_q360",
+    "qNum": 360,
+    "question": "Which word equation from p. 69 produces a metallic oxide?",
+    "options": [
+      "Magnesium + Oxygen → Magnesium oxide",
+      "Sodium + Chlorine → Sodium chloride",
+      "Hydrogen + Oxygen → Dihydrogen monoxide",
+      "Carbon + Oxygen → Carbon dioxide"
+    ],
+    "answerIndex": 0,
+    "reason": "Magnesium is a metal, so Magnesium + Oxygen → Magnesium oxide (p. 69)."
+  },
+  {
+    "id": "c6_science_ch5_6_q361",
+    "qNum": 361,
+    "question": "Which pairing of (Element — Key Fact from Unit 6) is INCORRECT?",
+    "options": [
+      "Nitrogen — 78% of Earth's atmosphere",
+      "Oxygen — 65% of human body",
+      "Hydrogen — ~75% of universe mass",
+      "Aluminium — liquid metal at room temperature"
+    ],
+    "answerIndex": 3,
+    "reason": "Mercury (not Aluminium) is liquid at room temperature; Aluminium is a solid lightweight metal (pp. 64, 67)."
+  },
+  {
+    "id": "c6_science_ch5_6_q362",
+    "qNum": 362,
+    "question": "According to Key Point 7, elements are classified into metals and non-metals based on their:",
+    "options": [
+      "Cost",
+      "Alphabetical names",
+      "Physical properties",
+      "Discovery year"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point 7 & SLO 9 (pp. 61, 71): Elements are classified by physical properties."
+  },
+  {
+    "id": "c6_science_ch5_6_q363",
+    "qNum": 363,
+    "question": "Which symbol correctly represents Calcium?",
+    "options": [
+      "C",
+      "Ca",
+      "CA",
+      "Cl"
+    ],
+    "answerIndex": 1,
+    "reason": "Calcium = Ca (C = Carbon, Cl = Chlorine) (pp. 63, 73)."
+  },
+  {
+    "id": "c6_science_ch5_6_q364",
+    "qNum": 364,
+    "question": "A student mixes iron filings and sulphur powder in a dish without heating. The result is a mixture, NOT a compound, because:",
+    "options": [
+      "No chemical combination occurred and components keep their own properties",
+      "Sulphur is a liquid",
+      "Mixtures always have fixed ratios",
+      "Iron is a non-metal"
+    ],
+    "answerIndex": 0,
+    "reason": "ETEA PET 2025 #90 & U6 p. 69: Compounds require chemical combination forming a new substance."
+  }
+]

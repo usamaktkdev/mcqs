@@ -163,6 +163,12 @@
               "title": "Unit 3: Balanced Diet & Unit 4: Human Digestive System",
               "file": "data/class6/science/ch3-4.json",
               "count": 350
+            },
+            {
+              "id": "c6_science_ch5_6",
+              "title": "Unit 5: Matter as Particles & Unit 6: Elements and Compounds",
+              "file": "data/class6/science/ch5-6.json",
+              "count": 364
             }
           ]
         }
