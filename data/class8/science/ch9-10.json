@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "c8_science_ch9_10_q1",
+    "qNum": 1,
+    "question": "How are we able to see non-luminous objects such as a wooden table or a chair in a lit room?",
+    "options": [
+      "Light from a luminous source strikes them and reflects into our eyes.",
+      "They refract air molecules around their edges.",
+      "They absorb all light and radiate visible heat.",
+      "They emit their own faint light in the dark."
+    ],
+    "answerIndex": 0,
+    "reason": "Non-luminous objects do not produce their own light; they are visible because they reflect light from luminous sources into our eyes (pp. 124, 148)."
+  },
+  {
+    "id": "c8_science_ch9_10_q2",
+    "qNum": 2,
+    "question": "Which of the following is an example of a luminous object?",
+    "options": [
+      "The Sun",
+      "A plastic chair",
+      "A wooden table",
+      "A polished silver spoon"
+    ],
+    "answerIndex": 0,
+    "reason": "Luminous objects (such as the Sun or a glowing bulb) produce and emit their own light (p. 124)."
+  },
+  {
+    "id": "c8_science_ch9_10_q3",
+    "qNum": 3,
+    "question": "Which of the following is an example of a non-luminous object?",
+    "options": [
+      "The Sun",
+      "A glowing electric bulb",
+      "A burning candle flame",
+      "The Moon"
+    ],
+    "answerIndex": 3,
+    "reason": "The Moon does not produce its own light; it shines by reflecting sunlight (p. 124; PST Malakand 2022 #149)."
+  },
+  {
+    "id": "c8_science_ch9_10_q4",
+    "qNum": 4,
+    "question": "A wooden box does not allow light to pass through it because it is:",
+    "options": [
+      "opaque",
+      "translucent",
+      "luminous",
+      "transparent"
+    ],
+    "answerIndex": 0,
+    "reason": "Opaque objects block light from passing through them, absorbing or reflecting it instead (p. 124; CT 2021 #147)."
+  },
+  {
+    "id": "c8_science_ch9_10_q5",
+    "qNum": 5,
+    "question": "Materials such as frosted glass and certain plastics that allow only some light to pass through while scattering it are called:",
+    "options": [
+      "reflective",
+      "transparent",
+      "opaque",
+      "translucent"
+    ],
+    "answerIndex": 3,
+    "reason": "Translucent materials transmit some light but scatter it so objects behind them are not clearly visible (p. 124)."
+  },
+  {
+    "id": "c8_science_ch9_10_q6",
+    "qNum": 6,
+    "question": "When an opaque object absorbs light energy, that light energy is primarily converted into:",
+    "options": [
+      "electrical energy",
+      "sound energy",
+      "thermal (heat) energy",
+      "nuclear energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Absorbed light is converted into thermal energy, which is why objects absorbing more light feel warmer (p. 124)."
+  },
+  {
+    "id": "c8_science_ch9_10_q7",
+    "qNum": 7,
+    "question": "In a completely dark, windowless room with no light source turned on, why can a person not see a white wall right in front of them?",
+    "options": [
+      "There is no incident light to reflect off the non-luminous wall into the eye.",
+      "The eye stops working in closed rooms.",
+      "Light cannot travel through still air.",
+      "White walls absorb all light in the dark."
+    ],
+    "answerIndex": 0,
+    "reason": "A non-luminous wall is seen only when light from an external source strikes it and reflects to the eye (pp. 124, 148)."
+  },
+  {
+    "id": "c8_science_ch9_10_q8",
+    "qNum": 8,
+    "question": "Why do dark-coloured or black clothes feel hotter in bright sunlight than light-coloured clothes?",
+    "options": [
+      "Dark colours absorb more light energy and convert it into thermal energy.",
+      "Dark colours refract sunlight into ultraviolet rays.",
+      "Dark colours transmit more sunlight through the fabric.",
+      "Dark colours reflect all sunlight back onto the skin."
+    ],
+    "answerIndex": 0,
+    "reason": "Dark/black surfaces absorb most incident light and convert it into thermal energy, making them feel hotter (p. 124)."
+  },
+  {
+    "id": "c8_science_ch9_10_q9",
+    "qNum": 9,
+    "question": "Which material is the best example of a transparent substance?",
+    "options": [
+      "Frosted bathroom glass",
+      "A wooden door",
+      "A brick wall",
+      "Clear window glass"
+    ],
+    "answerIndex": 3,
+    "reason": "Clear glass transmits almost all visible light straight through, allowing clear viewing (p. 124)."
+  },
+  {
+    "id": "c8_science_ch9_10_q10",
+    "qNum": 10,
+    "question": "When light strikes a highly polished mirror, what happens to the light?",
+    "options": [
+      "All of the light is absorbed as heat.",
+      "Half is transmitted and half is refracted.",
+      "Most of the light is reflected, none is transmitted, and very little is absorbed.",
+      "Most of the light is transmitted through the mirror."
+    ],
+    "answerIndex": 2,
+    "reason": "Polished mirrors are opaque surfaces that reflect most incident light, transmit none, and absorb very little (p. 124)."
+  },
+  {
+    "id": "c8_science_ch9_10_q11",
+    "qNum": 11,
+    "question": "When light strikes matter, which three interactions can occur?",
+    "options": [
+      "Magnetization, polarization, and ionization",
+      "Conduction, convection, and radiation",
+      "Transmission, absorption, and reflection",
+      "Evaporation, condensation, and melting"
+    ],
+    "answerIndex": 2,
+    "reason": "Light interacting with matter can be transmitted, absorbed, or reflected (pp. 124, 146)."
+  },
+  {
+    "id": "c8_science_ch9_10_q12",
+    "qNum": 12,
+    "question": "Which of the following is NOT a non-luminous object?",
+    "options": [
+      "A switched-on electric bulb",
+      "A classroom desk",
+      "A printed textbook",
+      "A glass marble"
+    ],
+    "answerIndex": 0,
+    "reason": "A switched-on electric bulb generates its own light and is therefore luminous (p. 124)."
+  },
+  {
+    "id": "c8_science_ch9_10_q13",
+    "qNum": 13,
+    "question": "Why is frosted glass often used for bathroom windows instead of clear glass?",
+    "options": [
+      "It is completely opaque and blocks all light.",
+      "It converts light into sound waves.",
+      "It reflects 100% of sunlight.",
+      "It is translucent, allowing daylight to enter while preventing clear sight through the pane."
+    ],
+    "answerIndex": 3,
+    "reason": "Translucent frosted glass lets light pass through for illumination while blurring the view for privacy (p. 124)."
+  },
+  {
+    "id": "c8_science_ch9_10_q14",
+    "qNum": 14,
+    "question": "If a clean sheet of clear glass is placed in front of a flashlight beam, which interaction predominates?",
+    "options": [
+      "Total blocking",
+      "Absorption",
+      "Transmission",
+      "Diffuse reflection"
+    ],
+    "answerIndex": 2,
+    "reason": "Transparent materials such as clear glass primarily transmit light (p. 124)."
+  },
+  {
+    "id": "c8_science_ch9_10_q15",
+    "qNum": 15,
+    "question": "Which statement correctly distinguishes opaque from translucent materials?",
+    "options": [
+      "Opaque materials transmit all light; translucent materials transmit none.",
+      "Both opaque and translucent materials allow clear images to pass through.",
+      "Translucent materials absorb 100% of light.",
+      "Opaque materials transmit no light; translucent materials transmit some light without a clear view."
+    ],
+    "answerIndex": 3,
+    "reason": "Opaque objects transmit zero light; translucent materials transmit partial scattered light (p. 124)."
+  },
+  {
+    "id": "c8_science_ch9_10_q16",
+    "qNum": 16,
+    "question": "What is the speed of light in a vacuum (and approximately in air)?",
+    "options": [
+      "300,000 km/s",
+      "3,000 km/s",
+      "3,000,000 km/s",
+      "30,000 km/s"
+    ],
+    "answerIndex": 0,
+    "reason": "Light travels at 300,000 km/s (3 × 10⁸ m/s) in a vacuum (pp. 125, 146; PST Bannu-Kohat 2022 #209)."
+  },
+  {
+    "id": "c8_science_ch9_10_q17",
+    "qNum": 17,
+    "question": "Expressed in metres per second (m/s), the speed of light in a vacuum is:",
+    "options": [
+      "3 × 10¹⁰ m/s",
+      "3 × 10⁵ m/s",
+      "3 × 10⁶ m/s",
+      "3 × 10⁸ m/s"
+    ],
+    "answerIndex": 3,
+    "reason": "300,000 km/s equals 300,000,000 m/s = 3 × 10⁸ m/s (p. 125; CT Ex-FATA 2019 #182)."
+  },
+  {
+    "id": "c8_science_ch9_10_q18",
+    "qNum": 18,
+    "question": "Approximately how long does light take to travel from the Sun (150 million km away) to the Earth?",
+    "options": [
+      "1.3 seconds",
+      "20 minutes",
+      "8 minutes and 20 seconds",
+      "8 seconds"
+    ],
+    "answerIndex": 2,
+    "reason": "Sunlight covers 150 million km at 300,000 km/s in 500 seconds = 8 minutes and 20 seconds (p. 125; DM 2022 #117)."
+  },
+  {
+    "id": "c8_science_ch9_10_q19",
+    "qNum": 19,
+    "question": "How long does reflected sunlight from the Moon take to reach the Earth?",
+    "options": [
+      "13 seconds",
+      "1.3 seconds",
+      "0.01 seconds",
+      "8 minutes and 20 seconds"
+    ],
+    "answerIndex": 1,
+    "reason": "Light reflected from the Moon reaches Earth in 1.3 seconds (p. 125; note: ETEA past papers also key 1.5 s)."
+  },
+  {
+    "id": "c8_science_ch9_10_q20",
+    "qNum": 20,
+    "question": "Roughly how many times faster does light travel than sound?",
+    "options": [
+      "1 million times faster",
+      "100 times faster",
+      "10 times faster",
+      "1,000 times faster"
+    ],
+    "answerIndex": 0,
+    "reason": "Light travels nearly one million times faster than sound (p. 125)."
+  },
+  {
+    "id": "c8_science_ch9_10_q21",
+    "qNum": 21,
+    "question": "During a thunderstorm, why do we see the flash of lightning before we hear the clap of thunder?",
+    "options": [
+      "Lightning occurs several seconds before thunder is produced.",
+      "Sound cannot travel through rain.",
+      "The human eye reacts faster than the ear by several seconds.",
+      "Light travels much faster than sound."
+    ],
+    "answerIndex": 3,
+    "reason": "Lightning and thunder occur simultaneously, but light travels ~1 million times faster than sound (p. 125)."
+  },
+  {
+    "id": "c8_science_ch9_10_q22",
+    "qNum": 22,
+    "question": "How does the speed of light in a material medium such as water or glass compare with its speed in a vacuum?",
+    "options": [
+      "It is identical in all media.",
+      "It drops to zero in water.",
+      "It is slower in a material medium than in a vacuum.",
+      "It is slightly faster in water and glass."
+    ],
+    "answerIndex": 2,
+    "reason": "Light travels fastest in a vacuum and slows down when entering a transparent medium like air, water, or glass (pp. 125, 137)."
+  },
+  {
+    "id": "c8_science_ch9_10_q23",
+    "qNum": 23,
+    "question": "According to physics, how does the speed of light in a vacuum compare to all other known speeds in the universe?",
+    "options": [
+      "It is slower than the speed of sound in steel.",
+      "It is the fastest known speed in the universe.",
+      "It is slower than the speed of electricity in copper.",
+      "It is equal to the speed of jet aircraft."
+    ],
+    "answerIndex": 1,
+    "reason": "The speed of light in a vacuum (3 × 10⁸ m/s) is the fastest known speed in the universe (p. 125)."
+  },
+  {
+    "id": "c8_science_ch9_10_q24",
+    "qNum": 24,
+    "question": "Using the speed of light as 300,000 km/s, how far does a beam of light travel in 2 seconds in a vacuum?",
+    "options": [
+      "600,000 km",
+      "150,000 km",
+      "300,000 km",
+      "900,000 km"
+    ],
+    "answerIndex": 0,
+    "reason": "Distance = speed × time = 300,000 km/s × 2 s = 600,000 km (p. 125)."
+  },
+  {
+    "id": "c8_science_ch9_10_q25",
+    "qNum": 25,
+    "question": "The Sun is about 150,000,000 km from Earth. Dividing this distance by 300,000 km/s gives the travel time of sunlight in seconds as:",
+    "options": [
+      "5,000 seconds",
+      "150 seconds",
+      "50 seconds",
+      "500 seconds"
+    ],
+    "answerIndex": 3,
+    "reason": "150,000,000 / 300,000 = 500 seconds, which equals 8 minutes and 20 seconds (p. 125)."
+  },
+  {
+    "id": "c8_science_ch9_10_q26",
+    "qNum": 26,
+    "question": "In which of the following media does light travel at the GREATEST speed?",
+    "options": [
+      "Diamond",
+      "Glass",
+      "Vacuum",
+      "Water"
+    ],
+    "answerIndex": 2,
+    "reason": "Light travels fastest in a vacuum where there are no particles to impede its propagation (p. 125)."
+  },
+  {
+    "id": "c8_science_ch9_10_q27",
+    "qNum": 27,
+    "question": "Does light require a material medium (like air or water) to travel from the Sun to the Earth?",
+    "options": [
+      "Yes, it travels through outer-space air.",
+      "No, light can travel through the vacuum of space.",
+      "Yes, it requires water vapour in space.",
+      "Only red light can travel through a vacuum."
+    ],
+    "answerIndex": 1,
+    "reason": "Light travels readily through the vacuum of outer space at 300,000 km/s (p. 125)."
+  },
+  {
+    "id": "c8_science_ch9_10_q28",
+    "qNum": 28,
+    "question": "If light travels 300,000 km in 1 second, how many kilometres does it travel in 1.3 seconds (the Earth–Moon distance)?",
+    "options": [
+      "About 390,000 km",
+      "About 3,900,000 km",
+      "About 150,000 km",
+      "About 39,000 km"
+    ],
+    "answerIndex": 0,
+    "reason": "300,000 km/s × 1.3 s = 390,000 km (p. 125)."
+  },
+  {
+    "id": "c8_science_ch9_10_q29",
+    "qNum": 29,
+    "question": "Which sequence correctly orders the speed of light from FASTEST to SLOWEST?",
+    "options": [
+      "Air > Vacuum > Glass > Water",
+      "Glass > Water > Air > Vacuum",
+      "Water > Glass > Vacuum > Air",
+      "Vacuum > Air > Water > Glass"
+    ],
+    "answerIndex": 3,
+    "reason": "Light is fastest in vacuum, slightly slower in air, slower in water, and slower still in glass (pp. 125, 137)."
+  },
+  {
+    "id": "c8_science_ch9_10_q30",
+    "qNum": 30,
+    "question": "If the Sun were to stop shining at this exact instant, how long would people on Earth continue to see sunlight?",
+    "options": [
+      "Immediately stop seeing it",
+      "For 1.3 seconds",
+      "For 8 minutes and 20 seconds",
+      "For 24 hours"
+    ],
+    "answerIndex": 2,
+    "reason": "Because sunlight takes 8 minutes and 20 seconds to reach Earth, the last emitted light would arrive 8 min 20 s later (p. 125)."
+  },
+  {
+    "id": "c8_science_ch9_10_q31",
+    "qNum": 31,
+    "question": "What happens when a narrow beam of white sunlight passes through a triangular glass prism?",
+    "options": [
+      "It reflects back without entering the glass.",
+      "It splits into a band of seven colours called a spectrum.",
+      "It changes into sound waves.",
+      "It turns completely black."
+    ],
+    "answerIndex": 1,
+    "reason": "White light is a mixture of seven colours; a triangular glass prism separates them into a visible spectrum (pp. 126, 148)."
+  },
+  {
+    "id": "c8_science_ch9_10_q32",
+    "qNum": 32,
+    "question": "When white sunlight passes through a triangular glass prism, which colour of the spectrum bends the LEAST?",
+    "options": [
+      "Red",
+      "Green",
+      "Violet",
+      "Blue"
+    ],
+    "answerIndex": 0,
+    "reason": "Red light bends the least when refracted through a glass prism (p. 126; CT Malakand P2 2025 #94/#97)."
+  },
+  {
+    "id": "c8_science_ch9_10_q33",
+    "qNum": 33,
+    "question": "When white sunlight passes through a triangular glass prism, which colour of the spectrum bends the MOST?",
+    "options": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Violet"
+    ],
+    "answerIndex": 3,
+    "reason": "Violet light bends the most on passing through a glass prism, appearing at the bottom of the dispersed spectrum (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q34",
+    "qNum": 34,
+    "question": "The splitting of white light into its seven component colours by a prism or water droplets is called:",
+    "options": [
+      "absorption",
+      "shadow formation",
+      "dispersion",
+      "reflection"
+    ],
+    "answerIndex": 2,
+    "reason": "Dispersion is the separation of white light into its component colours (p. 126; PST D.I. Khan 2022 #103)."
+  },
+  {
+    "id": "c8_science_ch9_10_q35",
+    "qNum": 35,
+    "question": "What is produced when all seven colours of the visible light spectrum are combined together again?",
+    "options": [
+      "Grey light",
+      "White light",
+      "Black light",
+      "Brown light"
+    ],
+    "answerIndex": 1,
+    "reason": "Mixing all seven colours of the visible spectrum recombines them into white light (p. 126; DM 2022 #114)."
+  },
+  {
+    "id": "c8_science_ch9_10_q36",
+    "qNum": 36,
+    "question": "Which list shows the seven colours of the visible spectrum in the correct order from least bent to most bent through a prism?",
+    "options": [
+      "Red, orange, yellow, green, blue, indigo, violet",
+      "Violet, indigo, blue, green, yellow, orange, red",
+      "Red, yellow, orange, blue, green, violet, indigo",
+      "Blue, green, yellow, orange, red, indigo, violet"
+    ],
+    "answerIndex": 0,
+    "reason": "From least bent to most bent, the spectrum order is Red, Orange, Yellow, Green, Blue, Indigo, Violet (ROYGBIV) (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q37",
+    "qNum": 37,
+    "question": "A rainbow formed in the sky after rain is a natural example of which optical phenomenon?",
+    "options": [
+      "Absorption of light",
+      "Magnetic deflection",
+      "Diffuse reflection",
+      "Dispersion of white sunlight"
+    ],
+    "answerIndex": 3,
+    "reason": "Raindrops act like tiny prisms, dispersing white sunlight into a seven-colour rainbow (p. 126; PST D.I. Khan 2022 #103)."
+  },
+  {
+    "id": "c8_science_ch9_10_q38",
+    "qNum": 38,
+    "question": "Which colour lies exactly in the middle of the seven-colour visible spectrum?",
+    "options": [
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "answerIndex": 2,
+    "reason": "In Red–Orange–Yellow–Green–Blue–Indigo–Violet, Green is the 4th (middle) colour (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q39",
+    "qNum": 39,
+    "question": "Why does a triangular glass prism separate white light into different colours?",
+    "options": [
+      "The glass paints each ray a different colour.",
+      "Each colour of light bends by a slightly different amount as it refracts through the prism.",
+      "The prism destroys all colours except red and violet.",
+      "Light reflects off the prism without entering it."
+    ],
+    "answerIndex": 1,
+    "reason": "Different colours bend by different amounts in glass—red least, violet most—causing them to fan out (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q40",
+    "qNum": 40,
+    "question": "Which of the following is NOT one of the seven traditional colours of the visible spectrum?",
+    "options": [
+      "Pink",
+      "Orange",
+      "Violet",
+      "Indigo"
+    ],
+    "answerIndex": 0,
+    "reason": "The seven spectrum colours are red, orange, yellow, green, blue, indigo, and violet; pink is not a spectrum colour (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q41",
+    "qNum": 41,
+    "question": "Between orange light and blue light passing through the same glass prism, which one bends more?",
+    "options": [
+      "Neither bends at all",
+      "Orange light",
+      "Both bend by the exact same angle",
+      "Blue light"
+    ],
+    "answerIndex": 3,
+    "reason": "Bending increases from red toward violet, so blue bends more than orange (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q42",
+    "qNum": 42,
+    "question": "The band of seven colours formed on a screen after white light passes through a glass prism is called a:",
+    "options": [
+      "shadow",
+      "normal",
+      "spectrum",
+      "virtual image"
+    ],
+    "answerIndex": 2,
+    "reason": "The rainbow-like band of seven colours produced by dispersion is called a spectrum (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q43",
+    "qNum": 43,
+    "question": "If a beam of pure red light (not white light) passes through a triangular glass prism, what emerges from the other side?",
+    "options": [
+      "A white beam",
+      "Only a bent beam of red light",
+      "Violet and blue rays",
+      "A full seven-colour rainbow"
+    ],
+    "answerIndex": 1,
+    "reason": "Pure red light is already a single colour; it bends (refracts) but cannot split into seven colours (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q44",
+    "qNum": 44,
+    "question": "How many main colours make up the visible spectrum of white sunlight?",
+    "options": [
+      "Seven",
+      "Nine",
+      "Three",
+      "Five"
+    ],
+    "answerIndex": 0,
+    "reason": "White sunlight disperses into seven main colours: red, orange, yellow, green, blue, indigo, and violet (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q45",
+    "qNum": 45,
+    "question": "What does the dispersion of sunlight by a prism prove about white light?",
+    "options": [
+      "White light is a single pure colour.",
+      "White light cannot travel through glass.",
+      "White light contains only red and blue.",
+      "White light is a mixture of many colours."
+    ],
+    "answerIndex": 3,
+    "reason": "Dispersion proves that white light is composed of seven component colours combined together (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q46",
+    "qNum": 46,
+    "question": "In the ray model of light, a single straight line drawn with an arrowhead to show the direction in which light travels is called a:",
+    "options": [
+      "spectrum",
+      "normal",
+      "ray",
+      "beam"
+    ],
+    "answerIndex": 2,
+    "reason": "A ray of light is represented as a straight line with an arrow showing the direction of travel (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q47",
+    "qNum": 47,
+    "question": "A stream or bundle of many light rays travelling together is called a:",
+    "options": [
+      "plane",
+      "beam of light",
+      "ray",
+      "focal point"
+    ],
+    "answerIndex": 1,
+    "reason": "A stream of light rays is called a beam of light (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q48",
+    "qNum": 48,
+    "question": "What are the three types of light beams?",
+    "options": [
+      "Parallel, converging, and diverging",
+      "Reflected, refracted, and absorbed",
+      "Transparent, translucent, and opaque",
+      "Real, virtual, and inverted"
+    ],
+    "answerIndex": 0,
+    "reason": "Light beams are classified as parallel, converging (meeting at a point), or diverging (spreading out from a point) (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q49",
+    "qNum": 49,
+    "question": "The method of following individual rays of light from an object to the eye to locate an image is called:",
+    "options": [
+      "refraction",
+      "magnification",
+      "dispersion",
+      "ray tracing"
+    ],
+    "answerIndex": 3,
+    "reason": "Ray tracing is the method of following individual rays of light from an object to the eye (p. 127; CT Peshawar 2025 #62)."
+  },
+  {
+    "id": "c8_science_ch9_10_q50",
+    "qNum": 50,
+    "question": "How does light travel through a uniform transparent medium such as air?",
+    "options": [
+      "Only downward",
+      "In curved spirals",
+      "In a straight line",
+      "In zig-zag steps"
+    ],
+    "answerIndex": 2,
+    "reason": "Light travels in straight-line paths in a uniform medium (pp. 127, 146; PST Malakand 2022 #154)."
+  },
+  {
+    "id": "c8_science_ch9_10_q51",
+    "qNum": 51,
+    "question": "A beam of light in which all rays spread outward from a single point source (such as a small light bulb) is a:",
+    "options": [
+      "parallel beam",
+      "diverging beam",
+      "converging beam",
+      "normal beam"
+    ],
+    "answerIndex": 1,
+    "reason": "Rays spreading outward from a point form a diverging beam (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q52",
+    "qNum": 52,
+    "question": "A beam of light in which rays come closer together and meet at a single point is called a:",
+    "options": [
+      "converging beam",
+      "parallel beam",
+      "diffuse beam",
+      "diverging beam"
+    ],
+    "answerIndex": 0,
+    "reason": "Rays that move inward toward a common point form a converging beam (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q53",
+    "qNum": 53,
+    "question": "Rays of sunlight reaching Earth from the very distant Sun travel essentially side by side without meeting or spreading; this is a:",
+    "options": [
+      "scattered beam",
+      "converging beam",
+      "diverging beam",
+      "parallel beam"
+    ],
+    "answerIndex": 3,
+    "reason": "Rays travelling side by side at constant separation form a parallel beam (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q54",
+    "qNum": 54,
+    "question": "Why can we suddenly see the straight beam of a cinema projector or sunlight entering a dusty room?",
+    "options": [
+      "Because dust particles slow light to a stop.",
+      "Because air turns opaque in a cinema hall.",
+      "Because the light beam interacts with (scatters off) tiny dust or smoke particles in the air.",
+      "Because dust emits its own light."
+    ],
+    "answerIndex": 2,
+    "reason": "A light path is invisible in clean air; it becomes visible when light strikes and scatters off matter such as dust, smoke, or chalk dust (p. 127)."
+  },
+  {
+    "id": "c8_science_ch9_10_q55",
+    "qNum": 55,
+    "question": "In clean, dust-free air, why is a laser beam invisible from the side until it hits a wall?",
+    "options": [
+      "Laser light is absorbed by clean air.",
+      "Light cannot be seen from the side unless it interacts with matter and reflects into the eye.",
+      "Laser light travels in curved paths.",
+      "The laser has no rays."
+    ],
+    "answerIndex": 1,
+    "reason": "A light path cannot be seen directly unless particles (dust, chalk, smoke) scatter some rays toward the observer's eye (p. 127)."
+  },
+  {
+    "id": "c8_science_ch9_10_q56",
+    "qNum": 56,
+    "question": "To see an entire eraser sitting on a desk, light rays must enter our eyes from:",
+    "options": [
+      "every visible point on the surface of the eraser",
+      "behind the desk",
+      "only the centre of the eraser",
+      "only the shadow beneath the eraser"
+    ],
+    "answerIndex": 0,
+    "reason": "Light rays reflect in all directions from every point on an illuminated object, and rays entering the eye allow us to see it (p. 127)."
+  },
+  {
+    "id": "c8_science_ch9_10_q57",
+    "qNum": 57,
+    "question": "If you clap two chalk-covered board dusters in the path of a sunbeam entering a window, what happens?",
+    "options": [
+      "The sunbeam disappears completely.",
+      "The sunbeam bends at 90°.",
+      "The chalk turns the beam into a rainbow.",
+      "The straight path of the sunbeam becomes clearly visible."
+    ],
+    "answerIndex": 3,
+    "reason": "Chalk dust particles scatter the light rays into the eye, revealing the straight-line path of the beam (p. 127)."
+  },
+  {
+    "id": "c8_science_ch9_10_q58",
+    "qNum": 58,
+    "question": "Which statement best describes the ray model of light?",
+    "options": [
+      "Light is drawn as circular magnetic loops.",
+      "Light is modelled only as heat.",
+      "Light is represented as straight-line rays with arrows showing its direction of travel.",
+      "Light is treated as heavy solid spheres."
+    ],
+    "answerIndex": 2,
+    "reason": "The ray model represents light travelling in straight paths called rays marked with directional arrows (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q59",
+    "qNum": 59,
+    "question": "A magnifying glass focusing sunlight onto a single hot spot on dry paper produces which type of beam?",
+    "options": [
+      "Diffuse beam",
+      "Converging beam",
+      "Parallel beam",
+      "Diverging beam"
+    ],
+    "answerIndex": 1,
+    "reason": "Focusing parallel rays to meet at one point creates a converging beam (p. 126)."
+  },
+  {
+    "id": "c8_science_ch9_10_q60",
+    "qNum": 60,
+    "question": "A ray of light is incident towards a plane mirror at an angle of 30-degrees with the mirror surface. What will be the angle of reflection?",
+    "options": [
+      "30°",
+      "60°",
+      "90°",
+      "45°"
+    ],
+    "answerIndex": 1,
+    "reason": "The normal is 90° to the mirror, so the angle of incidence is 90° − 30° = 60°. By the law of reflection, ∠r = ∠i = 60° (pp. 128, 147)."
+  },
+  {
+    "id": "c8_science_ch9_10_q61",
+    "qNum": 61,
+    "question": "If the angle of incidence is 45°, then what will be the angle of reflection?",
+    "options": [
+      "0°",
+      "45°",
+      "90°",
+      "180°"
+    ],
+    "answerIndex": 1,
+    "reason": "By the second law of reflection, angle of reflection equals angle of incidence: ∠r = 45° (pp. 128, 147)."
+  },
+  {
+    "id": "c8_science_ch9_10_q62",
+    "qNum": 62,
+    "question": "According to the first law of reflection, which three lines all lie in the same plane?",
+    "options": [
+      "Incident ray, reflected ray, and the normal at the point of incidence",
+      "Two parallel beams and the screen",
+      "Incident ray, refracted ray, and mirror edge",
+      "Reflected ray, shadow, and principal axis"
+    ],
+    "answerIndex": 0,
+    "reason": "The first law of reflection states that the incident ray, reflected ray, and normal at the point of incidence lie in the same plane (pp. 128, 148)."
+  },
+  {
+    "id": "c8_science_ch9_10_q63",
+    "qNum": 63,
+    "question": "In a mirror maze where a laser beam hits a flat mirror at an angle of incidence of 40°, at what angle from the normal does the beam leave the mirror to reach the next mirror?",
+    "options": [
+      "20°",
+      "40°",
+      "50°",
+      "80°"
+    ],
+    "answerIndex": 1,
+    "reason": "At every mirror in a maze, the law of reflection holds: angle of reflection equals angle of incidence (40°) (pp. 128, 130, 148)."
+  },
+  {
+    "id": "c8_science_ch9_10_q64",
+    "qNum": 64,
+    "question": "According to the law of reflection, the angle of incidence and the angle of reflection are always:",
+    "options": [
+      "equal",
+      "complementary",
+      "90° apart",
+      "unequal"
+    ],
+    "answerIndex": 0,
+    "reason": "The second law of reflection states that ∠i = ∠r (p. 128; PST Malakand P1 2025 #20)."
+  },
+  {
+    "id": "c8_science_ch9_10_q65",
+    "qNum": 65,
+    "question": "In reflection, the imaginary line drawn perpendicular (at 90°) to the reflecting surface at the point where the light ray strikes is called the:",
+    "options": [
+      "spectrum",
+      "incident ray",
+      "reflected ray",
+      "normal"
+    ],
+    "answerIndex": 3,
+    "reason": "The normal is the perpendicular (90°) line drawn at the point of incidence (p. 128)."
+  },
+  {
+    "id": "c8_science_ch9_10_q66",
+    "qNum": 66,
+    "question": "Which ancient Greek mathematician described the law of reflection around 300 BC?",
+    "options": [
+      "Archimedes",
+      "Newton",
+      "Euclid",
+      "Oersted"
+    ],
+    "answerIndex": 2,
+    "reason": "Euclid (~300 BC) described the law of reflection (p. 129 Do You Know?)."
+  },
+  {
+    "id": "c8_science_ch9_10_q67",
+    "qNum": 67,
+    "question": "When a parallel beam of light strikes a rough surface such as paper, wood, or an unpolished metal, the reflected rays scatter in many directions. This is called:",
+    "options": [
+      "refraction",
+      "diffuse reflection",
+      "dispersion",
+      "regular reflection"
+    ],
+    "answerIndex": 1,
+    "reason": "Rough surfaces cause diffuse reflection by scattering parallel rays in many directions (p. 129)."
+  },
+  {
+    "id": "c8_science_ch9_10_q68",
+    "qNum": 68,
+    "question": "During diffuse reflection from a rough surface like a sheet of paper, does the law of reflection (∠i = ∠r) still hold?",
+    "options": [
+      "Yes, each individual ray still obeys ∠i = ∠r at its tiny local surface tilt.",
+      "Only when the angle of incidence is 0°.",
+      "No, rough surfaces violate the law of reflection.",
+      "Only for red light."
+    ],
+    "answerIndex": 0,
+    "reason": "Every individual ray obeys ∠i = ∠r, but microscopic tilts make the normals point in different directions (p. 129)."
+  },
+  {
+    "id": "c8_science_ch9_10_q69",
+    "qNum": 69,
+    "question": "A red beam of light strikes a plane mirror so that a protractor placed flat along the mirror reads 60° from the mirror surface. What is the angle of reflection?",
+    "options": [
+      "60°",
+      "90°",
+      "120°",
+      "30°"
+    ],
+    "answerIndex": 3,
+    "reason": "If the ray is 60° from the mirror surface, ∠i = 90° − 60° = 30°, so ∠r = 30° (pp. 128, 133)."
+  },
+  {
+    "id": "c8_science_ch9_10_q70",
+    "qNum": 70,
+    "question": "If the angle of incidence of a light ray on a plane mirror is 35°, what is the total angle between the incident ray and the reflected ray?",
+    "options": [
+      "55°",
+      "90°",
+      "70°",
+      "35°"
+    ],
+    "answerIndex": 2,
+    "reason": "∠i = 35° and ∠r = 35°, so the angle between incident and reflected rays is 35° + 35° = 70° (p. 128)."
+  },
+  {
+    "id": "c8_science_ch9_10_q71",
+    "qNum": 71,
+    "question": "A light ray strikes a plane mirror perpendicularly along the normal (angle of incidence = 0°). What happens to the ray?",
+    "options": [
+      "It refracts into the mirror.",
+      "It reflects straight back along the exact same path (angle of reflection = 0°).",
+      "It reflects at 90° along the mirror surface.",
+      "It stops at the mirror surface."
+    ],
+    "answerIndex": 1,
+    "reason": "When ∠i = 0°, ∠r = 0°, so the ray retraces its path straight back along the normal (p. 128)."
+  },
+  {
+    "id": "c8_science_ch9_10_q72",
+    "qNum": 72,
+    "question": "A light ray hits a plane mirror such that the angle between the incident ray and the reflected ray is 100°. What is the angle of incidence?",
+    "options": [
+      "50°",
+      "100°",
+      "40°",
+      "80°"
+    ],
+    "answerIndex": 0,
+    "reason": "Since ∠i = ∠r and ∠i + ∠r = 100°, ∠i = 100° / 2 = 50° (p. 128)."
+  },
+  {
+    "id": "c8_science_ch9_10_q73",
+    "qNum": 73,
+    "question": "The angle of incidence is always measured between the:",
+    "options": [
+      "reflected ray and the mirror surface",
+      "incident ray and the reflected ray",
+      "incident ray and the mirror surface",
+      "incident ray and the normal"
+    ],
+    "answerIndex": 3,
+    "reason": "Both angle of incidence and angle of reflection are measured from the normal (p. 128)."
+  },
+  {
+    "id": "c8_science_ch9_10_q74",
+    "qNum": 74,
+    "question": "Even a surface that looks fairly smooth to the naked eye—such as a walnut leaf— appears rough under a microscope and therefore produces mainly:",
+    "options": [
+      "dispersion",
+      "regular reflection",
+      "diffuse reflection",
+      "total transmission"
+    ],
+    "answerIndex": 2,
+    "reason": "Microscopically uneven surfaces like paper, wood, and leaves scatter light via diffuse reflection (p. 129)."
+  },
+  {
+    "id": "c8_science_ch9_10_q75",
+    "qNum": 75,
+    "question": "Why can you see a clear reflection of your face in a calm mirror but not in a sheet of white paper?",
+    "options": [
+      "Paper absorbs all light.",
+      "A mirror produces regular reflection preserving parallel rays, whereas paper produces diffuse reflection scattering rays.",
+      "Paper is transparent.",
+      "Mirrors are luminous objects."
+    ],
+    "answerIndex": 1,
+    "reason": "Smooth mirrors reflect parallel rays in parallel (regular reflection), forming clear images; rough paper scatters them (p. 129)."
+  },
+  {
+    "id": "c8_science_ch9_10_q76",
+    "qNum": 76,
+    "question": "Which letter after reflection from a plane mirror will remain unchanged?",
+    "options": [
+      "K",
+      "E",
+      "M",
+      "J"
+    ],
+    "answerIndex": 2,
+    "reason": "The capital letter M is vertically symmetric, so lateral inversion in a plane mirror leaves it unchanged (pp. 131, 147)."
+  },
+  {
+    "id": "c8_science_ch9_10_q77",
+    "qNum": 77,
+    "question": "In a plane mirror image of an unnumbered analog wall clock, the hour hand points just past the 9 o'clock mark and the minute hand points at the 5 o'clock mark (appearing as 9:25). What is the correct actual time?",
+    "options": [
+      "2: 35",
+      "3: 25",
+      "8: 05",
+      "9: 25"
+    ],
+    "answerIndex": 0,
+    "reason": "Subtracting the mirror reading from 11:60 gives the actual time: 11:60 − 9:25 = 2:35 (pp. 131, 147)."
+  },
+  {
+    "id": "c8_science_ch9_10_q78",
+    "qNum": 78,
+    "question": "What is the minimum vertical height of a plane mirror needed for a person of height 1.8 m to see their full body from head to toe?",
+    "options": [
+      "1.8 m",
+      "3.6 m",
+      "0.9 m (half the person's height)",
+      "0.45 m"
+    ],
+    "answerIndex": 2,
+    "reason": "A plane mirror needs to be at least half the person's height (0.9 m) to show a full-body image, independent of distance (p. 148 Ex. B Q2)."
+  },
+  {
+    "id": "c8_science_ch9_10_q79",
+    "qNum": 79,
+    "question": "Which mirror produces an image that is the exact same size as the object regardless of how far the object is placed from it?",
+    "options": [
+      "Concave mirror",
+      "Rough surface",
+      "Convex mirror",
+      "Plane mirror"
+    ],
+    "answerIndex": 3,
+    "reason": "A plane mirror always produces a same-size image (magnification = 1); a concave mirror only does so at C (pp. 133, 148 Ex. B Q4)."
+  },
+  {
+    "id": "c8_science_ch9_10_q80",
+    "qNum": 80,
+    "question": "Which four characteristics are used to describe an image formed by a mirror?",
+    "options": [
+      "Magnification (size), attitude (upright/inverted), position (distance), and type (real/virtual)",
+      "Current, voltage, resistance, and power",
+      "Colour, speed, weight, and density",
+      "Frequency, wavelength, amplitude, and pitch"
+    ],
+    "answerIndex": 0,
+    "reason": "Images are described by magnification (size), attitude, position, and type (real or virtual) (pp. 132–133)."
+  },
+  {
+    "id": "c8_science_ch9_10_q81",
+    "qNum": 81,
+    "question": "What is the defining difference between a real image and a virtual image?",
+    "options": [
+      "A real image is always upright; a virtual image is always inverted.",
+      "A virtual image is brighter than a real image.",
+      "A real image only forms in a plane mirror.",
+      "A real image is formed where light rays actually converge and can be caught on a screen; a virtual image cannot be caught on a screen."
+    ],
+    "answerIndex": 3,
+    "reason": "Real images form from converging rays and can appear on a screen (e.g., movie projector); virtual images cannot (p. 132)."
+  },
+  {
+    "id": "c8_science_ch9_10_q82",
+    "qNum": 82,
+    "question": "An image formed by a plane mirror is always:",
+    "options": [
+      "real, upright, and magnified",
+      "virtual, inverted, and diminished",
+      "virtual, upright, laterally inverted, and the same size as the object",
+      "real, inverted, and smaller"
+    ],
+    "answerIndex": 2,
+    "reason": "Plane mirror images are always virtual, upright (laterally inverted), same size, and at equal distance behind the mirror (p. 133)."
+  },
+  {
+    "id": "c8_science_ch9_10_q83",
+    "qNum": 83,
+    "question": "Why is the word 'AMBULANCE' painted in reverse on the front of emergency vehicles?",
+    "options": [
+      "Because convex mirrors invert text vertically.",
+      "So drivers ahead can read it normally in their rearview plane mirror due to lateral inversion.",
+      "So pedestrians can read it upside down.",
+      "To reflect red light better at night."
+    ],
+    "answerIndex": 1,
+    "reason": "A plane mirror reverses left and right (lateral inversion), turning reversed lettering right-way-round for drivers ahead (p. 131)."
+  },
+  {
+    "id": "c8_science_ch9_10_q84",
+    "qNum": 84,
+    "question": "Magnification of an image is defined as the ratio of:",
+    "options": [
+      "image size to object size",
+      "object distance to focal length",
+      "angle of incidence to angle of reflection",
+      "speed of light to speed of sound"
+    ],
+    "answerIndex": 0,
+    "reason": "Magnification compares the size of the image to the size of the object (p. 132)."
+  },
+  {
+    "id": "c8_science_ch9_10_q85",
+    "qNum": 85,
+    "question": "Which of the following capital letters also remains unchanged after lateral inversion in a plane mirror?",
+    "options": [
+      "R",
+      "L",
+      "F",
+      "A"
+    ],
+    "answerIndex": 3,
+    "reason": "Like M, the capital letter A is symmetric across a vertical axis and appears unchanged in a plane mirror (pp. 131, 147)."
+  },
+  {
+    "id": "c8_science_ch9_10_q86",
+    "qNum": 86,
+    "question": "If an unnumbered wall clock actually reads 4:20, what time will it appear to show when viewed in a plane mirror?",
+    "options": [
+      "6:40",
+      "8:20",
+      "7:40",
+      "4:40"
+    ],
+    "answerIndex": 2,
+    "reason": "Mirror time = 11:60 − 4:20 = 7:40 (pp. 131, 147)."
+  },
+  {
+    "id": "c8_science_ch9_10_q87",
+    "qNum": 87,
+    "question": "If a student stands 2 m in front of a wall plane mirror that is just tall enough to show their full body, and then walks backward to 4 m away, what happens to the portion of their body visible in the mirror?",
+    "options": [
+      "They can now see twice as much of their body.",
+      "The exact same full-body portion remains visible because required mirror height is independent of distance.",
+      "They can see only half as much of their body.",
+      "The image disappears."
+    ],
+    "answerIndex": 1,
+    "reason": "The minimum half-height mirror requirement does not depend on how far the person stands from the mirror (p. 148 Ex. B Q2)."
+  },
+  {
+    "id": "c8_science_ch9_10_q88",
+    "qNum": 88,
+    "question": "A candle is placed 25 cm in front of a plane mirror. What is the total distance between the candle and its image?",
+    "options": [
+      "50 cm",
+      "12.5 cm",
+      "75 cm",
+      "25 cm"
+    ],
+    "answerIndex": 0,
+    "reason": "The image forms 25 cm behind the mirror, so object-to-image distance = 25 + 25 = 50 cm (p. 133)."
+  },
+  {
+    "id": "c8_science_ch9_10_q89",
+    "qNum": 89,
+    "question": "When you brush your teeth with your right hand while facing a plane mirror, your image appears to be using its:",
+    "options": [
+      "neither hand",
+      "right hand",
+      "both hands",
+      "left hand"
+    ],
+    "answerIndex": 3,
+    "reason": "Plane mirrors produce lateral inversion (left-to-right reversal) (p. 131 Point to Ponder)."
+  },
+  {
+    "id": "c8_science_ch9_10_q90",
+    "qNum": 90,
+    "question": "Which everyday device forms a REAL image that can be projected onto a white screen?",
+    "options": [
+      "A bathroom plane mirror",
+      "A car passenger-side mirror",
+      "A cinema (movie) projector",
+      "A periscope"
+    ],
+    "answerIndex": 2,
+    "reason": "An overhead or movie projector converges light onto a screen, forming a real image (p. 132)."
+  },
+  {
+    "id": "c8_science_ch9_10_q91",
+    "qNum": 91,
+    "question": "A green dot is placed 10 cm directly in front of a horizontal plane mirror, and an observer looks from the side. Where does the observer see the image of the dot?",
+    "options": [
+      "5 cm behind the mirror",
+      "10 cm directly behind the mirror along the perpendicular line from the dot",
+      "10 cm behind the mirror shifted sideways toward the observer",
+      "On the mirror surface itself"
+    ],
+    "answerIndex": 1,
+    "reason": "A plane mirror image always lies directly behind the object at the same perpendicular distance behind the mirror (p. 133)."
+  },
+  {
+    "id": "c8_science_ch9_10_q92",
+    "qNum": 92,
+    "question": "In optics, the image characteristic that tells whether an image is right-side up (upright) or upside down (inverted) is called its:",
+    "options": [
+      "attitude",
+      "dispersion",
+      "magnification",
+      "refraction"
+    ],
+    "answerIndex": 0,
+    "reason": "Attitude describes whether an image is upright or inverted relative to the object (p. 132)."
+  },
+  {
+    "id": "c8_science_ch9_10_q93",
+    "qNum": 93,
+    "question": "What is the minimum number of plane mirrors required for a person to see the back of their own head (for example, at a barber shop)?",
+    "options": [
+      "One",
+      "Three",
+      "Four",
+      "Two"
+    ],
+    "answerIndex": 3,
+    "reason": "Two mirrors (one in front and one held behind) reflect light twice so you can see the back of your head (p. 148 Ex. B Q3)."
+  },
+  {
+    "id": "c8_science_ch9_10_q94",
+    "qNum": 94,
+    "question": "In a simple periscope, the two plane mirrors are fixed parallel to each other at what angle to the axis of the tube?",
+    "options": [
+      "60°",
+      "90°",
+      "45°",
+      "30°"
+    ],
+    "answerIndex": 2,
+    "reason": "Periscope mirrors are set at 45° so light bends 90° at each mirror and reaches the observer's eye (p. 134; CT2 2025 #51)."
+  },
+  {
+    "id": "c8_science_ch9_10_q95",
+    "qNum": 95,
+    "question": "Which optical instrument allows a person to see objects higher than eye level or over an obstacle?",
+    "options": [
+      "Ammeter",
+      "Periscope",
+      "Microscope",
+      "Stethoscope"
+    ],
+    "answerIndex": 1,
+    "reason": "A periscope uses two 45° plane mirrors to view over walls, trenches, or above water in submarines (p. 134; PST Bannu-Kohat 2022 #216)."
+  },
+  {
+    "id": "c8_science_ch9_10_q96",
+    "qNum": 96,
+    "question": "When an object is placed between two plane mirrors joined at a right angle (90°), how many virtual images are formed?",
+    "options": [
+      "Three",
+      "One",
+      "Two",
+      "Four"
+    ],
+    "answerIndex": 0,
+    "reason": "Two plane mirrors at 90° form 3 virtual images: two from single reflection and a third from double reflection (p. 134)."
+  },
+  {
+    "id": "c8_science_ch9_10_q97",
+    "qNum": 97,
+    "question": "If you build a periscope with a longer and narrower tube, what happens to its field of view?",
+    "options": [
+      "The image becomes real and inverted.",
+      "The mirrors must be changed to 90°.",
+      "The field of view becomes wider.",
+      "The field of view becomes smaller (narrower)."
+    ],
+    "answerIndex": 3,
+    "reason": "A longer, narrower periscope tube restricts the cone of rays entering, giving a smaller field of view (p. 134)."
+  },
+  {
+    "id": "c8_science_ch9_10_q98",
+    "qNum": 98,
+    "question": "How is the third image formed when a small coin is placed between two plane mirrors meeting at 90°?",
+    "options": [
+      "By absorption at the mirror edge",
+      "By refraction through the glass",
+      "By light reflecting first off one mirror and then off the second mirror (double reflection)",
+      "By dispersion of light at the corner"
+    ],
+    "answerIndex": 2,
+    "reason": "The third corner image is created by light undergoing two successive reflections, one from each mirror (p. 134)."
+  },
+  {
+    "id": "c8_science_ch9_10_q99",
+    "qNum": 99,
+    "question": "Which of the following is a classic real-world use of a periscope?",
+    "options": [
+      "Magnifying bacteria on a glass slide",
+      "Observing the ocean surface from inside a submerged submarine",
+      "Measuring electric current in a circuit",
+      "Focusing sunlight to boil water"
+    ],
+    "answerIndex": 1,
+    "reason": "Periscopes are used in submarines, battlefield trenches, and armoured tanks to see over obstacles safely (p. 134)."
+  },
+  {
+    "id": "c8_science_ch9_10_q100",
+    "qNum": 100,
+    "question": "When making a simple homemade periscope using two empty milk cartons and two small plane mirrors, the reflecting faces of the two mirrors must be placed:",
+    "options": [
+      "parallel to each other, both tilted at 45° to the tube",
+      "facing away from the viewing openings",
+      "flat along the vertical sides at 0°",
+      "perpendicular (90°) to each other"
+    ],
+    "answerIndex": 0,
+    "reason": "Both mirrors are tilted at 45° facing each other so light enters horizontally, travels vertically down the tube, and exits horizontally (p. 135)."
+  },
+  {
+    "id": "c8_science_ch9_10_q101",
+    "qNum": 101,
+    "question": "What type of image does a simple mirror periscope produce for the observer?",
+    "options": [
+      "Virtual and inverted",
+      "Real and inverted",
+      "Real and enlarged",
+      "Virtual and upright"
+    ],
+    "answerIndex": 3,
+    "reason": "Two parallel 45° plane mirrors produce a virtual, upright image of the same size (pp. 133–134)."
+  },
+  {
+    "id": "c8_science_ch9_10_q102",
+    "qNum": 102,
+    "question": "A simple periscope works primarily on which principle of light?",
+    "options": [
+      "Refraction of light",
+      "Dispersion of white light",
+      "Reflection of light from two plane mirrors",
+      "Absorption of light"
+    ],
+    "answerIndex": 2,
+    "reason": "A periscope redirects light twice using reflection from two plane mirrors at 45° (p. 134)."
+  },
+  {
+    "id": "c8_science_ch9_10_q103",
+    "qNum": 103,
+    "question": "In a periscope, light entering horizontally strikes the top 45° mirror at an angle of incidence of 45°. By what angle is the light turned downward into the vertical tube?",
+    "options": [
+      "135°",
+      "90°",
+      "180°",
+      "45°"
+    ],
+    "answerIndex": 1,
+    "reason": "With ∠i = 45° and ∠r = 45°, the ray turns through 45° + 45° = 90° straight down the tube (pp. 128, 134)."
+  },
+  {
+    "id": "c8_science_ch9_10_q104",
+    "qNum": 104,
+    "question": "Soldiers in a deep trench want to observe enemy movements above ground without exposing their heads. Which device is best suited?",
+    "options": [
+      "Periscope",
+      "Torchlight",
+      "Convex mirror",
+      "Glass prism"
+    ],
+    "answerIndex": 0,
+    "reason": "Periscopes are specifically used in trenches, tanks, and submarines to view over obstacles safely (p. 134)."
+  },
+  {
+    "id": "c8_science_ch9_10_q105",
+    "qNum": 105,
+    "question": "Two plane mirrors are hinged together at 90°. If a person writes the letter 'L' in front of them, the third image formed by double reflection appears:",
+    "options": [
+      "inverted upside down",
+      "twice as large",
+      "blurred into a rainbow",
+      "laterally un-inverted (normal left-to-right orientation)"
+    ],
+    "answerIndex": 3,
+    "reason": "Two reflections reverse left-and-right twice, restoring the normal left-to-right orientation in the corner image (pp. 131, 134)."
+  },
+  {
+    "id": "c8_science_ch9_10_q106",
+    "qNum": 106,
+    "question": "To get a WIDER field of view through a simple periscope, the tube should be made:",
+    "options": [
+      "painted black outside only",
+      "filled with water",
+      "shorter and wider",
+      "longer and narrower"
+    ],
+    "answerIndex": 2,
+    "reason": "Because a longer/narrower tube shrinks the field of view, a shorter/wider tube widens it (p. 134)."
+  },
+  {
+    "id": "c8_science_ch9_10_q107",
+    "qNum": 107,
+    "question": "A student wearing glasses fitted with pure red colour filters looks at a glowing GREEN lamp. What colour does the lamp appear to the student?",
+    "options": [
+      "Yellow",
+      "Black (no light passes through)",
+      "Green",
+      "Red"
+    ],
+    "answerIndex": 1,
+    "reason": "A red filter transmits only red light and absorbs green light, so no light reaches the eye and the green lamp appears black (pp. 136, 150 Ex. D Q4)."
+  },
+  {
+    "id": "c8_science_ch9_10_q108",
+    "qNum": 108,
+    "question": "What determines the apparent colour of an opaque object viewed in white light?",
+    "options": [
+      "The colour of light that the object reflects into our eyes",
+      "The colours of light that the object absorbs",
+      "The temperature of the surrounding air",
+      "The thickness of the object"
+    ],
+    "answerIndex": 0,
+    "reason": "An object's colour is determined by the colour(s) of light it reflects (pp. 136, 146)."
+  },
+  {
+    "id": "c8_science_ch9_10_q109",
+    "qNum": 109,
+    "question": "Why does a ripe red apple appear red in white sunlight?",
+    "options": [
+      "It emits red light from inside its skin.",
+      "It transmits all seven colours.",
+      "It absorbs red light and reflects all other colours.",
+      "It reflects red light and absorbs the other colours of white light."
+    ],
+    "answerIndex": 3,
+    "reason": "A red apple reflects red wavelengths and absorbs orange, yellow, green, blue, indigo, and violet (p. 136)."
+  },
+  {
+    "id": "c8_science_ch9_10_q110",
+    "qNum": 110,
+    "question": "Why does a white sheet of paper appear white in sunlight?",
+    "options": [
+      "It generates white light chemically.",
+      "It absorbs all seven colours of white light.",
+      "It reflects all colours of white light equally.",
+      "It reflects only blue and yellow light."
+    ],
+    "answerIndex": 2,
+    "reason": "A white object reflects all colours of the spectrum together, which combine as white (p. 136)."
+  },
+  {
+    "id": "c8_science_ch9_10_q111",
+    "qNum": 111,
+    "question": "Why does a black object appear black?",
+    "options": [
+      "It reflects black light.",
+      "It absorbs almost all colours of incident light and reflects virtually none (absence of reflected light).",
+      "It refracts all light away from the eye.",
+      "It disperses light into ultraviolet."
+    ],
+    "answerIndex": 1,
+    "reason": "Black is the absence of reflected light—a black surface absorbs all colours of the spectrum (p. 136 Do You Know?)."
+  },
+  {
+    "id": "c8_science_ch9_10_q112",
+    "qNum": 112,
+    "question": "When a student wearing red-filter glasses looks at a glowing WHITE lamp, what colour does the lamp appear?",
+    "options": [
+      "Red",
+      "Black",
+      "Green",
+      "White"
+    ],
+    "answerIndex": 0,
+    "reason": "White light contains all seven colours; the red filter transmits only the red portion and absorbs the rest, so the lamp looks red (p. 150 Ex. D Q4)."
+  },
+  {
+    "id": "c8_science_ch9_10_q113",
+    "qNum": 113,
+    "question": "When a student wearing red-filter glasses looks at a glowing RED lamp, what colour does the lamp appear?",
+    "options": [
+      "Blue",
+      "Black",
+      "White",
+      "Red"
+    ],
+    "answerIndex": 3,
+    "reason": "The red filter transmits red light directly to the eye, so the red lamp still appears red (p. 150)."
+  },
+  {
+    "id": "c8_science_ch9_10_q114",
+    "qNum": 114,
+    "question": "If a white sheet of paper is illuminated ONLY by pure blue light in a dark room, what colour does the paper appear?",
+    "options": [
+      "White",
+      "Black",
+      "Blue",
+      "Red"
+    ],
+    "answerIndex": 2,
+    "reason": "White paper reflects whatever colour strikes it; under pure blue light it reflects blue and appears blue (p. 136)."
+  },
+  {
+    "id": "c8_science_ch9_10_q115",
+    "qNum": 115,
+    "question": "If a pure red apple is placed in a dark room lit ONLY by pure green light, what colour will the apple appear?",
+    "options": [
+      "Green",
+      "Black",
+      "Yellow",
+      "Red"
+    ],
+    "answerIndex": 1,
+    "reason": "A red apple absorbs green light and has no red light to reflect, so it appears black (p. 136)."
+  },
+  {
+    "id": "c8_science_ch9_10_q116",
+    "qNum": 116,
+    "question": "A green plant leaf appears green in daylight because it:",
+    "options": [
+      "reflects green light and absorbs most other colours",
+      "emits green light at night",
+      "absorbs green light and reflects red and blue",
+      "transmits only white light"
+    ],
+    "answerIndex": 0,
+    "reason": "Green leaves reflect green light into our eyes and absorb the other colours of white light (p. 136)."
+  },
+  {
+    "id": "c8_science_ch9_10_q117",
+    "qNum": 117,
+    "question": "What happens to the colours of white light that are NOT reflected by a blue shirt?",
+    "options": [
+      "They pass straight through the opaque shirt.",
+      "They turn into blue light.",
+      "They bounce back toward the Sun.",
+      "They are absorbed by the shirt and converted into thermal energy."
+    ],
+    "answerIndex": 3,
+    "reason": "Non-reflected colours are absorbed by the opaque material and converted into heat (pp. 124, 136)."
+  },
+  {
+    "id": "c8_science_ch9_10_q118",
+    "qNum": 118,
+    "question": "A blue book is viewed under pure blue light in a dark room. What colour does the book appear?",
+    "options": [
+      "White",
+      "Red",
+      "Blue",
+      "Black"
+    ],
+    "answerIndex": 2,
+    "reason": "A blue surface reflects blue light, so under blue illumination it continues to appear blue (p. 136)."
+  },
+  {
+    "id": "c8_science_ch9_10_q119",
+    "qNum": 119,
+    "question": "A black shoe is illuminated with a bright red spotlight. What colour does the shoe appear?",
+    "options": [
+      "Pink",
+      "Black",
+      "Red",
+      "White"
+    ],
+    "answerIndex": 1,
+    "reason": "A black object absorbs all colours, including red, so it still appears black (p. 136)."
+  },
+  {
+    "id": "c8_science_ch9_10_q120",
+    "qNum": 120,
+    "question": "How does a coloured transparent filter (such as green cellophane) work when white light shines through it?",
+    "options": [
+      "It transmits green light and absorbs the other colours of white light.",
+      "It adds green paint to the light.",
+      "It reflects green light and transmits red light.",
+      "It speeds up green light."
+    ],
+    "answerIndex": 0,
+    "reason": "A colour filter transmits its own colour while absorbing other wavelengths (pp. 136, 150)."
+  },
+  {
+    "id": "c8_science_ch9_10_q121",
+    "qNum": 121,
+    "question": "When light enters from air to water it",
+    "options": [
+      "continue its path as straight line.",
+      "bends toward the normal.",
+      "bends away from the normal.",
+      "reflects totally."
+    ],
+    "answerIndex": 1,
+    "reason": "Light slows down entering water from air, so it bends toward the normal (pp. 137, 147)."
+  },
+  {
+    "id": "c8_science_ch9_10_q122",
+    "qNum": 122,
+    "question": "The light passing from air to glass will cause the speed of light to",
+    "options": [
+      "remain the same.",
+      "increase.",
+      "decrease.",
+      "reduce to zero."
+    ],
+    "answerIndex": 2,
+    "reason": "Glass is optically denser than air, so light slows down (decreases in speed) when entering glass (pp. 137, 147)."
+  },
+  {
+    "id": "c8_science_ch9_10_q123",
+    "qNum": 123,
+    "question": "The bending of light as it passes obliquely from one transparent medium into another is called:",
+    "options": [
+      "reflection",
+      "refraction",
+      "absorption",
+      "lateral inversion"
+    ],
+    "answerIndex": 1,
+    "reason": "Refraction is the bending of light at the boundary between two transparent media (pp. 136–137, 146)."
+  },
+  {
+    "id": "c8_science_ch9_10_q124",
+    "qNum": 124,
+    "question": "What is the fundamental cause of the refraction of light at the boundary between two transparent media?",
+    "options": [
+      "A change in the speed (velocity) of light in the two media",
+      "A change in the temperature of the mirror",
+      "A magnetic field at the surface",
+      "A change in the colour of light"
+    ],
+    "answerIndex": 0,
+    "reason": "Refraction occurs because light travels at different speeds in different transparent media (pp. 137, 146)."
+  },
+  {
+    "id": "c8_science_ch9_10_q125",
+    "qNum": 125,
+    "question": "The ray of light that approaches and strikes the boundary of a refracting surface is called the:",
+    "options": [
+      "emergent ray",
+      "refracted ray",
+      "normal",
+      "incident ray"
+    ],
+    "answerIndex": 3,
+    "reason": "The incoming ray approaching a refracting (or reflecting) surface is the incident ray (p. 137; PET Malakand P2 2025 #5)."
+  },
+  {
+    "id": "c8_science_ch9_10_q126",
+    "qNum": 126,
+    "question": "When a ray of light passes obliquely from glass into air (from a slower medium to a faster medium), it:",
+    "options": [
+      "bends toward the normal",
+      "stops moving",
+      "bends away from the normal",
+      "travels straight without bending"
+    ],
+    "answerIndex": 2,
+    "reason": "Moving from a slower medium (glass) to a faster medium (air) causes light to speed up and bend away from the normal (p. 137)."
+  },
+  {
+    "id": "c8_science_ch9_10_q127",
+    "qNum": 127,
+    "question": "What happens when a ray of light enters glass from air along the normal (perpendicular to the surface, angle of incidence = 0°)?",
+    "options": [
+      "It reflects back 100%.",
+      "It passes straight through without bending (though it still slows down).",
+      "It splits into seven colours.",
+      "It bends sharply toward the surface."
+    ],
+    "answerIndex": 1,
+    "reason": "A ray entering along the normal (0°) slows down but does NOT change direction (p. 137 Point to Ponder)."
+  },
+  {
+    "id": "c8_science_ch9_10_q128",
+    "qNum": 128,
+    "question": "When a ray of light travels from water up into air at an angle to the normal, which way does it bend?",
+    "options": [
+      "Away from the normal",
+      "It bends back into the water",
+      "Toward the normal",
+      "It does not bend"
+    ],
+    "answerIndex": 0,
+    "reason": "Water → air is slower → faster, so the ray speeds up and bends away from the normal (p. 137)."
+  },
+  {
+    "id": "c8_science_ch9_10_q129",
+    "qNum": 129,
+    "question": "When light exits a thick glass block back into air, what happens to its speed?",
+    "options": [
+      "It decreases further.",
+      "It remains fixed at the glass speed.",
+      "It becomes zero.",
+      "It increases back to its speed in air."
+    ],
+    "answerIndex": 3,
+    "reason": "Light travels faster in air than in glass, so its speed increases upon leaving glass into air (p. 137)."
+  },
+  {
+    "id": "c8_science_ch9_10_q130",
+    "qNum": 130,
+    "question": "Why does a straight pencil placed partly in a glass of water appear bent or broken at the water surface?",
+    "options": [
+      "The glass acts as a plane mirror.",
+      "Water absorbs the middle of the pencil.",
+      "Light from the submerged part refracts (bends) as it passes from water into air because light travels slower in water than in air.",
+      "Water softens the wood of the pencil."
+    ],
+    "answerIndex": 2,
+    "reason": "Refraction of light moving from water into air shifts the apparent position of the submerged pencil (p. 138)."
+  },
+  {
+    "id": "c8_science_ch9_10_q131",
+    "qNum": 131,
+    "question": "Which of the following sets lists ONLY transparent media through which light can refract?",
+    "options": [
+      "Coal, soil, steel, slate",
+      "Air, water, glass, ice, quartz",
+      "Wood, iron, brick, rubber",
+      "Mirror, cardboard, copper, clay"
+    ],
+    "answerIndex": 1,
+    "reason": "Air, water, glass, ice, and quartz are all transparent media that transmit and refract light (p. 136)."
+  },
+  {
+    "id": "c8_science_ch9_10_q132",
+    "qNum": 132,
+    "question": "When a light ray enters a rectangular parallel-sided plastic or glass block at an angle and exits the opposite parallel face into air, the emerging ray is:",
+    "options": [
+      "parallel to the original incident ray, but shifted sideways (laterally displaced)",
+      "perpendicular to the incident ray",
+      "bent back into the block",
+      "completely absorbed"
+    ],
+    "answerIndex": 0,
+    "reason": "Bending toward the normal on entry and equally away on exit leaves the emergent ray parallel to the incident ray with a sideways shift (p. 137)."
+  },
+  {
+    "id": "c8_science_ch9_10_q133",
+    "qNum": 133,
+    "question": "Which daily-life observation is an example of REFRACTION rather than reflection?",
+    "options": [
+      "Seeing cars behind you in a rearview mirror",
+      "Using a periscope to see over a wall",
+      "Seeing your face in a bathroom mirror",
+      "A swimming pool floor appearing shallower than it really is"
+    ],
+    "answerIndex": 3,
+    "reason": "Apparent shallowness of water is caused by refraction of light at the water-air boundary (pp. 136–138)."
+  },
+  {
+    "id": "c8_science_ch9_10_q134",
+    "qNum": 134,
+    "question": "After crossing the boundary from air into water, the bent ray travelling inside the water is called the:",
+    "options": [
+      "normal",
+      "incident ray",
+      "refracted ray",
+      "reflected ray"
+    ],
+    "answerIndex": 2,
+    "reason": "The ray that bends as it enters the second transparent medium is the refracted ray (p. 137)."
+  },
+  {
+    "id": "c8_science_ch9_10_q135",
+    "qNum": 135,
+    "question": "When light travels obliquely from air into glass, how does the angle of refraction compare to the angle of incidence?",
+    "options": [
+      "Angle of refraction is greater than angle of incidence.",
+      "Angle of refraction is smaller than angle of incidence.",
+      "Both angles are always equal.",
+      "Angle of refraction is always 90°."
+    ],
+    "answerIndex": 1,
+    "reason": "Bending toward the normal makes the angle of refraction smaller than the angle of incidence (p. 137)."
+  },
+  {
+    "id": "c8_science_ch9_10_q136",
+    "qNum": 136,
+    "question": "When light travels obliquely from glass into air, how does the angle of refraction compare to the angle of incidence?",
+    "options": [
+      "Angle of refraction is greater than angle of incidence.",
+      "Both angles are zero.",
+      "Angle of refraction equals half the angle of incidence.",
+      "Angle of refraction is smaller than angle of incidence."
+    ],
+    "answerIndex": 0,
+    "reason": "Bending away from the normal makes the angle of refraction larger than the angle of incidence (p. 137)."
+  },
+  {
+    "id": "c8_science_ch9_10_q137",
+    "qNum": 137,
+    "question": "A spherical mirror whose INNER curved surface is the reflecting surface (curving inward like a cave) is called a:",
+    "options": [
+      "prism",
+      "convex mirror",
+      "plane mirror",
+      "concave mirror"
+    ],
+    "answerIndex": 3,
+    "reason": "A concave mirror has its reflecting surface on the inside of the spherical curve (p. 138)."
+  },
+  {
+    "id": "c8_science_ch9_10_q138",
+    "qNum": 138,
+    "question": "A spherical mirror whose OUTER bulging surface is the reflecting surface is called a:",
+    "options": [
+      "concave mirror",
+      "plane mirror",
+      "convex mirror",
+      "periscope mirror"
+    ],
+    "answerIndex": 2,
+    "reason": "A convex mirror has its reflecting surface on the outside of the spherical curve (p. 138)."
+  },
+  {
+    "id": "c8_science_ch9_10_q139",
+    "qNum": 139,
+    "question": "The geometric centre (midpoint) of the reflecting surface of a spherical mirror is called its:",
+    "options": [
+      "focal point",
+      "pole",
+      "radius",
+      "centre of curvature"
+    ],
+    "answerIndex": 1,
+    "reason": "The midpoint of a spherical mirror's surface is called the pole (P) (p. 139; DM 2019 #164)."
+  },
+  {
+    "id": "c8_science_ch9_10_q140",
+    "qNum": 140,
+    "question": "The straight line drawn passing through the centre of curvature (C) and the pole (P) of a spherical mirror is called the:",
+    "options": [
+      "principal axis",
+      "incident ray",
+      "normal",
+      "focal length"
+    ],
+    "answerIndex": 0,
+    "reason": "The straight line through C and P is the principal axis (p. 139; CT2 Solved 2025 #54)."
+  },
+  {
+    "id": "c8_science_ch9_10_q141",
+    "qNum": 141,
+    "question": "The distance between the pole (P) and the principal focus (F) of a spherical mirror is called the:",
+    "options": [
+      "radius of curvature",
+      "principal axis",
+      "magnification",
+      "focal length"
+    ],
+    "answerIndex": 3,
+    "reason": "Focal length (f) is the distance from the pole P to the focal point F (p. 139)."
+  },
+  {
+    "id": "c8_science_ch9_10_q142",
+    "qNum": 142,
+    "question": "Why is a concave mirror also called a converging mirror?",
+    "options": [
+      "It absorbs all incident rays.",
+      "It refracts light through glass.",
+      "It brings parallel rays of light together to meet at a single focal point (F).",
+      "It spreads parallel rays outward."
+    ],
+    "answerIndex": 2,
+    "reason": "A concave mirror reflects parallel rays so they converge at the principal focus F (pp. 138–139)."
+  },
+  {
+    "id": "c8_science_ch9_10_q143",
+    "qNum": 143,
+    "question": "Why is a convex mirror also called a diverging mirror?",
+    "options": [
+      "It forms only real images.",
+      "It spreads parallel rays outward as if coming from a focal point behind the mirror.",
+      "It focuses parallel rays to a real point in front of the mirror.",
+      "It lets light pass straight through."
+    ],
+    "answerIndex": 1,
+    "reason": "A convex mirror diverges parallel rays outward away from its virtual focal point behind the mirror (pp. 138, 144)."
+  },
+  {
+    "id": "c8_science_ch9_10_q144",
+    "qNum": 144,
+    "question": "The centre of the hollow imaginary sphere of which a spherical mirror forms a part is called the:",
+    "options": [
+      "centre of curvature (C)",
+      "pole (P)",
+      "principal focus (F)",
+      "focal length (f)"
+    ],
+    "answerIndex": 0,
+    "reason": "The centre of curvature (C) is the centre of the sphere from which the mirror is cut (p. 139)."
+  },
+  {
+    "id": "c8_science_ch9_10_q145",
+    "qNum": 145,
+    "question": "The distance from the centre of curvature (C) to the pole (P) of a spherical mirror is called the:",
+    "options": [
+      "principal axis",
+      "aperture",
+      "focal length (f)",
+      "radius of curvature (R)"
+    ],
+    "answerIndex": 3,
+    "reason": "Radius of curvature (R) is the radius of the sphere, i.e., distance from C to P (p. 139)."
+  },
+  {
+    "id": "c8_science_ch9_10_q146",
+    "qNum": 146,
+    "question": "When you look at your reflection in the shiny FRONT (hollow) side of a metal spoon held at arm's length, it acts like a:",
+    "options": [
+      "prism, giving a rainbow",
+      "plane mirror, giving an upright same-size image",
+      "concave mirror, giving an inverted image",
+      "convex mirror, giving an upright smaller image"
+    ],
+    "answerIndex": 2,
+    "reason": "The hollow front of a spoon is a concave mirror; beyond its focal point it forms an inverted image (p. 140 Stop & Check)."
+  },
+  {
+    "id": "c8_science_ch9_10_q147",
+    "qNum": 147,
+    "question": "When you look at your reflection in the shiny BACK (bulging) side of a metal spoon, what kind of mirror does it act as and how does your face look?",
+    "options": [
+      "Concave mirror — inverted",
+      "Convex mirror — upright and smaller",
+      "Plane mirror — same size",
+      "Concave mirror — enlarged and upright"
+    ],
+    "answerIndex": 1,
+    "reason": "The bulging back of a spoon acts as a convex mirror, always forming an upright, smaller image (p. 140 Stop & Check)."
+  },
+  {
+    "id": "c8_science_ch9_10_q148",
+    "qNum": 148,
+    "question": "For a concave mirror, where are the centre of curvature (C) and the principal focus (F) located?",
+    "options": [
+      "In front of the reflecting surface",
+      "One in front and one behind",
+      "On the mirror rim",
+      "Behind the reflecting surface"
+    ],
+    "answerIndex": 0,
+    "reason": "A concave mirror curves inward toward the object, so both C and F lie in front of its reflecting surface (p. 139)."
+  },
+  {
+    "id": "c8_science_ch9_10_q149",
+    "qNum": 149,
+    "question": "For a convex mirror, where are the centre of curvature (C) and the principal focus (F) located?",
+    "options": [
+      "At infinity",
+      "In front of the reflecting surface",
+      "At the pole itself",
+      "Behind the reflecting surface"
+    ],
+    "answerIndex": 3,
+    "reason": "A convex mirror bulges outward, so its sphere centre C and virtual focus F lie behind the reflecting surface (pp. 139, 144)."
+  },
+  {
+    "id": "c8_science_ch9_10_q150",
+    "qNum": 150,
+    "question": "On the principal axis of a spherical mirror, the focal point (F) lies halfway between the pole (P) and the centre of curvature (C). If R = 20 cm, what is the focal length f?",
+    "options": [
+      "40 cm",
+      "20 cm",
+      "10 cm",
+      "5 cm"
+    ],
+    "answerIndex": 2,
+    "reason": "Since F is halfway between P and C, f = R / 2 = 20 / 2 = 10 cm (p. 139)."
+  },
+  {
+    "id": "c8_science_ch9_10_q151",
+    "qNum": 151,
+    "question": "What are the two types of spherical mirrors?",
+    "options": [
+      "Transparent and opaque mirrors",
+      "Concave and convex mirrors",
+      "Regular and diffuse mirrors",
+      "Plane and rough mirrors"
+    ],
+    "answerIndex": 1,
+    "reason": "Spherical mirrors are classified into concave mirrors and convex mirrors (pp. 138, 146)."
+  },
+  {
+    "id": "c8_science_ch9_10_q152",
+    "qNum": 152,
+    "question": "For concave mirror real and inverted image of same size is formed when an object is",
+    "options": [
+      "beyond centre of curvature.",
+      "at centre of curvature.",
+      "between centre of curvature and focus point.",
+      "at focus point."
+    ],
+    "answerIndex": 1,
+    "reason": "An object at C in front of a concave mirror produces a real, inverted, same-size image at C (pp. 142, 147)."
+  },
+  {
+    "id": "c8_science_ch9_10_q153",
+    "qNum": 153,
+    "question": "For concave mirror, no image formed when an object is",
+    "options": [
+      "beyond centre of curvature.",
+      "at centre of curvature.",
+      "between centre of curvature and focus point.",
+      "at focus point."
+    ],
+    "answerIndex": 3,
+    "reason": "When the object is at F, reflected rays emerge parallel and do not meet, so no image is formed (pp. 143, 147)."
+  },
+  {
+    "id": "c8_science_ch9_10_q154",
+    "qNum": 154,
+    "question": "To get an enlarge and upright image, which mirror we should use",
+    "options": [
+      "convex mirror.",
+      "concave mirror.",
+      "plane mirror.",
+      "rough mirror."
+    ],
+    "answerIndex": 1,
+    "reason": "A concave mirror forms an enlarged, upright, virtual image when the object is placed between F and P (pp. 143, 147)."
+  },
+  {
+    "id": "c8_science_ch9_10_q155",
+    "qNum": 155,
+    "question": "A dentist use a small dental mirror to help magnify teeth in your mouth. This mirror can be a",
+    "options": [
+      "convex mirror",
+      "concave mirror",
+      "plane mirror",
+      "all of these"
+    ],
+    "answerIndex": 1,
+    "reason": "Dentists use a concave mirror held close to the tooth (inside F) to see an upright, magnified image (pp. 143, 147)."
+  },
+  {
+    "id": "c8_science_ch9_10_q156",
+    "qNum": 156,
+    "question": "In car headlights and torchlights, where is the light bulb placed inside the concave reflector to produce a strong, far-reaching parallel beam of light?",
+    "options": [
+      "At the principal focus (F)",
+      "Beyond the centre of curvature (C)",
+      "At the centre of curvature (C)",
+      "Between F and P"
+    ],
+    "answerIndex": 0,
+    "reason": "Rays originating at the focal point F of a concave mirror reflect out as a strong parallel beam (pp. 141, 149 Ex. D Q2)."
+  },
+  {
+    "id": "c8_science_ch9_10_q157",
+    "qNum": 157,
+    "question": "A candle is tested at four positions in front of a concave mirror: beyond C, at C, between C and F, and between F and P. At which position is the image upright and virtual?",
+    "options": [
+      "At C",
+      "Between C and F",
+      "Beyond C",
+      "Between F and P"
+    ],
+    "answerIndex": 3,
+    "reason": "Only when the object is between F and P does a concave mirror form an upright, virtual, enlarged image behind the mirror (pp. 143, 149 Ex. D Q3)."
+  },
+  {
+    "id": "c8_science_ch9_10_q158",
+    "qNum": 158,
+    "question": "A light ray travelling parallel to the principal axis of a concave mirror reflects and passes through the:",
+    "options": [
+      "same parallel line",
+      "centre of curvature (C)",
+      "principal focus (F)",
+      "pole (P)"
+    ],
+    "answerIndex": 2,
+    "reason": "Any ray parallel to the principal axis of a concave mirror reflects through the principal focus F (p. 141)."
+  },
+  {
+    "id": "c8_science_ch9_10_q159",
+    "qNum": 159,
+    "question": "A light ray directed through the centre of curvature (C) of a concave mirror reflects:",
+    "options": [
+      "parallel to the principal axis",
+      "straight back along the exact same path",
+      "through the focal point F",
+      "at 90° to the principal axis"
+    ],
+    "answerIndex": 1,
+    "reason": "A ray through C strikes the spherical mirror perpendicularly (along the normal) and reflects straight back along its own path (p. 141)."
+  },
+  {
+    "id": "c8_science_ch9_10_q160",
+    "qNum": 160,
+    "question": "When an object is placed BEYOND the centre of curvature (C) of a concave mirror, the image formed is:",
+    "options": [
+      "real, inverted, smaller, and located between C and F",
+      "real, inverted, enlarged, and beyond C",
+      "real, inverted, same size, and at C",
+      "virtual, upright, enlarged, and behind the mirror"
+    ],
+    "answerIndex": 0,
+    "reason": "Beyond C → reduced, between C and F, inverted, real (p. 142)."
+  },
+  {
+    "id": "c8_science_ch9_10_q161",
+    "qNum": 161,
+    "question": "When an object is placed BETWEEN the centre of curvature (C) and the focus (F) of a concave mirror, the image formed is:",
+    "options": [
+      "same size, at C, inverted, real",
+      "smaller, between C and F, inverted, real",
+      "enlarged, behind the mirror, upright, virtual",
+      "enlarged, beyond C, inverted, real"
+    ],
+    "answerIndex": 3,
+    "reason": "Between C and F → enlarged, beyond C, inverted, real (p. 142)."
+  },
+  {
+    "id": "c8_science_ch9_10_q162",
+    "qNum": 162,
+    "question": "A concave mirror has a focal length of 12 cm (so C is at 24 cm). Where should an object be placed to get a real, inverted image of the exact same size?",
+    "options": [
+      "6 cm",
+      "12 cm",
+      "24 cm",
+      "36 cm"
+    ],
+    "answerIndex": 2,
+    "reason": "A same-size real inverted image forms at C = 2f = 24 cm (pp. 142, 147)."
+  },
+  {
+    "id": "c8_science_ch9_10_q163",
+    "qNum": 163,
+    "question": "Why is no sharp image formed on a nearby screen when an object is placed exactly at the focal point (F) of a concave mirror?",
+    "options": [
+      "The mirror turns into a plane mirror.",
+      "The reflected rays leave parallel to each other and never converge at a finite point.",
+      "The rays bend away from the normal.",
+      "The mirror absorbs all light from F."
+    ],
+    "answerIndex": 1,
+    "reason": "Rays from F reflect parallel to one another, so they neither meet in front nor appear to meet behind the mirror (pp. 143, 147)."
+  },
+  {
+    "id": "c8_science_ch9_10_q164",
+    "qNum": 164,
+    "question": "Where should a person hold their face in front of a concave shaving or makeup mirror to see an upright, magnified reflection?",
+    "options": [
+      "Closer than the focal point (between F and P)",
+      "Between C and F",
+      "Beyond C",
+      "At C"
+    ],
+    "answerIndex": 0,
+    "reason": "Shaving/makeup mirrors require the face to be between F and P to produce an upright, enlarged virtual image (pp. 139, 143)."
+  },
+  {
+    "id": "c8_science_ch9_10_q165",
+    "qNum": 165,
+    "question": "As you slowly move a concave shaving mirror farther away from your face, what sequence of image changes do you observe?",
+    "options": [
+      "Always upright and smaller",
+      "Inverted and small → upright and same size",
+      "No change at any distance",
+      "Upright and enlarged → blurs/disappears at F → flips inverted and gets smaller"
+    ],
+    "answerIndex": 3,
+    "reason": "Inside F the image is upright & enlarged; at F it disappears; beyond F it flips inverted and shrinks as distance grows (p. 139)."
+  },
+  {
+    "id": "c8_science_ch9_10_q166",
+    "qNum": 166,
+    "question": "A ray of light passing through the focal point (F) of a concave mirror strikes the mirror surface. In which direction does it reflect?",
+    "options": [
+      "Through the pole at 90°",
+      "Directly backward",
+      "Parallel to the principal axis",
+      "Back through C"
+    ],
+    "answerIndex": 2,
+    "reason": "A ray passing through F reflects parallel to the principal axis—the principle behind headlights and searchlights (pp. 141, 149)."
+  },
+  {
+    "id": "c8_science_ch9_10_q167",
+    "qNum": 167,
+    "question": "Among the concave mirror object positions (beyond C, at C, between C and F, and between F and P), which position produces the LOWEST magnification (a reduced image)?",
+    "options": [
+      "Between F and P",
+      "Beyond C",
+      "At C",
+      "Between C and F"
+    ],
+    "answerIndex": 1,
+    "reason": "Only an object placed beyond C produces a diminished (reduced) image in a concave mirror (pp. 142, 149 Ex. D Q3)."
+  },
+  {
+    "id": "c8_science_ch9_10_q168",
+    "qNum": 168,
+    "question": "Why can a convex mirror NEVER produce a real image of a real object placed in front of it?",
+    "options": [
+      "Because a convex mirror always diverges reflected rays so they never actually converge in front of the mirror.",
+      "Because convex mirrors absorb all light.",
+      "Because convex mirrors are always made of plastic.",
+      "Because convex mirrors have no pole."
+    ],
+    "answerIndex": 0,
+    "reason": "Reflected rays from a convex mirror always spread apart (diverge); only their backward extensions meet behind the mirror, forming a virtual image (pp. 144, 148 Ex. B Q5)."
+  },
+  {
+    "id": "c8_science_ch9_10_q169",
+    "qNum": 169,
+    "question": "Which combination correctly lists ALL four characteristics of every image formed by a convex mirror?",
+    "options": [
+      "Virtual, upright, same size, at equal distance",
+      "Real, upright, smaller, at F",
+      "Real, inverted, enlarged, beyond C",
+      "Virtual, upright, smaller (reduced), between P and F behind the mirror"
+    ],
+    "answerIndex": 3,
+    "reason": "For every object position, a convex mirror forms a virtual, upright, smaller image between P and F behind the mirror (pp. 144–145, 148)."
+  },
+  {
+    "id": "c8_science_ch9_10_q170",
+    "qNum": 170,
+    "question": "The passenger-side rearview mirror on a car is actually a:",
+    "options": [
+      "glass prism",
+      "plane mirror",
+      "convex mirror",
+      "concave mirror"
+    ],
+    "answerIndex": 2,
+    "reason": "Car passenger-side mirrors are convex mirrors to provide a wider field of view (p. 144; PST Malakand P2 2025 #29)."
+  },
+  {
+    "id": "c8_science_ch9_10_q171",
+    "qNum": 171,
+    "question": "Why are large convex mirrors installed at sharp blind turns on hilly roads?",
+    "options": [
+      "To magnify oncoming headlights",
+      "To give drivers a wide-angle, upright view of approaching traffic around the blind bend",
+      "To invert the image of tall trucks",
+      "To reflect sunlight onto the asphalt"
+    ],
+    "answerIndex": 1,
+    "reason": "Convex mirrors give a wider field of view and upright images, helping drivers see around sharp blind curves (p. 145)."
+  },
+  {
+    "id": "c8_science_ch9_10_q172",
+    "qNum": 172,
+    "question": "When a ray travelling parallel to the principal axis strikes a convex mirror, how does it reflect?",
+    "options": [
+      "It diverges outward as if coming from the focal point F behind the mirror.",
+      "It travels straight through the mirror.",
+      "It reflects back along the exact same line.",
+      "It converges through F in front of the mirror."
+    ],
+    "answerIndex": 0,
+    "reason": "Parallel rays hitting a convex mirror diverge away as if originating from the virtual focal point F behind the mirror (p. 144)."
+  },
+  {
+    "id": "c8_science_ch9_10_q173",
+    "qNum": 173,
+    "question": "Can the image of a passing bus seen in a car's convex side mirror be captured on a white paper screen?",
+    "options": [
+      "Only at night with headlights on.",
+      "Yes, whenever the bus is far away.",
+      "Yes, when the bus is very close.",
+      "No, because a convex mirror always forms a virtual image."
+    ],
+    "answerIndex": 3,
+    "reason": "A convex mirror only forms virtual images, which cannot be projected onto a screen (pp. 132, 144, 148)."
+  },
+  {
+    "id": "c8_science_ch9_10_q174",
+    "qNum": 174,
+    "question": "A student looks into a mirror and notices their reflection is upright and noticeably SMALLER than real size, no matter how close or far they stand. Which mirror is it?",
+    "options": [
+      "Plane mirror",
+      "Concave mirror",
+      "Convex mirror",
+      "Rough mirror"
+    ],
+    "answerIndex": 2,
+    "reason": "Only a convex mirror always produces an upright, diminished image at every object distance (pp. 144– 145)."
+  },
+  {
+    "id": "c8_science_ch9_10_q175",
+    "qNum": 175,
+    "question": "Why do passenger-side convex mirrors make vehicles behind look farther away than they actually are?",
+    "options": [
+      "Because convex mirrors invert the vehicle.",
+      "Because convex mirrors form smaller (diminished) images, which the brain interprets as farther away.",
+      "Because convex mirrors slow down light.",
+      "Because convex mirrors form enlarged images."
+    ],
+    "answerIndex": 1,
+    "reason": "Because the image is smaller than the real vehicle, cars appear farther away—hence the 'objects in mirror are closer than they appear' effect (p. 144)."
+  },
+  {
+    "id": "c8_science_ch9_10_q176",
+    "qNum": 176,
+    "question": "A ray of light aimed toward the centre of curvature (C) behind a convex mirror reflects:",
+    "options": [
+      "straight back along the exact same path",
+      "into the mirror",
+      "parallel to the principal axis",
+      "through the pole at 45°"
+    ],
+    "answerIndex": 0,
+    "reason": "A ray directed toward C strikes the convex mirror along its normal (90°) and reflects straight back along the same path (p. 144)."
+  },
+  {
+    "id": "c8_science_ch9_10_q177",
+    "qNum": 177,
+    "question": "A ray of light directed toward the focal point (F) behind a convex mirror reflects:",
+    "options": [
+      "back along the same path",
+      "straight down to the ground",
+      "through C",
+      "parallel to the principal axis"
+    ],
+    "answerIndex": 3,
+    "reason": "By reversibility, a ray aimed at F of a convex mirror reflects parallel to the principal axis (p. 144)."
+  },
+  {
+    "id": "c8_science_ch9_10_q178",
+    "qNum": 178,
+    "question": "Where is the virtual image formed by a convex mirror ALWAYS located?",
+    "options": [
+      "At C behind the mirror",
+      "At infinity",
+      "Between the pole (P) and the focal point (F) behind the mirror",
+      "Beyond C in front of the mirror"
+    ],
+    "answerIndex": 2,
+    "reason": "For any real object, a convex mirror's virtual image lies behind the mirror between P and F (pp. 144–145)."
+  },
+  {
+    "id": "c8_science_ch9_10_q179",
+    "qNum": 179,
+    "question": "Why are convex mirrors mounted near the ceiling corners of shops and supermarkets?",
+    "options": [
+      "To focus sunlight indoors",
+      "To provide a wide field of view so staff can monitor several aisles at once",
+      "To magnify small price tags",
+      "To project real images onto the floor"
+    ],
+    "answerIndex": 1,
+    "reason": "Convex mirrors produce smaller, upright images covering a wide area, ideal for security and blind-spot monitoring (pp. 144–145)."
+  },
+  {
+    "id": "c8_science_ch9_10_q180",
+    "qNum": 180,
+    "question": "Which single test best distinguishes a concave mirror from a convex mirror without touching them?",
+    "options": [
+      "Hold an object very close to each: the concave mirror makes it look larger and upright, while the convex mirror makes it look smaller and upright.",
+      "Check whether they reflect light at all.",
+      "Shine white light and look for a rainbow.",
+      "Measure their weight."
+    ],
+    "answerIndex": 0,
+    "reason": "Close up (inside F), a concave mirror gives an enlarged upright image, whereas a convex mirror always gives a smaller upright image (pp. 143–145)."
+  },
+  {
+    "id": "c8_science_ch9_10_q181",
+    "qNum": 181,
+    "question": "The unit of current is",
+    "options": [
+      "coulomb.",
+      "volt.",
+      "ohm.",
+      "ampere."
+    ],
+    "answerIndex": 3,
+    "reason": "The SI unit of electric current is the ampere (A) (pp. 153, 166)."
+  },
+  {
+    "id": "c8_science_ch9_10_q182",
+    "qNum": 182,
+    "question": "Why does a simple electric circuit connecting a battery to a lamp require TWO conducting wire paths instead of just one?",
+    "options": [
+      "Batteries only work when two wires touch each other directly.",
+      "One wire carries light and the other carries heat.",
+      "Electric charges can only flow continuously around a complete closed loop from one terminal of the battery and back to the other.",
+      "One wire acts as a magnet and the other as an insulator."
+    ],
+    "answerIndex": 2,
+    "reason": "Current requires a complete closed loop—one path from the battery to the appliance and a return path back to the battery (p. 167 Ex. B Q1)."
+  },
+  {
+    "id": "c8_science_ch9_10_q183",
+    "qNum": 183,
+    "question": "The time rate of flow of electric charge through a conductor is called:",
+    "options": [
+      "voltage",
+      "resistance",
+      "electrical power",
+      "electric current"
+    ],
+    "answerIndex": 3,
+    "reason": "Electric current is defined as the rate of flow of electric charge (pp. 152, 165; CT Hazara 2022 #92)."
+  },
+  {
+    "id": "c8_science_ch9_10_q184",
+    "qNum": 184,
+    "question": "The SI unit of electric current is the ampere (A). One ampere (1 A) is equal to:",
+    "options": [
+      "1 coulomb / second",
+      "1 volt / ohm",
+      "1 joule / coulomb",
+      "1 joule / second"
+    ],
+    "answerIndex": 0,
+    "reason": "1 ampere = 1 coulomb of charge flowing per second (1 A = 1 C/s) (p. 153; CT Peshawar 2025 #63)."
+  },
+  {
+    "id": "c8_science_ch9_10_q185",
+    "qNum": 185,
+    "question": "What is the SI unit of electric charge?",
+    "options": [
+      "Watt (W)",
+      "Ampere (A)",
+      "Volt (V)",
+      "Coulomb (C)"
+    ],
+    "answerIndex": 3,
+    "reason": "Electric charge is measured in coulombs (C) (p. 152)."
+  },
+  {
+    "id": "c8_science_ch9_10_q186",
+    "qNum": 186,
+    "question": "In metal conducting wires, electric current consists of the flow of:",
+    "options": [
+      "protons",
+      "neutrons",
+      "electrons",
+      "whole metal atoms"
+    ],
+    "answerIndex": 2,
+    "reason": "In solid metal wires, free electrons move to carry electric current (pp. 152, 155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q187",
+    "qNum": 187,
+    "question": "Which instrument is used to measure electric current in a circuit?",
+    "options": [
+      "Thermometer",
+      "Ammeter",
+      "Barometer",
+      "Voltmeter"
+    ],
+    "answerIndex": 1,
+    "reason": "An ammeter measures electric current in amperes (DM 2019 #167; Unit 10 SLO #9)."
+  },
+  {
+    "id": "c8_science_ch9_10_q188",
+    "qNum": 188,
+    "question": "Small electric currents in electronic devices are commonly measured in:",
+    "options": [
+      "milliamperes (mA) and microamperes (µA)",
+      "joules and calories",
+      "kilowatts and megawatts",
+      "ohms and kilo-ohms"
+    ],
+    "answerIndex": 0,
+    "reason": "Small currents are measured in milliamperes (mA = 10⁻³ A) and microamperes (µA = 10⁻⁶ A) (p. 153)."
+  },
+  {
+    "id": "c8_science_ch9_10_q189",
+    "qNum": 189,
+    "question": "If one of the two connecting wires in a single-loop battery-and-bulb circuit is disconnected, what happens to the flow of current?",
+    "options": [
+      "Current doubles in the remaining wire.",
+      "Current reverses direction.",
+      "The bulb glows brighter.",
+      "Current immediately stops because the circuit is open."
+    ],
+    "answerIndex": 3,
+    "reason": "Breaking either conducting path opens the circuit and stops charge flow immediately (p. 167)."
+  },
+  {
+    "id": "c8_science_ch9_10_q190",
+    "qNum": 190,
+    "question": "What is the main purpose of an electrical wall outlet (socket) in a home circuit?",
+    "options": [
+      "To measure the resistance of the room",
+      "To convert sound into electricity",
+      "To connect household electrical appliances to the main electric supply",
+      "To store electric charge like a battery"
+    ],
+    "answerIndex": 2,
+    "reason": "A wall outlet/socket provides a connection point for appliances to draw power from the household electric supply (p. 152; CT Malakand P2 2025 #78/#81)."
+  },
+  {
+    "id": "c8_science_ch9_10_q191",
+    "qNum": 191,
+    "question": "Which letter is the standard scientific symbol for electric current?",
+    "options": [
+      "P",
+      "I",
+      "C",
+      "V"
+    ],
+    "answerIndex": 1,
+    "reason": "Electric current is represented by the symbol I (p. 152)."
+  },
+  {
+    "id": "c8_science_ch9_10_q192",
+    "qNum": 192,
+    "question": "If 20 coulombs of electric charge pass a point in a wire in 4 seconds, what is the electric current?",
+    "options": [
+      "5 A",
+      "0.2 A",
+      "16 A",
+      "80 A"
+    ],
+    "answerIndex": 0,
+    "reason": "I = Q / t = 20 C / 4 s = 5 A (p. 153)."
+  },
+  {
+    "id": "c8_science_ch9_10_q193",
+    "qNum": 193,
+    "question": "How much electric charge flows through a wire carrying a steady current of 3 A for 10 seconds?",
+    "options": [
+      "3.3 C",
+      "13 C",
+      "0.3 C",
+      "30 C"
+    ],
+    "answerIndex": 3,
+    "reason": "Q = I × t = 3 A × 10 s = 30 C (p. 153)."
+  },
+  {
+    "id": "c8_science_ch9_10_q194",
+    "qNum": 194,
+    "question": "In a house, why are ceiling lights and wall sockets wired in PARALLEL rather than in a single series loop?",
+    "options": [
+      "To reduce the voltage to zero",
+      "So all lights go off if one bulb burns out",
+      "So each appliance gets the full supply voltage and can be switched on or off independently",
+      "Because series circuits cannot carry electrons"
+    ],
+    "answerIndex": 2,
+    "reason": "Parallel wiring gives every branch independent switching and full voltage even if one appliance is turned off or fails (Unit 10 SLOs)."
+  },
+  {
+    "id": "c8_science_ch9_10_q195",
+    "qNum": 195,
+    "question": "How many milliamperes (mA) are equal to 1 ampere (1 A)?",
+    "options": [
+      "10 mA",
+      "1,000 mA",
+      "100 mA",
+      "1,000,000 mA"
+    ],
+    "answerIndex": 1,
+    "reason": "Milli- means one-thousandth, so 1 A = 1,000 mA (p. 153)."
+  },
+  {
+    "id": "c8_science_ch9_10_q196",
+    "qNum": 196,
+    "question": "Bulb is connected to voltage source, by increasing the voltage the brightness of the bulb will",
+    "options": [
+      "increase.",
+      "decrease.",
+      "reduce to zero.",
+      "stay the same."
+    ],
+    "answerIndex": 0,
+    "reason": "Increasing voltage pushes more current through the bulb, delivering greater power and increasing its brightness (pp. 154, 166)."
+  },
+  {
+    "id": "c8_science_ch9_10_q197",
+    "qNum": 197,
+    "question": "Voltage is defined as the:",
+    "options": [
+      "magnetic strength of a coil",
+      "rate of flow of charge",
+      "opposition to the flow of electrons",
+      "difference of electric potential (potential difference) between two points"
+    ],
+    "answerIndex": 3,
+    "reason": "Voltage is the difference of electric potential between two points (pp. 153, 165; PST CBT 2025 C9)."
+  },
+  {
+    "id": "c8_science_ch9_10_q198",
+    "qNum": 198,
+    "question": "The SI unit of voltage is the volt (V). One volt (1 V) is equal to:",
+    "options": [
+      "1 coulomb / second",
+      "1 ampere × second",
+      "1 joule / coulomb",
+      "1 watt / ohm"
+    ],
+    "answerIndex": 2,
+    "reason": "1 volt = 1 joule of work done per coulomb of charge moved (1 V = 1 J/C) (p. 154; PET CBT 2025 C14/C21; PET 2019 #93)."
+  },
+  {
+    "id": "c8_science_ch9_10_q199",
+    "qNum": 199,
+    "question": "What are the typical household electric supply voltage and current rating noted in standard domestic circuits?",
+    "options": [
+      "110 V and 5 A",
+      "230 V and 20 A",
+      "300,000 V and 30,000 A",
+      "12 V and 1 A"
+    ],
+    "answerIndex": 1,
+    "reason": "Standard home supply is listed as 230 V and 20 A (p. 154 Interesting Facts)."
+  },
+  {
+    "id": "c8_science_ch9_10_q200",
+    "qNum": 200,
+    "question": "A single bolt of lightning can carry approximately how many volts and how many amperes?",
+    "options": [
+      "300 million volts and 30,000 amperes",
+      "12 volts and 200 amperes",
+      "230 V and 20 A",
+      "3,000 volts and 30 amperes"
+    ],
+    "answerIndex": 0,
+    "reason": "Lightning reaches ~300 million volts and 30,000 amperes (p. 154 Interesting Facts)."
+  },
+  {
+    "id": "c8_science_ch9_10_q201",
+    "qNum": 201,
+    "question": "To roughly what temperature can a lightning bolt heat the surrounding air (about three times the temperature of the Sun's surface)?",
+    "options": [
+      "200 °C",
+      "2,000 °C",
+      "200,000 °C",
+      "20,000 °C"
+    ],
+    "answerIndex": 3,
+    "reason": "Lightning heats the air along its path to around 20,000 °C, nearly three times the Sun's surface temperature (p. 154)."
+  },
+  {
+    "id": "c8_science_ch9_10_q202",
+    "qNum": 202,
+    "question": "If a flashlight bulb is connected to a single 1.5 V cell instead of two 1.5 V cells in series (3 V), what happens to the bulb's brightness?",
+    "options": [
+      "It stays exactly the same.",
+      "It explodes.",
+      "It decreases (becomes dimmer) because the lower voltage drives less current.",
+      "It doubles in brightness."
+    ],
+    "answerIndex": 2,
+    "reason": "Lower voltage drives less current through the same bulb resistance, making it dimmer (pp. 154–155, 166)."
+  },
+  {
+    "id": "c8_science_ch9_10_q203",
+    "qNum": 203,
+    "question": "In the water-tank analogy for an electric circuit, what corresponds to VOLTAGE (electric potential difference)?",
+    "options": [
+      "The colour of the tank",
+      "The difference in height (water pressure) between the upper tank and the lower outlet",
+      "The width of the pipe",
+      "The temperature of the water"
+    ],
+    "answerIndex": 1,
+    "reason": "Height difference in a water tank creates pressure to push water, just as voltage pushes electric charge (p. 153)."
+  },
+  {
+    "id": "c8_science_ch9_10_q204",
+    "qNum": 204,
+    "question": "In the bicycle-on-a-hill analogy, coasting down from the top of a hill to the bottom illustrates how electric charge flows from:",
+    "options": [
+      "higher electric potential to lower electric potential",
+      "low potential to high potential automatically",
+      "insulator to insulator",
+      "zero voltage to zero voltage"
+    ],
+    "answerIndex": 0,
+    "reason": "Just as a bike rolls from higher to lower gravitational potential, charge flows due to a potential difference (p. 153)."
+  },
+  {
+    "id": "c8_science_ch9_10_q205",
+    "qNum": 205,
+    "question": "If 1 joule of electrical work is done to move 1 coulomb of charge between two points in a circuit, the potential difference between those points is:",
+    "options": [
+      "1 ohm",
+      "1 watt",
+      "1 ampere",
+      "1 volt"
+    ],
+    "answerIndex": 3,
+    "reason": "V = W / Q = 1 J / 1 C = 1 V (p. 154; PET CBT 2025 C14)."
+  },
+  {
+    "id": "c8_science_ch9_10_q206",
+    "qNum": 206,
+    "question": "How much electrical energy (work) is transferred when 5 coulombs of charge move across a 12 V battery?",
+    "options": [
+      "17 J",
+      "2.4 J",
+      "60 J",
+      "7 J"
+    ],
+    "answerIndex": 2,
+    "reason": "Work W = V × Q = 12 V × 5 C = 60 J (p. 154)."
+  },
+  {
+    "id": "c8_science_ch9_10_q207",
+    "qNum": 207,
+    "question": "If two points in a wire are at the EXACT SAME electric potential (potential difference = 0 V), what happens to the net flow of current between them?",
+    "options": [
+      "Maximum current flows.",
+      "No net current flows between them.",
+      "Current flows back and forth rapidly.",
+      "The wire melts instantly."
+    ],
+    "answerIndex": 1,
+    "reason": "A potential difference (voltage) is required to drive current; with zero difference, no net current flows (p. 153)."
+  },
+  {
+    "id": "c8_science_ch9_10_q208",
+    "qNum": 208,
+    "question": "Which symbol is used to represent both the quantity voltage and its SI unit volt?",
+    "options": [
+      "V",
+      "R",
+      "C",
+      "I"
+    ],
+    "answerIndex": 0,
+    "reason": "Voltage is denoted by V and measured in volts (V) (pp. 153–154)."
+  },
+  {
+    "id": "c8_science_ch9_10_q209",
+    "qNum": 209,
+    "question": "If 48 joules of work are done to move 4 coulombs of charge through a resistor, what is the voltage across the resistor?",
+    "options": [
+      "192 V",
+      "4 V",
+      "44 V",
+      "12 V"
+    ],
+    "answerIndex": 3,
+    "reason": "V = W / Q = 48 J / 4 C = 12 V (p. 154)."
+  },
+  {
+    "id": "c8_science_ch9_10_q210",
+    "qNum": 210,
+    "question": "What is the primary role of a battery or cell in an electric circuit?",
+    "options": [
+      "To destroy electrons",
+      "To act as an insulator",
+      "To maintain a potential difference (voltage) that pushes charges around the circuit",
+      "To cool down the wires"
+    ],
+    "answerIndex": 2,
+    "reason": "A battery supplies the potential difference (voltage) needed to keep electric charges flowing (pp. 153–154)."
+  },
+  {
+    "id": "c8_science_ch9_10_q211",
+    "qNum": 211,
+    "question": "Why do conducting metal wires become warm when a strong electric current passes through them?",
+    "options": [
+      "The plastic insulation generates heat chemically.",
+      "Moving free electrons collide repeatedly with the fixed atoms of the metal (resistance), converting electrical energy into heat.",
+      "Air friction outside the wire heats the copper.",
+      "Electrons freeze inside the wire."
+    ],
+    "answerIndex": 1,
+    "reason": "Resistance arises from collisions between drifting electrons and fixed metal atoms, producing heat (pp. 155, 167 Ex. B Q2)."
+  },
+  {
+    "id": "c8_science_ch9_10_q212",
+    "qNum": 212,
+    "question": "Which formula correctly defines electric resistance (R) in terms of voltage (V) and electric current (I)?",
+    "options": [
+      "R = V / I",
+      "R = V + I",
+      "R = I / V",
+      "R = V × I"
+    ],
+    "answerIndex": 0,
+    "reason": "Resistance is the ratio of voltage to current: R = V / I (pp. 155, 167 Ex. C Q1)."
+  },
+  {
+    "id": "c8_science_ch9_10_q213",
+    "qNum": 213,
+    "question": "The SI unit of electric resistance is the ohm (Ω). One ohm (1 Ω) is equal to:",
+    "options": [
+      "1 A / 1 V",
+      "1 V × 1 A",
+      "1 C / 1 s",
+      "1 V / 1 A"
+    ],
+    "answerIndex": 3,
+    "reason": "From R = V / I, 1 ohm = 1 volt / 1 ampere (p. 155; PST Southern Districts 2025 #134/#73)."
+  },
+  {
+    "id": "c8_science_ch9_10_q214",
+    "qNum": 214,
+    "question": "According to Ohm's law, the relationship among voltage (V), current (I), and resistance (R) is:",
+    "options": [
+      "Voltage = Resistance / Current",
+      "Voltage = Current + Resistance",
+      "Voltage = Current × Resistance",
+      "Voltage = Current / Resistance"
+    ],
+    "answerIndex": 2,
+    "reason": "Rearranging R = V / I gives V = I × R (p. 155; PST Lower Dir/Swat 2022 #182)."
+  },
+  {
+    "id": "c8_science_ch9_10_q215",
+    "qNum": 215,
+    "question": "The opposition offered by a material to the flow of electric charge through it is called:",
+    "options": [
+      "magnetism",
+      "electric resistance",
+      "voltage",
+      "electrical power"
+    ],
+    "answerIndex": 1,
+    "reason": "Electric resistance is the opposition to the motion of electric charge (pp. 154, 165)."
+  },
+  {
+    "id": "c8_science_ch9_10_q216",
+    "qNum": 216,
+    "question": "On which factors does the electric resistance of a metallic wire depend?",
+    "options": [
+      "Type of material, length of the wire, cross-sectional area (thickness), and temperature",
+      "Only its colour and smell",
+      "Only the shape of the plug",
+      "Only the colour of the plastic sheath"
+    ],
+    "answerIndex": 0,
+    "reason": "Wire resistance depends on material, length, cross-sectional area, and temperature (p. 155 Point to Ponder)."
+  },
+  {
+    "id": "c8_science_ch9_10_q217",
+    "qNum": 217,
+    "question": "What happens at the atomic level inside a metal wire that causes electric resistance?",
+    "options": [
+      "Atoms dissolve into liquid.",
+      "Light rays block the electrons.",
+      "Protons collide with neutrons.",
+      "Moving free electrons collide with the fixed atoms of the conductor."
+    ],
+    "answerIndex": 3,
+    "reason": "Collisions between moving electrons and stationary metal atoms oppose current flow and cause resistance (p. 155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q218",
+    "qNum": 218,
+    "question": "A heater is connected to a 12 V battery and draws a current of 3 A. What is the resistance of the heater?",
+    "options": [
+      "36 Ω",
+      "9 Ω",
+      "4 Ω",
+      "15 Ω"
+    ],
+    "answerIndex": 2,
+    "reason": "R = V / I = 12 V / 3 A = 4 Ω (p. 155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q219",
+    "qNum": 219,
+    "question": "At a constant voltage, if the resistance of a circuit is DOUBLED, what happens to the electric current?",
+    "options": [
+      "It doubles.",
+      "It is cut in half (decreases).",
+      "It stays the same.",
+      "It increases four times."
+    ],
+    "answerIndex": 1,
+    "reason": "From I = V / R, higher resistance produces a smaller current at constant voltage (pp. 154–155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q220",
+    "qNum": 220,
+    "question": "Two copper wires have the exact same thickness and temperature, but Wire A is twice as long as Wire B. How do their resistances compare?",
+    "options": [
+      "Wire A has greater resistance than Wire B.",
+      "Both have identical resistance.",
+      "Longer wires have zero resistance.",
+      "Wire B has greater resistance than Wire A."
+    ],
+    "answerIndex": 0,
+    "reason": "Longer wires offer more electron–atom collisions, so resistance increases with length (p. 155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q221",
+    "qNum": 221,
+    "question": "Two copper wires of equal length are compared: one is thick (large cross-sectional area) and one is thin. Which wire has LOWER resistance?",
+    "options": [
+      "Neither conducts electricity",
+      "The thin wire",
+      "Both have equal resistance",
+      "The thick wire"
+    ],
+    "answerIndex": 3,
+    "reason": "A thicker wire gives electrons a wider path, lowering resistance (pp. 155, 160)."
+  },
+  {
+    "id": "c8_science_ch9_10_q222",
+    "qNum": 222,
+    "question": "What current flows through a 10 Ω resistor connected across a 20 V supply?",
+    "options": [
+      "0.5 A",
+      "30 A",
+      "2 A",
+      "200 A"
+    ],
+    "answerIndex": 2,
+    "reason": "I = V / R = 20 V / 10 Ω = 2 A (p. 155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q223",
+    "qNum": 223,
+    "question": "What voltage is needed to push a current of 4 A through a 6 Ω resistor?",
+    "options": [
+      "10 V",
+      "24 V",
+      "0.67 V",
+      "1.5 V"
+    ],
+    "answerIndex": 1,
+    "reason": "V = I × R = 4 A × 6 Ω = 24 V (p. 155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q224",
+    "qNum": 224,
+    "question": "Which Greek symbol represents the SI unit of electric resistance (ohm)?",
+    "options": [
+      "Ω (omega)",
+      "π (pi)",
+      "α (alpha)",
+      "µ (mu)"
+    ],
+    "answerIndex": 0,
+    "reason": "The ohm is represented by the capital Greek letter omega (Ω) (p. 155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q225",
+    "qNum": 225,
+    "question": "Generally, when the temperature of a metallic filament wire increases, what happens to its resistance?",
+    "options": [
+      "It decreases to zero.",
+      "It becomes negative.",
+      "It stays strictly constant.",
+      "It increases."
+    ],
+    "answerIndex": 3,
+    "reason": "Higher temperature makes metal atoms vibrate more vigorously, increasing electron collisions and resistance (p. 155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q226",
+    "qNum": 226,
+    "question": "The primary purpose of a resistor is to",
+    "options": [
+      "increase current.",
+      "limit current.",
+      "produce heat.",
+      "resist current change."
+    ],
+    "answerIndex": 1,
+    "reason": "Resistors are circuit components designed primarily to limit/control the amount of current (pp. 155–156, 166)."
+  },
+  {
+    "id": "c8_science_ch9_10_q227",
+    "qNum": 227,
+    "question": "The wire made from which of the following material is a conductor",
+    "options": [
+      "glass.",
+      "rubber.",
+      "gold.",
+      "silica."
+    ],
+    "answerIndex": 2,
+    "reason": "Gold (along with silver, copper, and aluminum) is a metal conductor with low resistance (pp. 155, 166)."
+  },
+  {
+    "id": "c8_science_ch9_10_q228",
+    "qNum": 228,
+    "question": "A student tests three materials of the same length in a battery-and-bulb circuit: copper wire, nichrome wire, and a plastic string. What is observed?",
+    "options": [
+      "Copper makes the bulb glow brightest, nichrome makes it dimmer (higher resistance), and plastic string does not light the bulb (insulator).",
+      "All three make the bulb glow equally brightly.",
+      "Plastic string makes the bulb glow brightest.",
+      "None of the three conducts electricity."
+    ],
+    "answerIndex": 0,
+    "reason": "Copper has very low resistance (brightest), nichrome alloy has higher resistance (dimmer), and plastic is an insulator (no current) (p. 167 Ex. D Q1)."
+  },
+  {
+    "id": "c8_science_ch9_10_q229",
+    "qNum": 229,
+    "question": "Which of the following materials is an electrical INSULATOR?",
+    "options": [
+      "Aluminum",
+      "Glass",
+      "Silver",
+      "Copper"
+    ],
+    "answerIndex": 1,
+    "reason": "Glass has very high resistance and does not allow electric current to flow easily (p. 155; CT 2021 #142)."
+  },
+  {
+    "id": "c8_science_ch9_10_q230",
+    "qNum": 230,
+    "question": "Electric current can easily pass through which of the following everyday items?",
+    "options": [
+      "A plastic comb",
+      "A dry wooden ruler",
+      "A steel paper clip",
+      "A rubber eraser"
+    ],
+    "answerIndex": 2,
+    "reason": "Steel is a metal conductor with low resistance, allowing current to pass easily (p. 155; CT D.I. Khan 2022 #70)."
+  },
+  {
+    "id": "c8_science_ch9_10_q231",
+    "qNum": 231,
+    "question": "Electronic resistors used inside radios and televisions are commonly made from:",
+    "options": [
+      "pure rubber and glass",
+      "special alloy wires or carbon",
+      "dry wood and cloth",
+      "distilled water"
+    ],
+    "answerIndex": 1,
+    "reason": "Resistors are made of special alloy wires or carbon and range from a few ohms to millions of ohms (p. 156 Do You Know?)."
+  },
+  {
+    "id": "c8_science_ch9_10_q232",
+    "qNum": 232,
+    "question": "In radios and television circuits, the resistance values of carbon or alloy resistors typically range from:",
+    "options": [
+      "a few ohms up to millions of ohms",
+      "only 1 Ω to 5 Ω",
+      "only negative values",
+      "zero ohms only"
+    ],
+    "answerIndex": 0,
+    "reason": "Resistors in electronic circuits span from a few ohms to millions of ohms to control currents precisely (p. 156)."
+  },
+  {
+    "id": "c8_science_ch9_10_q233",
+    "qNum": 233,
+    "question": "Which group contains ONLY good electrical conductors?",
+    "options": [
+      "Silica, plastic, paper, rubber",
+      "Plastic, glass, rubber, cloth",
+      "Wood, rubber, copper, glass",
+      "Gold, silver, copper, aluminum"
+    ],
+    "answerIndex": 3,
+    "reason": "Gold, silver, copper, and aluminum are all low-resistance metallic conductors (p. 155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q234",
+    "qNum": 234,
+    "question": "Why does replacing a copper wire with a nichrome wire of the same length and thickness make a series bulb glow dimmer?",
+    "options": [
+      "Nichrome is a complete insulator.",
+      "Nichrome increases the battery voltage.",
+      "Nichrome has higher electrical resistance than copper, reducing the current.",
+      "Nichrome absorbs light from the bulb."
+    ],
+    "answerIndex": 2,
+    "reason": "Higher resistance in nichrome reduces current (I = V/R), making the bulb dimmer (pp. 155, 167)."
+  },
+  {
+    "id": "c8_science_ch9_10_q235",
+    "qNum": 235,
+    "question": "Which group contains ONLY electrical insulators?",
+    "options": [
+      "Aluminum, iron, gold, steel",
+      "Plastic, glass, rubber, dry cloth",
+      "Silver, plastic, copper, cloth",
+      "Copper, silver, rubber, glass"
+    ],
+    "answerIndex": 1,
+    "reason": "Plastic, glass, rubber, and dry cloth have very high resistance and act as insulators (p. 155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q236",
+    "qNum": 236,
+    "question": "Why are household electric wires made of copper inside and coated with plastic or rubber on the outside?",
+    "options": [
+      "Copper conducts current with low resistance, while the plastic/rubber insulator prevents electric shock and short circuits.",
+      "Plastic makes the wire magnetic.",
+      "Plastic conducts electricity better than copper.",
+      "Copper is an insulator and plastic is a conductor."
+    ],
+    "answerIndex": 0,
+    "reason": "Low-resistance copper carries the current safely inside high-resistance plastic/rubber insulation (p. 155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q237",
+    "qNum": 237,
+    "question": "Gold and silver are excellent conductors, yet copper and aluminum are used for house and power-line wiring mainly because copper and aluminum are:",
+    "options": [
+      "insulators",
+      "magnetic",
+      "transparent",
+      "much less expensive and widely available"
+    ],
+    "answerIndex": 3,
+    "reason": "Copper and aluminum combine very low resistance with practical cost for wiring (p. 155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q238",
+    "qNum": 238,
+    "question": "Materials that offer VERY LOW resistance so electric charges can move through them easily are called:",
+    "options": [
+      "resistors",
+      "fuses",
+      "conductors",
+      "insulators"
+    ],
+    "answerIndex": 2,
+    "reason": "Conductors have low resistance and allow electric current to flow readily (p. 155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q239",
+    "qNum": 239,
+    "question": "Materials that offer VERY HIGH resistance and block the flow of electric charge are called:",
+    "options": [
+      "coils",
+      "insulators",
+      "conductors",
+      "electromagnets"
+    ],
+    "answerIndex": 1,
+    "reason": "Insulators have extremely high resistance, preventing charge flow (p. 155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q240",
+    "qNum": 240,
+    "question": "Which of the following is NOT an electrical insulator?",
+    "options": [
+      "Aluminum",
+      "Dry rubber",
+      "Glass",
+      "Plastic"
+    ],
+    "answerIndex": 0,
+    "reason": "Aluminum is a metal conductor, whereas rubber, glass, and plastic are insulators (p. 155)."
+  },
+  {
+    "id": "c8_science_ch9_10_q241",
+    "qNum": 241,
+    "question": "Which of the following energy conversions takes place in a battery-operated flashlight?",
+    "options": [
+      "Electrical → mechanical → light",
+      "Chemical → mechanical → light",
+      "Chemical → electrical → light",
+      "Nuclear → electrical → light"
+    ],
+    "answerIndex": 2,
+    "reason": "A battery converts stored chemical energy into electrical energy, which the bulb converts into light energy (p. 166 Ex. A Q1)."
+  },
+  {
+    "id": "c8_science_ch9_10_q242",
+    "qNum": 242,
+    "question": "Electrical power (P) is defined as the rate at which electrical energy is used. Which formula correctly calculates electrical power?",
+    "options": [
+      "P = I + V",
+      "P = I / V",
+      "P = I × V",
+      "P = V / I"
+    ],
+    "answerIndex": 2,
+    "reason": "Electrical power equals current multiplied by voltage: P = I × V (pp. 156–157, 167 Ex. C Q2)."
+  },
+  {
+    "id": "c8_science_ch9_10_q243",
+    "qNum": 243,
+    "question": "The product of volt and ampere (1 V × 1 A) gives which SI unit?",
+    "options": [
+      "Ohm",
+      "Coulomb",
+      "Joule",
+      "Watt"
+    ],
+    "answerIndex": 3,
+    "reason": "1 watt (W) = 1 ampere × 1 volt (p. 157; PET 27-04-2025 #62)."
+  },
+  {
+    "id": "c8_science_ch9_10_q244",
+    "qNum": 244,
+    "question": "If an appliance has a power rating of 1 watt (1 W), it uses electrical energy at a rate of:",
+    "options": [
+      "1 joule per second",
+      "1 coulomb per second",
+      "1 volt per ohm",
+      "1 joule per minute"
+    ],
+    "answerIndex": 0,
+    "reason": "Power is energy per unit time, so 1 W = 1 J/s (pp. 156– 157)."
+  },
+  {
+    "id": "c8_science_ch9_10_q245",
+    "qNum": 245,
+    "question": "An electrical device operates on a 9 V battery and draws a current of 0.9 A. What is its electrical power?",
+    "options": [
+      "0.1 W",
+      "10 W",
+      "9.9 W",
+      "8.1 W"
+    ],
+    "answerIndex": 3,
+    "reason": "P = I × V = 0.9 A × 9 V = 8.1 W (8.1 joules per second) (p. 156 Teaching Point)."
+  },
+  {
+    "id": "c8_science_ch9_10_q246",
+    "qNum": 246,
+    "question": "Comparing a typical 12 W LED light bulb and a 2000 W hair dryer, which statement is correct?",
+    "options": [
+      "The LED bulb uses energy much faster than the hair dryer.",
+      "Both use the exact same electrical energy per second.",
+      "The hair dryer uses electrical energy much faster (2000 J/s vs. 12 J/s) than the LED bulb.",
+      "Power rating has nothing to do with energy consumption."
+    ],
+    "answerIndex": 2,
+    "reason": "A 2000 W hair dryer consumes 2000 J/s whereas a 12 W LED bulb consumes only 12 J/s (p. 157)."
+  },
+  {
+    "id": "c8_science_ch9_10_q247",
+    "qNum": 247,
+    "question": "What main energy conversion takes place inside an electric iron or electric toaster?",
+    "options": [
+      "Light energy → chemical energy",
+      "Electrical energy → heat (thermal) energy",
+      "Nuclear energy → mechanical energy",
+      "Sound energy → electrical energy"
+    ],
+    "answerIndex": 1,
+    "reason": "Heating appliances convert electrical energy into thermal energy (Unit 10 SLO #5)."
+  },
+  {
+    "id": "c8_science_ch9_10_q248",
+    "qNum": 248,
+    "question": "A 2300 W electric kettle operates on a 230 V household supply. How much current does it draw?",
+    "options": [
+      "10 A",
+      "2530 A",
+      "0.1 A",
+      "20 A"
+    ],
+    "answerIndex": 0,
+    "reason": "I = P / V = 2300 W / 230 V = 10 A (p. 157)."
+  },
+  {
+    "id": "c8_science_ch9_10_q249",
+    "qNum": 249,
+    "question": "A lamp draws a current of 2 A from a 12 V supply. What is the power of the lamp?",
+    "options": [
+      "6 W",
+      "10 W",
+      "14 W",
+      "24 W"
+    ],
+    "answerIndex": 3,
+    "reason": "P = I × V = 2 A × 12 V = 24 W (p. 157)."
+  },
+  {
+    "id": "c8_science_ch9_10_q250",
+    "qNum": 250,
+    "question": "A 60 W bulb is connected to a 120 V supply. What current flows through the bulb?",
+    "options": [
+      "60 A",
+      "180 A",
+      "0.5 A",
+      "2 A"
+    ],
+    "answerIndex": 2,
+    "reason": "I = P / V = 60 W / 120 V = 0.5 A (p. 157)."
+  },
+  {
+    "id": "c8_science_ch9_10_q251",
+    "qNum": 251,
+    "question": "What is the primary useful energy conversion in an electric ceiling fan?",
+    "options": [
+      "Sound energy → magnetic energy",
+      "Electrical energy → mechanical (kinetic) energy",
+      "Chemical energy → light energy",
+      "Heat energy → electrical energy"
+    ],
+    "answerIndex": 1,
+    "reason": "An electric fan motor converts electrical energy into mechanical rotational energy (Unit 10 SLO #5)."
+  },
+  {
+    "id": "c8_science_ch9_10_q252",
+    "qNum": 252,
+    "question": "How many joules of electrical energy does a 12 W LED bulb use in 10 seconds?",
+    "options": [
+      "120 J",
+      "1.2 J",
+      "22 J",
+      "1,200 J"
+    ],
+    "answerIndex": 0,
+    "reason": "Energy = Power × time = 12 J/s × 10 s = 120 J (p. 157)."
+  },
+  {
+    "id": "c8_science_ch9_10_q253",
+    "qNum": 253,
+    "question": "A 2000 W hair dryer has a power rating in kilowatts (kW) of:",
+    "options": [
+      "20 kW",
+      "200 kW",
+      "0.2 kW",
+      "2 kW"
+    ],
+    "answerIndex": 3,
+    "reason": "1 kW = 1,000 W, so 2000 W = 2 kW (p. 157)."
+  },
+  {
+    "id": "c8_science_ch9_10_q254",
+    "qNum": 254,
+    "question": "What primary energy conversion occurs in a loudspeaker playing music?",
+    "options": [
+      "Sound energy → nuclear energy",
+      "Light energy → sound energy",
+      "Electrical energy → sound energy",
+      "Thermal energy → chemical energy"
+    ],
+    "answerIndex": 2,
+    "reason": "A speaker converts electrical signals into sound waves (pp. 164–165)."
+  },
+  {
+    "id": "c8_science_ch9_10_q255",
+    "qNum": 255,
+    "question": "A 45 W electric device carries a current of 3 A. What is the voltage across it?",
+    "options": [
+      "42 V",
+      "15 V",
+      "48 V",
+      "135 V"
+    ],
+    "answerIndex": 1,
+    "reason": "V = P / I = 45 W / 3 A = 15 V (p. 157)."
+  },
+  {
+    "id": "c8_science_ch9_10_q256",
+    "qNum": 256,
+    "question": "The electric device which melts, if current exceeds a certain fixed value, are",
+    "options": [
+      "circuit breakers.",
+      "fuses.",
+      "earth wires.",
+      "copper wires."
+    ],
+    "answerIndex": 1,
+    "reason": "A fuse contains a thin metal wire with a low melting point that melts when current exceeds its rating (pp. 157, 166)."
+  },
+  {
+    "id": "c8_science_ch9_10_q257",
+    "qNum": 257,
+    "question": "The device that is used to protect a circuit against overload is",
+    "options": [
+      "heater.",
+      "fuse.",
+      "lamp.",
+      "switch."
+    ],
+    "answerIndex": 1,
+    "reason": "A fuse protects an electrical circuit and appliances against overload and excessive current (pp. 157, 166)."
+  },
+  {
+    "id": "c8_science_ch9_10_q258",
+    "qNum": 258,
+    "question": "Why must a blown fuse NEVER be replaced with an ordinary thick copper wire or foil?",
+    "options": [
+      "Copper does not conduct electricity.",
+      "Copper wire lowers the supply voltage to zero.",
+      "Ordinary thick wire will not melt at safe current limits, allowing dangerous overheating, fire, or electric shock.",
+      "Ordinary wire makes the lights blink."
+    ],
+    "answerIndex": 2,
+    "reason": "An ordinary thick wire has a high melting point and high current capacity, defeating overload protection and risking fire (p. 167 Ex. B Q3)."
+  },
+  {
+    "id": "c8_science_ch9_10_q259",
+    "qNum": 259,
+    "question": "Which physical property of a fuse wire is MOST critical for protecting an electric circuit?",
+    "options": [
+      "Bright colour",
+      "Low melting point",
+      "Magnetic attraction",
+      "High melting point"
+    ],
+    "answerIndex": 1,
+    "reason": "A fuse wire must have a low melting point so it melts and breaks the circuit before overheating causes fire (p. 157; PST Peshawar 2025 #113/#52)."
+  },
+  {
+    "id": "c8_science_ch9_10_q260",
+    "qNum": 260,
+    "question": "A thin metal wire placed in a circuit specifically to melt and break the circuit when excessive current flows is called a:",
+    "options": [
+      "fuse",
+      "magnet",
+      "resistor",
+      "coil"
+    ],
+    "answerIndex": 0,
+    "reason": "A fuse is a thin low-melting-point wire that protects appliances from excessive current (pp. 157, 165; PST Lower Dir/Swat 2022 #191)."
+  },
+  {
+    "id": "c8_science_ch9_10_q261",
+    "qNum": 261,
+    "question": "What are two key advantages of a circuit breaker over a traditional fuse?",
+    "options": [
+      "It melts permanently and costs more to replace.",
+      "It increases the house voltage.",
+      "It eliminates the need for insulation on wires.",
+      "It acts faster than a fuse and can be reset simply by pressing a switch/button after the fault is fixed."
+    ],
+    "answerIndex": 3,
+    "reason": "Circuit breakers automatically separate contacts faster than a fuse melts and can be reset without replacement (p. 158)."
+  },
+  {
+    "id": "c8_science_ch9_10_q262",
+    "qNum": 262,
+    "question": "When a short circuit or overload sends excessive current through a fuse, what sequence of events protects the appliance?",
+    "options": [
+      "The fuse sends extra voltage to the appliance.",
+      "The fuse turns into an insulator without melting.",
+      "The thin fuse wire heats up, melts, and opens (breaks) the circuit so current stops flowing.",
+      "The fuse cools down and blocks electrons."
+    ],
+    "answerIndex": 2,
+    "reason": "Excess current heats the thin low-melting-point wire until it melts, opening the circuit (p. 157)."
+  },
+  {
+    "id": "c8_science_ch9_10_q263",
+    "qNum": 263,
+    "question": "An appliance normally draws 4 A of current. Which fuse rating is the safest proper choice to protect it?",
+    "options": [
+      "100 A",
+      "5 A",
+      "1 A",
+      "30 A"
+    ],
+    "answerIndex": 1,
+    "reason": "A fuse should be rated just above the normal operating current (5 A for a 4 A appliance) so it blows on overload (pp. 157, 160)."
+  },
+  {
+    "id": "c8_science_ch9_10_q264",
+    "qNum": 264,
+    "question": "If a household fuse blows repeatedly, what is the FIRST safe step before replacing it with a correctly rated fuse?",
+    "options": [
+      "Switch off the supply and find/fix the overload or fault in the circuit.",
+      "Put in a much higher-rated fuse immediately.",
+      "Wrap aluminum foil around the blown fuse.",
+      "Pour water on the fuse box."
+    ],
+    "answerIndex": 0,
+    "reason": "Repeatedly blowing fuses signal a fault or overload that must be fixed with power switched off (pp. 157, 160)."
+  },
+  {
+    "id": "c8_science_ch9_10_q265",
+    "qNum": 265,
+    "question": "How does a circuit breaker stop excessive current in a household circuit?",
+    "options": [
+      "By absorbing electrons into rubber",
+      "By reversing the battery",
+      "By melting a disposable glass tube",
+      "By automatically separating its internal electrical contacts to open the circuit"
+    ],
+    "answerIndex": 3,
+    "reason": "A circuit breaker trips open by mechanically separating its electrical contacts when excess current flows (p. 158)."
+  },
+  {
+    "id": "c8_science_ch9_10_q266",
+    "qNum": 266,
+    "question": "Plugging too many high-power appliances (such as an iron, heater, and kettle) into a single extension box causes:",
+    "options": [
+      "stronger insulation",
+      "reduced voltage",
+      "circuit overloading and overheating, which can start an electrical fire",
+      "zero resistance"
+    ],
+    "answerIndex": 2,
+    "reason": "Overloading an extension box draws excessive total current through one cable, causing dangerous heating and fire risk (p. 160)."
+  },
+  {
+    "id": "c8_science_ch9_10_q267",
+    "qNum": 267,
+    "question": "To protect an appliance properly, a fuse is always connected in which wire of the mains supply?",
+    "options": [
+      "The earth wire",
+      "The live wire",
+      "The plastic casing",
+      "The cable grip"
+    ],
+    "answerIndex": 1,
+    "reason": "Connecting the fuse in the live wire ensures that when the fuse blows, the appliance is disconnected from the high-voltage live supply (pp. 158–159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q268",
+    "qNum": 268,
+    "question": "Why is a fuse wire made very THIN compared to the main copper cables in a house?",
+    "options": [
+      "So it has higher resistance and heats up and melts first when current exceeds the safe limit",
+      "So it carries more current than thick cables",
+      "Because thin wires are insulators",
+      "To look neat inside the plug"
+    ],
+    "answerIndex": 0,
+    "reason": "A thin low-melting-point wire heats up quickly on excess current and melts before house cables can overheat (p. 157)."
+  },
+  {
+    "id": "c8_science_ch9_10_q269",
+    "qNum": 269,
+    "question": "Why should you NOT use a very thin connecting wire for a high-current appliance like an electric room heater?",
+    "options": [
+      "Thin wire makes the heater run silently.",
+      "Thin wire conducts too much cold air.",
+      "Thin wire turns the heater into a magnet.",
+      "Thin wire has high resistance, causing it to overheat dangerously and risk fire."
+    ],
+    "answerIndex": 3,
+    "reason": "High current through a thin wire generates excessive heat due to its higher resistance, creating a fire hazard (pp. 155, 160)."
+  },
+  {
+    "id": "c8_science_ch9_10_q270",
+    "qNum": 270,
+    "question": "Which safety device must be physically replaced after it operates once to stop an overload?",
+    "options": [
+      "Circuit breaker",
+      "Earth wire",
+      "Fuse",
+      "Wall switch"
+    ],
+    "answerIndex": 2,
+    "reason": "Because a fuse wire melts when it blows, it must be replaced, whereas a circuit breaker can be reset (pp. 157–158)."
+  },
+  {
+    "id": "c8_science_ch9_10_q271",
+    "qNum": 271,
+    "question": "To prevent risk of electric shock the earth pin on a three-pin plug is connected to the part of device",
+    "options": [
+      "plastic part of device.",
+      "neutral wire.",
+      "cable grip.",
+      "metal case."
+    ],
+    "answerIndex": 3,
+    "reason": "The earth pin connects via the earth wire to the outer metal case of the appliance (pp. 158–159, 166)."
+  },
+  {
+    "id": "c8_science_ch9_10_q272",
+    "qNum": 272,
+    "question": "The Earth is considered to be at what electric potential, providing a path of almost zero resistance for fault current?",
+    "options": [
+      "Zero potential (0 V)",
+      "Negative 20 A",
+      "230 V",
+      "1000 V"
+    ],
+    "answerIndex": 0,
+    "reason": "The Earth acts as a huge conductor at zero electric potential with almost zero resistance (p. 158)."
+  },
+  {
+    "id": "c8_science_ch9_10_q273",
+    "qNum": 273,
+    "question": "If a loose live wire accidentally touches the metal casing of a properly earthed washing machine, what happens?",
+    "options": [
+      "The metal casing stays safely charged forever.",
+      "The machine runs twice as fast.",
+      "The earth wire melts the plastic plug.",
+      "A large fault current flows straight through the low-resistance earth wire to the ground and blows the fuse, disconnecting the supply."
+    ],
+    "answerIndex": 3,
+    "reason": "The earth wire provides a near-zero-resistance path to Earth, causing a surge of current that blows the fuse immediately (pp. 158–159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q274",
+    "qNum": 274,
+    "question": "Which three wires are connected inside a standard three-pin mains plug?",
+    "options": [
+      "Copper, iron, and glass",
+      "Live wire, neutral wire, and earth wire",
+      "Series, parallel, and fuse",
+      "Positive, negative, and magnetic"
+    ],
+    "answerIndex": 1,
+    "reason": "A three-pin plug contains the live wire, neutral wire, and earth wire (plus a fuse and cable grip) (p. 159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q275",
+    "qNum": 275,
+    "question": "What is the function of the cable grip inside a three-pin electrical plug?",
+    "options": [
+      "To increase the voltage",
+      "To hold the outer insulated cable firmly so the internal wires are not pulled loose from their terminals",
+      "To conduct earth current",
+      "To melt during an overload"
+    ],
+    "answerIndex": 1,
+    "reason": "The cable grip clamps the outer sheath tightly so tugging the cord cannot pull wires off the pins (p. 159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q276",
+    "qNum": 276,
+    "question": "If an electric iron with a metal body has NO earth wire and a live wire breaks loose inside and touches the metal body, what happens when a person touches it?",
+    "options": [
+      "Current flows through the person's body to the ground, causing a dangerous electric shock.",
+      "Nothing happens because metal is an insulator.",
+      "The iron automatically switches off.",
+      "The fuse blows before anyone touches it."
+    ],
+    "answerIndex": 0,
+    "reason": "Without an earth wire, the metal case becomes live and current flows through the person to Earth (pp. 158–159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q277",
+    "qNum": 277,
+    "question": "Why do some appliances with completely plastic outer casings (such as phone chargers or plastic hair dryers) often use a two-pin plug without an earth wire?",
+    "options": [
+      "They use zero volts.",
+      "They have no live wire.",
+      "Plastic is a better conductor than copper.",
+      "A plastic casing is an insulator, so the user cannot touch a live metal case."
+    ],
+    "answerIndex": 3,
+    "reason": "Earthing is essential for metal-cased appliances; double-insulated plastic bodies prevent the user from contacting live metal (pp. 158–159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q278",
+    "qNum": 278,
+    "question": "Why is the outer body of a three-pin plug made of hard plastic or rubber while its pins are made of brass (metal)?",
+    "options": [
+      "Plastic increases the current.",
+      "Plastic is cheaper than air.",
+      "Brass conducts electricity into the socket while the insulating plastic body protects the user's fingers from shock.",
+      "Brass is an insulator."
+    ],
+    "answerIndex": 2,
+    "reason": "Metal pins provide good electrical contact; the insulating outer shell protects the user when plugging or unplugging (pp. 155, 159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q279",
+    "qNum": 279,
+    "question": "In normal operation of a household appliance, which two wires carry the working electric current to and from the appliance?",
+    "options": [
+      "Earth wire and cable grip",
+      "Live wire and neutral wire",
+      "Earth wire and fuse only",
+      "Two earth wires"
+    ],
+    "answerIndex": 1,
+    "reason": "Under normal conditions, current flows through the live and neutral wires; the earth wire carries current only during a fault (pp. 158–159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q280",
+    "qNum": 280,
+    "question": "When a properly working, fault-free metal toaster is plugged into a three-pin socket, how much current normally flows through its earth wire?",
+    "options": [
+      "Zero",
+      "10 A",
+      "230 A",
+      "20 A"
+    ],
+    "answerIndex": 0,
+    "reason": "The earth wire is a safety path that carries zero current during normal fault-free operation (pp. 158–159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q281",
+    "qNum": 281,
+    "question": "Inside a standard fused three-pin plug, the cartridge fuse is directly wired to which pin?",
+    "options": [
+      "The cable grip",
+      "The earth pin",
+      "The neutral pin",
+      "The live pin"
+    ],
+    "answerIndex": 3,
+    "reason": "The fuse sits on the live pin side so it cuts off the live supply if a fault occurs (p. 159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q282",
+    "qNum": 282,
+    "question": "Why does fault current choose the earth wire instead of flowing through a person touching an earthed metal appliance?",
+    "options": [
+      "Because the human body is a superconductor.",
+      "Because the earth wire pushes electrons upward.",
+      "Because the earth wire has almost zero resistance compared to the much higher resistance of the human body.",
+      "Because the person wears copper shoes."
+    ],
+    "answerIndex": 2,
+    "reason": "Current takes the path of least resistance—the near-zero-resistance earth wire—which trips the fuse rapidly (p. 158)."
+  },
+  {
+    "id": "c8_science_ch9_10_q283",
+    "qNum": 283,
+    "question": "Which safety precaution ensures that metal-bodied kitchen appliances like refrigerators and microwaves do not shock users?",
+    "options": [
+      "Standing in water while opening the door",
+      "Always connecting them through a properly earthed three-pin plug and socket",
+      "Using frayed cords",
+      "Removing the third pin from the plug"
+    ],
+    "answerIndex": 1,
+    "reason": "Using an earthed three-pin plug keeps metal-bodied appliances safe in case of internal wire faults (pp. 158– 160)."
+  },
+  {
+    "id": "c8_science_ch9_10_q284",
+    "qNum": 284,
+    "question": "Which of the following is NOT one of the internal parts of a standard fused three-pin plug?",
+    "options": [
+      "Electromagnet coil",
+      "Cable grip",
+      "Earth pin",
+      "Fuse"
+    ],
+    "answerIndex": 0,
+    "reason": "A three-pin plug includes earth, live, and neutral pins, a fuse, and a cable grip—not an electromagnet coil (p. 159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q285",
+    "qNum": 285,
+    "question": "Connecting the metal frame of an electrical appliance to the ground by a conducting wire is called:",
+    "options": [
+      "insulation",
+      "dispersion",
+      "refraction",
+      "earthing (grounding)"
+    ],
+    "answerIndex": 3,
+    "reason": "Earthing connects metal casings to Earth (zero potential) to prevent electric shock (p. 158)."
+  },
+  {
+    "id": "c8_science_ch9_10_q286",
+    "qNum": 286,
+    "question": "Why is it extremely dangerous to use a plugged-in hair dryer while sitting in a bathtub or with wet hands?",
+    "options": [
+      "Water turns plastic into copper.",
+      "Water stops the fuse from melting.",
+      "Water drastically lowers the electrical resistance of human skin, allowing a large, potentially fatal current to pass through the body.",
+      "Water increases the hair dryer's voltage to 300 million volts."
+    ],
+    "answerIndex": 2,
+    "reason": "Wet skin has far lower resistance than dry skin, allowing lethal current to flow through the body (pp. 159–160, 167 Ex. B Q4)."
+  },
+  {
+    "id": "c8_science_ch9_10_q287",
+    "qNum": 287,
+    "question": "Which two parts of the human body are MOST vulnerable to severe damage or death from an electric shock?",
+    "options": [
+      "Elbows and knees",
+      "Brain and heart",
+      "Fingers and toes",
+      "Hair and nails"
+    ],
+    "answerIndex": 1,
+    "reason": "The heart and brain are the most vulnerable organs to electric shock (p. 159; PET Malakand P2 2025 #6)."
+  },
+  {
+    "id": "c8_science_ch9_10_q288",
+    "qNum": 288,
+    "question": "The severity of an electric shock is determined primarily by which three factors?",
+    "options": [
+      "The size of the electric current (not voltage alone), the duration of contact, and the path through the body",
+      "Voltage alone, room temperature, and wire colour",
+      "Only the length of the extension cord",
+      "The brand of the appliance"
+    ],
+    "answerIndex": 0,
+    "reason": "Shock severity depends on current magnitude, duration, and path through the body—not voltage alone (p. 159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q289",
+    "qNum": 289,
+    "question": "Why do electricians wear rubber-soled shoes and rubber gloves or stand on a dry insulating mat when working near electrical equipment?",
+    "options": [
+      "Rubber attracts stray electrons.",
+      "Rubber cools down hot wires.",
+      "To look uniform",
+      "Rubber and dry insulators greatly increase resistance, preventing electric current from flowing through the body to the ground."
+    ],
+    "answerIndex": 3,
+    "reason": "High-resistance rubber gloves, rubber-soled shoes, and dry insulating surfaces block current paths to Earth (p. 159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q290",
+    "qNum": 290,
+    "question": "Before attempting to inspect, clean, or repair any faulty electrical appliance, you must ALWAYS:",
+    "options": [
+      "remove its earth wire",
+      "keep it switched on to see sparks",
+      "switch off the power and unplug it from the mains supply",
+      "touch it with wet hands first"
+    ],
+    "answerIndex": 2,
+    "reason": "Always switch off and disconnect the electrical supply before repairing any appliance (p. 160)."
+  },
+  {
+    "id": "c8_science_ch9_10_q291",
+    "qNum": 291,
+    "question": "Why should you NEVER operate an electric hair straightener or switch with wet hands in a damp bathroom?",
+    "options": [
+      "Steam makes the mirror convex.",
+      "Dampness lowers body resistance, greatly increasing the risk of a severe electric shock.",
+      "Wet hands cool the hair straightener.",
+      "Bathrooms have higher voltage than bedrooms."
+    ],
+    "answerIndex": 1,
+    "reason": "Water and dampness reduce skin resistance, making electric shock much more likely and severe (pp. 159– 160)."
+  },
+  {
+    "id": "c8_science_ch9_10_q292",
+    "qNum": 292,
+    "question": "How does the electrical resistance of dry human skin compare with that of wet or damp skin?",
+    "options": [
+      "Dry skin has much higher resistance than wet skin.",
+      "Both have identical resistance.",
+      "Human skin has zero resistance.",
+      "Wet skin has much higher resistance than dry skin."
+    ],
+    "answerIndex": 0,
+    "reason": "Dry skin offers significant resistance, whereas water/ dampness dramatically lowers it (p. 159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q293",
+    "qNum": 293,
+    "question": "Why are long trailing electric cables across a floor considered a household electrical hazard?",
+    "options": [
+      "They turn into electromagnets.",
+      "They shorten the earth wire.",
+      "They decrease the mains voltage to 0 V.",
+      "People can trip over them, and damaged or frayed insulation can expose live wires causing shock or fire."
+    ],
+    "answerIndex": 3,
+    "reason": "Long trailing cables cause tripping and can suffer worn/ damaged insulation exposing live conductors (p. 160)."
+  },
+  {
+    "id": "c8_science_ch9_10_q294",
+    "qNum": 294,
+    "question": "Why is an electric current passing from one hand across the chest to the other hand far more dangerous than current passing only between two fingers of the same hand?",
+    "options": [
+      "The fingers have no nerves.",
+      "Two fingers carry higher voltage.",
+      "A hand-to-hand path crosses the chest directly through the heart.",
+      "The chest is made of copper."
+    ],
+    "answerIndex": 2,
+    "reason": "The path of current through the body matters greatly; a path crossing the heart can stop it (p. 159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q295",
+    "qNum": 295,
+    "question": "Which of the following unsafe practices is MOST likely to start an electrical fire at home?",
+    "options": [
+      "Using a properly rated fuse",
+      "Overloading a single extension socket with several high-power heating appliances",
+      "Wearing rubber-soled shoes",
+      "Switching off unused lights"
+    ],
+    "answerIndex": 1,
+    "reason": "Overloading an extension box overheats the wires and insulation, frequently triggering fires (p. 160)."
+  },
+  {
+    "id": "c8_science_ch9_10_q296",
+    "qNum": 296,
+    "question": "Which of the following is NOT a safe electrical precaution?",
+    "options": [
+      "Pulling a plug out by yanking hard on the flexible cord instead of gripping the plug",
+      "Switching off power before repairs",
+      "Using the correct fuse rating",
+      "Keeping electrical appliances away from water"
+    ],
+    "answerIndex": 0,
+    "reason": "Yanking the cord damages insulation and pulls internal wires loose from terminals (pp. 159–160)."
+  },
+  {
+    "id": "c8_science_ch9_10_q297",
+    "qNum": 297,
+    "question": "If two people experience the same current along the same body path, who suffers the more severe injury?",
+    "options": [
+      "The person exposed for a shorter time",
+      "Duration has no effect on shock severity",
+      "Neither person feels anything",
+      "The person exposed for a longer duration"
+    ],
+    "answerIndex": 3,
+    "reason": "Longer contact duration transfers more electrical energy and causes greater tissue/organ damage (p. 159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q298",
+    "qNum": 298,
+    "question": "True or false: High voltage ALWAYS kills a person even if almost zero current flows through the body.",
+    "options": [
+      "True — current plays no role.",
+      "True — only in dry rooms.",
+      "False — it is the size of the electric current flowing through the body (along with duration and path) that determines shock severity.",
+      "True — voltage alone causes injury."
+    ],
+    "answerIndex": 2,
+    "reason": "Shock severity is determined by the size of the current, duration, and path—not voltage alone (p. 159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q299",
+    "qNum": 299,
+    "question": "What should you do if you notice cracked or frayed plastic insulation on an electric iron's power cord?",
+    "options": [
+      "Wrap it in bare copper wire.",
+      "Stop using it immediately and have the damaged cord replaced while unplugged.",
+      "Keep using it carefully.",
+      "Dip the cord in water."
+    ],
+    "answerIndex": 1,
+    "reason": "Exposed live wires from frayed insulation pose immediate shock and fire risks and must be replaced (p. 160)."
+  },
+  {
+    "id": "c8_science_ch9_10_q300",
+    "qNum": 300,
+    "question": "Why is standing barefoot on a wet tile floor while touching a faulty metal appliance far more dangerous than standing on a dry wooden floor?",
+    "options": [
+      "Wet tiles lower the resistance of the path to Earth, allowing much larger current through the body.",
+      "Wood conducts electricity better than wet tiles.",
+      "Wet tiles increase voltage.",
+      "Bare feet insulate better than rubber."
+    ],
+    "answerIndex": 0,
+    "reason": "A dry wooden floor acts as an insulator, whereas a wet floor provides a low-resistance path to Earth (p. 159)."
+  },
+  {
+    "id": "c8_science_ch9_10_q301",
+    "qNum": 301,
+    "question": "Which Danish science teacher discovered in 1820 that an electric current flowing through a wire deflects a nearby magnetic compass needle?",
+    "options": [
+      "Euclid",
+      "Alessandro Volta",
+      "Isaac Newton",
+      "Hans Christian Oersted"
+    ],
+    "answerIndex": 3,
+    "reason": "In 1820, Danish teacher Hans Christian Oersted discovered electromagnetism when current deflected a compass needle (p. 161)."
+  },
+  {
+    "id": "c8_science_ch9_10_q302",
+    "qNum": 302,
+    "question": "In which year did Hans Christian Oersted discover the link between electric current and magnetism?",
+    "options": [
+      "1920",
+      "1620",
+      "1820",
+      "1720"
+    ],
+    "answerIndex": 2,
+    "reason": "Oersted made his landmark discovery in 1820 (p. 161)."
+  },
+  {
+    "id": "c8_science_ch9_10_q303",
+    "qNum": 303,
+    "question": "What fundamental phenomenon did Oersted's compass experiment prove about magnetism?",
+    "options": [
+      "Magnetism is produced only by rocks.",
+      "Magnetism is produced by moving electric charges (electric current).",
+      "Electric current destroys magnetic fields.",
+      "Compass needles point only toward batteries."
+    ],
+    "answerIndex": 1,
+    "reason": "Oersted proved that moving electric charges (an electric current) generate a magnetic field (p. 161)."
+  },
+  {
+    "id": "c8_science_ch9_10_q304",
+    "qNum": 304,
+    "question": "Which of the following statements is NOT correct regarding electric current and its magnetic field?",
+    "options": [
+      "A straight current-carrying wire produces a straight-line magnetic field.",
+      "Wrapping a wire into a coil strengthens the magnetic field.",
+      "Reversing the current reverses the magnetic field direction.",
+      "A current-carrying wire produces a magnetic field around it."
+    ],
+    "answerIndex": 0,
+    "reason": "A straight current-carrying wire produces CONCENTRIC CIRCULAR magnetic field lines around the wire, not straight lines (p. 161; PST Bannu & D.I. Khan 2025 #59)."
+  },
+  {
+    "id": "c8_science_ch9_10_q305",
+    "qNum": 305,
+    "question": "What happens to the magnetic field when a straight current-carrying wire is wound into a tight spiral coil (many loops)?",
+    "options": [
+      "The wire turns into an insulator.",
+      "The magnetic fields cancel out to zero.",
+      "The current stops flowing.",
+      "The magnetic fields of the individual loops add together, creating a much stronger magnetic field."
+    ],
+    "answerIndex": 3,
+    "reason": "Coiling the wire causes the magnetic fields of all loops to reinforce (add together), strengthening the field (p. 162)."
+  },
+  {
+    "id": "c8_science_ch9_10_q306",
+    "qNum": 306,
+    "question": "When a magnetic compass is placed right next to a copper wire and the circuit switch is CLOSED, what happens to the compass needle?",
+    "options": [
+      "It remains completely still.",
+      "It melts.",
+      "It deflects (turns) because of the magnetic field created by the current.",
+      "It loses its magnetism permanently."
+    ],
+    "answerIndex": 2,
+    "reason": "Closing the switch starts current flow, producing a magnetic field that deflects the compass needle (p. 161)."
+  },
+  {
+    "id": "c8_science_ch9_10_q307",
+    "qNum": 307,
+    "question": "In Oersted's experiment, what happens to the deflected compass needle as soon as the electric current in the wire is switched OFF?",
+    "options": [
+      "It points straight down.",
+      "It returns to its normal north–south direction because the wire's magnetic field disappears.",
+      "It stays permanently deflected.",
+      "It keeps spinning continuously."
+    ],
+    "answerIndex": 1,
+    "reason": "A wire's magnetic field exists only while charges are moving; switching off the current removes the field (p. 161)."
+  },
+  {
+    "id": "c8_science_ch9_10_q308",
+    "qNum": 308,
+    "question": "What is the shape of the magnetic field lines surrounding a long, straight current-carrying wire?",
+    "options": [
+      "Concentric circles centred on the wire",
+      "Zig-zag lines",
+      "Parallel straight lines",
+      "Squares"
+    ],
+    "answerIndex": 0,
+    "reason": "A straight wire carrying current is surrounded by circular magnetic field lines (p. 161)."
+  },
+  {
+    "id": "c8_science_ch9_10_q309",
+    "qNum": 309,
+    "question": "Which modern zero-emission vehicle uses powerful electromagnets in its electric drive motors?",
+    "options": [
+      "Steam locomotive",
+      "Wooden sailboat",
+      "Bicycle",
+      "Tesla electric car"
+    ],
+    "answerIndex": 3,
+    "reason": "Electric vehicles such as Tesla cars rely on electromagnets to drive their motors (p. 161)."
+  },
+  {
+    "id": "c8_science_ch9_10_q310",
+    "qNum": 310,
+    "question": "The overall magnetic field pattern of a current-carrying coil of wire closely resembles the magnetic field of a:",
+    "options": [
+      "light bulb",
+      "plastic rod",
+      "bar magnet (with a north pole at one end and a south pole at the other)",
+      "glass prism"
+    ],
+    "answerIndex": 2,
+    "reason": "A current-carrying coil acts like a bar magnet with distinct north and south poles at its ends (p. 162)."
+  },
+  {
+    "id": "c8_science_ch9_10_q311",
+    "qNum": 311,
+    "question": "Does a stationary (non-moving) electric charge resting on a plastic rod produce a magnetic field?",
+    "options": [
+      "Only near copper",
+      "No, a magnetic field is produced by MOVING electric charges",
+      "Yes, a very strong one",
+      "Only in winter"
+    ],
+    "answerIndex": 1,
+    "reason": "Magnetic fields are generated by moving electric charges (electric current) (p. 161)."
+  },
+  {
+    "id": "c8_science_ch9_10_q312",
+    "qNum": 312,
+    "question": "Hans Christian Oersted, who discovered the magnetic effect of electric current, was a science teacher from:",
+    "options": [
+      "Denmark",
+      "Greece",
+      "Italy",
+      "Egypt"
+    ],
+    "answerIndex": 0,
+    "reason": "Oersted was a Danish science teacher (p. 161)."
+  },
+  {
+    "id": "c8_science_ch9_10_q313",
+    "qNum": 313,
+    "question": "If you reverse the battery connections on a wire placed near a compass needle, what happens to the direction of the compass needle's deflection?",
+    "options": [
+      "It stops deflecting altogether.",
+      "It breaks.",
+      "It deflects in the exact same direction.",
+      "It deflects in the OPPOSITE direction."
+    ],
+    "answerIndex": 3,
+    "reason": "Reversing the direction of current reverses the direction of the magnetic field, deflecting the compass the opposite way (pp. 161–163)."
+  },
+  {
+    "id": "c8_science_ch9_10_q314",
+    "qNum": 314,
+    "question": "Inside an analog electric meter, what sets the pivoted coil into motion when electricity flows through it?",
+    "options": [
+      "Air pressure inside the meter",
+      "Heat expanding the glass cover",
+      "The electric current producing a magnetic field that interacts with the meter's magnet",
+      "Gravity pulling the pointer"
+    ],
+    "answerIndex": 2,
+    "reason": "Current through the coil generates a magnetic field, creating a magnetic force that rotates the coil/pointer (p. 161; CT Mardan 2025 #115/#18)."
+  },
+  {
+    "id": "c8_science_ch9_10_q315",
+    "qNum": 315,
+    "question": "The close relationship between electric current and magnetism—where electricity produces magnetism—is known as:",
+    "options": [
+      "refraction",
+      "electromagnetism",
+      "dispersion",
+      "evaporation"
+    ],
+    "answerIndex": 1,
+    "reason": "Electromagnetism describes magnetism produced by electric current (pp. 161–162)."
+  },
+  {
+    "id": "c8_science_ch9_10_q316",
+    "qNum": 316,
+    "question": "To increase the strength of the electromagnet the best core material should be",
+    "options": [
+      "plastic.",
+      "rubber.",
+      "aluminum.",
+      "iron."
+    ],
+    "answerIndex": 3,
+    "reason": "Inserting an iron rod (core) inside a current-carrying coil greatly amplifies its magnetic field (pp. 162, 166)."
+  },
+  {
+    "id": "c8_science_ch9_10_q317",
+    "qNum": 317,
+    "question": "Why do scrap-yard cranes use a giant ELECTROMAGNET instead of a permanent magnet to lift and move heavy scrap iron?",
+    "options": [
+      "Permanent magnets are too light.",
+      "Permanent magnets cannot attract iron.",
+      "Electromagnets need no electricity.",
+      "An electromagnet can be switched ON to pick up scrap iron and switched OFF to drop it cleanly at the desired spot."
+    ],
+    "answerIndex": 3,
+    "reason": "The ability to switch magnetism ON and OFF allows crane operators to pick up and release heavy iron loads easily (pp. 162, 167 Ex. B Q5)."
+  },
+  {
+    "id": "c8_science_ch9_10_q318",
+    "qNum": 318,
+    "question": "How is a basic electromagnet constructed?",
+    "options": [
+      "By rubbing a plastic comb on wool",
+      "By placing a glass rod next to a light bulb",
+      "By wrapping a coil of insulated conducting wire around an iron core and passing electric current through the coil",
+      "By connecting two resistors in parallel"
+    ],
+    "answerIndex": 2,
+    "reason": "An electromagnet consists of a current-carrying coil of insulated wire wound around an iron core (pp. 162, 167 Ex. C Q3)."
+  },
+  {
+    "id": "c8_science_ch9_10_q319",
+    "qNum": 319,
+    "question": "Which three advantages does an electromagnet have over a permanent bar magnet?",
+    "options": [
+      "It can be turned ON/OFF, its north and south poles can be reversed by reversing current, and its strength can be varied.",
+      "It works without electricity, never heats up, and attracts plastic.",
+      "It is transparent, liquid, and weightless.",
+      "It is always ON, has fixed poles, and has fixed strength."
+    ],
+    "answerIndex": 0,
+    "reason": "Electromagnets offer switchable magnetism, reversible polarity, and adjustable strength (p. 162 Teaching Point)."
+  },
+  {
+    "id": "c8_science_ch9_10_q320",
+    "qNum": 320,
+    "question": "Why is an electromagnet classified as a TEMPORARY magnet?",
+    "options": [
+      "It acts as a magnet only while electric current flows through its coil and loses its magnetism when the current is turned off.",
+      "It attracts only aluminum.",
+      "It melts after one minute.",
+      "It works only in summer."
+    ],
+    "answerIndex": 0,
+    "reason": "An electromagnet is magnetized while current flows and loses its magnetism once the circuit is opened (p. 162)."
+  },
+  {
+    "id": "c8_science_ch9_10_q321",
+    "qNum": 321,
+    "question": "If you replace the iron nail inside a current-carrying coil with a dry wooden twig or plastic straw, what happens to the electromagnet's lifting strength?",
+    "options": [
+      "It becomes much stronger.",
+      "It stays exactly the same.",
+      "It reverses polarity.",
+      "It becomes much weaker because wood and plastic are non-magnetic materials."
+    ],
+    "answerIndex": 3,
+    "reason": "Non-magnetic cores (wood, plastic, aluminum) do not concentrate the magnetic field like iron does (pp. 162– 163)."
+  },
+  {
+    "id": "c8_science_ch9_10_q322",
+    "qNum": 322,
+    "question": "A scrap-yard electromagnet crane is lowered over a mixed pile of iron nails, copper pipes, plastic bottles, and glass jars. Which material will it lift when switched ON?",
+    "options": [
+      "Glass jars",
+      "Copper pipes",
+      "Iron nails",
+      "Plastic bottles"
+    ],
+    "answerIndex": 2,
+    "reason": "Electromagnets attract ferromagnetic materials such as iron and steel, leaving copper, plastic, and glass behind (p. 162)."
+  },
+  {
+    "id": "c8_science_ch9_10_q323",
+    "qNum": 323,
+    "question": "Why must the wire wrapped around an iron nail to make an electromagnet be INSULATED (enamel- or plastic-coated) rather than bare copper?",
+    "options": [
+      "Bare copper is non-conducting.",
+      "Insulation prevents adjacent turns and the iron nail from short-circuiting so current actually flows around every loop.",
+      "Bare copper cannot carry current.",
+      "Insulation makes the nail heavier."
+    ],
+    "answerIndex": 1,
+    "reason": "Without insulation, current would short-circuit straight through the metal nail instead of looping around the coil turns (pp. 162–163)."
+  },
+  {
+    "id": "c8_science_ch9_10_q324",
+    "qNum": 324,
+    "question": "Aluminum is an excellent electrical conductor, yet it is a POOR core material for an electromagnet because aluminum is:",
+    "options": [
+      "non-magnetic (not ferromagnetic like iron)",
+      "too heavy",
+      "an insulator",
+      "liquid at room temperature"
+    ],
+    "answerIndex": 0,
+    "reason": "An electromagnet core must be ferromagnetic (iron) to amplify the coil's magnetic field; aluminum is non-magnetic (pp. 162, 166)."
+  },
+  {
+    "id": "c8_science_ch9_10_q325",
+    "qNum": 325,
+    "question": "How can the magnetic strength of an electromagnet be easily adjusted while it is built?",
+    "options": [
+      "By shining a flashlight on it",
+      "By cooling the compass",
+      "By painting the coil",
+      "By changing the amount of electric current flowing through the coil or the number of turns"
+    ],
+    "answerIndex": 3,
+    "reason": "Electromagnet strength depends directly on the current and the number of coil turns (p. 162)."
+  },
+  {
+    "id": "c8_science_ch9_10_q326",
+    "qNum": 326,
+    "question": "How do you swap the North and South poles of an electromagnet without physically turning the coil around?",
+    "options": [
+      "Paint the ends red and blue.",
+      "Use a plastic core.",
+      "Reverse the direction of the electric current (swap the battery terminals).",
+      "Decrease the number of turns by one."
+    ],
+    "answerIndex": 2,
+    "reason": "Reversing the current direction reverses the magnetic polarity of the electromagnet (p. 162)."
+  },
+  {
+    "id": "c8_science_ch9_10_q327",
+    "qNum": 327,
+    "question": "Which property is TRUE for a permanent bar magnet but FALSE for a simple electromagnet?",
+    "options": [
+      "It has a north and a south pole.",
+      "It retains its magnetism continuously without needing an electric current.",
+      "It attracts iron paper clips.",
+      "It deflects a compass needle."
+    ],
+    "answerIndex": 1,
+    "reason": "Permanent magnets stay magnetized without electricity; electromagnets need current (p. 162)."
+  },
+  {
+    "id": "c8_science_ch9_10_q328",
+    "qNum": 328,
+    "question": "What happens to the iron rod inside an electromagnet coil when current flows through the coil?",
+    "options": [
+      "The iron rod becomes temporarily magnetized, greatly strengthening the overall magnetic field.",
+      "The iron rod blocks all magnetism.",
+      "The iron rod turns into copper.",
+      "The iron rod melts immediately."
+    ],
+    "answerIndex": 0,
+    "reason": "The coil's field magnetizes the iron core, whose field adds strongly to the coil's own field (p. 162)."
+  },
+  {
+    "id": "c8_science_ch9_10_q329",
+    "qNum": 329,
+    "question": "Which of the following is NOT an advantage of an electromagnet over a permanent magnet?",
+    "options": [
+      "Strength can be adjusted by changing current",
+      "Can be switched ON and OFF",
+      "Poles can be reversed by reversing current",
+      "Requires no power source of any kind"
+    ],
+    "answerIndex": 3,
+    "reason": "Electromagnets require an electric current (power source) to operate (p. 162)."
+  },
+  {
+    "id": "c8_science_ch9_10_q330",
+    "qNum": 330,
+    "question": "Which coil setup produces the STRONGEST magnetic field for the same current?",
+    "options": [
+      "A straight wire with no core",
+      "A coil of 10 turns with an air core",
+      "A coil of 50 turns with a soft-iron core",
+      "A coil of 50 turns with a wooden core"
+    ],
+    "answerIndex": 2,
+    "reason": "More turns plus a soft-iron core yields the strongest magnetic field (pp. 162–163)."
+  },
+  {
+    "id": "c8_science_ch9_10_q331",
+    "qNum": 331,
+    "question": "A student's homemade nail electromagnet lifts only 3 steel paper pins. Which combination of changes will make it lift SIGNIFICANTLY MORE pins?",
+    "options": [
+      "Replace the iron nail with a plastic straw and disconnect the cell.",
+      "Use a more powerful cell (higher current), wind more tight turns of wire, and use thicker wire / a larger soft-iron core.",
+      "Unwind half the coils and use a longer, thinner nichrome wire.",
+      "Use a weaker cell, fewer turns, and a wooden core."
+    ],
+    "answerIndex": 1,
+    "reason": "Higher current, more turns, and thicker wire/larger soft-iron core all boost electromagnet strength (pp. 163, 168 Ex. D Q2)."
+  },
+  {
+    "id": "c8_science_ch9_10_q332",
+    "qNum": 332,
+    "question": "When a student connects a coiled insulated wire around an iron nail directly across a dry cell for several seconds, what physical effect do they feel in the wire and cell?",
+    "options": [
+      "They get noticeably warm/hot because of the large current flowing through low resistance.",
+      "They vibrate silently into dust.",
+      "They freeze cold.",
+      "They glow bright blue."
+    ],
+    "answerIndex": 0,
+    "reason": "High current through the low-resistance coil heats the wire and cell, so it should only be connected briefly (p. 163)."
+  },
+  {
+    "id": "c8_science_ch9_10_q333",
+    "qNum": 333,
+    "question": "When the battery leads connected to a nail electromagnet are reversed while a compass sits near the nail's tip, what happens to the compass needle?",
+    "options": [
+      "It does not move.",
+      "It spins endlessly.",
+      "It falls off its pivot.",
+      "It swings around to point in the opposite direction because the nail's magnetic poles have reversed."
+    ],
+    "answerIndex": 3,
+    "reason": "Reversing the cell reverses current and flips the North and South poles of the electromagnet (p. 163)."
+  },
+  {
+    "id": "c8_science_ch9_10_q334",
+    "qNum": 334,
+    "question": "After disconnecting the battery from an iron-nail electromagnet, why might one or two tiny paper pins still cling lightly to the nail for a short time?",
+    "options": [
+      "Air pressure holds the pins.",
+      "Gravity reverses around iron.",
+      "The iron nail retains a slight amount of residual magnetism even after current stops.",
+      "The pins are glued to the nail."
+    ],
+    "answerIndex": 2,
+    "reason": "Iron nails can retain slight temporary residual magnetism after the current is switched off (p. 164 Can You Tell?)."
+  },
+  {
+    "id": "c8_science_ch9_10_q335",
+    "qNum": 335,
+    "question": "How can the slight residual magnetism left in a detached iron nail be removed (demagnetized)?",
+    "options": [
+      "By shining red light on it",
+      "By hammering it sharply or heating it",
+      "By dipping it in cold water",
+      "By wrapping it in dry paper"
+    ],
+    "answerIndex": 1,
+    "reason": "Hammering or heating scrambles the aligned magnetic domains, demagnetizing the iron nail (p. 164)."
+  },
+  {
+    "id": "c8_science_ch9_10_q336",
+    "qNum": 336,
+    "question": "If a student increases the number of tightly wound wire turns around an iron nail from 20 turns to 60 turns using the same battery, what happens to the number of paper pins it can lift?",
+    "options": [
+      "It lifts more pins because more loops produce a stronger magnetic field.",
+      "It lifts fewer pins.",
+      "It lifts zero pins.",
+      "The polarity reverses."
+    ],
+    "answerIndex": 0,
+    "reason": "Increasing the number of turns strengthens the electromagnet so it can pick up more pins (pp. 163, 168)."
+  },
+  {
+    "id": "c8_science_ch9_10_q337",
+    "qNum": 337,
+    "question": "Why does using a THICKER copper wire (with the same number of turns and battery) strengthen an electromagnet?",
+    "options": [
+      "Thicker wire increases resistance.",
+      "Thicker wire turns copper into iron.",
+      "Thicker wire is an insulator.",
+      "Thicker wire has lower electrical resistance, allowing a larger current to flow through the coil."
+    ],
+    "answerIndex": 3,
+    "reason": "Lower resistance in thicker wire permits higher current (I = V/R), creating a stronger magnetic field (pp. 155, 168)."
+  },
+  {
+    "id": "c8_science_ch9_10_q338",
+    "qNum": 338,
+    "question": "Connecting two fresh 1.5 V cells in series (3 V total) instead of one 1.5 V cell across an electromagnet coil:",
+    "options": [
+      "eliminates the magnetic poles",
+      "decreases the current and weakens the magnet",
+      "increases the current and strengthens the electromagnet",
+      "turns the iron core into plastic"
+    ],
+    "answerIndex": 2,
+    "reason": "Higher voltage drives greater current through the coil, boosting magnetic strength (pp. 163, 168)."
+  },
+  {
+    "id": "c8_science_ch9_10_q339",
+    "qNum": 339,
+    "question": "In an experiment testing whether the number of coil turns affects electromagnet strength, which variables must be kept CONSTANT for a fair test?",
+    "options": [
+      "Only the time of day",
+      "The battery voltage, the core material/size, and the wire thickness",
+      "Nothing needs to be kept constant",
+      "The number of turns itself"
+    ],
+    "answerIndex": 1,
+    "reason": "A fair test changes only the number of turns while holding battery, core, and wire constant (p. 163)."
+  },
+  {
+    "id": "c8_science_ch9_10_q340",
+    "qNum": 340,
+    "question": "In a classroom investigation of an iron-nail electromagnet, what is the simplest direct way to compare its magnetic strength across trials?",
+    "options": [
+      "Count how many identical steel paper pins or paper clips it can lift.",
+      "Weigh the battery.",
+      "Listen to the nail.",
+      "Measure the nail's temperature with a ruler."
+    ],
+    "answerIndex": 0,
+    "reason": "Counting the number of identical steel paper pins lifted gives a clear measure of relative magnetic strength (p. 163)."
+  },
+  {
+    "id": "c8_science_ch9_10_q341",
+    "qNum": 341,
+    "question": "How does winding the coil turns TIGHTLY and closely together around the iron nail compare to winding the same number of turns loosely far apart?",
+    "options": [
+      "Tight turns block current.",
+      "Loose turns are always stronger.",
+      "Both give zero magnetism.",
+      "Tight, closely packed turns concentrate the magnetic field better and make a stronger electromagnet."
+    ],
+    "answerIndex": 3,
+    "reason": "Tightly packed loops concentrate the magnetic field lines within the iron core, increasing lifting strength (p. 163)."
+  },
+  {
+    "id": "c8_science_ch9_10_q342",
+    "qNum": 342,
+    "question": "If the north pole of a compass needle is ATTRACTED to the pointed tip of an active nail electromagnet, what magnetic pole is the pointed tip?",
+    "options": [
+      "North pole",
+      "Neutral (no pole)",
+      "South pole",
+      "Both north and south"
+    ],
+    "answerIndex": 2,
+    "reason": "Opposite magnetic poles attract, so attracting a compass north pole means the nail tip is a south pole (p. 163)."
+  },
+  {
+    "id": "c8_science_ch9_10_q343",
+    "qNum": 343,
+    "question": "Why should a student disconnect the battery from a homemade nail electromagnet immediately after lifting the pins rather than leaving it connected for minutes?",
+    "options": [
+      "Because the nail will turn into aluminum",
+      "Because the short coil draws high current, quickly overheating the wire/nail and draining the battery",
+      "Because the compass will explode",
+      "To keep the pins from falling"
+    ],
+    "answerIndex": 1,
+    "reason": "Low-resistance coils heat up rapidly and drain cells quickly if left connected continuously (p. 163)."
+  },
+  {
+    "id": "c8_science_ch9_10_q344",
+    "qNum": 344,
+    "question": "Why is SOFT IRON preferred over hard steel for the core of an electric bell or scrap-crane electromagnet?",
+    "options": [
+      "Soft iron loses most of its magnetism quickly when current stops, whereas hard steel stays magnetized.",
+      "Hard steel melts at room temperature.",
+      "Hard steel is non-magnetic.",
+      "Soft iron is an insulator."
+    ],
+    "answerIndex": 0,
+    "reason": "Electromagnets need cores that magnetize strongly when ON and demagnetize cleanly when OFF—soft iron excels at this (pp. 162, 164)."
+  },
+  {
+    "id": "c8_science_ch9_10_q345",
+    "qNum": 345,
+    "question": "Replacing a tiny thin iron pin with a larger soft-iron bolt inside the same coil generally makes the electromagnet:",
+    "options": [
+      "weaker",
+      "non-conducting",
+      "permanently off",
+      "stronger"
+    ],
+    "answerIndex": 3,
+    "reason": "A larger soft-iron core concentrates more magnetic flux, increasing electromagnet strength (p. 168 Ex. D Q2)."
+  },
+  {
+    "id": "c8_science_ch9_10_q346",
+    "qNum": 346,
+    "question": "Electromagnetic device which make of electromagnet is",
+    "options": [
+      "resistor.",
+      "bulb.",
+      "door bell.",
+      "three plug pin."
+    ],
+    "answerIndex": 2,
+    "reason": "An electric door bell uses an electromagnet to repeatedly pull a hammer against a metal gong (pp. 164–166)."
+  },
+  {
+    "id": "c8_science_ch9_10_q347",
+    "qNum": 347,
+    "question": "What two magnetic components work together inside a stereo loudspeaker to vibrate the paper cone?",
+    "options": [
+      "A concave mirror and a prism",
+      "A permanent magnet and an electromagnet attached to the paper cone",
+      "Two plastic rods",
+      "A fuse and a circuit breaker"
+    ],
+    "answerIndex": 1,
+    "reason": "A speaker contains a fixed permanent magnet and a movable electromagnet coil attached to the paper cone (p. 164)."
+  },
+  {
+    "id": "c8_science_ch9_10_q348",
+    "qNum": 348,
+    "question": "How does a stereo speaker convert an electrical audio signal into sound waves?",
+    "options": [
+      "By heating the air with a fuse",
+      "By reflecting light off the cone",
+      "Reversing electric current in the electromagnet makes it alternately attract and repel the permanent magnet, vibrating the paper cone to push air and create sound.",
+      "By rotating a scrap crane"
+    ],
+    "answerIndex": 2,
+    "reason": "Changing/reversing current flips the electromagnet's interaction with the permanent magnet, vibrating the cone to produce sound (p. 164)."
+  },
+  {
+    "id": "c8_science_ch9_10_q349",
+    "qNum": 349,
+    "question": "Which set lists the essential working parts of a traditional electric door bell?",
+    "options": [
+      "Earth pin, cable grip, and glass bulb",
+      "Resistor, thermometer, and bar magnet",
+      "Prism, normal, mirror, and screen",
+      "Electromagnet (coil on iron core), springy iron strip (armature) with hammer, contact screw, and metal gong"
+    ],
+    "answerIndex": 3,
+    "reason": "An electric bell uses an electromagnet, a flexible iron strip carrying a hammer, a contact screw, and a gong (pp. 164–165)."
+  },
+  {
+    "id": "c8_science_ch9_10_q350",
+    "qNum": 350,
+    "question": "In an electric door bell, why does the hammer strike the gong REPEATEDLY (ringing continuously) as long as the push-button is held down?",
+    "options": [
+      "Because air blows the hammer back",
+      "Because the battery keeps exploding",
+      "When the electromagnet pulls the iron strip to strike the gong, it breaks the circuit at the contact screw, loses magnetism, springs back to reconnect, and repeats rapidly.",
+      "Because a permanent magnet pushes the gong away"
+    ],
+    "answerIndex": 2,
+    "reason": "The make-and-break contact screw repeatedly opens and closes the circuit, making the hammer vibrate rapidly against the gong (pp. 164–165)."
+  },
+  {
+    "id": "c8_science_ch9_10_q351",
+    "qNum": 351,
+    "question": "Which group lists ONLY devices that rely on electromagnets to function?",
+    "options": [
+      "Plane mirror, glass prism, and periscope",
+      "Electric bell, stereo speaker, and scrap-iron crane",
+      "Fuse, plastic ruler, and rubber glove",
+      "Carbon resistor, wooden stick, and candle"
+    ],
+    "answerIndex": 1,
+    "reason": "Electric bells, loudspeakers, and scrap-yard cranes all operate using electromagnets (pp. 162, 164–165)."
+  },
+  {
+    "id": "c8_science_ch9_10_q352",
+    "qNum": 352,
+    "question": "At the exact instant the iron strip of an electric bell pulls away from the contact screw, what happens to the electromagnet?",
+    "options": [
+      "Current stops flowing and the electromagnet loses its magnetism.",
+      "The gong melts.",
+      "Its poles stay locked permanently.",
+      "Its magnetism doubles."
+    ],
+    "answerIndex": 0,
+    "reason": "Breaking contact at the screw opens the circuit, switching the electromagnet OFF so the spring pulls the strip back (p. 165)."
+  },
+  {
+    "id": "c8_science_ch9_10_q353",
+    "qNum": 353,
+    "question": "What is the specific role of the lightweight paper or plastic cone attached to the electromagnet inside a loudspeaker?",
+    "options": [
+      "To conduct 230 V mains power",
+      "To block magnetic fields",
+      "To melt during an overload",
+      "To vibrate back and forth and push the surrounding air into sound waves"
+    ],
+    "answerIndex": 3,
+    "reason": "The vibrating cone pushes air back and forth, converting mechanical vibration into audible sound waves (p. 164)."
+  },
+  {
+    "id": "c8_science_ch9_10_q354",
+    "qNum": 354,
+    "question": "What happens to a stereo speaker if only a steady, unchanging current flows through its coil instead of a changing/reversing audio current?",
+    "options": [
+      "It plays loud music.",
+      "It turns into an electric bell.",
+      "The cone moves once and stays still instead of vibrating continuously, so no continuous sound is produced.",
+      "It emits white light."
+    ],
+    "answerIndex": 2,
+    "reason": "Sound requires continuous back-and-forth vibration caused by a changing/reversing electric current (p. 164)."
+  },
+  {
+    "id": "c8_science_ch9_10_q355",
+    "qNum": 355,
+    "question": "When a crane operator has moved a load of scrap steel over a truck, how does the operator release the scrap metal?",
+    "options": [
+      "By reversing the truck",
+      "By switching OFF the electric current to the electromagnet",
+      "By pouring water on the steel",
+      "By hitting the magnet with a hammer"
+    ],
+    "answerIndex": 1,
+    "reason": "Switching off the current turns off the electromagnet, letting gravity drop the scrap steel cleanly (pp. 162, 167)."
+  },
+  {
+    "id": "c8_science_ch9_10_q356",
+    "qNum": 356,
+    "question": "Why must the flexible strip (armature) carrying the hammer in an electric bell be made of IRON (or steel) rather than plastic or copper?",
+    "options": [
+      "Only a magnetic material like iron is attracted by the electromagnet when current flows.",
+      "Iron makes the gong quieter.",
+      "Plastic is too heavy.",
+      "Copper is an insulator."
+    ],
+    "answerIndex": 0,
+    "reason": "The electromagnet must magnetically attract the strip to pull the hammer toward the gong (pp. 164–165)."
+  },
+  {
+    "id": "c8_science_ch9_10_q357",
+    "qNum": 357,
+    "question": "In an electric bell, what happens if the contact screw is turned too far back so it NEVER touches the iron strip?",
+    "options": [
+      "The bell rings twice as loudly.",
+      "The bell stays permanently magnetized.",
+      "The gong spins.",
+      "The circuit remains permanently open, so no current flows and the bell will not ring at all."
+    ],
+    "answerIndex": 3,
+    "reason": "The contact screw completes the circuit when the strip rests against it; without contact, no current can start (p. 165)."
+  },
+  {
+    "id": "c8_science_ch9_10_q358",
+    "qNum": 358,
+    "question": "What overall energy conversion takes place when an electric door bell rings?",
+    "options": [
+      "Heat → nuclear → sound",
+      "Light → electrical → magnetic",
+      "Electrical energy → magnetic/mechanical energy → sound energy",
+      "Sound → light → chemical"
+    ],
+    "answerIndex": 2,
+    "reason": "Electrical energy powers the electromagnet, moving the hammer mechanically to strike the gong and produce sound (pp. 164–165)."
+  },
+  {
+    "id": "c8_science_ch9_10_q359",
+    "qNum": 359,
+    "question": "Electric cars, fans, and washing-machine motors all rely on which core physical principle?",
+    "options": [
+      "Diffuse reflection",
+      "Magnetic force produced by electromagnets / current-carrying coils",
+      "Dispersion of white light",
+      "Refraction in glass"
+    ],
+    "answerIndex": 1,
+    "reason": "Electric motors (such as in Tesla cars and household fans) use electromagnets to produce rotational motion (p. 161)."
+  },
+  {
+    "id": "c8_science_ch9_10_q360",
+    "qNum": 360,
+    "question": "When a visitor releases their finger from the door-bell push button, why does the bell immediately stop ringing?",
+    "options": [
+      "Releasing the push button opens the circuit, cutting off current to the electromagnet.",
+      "The gong runs out of sound.",
+      "The iron core melts.",
+      "The battery reverses automatically."
+    ],
+    "answerIndex": 0,
+    "reason": "Opening the push-button switch stops current completely, turning off the electromagnet (p. 165)."
+  }
+]

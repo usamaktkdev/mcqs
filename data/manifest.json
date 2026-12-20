@@ -265,6 +265,12 @@
               "title": "Unit 7: Acids, Bases and Salts & Unit 8: Force and Pressure",
               "file": "data/class8/science/ch7-8.json",
               "count": 360
+            },
+            {
+              "id": "c8_science_ch9_10",
+              "title": "Unit 9: Reflection and Refraction of Light & Unit 10: Electricity and Magnetism",
+              "file": "data/class8/science/ch9-10.json",
+              "count": 360
             }
           ]
         }
