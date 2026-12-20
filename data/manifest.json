@@ -259,6 +259,12 @@
               "title": "Unit 5: The Periodic Table & Unit 6: Chemical Reactions and Bonding",
               "file": "data/class8/science/ch5-6.json",
               "count": 360
+            },
+            {
+              "id": "c8_science_ch7_8",
+              "title": "Unit 7: Acids, Bases and Salts & Unit 8: Force and Pressure",
+              "file": "data/class8/science/ch7-8.json",
+              "count": 360
             }
           ]
         }

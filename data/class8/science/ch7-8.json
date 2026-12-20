@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "c8_science_ch7_8_q1",
+    "qNum": 1,
+    "question": "When dissolved in water, acids give?",
+    "options": [
+      "OH⁻",
+      "Cl⁻",
+      "H⁺",
+      "Na⁺"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q4: Acids ionize in water to produce hydrogen ions (H⁺) (p. 94, 105)."
+  },
+  {
+    "id": "c8_science_ch7_8_q2",
+    "qNum": 2,
+    "question": "Which of the following is NOT a mineral acid?",
+    "options": [
+      "Hydrochloric acid",
+      "Sulphuric acid",
+      "Acetic acid",
+      "Nitric acid"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q9: Acetic acid (CH₃COOH) is an organic acid obtained from vinegar; the others are mineral acids (pp. 94– 95)."
+  },
+  {
+    "id": "c8_science_ch7_8_q3",
+    "qNum": 3,
+    "question": "Hydrochloric acid (HCl) contains one ionizable hydrogen. How many ionizable hydrogen atoms are present in sulphuric acid (H₂SO₄)?",
+    "options": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "answerIndex": 0,
+    "reason": "H₂SO₄(aq) → 2H⁺(aq) + SO₄²⁻(aq), so it has 2 ionizable hydrogens (p. 94)."
+  },
+  {
+    "id": "c8_science_ch7_8_q4",
+    "qNum": 4,
+    "question": "The word 'acid' is derived from the Latin word 'acidus', which means:",
+    "options": [
+      "Sour",
+      "Sweet",
+      "Ashes",
+      "Bitter"
+    ],
+    "answerIndex": 0,
+    "reason": "Acids taste sour; 'acidus' in Latin means sour (p. 94)."
+  },
+  {
+    "id": "c8_science_ch7_8_q5",
+    "qNum": 5,
+    "question": "Which ion is specifically responsible for giving acids their sour taste in aqueous solution?",
+    "options": [
+      "Sulphate ion (SO₄²⁻)",
+      "Hydroxide ion (OH⁻)",
+      "Chloride ion (Cl⁻)",
+      "Hydrogen ion (H⁺)"
+    ],
+    "answerIndex": 3,
+    "reason": "The H⁺ ion produced in aqueous solution makes acids taste sour (p. 94)."
+  },
+  {
+    "id": "c8_science_ch7_8_q6",
+    "qNum": 6,
+    "question": "Acids obtained from plant and animal materials are called:",
+    "options": [
+      "Mineral acids",
+      "Alkaline acids",
+      "Double acids",
+      "Organic acids"
+    ],
+    "answerIndex": 3,
+    "reason": "Organic acids occur naturally in plants and animals (e.g., acetic acid, formic acid) (p. 94)."
+  },
+  {
+    "id": "c8_science_ch7_8_q7",
+    "qNum": 7,
+    "question": "Which organic acid is injected by a bee sting?",
+    "options": [
+      "Formic acid (HCOOH)",
+      "Citric acid (C₆H₈O₇)",
+      "Sulphuric acid (H₂SO₄)",
+      "Acetic acid (CH₃COOH)"
+    ],
+    "answerIndex": 0,
+    "reason": "Formic acid (HCOOH) is present in bee stings (p. 94)."
+  },
+  {
+    "id": "c8_science_ch7_8_q8",
+    "qNum": 8,
+    "question": "Which dissociation equation correctly represents hydrochloric acid in aqueous solution?",
+    "options": [
+      "HCl(aq) → H⁺(aq) + Cl⁻(aq)",
+      "HCl(aq) → H⁺(aq) + OH⁻(aq)",
+      "HCl(aq) → H⁻(aq) + Cl⁺(aq)",
+      "HCl(aq) → 2H⁺(aq) + Cl⁻(aq)"
+    ],
+    "answerIndex": 0,
+    "reason": "HCl ionizes in water into one H⁺ ion and one Cl⁻ ion (p. 94)."
+  },
+  {
+    "id": "c8_science_ch7_8_q9",
+    "qNum": 9,
+    "question": "Which of the following is an organic acid rather than a mineral acid?",
+    "options": [
+      "HCl",
+      "HNO₃",
+      "H₃PO₄",
+      "HCOOH"
+    ],
+    "answerIndex": 3,
+    "reason": "HCOOH (formic acid) is an organic acid; HCl, HNO₃, and H₃PO₄ are mineral acids (pp. 94–95)."
+  },
+  {
+    "id": "c8_science_ch7_8_q10",
+    "qNum": 10,
+    "question": "How many ionizable hydrogen atoms are present in one molecule of hydrochloric acid (HCl)?",
+    "options": [
+      "3",
+      "0",
+      "2",
+      "1"
+    ],
+    "answerIndex": 3,
+    "reason": "HCl contains 1 ionizable hydrogen atom (p. 94)."
+  },
+  {
+    "id": "c8_science_ch7_8_q11",
+    "qNum": 11,
+    "question": "When sulphuric acid (H₂SO₄) ionizes in aqueous solution, the negative ion formed is:",
+    "options": [
+      "OH⁻",
+      "SO₄²⁻",
+      "SO₄⁻",
+      "S²⁻"
+    ],
+    "answerIndex": 1,
+    "reason": "H₂SO₄(aq) → 2H⁺(aq) + SO₄²⁻(aq) (p. 94)."
+  },
+  {
+    "id": "c8_science_ch7_8_q12",
+    "qNum": 12,
+    "question": "Acids derived from minerals in the Earth are called:",
+    "options": [
+      "Mineral acids",
+      "Organic acids",
+      "Fruit acids",
+      "Weak bases"
+    ],
+    "answerIndex": 0,
+    "reason": "HCl, H₂SO₄, and HNO₃ are mineral acids derived from minerals (pp. 94–95)."
+  },
+  {
+    "id": "c8_science_ch7_8_q13",
+    "qNum": 13,
+    "question": "Lemon, orange, and grapes taste sour primarily because they contain:",
+    "options": [
+      "Salts",
+      "Metals",
+      "Alkalies",
+      "Acids"
+    ],
+    "answerIndex": 3,
+    "reason": "Figure 7.1 & text p. 94: Sour-tasting fruits contain acids."
+  },
+  {
+    "id": "c8_science_ch7_8_q14",
+    "qNum": 14,
+    "question": "What is the chemical formula of citric acid?",
+    "options": [
+      "C₆H₈O₇",
+      "H₂CO₃",
+      "CH₃COOH",
+      "HCOOH"
+    ],
+    "answerIndex": 0,
+    "reason": "Table p. 95: Citric acid has the chemical formula C₆H₈O₇."
+  },
+  {
+    "id": "c8_science_ch7_8_q15",
+    "qNum": 15,
+    "question": "What is the chemical formula of formic acid?",
+    "options": [
+      "CH₃COOH",
+      "HCOOH",
+      "HNO₃",
+      "H₃PO₄"
+    ],
+    "answerIndex": 1,
+    "reason": "Table p. 95: Formic acid is HCOOH."
+  },
+  {
+    "id": "c8_science_ch7_8_q16",
+    "qNum": 16,
+    "question": "Which acid is present in vinegar?",
+    "options": [
+      "HCl",
+      "HNO₃",
+      "CH₃COOH",
+      "H₂CO₃"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q2: Vinegar contains acetic acid, whose formula is CH₃COOH (pp. 94–95, 105)."
+  },
+  {
+    "id": "c8_science_ch7_8_q17",
+    "qNum": 17,
+    "question": "How do strong acids differ from weak acids in aqueous solution?",
+    "options": [
+      "Strong acids taste bitter while weak acids taste sour",
+      "Strong acids do not contain hydrogen",
+      "Weak acids ionize completely in water",
+      "Strong acids ionize completely in water, whereas weak acids ionize partially"
+    ],
+    "answerIndex": 3,
+    "reason": "Strong acids ionize completely in water; weak acids ionize only partially (p. 94)."
+  },
+  {
+    "id": "c8_science_ch7_8_q18",
+    "qNum": 18,
+    "question": "Which group consists ONLY of strong acids?",
+    "options": [
+      "HCl, H₂SO₄, HNO₃",
+      "CH₃COOH, HCOOH, H₂CO₃",
+      "HCl, CH₃COOH, HCOOH",
+      "HNO₃, H₂CO₃, citric acid"
+    ],
+    "answerIndex": 0,
+    "reason": "HCl, H₂SO₄, and HNO₃ ionize completely in water and are strong acids (p. 94)."
+  },
+  {
+    "id": "c8_science_ch7_8_q19",
+    "qNum": 19,
+    "question": "Acids that ionize partially in water are called:",
+    "options": [
+      "Mineral alkalies",
+      "Weak acids",
+      "Neutral salts",
+      "Strong acids"
+    ],
+    "answerIndex": 1,
+    "reason": "Weak acids (e.g., vinegar, formic acid, carbonic acid) ionize partially in water (p. 94)."
+  },
+  {
+    "id": "c8_science_ch7_8_q20",
+    "qNum": 20,
+    "question": "Which acid is formed when carbon dioxide gas is dissolved in water in fizzy drinks like soda water?",
+    "options": [
+      "Carbonic acid",
+      "Hydrochloric acid",
+      "Phosphoric acid",
+      "Nitric acid"
+    ],
+    "answerIndex": 0,
+    "reason": "Do You Know p. 95: CO₂ dissolved in water forms carbonic acid (H₂CO₃), used in fizzy drinks."
+  },
+  {
+    "id": "c8_science_ch7_8_q21",
+    "qNum": 21,
+    "question": "Which acid is specifically present in cola drinks?",
+    "options": [
+      "Formic acid",
+      "Acetic acid",
+      "Tartaric acid",
+      "Phosphoric acid"
+    ],
+    "answerIndex": 3,
+    "reason": "Do You Know p. 95 & Uses p. 99: Phosphoric acid (H₃PO₄) is present in cola drinks."
+  },
+  {
+    "id": "c8_science_ch7_8_q22",
+    "qNum": 22,
+    "question": "Acetic acid (CH₃COOH) is the main acid obtained from which common household liquid?",
+    "options": [
+      "Soap water",
+      "Vinegar",
+      "Cola",
+      "Milk"
+    ],
+    "answerIndex": 1,
+    "reason": "Acetic acid (CH₃COOH) is obtained from vinegar (p. 94, 99)."
+  },
+  {
+    "id": "c8_science_ch7_8_q23",
+    "qNum": 23,
+    "question": "All of the following are strong acids EXCEPT:",
+    "options": [
+      "Nitric acid (HNO₃)",
+      "Formic acid (HCOOH)",
+      "Hydrochloric acid (HCl)",
+      "Sulphuric acid (H₂SO₄)"
+    ],
+    "answerIndex": 1,
+    "reason": "Formic acid is a weak organic acid; the other three are strong mineral acids (p. 94)."
+  },
+  {
+    "id": "c8_science_ch7_8_q24",
+    "qNum": 24,
+    "question": "What is the chemical formula of nitric acid?",
+    "options": [
+      "HNO₃",
+      "HCl",
+      "H₂SO₄",
+      "H₃PO₄"
+    ],
+    "answerIndex": 0,
+    "reason": "Table p. 95: Nitric acid is HNO₃."
+  },
+  {
+    "id": "c8_science_ch7_8_q25",
+    "qNum": 25,
+    "question": "What is the chemical formula of phosphoric acid?",
+    "options": [
+      "HPO₃",
+      "H₂SO₄",
+      "H₂PO₄",
+      "H₃PO₄"
+    ],
+    "answerIndex": 3,
+    "reason": "Table p. 95: Phosphoric acid is H₃PO₄."
+  },
+  {
+    "id": "c8_science_ch7_8_q26",
+    "qNum": 26,
+    "question": "What is the chemical formula of carbonic acid?",
+    "options": [
+      "C₆H₈O₇",
+      "CH₃COOH",
+      "HCOOH",
+      "H₂CO₃"
+    ],
+    "answerIndex": 3,
+    "reason": "Table p. 95: Carbonic acid is H₂CO₃."
+  },
+  {
+    "id": "c8_science_ch7_8_q27",
+    "qNum": 27,
+    "question": "What is the chemical formula of sulphuric acid?",
+    "options": [
+      "H₂SO₃",
+      "H₂SO₄",
+      "H₂S",
+      "HNO₃"
+    ],
+    "answerIndex": 1,
+    "reason": "Table p. 95: Sulphuric acid is H₂SO₄."
+  },
+  {
+    "id": "c8_science_ch7_8_q28",
+    "qNum": 28,
+    "question": "Which of the following is a weak acid?",
+    "options": [
+      "CH₃COOH",
+      "H₂SO₄",
+      "HNO₃",
+      "HCl"
+    ],
+    "answerIndex": 0,
+    "reason": "Acetic acid (CH₃COOH, vinegar) ionizes partially in water and is a weak acid (p. 94)."
+  },
+  {
+    "id": "c8_science_ch7_8_q29",
+    "qNum": 29,
+    "question": "Soda water tastes mildly tangy because dissolving CO₂ in water produces:",
+    "options": [
+      "HNO₃",
+      "HCl",
+      "NaOH",
+      "H₂CO₃"
+    ],
+    "answerIndex": 3,
+    "reason": "CO₂ dissolves in water to form carbonic acid (H₂CO₃) (p. 95)."
+  },
+  {
+    "id": "c8_science_ch7_8_q30",
+    "qNum": 30,
+    "question": "Which pair correctly matches an acid with its chemical formula?",
+    "options": [
+      "Phosphoric acid — H₃PO₄",
+      "Nitric acid — H₂SO₄",
+      "Acetic acid — HCOOH",
+      "Citric acid — H₂CO₃"
+    ],
+    "answerIndex": 0,
+    "reason": "Table p. 95: Phosphoric acid is H₃PO₄."
+  },
+  {
+    "id": "c8_science_ch7_8_q31",
+    "qNum": 31,
+    "question": "Which of the following is not an alkali?",
+    "options": [
+      "KOH",
+      "NaOH",
+      "H₂CO₃",
+      "Ca(OH)₂"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q5: H₂CO₃ (carbonic acid) is an acid, whereas KOH, NaOH, and Ca(OH)₂ are alkalies (pp. 95–96, 105)."
+  },
+  {
+    "id": "c8_science_ch7_8_q32",
+    "qNum": 32,
+    "question": "When soap lather gets into your eyes, which type of substance produces irritation and burning and gives soaps a bitter taste?",
+    "options": [
+      "Neutral water",
+      "Base",
+      "Acid",
+      "Normal salt"
+    ],
+    "answerIndex": 1,
+    "reason": "Soaps, detergents, and shampoos contain bases that taste bitter and irritate eyes (p. 95)."
+  },
+  {
+    "id": "c8_science_ch7_8_q33",
+    "qNum": 33,
+    "question": "Which pair gives one strong alkali and one weak alkali as listed in Unit 7?",
+    "options": [
+      "HCl (strong) and CH₃COOH (weak)",
+      "NaOH (strong) and KOH (weak)",
+      "NH₄OH (strong) and Al(OH)₃ (weak)",
+      "NaOH (strong) and NH₄OH (weak)"
+    ],
+    "answerIndex": 3,
+    "reason": "NaOH and KOH are strong alkalies; NH₄OH, Cu(OH)₂, and Al(OH)₃ are listed as weak alkalies (p. 95)."
+  },
+  {
+    "id": "c8_science_ch7_8_q34",
+    "qNum": 34,
+    "question": "A base that dissolves in water is specifically called:",
+    "options": [
+      "An indicator",
+      "A double salt",
+      "An alkali",
+      "An acid"
+    ],
+    "answerIndex": 2,
+    "reason": "A water-soluble base is called an alkali (p. 95)."
+  },
+  {
+    "id": "c8_science_ch7_8_q35",
+    "qNum": 35,
+    "question": "The word 'alkali' is derived from the Arabic word 'qali', which means:",
+    "options": [
+      "Salt",
+      "Ashes",
+      "Sour",
+      "Bitter"
+    ],
+    "answerIndex": 1,
+    "reason": "Alkali comes from Arabic 'qali' meaning from ashes, as alkalies were first obtained from plant ashes (p. 95)."
+  },
+  {
+    "id": "c8_science_ch7_8_q36",
+    "qNum": 36,
+    "question": "When dissolved in water, alkalies ionize to produce which ion?",
+    "options": [
+      "Hydroxide ion (OH⁻)",
+      "Hydrogen ion (H⁺)",
+      "Chloride ion (Cl⁻)",
+      "Carbonate ion (CO₃²⁻)"
+    ],
+    "answerIndex": 0,
+    "reason": "Alkalies produce hydroxide ions (OH⁻) in aqueous solution, which give bases their bitter taste (p. 95, 105)."
+  },
+  {
+    "id": "c8_science_ch7_8_q37",
+    "qNum": 37,
+    "question": "What is the common name of sodium hydroxide (NaOH)?",
+    "options": [
+      "Slaked lime",
+      "Milk of magnesia",
+      "Caustic potash",
+      "Caustic soda"
+    ],
+    "answerIndex": 3,
+    "reason": "Table p. 96: Sodium hydroxide (NaOH) is commonly called caustic soda."
+  },
+  {
+    "id": "c8_science_ch7_8_q38",
+    "qNum": 38,
+    "question": "Which of the following compounds is NOT a base or alkali?",
+    "options": [
+      "KOH",
+      "Mg(OH)₂",
+      "HNO₃",
+      "NH₄OH"
+    ],
+    "answerIndex": 2,
+    "reason": "HNO₃ is nitric acid; the other three contain OH⁻ and are bases/alkalies (pp. 95–96)."
+  },
+  {
+    "id": "c8_science_ch7_8_q39",
+    "qNum": 39,
+    "question": "Which ion present in bases is responsible for their bitter taste?",
+    "options": [
+      "H⁺",
+      "OH⁻",
+      "Na⁺",
+      "K⁺"
+    ],
+    "answerIndex": 1,
+    "reason": "Hydroxide ions (OH⁻) make bases taste bitter (p. 95)."
+  },
+  {
+    "id": "c8_science_ch7_8_q40",
+    "qNum": 40,
+    "question": "What is the common name of potassium hydroxide (KOH)?",
+    "options": [
+      "Caustic potash",
+      "Slaked lime",
+      "Washing soda",
+      "Caustic soda"
+    ],
+    "answerIndex": 0,
+    "reason": "Table p. 96: Potassium hydroxide (KOH) is commonly called caustic potash."
+  },
+  {
+    "id": "c8_science_ch7_8_q41",
+    "qNum": 41,
+    "question": "Calcium hydroxide, Ca(OH)₂, is commonly known as:",
+    "options": [
+      "Caustic potash",
+      "Caustic soda",
+      "Milk of magnesia",
+      "Slaked lime"
+    ],
+    "answerIndex": 3,
+    "reason": "Table p. 96: Ca(OH)₂ is commonly called slaked lime."
+  },
+  {
+    "id": "c8_science_ch7_8_q42",
+    "qNum": 42,
+    "question": "Milk of magnesia is the common name for which base?",
+    "options": [
+      "Calcium hydroxide — Ca(OH)₂",
+      "Ammonium hydroxide — NH₄OH",
+      "Magnesium hydroxide — Mg(OH)₂",
+      "Sodium hydroxide — NaOH"
+    ],
+    "answerIndex": 2,
+    "reason": "Table p. 96 & p. 102: Magnesium hydroxide, Mg(OH)₂, is milk of magnesia."
+  },
+  {
+    "id": "c8_science_ch7_8_q43",
+    "qNum": 43,
+    "question": "Which equation correctly shows the ionization of potassium hydroxide in water?",
+    "options": [
+      "KOH(aq) → K⁺(aq) + H⁺(aq)",
+      "KOH(aq) → K⁺(aq) + OH⁻(aq)",
+      "KOH(aq) → KO⁻(aq) + H⁺(aq)",
+      "KOH(aq) → K⁻(aq) + OH⁺(aq)"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 95: KOH(aq) → K⁺(aq) + OH⁻(aq)."
+  },
+  {
+    "id": "c8_science_ch7_8_q44",
+    "qNum": 44,
+    "question": "Alkalies that ionize completely in water (such as NaOH and KOH) are classified as:",
+    "options": [
+      "Strong alkalies",
+      "Indicators",
+      "Weak alkalies",
+      "Acid salts"
+    ],
+    "answerIndex": 0,
+    "reason": "NaOH and KOH ionize completely in water and are strong alkalies (p. 95)."
+  },
+  {
+    "id": "c8_science_ch7_8_q45",
+    "qNum": 45,
+    "question": "What is the chemical formula of ammonium hydroxide?",
+    "options": [
+      "NH₃OH",
+      "NH₄O₂",
+      "N₂OH",
+      "NH₄OH"
+    ],
+    "answerIndex": 3,
+    "reason": "Table p. 96: Ammonium hydroxide is NH₄OH."
+  },
+  {
+    "id": "c8_science_ch7_8_q46",
+    "qNum": 46,
+    "question": "Which of the following is salt?",
+    "options": [
+      "NaOH",
+      "HCl",
+      "NaCl",
+      "HNO₃"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q6: NaCl (sodium chloride) is a salt; NaOH is an alkali, and HCl/HNO₃ are acids (pp. 96, 105)."
+  },
+  {
+    "id": "c8_science_ch7_8_q47",
+    "qNum": 47,
+    "question": "What are the two main products formed when an alkali reacts with an acid?",
+    "options": [
+      "Oxide and oxygen",
+      "Salt and water",
+      "Acid and gas",
+      "Base and hydrogen"
+    ],
+    "answerIndex": 1,
+    "reason": "General word equation p. 96: Alkali + Acid → Salt + Water."
+  },
+  {
+    "id": "c8_science_ch7_8_q48",
+    "qNum": 48,
+    "question": "Which acid reacts with bases or metals to form nitrate salts?",
+    "options": [
+      "Nitric acid (HNO₃)",
+      "Hydrochloric acid (HCl)",
+      "Sulphuric acid (H₂SO₄)",
+      "Carbonic acid (H₂CO₃)"
+    ],
+    "answerIndex": 0,
+    "reason": "Inline Q p. 96: Nitric acid (HNO₃) forms nitrate salts (e.g., KNO₃)."
+  },
+  {
+    "id": "c8_science_ch7_8_q49",
+    "qNum": 49,
+    "question": "A salt is formed when one or more replaceable hydrogen atoms of an acid are replaced by a:",
+    "options": [
+      "Indicator",
+      "Acid",
+      "Metal",
+      "Non-metal gas"
+    ],
+    "answerIndex": 2,
+    "reason": "When replaceable hydrogen of an acid is replaced by a metal, a salt is formed (p. 96)."
+  },
+  {
+    "id": "c8_science_ch7_8_q50",
+    "qNum": 50,
+    "question": "A salt that does NOT contain any replaceable hydrogen atom or hydroxyl group (formed by complete neutralization) is called a:",
+    "options": [
+      "Double salt",
+      "Acid salt",
+      "Normal salt",
+      "Basic salt"
+    ],
+    "answerIndex": 2,
+    "reason": "Normal salts (NaCl, Na₂SO₄, CaSO₄, KCl) contain neither replaceable H nor OH (p. 96)."
+  },
+  {
+    "id": "c8_science_ch7_8_q51",
+    "qNum": 51,
+    "question": "Which of the following is an example of an acid salt?",
+    "options": [
+      "NaCl",
+      "NaHCO₃",
+      "Zn(OH)Cl",
+      "KCl"
+    ],
+    "answerIndex": 1,
+    "reason": "Acid salts contain replaceable hydrogen atoms; examples are NaHCO₃ and NaHSO₄ (p. 96)."
+  },
+  {
+    "id": "c8_science_ch7_8_q52",
+    "qNum": 52,
+    "question": "A salt that contains a replaceable hydroxyl (OH) group, such as Zn(OH)Cl or Pb(OH)Cl, is called a:",
+    "options": [
+      "Basic salt",
+      "Acid salt",
+      "Double salt",
+      "Normal salt"
+    ],
+    "answerIndex": 0,
+    "reason": "Basic salts contain replaceable OH groups, e.g., Zn(OH)Cl and Pb(OH)Cl (p. 96)."
+  },
+  {
+    "id": "c8_science_ch7_8_q53",
+    "qNum": 53,
+    "question": "A salt that contains two different cations or anions (such as Dolomite or Alum) is called a:",
+    "options": [
+      "Basic salt",
+      "Normal salt",
+      "Acid salt",
+      "Double salt"
+    ],
+    "answerIndex": 3,
+    "reason": "Double salts contain two different cations or anions (p. 96)."
+  },
+  {
+    "id": "c8_science_ch7_8_q54",
+    "qNum": 54,
+    "question": "Which of the following is NOT a salt?",
+    "options": [
+      "Na₂SO₄",
+      "CaSO₄",
+      "KOH",
+      "KCl"
+    ],
+    "answerIndex": 2,
+    "reason": "KOH is a strong alkali (base), while Na₂SO₄, CaSO₄, and KCl are normal salts (p. 96)."
+  },
+  {
+    "id": "c8_science_ch7_8_q55",
+    "qNum": 55,
+    "question": "Sodium sulphate (Na₂SO₄) is produced from which acid?",
+    "options": [
+      "Nitric acid (HNO₃)",
+      "Sulphuric acid (H₂SO₄)",
+      "Acetic acid (CH₃COOH)",
+      "Hydrochloric acid (HCl)"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 96: Na₂SO₄ is produced from sulphuric acid (H₂SO₄)."
+  },
+  {
+    "id": "c8_science_ch7_8_q56",
+    "qNum": 56,
+    "question": "Dolomite (CaCO₃·MgCO₃) is a double carbonate salt of which two metals?",
+    "options": [
+      "Calcium and Magnesium",
+      "Aluminium and Zinc",
+      "Sodium and Potassium",
+      "Iron and Copper"
+    ],
+    "answerIndex": 0,
+    "reason": "Dolomite has formula CaCO₃·MgCO₃ — a double salt of calcium and magnesium (p. 96)."
+  },
+  {
+    "id": "c8_science_ch7_8_q57",
+    "qNum": 57,
+    "question": "Alum, K₂SO₄·Al₂(SO₄)₃·24H₂O, is classified as which type of salt?",
+    "options": [
+      "Normal salt",
+      "Acid salt",
+      "Basic salt",
+      "Double salt"
+    ],
+    "answerIndex": 3,
+    "reason": "Alum contains two different cations (K⁺ and Al³⁺) and is a double salt (p. 96)."
+  },
+  {
+    "id": "c8_science_ch7_8_q58",
+    "qNum": 58,
+    "question": "Which pair consists ONLY of acid salts?",
+    "options": [
+      "Zn(OH)Cl and Pb(OH)Cl",
+      "CaSO₄ and Na₂SO₄",
+      "NaHCO₃ and NaHSO₄",
+      "NaCl and KCl"
+    ],
+    "answerIndex": 2,
+    "reason": "Both NaHCO₃ and NaHSO₄ retain replaceable hydrogen atoms (p. 96)."
+  },
+  {
+    "id": "c8_science_ch7_8_q59",
+    "qNum": 59,
+    "question": "Which pair consists ONLY of basic salts?",
+    "options": [
+      "Dolomite and Alum",
+      "Zn(OH)Cl and Pb(OH)Cl",
+      "NaHCO₃ and NaHSO₄",
+      "NaCl and CaSO₄"
+    ],
+    "answerIndex": 1,
+    "reason": "Zn(OH)Cl and Pb(OH)Cl contain replaceable hydroxyl groups (p. 96)."
+  },
+  {
+    "id": "c8_science_ch7_8_q60",
+    "qNum": 60,
+    "question": "When hydrogen from hydrochloric acid (HCl) is replaced by sodium, the resulting salt is:",
+    "options": [
+      "NaCl",
+      "NaOH",
+      "Na₂SO₄",
+      "NaHCO₃"
+    ],
+    "answerIndex": 0,
+    "reason": "Replacing H in HCl with Na produces sodium chloride, NaCl (p. 96)."
+  },
+  {
+    "id": "c8_science_ch7_8_q61",
+    "qNum": 61,
+    "question": "In Activity 7.1, when blue and red litmus papers are pressed onto a cut apple or dipped in lemon juice and vinegar, what happens?",
+    "options": [
+      "Both litmus papers turn green",
+      "Both litmus papers become colourless",
+      "Red litmus turns blue; blue stays blue",
+      "Blue litmus turns red; red stays red"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.1 & Fig. 7.2 (p. 97): Acids turn blue litmus paper red."
+  },
+  {
+    "id": "c8_science_ch7_8_q62",
+    "qNum": 62,
+    "question": "In Activity 7.2, two pellets of sodium hydroxide are dissolved in 10 cm³ of water and tested with litmus paper. What is observed?",
+    "options": [
+      "Both papers turn yellow",
+      "Blue litmus turns red",
+      "Red litmus turns blue",
+      "No colour change occurs"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 7.2 & Fig. 7.3 (p. 98): Alkalies turn red litmus paper blue."
+  },
+  {
+    "id": "c8_science_ch7_8_q63",
+    "qNum": 63,
+    "question": "All of the following are physical properties of acids EXCEPT:",
+    "options": [
+      "They have a sour taste",
+      "They have a slippery touch",
+      "They turn blue litmus paper red",
+      "Their aqueous solutions conduct electricity"
+    ],
+    "answerIndex": 1,
+    "reason": "Slippery touch is a property of alkalies, not acids (pp. 97– 98)."
+  },
+  {
+    "id": "c8_science_ch7_8_q64",
+    "qNum": 64,
+    "question": "All of the following are properties of alkalies EXCEPT:",
+    "options": [
+      "Turning blue litmus paper red",
+      "Slippery touch in aqueous solution",
+      "Conducting electricity in aqueous solution",
+      "Bitter taste"
+    ],
+    "answerIndex": 0,
+    "reason": "Alkalies turn RED litmus paper BLUE (p. 98)."
+  },
+  {
+    "id": "c8_science_ch7_8_q65",
+    "qNum": 65,
+    "question": "Aqueous solutions of both acids and alkalies conduct electricity and are therefore known as:",
+    "options": [
+      "Indicators",
+      "Insulators",
+      "Non-metals",
+      "Electrolytes"
+    ],
+    "answerIndex": 3,
+    "reason": "pp. 97–98: Both acids and alkalies in aqueous solution are electrolytes because they conduct electricity."
+  },
+  {
+    "id": "c8_science_ch7_8_q66",
+    "qNum": 66,
+    "question": "Which organic acid is naturally present in apples?",
+    "options": [
+      "Citric acid",
+      "Tartaric acid",
+      "Malic acid",
+      "Formic acid"
+    ],
+    "answerIndex": 2,
+    "reason": "Do You Know p. 97: Apples contain malic acid."
+  },
+  {
+    "id": "c8_science_ch7_8_q67",
+    "qNum": 67,
+    "question": "Which organic acid is naturally present in grapes?",
+    "options": [
+      "Citric acid",
+      "Tartaric acid",
+      "Acetic acid",
+      "Malic acid"
+    ],
+    "answerIndex": 1,
+    "reason": "Do You Know p. 97: Grapes contain tartaric acid."
+  },
+  {
+    "id": "c8_science_ch7_8_q68",
+    "qNum": 68,
+    "question": "A student dips red litmus paper into vinegar. What colour will the red litmus paper show?",
+    "options": [
+      "Red (unchanged)",
+      "Yellow",
+      "Blue",
+      "Pink"
+    ],
+    "answerIndex": 0,
+    "reason": "Acids turn blue litmus red and leave red litmus unchanged (p. 97)."
+  },
+  {
+    "id": "c8_science_ch7_8_q69",
+    "qNum": 69,
+    "question": "In Activity 7.2, how much water is transferred into a beaker to dissolve two pellets of sodium hydroxide?",
+    "options": [
+      "2 cm³",
+      "50 cm³",
+      "100 cm³",
+      "10 cm³"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.2 (p. 98): Transfer 10 cm³ of water in a beaker and add two pellets of NaOH."
+  },
+  {
+    "id": "c8_science_ch7_8_q70",
+    "qNum": 70,
+    "question": "Citrus fruits such as lemons and oranges contain which acid?",
+    "options": [
+      "Tartaric acid",
+      "Formic acid",
+      "Citric acid",
+      "Malic acid"
+    ],
+    "answerIndex": 2,
+    "reason": "Do You Know p. 97: Citrus fruits contain citric acid."
+  },
+  {
+    "id": "c8_science_ch7_8_q71",
+    "qNum": 71,
+    "question": "Which statement is TRUE about both acids and alkalies?",
+    "options": [
+      "Both are insoluble in water",
+      "Both are corrosive and conduct electricity in aqueous solution",
+      "Both taste sour",
+      "Both turn blue litmus red"
+    ],
+    "answerIndex": 1,
+    "reason": "Teaching points & properties (pp. 97–98): Both acids and alkalies are corrosive and act as electrolytes in water."
+  },
+  {
+    "id": "c8_science_ch7_8_q72",
+    "qNum": 72,
+    "question": "Which property explains why a solution of sodium hydroxide feels soapy between the fingers?",
+    "options": [
+      "Slippery touch of aqueous alkalies",
+      "Sour taste",
+      "Crystalline structure",
+      "Insolubility in water"
+    ],
+    "answerIndex": 0,
+    "reason": "Property (ii) p. 98: Aqueous solution of an alkali has a slippery touch."
+  },
+  {
+    "id": "c8_science_ch7_8_q73",
+    "qNum": 73,
+    "question": "Which fruit-to-acid pairing is INCORRECT?",
+    "options": [
+      "Apple — Malic acid",
+      "Grapes — Tartaric acid",
+      "Citrus fruits — Citric acid",
+      "Apple — Formic acid"
+    ],
+    "answerIndex": 3,
+    "reason": "Apples contain malic acid, whereas formic acid is in bee stings (pp. 94, 97)."
+  },
+  {
+    "id": "c8_science_ch7_8_q74",
+    "qNum": 74,
+    "question": "Are acids generally soluble in water according to Section 7.2?",
+    "options": [
+      "Only solid acids dissolve in water",
+      "No, all acids are insoluble",
+      "Yes, acids are water soluble",
+      "Only organic acids dissolve in water"
+    ],
+    "answerIndex": 2,
+    "reason": "Property (iii) p. 97: Acids are water soluble."
+  },
+  {
+    "id": "c8_science_ch7_8_q75",
+    "qNum": 75,
+    "question": "Why must both strong acids and strong alkalies be handled with care in the laboratory?",
+    "options": [
+      "They are magnetic",
+      "They are corrosive in nature",
+      "They freeze on contact with air",
+      "They are completely tasteless"
+    ],
+    "answerIndex": 1,
+    "reason": "Teaching points pp. 97–98 & Note p. 101: Acids and bases/ alkalis are corrosive."
+  },
+  {
+    "id": "c8_science_ch7_8_q76",
+    "qNum": 76,
+    "question": "Which list correctly gives one acid, one base, and one salt in that order?",
+    "options": [
+      "HCl, NaOH, NaCl",
+      "NaCl, NaOH, HCl",
+      "H₂SO₄, HNO₃, KOH",
+      "NaOH, HCl, NaCl"
+    ],
+    "answerIndex": 0,
+    "reason": "HCl is an acid, NaOH is a base/alkali, and NaCl is a salt (pp. 94–96)."
+  },
+  {
+    "id": "c8_science_ch7_8_q77",
+    "qNum": 77,
+    "question": "Most salts exist at room temperature as:",
+    "options": [
+      "Plasma",
+      "Gases",
+      "Liquids",
+      "Crystalline solids (some in powder form)"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 98: Salts are crystalline solids; some salts may exist in powder form."
+  },
+  {
+    "id": "c8_science_ch7_8_q78",
+    "qNum": 78,
+    "question": "Compared to typical covalent compounds, salts generally have:",
+    "options": [
+      "Low melting and boiling points",
+      "Zero melting point",
+      "High melting and boiling points",
+      "Liquid form at room temperature"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 98: Salts have high melting and boiling points."
+  },
+  {
+    "id": "c8_science_ch7_8_q79",
+    "qNum": 79,
+    "question": "Which of the following salts is INSOLUBLE in water?",
+    "options": [
+      "Potassium chloride (KCl)",
+      "Calcium carbonate (CaCO₃)",
+      "Sodium carbonate (Na₂CO₃)",
+      "Sodium chloride (NaCl)"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 98: Calcium carbonate, magnesium carbonate, and lead sulphate are insoluble in water."
+  },
+  {
+    "id": "c8_science_ch7_8_q80",
+    "qNum": 80,
+    "question": "In which states are salts good conductors of electricity?",
+    "options": [
+      "Aqueous solution or molten form",
+      "Powdered dry form only",
+      "Solid crystal state only",
+      "Gaseous state only"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 99: Aqueous solutions of salts or their molten forms are good conductors of electricity."
+  },
+  {
+    "id": "c8_science_ch7_8_q81",
+    "qNum": 81,
+    "question": "Which salt is shown in Figure 7.4 as blue crystals containing water molecules in its crystal structure?",
+    "options": [
+      "Sodium chloride",
+      "Calcium carbonate",
+      "Lead sulphate",
+      "Copper sulphate"
+    ],
+    "answerIndex": 3,
+    "reason": "pp. 98–99 Fig. 7.4: Copper sulphate crystals contain water molecules."
+  },
+  {
+    "id": "c8_science_ch7_8_q82",
+    "qNum": 82,
+    "question": "All of the following salts are listed as water-soluble on p. 98 EXCEPT:",
+    "options": [
+      "Potassium chloride",
+      "Sodium carbonate",
+      "Lead sulphate",
+      "Sodium chloride"
+    ],
+    "answerIndex": 2,
+    "reason": "Lead sulphate (along with calcium carbonate and magnesium carbonate) is insoluble in water (p. 98)."
+  },
+  {
+    "id": "c8_science_ch7_8_q83",
+    "qNum": 83,
+    "question": "Which group contains ONLY water-insoluble salts named on p. 98?",
+    "options": [
+      "Potassium nitrate, sodium chloride, copper sulphate",
+      "Calcium carbonate, magnesium carbonate, lead sulphate",
+      "NaCl, KCl, Na₂CO₃",
+      "NaCl, CaCO₃, KCl"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 98 lists CaCO₃, MgCO₃, and PbSO₄ as insoluble salts."
+  },
+  {
+    "id": "c8_science_ch7_8_q84",
+    "qNum": 84,
+    "question": "Which group contains ONLY water-soluble salts named on p. 98?",
+    "options": [
+      "Sodium chloride, potassium chloride, sodium carbonate",
+      "Calcium carbonate, magnesium carbonate, lead sulphate",
+      "Lead sulphate, sodium chloride, calcium carbonate",
+      "Magnesium carbonate, potassium chloride, lead sulphate"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 98 lists NaCl, KCl, and Na₂CO₃ as water-soluble salts."
+  },
+  {
+    "id": "c8_science_ch7_8_q85",
+    "qNum": 85,
+    "question": "Which statement about salts is INCORRECT?",
+    "options": [
+      "Salts have high melting and boiling points",
+      "Molten salts conduct electricity",
+      "Salts are crystalline solids",
+      "All salts are completely soluble in water"
+    ],
+    "answerIndex": 3,
+    "reason": "Not all salts are soluble; CaCO₃, MgCO₃, and PbSO₄ are insoluble (p. 98)."
+  },
+  {
+    "id": "c8_science_ch7_8_q86",
+    "qNum": 86,
+    "question": "Some salts contain water molecules trapped inside their crystals. Which salt is given as an example?",
+    "options": [
+      "Calcium carbonate",
+      "Sodium chloride",
+      "Copper sulphate",
+      "Potassium nitrate"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 99: Copper sulphate contains water molecules in its crystals."
+  },
+  {
+    "id": "c8_science_ch7_8_q87",
+    "qNum": 87,
+    "question": "Why does molten sodium chloride conduct electricity?",
+    "options": [
+      "It turns into a metal",
+      "Its ions are free to move in the molten state",
+      "It contains free water",
+      "It becomes an acid"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 99: Aqueous solutions or molten forms of salts are good conductors of electricity."
+  },
+  {
+    "id": "c8_science_ch7_8_q88",
+    "qNum": 88,
+    "question": "All of the following are properties of salts EXCEPT:",
+    "options": [
+      "Sour taste like vinegar",
+      "Crystalline solid structure",
+      "Good electrical conductivity in aqueous solution",
+      "High melting points"
+    ],
+    "answerIndex": 0,
+    "reason": "Sour taste is a property of acids, not salts (pp. 97–99)."
+  },
+  {
+    "id": "c8_science_ch7_8_q89",
+    "qNum": 89,
+    "question": "Magnesium carbonate (MgCO₃) is an example of a salt that is:",
+    "options": [
+      "A strong alkali",
+      "Liquid at room temperature",
+      "An organic acid",
+      "Insoluble in water"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 98: Magnesium carbonate is insoluble in water."
+  },
+  {
+    "id": "c8_science_ch7_8_q90",
+    "qNum": 90,
+    "question": "Figure 7.4 on page 98 illustrates the crystalline form of which salt?",
+    "options": [
+      "Sodium carbonate",
+      "Ammonium nitrate",
+      "Copper sulphate",
+      "Potassium chloride"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 7.4 (p. 98): 'Crystals of Copper Sulphate'."
+  },
+  {
+    "id": "c8_science_ch7_8_q91",
+    "qNum": 91,
+    "question": "Which acid is used in car battery?",
+    "options": [
+      "HCl",
+      "HNO₃",
+      "CH₃COOH",
+      "H₂SO₄"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q7: Dilute sulphuric acid (30% H₂SO₄) is used in automobile lead batteries (p. 99, 105)."
+  },
+  {
+    "id": "c8_science_ch7_8_q92",
+    "qNum": 92,
+    "question": "Which pair of acids is commonly used as flavouring agents and preservatives in pickles, sauces, and salad dressings?",
+    "options": [
+      "Acetic acid and Citric acid",
+      "Formic acid and Carbonic acid",
+      "Nitric acid and Phosphoric acid",
+      "Hydrochloric acid and Sulphuric acid"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 99: Acetic acid (vinegar) is used in salad dressings and pickles; citric acid in sauces and pickles."
+  },
+  {
+    "id": "c8_science_ch7_8_q93",
+    "qNum": 93,
+    "question": "What concentration of dilute sulphuric acid is used in automobile lead batteries?",
+    "options": [
+      "5%",
+      "10%",
+      "90%",
+      "30%"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 99: Dilute sulphuric acid (30%) is used in the lead battery in automobiles."
+  },
+  {
+    "id": "c8_science_ch7_8_q94",
+    "qNum": 94,
+    "question": "Which acid is naturally produced in our stomach as the main component of gastric juice to aid digestion?",
+    "options": [
+      "Nitric acid",
+      "Hydrochloric acid",
+      "Acetic acid",
+      "Sulphuric acid"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 99: Hydrochloric acid (HCl) is naturally produced in the stomach to aid digestion."
+  },
+  {
+    "id": "c8_science_ch7_8_q95",
+    "qNum": 95,
+    "question": "Which acid is widely used in industry to manufacture fertilizers, artificial fibres, paints, dyes, and for refining petroleum?",
+    "options": [
+      "Citric acid",
+      "Sulphuric acid",
+      "Acetic acid",
+      "Carbonic acid"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 99: Sulphuric acid is used in fertilizers, artificial fibres, paints, dyes, and petroleum refining."
+  },
+  {
+    "id": "c8_science_ch7_8_q96",
+    "qNum": 96,
+    "question": "Aspirin (pain reliever) contains which acid?",
+    "options": [
+      "Acetylsalicylic acid",
+      "Ascorbic acid",
+      "Formic acid",
+      "Tartaric acid"
+    ],
+    "answerIndex": 0,
+    "reason": "Do You Know p. 99: Aspirin contains acetylsalicylic acid."
+  },
+  {
+    "id": "c8_science_ch7_8_q97",
+    "qNum": 97,
+    "question": "Ascorbic acid is commonly known and used as which vitamin?",
+    "options": [
+      "Vitamin B",
+      "Vitamin D",
+      "Vitamin A",
+      "Vitamin C"
+    ],
+    "answerIndex": 3,
+    "reason": "Do You Know p. 99: Ascorbic acid is used as Vitamin C."
+  },
+  {
+    "id": "c8_science_ch7_8_q98",
+    "qNum": 98,
+    "question": "Dilute H₂SO₄ (30%) is an essential electrolyte in which everyday device?",
+    "options": [
+      "Fire extinguisher",
+      "Dry cell",
+      "Automobile lead battery",
+      "Oven cleaner"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 99: Dilute sulphuric acid (30%) is used in automobile lead batteries."
+  },
+  {
+    "id": "c8_science_ch7_8_q99",
+    "qNum": 99,
+    "question": "Which acid is used as a flavouring agent and preservative in sauces and pickles?",
+    "options": [
+      "Nitric acid",
+      "Citric acid",
+      "Sulphuric acid",
+      "Hydrochloric acid"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 99: Citric acid is used as flavouring agent and preservative in sauces and pickles."
+  },
+  {
+    "id": "c8_science_ch7_8_q100",
+    "qNum": 100,
+    "question": "Which acid is used in making both fertilizers and explosives?",
+    "options": [
+      "Nitric acid",
+      "Carbonic acid",
+      "Citric acid",
+      "Acetic acid"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 99: Nitric acid (HNO₃) is used in making fertilizers and explosives."
+  },
+  {
+    "id": "c8_science_ch7_8_q101",
+    "qNum": 101,
+    "question": "Acetic acid is the main component of vinegar, which is used for:",
+    "options": [
+      "Car batteries",
+      "Making explosives",
+      "Refining petroleum",
+      "Salad dressings, flavouring food, and making pickles"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 99: Vinegar (acetic acid) is used in salad dressings, flavouring food, and pickles."
+  },
+  {
+    "id": "c8_science_ch7_8_q102",
+    "qNum": 102,
+    "question": "Which acid-to-use match is INCORRECT?",
+    "options": [
+      "Phosphoric acid — cola drinks",
+      "Carbonic acid — fizzy drinks",
+      "Hydrochloric acid — making soaps",
+      "Nitric acid — fertilizers and explosives"
+    ],
+    "answerIndex": 2,
+    "reason": "Soaps are made using NaOH (an alkali), while HCl is in gastric juice (p. 99)."
+  },
+  {
+    "id": "c8_science_ch7_8_q103",
+    "qNum": 103,
+    "question": "Which acid is used in fizzy drinks to give sparkle and tang?",
+    "options": [
+      "Sulphuric acid",
+      "Carbonic acid",
+      "Formic acid",
+      "Nitric acid"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 99: Carbonic acid is used in fizzy drinks."
+  },
+  {
+    "id": "c8_science_ch7_8_q104",
+    "qNum": 104,
+    "question": "Which acid is used in cola drinks?",
+    "options": [
+      "Phosphoric acid",
+      "Nitric acid",
+      "Malic acid",
+      "Tartaric acid"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 99: Phosphoric acid is used in cola drinks."
+  },
+  {
+    "id": "c8_science_ch7_8_q105",
+    "qNum": 105,
+    "question": "Acetylsalicylic acid is found in ___, whereas ascorbic acid is ___.",
+    "options": [
+      "Vitamin C; aspirin",
+      "Vinegar; cola",
+      "Grapes; apples",
+      "Aspirin; Vitamin C"
+    ],
+    "answerIndex": 3,
+    "reason": "Do You Know p. 99: Aspirin = acetylsalicylic acid; Vitamin C = ascorbic acid."
+  },
+  {
+    "id": "c8_science_ch7_8_q106",
+    "qNum": 106,
+    "question": "Which alkali is used as an antacid to neutralise excess stomach acid and cure indigestion?",
+    "options": [
+      "Potassium hydroxide (KOH)",
+      "Ammonium hydroxide (NH₄OH)",
+      "Magnesium hydroxide (Mg(OH)₂)",
+      "Sodium hydroxide (NaOH)"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 99 & p. 102: Magnesium hydroxide (milk of magnesia) is used as an antacid."
+  },
+  {
+    "id": "c8_science_ch7_8_q107",
+    "qNum": 107,
+    "question": "Which alkali is used in oven cleaners as a degreasing agent because it converts oil and grease into soluble soaps?",
+    "options": [
+      "Ammonium hydroxide (NH₄OH)",
+      "Sodium hydroxide (NaOH)",
+      "Calcium hydroxide (Ca(OH)₂)",
+      "Magnesium hydroxide (Mg(OH)₂)"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 99: NaOH converts oil and grease into soluble soaps that wash away easily."
+  },
+  {
+    "id": "c8_science_ch7_8_q108",
+    "qNum": 108,
+    "question": "Which alkali is used in the manufacture of bleaching powder and to neutralise soil acidity?",
+    "options": [
+      "Calcium hydroxide",
+      "Sodium hydroxide",
+      "Ammonium hydroxide",
+      "Magnesium hydroxide"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 99: Calcium hydroxide, Ca(OH)₂, is used to make bleaching powder and neutralise acidic soil."
+  },
+  {
+    "id": "c8_science_ch7_8_q109",
+    "qNum": 109,
+    "question": "Ammonium hydroxide (NH₄OH) is commonly used in:",
+    "options": [
+      "Making glass and cement",
+      "Gunpowder and explosives",
+      "Car batteries and pickles",
+      "Home cleaning fluids and making fertilizers"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 99: NH₄OH is used in home cleaning fluids and making fertilizers."
+  },
+  {
+    "id": "c8_science_ch7_8_q110",
+    "qNum": 110,
+    "question": "In the human body, sodium chloride (NaCl) is essential for muscle contraction, conduction of nerve impulses, and is converted into in the stomach. ___",
+    "options": [
+      "Carbonic acid",
+      "Sulphuric acid",
+      "Hydrochloric acid",
+      "Nitric acid"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 100: NaCl is converted into HCl in our stomach and aids muscle contraction and nerve impulses."
+  },
+  {
+    "id": "c8_science_ch7_8_q111",
+    "qNum": 111,
+    "question": "Calcium carbonate (marble, limestone) is widely used for making:",
+    "options": [
+      "Gunpowder and medicines",
+      "Decorative stones, lime, and cement",
+      "Soaps and oven cleaners",
+      "Baking soda and glass"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 100: CaCO₃ is used for decorative stones, lime, and cement."
+  },
+  {
+    "id": "c8_science_ch7_8_q112",
+    "qNum": 112,
+    "question": "Which salt is used both as a fertilizer and in making gunpowder?",
+    "options": [
+      "Potassium nitrate",
+      "Sodium carbonate",
+      "Calcium carbonate",
+      "Sodium chloride"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 100: Potassium nitrate (KNO₃) is used as a fertilizer and in making gunpowder."
+  },
+  {
+    "id": "c8_science_ch7_8_q113",
+    "qNum": 113,
+    "question": "Why is sodium hydroxide (NaOH) NOT used as an antacid even though it is an alkali?",
+    "options": [
+      "It is insoluble in water",
+      "It is an acid",
+      "It does not react with HCl",
+      "It is a very corrosive strong alkali"
+    ],
+    "answerIndex": 3,
+    "reason": "NaOH is very corrosive (p. 101); mild Mg(OH)₂ is safely used as an antacid (pp. 99, 102)."
+  },
+  {
+    "id": "c8_science_ch7_8_q114",
+    "qNum": 114,
+    "question": "Sodium carbonate (washing soda) is used in:",
+    "options": [
+      "Making gunpowder and cement",
+      "Curing stomach indigestion",
+      "Cleaning, water softening, and making glass",
+      "Bleaching powder manufacture"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 100: Sodium carbonate (washing soda) is used in cleaning, water softening, and making glass."
+  },
+  {
+    "id": "c8_science_ch7_8_q115",
+    "qNum": 115,
+    "question": "Which two ammonium salts are specifically listed on p. 100 as fertilizers?",
+    "options": [
+      "Ammonium hydroxide and ammonium oxide",
+      "Ammonium nitrate and ammonium sulphate",
+      "Ammonium phosphate and ammonium iodide",
+      "Ammonium chloride and ammonium carbonate"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 100: Ammonium nitrate and ammonium sulphate are used as fertilizers."
+  },
+  {
+    "id": "c8_science_ch7_8_q116",
+    "qNum": 116,
+    "question": "Besides oven cleaners, sodium hydroxide (NaOH) is used in making:",
+    "options": [
+      "Soaps, paper pulp, medicines, and petroleum refining",
+      "Bleaching powder and gunpowder",
+      "Cement, lime, and marble",
+      "Fizzy drinks and sauces"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 99: NaOH is used in soaps, paper pulp, medicines, and petroleum refining."
+  },
+  {
+    "id": "c8_science_ch7_8_q117",
+    "qNum": 117,
+    "question": "In industry, sodium chloride (NaCl) is a raw material used to manufacture all of the following EXCEPT:",
+    "options": [
+      "Sodium hydroxide",
+      "Baking soda",
+      "Washing soda and soda ash",
+      "Potassium nitrate"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 100: NaCl is used to manufacture NaOH, baking soda, washing soda, and soda ash (not KNO₃)."
+  },
+  {
+    "id": "c8_science_ch7_8_q118",
+    "qNum": 118,
+    "question": "Marble and limestone are natural forms of which salt?",
+    "options": [
+      "Potassium nitrate",
+      "Sodium chloride",
+      "Calcium carbonate",
+      "Sodium carbonate"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 100: Calcium carbonate (marble, limestone)."
+  },
+  {
+    "id": "c8_science_ch7_8_q119",
+    "qNum": 119,
+    "question": "Washing soda is the common name of which salt?",
+    "options": [
+      "Calcium carbonate",
+      "Sodium carbonate",
+      "Sodium chloride",
+      "Sodium bicarbonate"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 100: Sodium carbonate (washing soda)."
+  },
+  {
+    "id": "c8_science_ch7_8_q120",
+    "qNum": 120,
+    "question": "A farmer's soil has become too acidic for crops. Which alkali from Unit 7 should be added to neutralise soil acidity?",
+    "options": [
+      "Calcium hydroxide",
+      "Hydrochloric acid",
+      "Potassium nitrate",
+      "Sodium chloride"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 99: Calcium hydroxide is used to neutralise soil acidity."
+  },
+  {
+    "id": "c8_science_ch7_8_q121",
+    "qNum": 121,
+    "question": "How can a student find out when the pH of a mixture of HCl and NaOH has reached exactly 7?",
+    "options": [
+      "By weighing the beaker",
+      "By freezing the mixture",
+      "By tasting the solution",
+      "By using pH paper / universal indicator (or an indicator like phenolphthalein/litmus)"
+    ],
+    "answerIndex": 3,
+    "reason": "Indicators and pH paper change colour at specific pH values to show neutralisation at pH 7 (pp. 100, 103, 106)."
+  },
+  {
+    "id": "c8_science_ch7_8_q122",
+    "qNum": 122,
+    "question": "Chemical substances that change colour when added to an acidic or alkaline solution are called:",
+    "options": [
+      "Catalysts",
+      "Electrolytes",
+      "Indicators",
+      "Antacids"
+    ],
+    "answerIndex": 2,
+    "reason": "pp. 96, 100, 105: Indicators change colour in acids and alkalies."
+  },
+  {
+    "id": "c8_science_ch7_8_q123",
+    "qNum": 123,
+    "question": "What colour does methyl orange show in an acid and in an alkali, respectively?",
+    "options": [
+      "Blue in acid; red in alkali",
+      "Red in acid; yellow in alkali",
+      "Yellow in acid; red in alkali",
+      "Colourless in acid; pink in alkali"
+    ],
+    "answerIndex": 1,
+    "reason": "Table p. 100: Methyl orange is Red in acid and Yellow in alkali."
+  },
+  {
+    "id": "c8_science_ch7_8_q124",
+    "qNum": 124,
+    "question": "What colour does phenolphthalein show in an alkali and in an acid, respectively?",
+    "options": [
+      "Pink in alkali; colourless in acid",
+      "Yellow in alkali; red in acid",
+      "Blue in alkali; red in acid",
+      "Colourless in alkali; pink in acid"
+    ],
+    "answerIndex": 0,
+    "reason": "Table & Do You Know p. 100: Phenolphthalein is pink in alkali and colourless in acid."
+  },
+  {
+    "id": "c8_science_ch7_8_q125",
+    "qNum": 125,
+    "question": "What colour does litmus show in an acid and in an alkali, respectively?",
+    "options": [
+      "Colourless in acid; blue in alkali",
+      "Blue in acid; red in alkali",
+      "Yellow in acid; pink in alkali",
+      "Red in acid; blue in alkali"
+    ],
+    "answerIndex": 3,
+    "reason": "Table p. 100: Litmus is Red in acid and Blue in alkali."
+  },
+  {
+    "id": "c8_science_ch7_8_q126",
+    "qNum": 126,
+    "question": "Over what specific pH range does litmus change colour from red to blue according to page 103?",
+    "options": [
+      "pH 1.0 to 3.0",
+      "pH 7.0 to 14.0",
+      "pH 4.5 to 8.32",
+      "pH 0 to 14"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 103: Litmus has a range of pH 4.5 to 8.32 and changes colour from red to blue."
+  },
+  {
+    "id": "c8_science_ch7_8_q127",
+    "qNum": 127,
+    "question": "Phenolphthalein is added to a colourless liquid and the liquid immediately turns pink. The liquid is:",
+    "options": [
+      "Distilled water",
+      "An alkali",
+      "A neutral sugar solution",
+      "An acid"
+    ],
+    "answerIndex": 1,
+    "reason": "Phenolphthalein turns pink only in an alkaline solution (p. 100)."
+  },
+  {
+    "id": "c8_science_ch7_8_q128",
+    "qNum": 128,
+    "question": "A few drops of methyl orange are added to dilute HCl. What colour appears?",
+    "options": [
+      "Red",
+      "Colourless",
+      "Yellow",
+      "Blue"
+    ],
+    "answerIndex": 0,
+    "reason": "Methyl orange turns red in acidic solutions (p. 100)."
+  },
+  {
+    "id": "c8_science_ch7_8_q129",
+    "qNum": 129,
+    "question": "A few drops of methyl orange are added to potassium hydroxide (KOH) solution. What colour appears?",
+    "options": [
+      "Red",
+      "Pink",
+      "Colourless",
+      "Yellow"
+    ],
+    "answerIndex": 3,
+    "reason": "Methyl orange turns yellow in alkaline solutions (p. 100)."
+  },
+  {
+    "id": "c8_science_ch7_8_q130",
+    "qNum": 130,
+    "question": "Which indicator is specifically noted on page 100 as being used to indicate the end point of a neutralisation reaction?",
+    "options": [
+      "Iodine solution",
+      "Copper sulphate",
+      "Phenolphthalein",
+      "Cobalt chloride"
+    ],
+    "answerIndex": 2,
+    "reason": "Do You Know p. 100: Phenolphthalein is used to indicate the end point of a neutralisation reaction."
+  },
+  {
+    "id": "c8_science_ch7_8_q131",
+    "qNum": 131,
+    "question": "What is pH paper (Universal indicator) made of?",
+    "options": [
+      "Pure hydrochloric acid",
+      "A mixture of different indicators",
+      "A single dye only",
+      "Pure sodium hydroxide"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 103: pH paper or Universal indicator contains a mixture of different indicators."
+  },
+  {
+    "id": "c8_science_ch7_8_q132",
+    "qNum": 132,
+    "question": "Which is described on page 96 as the most common indicator used to detect an acid or an alkali?",
+    "options": [
+      "Litmus",
+      "Phenolphthalein",
+      "Methyl orange",
+      "Turmeric"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 96: 'The most common indicator is litmus.'"
+  },
+  {
+    "id": "c8_science_ch7_8_q133",
+    "qNum": 133,
+    "question": "Which indicator-to-acid-colour pair is CORRECT?",
+    "options": [
+      "Methyl orange — Yellow",
+      "Phenolphthalein — Pink",
+      "Litmus — Blue",
+      "Phenolphthalein — Colourless"
+    ],
+    "answerIndex": 3,
+    "reason": "In acids: Litmus = Red, Methyl orange = Red, Phenolphthalein = Colourless (p. 100)."
+  },
+  {
+    "id": "c8_science_ch7_8_q134",
+    "qNum": 134,
+    "question": "Which indicator-to-alkali-colour pair is INCORRECT?",
+    "options": [
+      "Phenolphthalein — Pink",
+      "Litmus — Blue",
+      "Methyl orange — Red",
+      "Methyl orange — Yellow"
+    ],
+    "answerIndex": 2,
+    "reason": "Methyl orange is yellow in alkali and red in acid (p. 100)."
+  },
+  {
+    "id": "c8_science_ch7_8_q135",
+    "qNum": 135,
+    "question": "If phenolphthalein remains colourless when added to lemon juice, this confirms that lemon juice is:",
+    "options": [
+      "Alkaline",
+      "Acidic (not alkaline)",
+      "A strong alkali",
+      "Soap solution"
+    ],
+    "answerIndex": 1,
+    "reason": "Phenolphthalein is colourless in acids (p. 100)."
+  },
+  {
+    "id": "c8_science_ch7_8_q136",
+    "qNum": 136,
+    "question": "Acids react with carbonates to liberate",
+    "options": [
+      "hydrogen.",
+      "oxygen.",
+      "carbon dioxide.",
+      "ammonia."
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q10: Acids react with carbonates to produce salt, water, and carbon dioxide gas (p. 106)."
+  },
+  {
+    "id": "c8_science_ch7_8_q137",
+    "qNum": 137,
+    "question": "What are the two products of the neutralisation reaction between potassium hydroxide (KOH) and hydrochloric acid (HCl)?",
+    "options": [
+      "NaCl and H₂O",
+      "KOH and Cl₂",
+      "K₂O and H₂",
+      "KCl and H₂O"
+    ],
+    "answerIndex": 3,
+    "reason": "Inline Q p. 101: KOH + HCl → KCl + H₂O (potassium chloride and water)."
+  },
+  {
+    "id": "c8_science_ch7_8_q138",
+    "qNum": 138,
+    "question": "Which acid and base would you react to prepare potassium chloride (KCl)?",
+    "options": [
+      "Sulphuric acid and potassium hydroxide",
+      "Nitric acid and sodium hydroxide",
+      "Hydrochloric acid and potassium hydroxide",
+      "Hydrochloric acid and sodium hydroxide"
+    ],
+    "answerIndex": 2,
+    "reason": "Ex. B(d) p. 106: HCl + KOH → KCl + H₂O."
+  },
+  {
+    "id": "c8_science_ch7_8_q139",
+    "qNum": 139,
+    "question": "When HCl is added to NaOH until pH reaches 7, what products are in the beaker, and what happens to pH if excess HCl is then added?",
+    "options": [
+      "NaCl and H₂O; pH drops below 7 (becomes acidic)",
+      "Cl₂ and Na; pH stays at 7",
+      "Only water; pH rises above 7",
+      "NaOH and H₂; pH rises to 14"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. D Q1 (p. 106): At pH 7 the products are NaCl and H₂O; adding excess HCl lowers pH below 7."
+  },
+  {
+    "id": "c8_science_ch7_8_q140",
+    "qNum": 140,
+    "question": "Two substances react in a beaker, the temperature rises from 25°C to 50°C, and the pH changes to 7. This reaction is:",
+    "options": [
+      "Exothermic neutralisation between an acid and an alkali",
+      "Endothermic combustion",
+      "Endothermic decomposition",
+      "Physical melting"
+    ],
+    "answerIndex": 0,
+    "reason": "Ex. D Q2 (p. 106): Temperature rise (25°C → 50°C) shows an exothermic reaction; pH 7 shows neutralisation forming salt and water."
+  },
+  {
+    "id": "c8_science_ch7_8_q141",
+    "qNum": 141,
+    "question": "A chemical reaction between an acid and an alkali that produces salt and water is called:",
+    "options": [
+      "Combustion",
+      "Decomposition",
+      "Sublimation",
+      "Neutralisation"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 100 & p. 105 KP: Acid + Alkali → Salt + Water is neutralisation."
+  },
+  {
+    "id": "c8_science_ch7_8_q142",
+    "qNum": 142,
+    "question": "In Activity 7.3 (acid-base titration), how is the end point of neutralisation recognised?",
+    "options": [
+      "The beaker freezes",
+      "A black precipitate forms",
+      "The pink colour of phenolphthalein in NaOH just disappears",
+      "The solution turns bright blue"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 7.3 (p. 101): Adding HCl drop by drop until the pink colour just disappears marks the end point."
+  },
+  {
+    "id": "c8_science_ch7_8_q143",
+    "qNum": 143,
+    "question": "In Activity 7.3 (Fig. 7.5), which instrument is filled with HCl solution up to the zero mark and clamped vertically?",
+    "options": [
+      "Thermometer",
+      "Burette",
+      "Pipette",
+      "Conical flask"
+    ],
+    "answerIndex": 1,
+    "reason": "Activity 7.3 (p. 101): Burette is mounted vertically on the burette stand and filled with HCl up to the zero mark."
+  },
+  {
+    "id": "c8_science_ch7_8_q144",
+    "qNum": 144,
+    "question": "When hydrochloric acid reacts with calcium carbonate, which gas is liberated?",
+    "options": [
+      "Carbon dioxide (CO₂)",
+      "Hydrogen (H₂)",
+      "Oxygen (O₂)",
+      "Nitrogen (N₂)"
+    ],
+    "answerIndex": 0,
+    "reason": "Acids + carbonates → salt + water + CO₂ (p. 106 Ex. A Q10)."
+  },
+  {
+    "id": "c8_science_ch7_8_q145",
+    "qNum": 145,
+    "question": "In Activity 7.3, what volume of NaOH solution is transferred into the conical flask using a pipette?",
+    "options": [
+      "10 cm³",
+      "100 cm³",
+      "5 cm³",
+      "25 cm³"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 7.3 (p. 101): Transfer 25 cm³ of NaOH solution into the conical flask with a pipette."
+  },
+  {
+    "id": "c8_science_ch7_8_q146",
+    "qNum": 146,
+    "question": "When the pH of an HCl + NaOH mixture reaches exactly 7, the mixture is:",
+    "options": [
+      "Strongly alkaline",
+      "Strongly acidic",
+      "Neutral",
+      "Weakly alkaline"
+    ],
+    "answerIndex": 2,
+    "reason": "pH 7 indicates a neutral solution (pp. 103, 106)."
+  },
+  {
+    "id": "c8_science_ch7_8_q147",
+    "qNum": 147,
+    "question": "During neutralisation in a beaker, the temperature rises from 25°C to 50°C. Why is this reaction exothermic?",
+    "options": [
+      "Heat is absorbed from the surroundings",
+      "Heat is released to the solution, raising its temperature by 25°C",
+      "No energy change occurs",
+      "Water freezes"
+    ],
+    "answerIndex": 1,
+    "reason": "Temperature increase shows heat is evolved/released (exothermic) (p. 106)."
+  },
+  {
+    "id": "c8_science_ch7_8_q148",
+    "qNum": 148,
+    "question": "Why does Activity 7.3 state 'To be demonstrated by the teacher only'?",
+    "options": [
+      "Sodium hydroxide is very corrosive",
+      "Water boils during titration",
+      "Glass burettes cannot hold liquids",
+      "Phenolphthalein is explosive"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 101: 'To be demonstrated by the teacher only because sodium hydroxide is very corrosive.'"
+  },
+  {
+    "id": "c8_science_ch7_8_q149",
+    "qNum": 149,
+    "question": "Which balanced chemical equation represents the neutralisation of hydrochloric acid by sodium hydroxide?",
+    "options": [
+      "HCl + 2NaOH → Na₂Cl + H₂O",
+      "HCl + NaOH → NaH + ClOH",
+      "2HCl + NaOH → NaCl₂ + H₂O",
+      "HCl + NaOH → NaCl + H₂O"
+    ],
+    "answerIndex": 3,
+    "reason": "pp. 100–101: HCl(aq) + NaOH(aq) → NaCl + H₂O."
+  },
+  {
+    "id": "c8_science_ch7_8_q150",
+    "qNum": 150,
+    "question": "Why is the conical flask shaken constantly while adding HCl drop by drop during titration?",
+    "options": [
+      "To freeze the solution",
+      "To evaporate the water",
+      "To mix the acid and alkali thoroughly so neutralisation completes evenly",
+      "To change HCl into H₂SO₄"
+    ],
+    "answerIndex": 2,
+    "reason": "Constant shaking ensures complete mixing until the exact end point (p. 101)."
+  },
+  {
+    "id": "c8_science_ch7_8_q151",
+    "qNum": 151,
+    "question": "When an ant or a bee stings you, it injects",
+    "options": [
+      "an alkali.",
+      "an acid.",
+      "a salt.",
+      "water."
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q8: An ant or bee sting injects an acid under the skin (pp. 102, 106)."
+  },
+  {
+    "id": "c8_science_ch7_8_q152",
+    "qNum": 152,
+    "question": "Why can you NOT neutralise the effects of a wasp sting with calcium hydroxide?",
+    "options": [
+      "Wasp sting injects salt",
+      "Both wasp sting and calcium hydroxide are alkalies, so they cannot neutralise each other",
+      "Wasp sting is neutral",
+      "Calcium hydroxide is a strong acid"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. B(a) & p. 102: A wasp sting injects an alkali; it must be neutralised with an acid like vinegar, not another alkali."
+  },
+  {
+    "id": "c8_science_ch7_8_q153",
+    "qNum": 153,
+    "question": "Why can you neutralise a bee sting with calcium hydroxide or baking soda?",
+    "options": [
+      "Bee sting injects an alkali",
+      "Baking soda is a strong acid",
+      "Calcium hydroxide is neutral",
+      "Bee sting injects an acid, which is neutralised by a base/alkali like baking soda or calcium hydroxide"
+    ],
+    "answerIndex": 3,
+    "reason": "Ex. B(b) & p. 102: Bee sting injects acid, so rubbing baking soda or Ca(OH)₂ neutralises it."
+  },
+  {
+    "id": "c8_science_ch7_8_q154",
+    "qNum": 154,
+    "question": "Why are toothpastes made slightly alkaline?",
+    "options": [
+      "To dissolve tooth enamel",
+      "To produce sulphur dioxide",
+      "To neutralise the acid produced by bacteria decaying food particles on teeth and prevent tooth decay",
+      "To make teeth taste sour"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 102 & Ex. B(e): Bacteria produce acid from food particles; alkaline toothpaste neutralises it."
+  },
+  {
+    "id": "c8_science_ch7_8_q155",
+    "qNum": 155,
+    "question": "Excess hydrochloric acid in the stomach causes a burning sensation called indigestion. Which substance gives relief by neutralising it?",
+    "options": [
+      "Sulphuric acid",
+      "Milk of magnesia (magnesium hydroxide)",
+      "Vinegar",
+      "Lemon juice"
+    ],
+    "answerIndex": 1,
+    "reason": "pp. 101–102: Antacids contain alkalies like magnesium hydroxide (milk of magnesia) to neutralise excess stomach HCl."
+  },
+  {
+    "id": "c8_science_ch7_8_q156",
+    "qNum": 156,
+    "question": "A wasp sting injects an alkali into the skin. Which household substance should be rubbed on it to neutralise the sting?",
+    "options": [
+      "Vinegar (an acid)",
+      "Baking soda",
+      "Calcium hydroxide",
+      "Soap"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 102: Wasp sting injects an alkali; rub an acid like vinegar on it."
+  },
+  {
+    "id": "c8_science_ch7_8_q157",
+    "qNum": 157,
+    "question": "Power stations and industries emit harmful acidic gases (SO₂ and NO₂). Which alkali is used to treat and neutralise these gases?",
+    "options": [
+      "Sodium chloride (NaCl)",
+      "Acetic acid (CH₃COOH)",
+      "Hydrochloric acid (HCl)",
+      "Calcium oxide (CaO)"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 102: Acidic industrial gases (SO₂, NO₂) are treated with calcium oxide (CaO) to neutralise them."
+  },
+  {
+    "id": "c8_science_ch7_8_q158",
+    "qNum": 158,
+    "question": "How does a wasp sting differ chemically from a bee or ant sting?",
+    "options": [
+      "Both inject normal salts",
+      "Wasp sting is acidic; bee sting is alkaline",
+      "Wasp sting injects an alkali; bee/ant sting injects an acid",
+      "Both inject pure water"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 102: Wasp = alkali (neutralise with vinegar); Ant/Bee = acid (neutralise with baking soda/Ca(OH)₂)."
+  },
+  {
+    "id": "c8_science_ch7_8_q159",
+    "qNum": 159,
+    "question": "A child is stung by a wasp in the garden. Which treatment follows the neutralisation principle on page 102?",
+    "options": [
+      "Apply baking soda",
+      "Apply vinegar",
+      "Apply slaked lime",
+      "Apply caustic soda"
+    ],
+    "answerIndex": 1,
+    "reason": "Vinegar (acid) neutralises the alkaline wasp sting (p. 102)."
+  },
+  {
+    "id": "c8_science_ch7_8_q160",
+    "qNum": 160,
+    "question": "What causes tooth decay according to page 102?",
+    "options": [
+      "Acid produced when bacteria decay food particles on teeth",
+      "Drinking neutral water",
+      "Calcium oxide in air",
+      "Alkaline toothpaste"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 102: Bacteria decay food particles in teeth and produce acid causing tooth decay."
+  },
+  {
+    "id": "c8_science_ch7_8_q161",
+    "qNum": 161,
+    "question": "Which two acidic gases are specifically mentioned on page 102 as emissions from power stations and industries?",
+    "options": [
+      "Methane and neon",
+      "Oxygen and nitrogen",
+      "Hydrogen and helium",
+      "Sulphur dioxide and nitrogen dioxide"
+    ],
+    "answerIndex": 3,
+    "reason": "p. 102: Power stations and industries emit acidic gases such as sulphur dioxide and nitrogen dioxide."
+  },
+  {
+    "id": "c8_science_ch7_8_q162",
+    "qNum": 162,
+    "question": "Compounds taken to neutralise excess acid in the stomach during indigestion are called:",
+    "options": [
+      "Indicators",
+      "Electrolytes",
+      "Antacids",
+      "Organic acids"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 105 KP: Antacids neutralise excess stomach acid during indigestion."
+  },
+  {
+    "id": "c8_science_ch7_8_q163",
+    "qNum": 163,
+    "question": "Which daily-life problem is INCORRECTLY paired with its neutralising substance?",
+    "options": [
+      "Wasp sting — Vinegar",
+      "Bee sting — Vinegar",
+      "Ant sting — Baking soda",
+      "Indigestion — Milk of magnesia"
+    ],
+    "answerIndex": 1,
+    "reason": "Bee sting injects acid and needs a base (baking soda or Ca(OH)₂), not vinegar (p. 102)."
+  },
+  {
+    "id": "c8_science_ch7_8_q164",
+    "qNum": 164,
+    "question": "Which acid in our stomach causes indigestion when produced in excess?",
+    "options": [
+      "Hydrochloric acid",
+      "Citric acid",
+      "Acetic acid",
+      "Formic acid"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 101: Excess hydrochloric acid causes burning in the stomach called indigestion."
+  },
+  {
+    "id": "c8_science_ch7_8_q165",
+    "qNum": 165,
+    "question": "Brushing teeth with toothpaste prevents tooth decay through which type of chemical reaction?",
+    "options": [
+      "Decomposition",
+      "Combustion",
+      "Rusting",
+      "Neutralisation"
+    ],
+    "answerIndex": 3,
+    "reason": "Alkaline toothpaste neutralises bacterial acid in the mouth (p. 102)."
+  },
+  {
+    "id": "c8_science_ch7_8_q166",
+    "qNum": 166,
+    "question": "Which of the following pH value denotes acid?",
+    "options": [
+      "11",
+      "8",
+      "3",
+      "7"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q1: Acids have pH less than 7, so pH 3 denotes an acid (pp. 103, 105)."
+  },
+  {
+    "id": "c8_science_ch7_8_q167",
+    "qNum": 167,
+    "question": "A solution is strongly acidic, if its pH is:",
+    "options": [
+      "greater than 7",
+      "7",
+      "1",
+      "14"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q3: Strong acids have pH 0 to 1 (pp. 104–105)."
+  },
+  {
+    "id": "c8_science_ch7_8_q168",
+    "qNum": 168,
+    "question": "In Activity 7.4, dipping pH paper into sugar solution or distilled water marks which value on the pH scale?",
+    "options": [
+      "7",
+      "0 to 1",
+      "4",
+      "14"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 7.4 Conclusion (p. 104): Sugar solution and distilled water are neutral and mark the middle of the pH scale at 7."
+  },
+  {
+    "id": "c8_science_ch7_8_q169",
+    "qNum": 169,
+    "question": "Among (i) Milk of magnesia, (ii) Drain cleaner, and (iii) Vinegar, which solutions have a pH MORE than 7?",
+    "options": [
+      "Milk of magnesia and Vinegar",
+      "Milk of magnesia and Drain cleaner",
+      "All three",
+      "Vinegar only"
+    ],
+    "answerIndex": 1,
+    "reason": "Ex. B(f) (p. 106): Milk of magnesia (alkali) and drain cleaner (pH 14) have pH > 7; vinegar is acidic (pH ~3)."
+  },
+  {
+    "id": "c8_science_ch7_8_q170",
+    "qNum": 170,
+    "question": "A numerical scale running from 0 to 14 that indicates how acidic or alkaline an aqueous solution is called the:",
+    "options": [
+      "Mohs scale",
+      "Richter scale",
+      "pH scale",
+      "Celsius scale"
+    ],
+    "answerIndex": 2,
+    "reason": "p. 103: The pH scale runs from 0 to 14 and measures acidity or alkalinity."
+  },
+  {
+    "id": "c8_science_ch7_8_q171",
+    "qNum": 171,
+    "question": "On the pH scale, acids, neutral substances, and alkalies have pH values of:",
+    "options": [
+      "Acids > 7; Neutral = 7; Alkalies < 7",
+      "Acids < 7; Neutral = 7; Alkalies > 7",
+      "Acids = 0 only; Neutral = 5; Alkalies = 10",
+      "Acids < 5; Neutral = 8; Alkalies > 12"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 103 & p. 105 KP: Acids < 7, Neutral = 7, Alkalies > 7."
+  },
+  {
+    "id": "c8_science_ch7_8_q172",
+    "qNum": 172,
+    "question": "According to Activity 7.4, a solution of a strong alkali (such as NaOH or KOH) marks which end of the pH scale?",
+    "options": [
+      "14",
+      "7",
+      "10",
+      "0 to 1"
+    ],
+    "answerIndex": 0,
+    "reason": "p. 104 Conclusion: Strong alkalies mark the end of the pH scale at 14."
+  },
+  {
+    "id": "c8_science_ch7_8_q173",
+    "qNum": 173,
+    "question": "Which of the following pH values denotes an alkaline solution?",
+    "options": [
+      "7",
+      "2",
+      "5",
+      "11"
+    ],
+    "answerIndex": 3,
+    "reason": "Alkalies have pH greater than 7, so pH 11 is alkaline (p. 103)."
+  },
+  {
+    "id": "c8_science_ch7_8_q174",
+    "qNum": 174,
+    "question": "Between two acidic solutions of pH 1 and pH 6, which one is stronger?",
+    "options": [
+      "pH 6 is stronger",
+      "Both have equal strength",
+      "pH 1 is stronger",
+      "Neither is acidic"
+    ],
+    "answerIndex": 2,
+    "reason": "Lower pH (closer to 0–1) indicates a stronger acid (pp. 103– 104)."
+  },
+  {
+    "id": "c8_science_ch7_8_q175",
+    "qNum": 175,
+    "question": "In Activity 7.4, HCl and H₂SO₄ solutions produce a pH paper colour corresponding to:",
+    "options": [
+      "9 to 10",
+      "0 to 1",
+      "13 to 14",
+      "6 to 7"
+    ],
+    "answerIndex": 1,
+    "reason": "p. 104 Conclusion: Strong acids (HCl, H₂SO₄) mark the start of the pH scale at 0 to 1."
+  },
+  {
+    "id": "c8_science_ch7_8_q176",
+    "qNum": 176,
+    "question": "Which substance in Figure 7.13 has the HIGHEST pH value (14)?",
+    "options": [
+      "Drain cleaner",
+      "Tomato",
+      "Soap",
+      "Ammonia"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 7.13 (p. 103): Drain cleaner is at pH 14 (highest on the scale)."
+  },
+  {
+    "id": "c8_science_ch7_8_q177",
+    "qNum": 177,
+    "question": "Which substance in Figure 7.13 has the LOWEST pH value (0)?",
+    "options": [
+      "Lemon",
+      "Vinegar",
+      "Milk",
+      "Hydrochloric acid"
+    ],
+    "answerIndex": 3,
+    "reason": "Fig. 7.13 (p. 103): Hydrochloric acid is at pH 0 (lowest on the scale)."
+  },
+  {
+    "id": "c8_science_ch7_8_q178",
+    "qNum": 178,
+    "question": "According to Figure 7.13, which common drink/food has a pH around 6 (slightly acidic)?",
+    "options": [
+      "Baking soda",
+      "Ammonia",
+      "Milk",
+      "Drain cleaner"
+    ],
+    "answerIndex": 2,
+    "reason": "Fig. 7.13 (p. 103): Milk sits at pH 6."
+  },
+  {
+    "id": "c8_science_ch7_8_q179",
+    "qNum": 179,
+    "question": "According to Figure 7.13, human blood has a pH just slightly above 7, making it:",
+    "options": [
+      "pH 2",
+      "Slightly alkaline",
+      "Strongly acidic",
+      "Strongly alkaline (pH 14)"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 7.13 (p. 103): Blood lies just above 7 (slightly alkaline)."
+  },
+  {
+    "id": "c8_science_ch7_8_q180",
+    "qNum": 180,
+    "question": "Which sequence correctly orders substances from MOST acidic to MOST alkaline based on Figure 7.13?",
+    "options": [
+      "HCl → Lemon → Water → Soap → Drain cleaner",
+      "Drain cleaner → Water → Lemon → HCl",
+      "Water → HCl → Soap → Drain cleaner",
+      "Soap → Water → Lemon → HCl"
+    ],
+    "answerIndex": 0,
+    "reason": "Fig. 7.13 (p. 103): HCl (0) < Lemon (2) < Water (7) < Soap (10) < Drain cleaner (14)."
+  },
+  {
+    "id": "c8_science_ch7_8_q181",
+    "qNum": 181,
+    "question": "Which two things are needed to fully describe a force?",
+    "options": [
+      "Area and depth",
+      "Speed and time",
+      "Mass and volume",
+      "Strength and direction"
+    ],
+    "answerIndex": 3,
+    "reason": "A force requires both strength (magnitude) and direction to be completely described (p. 108; ETEA PST Peshawar 2025)."
+  },
+  {
+    "id": "c8_science_ch7_8_q182",
+    "qNum": 182,
+    "question": "The strength of a force is represented by its:",
+    "options": [
+      "Surface area",
+      "Density",
+      "Magnitude",
+      "Volume"
+    ],
+    "answerIndex": 2,
+    "reason": "The strength or size of a force is called its magnitude (p. 108; ETEA PET Ex-FATA 2021)."
+  },
+  {
+    "id": "c8_science_ch7_8_q183",
+    "qNum": 183,
+    "question": "The SI unit of force is:",
+    "options": [
+      "Pascal (Pa)",
+      "Newton (N)",
+      "Kilogram (kg)",
+      "Joule (J)"
+    ],
+    "answerIndex": 1,
+    "reason": "Force is measured in the SI unit newton, symbolized by N (p. 108)."
+  },
+  {
+    "id": "c8_science_ch7_8_q184",
+    "qNum": 184,
+    "question": "A force is defined as a exerted on an object. ______",
+    "options": [
+      "Push or pull",
+      "Area or volume",
+      "Heat or light",
+      "Mass or weight"
+    ],
+    "answerIndex": 0,
+    "reason": "Key Point 1 defines force as a push or pull exerted on an object (p. 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q185",
+    "qNum": 185,
+    "question": "In a standard force diagram, the object on which forces act is reduced to a ______ with arrows pointing away from it.",
+    "options": [
+      "Double line",
+      "Triangle",
+      "Square",
+      "Dot"
+    ],
+    "answerIndex": 3,
+    "reason": "In force diagrams, the object is represented as a dot and force arrows point away from it in the direction of each force (p. 108)."
+  },
+  {
+    "id": "c8_science_ch7_8_q186",
+    "qNum": 186,
+    "question": "In a force diagram, what does the length of an arrow represent?",
+    "options": [
+      "The mass of the object",
+      "The density of the fluid",
+      "The strength (magnitude) of the force",
+      "The temperature of the surface"
+    ],
+    "answerIndex": 2,
+    "reason": "A longer arrow indicates a stronger force, while the arrowhead shows its direction (p. 108)."
+  },
+  {
+    "id": "c8_science_ch7_8_q187",
+    "qNum": 187,
+    "question": "In a force diagram, the direction in which the arrow points indicates:",
+    "options": [
+      "The area of contact",
+      "The direction of the force",
+      "The atmospheric pressure",
+      "The mass of the object"
+    ],
+    "answerIndex": 1,
+    "reason": "Each arrow points in the exact direction in which that force acts on the object (p. 108)."
+  },
+  {
+    "id": "c8_science_ch7_8_q188",
+    "qNum": 188,
+    "question": "Opening a drawer towards yourself and kicking a ball away from you are examples of, respectively:",
+    "options": [
+      "Pull and push",
+      "Buoyancy and friction",
+      "Push and pull",
+      "Pressure and density"
+    ],
+    "answerIndex": 0,
+    "reason": "Pulling a drawer moves it towards you (pull), while kicking a ball drives it away (push) (p. 108 Fig. 8.1)."
+  },
+  {
+    "id": "c8_science_ch7_8_q189",
+    "qNum": 189,
+    "question": "Which of the following is NOT an effect that a force can produce on an object?",
+    "options": [
+      "Speeding it up",
+      "Slowing it down",
+      "Changing its direction of motion",
+      "Changing its atomic number"
+    ],
+    "answerIndex": 3,
+    "reason": "A force can speed up, slow down, or change the direction of an object, not its atomic number (pp. 108, 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q190",
+    "qNum": 190,
+    "question": "When a book rests on a flat table, which two vertical forces act on the book?",
+    "options": [
+      "Horizontal push and air pressure only",
+      "Magnetic force and nuclear force",
+      "Downward weight and upward reaction force of the table",
+      "Upward weight and downward friction"
+    ],
+    "answerIndex": 2,
+    "reason": "Gravity pulls the book downward (weight) while the table exerts an equal upward reaction force (p. 109 Fig. 8.2)."
+  },
+  {
+    "id": "c8_science_ch7_8_q191",
+    "qNum": 191,
+    "question": "Can several forces act on the same object at the same time?",
+    "options": [
+      "Only when the object is moving in a circle",
+      "Yes, and they may or may not balance each other",
+      "No, only one force can act at a time",
+      "Only when the object is floating in water"
+    ],
+    "answerIndex": 1,
+    "reason": "SLO 1 states that several forces may act simultaneously on an object and may or may not balance each other (pp. 107– 108)."
+  },
+  {
+    "id": "c8_science_ch7_8_q192",
+    "qNum": 192,
+    "question": "Which quantity is a vector-like push or pull measured in newtons?",
+    "options": [
+      "Force",
+      "Area",
+      "Pressure",
+      "Volume"
+    ],
+    "answerIndex": 0,
+    "reason": "Force has both strength (magnitude) and direction and is measured in newtons (p. 108)."
+  },
+  {
+    "id": "c8_science_ch7_8_q193",
+    "qNum": 193,
+    "question": "If a 12 N arrow is drawn 6 cm long in a force diagram, how long should a 4 N arrow be drawn to the same scale?",
+    "options": [
+      "4 cm",
+      "8 cm",
+      "3 cm",
+      "2 cm"
+    ],
+    "answerIndex": 3,
+    "reason": "At 2 N per cm, a 4 N force is represented by an arrow 2 cm long (p. 108)."
+  },
+  {
+    "id": "c8_science_ch7_8_q194",
+    "qNum": 194,
+    "question": "Which of the following is an example of a contact force exerted by a fluid?",
+    "options": [
+      "Electrostatic attraction at a distance",
+      "Gravitational pull of the Moon",
+      "Upthrust of a liquid",
+      "Magnetic attraction across air"
+    ],
+    "answerIndex": 2,
+    "reason": "Upthrust (buoyant force) requires direct contact between the fluid and the immersed object (pp. 113, 119; ETEA PET 2025)."
+  },
+  {
+    "id": "c8_science_ch7_8_q195",
+    "qNum": 195,
+    "question": "Two forces of 7 N each act on an object in the SAME direction. What is their combined (net) force?",
+    "options": [
+      "0 N",
+      "14 N in that same direction",
+      "7 N in the opposite direction",
+      "49 N"
+    ],
+    "answerIndex": 1,
+    "reason": "Forces acting in the same direction add together: 7 N + 7 N = 14 N (p. 109)."
+  },
+  {
+    "id": "c8_science_ch7_8_q196",
+    "qNum": 196,
+    "question": "A football is at rest on ground the forces acting on it are",
+    "options": [
+      "zero.",
+      "balanced.",
+      "unbalanced.",
+      "uncountable."
+    ],
+    "answerIndex": 1,
+    "reason": "Gravity downward and the ground's upward reaction force are equal and opposite, so the forces are balanced (p. 119 Ex. A Q1)."
+  },
+  {
+    "id": "c8_science_ch7_8_q197",
+    "qNum": 197,
+    "question": "How can multiple forces act on an object while the net force remains zero?",
+    "options": [
+      "When the object has zero mass",
+      "When all forces point in the exact same direction",
+      "When gravity stops acting on the object",
+      "When opposing forces have equal magnitudes and cancel each other out"
+    ],
+    "answerIndex": 3,
+    "reason": "Equal and opposite forces cancel one another, giving a combined net force of 0 N (p. 120 Ex. B Q1)."
+  },
+  {
+    "id": "c8_science_ch7_8_q198",
+    "qNum": 198,
+    "question": "The combined effect of all the forces acting on an object is called the:",
+    "options": [
+      "Buoyant force",
+      "Atmospheric pressure",
+      "Net force",
+      "Friction"
+    ],
+    "answerIndex": 2,
+    "reason": "Net force is defined as the combined effect of all forces acting on an object (pp. 109, 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q199",
+    "qNum": 199,
+    "question": "When balanced forces act on an object, the net force is always:",
+    "options": [
+      "Zero (0 N)",
+      "Equal to its weight",
+      "Infinite",
+      "Greater than 10 N"
+    ],
+    "answerIndex": 0,
+    "reason": "Balanced forces cancel each other completely, yielding a net force of 0 N (pp. 109, 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q200",
+    "qNum": 200,
+    "question": "The direction of two balanced forces acting on an object is always:",
+    "options": [
+      "Opposite",
+      "Random",
+      "Perpendicular",
+      "Parallel in the same direction"
+    ],
+    "answerIndex": 0,
+    "reason": "Two forces balance only when they are equal in magnitude and opposite in direction (p. 109; ETEA PET Ex-FATA 2021)."
+  },
+  {
+    "id": "c8_science_ch7_8_q201",
+    "qNum": 201,
+    "question": "A light bulb hanging motionless from a ceiling cord stays at rest because:",
+    "options": [
+      "No gravity acts on a hanging bulb",
+      "Air pressure pushes it upward only",
+      "Unbalanced forces hold it still",
+      "Downward gravity is balanced by the upward pull of the cord"
+    ],
+    "answerIndex": 3,
+    "reason": "Downward gravitational force equals the upward tension of the cord, so net force is 0 N (p. 109 Fig. 8.3)."
+  },
+  {
+    "id": "c8_science_ch7_8_q202",
+    "qNum": 202,
+    "question": "Balanced forces acting on an object produce:",
+    "options": [
+      "A sudden change in direction",
+      "Continuous speeding up",
+      "No change in its state of motion",
+      "Rapid acceleration"
+    ],
+    "answerIndex": 2,
+    "reason": "Balanced forces (net force = 0 N) do not change an object's motion: rest stays rest, steady straight motion stays steady (p. 109)."
+  },
+  {
+    "id": "c8_science_ch7_8_q203",
+    "qNum": 203,
+    "question": "A football rests motionless on level grass. Which statement is true about the forces on it?",
+    "options": [
+      "The net force is equal to its weight",
+      "Its downward weight equals the upward reaction force of the ground",
+      "No forces act on it at all",
+      "Only gravity acts on it"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B23: Gravity and ground reaction are both present and equal in size, so they balance (p. 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q204",
+    "qNum": 204,
+    "question": "Two teams pull a rope in opposite directions with 250 N each. What is the net force on the rope?",
+    "options": [
+      "0 N (balanced)",
+      "250 N left",
+      "250 N right",
+      "500 N"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B39: Equal opposing forces (250 N − 250 N) give a net force of 0 N (p. 120 Ex. B Q1)."
+  },
+  {
+    "id": "c8_science_ch7_8_q205",
+    "qNum": 205,
+    "question": "A book weighing 15 N rests on a horizontal desk. What is the upward reaction force exerted by the desk?",
+    "options": [
+      "7.5 N",
+      "30 N",
+      "0 N",
+      "15 N"
+    ],
+    "answerIndex": 3,
+    "reason": "For the book to remain balanced at rest, the desk's upward force must equal the 15 N downward weight (p. 109 Fig. 8.2)."
+  },
+  {
+    "id": "c8_science_ch7_8_q206",
+    "qNum": 206,
+    "question": "If a car travels in a straight line at a constant speed of 60 km/h, the forces acting on it are:",
+    "options": [
+      "Completely absent",
+      "Unbalanced in the forward direction",
+      "Balanced (net force = 0 N)",
+      "Unbalanced in the backward direction"
+    ],
+    "answerIndex": 2,
+    "reason": "Constant speed in a straight line means no change in motion, so net force is 0 N (balanced) (p. 109)."
+  },
+  {
+    "id": "c8_science_ch7_8_q207",
+    "qNum": 207,
+    "question": "Forces of 6 N left, 4 N left, and 10 N right act on a box. The forces on the box are:",
+    "options": [
+      "Unbalanced (2 N right)",
+      "Balanced (net force = 0 N)",
+      "Unbalanced (10 N left)",
+      "Unbalanced (20 N right)"
+    ],
+    "answerIndex": 1,
+    "reason": "Total leftward force = 6 + 4 = 10 N, which exactly balances 10 N right (net force = 0 N) (p. 109)."
+  },
+  {
+    "id": "c8_science_ch7_8_q208",
+    "qNum": 208,
+    "question": "If the cord holding a hanging light bulb suddenly snaps, the forces on the bulb become:",
+    "options": [
+      "Unbalanced, and gravity pulls it downward",
+      "Zero, so it floats upward",
+      "Balanced, so it moves sideways",
+      "Balanced, so it stays in mid-air"
+    ],
+    "answerIndex": 0,
+    "reason": "Removing the upward cord force leaves downward gravity unbalanced, causing the bulb to fall (p. 109)."
+  },
+  {
+    "id": "c8_science_ch7_8_q209",
+    "qNum": 209,
+    "question": "Which situation is an example of balanced forces?",
+    "options": [
+      "A stone dropped from a roof",
+      "A golf ball being struck by a golf club",
+      "A car braking hard at a red light",
+      "A heavy box resting undisturbed on the floor"
+    ],
+    "answerIndex": 3,
+    "reason": "A stationary box on the floor has balanced weight and floor reaction force (net force = 0 N) (p. 109)."
+  },
+  {
+    "id": "c8_science_ch7_8_q210",
+    "qNum": 210,
+    "question": "An object experiences 18 N upward and 18 N downward. Its state of motion will:",
+    "options": [
+      "Accelerate upward",
+      "Accelerate downward",
+      "Remain unchanged",
+      "Move in a circle"
+    ],
+    "answerIndex": 2,
+    "reason": "18 N up and 18 N down cancel to 0 N, producing no change in motion (p. 109)."
+  },
+  {
+    "id": "c8_science_ch7_8_q211",
+    "qNum": 211,
+    "question": "An object is moving in a circle uniformly the forces acting on it are",
+    "options": [
+      "zero.",
+      "balanced.",
+      "unbalanced.",
+      "uncountable."
+    ],
+    "answerIndex": 2,
+    "reason": "Even at uniform speed, circular motion constantly changes direction, requiring an unbalanced net force (p. 119 Ex. A Q2)."
+  },
+  {
+    "id": "c8_science_ch7_8_q212",
+    "qNum": 212,
+    "question": "When an unbalanced force acts on an object, what is its effect on the object's motion?",
+    "options": [
+      "It reduces the object's mass",
+      "It changes the object's speed, direction, or starts/ stops its motion",
+      "It keeps the net force equal to zero",
+      "It prevents any change in direction"
+    ],
+    "answerIndex": 1,
+    "reason": "An unbalanced force (net force ≠ 0 N) causes a change in motion—speeding up, slowing down, starting, stopping, or turning (pp. 109, 120 Ex. C Q1)."
+  },
+  {
+    "id": "c8_science_ch7_8_q213",
+    "qNum": 213,
+    "question": "In Exercise D Q1, a purple ball has 2 N acting to the left and 10 N acting to the right. What is the net force?",
+    "options": [
+      "12 N to the right",
+      "8 N to the left",
+      "2 N to the left",
+      "8 N to the right"
+    ],
+    "answerIndex": 3,
+    "reason": "Opposite horizontal forces subtract: 10 N right − 2 N left = 8 N to the right (p. 120 Ex. D Q1)."
+  },
+  {
+    "id": "c8_science_ch7_8_q214",
+    "qNum": 214,
+    "question": "In Exercise D Q1, a red ball has 8 N acting to the left and 5 N acting to the right. What is the net force?",
+    "options": [
+      "3 N to the right",
+      "5 N to the right",
+      "3 N to the left",
+      "13 N to the left"
+    ],
+    "answerIndex": 2,
+    "reason": "8 N left − 5 N right = 3 N to the left (p. 120 Ex. D Q1)."
+  },
+  {
+    "id": "c8_science_ch7_8_q215",
+    "qNum": 215,
+    "question": "In Exercise D Q1, a green square has 3 N acting upward and 6 N acting downward. What is the net force?",
+    "options": [
+      "0 N",
+      "3 N downward",
+      "9 N downward",
+      "3 N upward"
+    ],
+    "answerIndex": 1,
+    "reason": "6 N downward − 3 N upward = 3 N downward (p. 121 Ex. D Q1)."
+  },
+  {
+    "id": "c8_science_ch7_8_q216",
+    "qNum": 216,
+    "question": "In Exercise D Q1, a yellow square has 5 N left, 5 N right, and 5 N downward. What is the net force?",
+    "options": [
+      "5 N downward",
+      "15 N downward",
+      "10 N horizontal",
+      "0 N"
+    ],
+    "answerIndex": 0,
+    "reason": "5 N left and 5 N right cancel to 0 N, leaving 5 N downward as the net force (p. 121 Ex. D Q1)."
+  },
+  {
+    "id": "c8_science_ch7_8_q217",
+    "qNum": 217,
+    "question": "When a golf stick hits a stationary golf ball, the ball starts moving because of:",
+    "options": [
+      "Zero net force",
+      "Buoyant upthrust",
+      "Balanced forces on the ball",
+      "An unbalanced force applied by the golf stick"
+    ],
+    "answerIndex": 3,
+    "reason": "The golf stick applies an unbalanced force that sets the stationary ball into motion (p. 110 Fig. 8.4)."
+  },
+  {
+    "id": "c8_science_ch7_8_q218",
+    "qNum": 218,
+    "question": "After a golf ball leaves the golf stick, it continues moving until:",
+    "options": [
+      "Balanced forces push it backward",
+      "The stick stops swinging",
+      "Another unbalanced force (such as air resistance or friction) acts on it",
+      "Its mass becomes zero"
+    ],
+    "answerIndex": 2,
+    "reason": "An object in motion keeps moving after the hitting force is removed until another unbalanced force slows or stops it (p. 110)."
+  },
+  {
+    "id": "c8_science_ch7_8_q219",
+    "qNum": 219,
+    "question": "For unbalanced forces acting on an object, the net force is:",
+    "options": [
+      "Always equal to zero",
+      "Not equal to zero",
+      "Always pointing upward",
+      "Equal to atmospheric pressure"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 4 states that unbalanced forces have a non-zero net force and produce a change in motion (p. 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q220",
+    "qNum": 220,
+    "question": "Why are the forces on a satellite orbiting Earth in a circle at constant speed considered unbalanced?",
+    "options": [
+      "Because its direction of motion is continuously changing",
+      "Because gravity does not act in space",
+      "Because air resistance stops it",
+      "Because its speed is constantly increasing"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B24: Changing direction is a change in motion, which requires an unbalanced force (p. 119 Ex. A Q2)."
+  },
+  {
+    "id": "c8_science_ch7_8_q221",
+    "qNum": 221,
+    "question": "A cyclist pedals harder and speeds up along a straight road. The forces on the bicycle are:",
+    "options": [
+      "Zero",
+      "Balanced with 0 N net force",
+      "Unbalanced in the backward direction",
+      "Unbalanced in the forward direction"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B42: Speeding up indicates a forward unbalanced net force (p. 120 Ex. C Q1)."
+  },
+  {
+    "id": "c8_science_ch7_8_q222",
+    "qNum": 222,
+    "question": "A block has 12 N acting to the right, 4 N acting to the left, and 6 N upward balanced by 6 N downward. What is the net force?",
+    "options": [
+      "16 N to the right",
+      "6 N upward",
+      "8 N to the right",
+      "0 N"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B43: Vertical forces cancel (6 − 6 = 0 N), and horizontal forces give 12 − 4 = 8 N right (pp. 120–121)."
+  },
+  {
+    "id": "c8_science_ch7_8_q223",
+    "qNum": 223,
+    "question": "Two students push a cart in the same direction with 15 N and 20 N, while friction opposes with 10 N. What is the net force?",
+    "options": [
+      "45 N forward",
+      "25 N forward",
+      "5 N backward",
+      "35 N forward"
+    ],
+    "answerIndex": 1,
+    "reason": "Forward push = 15 + 20 = 35 N; subtracting 10 N opposing friction leaves 25 N forward (p. 109)."
+  },
+  {
+    "id": "c8_science_ch7_8_q224",
+    "qNum": 224,
+    "question": "A rolling cricket ball gradually slows down and stops on the grass mainly due to:",
+    "options": [
+      "The unbalanced opposing force of friction",
+      "Upward buoyant force",
+      "Balanced forces keeping it moving",
+      "Zero gravity on the pitch"
+    ],
+    "answerIndex": 0,
+    "reason": "Friction acts as an unbalanced force opposite to motion, slowing and stopping the ball (pp. 110, 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q225",
+    "qNum": 225,
+    "question": "In which direction does an object accelerate when acted upon by an unbalanced net force?",
+    "options": [
+      "Opposite to the net force",
+      "Perpendicular to the net force",
+      "It never accelerates",
+      "In the direction of the net force"
+    ],
+    "answerIndex": 3,
+    "reason": "An unbalanced net force produces a change in motion in the direction of the net force (p. 109)."
+  },
+  {
+    "id": "c8_science_ch7_8_q226",
+    "qNum": 226,
+    "question": "Which of the following quantities is measured in units of pascal?",
+    "options": [
+      "Friction",
+      "Buoyancy",
+      "Pressure",
+      "Force"
+    ],
+    "answerIndex": 2,
+    "reason": "Pressure is measured in pascals (Pa), whereas friction, buoyancy, and force are measured in newtons (p. 119 Ex. A Q4; ETEA PST Malakand 2025)."
+  },
+  {
+    "id": "c8_science_ch7_8_q227",
+    "qNum": 227,
+    "question": "Force applied per unit area gives",
+    "options": [
+      "buoyancy.",
+      "pressure.",
+      "friction.",
+      "net force."
+    ],
+    "answerIndex": 1,
+    "reason": "Pressure is defined as force acting per unit area (P = F/A) (p. 119 Ex. A Q5)."
+  },
+  {
+    "id": "c8_science_ch7_8_q228",
+    "qNum": 228,
+    "question": "If the same-sized force is made to act over a smaller area",
+    "options": [
+      "the pressure is decreased.",
+      "the pressure is not changed.",
+      "the pressure is increased.",
+      "the result depends on the shape of the area."
+    ],
+    "answerIndex": 2,
+    "reason": "Since P = F/A, reducing area while keeping force constant increases pressure (p. 120 Ex. A Q10)."
+  },
+  {
+    "id": "c8_science_ch7_8_q229",
+    "qNum": 229,
+    "question": "How is pressure mathematically related to force (F) and surface area (A)?",
+    "options": [
+      "Directly proportional to force and inversely proportional to area (P = F/A)",
+      "Inversely proportional to force and directly proportional to area (P = A/F)",
+      "Independent of both force and area",
+      "Directly proportional to both force and area (P = F × A)"
+    ],
+    "answerIndex": 0,
+    "reason": "Pressure increases when force increases and decreases when contact area increases: P = F/A (pp. 110, 120 Ex. C Q2)."
+  },
+  {
+    "id": "c8_science_ch7_8_q230",
+    "qNum": 230,
+    "question": "The mathematical formula for pressure is:",
+    "options": [
+      "P = F + A",
+      "P = F × A",
+      "P = F / A",
+      "P = A / F"
+    ],
+    "answerIndex": 2,
+    "reason": "Pressure equals force divided by area: P = F/A (p. 110; ETEA CT Bannu & Kohat 2022)."
+  },
+  {
+    "id": "c8_science_ch7_8_q231",
+    "qNum": 231,
+    "question": "One pascal (1 Pa) is equivalent to:",
+    "options": [
+      "1 N × m²",
+      "1 N/m² (one newton of force over one square metre)",
+      "1 kg/m³",
+      "1 m²/N"
+    ],
+    "answerIndex": 1,
+    "reason": "1 Pa = 1 N/m² — one newton of force distributed over one square metre (p. 111; ETEA PET 2025 & DM 2021)."
+  },
+  {
+    "id": "c8_science_ch7_8_q232",
+    "qNum": 232,
+    "question": "What is the SI unit of pressure?",
+    "options": [
+      "Pascal (Pa)",
+      "Watt (W)",
+      "Kilogram (kg)",
+      "Newton (N)"
+    ],
+    "answerIndex": 0,
+    "reason": "The SI unit of pressure is the pascal (Pa) (pp. 111, 119; ETEA CT Malakand 2025)."
+  },
+  {
+    "id": "c8_science_ch7_8_q233",
+    "qNum": 233,
+    "question": "Which of the following is NOT measured in newtons?",
+    "options": [
+      "Weight",
+      "Friction",
+      "Buoyancy",
+      "Pressure"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B26: Friction, buoyancy, and weight are forces (newtons), while pressure is measured in pascals (p. 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q234",
+    "qNum": 234,
+    "question": "A force of 100 N is applied uniformly over an area of 4 m². What is the resulting pressure?",
+    "options": [
+      "400 Pa",
+      "96 Pa",
+      "25 Pa",
+      "0.04 Pa"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B27: P = F/A = 100 N / 4 m² = 25 Pa (pp. 110–111, 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q235",
+    "qNum": 235,
+    "question": "If the same force is spread over an area that is twice as large, the pressure becomes:",
+    "options": [
+      "Four times as great",
+      "Half as great",
+      "Unchanged",
+      "Twice as great"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B32: Doubling the area with constant force halves the pressure (P = F/A) (p. 120)."
+  },
+  {
+    "id": "c8_science_ch7_8_q236",
+    "qNum": 236,
+    "question": "If the force on a fixed area is tripled, how does the pressure change?",
+    "options": [
+      "It triples",
+      "It becomes nine times",
+      "It becomes one-third",
+      "It stays the same"
+    ],
+    "answerIndex": 0,
+    "reason": "Pressure is directly proportional to force when area is constant (p. 110)."
+  },
+  {
+    "id": "c8_science_ch7_8_q237",
+    "qNum": 237,
+    "question": "When a pencil and a flat book of equal weight rest on soft sand, the pencil sinks deeper because:",
+    "options": [
+      "Its mass is much larger",
+      "Gravity acts only on pencils",
+      "Sand exerts no upward force on pencils",
+      "Its contact area is much smaller, producing greater pressure"
+    ],
+    "answerIndex": 3,
+    "reason": "Concentrating force on a tiny area creates much higher pressure, pushing the pencil deeper into sand (p. 110)."
+  },
+  {
+    "id": "c8_science_ch7_8_q238",
+    "qNum": 238,
+    "question": "A pressure of 50 Pa acts on a surface of area 3 m². What is the total force applied?",
+    "options": [
+      "53 N",
+      "47 N",
+      "150 N",
+      "16.7 N"
+    ],
+    "answerIndex": 2,
+    "reason": "Rearranging P = F/A gives F = P × A = 50 Pa × 3 m² = 150 N (p. 111)."
+  },
+  {
+    "id": "c8_science_ch7_8_q239",
+    "qNum": 239,
+    "question": "A force of 60 N produces a pressure of 15 Pa. Over what area is the force acting?",
+    "options": [
+      "45 m²",
+      "4 m²",
+      "900 m²",
+      "0.25 m²"
+    ],
+    "answerIndex": 1,
+    "reason": "Rearranging P = F/A gives A = F / P = 60 N / 15 Pa = 4 m² (p. 111)."
+  },
+  {
+    "id": "c8_science_ch7_8_q240",
+    "qNum": 240,
+    "question": "To REDUCE the pressure exerted by a heavy vehicle on muddy ground, engineers should:",
+    "options": [
+      "Use wider tyres to increase the contact area",
+      "Use narrower tyres to decrease area",
+      "Increase the vehicle's weight",
+      "Reduce the number of wheels"
+    ],
+    "answerIndex": 0,
+    "reason": "Wider tyres increase contact area, lowering pressure so the vehicle does not sink into mud (p. 110)."
+  },
+  {
+    "id": "c8_science_ch7_8_q241",
+    "qNum": 241,
+    "question": "When a thumb-pin is pressed into a board with the same force at both ends, the pressure is greater on the:",
+    "options": [
+      "Both ends equally",
+      "Neither end",
+      "Flat head",
+      "Pointed end"
+    ],
+    "answerIndex": 3,
+    "reason": "The pointed end has a much smaller contact area, concentrating the same force into far higher pressure (p. 110 Stop & Check; ETEA PST Bannu & D.I. Khan 2025)."
+  },
+  {
+    "id": "c8_science_ch7_8_q242",
+    "qNum": 242,
+    "question": "In Activity 8.1, hammering a nail into a wooden plank is much easier with the pointed end against the wood than the flat head because:",
+    "options": [
+      "Wood only bends under round heads",
+      "The pointed tip has greater mass",
+      "The pointed tip has a tiny area, creating high pressure",
+      "The flat head has zero friction"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 8.1 demonstrates that smaller area (pointed tip) yields higher pressure for the same hammer blow (p. 111)."
+  },
+  {
+    "id": "c8_science_ch7_8_q243",
+    "qNum": 243,
+    "question": "Why does stepping on someone's foot with a high-heeled shoe hurt much more than with a flat shoe of the same person?",
+    "options": [
+      "The high-heeled shoe doubles the person's weight",
+      "The small area of the high heel concentrates the person's weight into much greater pressure",
+      "Flat shoes have zero contact with the ground",
+      "High heels reduce downward gravity"
+    ],
+    "answerIndex": 1,
+    "reason": "The person's weight is concentrated on the tiny heel area, exerting much higher pressure (p. 120 Ex. B Q2)."
+  },
+  {
+    "id": "c8_science_ch7_8_q244",
+    "qNum": 244,
+    "question": "A sharp knife cuts meat more easily than a blunt knife because:",
+    "options": [
+      "The applied force is concentrated on a very small area, producing high pressure",
+      "A sharp knife has a larger cutting surface area",
+      "A blunt knife creates vacuum",
+      "A sharp knife is heavier than a blunt knife"
+    ],
+    "answerIndex": 0,
+    "reason": "The thin edge of a sharp knife has a tiny area, so the same force produces high pressure to slice cleanly (p. 110 Fig. 8.5; ETEA PST Malakand 2025)."
+  },
+  {
+    "id": "c8_science_ch7_8_q245",
+    "qNum": 245,
+    "question": "Which pair of everyday objects relies on SMALL contact area to produce HIGH pressure?",
+    "options": [
+      "Flat shoes and railway sleepers",
+      "Snowshoes and camel feet",
+      "Wide school-bag straps and tractor tyres",
+      "Sharp knife and sewing needle"
+    ],
+    "answerIndex": 3,
+    "reason": "Knives and needles minimize contact area to maximize pressure for cutting and piercing (p. 110)."
+  },
+  {
+    "id": "c8_science_ch7_8_q246",
+    "qNum": 246,
+    "question": "Why is the head of a thumb-pin made wide and flat while its tip is sharp and pointed?",
+    "options": [
+      "High pressure on the thumb makes pushing easier",
+      "The wide head increases the pin's mass",
+      "Low pressure protects the thumb while high pressure drives the tip into the board",
+      "Both ends need identical pressure"
+    ],
+    "answerIndex": 2,
+    "reason": "Large area at the head keeps pressure low on your thumb, while tiny area at the tip maximizes pressure into the board (p. 110)."
+  },
+  {
+    "id": "c8_science_ch7_8_q247",
+    "qNum": 247,
+    "question": "You push a thumb-pin with 10 N. The flat head has area 0.0002 m² and the point has area 0.000001 m². How does the pressure at the point compare to the head?",
+    "options": [
+      "Equal at both ends",
+      "200 times greater at the pointed end",
+      "10 times greater at the head",
+      "200 times smaller at the pointed end"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B33: Area ratio is 200:1, so pressure at the tiny tip is 200 times larger (p. 110)."
+  },
+  {
+    "id": "c8_science_ch7_8_q248",
+    "qNum": 248,
+    "question": "If you try to hammer a nail upside down (flat head against the wooden plank) in Activity 8.1, what happens?",
+    "options": [
+      "It barely enters the wood because the larger head area spreads out the force, reducing pressure",
+      "The wood becomes denser",
+      "It enters twice as fast",
+      "The pressure becomes infinite"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B34: Larger contact area spreads the hammer force, lowering pressure so the nail does not penetrate easily (p. 111)."
+  },
+  {
+    "id": "c8_science_ch7_8_q249",
+    "qNum": 249,
+    "question": "A 500 N woman stands first in flat shoes (total sole area 0.025 m²) and then on pencil heels (area 0.0005 m²). In which shoes does she exert greater pressure on the floor?",
+    "options": [
+      "Flat shoes (50 times greater pressure)",
+      "Both exert the same pressure",
+      "Neither exerts pressure",
+      "Pencil heels (50 times greater pressure)"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B39: 0.025 / 0.0005 = 50, so the tiny heel area exerts 50 times more pressure (p. 120 Ex. B Q2)."
+  },
+  {
+    "id": "c8_science_ch7_8_q250",
+    "qNum": 250,
+    "question": "Why do school bags have wide shoulder straps instead of thin strings?",
+    "options": [
+      "Thin strings decrease pressure too much",
+      "Wide straps increase downward pressure",
+      "Wide straps increase contact area and reduce pressure on the shoulders",
+      "Wide straps reduce the weight of the books"
+    ],
+    "answerIndex": 2,
+    "reason": "Increasing area reduces pressure (P = F/A), making the bag more comfortable to carry (p. 110)."
+  },
+  {
+    "id": "c8_science_ch7_8_q251",
+    "qNum": 251,
+    "question": "Why can a camel walk easily on soft desert sand without sinking deeply?",
+    "options": [
+      "Its feet have tiny pointed tips",
+      "Its broad, padded feet spread its weight over a large area, reducing pressure",
+      "It weighs less than a horse",
+      "Desert sand has zero friction"
+    ],
+    "answerIndex": 1,
+    "reason": "Large foot area reduces pressure on soft sand (p. 110)."
+  },
+  {
+    "id": "c8_science_ch7_8_q252",
+    "qNum": 252,
+    "question": "Why are the foundations of tall buildings made very wide?",
+    "options": [
+      "To spread the building's huge weight over a large area and reduce pressure on the soil",
+      "To increase pressure on the ground",
+      "To reduce the building's height",
+      "To increase buoyancy"
+    ],
+    "answerIndex": 0,
+    "reason": "Wide foundations increase area, keeping ground pressure low so the building does not sink (p. 110)."
+  },
+  {
+    "id": "c8_science_ch7_8_q253",
+    "qNum": 253,
+    "question": "Sharpening an axe blade makes chopping wood easier because sharpening:",
+    "options": [
+      "Reduces the force of the swing",
+      "Increases the density of wood",
+      "Increases the edge area",
+      "Decreases the edge area and increases cutting pressure"
+    ],
+    "answerIndex": 3,
+    "reason": "A sharper edge has less surface area, concentrating the chopping force into higher pressure (p. 110)."
+  },
+  {
+    "id": "c8_science_ch7_8_q254",
+    "qNum": 254,
+    "question": "A brick rests on sand first on its largest flat face and then upright on its smallest end. When does it leave a deeper mark?",
+    "options": [
+      "Neither leaves any mark",
+      "When lying on its largest face",
+      "When standing on its smallest end (maximum pressure)",
+      "Both leave identical marks"
+    ],
+    "answerIndex": 2,
+    "reason": "Same brick weight on the smallest area yields the highest pressure and deepest impression (p. 110)."
+  },
+  {
+    "id": "c8_science_ch7_8_q255",
+    "qNum": 255,
+    "question": "Why do snowshoes prevent a person from sinking into deep snow?",
+    "options": [
+      "They reduce the person's gravitational weight",
+      "They greatly increase contact area, lowering pressure on the snow",
+      "They melt the snow into ice",
+      "They concentrate weight on a single point"
+    ],
+    "answerIndex": 1,
+    "reason": "Greater area reduces pressure (P = F/A) so the snow supports the person's weight (p. 110)."
+  },
+  {
+    "id": "c8_science_ch7_8_q256",
+    "qNum": 256,
+    "question": "With depth, pressure in a liquid",
+    "options": [
+      "decreases.",
+      "increases.",
+      "stay the same.",
+      "is zero."
+    ],
+    "answerIndex": 1,
+    "reason": "The deeper you go in a liquid, the greater the weight of liquid above, so pressure increases (pp. 111, 120 Ex. A Q6)."
+  },
+  {
+    "id": "c8_science_ch7_8_q257",
+    "qNum": 257,
+    "question": "Pressure at one depth in a liquid acts equally in:",
+    "options": [
+      "Only sideways",
+      "Only the downward direction",
+      "Only the upward direction",
+      "All directions"
+    ],
+    "answerIndex": 3,
+    "reason": "At any given depth in a liquid, pressure acts equally in all directions (p. 111 Fig. 8.7; ETEA PET Malakand 2025)."
+  },
+  {
+    "id": "c8_science_ch7_8_q258",
+    "qNum": 258,
+    "question": "Fluids (liquids and gases) always flow from a region of:",
+    "options": [
+      "Low pressure to high pressure",
+      "Zero pressure to high pressure",
+      "High pressure to low pressure",
+      "Equal pressure to equal pressure"
+    ],
+    "answerIndex": 2,
+    "reason": "Fluids naturally move from areas of higher pressure toward areas of lower pressure (p. 111)."
+  },
+  {
+    "id": "c8_science_ch7_8_q259",
+    "qNum": 259,
+    "question": "A water bottle has three holes punched vertically at top, middle, and bottom. Water spurts out fastest and furthest from the:",
+    "options": [
+      "Middle hole",
+      "Bottom hole",
+      "All three holes equally",
+      "Top hole"
+    ],
+    "answerIndex": 1,
+    "reason": "Liquid pressure increases with depth, so the lowest hole experiences the greatest pressure and shoots water furthest (p. 111 Fig. 8.6)."
+  },
+  {
+    "id": "c8_science_ch7_8_q260",
+    "qNum": 260,
+    "question": "Four holes are punched at the EXACT same height around a water-filled bottle (Fig. 8.7). What do you observe?",
+    "options": [
+      "Water spurts out equally far from all four holes",
+      "No water comes out",
+      "Water spurts only from one side",
+      "Water flows faster from the north hole"
+    ],
+    "answerIndex": 0,
+    "reason": "Equal jets from holes at the same level prove that liquid pressure at a given depth acts equally in all directions (p. 111 Fig. 8.7)."
+  },
+  {
+    "id": "c8_science_ch7_8_q261",
+    "qNum": 261,
+    "question": "Besides depth, what other property of a liquid does liquid pressure depend on?",
+    "options": [
+      "Colour of the liquid",
+      "Shape of the container",
+      "Odour of the liquid",
+      "Density of the liquid"
+    ],
+    "answerIndex": 3,
+    "reason": "Key Point 7 states that liquid pressure increases with depth, acts equally in all directions, and depends on density (pp. 112, 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q262",
+    "qNum": 262,
+    "question": "Density is defined as:",
+    "options": [
+      "Volume per unit mass (volume / mass)",
+      "Mass multiplied by volume",
+      "Mass per unit volume (mass / volume)",
+      "Force per unit area (force / area)"
+    ],
+    "answerIndex": 2,
+    "reason": "Density = mass / volume (p. 112)."
+  },
+  {
+    "id": "c8_science_ch7_8_q263",
+    "qNum": 263,
+    "question": "Why are the concrete walls of a water dam built much thicker at the bottom than at the top?",
+    "options": [
+      "Bottom walls only hold air",
+      "Water pressure is greatest at the greatest depth near the bottom",
+      "Water pressure is greatest at the top surface",
+      "Water is denser at the surface"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B28: Liquid pressure increases with depth, so the base of a dam must withstand far higher water pressure (pp. 111, 120)."
+  },
+  {
+    "id": "c8_science_ch7_8_q264",
+    "qNum": 264,
+    "question": "As a deep-sea diver descends deeper underwater, the water pressure on the diver's body:",
+    "options": [
+      "Increases steadily",
+      "Decreases steadily",
+      "Remains constant",
+      "Drops to zero"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B28: Greater depth means a taller column of water above, increasing pressure (pp. 111, 120)."
+  },
+  {
+    "id": "c8_science_ch7_8_q265",
+    "qNum": 265,
+    "question": "At the same depth of 2 m, which liquid exerts greater pressure: fresh water or denser salt water?",
+    "options": [
+      "Both exert identical pressure",
+      "Neither exerts pressure",
+      "Fresh water, because it is clearer",
+      "Salt water, because it has higher density"
+    ],
+    "answerIndex": 3,
+    "reason": "Liquid pressure increases with density; denser salt water exerts more pressure at the same depth (p. 112)."
+  },
+  {
+    "id": "c8_science_ch7_8_q266",
+    "qNum": 266,
+    "question": "Water is poured into two containers of different shapes (one wide, one narrow) to the same depth of 20 cm. How does the pressure at the bottom compare?",
+    "options": [
+      "Zero in the narrow container",
+      "Much greater in the wider container",
+      "It is the same in both containers",
+      "Much greater in the narrow container"
+    ],
+    "answerIndex": 2,
+    "reason": "Liquid pressure depends on depth and density, not the shape or width of the container (pp. 111–112)."
+  },
+  {
+    "id": "c8_science_ch7_8_q267",
+    "qNum": 267,
+    "question": "An object has a mass of 400 g and a volume of 50 cm³. What is its density?",
+    "options": [
+      "20,000 g/cm³",
+      "8 g/cm³",
+      "0.125 g/cm³",
+      "350 g/cm³"
+    ],
+    "answerIndex": 1,
+    "reason": "Density = mass / volume = 400 g / 50 cm³ = 8 g/cm³ (p. 112)."
+  },
+  {
+    "id": "c8_science_ch7_8_q268",
+    "qNum": 268,
+    "question": "Why are overhead water supply tanks built on tall towers in cities?",
+    "options": [
+      "Greater height/depth produces higher water pressure to push water through pipes to homes",
+      "To reduce water density",
+      "To stop gravity from acting",
+      "To keep the water cooler"
+    ],
+    "answerIndex": 0,
+    "reason": "Greater vertical height increases water pressure in the pipes below (p. 111)."
+  },
+  {
+    "id": "c8_science_ch7_8_q269",
+    "qNum": 269,
+    "question": "In Fig. 8.6 (three vertical holes in a water bottle), which hole releases the weakest, shortest stream of water?",
+    "options": [
+      "All release identical streams",
+      "The middle hole",
+      "The bottom hole",
+      "The top hole"
+    ],
+    "answerIndex": 3,
+    "reason": "The top hole has the smallest depth of water above it, so water pressure there is lowest (p. 111 Fig. 8.6)."
+  },
+  {
+    "id": "c8_science_ch7_8_q270",
+    "qNum": 270,
+    "question": "Why does liquid pressure increase with depth?",
+    "options": [
+      "Because water molecules become larger near the bottom",
+      "Because gravity disappears near the surface",
+      "Because the weight of the overlying column of liquid increases with depth",
+      "Because surface tension pulls downward"
+    ],
+    "answerIndex": 2,
+    "reason": "Deeper points support a heavier column of liquid above them, increasing pressure (p. 111)."
+  },
+  {
+    "id": "c8_science_ch7_8_q271",
+    "qNum": 271,
+    "question": "The atmospheric pressure will be lowest",
+    "options": [
+      "in Islamabad.",
+      "in Lahore.",
+      "in Karachi.",
+      "on top of K2."
+    ],
+    "answerIndex": 3,
+    "reason": "Atmospheric pressure decreases with altitude; K2 is the highest point among the options, so its air pressure is lowest (pp. 112, 120 Ex. A Q7)."
+  },
+  {
+    "id": "c8_science_ch7_8_q272",
+    "qNum": 272,
+    "question": "At an altitude of 20,000 feet, atmospheric pressure is approximately what fraction of sea-level pressure?",
+    "options": [
+      "One-half (1/2)",
+      "Equal (100%)",
+      "One-quarter (1/4)",
+      "Double (2 ×)"
+    ],
+    "answerIndex": 0,
+    "reason": "Do You Know? (p. 112) states that at 20,000 feet, atmospheric pressure is one-half of sea-level pressure."
+  },
+  {
+    "id": "c8_science_ch7_8_q273",
+    "qNum": 273,
+    "question": "Standard atmospheric pressure (1 atm) at sea level is equal to:",
+    "options": [
+      "1,013 Pa",
+      "101,325 Pa",
+      "10,000 Pa",
+      "1,000,000 Pa"
+    ],
+    "answerIndex": 1,
+    "reason": "Do You Know? (p. 112) gives 1 atm = 101,325 Pa."
+  },
+  {
+    "id": "c8_science_ch7_8_q274",
+    "qNum": 274,
+    "question": "Why does pricking an inflated rubber balloon with a pin cause it to burst with a loud pop?",
+    "options": [
+      "The pin melts the rubber",
+      "Gravity pulls the air downward",
+      "High internal air pressure rushes rapidly out through the pinhole, tearing the stretched rubber",
+      "Outside air rushes into the balloon"
+    ],
+    "answerIndex": 2,
+    "reason": "Compressed air inside is at much higher pressure than outside air; pricking creates a weak point that tears violently as air rushes out (p. 113 Point to Ponder)."
+  },
+  {
+    "id": "c8_science_ch7_8_q275",
+    "qNum": 275,
+    "question": "Why is atmospheric pressure greatest at the Earth's surface (sea level)?",
+    "options": [
+      "Because gravity is zero at sea level",
+      "Because the tallest, heaviest column of air rests directly above the Earth's surface",
+      "Because air molecules are absent near sea level",
+      "Because Earth's surface is hotter than the Sun"
+    ],
+    "answerIndex": 1,
+    "reason": "At Earth's surface, the entire weight of the atmosphere above presses down, making pressure greatest there (p. 120 Ex. B Q6)."
+  },
+  {
+    "id": "c8_science_ch7_8_q276",
+    "qNum": 276,
+    "question": "During human breathing, air flows INTO the lungs (inhalation) when:",
+    "options": [
+      "Air pressure inside the lungs becomes lower than atmospheric pressure",
+      "Air pressure inside the lungs becomes higher than atmospheric pressure",
+      "Atmospheric pressure drops to zero",
+      "Lung volume shrinks to zero"
+    ],
+    "answerIndex": 0,
+    "reason": "Fluids flow from high to low pressure: expanding the chest lowers lung pressure below atmospheric pressure, so air rushes in (p. 121 Ex. D Q3)."
+  },
+  {
+    "id": "c8_science_ch7_8_q277",
+    "qNum": 277,
+    "question": "When you blow air into a balloon, it expands in all directions because:",
+    "options": [
+      "Rubber naturally expands without air",
+      "Gravity pulls the balloon outward",
+      "Air pushes only downward",
+      "Gas (air) exerts pressure in all directions on the inner walls of the balloon"
+    ],
+    "answerIndex": 3,
+    "reason": "Air molecules collide with the inner walls of the balloon, exerting pressure equally in all directions (p. 112 Fig. 8.8)."
+  },
+  {
+    "id": "c8_science_ch7_8_q278",
+    "qNum": 278,
+    "question": "How does atmospheric pressure change as you climb higher up a mountain?",
+    "options": [
+      "It doubles every 1,000 m",
+      "It increases",
+      "It decreases",
+      "It stays constant"
+    ],
+    "answerIndex": 2,
+    "reason": "Less air remains overhead at higher altitudes, so atmospheric pressure decreases with height (p. 112)."
+  },
+  {
+    "id": "c8_science_ch7_8_q279",
+    "qNum": 279,
+    "question": "Atmospheric pressure in Peshawar (lower altitude) is than in Murree (higher ______ altitude).",
+    "options": [
+      "Lower",
+      "Greater",
+      "Equal",
+      "Zero"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B29: Lower altitude means a taller air column above, so pressure in Peshawar is greater than in Murree (pp. 112, 120; ETEA CT Bannu & Kohat 2022)."
+  },
+  {
+    "id": "c8_science_ch7_8_q280",
+    "qNum": 280,
+    "question": "If you leave the mouth of an inflated balloon open instead of tying it, what happens and why?",
+    "options": [
+      "Air rushes out because internal air pressure is greater than outside atmospheric pressure",
+      "The balloon stays inflated permanently",
+      "The balloon sinks to the floor immediately",
+      "More air rushes in automatically"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B35: Air flows from high pressure inside the balloon to lower atmospheric pressure outside (p. 112)."
+  },
+  {
+    "id": "c8_science_ch7_8_q281",
+    "qNum": 281,
+    "question": "During expiration (breathing out), air leaves the lungs because:",
+    "options": [
+      "Gravity pushes air out of the nose",
+      "Air pressure inside the lungs drops below atmospheric pressure",
+      "Atmospheric pressure increases suddenly",
+      "Air pressure inside the lungs becomes greater than outside atmospheric pressure"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B44: Contracting the chest raises lung pressure above atmospheric pressure, forcing air out (p. 121 Ex. D Q3)."
+  },
+  {
+    "id": "c8_science_ch7_8_q282",
+    "qNum": 282,
+    "question": "Among Karachi (sea level), Islamabad, Murree, and K2, where is atmospheric pressure HIGHEST?",
+    "options": [
+      "Islamabad",
+      "Murree",
+      "Karachi (sea level)",
+      "Top of K2"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B41: Karachi is at sea level (lowest elevation), so it has the greatest atmospheric pressure (pp. 112, 120)."
+  },
+  {
+    "id": "c8_science_ch7_8_q283",
+    "qNum": 283,
+    "question": "Why do mountaineers on very high peaks like K2 carry oxygen cylinders?",
+    "options": [
+      "Gravity disappears above 20,000 feet",
+      "Air pressure and oxygen availability are much lower at extreme altitudes",
+      "Oxygen turns solid at 20,000 feet",
+      "Air pressure is too high on mountain tops"
+    ],
+    "answerIndex": 1,
+    "reason": "Low atmospheric pressure at high altitudes means less air and oxygen per breath (p. 112)."
+  },
+  {
+    "id": "c8_science_ch7_8_q284",
+    "qNum": 284,
+    "question": "How does a drinking straw work when you sip juice?",
+    "options": [
+      "Sucking lowers air pressure inside the straw, so higher atmospheric pressure pushes juice up",
+      "Gravity reverses inside narrow tubes",
+      "The straw pulls juice up by magnetism",
+      "Juice flows from low pressure to high pressure"
+    ],
+    "answerIndex": 0,
+    "reason": "Reducing pressure in the straw allows outside atmospheric pressure on the juice surface to push liquid upward (pp. 111– 112)."
+  },
+  {
+    "id": "c8_science_ch7_8_q285",
+    "qNum": 285,
+    "question": "Why is a bicycle tyre firm and able to support a rider?",
+    "options": [
+      "Rubber alone is solid steel",
+      "Vacuum inside pulls the tyre outward",
+      "Water fills the tube",
+      "Compressed air inside exerts outward gas pressure against the tyre walls"
+    ],
+    "answerIndex": 3,
+    "reason": "Gas molecules pumped into a tyre exert outward pressure on the container walls (p. 112)."
+  },
+  {
+    "id": "c8_science_ch7_8_q286",
+    "qNum": 286,
+    "question": "The unit of buoyant force is",
+    "options": [
+      "pascal.",
+      "newton.",
+      "buoyancy.",
+      "pressure."
+    ],
+    "answerIndex": 1,
+    "reason": "Buoyant force is a force, so its SI unit is the newton (N) (p. 119 Ex. A Q3)."
+  },
+  {
+    "id": "c8_science_ch7_8_q287",
+    "qNum": 287,
+    "question": "A toy floats in a bathtub. The buoyant force exerted on the toy depends on the volume of",
+    "options": [
+      "water in the bathtub.",
+      "the bathtub.",
+      "the water displaced.",
+      "the toy under water."
+    ],
+    "answerIndex": 2,
+    "reason": "Buoyant force equals the weight of displaced liquid, which depends on the volume of water displaced (pp. 113, 120 Ex. A Q8)."
+  },
+  {
+    "id": "c8_science_ch7_8_q288",
+    "qNum": 288,
+    "question": "If a submerged object displaces an amount of liquid with a weight less than its own, when the object is released, it will",
+    "options": [
+      "sink.",
+      "remain submerged in equilibrium.",
+      "float.",
+      "pop up out of the surface."
+    ],
+    "answerIndex": 0,
+    "reason": "Since weight of displaced liquid = buoyant force, buoyant force < object's weight → the object sinks (pp. 113–114, 120 Ex. A Q9)."
+  },
+  {
+    "id": "c8_science_ch7_8_q289",
+    "qNum": 289,
+    "question": "A wooden block is pushed completely underwater and then released. What happens immediately?",
+    "options": [
+      "It stays motionless underwater",
+      "Its density increases to match steel",
+      "It sinks to the bottom",
+      "It rises to the surface because the upward buoyant force exceeds its weight"
+    ],
+    "answerIndex": 3,
+    "reason": "Wood is less dense than water, so when submerged, buoyant force > weight, pushing it up to the surface (pp. 113, 121 Ex. D Q2)."
+  },
+  {
+    "id": "c8_science_ch7_8_q290",
+    "qNum": 290,
+    "question": "The upward force exerted by a fluid that opposes the weight of an immersed object is called:",
+    "options": [
+      "Tension",
+      "Atmospheric pressure",
+      "Buoyancy (or upthrust)",
+      "Friction"
+    ],
+    "answerIndex": 2,
+    "reason": "Key Point 8 defines buoyancy or upthrust as the upward force exerted by a fluid opposing an immersed object's weight (pp. 113, 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q291",
+    "qNum": 291,
+    "question": "The magnitude of the buoyant force acting on an immersed object is always equal to:",
+    "options": [
+      "The total weight of all fluid in the tank",
+      "The weight of the fluid displaced by the object",
+      "The mass of the empty container",
+      "The surface area of the object"
+    ],
+    "answerIndex": 1,
+    "reason": "Fig. 8.9 shows that buoyant force equals the weight of the displaced water (p. 113)."
+  },
+  {
+    "id": "c8_science_ch7_8_q292",
+    "qNum": 292,
+    "question": "Why does a liquid exert an upward buoyant force on a submerged object?",
+    "options": [
+      "Because liquid pressure is greater at the bottom of the object than at its top",
+      "Because gravity pulls upward in water",
+      "Because water has zero pressure at the bottom",
+      "Because liquid pressure is greater at the top than at the bottom"
+    ],
+    "answerIndex": 0,
+    "reason": "Liquid pressure increases with depth, so upward pressure on the bottom face exceeds downward pressure on the top face (p. 113)."
+  },
+  {
+    "id": "c8_science_ch7_8_q293",
+    "qNum": 293,
+    "question": "When an object is placed in water, the volume of water displaced is equal to:",
+    "options": [
+      "Zero",
+      "The total volume of the tank",
+      "The air volume above the water",
+      "The submerged volume of the object"
+    ],
+    "answerIndex": 3,
+    "reason": "An immersed object pushes aside a volume of water equal to its own submerged volume (p. 113)."
+  },
+  {
+    "id": "c8_science_ch7_8_q294",
+    "qNum": 294,
+    "question": "Upthrust (buoyant force) and weight are both measured in:",
+    "options": [
+      "Pascals (Pa)",
+      "Kilograms per cubic metre (kg/m³)",
+      "Newtons (N)",
+      "Square metres (m²)"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B25: Both upthrust and weight are forces, so both are measured in newtons (p. 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q295",
+    "qNum": 295,
+    "question": "A plastic duck floats in a small bucket and then in a large swimming pool of fresh water. How does the buoyant force on the duck compare?",
+    "options": [
+      "Much greater in the small bucket",
+      "It is the same in both, because it depends on the displaced water, not the total water in the container",
+      "Zero in the bucket",
+      "Much greater in the swimming pool"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B30: Buoyant force depends on displaced water weight, not the total size of the tub or pool (p. 120 Ex. A Q8)."
+  },
+  {
+    "id": "c8_science_ch7_8_q296",
+    "qNum": 296,
+    "question": "A stone weighs 12 N in air and displaces 4 N of water when fully submerged. What is the net downward force on the stone underwater?",
+    "options": [
+      "8 N downward (so it sinks)",
+      "0 N",
+      "16 N downward",
+      "4 N upward"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B31: Weight (12 N down) − buoyant force (4 N up) = 8 N downward, so the stone sinks (pp. 113, 120)."
+  },
+  {
+    "id": "c8_science_ch7_8_q297",
+    "qNum": 297,
+    "question": "When you push a cork under water with your finger, you feel an upward push. This upward push is:",
+    "options": [
+      "Gravitational pull",
+      "Air resistance",
+      "Magnetic repulsion",
+      "Buoyant force (upthrust)"
+    ],
+    "answerIndex": 3,
+    "reason": "Water exerts an upward buoyant force on the cork, pushing it back toward the surface (p. 113)."
+  },
+  {
+    "id": "c8_science_ch7_8_q298",
+    "qNum": 298,
+    "question": "A metal block weighs 20 N in air and appears to weigh 15 N when submerged in water. What is the buoyant force on the block?",
+    "options": [
+      "15 N",
+      "20 N",
+      "5 N",
+      "35 N"
+    ],
+    "answerIndex": 2,
+    "reason": "Apparent loss in weight equals buoyant force: 20 N − 15 N = 5 N (p. 113)."
+  },
+  {
+    "id": "c8_science_ch7_8_q299",
+    "qNum": 299,
+    "question": "Why do objects feel lighter when lifted underwater than in air?",
+    "options": [
+      "Because water decreases their volume",
+      "Because water exerts an upward buoyant force that opposes part of their weight",
+      "Because gravity disappears underwater",
+      "Because their mass decreases in water"
+    ],
+    "answerIndex": 1,
+    "reason": "Upward upthrust reduces the net effort needed to lift a submerged object (p. 113)."
+  },
+  {
+    "id": "c8_science_ch7_8_q300",
+    "qNum": 300,
+    "question": "In which direction does buoyant force ALWAYS act?",
+    "options": [
+      "Upward (opposite to gravity)",
+      "Downward (same as gravity)",
+      "Horizontally to the right",
+      "Horizontally to the left"
+    ],
+    "answerIndex": 0,
+    "reason": "Buoyancy is always an upward force opposing the downward weight of an immersed object (pp. 113, 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q301",
+    "qNum": 301,
+    "question": "Steel is almost how many times denser than water?",
+    "options": [
+      "20 times",
+      "0.5 times",
+      "2 times",
+      "8 times"
+    ],
+    "answerIndex": 3,
+    "reason": "Point to Ponder (p. 114) states that steel is almost 8 times denser than water (ETEA DM Hazara 2025)."
+  },
+  {
+    "id": "c8_science_ch7_8_q302",
+    "qNum": 302,
+    "question": "Although steel is almost 8 times denser than water, huge steel ships float because:",
+    "options": [
+      "Ships have no weight in oceans",
+      "Seawater has zero density",
+      "Their hollow shape increases volume without increasing mass, lowering overall density",
+      "Steel turns lighter when painted"
+    ],
+    "answerIndex": 2,
+    "reason": "The hollow hull traps air and increases total volume so the ship displaces enough water to float (p. 114 Point to Ponder)."
+  },
+  {
+    "id": "c8_science_ch7_8_q303",
+    "qNum": 303,
+    "question": "Two identical pails are filled to the brim: Pail A has water only, and Pail B has water with a block of wood floating in it. Which pail weighs more?",
+    "options": [
+      "Pail B (with wood) weighs more",
+      "Both weigh the same",
+      "Pail A (water only) weighs more",
+      "Cannot be compared"
+    ],
+    "answerIndex": 1,
+    "reason": "The floating wood displaces a weight of water exactly equal to its own weight, so both brim-full pails weigh the same (p. 120 Ex. B Q4)."
+  },
+  {
+    "id": "c8_science_ch7_8_q304",
+    "qNum": 304,
+    "question": "A fish remains suspended in the middle of water without rising or sinking because:",
+    "options": [
+      "The upward buoyant force equals the fish's downward weight",
+      "Gravity does not act on fish",
+      "Its density is 8 times greater than water",
+      "Buoyant force is zero"
+    ],
+    "answerIndex": 0,
+    "reason": "When buoyant force equals weight (overall density = water density), an object stays suspended in the liquid (pp. 114, 120 Ex. B Q5)."
+  },
+  {
+    "id": "c8_science_ch7_8_q305",
+    "qNum": 305,
+    "question": "Whether an object floats or sinks in a liquid depends primarily on its:",
+    "options": [
+      "Total mass regardless of volume",
+      "Colour and texture",
+      "Temperature alone",
+      "Density compared to the liquid's density"
+    ],
+    "answerIndex": 3,
+    "reason": "Floating and sinking depend on density: less dense than liquid → floats; denser → sinks (pp. 107, 114, 120 Ex. C Q3; ETEA DM 2025)."
+  },
+  {
+    "id": "c8_science_ch7_8_q306",
+    "qNum": 306,
+    "question": "How does a submarine sink underwater and later rise back to the surface?",
+    "options": [
+      "By melting its steel hull",
+      "By changing Earth's gravity",
+      "By filling ballast tanks with water to sink and pumping water out (replacing with air) to float",
+      "By stopping its engine only"
+    ],
+    "answerIndex": 2,
+    "reason": "Filling ballast tanks with water increases weight/overall density to sink; expelling water with air decreases density to rise (p. 121 Ex. D Q4)."
+  },
+  {
+    "id": "c8_science_ch7_8_q307",
+    "qNum": 307,
+    "question": "In Exercise E (Project work), shaping a flat sheet of aluminum foil into a hollow boat allows it to carry coins without sinking because:",
+    "options": [
+      "Coins become less dense than water",
+      "The hollow boat shape displaces a larger volume of water, increasing buoyant force",
+      "Water pressure disappears inside foil",
+      "Folding aluminum reduces its mass to zero"
+    ],
+    "answerIndex": 1,
+    "reason": "Increasing the foil's enclosed volume increases displaced water and buoyant force until coin weight exceeds it (p. 122 Ex. E)."
+  },
+  {
+    "id": "c8_science_ch7_8_q308",
+    "qNum": 308,
+    "question": "In Fig. 8.10, why does a wooden block float while a metal coin sinks in water?",
+    "options": [
+      "Wood is less dense than water (buoyant force > weight), while the coin is denser (buoyant force < weight)",
+      "Water exerts no upthrust on metal",
+      "The coin has larger volume than the wood",
+      "Wood has higher density than metal"
+    ],
+    "answerIndex": 0,
+    "reason": "Wood floats because it is less dense than water; the coin sinks because it is denser than water (p. 114 Fig. 8.10)."
+  },
+  {
+    "id": "c8_science_ch7_8_q309",
+    "qNum": 309,
+    "question": "If a hole in a steel ship's hull allows water to flood its hollow compartments, why does the ship sink?",
+    "options": [
+      "Steel becomes 8 times lighter",
+      "Buoyant force becomes infinite",
+      "Atmospheric pressure disappears",
+      "Water replaces trapped air, increasing total weight and overall density above that of water"
+    ],
+    "answerIndex": 3,
+    "reason": "Variant of B36: Flooding removes the hollow air space, raising overall density above water so weight exceeds upthrust (p. 114)."
+  },
+  {
+    "id": "c8_science_ch7_8_q310",
+    "qNum": 310,
+    "question": "A brim-full pail of water weighs 50 N. A 6 N wooden block is placed gently in it, causing water to overflow. What is the new total weight of the pail, remaining water, and floating block?",
+    "options": [
+      "44 N",
+      "62 N",
+      "50 N",
+      "56 N"
+    ],
+    "answerIndex": 2,
+    "reason": "Variant of B40: The floating 6 N block displaces exactly 6 N of water over the brim, so total weight stays 50 N (p. 120 Ex. B Q4)."
+  },
+  {
+    "id": "c8_science_ch7_8_q311",
+    "qNum": 311,
+    "question": "An object completely submerged in water neither rises nor sinks. Which relation is true?",
+    "options": [
+      "Buoyant force = 0 N",
+      "Object density = water density (and buoyant force = weight)",
+      "Object density > water density",
+      "Object density < water density"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B41: Neutral buoyancy occurs when object density equals fluid density (p. 114, 120 Ex. B Q5)."
+  },
+  {
+    "id": "c8_science_ch7_8_q312",
+    "qNum": 312,
+    "question": "When a submarine pumps compressed air into its ballast tanks to expel sea water, its overall density:",
+    "options": [
+      "Decreases, causing the submarine to rise toward the surface",
+      "Increases, causing it to sink deeper",
+      "Remains unchanged",
+      "Becomes equal to solid steel"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B45: Replacing water with lighter air decreases overall density so buoyant force exceeds weight (p. 121 Ex. D Q4)."
+  },
+  {
+    "id": "c8_science_ch7_8_q313",
+    "qNum": 313,
+    "question": "Water has a density of 1.0 g/cm³. Which material will FLOAT in water?",
+    "options": [
+      "Iron (7.9 g/cm³)",
+      "Mercury (13.6 g/cm³)",
+      "Aluminum (2.7 g/cm³)",
+      "Oil (0.8 g/cm³)"
+    ],
+    "answerIndex": 3,
+    "reason": "Any substance with density less than 1.0 g/cm³ floats on water (p. 114)."
+  },
+  {
+    "id": "c8_science_ch7_8_q314",
+    "qNum": 314,
+    "question": "Why is it easier to float in salty seawater than in fresh river water?",
+    "options": [
+      "Fresh water exerts no upthrust",
+      "Salt water has lower density",
+      "Salt water is denser, so it exerts a greater buoyant force",
+      "Gravity is weaker over oceans"
+    ],
+    "answerIndex": 2,
+    "reason": "Higher density of salt water means the same displaced volume has greater weight, increasing upthrust (pp. 112– 114)."
+  },
+  {
+    "id": "c8_science_ch7_8_q315",
+    "qNum": 315,
+    "question": "In the foil-boat project, a foil boat holds 15 identical coins of weight 0.05 N each before sinking. What weight of coins did it support?",
+    "options": [
+      "300 N",
+      "0.75 N",
+      "15.05 N",
+      "0.003 N"
+    ],
+    "answerIndex": 1,
+    "reason": "Total supported coin weight = number of coins × weight of one coin = 15 × 0.05 N = 0.75 N (p. 122 Ex. E)."
+  },
+  {
+    "id": "c8_science_ch7_8_q316",
+    "qNum": 316,
+    "question": "A hydraulic elevator operates on which scientific principle?",
+    "options": [
+      "Pascal's principle",
+      "Law of reflection",
+      "Ohm's law",
+      "Newton's first law only"
+    ],
+    "answerIndex": 0,
+    "reason": "Hydraulic elevators rely on Pascal's principle: pressure applied to an enclosed fluid is transmitted equally everywhere (p. 115)."
+  },
+  {
+    "id": "c8_science_ch7_8_q317",
+    "qNum": 317,
+    "question": "In Activity 8.2 (making a hydraulic elevator), which two syringe sizes are connected by a plastic tube?",
+    "options": [
+      "100 ml and 1000 ml syringes",
+      "1 ml and 2 ml syringes",
+      "50 ml and 500 ml syringes",
+      "10 ml and 20 ml syringes"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 8.2 uses a 10 ml syringe (smaller piston) connected to a 20 ml syringe (larger piston) (p. 116)."
+  },
+  {
+    "id": "c8_science_ch7_8_q318",
+    "qNum": 318,
+    "question": "Why must all air bubbles be removed from the syringes and connecting tube in Activity 8.2?",
+    "options": [
+      "Air makes the syringe too heavy",
+      "Water cannot flow without air",
+      "Air is compressible and would absorb pressure instead of transmitting it smoothly",
+      "Air freezes inside plastic tubes"
+    ],
+    "answerIndex": 2,
+    "reason": "Liquids are nearly incompressible and transmit pressure directly; trapped air compresses and spoils hydraulic lifting (p. 116)."
+  },
+  {
+    "id": "c8_science_ch7_8_q319",
+    "qNum": 319,
+    "question": "According to Pascal's principle, a pressure increase applied at any point in a confined liquid is transmitted:",
+    "options": [
+      "Only to the small piston",
+      "Equally to all points in the liquid",
+      "Half as strongly to the large piston",
+      "Only to the bottom of the container"
+    ],
+    "answerIndex": 1,
+    "reason": "Pascal's principle states that pressure applied to an enclosed fluid is transmitted undiminished to every point (p. 115)."
+  },
+  {
+    "id": "c8_science_ch7_8_q320",
+    "qNum": 320,
+    "question": "In a hydraulic lift (Fig. 8.11), how does a small input force lift a heavy car?",
+    "options": [
+      "The same fluid pressure acting on a much larger output piston area produces a much larger force",
+      "Air pressure lifts the car from above",
+      "The liquid creates extra energy out of nothing",
+      "The output piston has a smaller area than the input piston"
+    ],
+    "answerIndex": 0,
+    "reason": "Because P = F₁/A₁ = F₂/A₂, making A₂ much larger than A₁ multiplies the output force F₂ (p. 115 Fig. 8.11)."
+  },
+  {
+    "id": "c8_science_ch7_8_q321",
+    "qNum": 321,
+    "question": "Why does force multiplication in a hydraulic elevator NOT violate the law of conservation of energy?",
+    "options": [
+      "Energy is not conserved in liquids",
+      "The heavy car moves faster than the small piston",
+      "Friction creates extra energy",
+      "The small input force must move through a much larger distance than the heavy load moves"
+    ],
+    "answerIndex": 3,
+    "reason": "Work = Force × Distance stays balanced: small force × large distance = large force × small distance (p. 115 Teaching Point)."
+  },
+  {
+    "id": "c8_science_ch7_8_q322",
+    "qNum": 322,
+    "question": "Which fluids are commonly used inside hydraulic elevators and lifts?",
+    "options": [
+      "Sand or gravel",
+      "Steam or smoke",
+      "Water or oil",
+      "Air or oxygen"
+    ],
+    "answerIndex": 2,
+    "reason": "Hydraulic systems use incompressible liquids such as water or hydraulic oil (pp. 115–116)."
+  },
+  {
+    "id": "c8_science_ch7_8_q323",
+    "qNum": 323,
+    "question": "In Activity 8.2, if you push the 10 ml syringe piston down, how does the 20 ml syringe piston respond?",
+    "options": [
+      "It does not move at all",
+      "It rises with greater force over a shorter distance",
+      "It rises twice as far as the 10 ml piston",
+      "It moves downward"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B37: The wider 20 ml syringe multiplies force while moving a shorter vertical distance (pp. 115–116)."
+  },
+  {
+    "id": "c8_science_ch7_8_q324",
+    "qNum": 324,
+    "question": "In Activity 8.2 Extensions, what happens if you interchange the syringes and push the LARGER 20 ml syringe to lift the load on the 10 ml syringe?",
+    "options": [
+      "It requires MORE effort force, though the 10 ml piston moves a greater distance",
+      "It requires half the effort force",
+      "No pressure is transmitted",
+      "Oil stops working"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B37: Pushing the larger area requires more force for the same pressure, trading force advantage for distance (p. 116)."
+  },
+  {
+    "id": "c8_science_ch7_8_q325",
+    "qNum": 325,
+    "question": "In a hydraulic lift, a 20 N force pushes a small piston of area 0.01 m². What pressure is created in the oil?",
+    "options": [
+      "200 Pa",
+      "20,000 Pa",
+      "0.2 Pa",
+      "2,000 Pa"
+    ],
+    "answerIndex": 3,
+    "reason": "P = F / A = 20 N / 0.01 m² = 2,000 Pa (p. 115)."
+  },
+  {
+    "id": "c8_science_ch7_8_q326",
+    "qNum": 326,
+    "question": "A hydraulic lift transmits 2,000 Pa of pressure to a large piston of area 0.5 m². What maximum load can it lift?",
+    "options": [
+      "500 N",
+      "4,000 N",
+      "1,000 N",
+      "2,000 N"
+    ],
+    "answerIndex": 2,
+    "reason": "F₂ = P × A₂ = 2,000 Pa × 0.5 m² = 1,000 N (p. 115)."
+  },
+  {
+    "id": "c8_science_ch7_8_q327",
+    "qNum": 327,
+    "question": "If the output piston of a hydraulic elevator has 10 times the area of the input piston, a 50 N input force can lift:",
+    "options": [
+      "5 N",
+      "500 N",
+      "50 N",
+      "5,000 N"
+    ],
+    "answerIndex": 1,
+    "reason": "Force is multiplied by the area ratio: 50 N × 10 = 500 N (p. 115)."
+  },
+  {
+    "id": "c8_science_ch7_8_q328",
+    "qNum": 328,
+    "question": "Why is oil often preferred over water in industrial hydraulic elevators (Activity 8.2 extension)?",
+    "options": [
+      "Oil lubricates moving parts and prevents rusting of metal cylinders",
+      "Oil is compressible like a gas",
+      "Water cannot transmit pressure",
+      "Oil is lighter than air"
+    ],
+    "answerIndex": 0,
+    "reason": "Hydraulic oil lubricates pistons, resists corrosion, and does not boil/freeze as easily as water (p. 116)."
+  },
+  {
+    "id": "c8_science_ch7_8_q329",
+    "qNum": 329,
+    "question": "Besides car-service elevators, which everyday machine also works on Pascal's principle?",
+    "options": [
+      "A wooden seesaw",
+      "A simple magnetic compass",
+      "A dry-cell flashlight",
+      "Hydraulic brakes in cars"
+    ],
+    "answerIndex": 3,
+    "reason": "Hydraulic car brakes transmit pedal pressure through brake fluid equally to the wheel cylinders (p. 115)."
+  },
+  {
+    "id": "c8_science_ch7_8_q330",
+    "qNum": 330,
+    "question": "In a hydraulic press, the pressure at the small piston compared to the pressure at the large piston is:",
+    "options": [
+      "Much smaller",
+      "Much larger",
+      "Equal",
+      "Zero"
+    ],
+    "answerIndex": 2,
+    "reason": "By Pascal's principle, pressure is equal throughout the enclosed fluid; only the FORCE is multiplied by the larger area (p. 115)."
+  },
+  {
+    "id": "c8_science_ch7_8_q331",
+    "qNum": 331,
+    "question": "Which law of motion explains how a pressure water-bottle rocket launches upward?",
+    "options": [
+      "Law of conservation of mass",
+      "Newton's third law of motion",
+      "Hooke's law",
+      "Pascal's principle"
+    ],
+    "answerIndex": 1,
+    "reason": "Expelling water downward (action) pushes the rocket upward (reaction) by Newton's third law (p. 117; ETEA PET CBT 2025)."
+  },
+  {
+    "id": "c8_science_ch7_8_q332",
+    "qNum": 332,
+    "question": "In Activity 8.3 (building a bottle rocket), what capacity plastic bottle is used and how full of water should it be?",
+    "options": [
+      "A 2-litre bottle filled one-quarter (1/4) full of water",
+      "A 500 ml bottle half full of oil",
+      "A 1-litre bottle completely full of water",
+      "A 5-litre bottle completely empty"
+    ],
+    "answerIndex": 0,
+    "reason": "Activity 8.3 specifies a 2-litre plastic bottle filled one-quarter full of water (pp. 117–118)."
+  },
+  {
+    "id": "c8_science_ch7_8_q333",
+    "qNum": 333,
+    "question": "How many cardboard fins are attached to the bottle rocket in Activity 8.3 to stabilize its flight?",
+    "options": [
+      "1 fin",
+      "2 fins",
+      "12 fins",
+      "4 fins"
+    ],
+    "answerIndex": 3,
+    "reason": "Activity 8.3 instructs attaching a cardboard nose cone and 4 fins (pp. 117–118)."
+  },
+  {
+    "id": "c8_science_ch7_8_q334",
+    "qNum": 334,
+    "question": "What is the main advantage of a two-stage rocket over a single-stage rocket?",
+    "options": [
+      "It eliminates Newton's third law",
+      "It requires no fuel or pressure",
+      "Once the first stage's fuel is used, it breaks away so the lighter second stage can climb much higher",
+      "Both stages stay permanently glued together"
+    ],
+    "answerIndex": 2,
+    "reason": "Dropping the empty first stage reduces mass, allowing the second stage to accelerate more easily and travel farther (p. 118)."
+  },
+  {
+    "id": "c8_science_ch7_8_q335",
+    "qNum": 335,
+    "question": "Key Point 5 states that all forces act in:",
+    "options": [
+      "Liquids only",
+      "Pairs (action and reaction)",
+      "Isolation (single forces)",
+      "Circles only"
+    ],
+    "answerIndex": 1,
+    "reason": "Newton's third law: all forces act in equal and opposite action-reaction pairs (pp. 117, 119 KP 5)."
+  },
+  {
+    "id": "c8_science_ch7_8_q336",
+    "qNum": 336,
+    "question": "How does a real space rocket propel itself forward?",
+    "options": [
+      "Fuel and oxygen burn to shoot hot gases backward, pushing the rocket forward",
+      "Its wings push against empty space",
+      "It pulls itself upward with a ceiling cord",
+      "Buoyancy in vacuum lifts it"
+    ],
+    "answerIndex": 0,
+    "reason": "Burning fuel + oxygen ejects high-speed hot gas backward (action), producing forward thrust (reaction) (p. 117)."
+  },
+  {
+    "id": "c8_science_ch7_8_q337",
+    "qNum": 337,
+    "question": "In a water-bottle rocket, what are the action and reaction forces at launch?",
+    "options": [
+      "Action = gravity pulls down; Reaction = air cools",
+      "Action = fins spin; Reaction = bottle melts",
+      "Action = rocket pushed upward; Reaction = cork stays stuck",
+      "Action = pressurized water expelled downward; Reaction = rocket pushed upward"
+    ],
+    "answerIndex": 3,
+    "reason": "Water forced downward out of the nozzle is the action; the equal upward push on the bottle is the reaction (p. 117)."
+  },
+  {
+    "id": "c8_science_ch7_8_q338",
+    "qNum": 338,
+    "question": "Which safety precaution MUST be followed during the bottle-rocket launch in Activity 8.3?",
+    "options": [
+      "Check the cork by tapping it while pressurized",
+      "Hold the bottle directly over your face while pumping",
+      "Stand well back, use a countdown, and never approach the rocket once pumping starts",
+      "Launch indoors toward glass windows"
+    ],
+    "answerIndex": 2,
+    "reason": "Activity 8.3 explicitly warns to stand back, give countdowns, and never approach once pumping begins (p. 118)."
+  },
+  {
+    "id": "c8_science_ch7_8_q339",
+    "qNum": 339,
+    "question": "Why is the 2-litre bottle in Activity 8.3 filled only one-quarter with water instead of 100% full?",
+    "options": [
+      "Because water is heavier than steel",
+      "To leave space for pumping compressed air above the water to force it out at high speed",
+      "Because plastic dissolves if filled above one-quarter",
+      "So no water leaves the nozzle"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B38: Compressed air in the remaining three-quarters expands and drives the water downward as thrust (pp. 117–118)."
+  },
+  {
+    "id": "c8_science_ch7_8_q340",
+    "qNum": 340,
+    "question": "What is the role of the bicycle pump and needle adaptor in Activity 8.3?",
+    "options": [
+      "To pump air through the cork and build high internal air pressure inside the bottle",
+      "To glue the fins to the bottle",
+      "To measure the bottle's mass",
+      "To suck water out of the bottle"
+    ],
+    "answerIndex": 0,
+    "reason": "Variant of B38: The pump forces air through the needle adaptor in the cork until pressure pops the cork out (pp. 117–118)."
+  },
+  {
+    "id": "c8_science_ch7_8_q341",
+    "qNum": 341,
+    "question": "Why does a cardboard nose cone help a water-bottle rocket fly higher?",
+    "options": [
+      "It blocks the cork from popping",
+      "It doubles the water volume",
+      "It increases friction with air",
+      "Its pointed, streamlined shape reduces air resistance (drag)"
+    ],
+    "answerIndex": 3,
+    "reason": "A streamlined cone cuts through air with less drag (pp. 117, 120)."
+  },
+  {
+    "id": "c8_science_ch7_8_q342",
+    "qNum": 342,
+    "question": "Can a fuel-burning rocket still accelerate in the vacuum of outer space where there is no air?",
+    "options": [
+      "No, because rockets need air to push against",
+      "No, because gravity is infinite in space",
+      "Yes, because it pushes against its own expelled exhaust gases (Newton's third law)",
+      "Only if it has cardboard fins"
+    ],
+    "answerIndex": 2,
+    "reason": "Rockets carry both fuel and oxygen and push off their own backward-shooting exhaust gases, not outside air (p. 117)."
+  },
+  {
+    "id": "c8_science_ch7_8_q343",
+    "qNum": 343,
+    "question": "When a stretched, untied balloon flies wildly around a room, it illustrates the same principle as a rocket:",
+    "options": [
+      "Archimedes' buoyancy",
+      "Newton's third law (escaping air backward pushes balloon forward)",
+      "Static friction",
+      "Pascal's principle"
+    ],
+    "answerIndex": 1,
+    "reason": "Air rushing out the nozzle backward produces an equal and opposite reaction pushing the balloon forward (p. 117)."
+  },
+  {
+    "id": "c8_science_ch7_8_q344",
+    "qNum": 344,
+    "question": "In a two-stage rocket, what happens to the first stage after its fuel is exhausted?",
+    "options": [
+      "It separates and falls back to Earth",
+      "It moves ahead of the second stage",
+      "It turns into liquid oxygen",
+      "It stays attached to orbit the Moon"
+    ],
+    "answerIndex": 0,
+    "reason": "The spent first stage detaches and falls back, shedding dead weight for the second stage (p. 118)."
+  },
+  {
+    "id": "c8_science_ch7_8_q345",
+    "qNum": 345,
+    "question": "Why must a space rocket carry its own oxygen supply along with fuel?",
+    "options": [
+      "Oxygen is used to cool the fins",
+      "Space is filled with carbon dioxide",
+      "Oxygen makes the rocket heavier to stay down",
+      "There is no atmospheric oxygen in outer space to burn the fuel"
+    ],
+    "answerIndex": 3,
+    "reason": "Combustion requires oxygen; outside Earth's atmosphere, rockets must carry onboard oxidizer/oxygen (p. 117)."
+  },
+  {
+    "id": "c8_science_ch7_8_q346",
+    "qNum": 346,
+    "question": "Why do fast-moving objects in fluids (like fish, aeroplanes, and submarines) have special streamlined shapes?",
+    "options": [
+      "To increase their surface area facing the flow",
+      "To stop buoyant force from acting",
+      "To reduce fluid resistance (drag/friction) and move easily through water or air",
+      "To maximize fluid drag"
+    ],
+    "answerIndex": 2,
+    "reason": "Streamlined shapes cut smoothly through air or water, minimizing opposing fluid friction (p. 120 Ex. B Q3)."
+  },
+  {
+    "id": "c8_science_ch7_8_q347",
+    "qNum": 347,
+    "question": "Key Point 9 defines friction as:",
+    "options": [
+      "The combined effect of all forces",
+      "The resistance to motion of one object moving relative to another",
+      "The upward force exerted by a fluid",
+      "Force acting per unit area"
+    ],
+    "answerIndex": 1,
+    "reason": "Key Point 9 defines friction as the resistance to motion of one object moving relative to another (p. 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q348",
+    "qNum": 348,
+    "question": "In which direction does friction always act relative to the motion of a sliding object?",
+    "options": [
+      "Opposite to the direction of motion",
+      "In the same direction as motion",
+      "Straight upward",
+      "Straight downward"
+    ],
+    "answerIndex": 0,
+    "reason": "Friction opposes relative motion between surfaces in contact (p. 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q349",
+    "qNum": 349,
+    "question": "Which of the following is measured in NEWTONS (N) rather than pascals (Pa)?",
+    "options": [
+      "Density and volume",
+      "Area and depth",
+      "Atmospheric pressure and liquid pressure",
+      "Friction, weight, and buoyant force"
+    ],
+    "answerIndex": 3,
+    "reason": "Friction, weight, and buoyant force are all forces measured in newtons (pp. 108, 119)."
+  },
+  {
+    "id": "c8_science_ch7_8_q350",
+    "qNum": 350,
+    "question": "Match the physical quantity to its correct formula: Pressure and Density are, respectively:",
+    "options": [
+      "Area/Force and Volume/Mass",
+      "Mass/Volume and Force/Area",
+      "Force/Area and Mass/Volume",
+      "Force × Area and Mass × Volume"
+    ],
+    "answerIndex": 2,
+    "reason": "Pressure = Force / Area (p. 110) and Density = Mass / Volume (p. 112)."
+  },
+  {
+    "id": "c8_science_ch7_8_q351",
+    "qNum": 351,
+    "question": "Which shape experiences the LEAST resistance when moving rapidly through water?",
+    "options": [
+      "A flat, wide vertical board",
+      "A streamlined (torpedo-like) shape",
+      "An open parachute",
+      "A rough square block"
+    ],
+    "answerIndex": 1,
+    "reason": "Variant of B40: Streamlined shapes minimize fluid resistance (drag) (p. 120 Ex. B Q3)."
+  },
+  {
+    "id": "c8_science_ch7_8_q352",
+    "qNum": 352,
+    "question": "A box weighing 240 N rests on a base of 0.4 m². What pressure does it exert on the floor?",
+    "options": [
+      "600 Pa",
+      "60 Pa",
+      "240.4 Pa",
+      "96 Pa"
+    ],
+    "answerIndex": 0,
+    "reason": "P = F / A = 240 N / 0.4 m² = 600 Pa (pp. 110–111)."
+  },
+  {
+    "id": "c8_science_ch7_8_q353",
+    "qNum": 353,
+    "question": "A car engine pushes forward with 4,000 N while air resistance and road friction oppose with 4,000 N. The car will:",
+    "options": [
+      "Reverse direction",
+      "Speed up rapidly",
+      "Stop instantly",
+      "Continue moving at constant speed in a straight line"
+    ],
+    "answerIndex": 3,
+    "reason": "Net force = 4,000 − 4,000 = 0 N (balanced), so there is no change in motion (p. 109)."
+  },
+  {
+    "id": "c8_science_ch7_8_q354",
+    "qNum": 354,
+    "question": "A cube of mass 270 g has a volume of 100 cm³. Placed in fresh water (density 1.0 g/ cm³), it will:",
+    "options": [
+      "Float, because 2.7 < 1.0",
+      "Stay suspended in the middle",
+      "Sink, because its density (2.7 g/cm³) is greater than water",
+      "Dissolve immediately"
+    ],
+    "answerIndex": 2,
+    "reason": "Density = 270 / 100 = 2.7 g/cm³ > 1.0 g/cm³, so it sinks (pp. 112, 114)."
+  },
+  {
+    "id": "c8_science_ch7_8_q355",
+    "qNum": 355,
+    "question": "A block of mass 60 g has a volume of 100 cm³. Placed in fresh water (density 1.0 g/ cm³), it will:",
+    "options": [
+      "Stay completely submerged at the bottom",
+      "Float, because its density (0.6 g/cm³) is less than water",
+      "Double its mass",
+      "Sink to the bottom"
+    ],
+    "answerIndex": 1,
+    "reason": "Density = 60 / 100 = 0.6 g/cm³ < 1.0 g/cm³, so it floats (pp. 112, 114)."
+  },
+  {
+    "id": "c8_science_ch7_8_q356",
+    "qNum": 356,
+    "question": "In a hydraulic lift, input piston area is 5 cm² and output piston area is 100 cm². What force on the input piston lifts a 2,000 N load?",
+    "options": [
+      "100 N",
+      "10 N",
+      "40,000 N",
+      "200 N"
+    ],
+    "answerIndex": 0,
+    "reason": "Area ratio = 100/5 = 20; input force = 2,000 N / 20 = 100 N (p. 115)."
+  },
+  {
+    "id": "c8_science_ch7_8_q357",
+    "qNum": 357,
+    "question": "At sea level atmospheric pressure is 101,325 Pa. Approximately what is the atmospheric pressure at 20,000 feet?",
+    "options": [
+      "~202,650 Pa",
+      "~101,325 Pa",
+      "~10,000 Pa",
+      "~50,663 Pa (one-half of sea level)"
+    ],
+    "answerIndex": 3,
+    "reason": "At 20,000 feet, pressure is one-half of sea-level pressure: 101,325 / 2 ≈ 50,663 Pa (p. 112 Do You Know?)."
+  },
+  {
+    "id": "c8_science_ch7_8_q358",
+    "qNum": 358,
+    "question": "Which statement correctly pairs a Unit 8 device with its governing physical principle?",
+    "options": [
+      "Submarine → Friction only; Sharp knife → Buoyancy",
+      "Sharp knife → Pascal's principle; Ship floating → Atmospheric pressure",
+      "Hydraulic elevator → Pascal's principle; Bottle rocket → Newton's third law",
+      "Hydraulic elevator → Newton's third law; Bottle rocket → Pascal's principle"
+    ],
+    "answerIndex": 2,
+    "reason": "Hydraulic elevators apply Pascal's principle (p. 115); bottle rockets apply Newton's third law (p. 117)."
+  },
+  {
+    "id": "c8_science_ch7_8_q359",
+    "qNum": 359,
+    "question": "Which of the following statements about pressure is FALSE?",
+    "options": [
+      "1 Pa equals 1 N/m²",
+      "Atmospheric pressure increases as you climb higher up a mountain",
+      "Liquid pressure increases with depth",
+      "Liquid pressure at one depth acts equally in all directions"
+    ],
+    "answerIndex": 1,
+    "reason": "Atmospheric pressure DECREASES (not increases) with altitude (pp. 111–112)."
+  },
+  {
+    "id": "c8_science_ch7_8_q360",
+    "qNum": 360,
+    "question": "Which statement about forces and buoyancy is TRUE?",
+    "options": [
+      "Buoyant force equals the weight of the fluid displaced by an immersed object",
+      "Balanced forces always make an object speed up",
+      "Uniform circular motion requires zero net force",
+      "Steel ships float because steel is less dense than water"
+    ],
+    "answerIndex": 0,
+    "reason": "Buoyant force equals the weight of displaced fluid (p. 113); the other three statements are false."
+  }
+]
