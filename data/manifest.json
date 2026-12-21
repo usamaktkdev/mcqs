@@ -271,6 +271,12 @@
               "title": "Unit 9: Reflection and Refraction of Light & Unit 10: Electricity and Magnetism",
               "file": "data/class8/science/ch9-10.json",
               "count": 360
+            },
+            {
+              "id": "c8_science_ch11_12",
+              "title": "Unit 11: Technology in Everyday Life & Unit 12: Our Universe",
+              "file": "data/class8/science/ch11-12.json",
+              "count": 360
             }
           ]
         }

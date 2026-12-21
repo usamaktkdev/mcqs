@@ -603,11 +603,19 @@ def group_words_into_lines(words: List[WordBox], y_tolerance: float = 3.8) -> Li
     for w in sorted_words:
         placed = False
         w_mid = (w.top + w.bottom) / 2.0
+        w_h = w.bottom - w.top
         for cluster in reversed(clusters[-5:]):
             c_top = min(cw.top for cw in cluster)
             c_bot = max(cw.bottom for cw in cluster)
             c_mid = (c_top + c_bot) / 2.0
-            if abs(w.top - c_top) <= y_tolerance or abs(w_mid - c_mid) <= y_tolerance:
+            # Baseline-aligned low-profile glyphs (e.g., "____" blanks, commas, dots) sit near c_bot
+            # rather than c_top/c_mid, so match them against the line's baseline too.
+            is_baseline_glyph = (
+                w_h <= 3.5
+                and (c_top - 1.0) <= w.top <= (c_bot + 2.5)
+                and abs(w.bottom - c_bot) <= 3.2
+            )
+            if abs(w.top - c_top) <= y_tolerance or abs(w_mid - c_mid) <= y_tolerance or is_baseline_glyph:
                 cluster.append(w)
                 placed = True
                 break

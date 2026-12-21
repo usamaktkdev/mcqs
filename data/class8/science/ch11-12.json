@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "c8_science_ch11_12_q1",
+    "qNum": 1,
+    "question": "Which of the following is NOT a component of toothpaste?",
+    "options": [
+      "Glycerine",
+      "Baking soda",
+      "Lye",
+      "Salt"
+    ],
+    "answerIndex": 2,
+    "reason": "DIY toothpaste uses baking soda, glycerin, salt, and optional peppermint oil; lye (NaOH) is caustic and used in soap making, not toothpaste (pp. 170–171, 183)."
+  },
+  {
+    "id": "c8_science_ch11_12_q2",
+    "qNum": 2,
+    "question": "What is the most important active chemical ingredient in toothpaste for preventing tooth decay?",
+    "options": [
+      "An alkali (base) such as baking soda",
+      "Sand",
+      "A strong acid",
+      "Pure oil"
+    ],
+    "answerIndex": 0,
+    "reason": "An alkali (baking soda) neutralises the acid produced by bacteria decaying food particles on teeth (pp. 170, 183 Ex. B Q1)."
+  },
+  {
+    "id": "c8_science_ch11_12_q3",
+    "qNum": 3,
+    "question": "Things created by humans that make daily life easier or more comfortable (such as toothpaste, solar cookers, wind turbines, and UPS) are collectively called:",
+    "options": [
+      "geology",
+      "astronomy",
+      "erosion",
+      "technology"
+    ],
+    "answerIndex": 3,
+    "reason": "Technology refers to human-made tools, products, and systems created to make life easier or more comfortable (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q4",
+    "qNum": 4,
+    "question": "What directly causes tooth decay when food particles are left on teeth?",
+    "options": [
+      "Acid produced when mouth bacteria decay food particles",
+      "Pure water evaporating",
+      "Calcium freezing on enamel",
+      "Alkali released by saliva"
+    ],
+    "answerIndex": 0,
+    "reason": "Bacteria feed on leftover food particles in teeth and produce acid that corrodes enamel and causes tooth decay (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q5",
+    "qNum": 5,
+    "question": "By what chemical process does alkaline toothpaste protect teeth from bacterial acid?",
+    "options": [
+      "Dispersion",
+      "Saponification",
+      "Combustion",
+      "Neutralisation"
+    ],
+    "answerIndex": 3,
+    "reason": "The alkali in toothpaste neutralises bacterial acid in the mouth, preventing tooth decay (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q6",
+    "qNum": 6,
+    "question": "In a standard homemade toothpaste recipe, how many teaspoons of baking soda and glycerin are combined?",
+    "options": [
+      "3 teaspoons baking soda and 2 teaspoons glycerin",
+      "10 teaspoons salt and 1 teaspoon lye",
+      "2 cups borax and 2 cups washing soda",
+      "4 cups vinegar and 1 cup milk"
+    ],
+    "answerIndex": 0,
+    "reason": "The recipe combines 3 teaspoons baking soda, 2 teaspoons glycerin, a pinch of salt, and 5 optional drops of peppermint oil (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q7",
+    "qNum": 7,
+    "question": "Which optional ingredient is added (about 5 drops) to homemade toothpaste mainly for fresh flavour and scent?",
+    "options": [
+      "Vinegar",
+      "Peppermint oil",
+      "Lye solution",
+      "Olive oil"
+    ],
+    "answerIndex": 1,
+    "reason": "Five drops of peppermint oil (or other flavouring) are added optionally to flavour homemade toothpaste (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q8",
+    "qNum": 8,
+    "question": "Why is baking soda (sodium bicarbonate) chosen as the main solid ingredient in homemade toothpaste?",
+    "options": [
+      "It is a mild alkali that neutralises mouth acids and gently cleans plaque.",
+      "It melts at 100°C.",
+      "It is a strong corrosive acid.",
+      "It turns milk into plastic."
+    ],
+    "answerIndex": 0,
+    "reason": "Baking soda acts as a safe mild base/alkali to neutralise acid and clean debris (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q9",
+    "qNum": 9,
+    "question": "What is the practical role of adding glycerin to baking soda and salt when making homemade toothpaste?",
+    "options": [
+      "To make the powder explode",
+      "To increase acidity",
+      "To harden the mixture into solid rock",
+      "To bind the dry powders into a smooth, spreadable paste"
+    ],
+    "answerIndex": 3,
+    "reason": "Blending glycerin with baking soda and salt turns the dry powders into a smooth paste (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q10",
+    "qNum": 10,
+    "question": "Which container and tool are used to blend baking soda, salt, and glycerin smoothly into homemade toothpaste?",
+    "options": [
+      "A paper strainer",
+      "A mortar (or ceramic container) and pestle (or spoon)",
+      "A voltmeter",
+      "A metal frying pan over high flames"
+    ],
+    "answerIndex": 1,
+    "reason": "Ingredients are mixed in a mortar or ceramic container and blended with a pestle or spoon (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q11",
+    "qNum": 11,
+    "question": "Besides neutralising acid, brushing with toothpaste physically removes what from teeth and gums?",
+    "options": [
+      "Vitamin D",
+      "Food debris and plaque",
+      "Enamel only",
+      "Oxygen"
+    ],
+    "answerIndex": 1,
+    "reason": "Toothpaste helps remove food debris and plaque from teeth and gums (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q12",
+    "qNum": 12,
+    "question": "Because toothpaste contains an alkali to neutralise mouth acids, its pH is:",
+    "options": [
+      "above 7 (basic/alkaline)",
+      "below 2 (strongly acidic)",
+      "exactly 0",
+      "negative"
+    ],
+    "answerIndex": 0,
+    "reason": "Alkaline substances have pH > 7, allowing them to neutralise acidic bacterial by-products (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q13",
+    "qNum": 13,
+    "question": "Making toothpaste, soap, and detergent are all everyday technological applications of:",
+    "options": [
+      "astronomy",
+      "electromagnets",
+      "optics and mirrors",
+      "acids and bases"
+    ],
+    "answerIndex": 3,
+    "reason": "Toothpaste, soap, and detergent are key applications of acids and bases in everyday life (pp. 169–170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q14",
+    "qNum": 14,
+    "question": "How much salt is added to 3 teaspoons of baking soda in the homemade toothpaste recipe?",
+    "options": [
+      "15 grams of salt",
+      "3 cups of salt",
+      "A pinch of salt",
+      "56 grams of salt"
+    ],
+    "answerIndex": 2,
+    "reason": "Only a pinch of salt is mixed with 3 teaspoons of baking soda (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q15",
+    "qNum": 15,
+    "question": "Which of the following is NOT listed as a modern everyday technology that makes life easier?",
+    "options": [
+      "Solar cells and wind turbines",
+      "Natural volcanic eruptions",
+      "UPS for load shedding",
+      "Cellphones and laptops"
+    ],
+    "answerIndex": 1,
+    "reason": "Technology refers to human-created devices and materials, not natural geological disasters (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q16",
+    "qNum": 16,
+    "question": "What is the chemical reaction called in which oils or fats are heated with an alkali (NaOH) to form soap?",
+    "options": [
+      "Saponification",
+      "Photosynthesis",
+      "Sublimation",
+      "Neutralisation"
+    ],
+    "answerIndex": 0,
+    "reason": "Heating oils or fats with an alkali (NaOH) to form sodium salts of fatty acids (soaps) is called saponification (pp. 170, 184 Ex. B Q3)."
+  },
+  {
+    "id": "c8_science_ch11_12_q17",
+    "qNum": 17,
+    "question": "Chemically, ordinary solid soaps formed using sodium hydroxide (NaOH) are:",
+    "options": [
+      "long chains of casein protein",
+      "pure vinegar crystals",
+      "calcium carbonate rocks",
+      "sodium salts of fatty acids (organic acids)"
+    ],
+    "answerIndex": 3,
+    "reason": "Soaps are sodium salts of fatty acids (organic acids) formed by saponification (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q18",
+    "qNum": 18,
+    "question": "Pure sodium hydroxide (NaOH) used in soap making is commonly known as:",
+    "options": [
+      "borax",
+      "glycerin",
+      "lye (caustic soda)",
+      "vinegar"
+    ],
+    "answerIndex": 2,
+    "reason": "Pure sodium hydroxide (NaOH) is also called lye or caustic soda (p. 171; PET CBT 2025 C13)."
+  },
+  {
+    "id": "c8_science_ch11_12_q19",
+    "qNum": 19,
+    "question": "When alkalies react with fats or vegetable oils during saponification, the two products formed are soap and:",
+    "options": [
+      "carbon dioxide",
+      "glycerine",
+      "sand",
+      "vinegar"
+    ],
+    "answerIndex": 1,
+    "reason": "Saponification of fats/oils with an alkali produces soap along with glycerine (p. 170; PST Lower Dir/Swat 2022 #184)."
+  },
+  {
+    "id": "c8_science_ch11_12_q20",
+    "qNum": 20,
+    "question": "When dissolved in water, soaps produce lather that serves to:",
+    "options": [
+      "remove dirt from human skin, clothes, and other solid surfaces",
+      "turn milk into cheese",
+      "neutralise car batteries",
+      "generate electricity"
+    ],
+    "answerIndex": 0,
+    "reason": "Soaps form lather in water to lift and remove dirt from skin, clothes, and solids (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q21",
+    "qNum": 21,
+    "question": "Which pair of reactants is heated together in a saponification reaction?",
+    "options": [
+      "Baking soda and vinegar",
+      "Milk and lemon juice",
+      "Sand and water",
+      "Oils or fats and an alkali (sodium hydroxide, NaOH)"
+    ],
+    "answerIndex": 3,
+    "reason": "Saponification reacts oils/fats with an alkali such as NaOH (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q22",
+    "qNum": 22,
+    "question": "In soap chemistry, fatty acids belong to which category of acids?",
+    "options": [
+      "Radioactive acids",
+      "Gaseous acids",
+      "Organic acids",
+      "Mineral acids"
+    ],
+    "answerIndex": 2,
+    "reason": "Soaps are sodium salts of fatty acids, which are organic acids derived from oils and fats (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q23",
+    "qNum": 23,
+    "question": "By simple definition, soap is made by mixing:",
+    "options": [
+      "borax with sand",
+      "fat or oil with an alkali",
+      "milk with vinegar",
+      "salt with glycerin"
+    ],
+    "answerIndex": 1,
+    "reason": "Soap by definition is fat/oil chemically reacted with an alkali (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q24",
+    "qNum": 24,
+    "question": "What is the chemical formula of the alkali (lye) used to make hard bar soap?",
+    "options": [
+      "NaOH",
+      "HCl",
+      "NaCl",
+      "CO₂"
+    ],
+    "answerIndex": 0,
+    "reason": "Sodium hydroxide has the formula NaOH (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q25",
+    "qNum": 25,
+    "question": "Which statement about saponification is TRUE?",
+    "options": [
+      "It requires freezing oils below 0°C.",
+      "It produces plastic from milk.",
+      "It uses hydrochloric acid to dissolve sand.",
+      "It converts fats/oils and NaOH into sodium salts of fatty acids (soap)."
+    ],
+    "answerIndex": 3,
+    "reason": "Saponification heats oils/fats with NaOH to produce soap (sodium salts of fatty acids) (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q26",
+    "qNum": 26,
+    "question": "Which two plant oils are combined in the classroom soap-making recipe?",
+    "options": [
+      "Diesel and mustard oil",
+      "Engine oil and kerosene",
+      "Coconut oil and olive oil",
+      "Peppermint oil and petrol"
+    ],
+    "answerIndex": 2,
+    "reason": "The recipe combines 56 g coconut oil and 28 g olive oil (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q27",
+    "qNum": 27,
+    "question": "What visible foam does soap produce when agitated with water to help lift away grease and dirt?",
+    "options": [
+      "Smoke",
+      "Lather",
+      "Curds",
+      "Rust"
+    ],
+    "answerIndex": 1,
+    "reason": "Dissolved soap produces lather that helps remove dirt from skin and clothes (p. 170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q28",
+    "qNum": 28,
+    "question": "Why is a small amount of essential oil optionally added to soap paste before molding?",
+    "options": [
+      "To give the soap a pleasant fragrance",
+      "To make it acidic",
+      "To prevent lather",
+      "To replace NaOH"
+    ],
+    "answerIndex": 0,
+    "reason": "Essential oils are optional fragrance additives in handmade soap (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q29",
+    "qNum": 29,
+    "question": "Which of the following is NOT needed to produce basic unscented soap by saponification?",
+    "options": [
+      "Distilled water",
+      "Oils or fats",
+      "Sodium hydroxide (lye)",
+      "Vinegar"
+    ],
+    "answerIndex": 3,
+    "reason": "Vinegar (an acid) would neutralise the alkali and is used for milk plastic, not soap making (pp. 170–172)."
+  },
+  {
+    "id": "c8_science_ch11_12_q30",
+    "qNum": 30,
+    "question": "In industrial soap preparation, passing steam through the mixture of fats/oils and caustic soda primarily helps to:",
+    "options": [
+      "freeze the soap",
+      "produce vinegar",
+      "melt the fats in the mixture",
+      "add sand"
+    ],
+    "answerIndex": 2,
+    "reason": "Heating/steam melts solid fats so they mix and react thoroughly with NaOH (p. 170; PST Bannu 2025 #61)."
+  },
+  {
+    "id": "c8_science_ch11_12_q31",
+    "qNum": 31,
+    "question": "In making soap, when lye is completely dissolved, the solution is left to cool to",
+    "options": [
+      "50°C.",
+      "100°C.",
+      "5°C",
+      "10°C"
+    ],
+    "answerIndex": 1,
+    "reason": "When lye is completely dissolved in distilled water, the solution is left to cool to 100°C (pp. 171, 183 Ex. A Q5)."
+  },
+  {
+    "id": "c8_science_ch11_12_q32",
+    "qNum": 32,
+    "question": "When preparing a lye (NaOH) solution for soap making, what is the STRICT safety rule for mixing lye and water?",
+    "options": [
+      "Add lye slowly into water while stirring gently — NEVER add water into lye.",
+      "Boil dry lye first without goggles.",
+      "Pour water quickly onto dry lye.",
+      "Mix them with bare hands."
+    ],
+    "answerIndex": 0,
+    "reason": "Always add lye to water, never water to lye, because the reaction is highly exothermic and may splash or produce fumes (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q33",
+    "qNum": 33,
+    "question": "Why is dissolving sodium hydroxide (lye) in water considered hazardous if done carelessly?",
+    "options": [
+      "The mixture freezes instantly.",
+      "It creates a strong magnetic field.",
+      "It turns into solid glass.",
+      "The reaction is highly exothermic (releases intense heat) and may produce fumes."
+    ],
+    "answerIndex": 3,
+    "reason": "Dissolving NaOH in water is highly exothermic and can release irritating fumes (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q34",
+    "qNum": 34,
+    "question": "Before mixing with the lye solution in the classroom soap recipe, the coconut oil and olive oil are heated in a pan up to:",
+    "options": [
+      "100°C",
+      "200°C",
+      "50°C",
+      "10°C"
+    ],
+    "answerIndex": 2,
+    "reason": "Coconut oil and olive oil are warmed in a pan up to 50°C (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q35",
+    "qNum": 35,
+    "question": "After pouring the thick soap paste into molds and covering them, how long is the soap left to set before it is ready?",
+    "options": [
+      "Two months",
+      "Two days",
+      "2 minutes",
+      "2 hours"
+    ],
+    "answerIndex": 1,
+    "reason": "The covered molds are left undisturbed for two days for the soap to set (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q36",
+    "qNum": 36,
+    "question": "In the handmade soap procedure, which pair correctly matches the target temperatures of the lye solution and the oil mixture?",
+    "options": [
+      "Lye cooled to 100°C; oils heated to 50°C",
+      "Lye cooled to 5°C; oils heated to 150°C",
+      "Lye cooled to 50°C; oils frozen to 0°C",
+      "Both boiled at 200°C"
+    ],
+    "answerIndex": 0,
+    "reason": "Lye solution is left to cool to 100°C, while the coconut and olive oils are heated to 50°C (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q37",
+    "qNum": 37,
+    "question": "Which personal protective equipment must be worn when handling lye (NaOH) during soap making?",
+    "options": [
+      "Sunglasses only",
+      "No protection is needed",
+      "Only wool mittens",
+      "Disposable gloves and safety goggles"
+    ],
+    "answerIndex": 3,
+    "reason": "Disposable gloves and safety goggles protect skin and eyes from corrosive NaOH splashes and fumes (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q38",
+    "qNum": 38,
+    "question": "Which stirring tool is recommended for gently stirring lye into water?",
+    "options": [
+      "A paper straw",
+      "A bare finger",
+      "A glass rod or wooden spoon",
+      "An aluminum wire"
+    ],
+    "answerIndex": 2,
+    "reason": "A glass rod or wooden spoon resists corrosion by strong alkali (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q39",
+    "qNum": 39,
+    "question": "In the classroom soap recipe, what exact masses of coconut oil and olive oil are used?",
+    "options": [
+      "15 g coconut oil and 30 g olive oil",
+      "56 g coconut oil and 28 g olive oil",
+      "100 g coconut oil and 100 g olive oil",
+      "5 g coconut oil and 5 g olive oil"
+    ],
+    "answerIndex": 1,
+    "reason": "The recipe specifies 56 g coconut oil, 28 g olive oil, 15 g lye, and 30 g distilled water (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q40",
+    "qNum": 40,
+    "question": "How much pure sodium hydroxide (lye) and distilled water are measured in the classroom soap recipe?",
+    "options": [
+      "15 g lye and 30 g distilled water",
+      "100 g lye and 10 g water",
+      "2 cups lye and 4 cups water",
+      "56 g lye and 28 g tap water"
+    ],
+    "answerIndex": 0,
+    "reason": "The recipe calls for 15 g pure NaOH (lye) dissolved in 30 g distilled water (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q41",
+    "qNum": 41,
+    "question": "After pouring the thick soap paste into molds, what two layers are placed over the mold to keep heat in while it sets?",
+    "options": [
+      "Wet tissue and vinegar",
+      "Ice cubes and plastic wrap",
+      "Aluminium foil and sand",
+      "First cardboard and then a towel"
+    ],
+    "answerIndex": 3,
+    "reason": "The mold is covered first with cardboard and then with a towel for two days (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q42",
+    "qNum": 42,
+    "question": "Why is DISTILLED water rather than hard tap water specified for dissolving lye in soap making?",
+    "options": [
+      "Tap water does not dissolve NaOH.",
+      "Distilled water is acidic.",
+      "Distilled water is free of dissolved minerals/ impurities that could interfere with the saponification reaction.",
+      "Distilled water smells like peppermint."
+    ],
+    "answerIndex": 2,
+    "reason": "Distilled water ensures pure reaction conditions without unwanted mineral salts (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q43",
+    "qNum": 43,
+    "question": "When pouring the lye solution into the warm oils, how long should the mixture be stirred or blended?",
+    "options": [
+      "Until it catches fire",
+      "Until a thick paste is obtained",
+      "For exactly 2 seconds",
+      "Until it turns into clear water"
+    ],
+    "answerIndex": 1,
+    "reason": "The lye and oil mixture is blended thoroughly until a thick paste forms before pouring into molds (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q44",
+    "qNum": 44,
+    "question": "In the soap recipe (56 g coconut oil, 28 g olive oil), the mass of coconut oil is how many times the mass of olive oil?",
+    "options": [
+      "Twice (2 times)",
+      "Equal",
+      "Half",
+      "Four times"
+    ],
+    "answerIndex": 0,
+    "reason": "56 g / 28 g = 2, so coconut oil is double the mass of olive oil (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q45",
+    "qNum": 45,
+    "question": "Which step is UNSAFE during homemade soap preparation?",
+    "options": [
+      "Wearing safety goggles",
+      "Stirring with a glass rod",
+      "Covering the mold with cardboard and a towel",
+      "Pouring water directly onto dry lye"
+    ],
+    "answerIndex": 3,
+    "reason": "Pouring water into dry lye can cause violent exothermic splashing and fumes (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q46",
+    "qNum": 46,
+    "question": "Which substance is used to make milk plastic?",
+    "options": [
+      "Baking soda",
+      "Glycerine",
+      "Vinegar",
+      "Borax"
+    ],
+    "answerIndex": 2,
+    "reason": "Vinegar (an acid) is added to warm milk to link casein protein molecules into milk plastic (pp. 171–172, 183)."
+  },
+  {
+    "id": "c8_science_ch11_12_q47",
+    "qNum": 47,
+    "question": "Why does warm milk turn into a moldable plastic-like solid when vinegar is added to it?",
+    "options": [
+      "Milk sugar evaporates immediately.",
+      "The acid in vinegar causes casein protein molecules in milk to combine into long-chain polymer structures called casein plastic.",
+      "Vinegar freezes the water in milk.",
+      "Vinegar turns milk into sodium hydroxide."
+    ],
+    "answerIndex": 1,
+    "reason": "Mixing milk with an acid causes casein molecules to link into long chains forming casein/milk plastic (pp. 171, 183 Ex. B Q2)."
+  },
+  {
+    "id": "c8_science_ch11_12_q48",
+    "qNum": 48,
+    "question": "Milk contains a protein called casein. When milk is mixed with an acid, casein molecules combine to form a long-chain product called:",
+    "options": [
+      "casein iron",
+      "milk shake",
+      "casein plastic (milk plastic)",
+      "washing soda"
+    ],
+    "answerIndex": 2,
+    "reason": "Casein molecules combine in acid to form casein plastic / milk plastic (p. 171; PST Southern Districts 2025 #135/ #74)."
+  },
+  {
+    "id": "c8_science_ch11_12_q49",
+    "qNum": 49,
+    "question": "Making bioplastic from milk and vinegar is an everyday application of which branch of science?",
+    "options": [
+      "Metallurgy",
+      "Seismology",
+      "Astronomy",
+      "Biotechnology"
+    ],
+    "answerIndex": 3,
+    "reason": "Producing bioplastic from milk and vinegar is an application of biotechnology (pp. 169, 172)."
+  },
+  {
+    "id": "c8_science_ch11_12_q50",
+    "qNum": 50,
+    "question": "When vinegar is stirred into warm milk, the milk immediately separates into two parts called:",
+    "options": [
+      "salt and glycerin",
+      "oil and lye",
+      "curds and whey",
+      "borax and soda"
+    ],
+    "answerIndex": 2,
+    "reason": "Acid causes warm milk to separate into solid curds (milk plastic) and liquid whey (p. 172)."
+  },
+  {
+    "id": "c8_science_ch11_12_q51",
+    "qNum": 51,
+    "question": "Historically and in crafts, hardened milk (casein) plastic has been used to make:",
+    "options": [
+      "electric wires and fuses",
+      "buttons, decorative buckles, beads, combs, brushes, and toys",
+      "solar cooker mirrors",
+      "car engines"
+    ],
+    "answerIndex": 1,
+    "reason": "Milk plastic is molded into buttons, decorative buckles, beads, combs, brushes, and small toys (p. 172)."
+  },
+  {
+    "id": "c8_science_ch11_12_q52",
+    "qNum": 52,
+    "question": "Why does vinegar work to separate milk plastic from milk?",
+    "options": [
+      "Because vinegar is an acid that causes casein protein to unfold and join into long chains",
+      "Because vinegar is an oil",
+      "Because vinegar is a catalyst metal",
+      "Because vinegar is a strong alkali"
+    ],
+    "answerIndex": 0,
+    "reason": "The acid in vinegar triggers casein protein molecules to bond into long plastic-like chains (pp. 171–172)."
+  },
+  {
+    "id": "c8_science_ch11_12_q53",
+    "qNum": 53,
+    "question": "Which specific protein present in milk is responsible for forming milk bioplastic?",
+    "options": [
+      "Keratin",
+      "Haemoglobin",
+      "Chlorophyll",
+      "Casein"
+    ],
+    "answerIndex": 3,
+    "reason": "Casein is the milk protein that forms long-chain casein plastic when mixed with acid (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q54",
+    "qNum": 54,
+    "question": "Milk is a nutrient-rich liquid containing which set of nutrients?",
+    "options": [
+      "Only water and salt",
+      "Lye, borax, and iron",
+      "Protein, fats, carbohydrates, calcium, and vitamin D",
+      "Only starch and sand"
+    ],
+    "answerIndex": 2,
+    "reason": "Milk contains protein, fats, carbohydrates, calcium, and vitamin D (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q55",
+    "qNum": 55,
+    "question": "Yogurt, cheese, cream, and butter made from milk are collectively known as:",
+    "options": [
+      "mineral salts",
+      "dairy products",
+      "fossil fuels",
+      "saponified products"
+    ],
+    "answerIndex": 1,
+    "reason": "Products made from milk (yogurt, cheese, cream, butter) are called dairy products (p. 171)."
+  },
+  {
+    "id": "c8_science_ch11_12_q56",
+    "qNum": 56,
+    "question": "When making milk plastic, why is the curdled milk mixture poured through a strainer and pressed with a spoon and paper towel?",
+    "options": [
+      "To remove liquid whey and leftover moisture so the solid milk plastic can be kneaded and dried",
+      "To boil the plastic",
+      "To add more vinegar",
+      "To dissolve the casein"
+    ],
+    "answerIndex": 0,
+    "reason": "Straining, pressing, kneading, and blotting with paper towel remove liquid whey so the plastic dries hard (p. 172)."
+  },
+  {
+    "id": "c8_science_ch11_12_q57",
+    "qNum": 57,
+    "question": "To make red or blue coloured milk plastic, AT WHAT STAGE should food colouring be added?",
+    "options": [
+      "After the plastic has dried completely hard",
+      "To the discarded whey only",
+      "To the paper towel",
+      "To the milk before warming it"
+    ],
+    "answerIndex": 3,
+    "reason": "Food colours are added to the milk before warming it so the colour mixes evenly throughout the casein plastic (p. 172)."
+  },
+  {
+    "id": "c8_science_ch11_12_q58",
+    "qNum": 58,
+    "question": "How hot should the milk be heated before adding vinegar to make milk plastic?",
+    "options": [
+      "Heated to 300°C",
+      "Not warmed at all",
+      "Just warm (not violently boiled over)",
+      "Frozen solid at 0°C"
+    ],
+    "answerIndex": 2,
+    "reason": "Heat one cup of milk in a pan until it is just warm, then add vinegar (p. 172)."
+  },
+  {
+    "id": "c8_science_ch11_12_q59",
+    "qNum": 59,
+    "question": "In the classroom milk-plastic recipe, what quantities of milk and vinegar are specified?",
+    "options": [
+      "56 g milk and 15 g lye",
+      "1 cup of milk and 4 cups of vinegar",
+      "4 cups of milk and 1 drop of oil",
+      "2 cups of borax and 2 cups of milk"
+    ],
+    "answerIndex": 1,
+    "reason": "The recipe lists 1 cup of milk and 4 cups of vinegar (p. 172)."
+  },
+  {
+    "id": "c8_science_ch11_12_q60",
+    "qNum": 60,
+    "question": "When warm milk separates on adding vinegar, the liquid portion that passes through the strainer is called:",
+    "options": [
+      "whey",
+      "curd",
+      "lye",
+      "glycerin"
+    ],
+    "answerIndex": 0,
+    "reason": "The liquid strained away is whey; the solid curds left behind form the milk plastic (p. 172)."
+  },
+  {
+    "id": "c8_science_ch11_12_q61",
+    "qNum": 61,
+    "question": "A substance or mixture of substances used for washing and cleaning that acts like soap but is NOT chemically a soap is called a:",
+    "options": [
+      "solar cooker",
+      "voltmeter",
+      "casein plastic",
+      "detergent"
+    ],
+    "answerIndex": 3,
+    "reason": "Detergents are washing and cleaning mixtures whose action resembles soap, though they are not soaps (p. 172)."
+  },
+  {
+    "id": "c8_science_ch11_12_q62",
+    "qNum": 62,
+    "question": "Which three main dry ingredients are mixed in equal amounts (2 cups each) to make homemade laundry detergent?",
+    "options": [
+      "Glycerin, sugar, and sand",
+      "Coconut oil, olive oil, and lye",
+      "Washing soda, baking soda, and borax",
+      "Milk, vinegar, and salt"
+    ],
+    "answerIndex": 2,
+    "reason": "Homemade detergent combines 2 cups washing soda, 2 cups baking soda, 2 cups borax, and 2–3 drops optional essential oil (p. 173)."
+  },
+  {
+    "id": "c8_science_ch11_12_q63",
+    "qNum": 63,
+    "question": "In the homemade detergent recipe, how many cups of EACH of the three dry powders (washing soda, baking soda, borax) are combined?",
+    "options": [
+      "1 cup each",
+      "2 cups each",
+      "5 cups each",
+      "10 cups each"
+    ],
+    "answerIndex": 1,
+    "reason": "Equal 2-cup portions of washing soda, baking soda, and borax are mixed together (p. 173)."
+  },
+  {
+    "id": "c8_science_ch11_12_q64",
+    "qNum": 64,
+    "question": "How many drops of essential oil may optionally be added to the homemade detergent mixture for scent?",
+    "options": [
+      "2–3 drops",
+      "1 cup",
+      "200 drops",
+      "50 drops"
+    ],
+    "answerIndex": 0,
+    "reason": "Only 2–3 drops of optional essential oil are added to scent the detergent (p. 173)."
+  },
+  {
+    "id": "c8_science_ch11_12_q65",
+    "qNum": 65,
+    "question": "How are the ingredients combined in the homemade detergent preparation?",
+    "options": [
+      "Heated on a parabolic mirror",
+      "Boiled at 100°C with lye",
+      "Strained through cloth to remove whey",
+      "Placed in a lidded container and shaken thoroughly"
+    ],
+    "answerIndex": 3,
+    "reason": "Add ingredients to a container, place the lid on, and shake thoroughly to mix (p. 173)."
+  },
+  {
+    "id": "c8_science_ch11_12_q66",
+    "qNum": 66,
+    "question": "Which statement accurately compares detergents and soaps?",
+    "options": [
+      "Detergents are made only from milk and vinegar.",
+      "Detergents cannot clean clothes.",
+      "Detergents act like soaps for washing and cleaning, but chemically they are not soaps.",
+      "Soaps and detergents are chemically identical."
+    ],
+    "answerIndex": 2,
+    "reason": "Detergents perform a soap-like cleaning action without being soaps (p. 172)."
+  },
+  {
+    "id": "c8_science_ch11_12_q67",
+    "qNum": 67,
+    "question": "Which of the following is NOT an ingredient in the homemade detergent recipe?",
+    "options": [
+      "Baking soda",
+      "Vinegar",
+      "Borax",
+      "Washing soda"
+    ],
+    "answerIndex": 1,
+    "reason": "Vinegar is acidic and would react with baking/washing soda; detergent uses washing soda, baking soda, and borax (p. 173)."
+  },
+  {
+    "id": "c8_science_ch11_12_q68",
+    "qNum": 68,
+    "question": "Washing soda, baking soda, and borax are all mild to moderate:",
+    "options": [
+      "bases / alkaline salts",
+      "oils",
+      "acids",
+      "metals"
+    ],
+    "answerIndex": 0,
+    "reason": "All three are alkaline cleaning compounds used in base-based cleaning technology (pp. 169, 173)."
+  },
+  {
+    "id": "c8_science_ch11_12_q69",
+    "qNum": 69,
+    "question": "If you mix 2 cups washing soda, 2 cups baking soda, and 2 cups borax, what is the total volume of dry homemade detergent produced?",
+    "options": [
+      "2 cups",
+      "4 cups",
+      "8 cups",
+      "6 cups"
+    ],
+    "answerIndex": 3,
+    "reason": "2 + 2 + 2 = 6 cups of dry detergent powder (p. 173)."
+  },
+  {
+    "id": "c8_science_ch11_12_q70",
+    "qNum": 70,
+    "question": "Which single household alkali appears in BOTH the homemade toothpaste recipe and the homemade detergent recipe?",
+    "options": [
+      "Lye",
+      "Coconut oil",
+      "Baking soda",
+      "Borax"
+    ],
+    "answerIndex": 2,
+    "reason": "Baking soda is used in both toothpaste (3 tsp) and homemade detergent (2 cups) (pp. 170, 173)."
+  },
+  {
+    "id": "c8_science_ch11_12_q71",
+    "qNum": 71,
+    "question": "Unlike soap making (which requires heating oils and dissolving caustic lye), making dry homemade detergent requires:",
+    "options": [
+      "separating curds and whey",
+      "no heating — simply measuring and shaking the dry ingredients together",
+      "heating to 200°C",
+      "two days of curing under a towel"
+    ],
+    "answerIndex": 1,
+    "reason": "Homemade detergent is a dry powder blend mixed simply by shaking in a closed container (p. 173)."
+  },
+  {
+    "id": "c8_science_ch11_12_q72",
+    "qNum": 72,
+    "question": "What is the primary everyday purpose of both soaps and detergents?",
+    "options": [
+      "Washing and cleaning dirt and grease",
+      "Cooking food using sunlight",
+      "Generating AC electricity",
+      "Measuring wind direction"
+    ],
+    "answerIndex": 0,
+    "reason": "Both soaps and detergents are cleaning agents designed to wash away dirt (pp. 170, 172)."
+  },
+  {
+    "id": "c8_science_ch11_12_q73",
+    "qNum": 73,
+    "question": "Washing soda (used in homemade detergent) is chemically sodium carbonate, containing which constituent elements?",
+    "options": [
+      "Fe, O, and S",
+      "Ca, P, and N",
+      "Na, H, and Cl",
+      "Na, C, and O"
+    ],
+    "answerIndex": 3,
+    "reason": "Washing soda (Na₂CO₃) consists of sodium (Na), carbon (C), and oxygen (O) (p. 173; DM 2022 #119)."
+  },
+  {
+    "id": "c8_science_ch11_12_q74",
+    "qNum": 74,
+    "question": "Why should homemade dry detergent be kept in a container with a tight-fitting lid?",
+    "options": [
+      "To reflect sunlight",
+      "Because it explodes in air",
+      "To allow mixing by shaking and keep moisture out so the powder does not clump",
+      "To let curds separate"
+    ],
+    "answerIndex": 2,
+    "reason": "A lidded container lets you shake the mixture thoroughly and keeps dry powders moisture-free (p. 173)."
+  },
+  {
+    "id": "c8_science_ch11_12_q75",
+    "qNum": 75,
+    "question": "Which group of three homemade products represents applications of acids and bases in daily life?",
+    "options": [
+      "Wind turbine, UPS, and windsock",
+      "Toothpaste, soap, and detergent",
+      "Telescope, space probe, and pulsar",
+      "Solar cooker, plywood, and rope"
+    ],
+    "answerIndex": 1,
+    "reason": "Toothpaste, soap, and detergent are the three acid-base household technology applications (pp. 169–173)."
+  },
+  {
+    "id": "c8_science_ch11_12_q76",
+    "qNum": 76,
+    "question": "What type of mirror is used in solar cooker?",
+    "options": [
+      "Plane",
+      "Convex",
+      "Concave",
+      "Flat"
+    ],
+    "answerIndex": 2,
+    "reason": "A concave mirror converges parallel sunlight to a single hot focal point where the cooking pot sits (pp. 173–174, 183)."
+  },
+  {
+    "id": "c8_science_ch11_12_q77",
+    "qNum": 77,
+    "question": "Why is a CONCAVE mirror much better than a convex mirror for building a solar cooker?",
+    "options": [
+      "A concave mirror converges parallel sun rays to a single focal point (F) to concentrate intense heat, whereas a convex mirror spreads rays outward.",
+      "A concave mirror works in total darkness.",
+      "A concave mirror diverges sunlight away from the pot.",
+      "A convex mirror absorbs all sunlight."
+    ],
+    "answerIndex": 0,
+    "reason": "Concave mirrors focus parallel sunlight to F, concentrating thermal energy; convex mirrors diverge rays (pp. 173– 174, 184 Ex. B Q4)."
+  },
+  {
+    "id": "c8_science_ch11_12_q78",
+    "qNum": 78,
+    "question": "What is a major ADVANTAGE and a major LIMITATION of a solar cooker?",
+    "options": [
+      "Advantage: uses coal; Limitation: too bright at night",
+      "Advantage: works underground; Limitation: needs 230 V mains",
+      "Advantage: fuel-free and environment-friendly (no smoke/fire); Limitation: cannot work at night or in cloudy/rainy weather and must be tracked as the Sun moves",
+      "Advantage: freezes food; Limitation: produces loud noise"
+    ],
+    "answerIndex": 2,
+    "reason": "Solar cookers are clean and fuel-free, but depend on direct sunlight and have limited utility in cloudy/rainy regions or at night (pp. 174, 184 Ex. B Q5)."
+  },
+  {
+    "id": "c8_science_ch11_12_q79",
+    "qNum": 79,
+    "question": "Why does Pakistan have HIGH potential for using solar cookers effectively?",
+    "options": [
+      "Because solar cookers run on natural gas",
+      "Because Pakistan receives abundant bright sunshine throughout most of the year",
+      "Because Pakistan has no wind",
+      "Because Pakistan has zero sunlight"
+    ],
+    "answerIndex": 1,
+    "reason": "Abundant sunny days across Pakistan make solar cookers an ideal fuel-saving, eco-friendly option (p. 184 Ex. B Q6)."
+  },
+  {
+    "id": "c8_science_ch11_12_q80",
+    "qNum": 80,
+    "question": "In a spherical concave-mirror solar cooker, where must the cooking pot be placed to receive maximum heat?",
+    "options": [
+      "At the focal point (principal focus, F) of the concave mirror",
+      "At infinity",
+      "Behind the mirror",
+      "On the ground beside the stand"
+    ],
+    "answerIndex": 0,
+    "reason": "Parallel sunlight reflects off the concave surface and concentrates at the focal point F (pp. 173–174, 184)."
+  },
+  {
+    "id": "c8_science_ch11_12_q81",
+    "qNum": 81,
+    "question": "How was solar energy concentrated to produce high heat using optical devices?",
+    "options": [
+      "Using coal and gas burners",
+      "Using electric motors",
+      "Using wooden sticks",
+      "Using curved (spherical/concave) mirrors and lenses"
+    ],
+    "answerIndex": 3,
+    "reason": "Spherical/concave mirrors (and lenses) focus sunlight to a hot spot to generate heat (p. 173; CT Peshawar 2025 #67)."
+  },
+  {
+    "id": "c8_science_ch11_12_q82",
+    "qNum": 82,
+    "question": "Why is it NOT recommended to leave a meal unattended while cooking on a parabolic solar cooker?",
+    "options": [
+      "Because the mirror turns convex",
+      "Because the food freezes",
+      "Because of the very high heat, rapid cooking, and the continuous movement of the Sun across the sky",
+      "Because it heats up very slowly"
+    ],
+    "answerIndex": 2,
+    "reason": "Parabolic cookers heat rapidly to high temperatures and must be adjusted as the Sun moves across the sky (p. 174 Point to Ponder)."
+  },
+  {
+    "id": "c8_science_ch11_12_q83",
+    "qNum": 83,
+    "question": "A concave-mirror solar cooker converts solar (light) energy directly into:",
+    "options": [
+      "nuclear energy",
+      "heat (thermal) energy",
+      "electrical energy",
+      "sound energy"
+    ],
+    "answerIndex": 1,
+    "reason": "A solar cooker focuses sunlight to convert solar energy into thermal (heat) energy for cooking (pp. 169, 174)."
+  },
+  {
+    "id": "c8_science_ch11_12_q84",
+    "qNum": 84,
+    "question": "Which surface of a spherical concave mirror is made shiny and reflecting?",
+    "options": [
+      "The inner curved (hollow) surface",
+      "The outer bulging surface",
+      "Only the flat back rim",
+      "Neither surface"
+    ],
+    "answerIndex": 0,
+    "reason": "In a concave mirror, the inside surface of the spherical section is reflecting (p. 173)."
+  },
+  {
+    "id": "c8_science_ch11_12_q85",
+    "qNum": 85,
+    "question": "When parallel rays of sunlight travel along the principal axis and strike a concave solar reflector, they reflect and converge at a single point called the:",
+    "options": [
+      "shadow",
+      "frame",
+      "pole",
+      "focus point (F)"
+    ],
+    "answerIndex": 3,
+    "reason": "Parallel rays along the principal axis converge at the focal point F in front of a concave mirror (pp. 173–174)."
+  },
+  {
+    "id": "c8_science_ch11_12_q86",
+    "qNum": 86,
+    "question": "In which geographic or weather conditions would a solar cooker have VERY LIMITED utility?",
+    "options": [
+      "Dry sunlit valleys",
+      "Sunny desert plains",
+      "Regions with heavy cloud cover, frequent rain, long polar winters, or at night",
+      "Open sunny rooftops in summer"
+    ],
+    "answerIndex": 2,
+    "reason": "Solar cookers require direct sunlight, so cloudy, rainy, or dark winter locations limit their use (p. 184 Ex. B Q5)."
+  },
+  {
+    "id": "c8_science_ch11_12_q87",
+    "qNum": 87,
+    "question": "Because parabolic solar cookers heat up fast and reach high temperatures, they are well suited for:",
+    "options": [
+      "freezing ice cream",
+      "grilling, boiling, steaming, and frying",
+      "charging batteries directly",
+      "magnetizing iron nails"
+    ],
+    "answerIndex": 1,
+    "reason": "Parabolic cookers get hot enough for grilling, boiling, steaming, and frying (p. 174 Point to Ponder)."
+  },
+  {
+    "id": "c8_science_ch11_12_q88",
+    "qNum": 88,
+    "question": "Why is a solar cooker described as environment-friendly?",
+    "options": [
+      "It does not use fire or consume any fuel, producing zero smoke or greenhouse emissions.",
+      "It uses an inverter.",
+      "It cools the atmosphere.",
+      "It burns clean coal."
+    ],
+    "answerIndex": 0,
+    "reason": "Solar cookers harness sunlight without fire or fuel, making them completely clean and eco-friendly (p. 174)."
+  },
+  {
+    "id": "c8_science_ch11_12_q89",
+    "qNum": 89,
+    "question": "Touching the hot metal part of a car's seat belt buckle after the car has been parked in direct sunlight demonstrates that:",
+    "options": [
+      "sunlight is cold",
+      "metals reflect 100% of heat",
+      "cars generate electricity from seat belts",
+      "objects and metals absorb direct sunlight and become very hot — the same heating principle harnessed by solar cookers"
+    ],
+    "answerIndex": 3,
+    "reason": "Direct sunlight warms objects and metals strongly; focusing sunlight amplifies this heat enough to cook food (p. 173)."
+  },
+  {
+    "id": "c8_science_ch11_12_q90",
+    "qNum": 90,
+    "question": "Which set lists the main structural parts of a parabolic solar cooker?",
+    "options": [
+      "Battery, inverter, and wall plug",
+      "Rotor blades, cork, and voltmeter",
+      "Reflector, focus/pot holder, adjust pole, frame, clip, and stand",
+      "Mortar, pestle, and strainer"
+    ],
+    "answerIndex": 2,
+    "reason": "A parabolic solar cooker includes reflector, focus/pot support, adjust pole, frame, clip, and stand (p. 174)."
+  },
+  {
+    "id": "c8_science_ch11_12_q91",
+    "qNum": 91,
+    "question": "When building a parabolic solar cooker from wood, thin plywood sheets of roughly what thickness are recommended?",
+    "options": [
+      "0.1 mm",
+      "5 mm",
+      "100 mm",
+      "50 mm"
+    ],
+    "answerIndex": 1,
+    "reason": "Thin plywood sheets around 5 mm thick can bend smoothly into a parabolic dish (p. 174)."
+  },
+  {
+    "id": "c8_science_ch11_12_q92",
+    "qNum": 92,
+    "question": "To curve flat 5 mm plywood into a dish resembling a parabola, the plywood is first cut into the shape of:",
+    "options": [
+      "petals",
+      "spheres",
+      "long cubes",
+      "cylinders"
+    ],
+    "answerIndex": 0,
+    "reason": "Cutting plywood into wedge-like petals allows them to bend together into a parabolic bowl (p. 175)."
+  },
+  {
+    "id": "c8_science_ch11_12_q93",
+    "qNum": 93,
+    "question": "How are the narrow inner ends of the plywood petals joined firmly at the centre of the parabolic dish?",
+    "options": [
+      "Glued with vinegar",
+      "Tied with tissue paper",
+      "Melted with lye",
+      "Sandwiched between two round sheets of plywood using bolts, washers, and nuts"
+    ],
+    "answerIndex": 3,
+    "reason": "Two round plywood discs sandwich the narrow petal tips using bolts, washers, and nuts (p. 175)."
+  },
+  {
+    "id": "c8_science_ch11_12_q94",
+    "qNum": 94,
+    "question": "What fasteners are used to pull and hold the curved plywood petals together gradually from the centre out toward the edges?",
+    "options": [
+      "Pony beads",
+      "Magnets",
+      "Plastic ties (cable ties)",
+      "Glass rods"
+    ],
+    "answerIndex": 2,
+    "reason": "Plastic cable ties fix adjacent plywood petals together progressively from centre to rim (p. 175)."
+  },
+  {
+    "id": "c8_science_ch11_12_q95",
+    "qNum": 95,
+    "question": "What shiny material is applied onto the inside of the bent plywood petals to reflect sunlight onto the focus?",
+    "options": [
+      "Cardboard",
+      "Aluminium foil or adhesive aluminium tape",
+      "Black cloth",
+      "Sandpaper"
+    ],
+    "answerIndex": 1,
+    "reason": "Adhesive aluminium tape (or aluminium foil) creates the shiny reflective inner surface of the parabolic dish (pp. 174, 176)."
+  },
+  {
+    "id": "c8_science_ch11_12_q96",
+    "qNum": 96,
+    "question": "Why must the supporting frame of a parabolic solar cooker be stiff and fixed securely to the ground?",
+    "options": [
+      "Because the curved parabolic shape can accumulate strong wind pressure, and the frame must stay stable while supporting the cooking pot",
+      "Because the dish attracts lightning",
+      "Because plywood floats in air",
+      "To generate wind electricity"
+    ],
+    "answerIndex": 0,
+    "reason": "The large dish catches wind pressure, so a stiff ground-fixed frame keeps both cooker and pot stable (p. 176)."
+  },
+  {
+    "id": "c8_science_ch11_12_q97",
+    "qNum": 97,
+    "question": "What is the purpose of wrapping rope around the assembled plywood petals at the end of shaping the parabola?",
+    "options": [
+      "To absorb sunlight",
+      "To replace aluminium tape",
+      "To hang the cooker from a tree",
+      "To pull and hold the petals in their final parabolic curve"
+    ],
+    "answerIndex": 3,
+    "reason": "Rope (or plastic cable) holds the petals tightly in their final curved parabolic shape (pp. 174–175)."
+  },
+  {
+    "id": "c8_science_ch11_12_q98",
+    "qNum": 98,
+    "question": "In addition to plywood, rope, bolts, and aluminium foil, what is included in the solar cooker materials list to stiffen the parabola?",
+    "options": [
+      "Tissue paper",
+      "Dry clay",
+      "Plastic or metal strips",
+      "Baking soda"
+    ],
+    "answerIndex": 2,
+    "reason": "Plastic or metal is used to stiffen the parabolic dish (p. 174)."
+  },
+  {
+    "id": "c8_science_ch11_12_q99",
+    "qNum": 99,
+    "question": "When fastening the plywood petals with cable ties, in which direction is it easiest to fix them?",
+    "options": [
+      "From the outer edge inward",
+      "Gradually from the centre toward the outer edges of the parabola",
+      "Randomly skipping every third petal",
+      "Only along one side"
+    ],
+    "answerIndex": 1,
+    "reason": "Fixing cable ties gradually from the centre outward draws the petals smoothly into a parabolic curve (p. 175)."
+  },
+  {
+    "id": "c8_science_ch11_12_q100",
+    "qNum": 100,
+    "question": "Besides resisting wind and keeping the reflector steady, what else must the solar cooker frame support?",
+    "options": [
+      "The cooking pot at the focal point",
+      "A battery bank",
+      "A windsock",
+      "A wind turbine"
+    ],
+    "answerIndex": 0,
+    "reason": "The frame supports both the parabolic dish and the cooking pot positioned at the focus (p. 176)."
+  },
+  {
+    "id": "c8_science_ch11_12_q101",
+    "qNum": 101,
+    "question": "Why is adhesive aluminium tape especially convenient for lining the bent plywood petals?",
+    "options": [
+      "It acts as a battery.",
+      "It turns plywood transparent.",
+      "It insulates the pot from heat.",
+      "It sticks directly and smoothly onto the curved wood surface to create a continuous reflector."
+    ],
+    "answerIndex": 3,
+    "reason": "Adhesive aluminium tape adheres cleanly onto the curved petals to reflect sunlight efficiently (p. 176)."
+  },
+  {
+    "id": "c8_science_ch11_12_q102",
+    "qNum": 102,
+    "question": "Why does a parabolic solar cooker frame include an adjustable pole or tilt mechanism?",
+    "options": [
+      "To spin the dish like a fan",
+      "To measure air temperature",
+      "To aim the reflector directly toward the Sun as the Sun's angle changes across the sky",
+      "To weigh the food"
+    ],
+    "answerIndex": 2,
+    "reason": "Tilting the dish keeps parallel sun rays aligned with the principal axis so heat stays focused on the pot (p. 174)."
+  },
+  {
+    "id": "c8_science_ch11_12_q103",
+    "qNum": 103,
+    "question": "Besides plywood covered with reflective foil, parabolic solar cookers can be made from curved reflective sheets of:",
+    "options": [
+      "dry sponge",
+      "metal or plastic (or small mirrors)",
+      "pure salt",
+      "wet mud only"
+    ],
+    "answerIndex": 1,
+    "reason": "Parabolic cookers are made from curved reflective sheets (metal, plastic, plywood + foil) or small mirrors (p. 183 Key Points)."
+  },
+  {
+    "id": "c8_science_ch11_12_q104",
+    "qNum": 104,
+    "question": "Which trio of metal hardware pieces connects the two round plywood discs to the narrow petal ends?",
+    "options": [
+      "Bolts, washers, and nuts",
+      "Wires, fuses, and plugs",
+      "Nails, glue, and magnets",
+      "Pins, clips, and springs"
+    ],
+    "answerIndex": 0,
+    "reason": "Bolts, washers, and nuts clamp the petals firmly between the two round plywood sheets (pp. 174–175)."
+  },
+  {
+    "id": "c8_science_ch11_12_q105",
+    "qNum": 105,
+    "question": "Which material is NOT used in building a plywood parabolic solar cooker?",
+    "options": [
+      "5 mm plywood sheets",
+      "Adhesive aluminium tape",
+      "Plastic cable ties",
+      "Sodium hydroxide (lye)"
+    ],
+    "answerIndex": 3,
+    "reason": "Lye is for soap making, not solar cooker construction (pp. 171, 174–176)."
+  },
+  {
+    "id": "c8_science_ch11_12_q106",
+    "qNum": 106,
+    "question": "Besides plywood or metal, a parabolic solar cooker can also be made using which lightweight composite material?",
+    "options": [
+      "Coal",
+      "Sand",
+      "Fiberglass",
+      "Clay"
+    ],
+    "answerIndex": 2,
+    "reason": "A parabolic solar cooker can be made using fiberglass (p. 177 Activity 11.6; PET Malakand P2 2025 #7)."
+  },
+  {
+    "id": "c8_science_ch11_12_q107",
+    "qNum": 107,
+    "question": "Why must users NEVER look directly at the reflected light inside an operating solar cooker (or else wear protective glasses)?",
+    "options": [
+      "It stops the Sun from shining.",
+      "The concentrated reflected sunlight is intense and dangerous for the eyes.",
+      "It makes food tasteless.",
+      "It turns the water blue."
+    ],
+    "answerIndex": 1,
+    "reason": "Intense reflected sunlight focused by a concave dish can seriously damage eyesight (p. 177)."
+  },
+  {
+    "id": "c8_science_ch11_12_q108",
+    "qNum": 108,
+    "question": "What colour cooking pot should be placed on the pot holder of a solar cooker for fastest heating?",
+    "options": [
+      "A dark (black) pot",
+      "A shiny white pot",
+      "A clear glass mirror pot",
+      "A silver-plated pot"
+    ],
+    "answerIndex": 0,
+    "reason": "A dark pot absorbs maximum focused solar radiation and converts it into heat (p. 177)."
+  },
+  {
+    "id": "c8_science_ch11_12_q109",
+    "qNum": 109,
+    "question": "Besides cooking meals, boiling water in a solar cooker is a valuable health application because boiling:",
+    "options": [
+      "turns water into vinegar",
+      "removes sunlight",
+      "adds salt to water",
+      "kills parasites and other disease-causing microbes"
+    ],
+    "answerIndex": 3,
+    "reason": "Boiling water in a solar cooker kills parasites and other harmful microbes, making water safe to drink (p. 177)."
+  },
+  {
+    "id": "c8_science_ch11_12_q110",
+    "qNum": 110,
+    "question": "Why should little children be kept away from an active parabolic solar cooker?",
+    "options": [
+      "It sprays vinegar.",
+      "It emits loud music.",
+      "Its metal parts get very hot very quickly and can cause severe burns.",
+      "It uses 230 V mains electricity."
+    ],
+    "answerIndex": 2,
+    "reason": "Metal parts and the cooking pot reach high temperatures very quickly, posing burn hazards to children (p. 177)."
+  },
+  {
+    "id": "c8_science_ch11_12_q111",
+    "qNum": 111,
+    "question": "Why must you remove the cooking pot from a solar cooker carefully (e.g., using pot holders/gloves)?",
+    "options": [
+      "The pot becomes magnetically charged.",
+      "The pot and handles become extremely hot from focused solar radiation.",
+      "The pot freezes to the frame.",
+      "The pot loses all weight."
+    ],
+    "answerIndex": 1,
+    "reason": "Focused sunlight heats the dark pot and metal holder to boiling/frying temperatures (p. 177)."
+  },
+  {
+    "id": "c8_science_ch11_12_q112",
+    "qNum": 112,
+    "question": "Why does a black/dark pot boil water faster on a solar cooker than a bright white pot of the exact same size?",
+    "options": [
+      "Dark surfaces absorb more light energy and convert it into thermal energy, whereas white reflects most light away.",
+      "White pots do not hold water.",
+      "Dark pots create their own fire.",
+      "Black metal is lighter."
+    ],
+    "answerIndex": 0,
+    "reason": "Dark surfaces absorb almost all incident wavelengths and heat up rapidly (p. 177)."
+  },
+  {
+    "id": "c8_science_ch11_12_q113",
+    "qNum": 113,
+    "question": "After placing a dark pot of water on a solar cooker outdoors, what must you do periodically while measuring boiling time?",
+    "options": [
+      "Move it into the shade",
+      "Pour cold water over the mirror",
+      "Cover the reflector with a towel",
+      "Adjust the cooker's position to stay aimed directly at the Sun"
+    ],
+    "answerIndex": 3,
+    "reason": "Adjusting the dish keeps sunlight focused precisely on the pot as the Sun moves (pp. 174, 177)."
+  },
+  {
+    "id": "c8_science_ch11_12_q114",
+    "qNum": 114,
+    "question": "Which recycled household object has a naturally parabolic/concave shape that can be lined with reflective foil to make a small solar cooker?",
+    "options": [
+      "A flat wooden ruler",
+      "A cylindrical soda straw",
+      "An old satellite TV dish or umbrella frame",
+      "A rectangular brick"
+    ],
+    "answerIndex": 2,
+    "reason": "An old satellite dish or curved umbrella lined with reflective foil forms a ready-made parabolic reflector (p. 177)."
+  },
+  {
+    "id": "c8_science_ch11_12_q115",
+    "qNum": 115,
+    "question": "Which of the following is NOT a proper safety precaution when cooking with a solar cooker?",
+    "options": [
+      "Keep small children away from hot metal parts",
+      "Stare closely into the focal point without sunglasses to check brightness",
+      "Use protective glasses",
+      "Avoid looking directly at the reflected light"
+    ],
+    "answerIndex": 1,
+    "reason": "Looking directly at concentrated reflected sunlight is hazardous to the eyes (p. 177)."
+  },
+  {
+    "id": "c8_science_ch11_12_q116",
+    "qNum": 116,
+    "question": "In remote sunny areas without clean tap water or firewood, how can a solar cooker help prevent waterborne diseases?",
+    "options": [
+      "By boiling water using sunlight to kill parasites and microbes",
+      "By freezing the water",
+      "By filtering sand through plywood",
+      "By adding soap to drinking water"
+    ],
+    "answerIndex": 0,
+    "reason": "Solar boiling disinfects water by killing parasites and other microbes without needing fuel (p. 177)."
+  },
+  {
+    "id": "c8_science_ch11_12_q117",
+    "qNum": 117,
+    "question": "Why is fiberglass a good material for manufacturing commercial parabolic solar cookers?",
+    "options": [
+      "It melts at 50°C.",
+      "It absorbs all sunlight.",
+      "It is heavier than solid iron.",
+      "It can be molded smoothly into a strong, lightweight, weather-resistant parabolic dish."
+    ],
+    "answerIndex": 3,
+    "reason": "Fiberglass is strong, light, and easily molded into accurate parabolic curves (p. 177)."
+  },
+  {
+    "id": "c8_science_ch11_12_q118",
+    "qNum": 118,
+    "question": "When testing a solar cooker's performance with water, what simple measurement compares how fast two cookers heat?",
+    "options": [
+      "The colour of the sky",
+      "The length of the shadow",
+      "The time taken to boil a fixed volume of water",
+      "The weight of the tripod"
+    ],
+    "answerIndex": 2,
+    "reason": "Measuring the time it takes to boil water evaluates solar cooker heating speed (p. 177)."
+  },
+  {
+    "id": "c8_science_ch11_12_q119",
+    "qNum": 119,
+    "question": "Why is a solar cooker's focal spot much hotter than normal sunlight on the ground nearby?",
+    "options": [
+      "Because wind warms the pot",
+      "Because the concave reflector collects sunlight from a wide area and concentrates all that thermal energy onto one small spot",
+      "Because aluminium generates chemical heat",
+      "Because the ground is always wet"
+    ],
+    "answerIndex": 1,
+    "reason": "Concentrating a wide beam of sunlight onto the small focal area dramatically increases heat intensity (p. 174)."
+  },
+  {
+    "id": "c8_science_ch11_12_q120",
+    "qNum": 120,
+    "question": "During which part of a clear sunny day will a parabolic solar cooker boil water fastest?",
+    "options": [
+      "Around midday when the Sun is high and sunlight is most intense",
+      "At midnight",
+      "During a heavy thunderstorm",
+      "Just after sunset"
+    ],
+    "answerIndex": 0,
+    "reason": "Direct, intense midday sunlight delivers maximum solar power to the reflector (pp. 174, 177)."
+  },
+  {
+    "id": "c8_science_ch11_12_q121",
+    "qNum": 121,
+    "question": "A wind turbine converts the wind kinetic energy into",
+    "options": [
+      "heat.",
+      "electricity.",
+      "thermal energy.",
+      "solar energy."
+    ],
+    "answerIndex": 1,
+    "reason": "A wind turbine uses moving air (wind kinetic energy) to spin a generator and produce electrical energy (pp. 177, 183)."
+  },
+  {
+    "id": "c8_science_ch11_12_q122",
+    "qNum": 122,
+    "question": "When and where can wind power be used most effectively to generate electricity?",
+    "options": [
+      "Only at noon when the Sun is overhead",
+      "In calm underground basements",
+      "Only in complete vacuum",
+      "In open, windy, elevated locations whenever steady winds blow to turn the rotor blades"
+    ],
+    "answerIndex": 3,
+    "reason": "Wind power works whenever sufficient wind blows; output depends on wind speed, elevation, and air temperature (pp. 177, 184 Ex. B Q7)."
+  },
+  {
+    "id": "c8_science_ch11_12_q123",
+    "qNum": 123,
+    "question": "Why are engineers strongly interested in developing wind power worldwide?",
+    "options": [
+      "Because wind turbines have only 3 parts",
+      "Because wind is emissions-free, renewable, cost-free fuel, and the fastest-growing electricity source",
+      "Because wind never varies in speed",
+      "Because wind burns coal"
+    ],
+    "answerIndex": 1,
+    "reason": "Wind power is renewable, emissions-free, and cost-free, undergoing the fastest growth of any electricity generation method (pp. 178, 184 Ex. B Q8)."
+  },
+  {
+    "id": "c8_science_ch11_12_q124",
+    "qNum": 124,
+    "question": "If you want to install a small windmill or wind turbine for your home, where is the BEST place to mount it?",
+    "options": [
+      "At a high, open, unobstructed spot (such as a tall rooftop or hilltop) away from trees and walls that block wind",
+      "Deep inside a narrow valley behind tall buildings",
+      "In a basement",
+      "Inside a closed garage"
+    ],
+    "answerIndex": 0,
+    "reason": "Higher elevation and unobstructed open airflow maximize wind speed and electricity generation (pp. 177, 180, 184 Ex. B Q9)."
+  },
+  {
+    "id": "c8_science_ch11_12_q125",
+    "qNum": 125,
+    "question": "How does a modern wind turbine produce electricity?",
+    "options": [
+      "Batteries spin the wind.",
+      "Sunlight melts the blades.",
+      "Rainwater dissolves the tower.",
+      "Wind turns the rotor blades, which spin an internal electric generator (rotating machine) that outputs voltage and current."
+    ],
+    "answerIndex": 3,
+    "reason": "Wind spins the rotor blades connected to an internal electric generator producing voltage and current (pp. 177, 184 Ex. C Q2)."
+  },
+  {
+    "id": "c8_science_ch11_12_q126",
+    "qNum": 126,
+    "question": "The electrical power produced by a wind turbine depends on which three environmental factors?",
+    "options": [
+      "Soil colour, rainfall, and noise",
+      "Moonlight, humidity, and salt",
+      "Elevation, wind speed, and air temperature",
+      "Plywood thickness, glue, and vinegar"
+    ],
+    "answerIndex": 2,
+    "reason": "Wind turbine power output depends on elevation, wind speed, and air temperature (p. 177)."
+  },
+  {
+    "id": "c8_science_ch11_12_q127",
+    "qNum": 127,
+    "question": "Approximately how many different parts make up a modern commercial wind turbine?",
+    "options": [
+      "800 parts",
+      "8,000 parts",
+      "800,000 parts",
+      "80 parts"
+    ],
+    "answerIndex": 1,
+    "reason": "Although they look simple, modern wind turbines are complex machines with around 8,000 different parts (p. 180 Do You Know?)."
+  },
+  {
+    "id": "c8_science_ch11_12_q128",
+    "qNum": 128,
+    "question": "Wind energy in Pakistan makes up MORE than what percentage of the country's total electricity production?",
+    "options": [
+      "More than 6%",
+      "Exactly 50%",
+      "More than 60%",
+      "Less than 0.1%"
+    ],
+    "answerIndex": 0,
+    "reason": "Wind energy accounts for more than 6% of total electricity production in Pakistan (p. 180 Do You Know?)."
+  },
+  {
+    "id": "c8_science_ch11_12_q129",
+    "qNum": 129,
+    "question": "Which set accurately lists the main challenges of wind energy conversion systems?",
+    "options": [
+      "High smoke emissions and non-renewable fuel",
+      "Too few parts and zero wind on Earth",
+      "Produces radioactive waste",
+      "Unsteady output, relatively expensive setup, and difficulty integrating into traditional grids due to wind variation and unresolved energy storage"
+    ],
+    "answerIndex": 3,
+    "reason": "Wind output is unsteady, relatively expensive, and faces grid-integration and energy-storage hurdles (p. 178)."
+  },
+  {
+    "id": "c8_science_ch11_12_q130",
+    "qNum": 130,
+    "question": "Inside a wind turbine, what is the rotating machine that actually supplies electrical output (voltage and current)?",
+    "options": [
+      "A windsock",
+      "A fuse",
+      "An electric generator",
+      "A concave mirror"
+    ],
+    "answerIndex": 2,
+    "reason": "The electric generator inside the turbine converts rotational mechanical energy into voltage and current (p. 177)."
+  },
+  {
+    "id": "c8_science_ch11_12_q131",
+    "qNum": 131,
+    "question": "For thousands of years before electricity existed, what two traditional tasks did early windmills perform?",
+    "options": [
+      "Making casein plastic",
+      "Crushing grain and pumping water",
+      "Charging cellphones and running TVs",
+      "Launching space probes"
+    ],
+    "answerIndex": 1,
+    "reason": "Early human civilizations used windmills to crush grain and pump water (p. 180 Do You Know?)."
+  },
+  {
+    "id": "c8_science_ch11_12_q132",
+    "qNum": 132,
+    "question": "How does the global growth rate of wind power compare with other forms of electricity generation?",
+    "options": [
+      "It is undergoing the fastest rate of growth of any form of electricity generation in the world.",
+      "It is shrinking rapidly.",
+      "It has stayed at zero.",
+      "It is illegal in most countries."
+    ],
+    "answerIndex": 0,
+    "reason": "Wind power is experiencing the fastest rate of growth among all forms of electricity generation (p. 178)."
+  },
+  {
+    "id": "c8_science_ch11_12_q133",
+    "qNum": 133,
+    "question": "Which factor is MOST important for engineers to check before choosing a site for a large wind farm?",
+    "options": [
+      "Absence of air movement",
+      "High rainfall only",
+      "Proximity to deep caves",
+      "Consistent high wind speeds, suitable elevation, and open terrain"
+    ],
+    "answerIndex": 3,
+    "reason": "Engineers evaluate wind speed, elevation, air density/ temperature, and unobstructed terrain (pp. 177, 180)."
+  },
+  {
+    "id": "c8_science_ch11_12_q134",
+    "qNum": 134,
+    "question": "Why is wind energy considered both renewable and emissions-free?",
+    "options": [
+      "Wind turbines absorb all carbon dioxide.",
+      "Wind turbines burn natural gas cleanly.",
+      "Wind is naturally replenished by the Sun/ atmosphere and spinning a turbine burns no fuel and emits no pollutants.",
+      "Wind comes from coal mines."
+    ],
+    "answerIndex": 2,
+    "reason": "Wind is naturally renewed and generates electricity without combustion or emissions (p. 178)."
+  },
+  {
+    "id": "c8_science_ch11_12_q135",
+    "qNum": 135,
+    "question": "Which measuring instrument is connected to a wind turbine's motor wires to measure how much voltage it generates?",
+    "options": [
+      "Thermometer",
+      "Voltmeter",
+      "Barometer",
+      "Periscope"
+    ],
+    "answerIndex": 1,
+    "reason": "A voltmeter is a voltage-measuring device used to read the electrical output of the turbine (pp. 177, 179)."
+  },
+  {
+    "id": "c8_science_ch11_12_q136",
+    "qNum": 136,
+    "question": "In a simple classroom wind turbine model, what small electrical component is wired in reverse to act as the electric generator?",
+    "options": [
+      "A small DC toy motor",
+      "A cartridge fuse",
+      "A glass prism",
+      "A carbon resistor"
+    ],
+    "answerIndex": 0,
+    "reason": "Spinning the shaft of a small DC toy motor generates a measurable DC voltage (pp. 178–179)."
+  },
+  {
+    "id": "c8_science_ch11_12_q137",
+    "qNum": 137,
+    "question": "In the classroom wind turbine construction, what cylindrical object (at least 2 cm or ¾ inch in diameter) holds the crossed blades, and what is its alternative?",
+    "options": [
+      "A rubber tire; alternative: a battery",
+      "A solid steel block; alternative: a brick",
+      "A glass marble; alternative: a mirror",
+      "A cylindrical cork; alternative: a Styrofoam ball"
+    ],
+    "answerIndex": 3,
+    "reason": "A cylindrical cork (≥2 cm / ¾ in diameter) or a Styrofoam ball serves as the lightweight rotor hub (p. 178)."
+  },
+  {
+    "id": "c8_science_ch11_12_q138",
+    "qNum": 138,
+    "question": "In the classroom wind turbine setup, how is an empty 1.5-litre plastic soda bottle made heavy and stable enough to serve as the turbine stand?",
+    "options": [
+      "By filling it with air",
+      "By cutting it in half",
+      "By filling it with sand and inserting a long nail or metal rod to mount the DC motor",
+      "By tying it to a balloon"
+    ],
+    "answerIndex": 2,
+    "reason": "Filling the 1.5 L plastic bottle with sand weights the base so the nail/rod holds the motor steadily in the wind (pp. 178–179)."
+  },
+  {
+    "id": "c8_science_ch11_12_q139",
+    "qNum": 139,
+    "question": "When testing a model wind turbine in front of a running pedestal fan, what happens to the measured voltage as you move the turbine CLOSER to the fan?",
+    "options": [
+      "The voltage stays strictly constant.",
+      "The voltage increases because the wind speed is stronger closer to the fan, spinning the blades faster.",
+      "The cork melts.",
+      "The voltage decreases to zero."
+    ],
+    "answerIndex": 1,
+    "reason": "Stronger wind closer to the fan turns the DC motor faster, generating a higher voltage on the voltmeter (pp. 177, 180)."
+  },
+  {
+    "id": "c8_science_ch11_12_q140",
+    "qNum": 140,
+    "question": "What is a windsock (a tapered cloth cone mounted on a high pole) used to determine?",
+    "options": [
+      "Which way the wind is blowing (wind direction)",
+      "Rainfall depth",
+      "Air temperature",
+      "Electric current"
+    ],
+    "answerIndex": 0,
+    "reason": "Windsocks show the direction in which the wind is blowing (p. 184 Activity 11.9)."
+  },
+  {
+    "id": "c8_science_ch11_12_q141",
+    "qNum": 141,
+    "question": "What materials are glued together with a glue gun and pinned at their centre to make the basic four-blade wind turbine rotor?",
+    "options": [
+      "Four iron rods and bolts",
+      "Plywood petals and aluminium tape",
+      "Bamboo skewers and baking soda",
+      "Two lightweight wooden sticks, four pieces of cardboard, and a common pin"
+    ],
+    "answerIndex": 3,
+    "reason": "Cardboard blades are attached to two crossed lightweight wooden sticks joined by a common pin into the cork (p. 178)."
+  },
+  {
+    "id": "c8_science_ch11_12_q142",
+    "qNum": 142,
+    "question": "What type of wires (about 1 metre long) are used to connect the DC toy motor to the voltmeter or small bulb?",
+    "options": [
+      "Two wooden rods",
+      "One glass tube",
+      "Two pieces of thin electrical wire with alligator clips",
+      "Two plastic strings"
+    ],
+    "answerIndex": 2,
+    "reason": "Two ~1 m thin electrical wires with alligator clips connect the DC motor terminals to the voltmeter/bulb (p. 178)."
+  },
+  {
+    "id": "c8_science_ch11_12_q143",
+    "qNum": 143,
+    "question": "To test how concave-shaped blades change the voltage produced by a model wind turbine, what everyday item can be used to form concave cup blades?",
+    "options": [
+      "Dry twigs",
+      "Styrofoam cups",
+      "Flat metal coins",
+      "Glass mirrors"
+    ],
+    "answerIndex": 1,
+    "reason": "Styrofoam cups can be mounted as concave blades to catch more wind and test voltage changes (p. 181 Activity 11.7)."
+  },
+  {
+    "id": "c8_science_ch11_12_q144",
+    "qNum": 144,
+    "question": "If a model wind turbine is moved FARTHER away from a stand fan, what happens to the voltmeter reading?",
+    "options": [
+      "It decreases because the airflow spreads out and slows down.",
+      "It increases dramatically.",
+      "It reverses to 230 V.",
+      "It stays at maximum."
+    ],
+    "answerIndex": 0,
+    "reason": "Lower wind speed farther from the fan spins the blades slower, reducing the generated voltage (p. 180)."
+  },
+  {
+    "id": "c8_science_ch11_12_q145",
+    "qNum": 145,
+    "question": "Besides reading voltage on a voltmeter, how can students directly demonstrate that their model wind turbine is producing usable electricity?",
+    "options": [
+      "By mixing vinegar with the sand",
+      "By weighing the cardboard",
+      "By boiling a pot of water on the cork",
+      "By trying to light up a small bulb connected to the motor wires"
+    ],
+    "answerIndex": 3,
+    "reason": "Connecting a small light bulb tests whether the turbine produces enough electrical output to light a load (p. 180)."
+  },
+  {
+    "id": "c8_science_ch11_12_q146",
+    "qNum": 146,
+    "question": "Where should a school windsock be installed so it accurately indicates wind direction?",
+    "options": [
+      "In a basement",
+      "Inside a classroom cupboard",
+      "At a high, open point unobstructed by walls or trees",
+      "Under a desk"
+    ],
+    "answerIndex": 2,
+    "reason": "A windsock must be mounted at a high point where open wind flows freely (p. 184)."
+  },
+  {
+    "id": "c8_science_ch11_12_q147",
+    "qNum": 147,
+    "question": "Why are lightweight wooden sticks and cardboard (rather than heavy iron bars) used for the model wind turbine blades?",
+    "options": [
+      "Heavy iron cannot be cut.",
+      "Lightweight blades start spinning easily even in the gentle breeze of a household fan.",
+      "Cardboard conducts electricity.",
+      "Wood is magnetic."
+    ],
+    "answerIndex": 1,
+    "reason": "Low-mass blades reduce inertia so a fan breeze can spin the DC motor shaft fast enough to generate voltage (p. 178)."
+  },
+  {
+    "id": "c8_science_ch11_12_q148",
+    "qNum": 148,
+    "question": "In the model wind turbine materials list, the cylindrical cork must have a minimum diameter of:",
+    "options": [
+      "2 cm (or ¾ inch)",
+      "0.2 mm",
+      "10 inches",
+      "20 cm"
+    ],
+    "answerIndex": 0,
+    "reason": "The materials list specifies a cylindrical cork at least 2 cm (¾ inch) in diameter (p. 178)."
+  },
+  {
+    "id": "c8_science_ch11_12_q149",
+    "qNum": 149,
+    "question": "A voltmeter connected across the terminals of a wind turbine motor is a:",
+    "options": [
+      "mass measuring device",
+      "wind-speed measuring device",
+      "temperature measuring device",
+      "voltage measuring device"
+    ],
+    "answerIndex": 3,
+    "reason": "A voltmeter measures electrical potential difference (voltage) in volts (p. 179)."
+  },
+  {
+    "id": "c8_science_ch11_12_q150",
+    "qNum": 150,
+    "question": "Like a windsock, a traditional weather instrument called a wind vane is used to detect the ____ of the wind.",
+    "options": [
+      "temperature",
+      "voltage",
+      "direction",
+      "mass"
+    ],
+    "answerIndex": 2,
+    "reason": "Both wind vanes and windsocks detect wind direction (p. 184; CT Ex-FATA 2019 #180)."
+  },
+  {
+    "id": "c8_science_ch11_12_q151",
+    "qNum": 151,
+    "question": "What is a UPS and what is its main purpose in homes, offices, and computer labs?",
+    "options": [
+      "A wind-direction indicator",
+      "An Uninterruptible Power Supply (battery backup) that provides emergency power when mains power fails or voltage drops too low",
+      "A machine for making soap",
+      "A solar cooker that boils water"
+    ],
+    "answerIndex": 1,
+    "reason": "A UPS gives immediate emergency backup power during mains failure or voltage drops, allowing safe shutdown or continued operation (pp. 181, 183–184)."
+  },
+  {
+    "id": "c8_science_ch11_12_q152",
+    "qNum": 152,
+    "question": "UPS stands for Uninterruptible Power Supply. It is also commonly known as a:",
+    "options": [
+      "battery backup",
+      "wind generator",
+      "voltage fuse",
+      "solar reflector"
+    ],
+    "answerIndex": 0,
+    "reason": "UPS is also known as a battery backup (p. 181; PET Malakand P1 2025 #37)."
+  },
+  {
+    "id": "c8_science_ch11_12_q153",
+    "qNum": 153,
+    "question": "Inside a UPS, what device converts the DC voltage stored in the batteries into AC voltage for running standard household AC appliances?",
+    "options": [
+      "A voltmeter",
+      "A concave mirror",
+      "A windsock",
+      "An inverter"
+    ],
+    "answerIndex": 3,
+    "reason": "An inverter converts DC voltage from the UPS batteries into AC voltage for AC loads (p. 181)."
+  },
+  {
+    "id": "c8_science_ch11_12_q154",
+    "qNum": 154,
+    "question": "When a UPS detects a loss or unacceptable drop in the primary mains power source, what happens automatically?",
+    "options": [
+      "It shuts off the battery permanently.",
+      "It converts AC into sunlight.",
+      "Control transfers immediately to the batteries, and the inverter supplies AC power to the connected load.",
+      "It melts its own fuse."
+    ],
+    "answerIndex": 2,
+    "reason": "The UPS senses primary power loss/drop, switches to battery power, and converts DC to AC via the inverter (p. 181)."
+  },
+  {
+    "id": "c8_science_ch11_12_q155",
+    "qNum": 155,
+    "question": "What determines how long a UPS can continue supplying emergency power during a blackout?",
+    "options": [
+      "The room lighting",
+      "The size and design of the UPS (and its battery capacity)",
+      "The colour of the wall socket",
+      "The direction of the wind"
+    ],
+    "answerIndex": 1,
+    "reason": "The size and design of a UPS determine how long it will supply backup power (p. 181)."
+  },
+  {
+    "id": "c8_science_ch11_12_q156",
+    "qNum": 156,
+    "question": "Why is a UPS especially valuable for desktop computers and sensitive lab equipment?",
+    "options": [
+      "It prevents sudden power loss and allows a safe, orderly shutdown without losing unsaved work or damaging hardware.",
+      "It makes the internet faster.",
+      "It cools the monitor.",
+      "It replaces the keyboard."
+    ],
+    "answerIndex": 0,
+    "reason": "A UPS bridges outages so computers and equipment can shut down safely and orderly (p. 181)."
+  },
+  {
+    "id": "c8_science_ch11_12_q157",
+    "qNum": 157,
+    "question": "What does the acronym UPS stand for?",
+    "options": [
+      "Unified Pressure System",
+      "Underground Power Source",
+      "Universal Power Switch",
+      "Uninterruptible Power Supply"
+    ],
+    "answerIndex": 3,
+    "reason": "UPS stands for Uninterruptible Power Supply (pp. 181, 183)."
+  },
+  {
+    "id": "c8_science_ch11_12_q158",
+    "qNum": 158,
+    "question": "When plugging a UPS charger into the wall to begin a proper charge cycle, what position should the separate inverter switch be in initially?",
+    "options": [
+      "Short-circuited",
+      "Submerged in water",
+      "Powered OFF while checking the charge cycle",
+      "Disconnected from the battery"
+    ],
+    "answerIndex": 2,
+    "reason": "Plug the charger in and power it ON for a proper charge cycle while the inverter is initially powered OFF (p. 181)."
+  },
+  {
+    "id": "c8_science_ch11_12_q159",
+    "qNum": 159,
+    "question": "When connecting battery cables to a UPS inverter, what electrical precaution must be observed carefully?",
+    "options": [
+      "Reversing polarity every minute",
+      "Noting correct polarity (+ to + and − to −)",
+      "Using wooden cables",
+      "Removing insulation from the entire cable"
+    ],
+    "answerIndex": 1,
+    "reason": "Battery cables must be hooked up observing proper polarity before switching the inverter on (p. 181)."
+  },
+  {
+    "id": "c8_science_ch11_12_q160",
+    "qNum": 160,
+    "question": "When a charged UPS is connected to an energy-saver bulb or fan and the main wall power is switched OFF, what happens?",
+    "options": [
+      "The bulb continues glowing seamlessly on battery-inverter backup power.",
+      "The battery explodes.",
+      "The fan spins backward.",
+      "The bulb immediately goes dark."
+    ],
+    "answerIndex": 0,
+    "reason": "Switching off the mains demonstrates that the UPS seamlessly keeps the AC bulb/fan running (pp. 169, 181)."
+  },
+  {
+    "id": "c8_science_ch11_12_q161",
+    "qNum": 161,
+    "question": "What type of electric voltage is stored inside a UPS battery before passing through the inverter?",
+    "options": [
+      "Sound voltage",
+      "AC (alternating current) voltage",
+      "Thermal voltage",
+      "DC (direct current) voltage"
+    ],
+    "answerIndex": 3,
+    "reason": "Batteries store DC voltage, which the inverter converts to AC for household loads (p. 181)."
+  },
+  {
+    "id": "c8_science_ch11_12_q162",
+    "qNum": 162,
+    "question": "Does a UPS activate ONLY during a complete blackout, or also when mains voltage drops to an unacceptable level?",
+    "options": [
+      "Only during complete blackouts",
+      "Only when wind stops blowing",
+      "Both when regular power fails completely AND when voltage drops to an unacceptable level",
+      "Only during daytime"
+    ],
+    "answerIndex": 2,
+    "reason": "A UPS triggers on either power failure or unacceptable voltage drops (p. 181)."
+  },
+  {
+    "id": "c8_science_ch11_12_q163",
+    "qNum": 163,
+    "question": "During electricity load shedding in homes, a UPS is commonly used to keep which everyday appliances running?",
+    "options": [
+      "Wind turbines",
+      "Fans and energy-saver bulbs",
+      "Soap molds",
+      "Parabolic solar cookers"
+    ],
+    "answerIndex": 1,
+    "reason": "UPS units commonly operate fans and energy-saver bulbs during load shedding (pp. 169–170)."
+  },
+  {
+    "id": "c8_science_ch11_12_q164",
+    "qNum": 164,
+    "question": "When a UPS is powering a light bulb during a blackout, what energy conversion occurs?",
+    "options": [
+      "Chemical energy (battery) → electrical energy (DC → AC) → light energy",
+      "Nuclear energy → mechanical energy",
+      "Light energy → wind energy → chemical energy",
+      "Sound energy → electrical energy → heat"
+    ],
+    "answerIndex": 0,
+    "reason": "Stored chemical energy in the battery converts to DC electricity, then AC via the inverter, then light in the bulb (p. 181)."
+  },
+  {
+    "id": "c8_science_ch11_12_q165",
+    "qNum": 165,
+    "question": "Which component is NOT part of a basic UPS setup powering an AC lamp?",
+    "options": [
+      "Battery",
+      "Inverter",
+      "Charger",
+      "Triangular glass prism"
+    ],
+    "answerIndex": 3,
+    "reason": "A UPS relies on a battery, charger, and inverter—not an optical prism (p. 181)."
+  },
+  {
+    "id": "c8_science_ch11_12_q166",
+    "qNum": 166,
+    "question": "In a toy bottle car powered by mixing baking soda and vinegar, which gas is produced by the chemical reaction to build pressure inside the bottle?",
+    "options": [
+      "Nitrogen (N₂)",
+      "Hydrogen (H₂)",
+      "Carbon dioxide (CO₂)",
+      "Oxygen (O₂)"
+    ],
+    "answerIndex": 2,
+    "reason": "Baking soda + vinegar react to produce carbon dioxide (CO₂) gas, building pressure inside the bottle (p. 183)."
+  },
+  {
+    "id": "c8_science_ch11_12_q167",
+    "qNum": 167,
+    "question": "Why does the escaping jet of carbon dioxide gas out of the pinhole in the bottle cap make the chemical-reaction car move forward?",
+    "options": [
+      "Because the cap melts",
+      "Because the force of the escaping CO₂ gas causes an equal and opposite force in the forward direction (Newton's third law)",
+      "Because CO₂ is magnetic",
+      "Because vinegar pulls the car forward"
+    ],
+    "answerIndex": 1,
+    "reason": "Escaping gas exerts a backward force, creating an equal and opposite forward thrust that propels the car (p. 183)."
+  },
+  {
+    "id": "c8_science_ch11_12_q168",
+    "qNum": 168,
+    "question": "Which two household chemicals are mixed inside the plastic bottle to power the chemical-reaction car?",
+    "options": [
+      "Baking soda and vinegar",
+      "Soap and olive oil",
+      "Borax and milk",
+      "Salt and glycerin"
+    ],
+    "answerIndex": 0,
+    "reason": "One teaspoon of baking soda and one cup of vinegar react inside the bottle (p. 182)."
+  },
+  {
+    "id": "c8_science_ch11_12_q169",
+    "qNum": 169,
+    "question": "Why is the teaspoon of baking soda wrapped inside a rolled-up 12 cm × 8 cm tissue paper before inserting it into the vinegar bottle?",
+    "options": [
+      "To absorb all the CO₂",
+      "To make the car heavier",
+      "To colour the vinegar",
+      "To prevent baking soda from falling out and reacting prematurely before the cap is screwed tight"
+    ],
+    "answerIndex": 3,
+    "reason": "Rolling baking soda in folded tissue delays the reaction long enough to close the cap tightly before shaking (p. 182)."
+  },
+  {
+    "id": "c8_science_ch11_12_q170",
+    "qNum": 170,
+    "question": "What shape of plastic water bottle is recommended as the body of the chemical-reaction car so the straw axles tape flat and straight?",
+    "options": [
+      "A ceramic mortar",
+      "A round glass sphere",
+      "A square-shaped plastic water bottle",
+      "A flat paper sheet"
+    ],
+    "answerIndex": 2,
+    "reason": "A square-shaped plastic water bottle gives a flat bottom for taping the paper-straw axle tubes securely (p. 182)."
+  },
+  {
+    "id": "c8_science_ch11_12_q171",
+    "qNum": 171,
+    "question": "In the chemical-reaction car construction, what items form the four wheels, wheel hubs, and rotating axles?",
+    "options": [
+      "Four glass mirrors and corks",
+      "Four plastic caps (wheels), four pony beads (hubs), two bamboo skewer pieces (axles), and two half-straws (axle sleeves)",
+      "Four batteries and alligator clips",
+      "Four plywood petals and bolts"
+    ],
+    "answerIndex": 1,
+    "reason": "Plastic caps with glued pony beads mount onto bamboo skewer axles spinning inside taped paper-straw sleeves (p. 182)."
+  },
+  {
+    "id": "c8_science_ch11_12_q172",
+    "qNum": 172,
+    "question": "Each bamboo skewer axle piece is cut how much longer than its paper-straw sleeve so the wheels can be glued on freely?",
+    "options": [
+      "2.5 cm longer than the straw pieces",
+      "Shorter than the straw",
+      "Exactly the same length",
+      "25 cm longer"
+    ],
+    "answerIndex": 0,
+    "reason": "Each bamboo skewer piece is cut 2.5 cm longer than the half-straw sleeve (p. 182)."
+  },
+  {
+    "id": "c8_science_ch11_12_q173",
+    "qNum": 173,
+    "question": "How is the small exhaust hole made in the centre of the bottle lid, and what safety precaution is required?",
+    "options": [
+      "Dissolving the cap in vinegar",
+      "Melting the entire bottle",
+      "Breaking the cap with a hammer",
+      "Heating the tip of a nail on a spirit lamp/burner and pressing it gently into the cap — requires adult supervision"
+    ],
+    "answerIndex": 3,
+    "reason": "A hot nail tip makes a fine nozzle hole in the centre of the cap; adult supervision is required (p. 182)."
+  },
+  {
+    "id": "c8_science_ch11_12_q174",
+    "qNum": 174,
+    "question": "What quantities of baking soda and vinegar are specified for running the chemical-reaction bottle car?",
+    "options": [
+      "1 cup of baking soda and 1 drop of vinegar",
+      "4 cups of vinegar and 1 cup of milk",
+      "1 teaspoon of baking soda and 1 cup of vinegar",
+      "15 g lye and 30 g water"
+    ],
+    "answerIndex": 2,
+    "reason": "One teaspoon of baking soda (in tissue) and one cup of vinegar power the bottle car (p. 182)."
+  },
+  {
+    "id": "c8_science_ch11_12_q175",
+    "qNum": 175,
+    "question": "After shaking the capped bottle to start the reaction, on what kind of surface should the car wheels be placed?",
+    "options": [
+      "Thick sand",
+      "A smooth flat surface",
+      "A vertical wall",
+      "Deep muddy grass"
+    ],
+    "answerIndex": 1,
+    "reason": "A smooth surface minimizes rolling friction so the CO₂ thrust propels the car cleanly (p. 182)."
+  },
+  {
+    "id": "c8_science_ch11_12_q176",
+    "qNum": 176,
+    "question": "If the bottle cap with the pinhole faces to the LEFT, in which direction will the chemical-reaction car travel?",
+    "options": [
+      "To the RIGHT (opposite to the escaping gas jet)",
+      "It will not move",
+      "To the LEFT",
+      "Straight upward"
+    ],
+    "answerIndex": 0,
+    "reason": "Escaping CO₂ pushes backward (left), producing an equal and opposite forward force to the right (p. 183)."
+  },
+  {
+    "id": "c8_science_ch11_12_q177",
+    "qNum": 177,
+    "question": "Why is the closed bottle shaken gently right before setting the chemical-reaction car down on the smooth surface?",
+    "options": [
+      "To cool down the wheels",
+      "To freeze the vinegar",
+      "To remove the duct tape",
+      "To wet the tissue paper and rapidly mix the baking soda with vinegar to build CO₂ pressure"
+    ],
+    "answerIndex": 3,
+    "reason": "Shaking mixes the baking soda and vinegar immediately, generating rapid CO₂ gas pressure (pp. 182–183)."
+  },
+  {
+    "id": "c8_science_ch11_12_q178",
+    "qNum": 178,
+    "question": "How are the two paper-straw axle sleeves fastened onto the square plastic water bottle?",
+    "options": [
+      "With cable ties and bolts",
+      "With vinegar",
+      "With duct tape",
+      "With melted lye"
+    ],
+    "answerIndex": 2,
+    "reason": "The two paper-straw pieces are fixed to the bottle with duct tape (p. 182)."
+  },
+  {
+    "id": "c8_science_ch11_12_q179",
+    "qNum": 179,
+    "question": "What overall energy conversion drives the baking-soda-and-vinegar toy car?",
+    "options": [
+      "Nuclear energy → light energy",
+      "Chemical energy → kinetic (mechanical) energy of motion",
+      "Solar energy → electrical energy",
+      "Wind energy → chemical energy"
+    ],
+    "answerIndex": 1,
+    "reason": "A chemical reaction releases pressurized gas whose thrust converts chemical energy into kinetic motion (pp. 169, 183)."
+  },
+  {
+    "id": "c8_science_ch11_12_q180",
+    "qNum": 180,
+    "question": "In the chemical-reaction car, baking soda acts as a ____ and vinegar acts as an ____.",
+    "options": [
+      "base (alkali); acid",
+      "acid; oil",
+      "metal; insulator",
+      "conductor; magnet"
+    ],
+    "answerIndex": 0,
+    "reason": "Baking soda (sodium bicarbonate) is a base and vinegar (acetic acid) is an acid; their reaction releases CO₂ gas (pp. 182–183)."
+  },
+  {
+    "id": "c8_science_ch11_12_q181",
+    "qNum": 181,
+    "question": "The distances in space are measured in",
+    "options": [
+      "metres.",
+      "miles.",
+      "light years.",
+      "kilometres."
+    ],
+    "answerIndex": 2,
+    "reason": "Astronomical distances are so vast that they are measured in light-years (pp. 186, 196)."
+  },
+  {
+    "id": "c8_science_ch11_12_q182",
+    "qNum": 182,
+    "question": "Why are distances between stars and galaxies measured in light-years instead of the SI unit metre?",
+    "options": [
+      "Light-years measure time rather than distance.",
+      "Metres do not exist in space.",
+      "Objects in space are so extraordinarily far apart that expressing distances in metres gives impractically huge numbers.",
+      "Light cannot be measured in kilometres."
+    ],
+    "answerIndex": 2,
+    "reason": "Space distances are so immense that metres are impractical, so astronomers use light-years (pp. 186, 196 Ex. B Q1)."
+  },
+  {
+    "id": "c8_science_ch11_12_q183",
+    "qNum": 183,
+    "question": "What are the basic structural units (building blocks) of the universe?",
+    "options": [
+      "Planets",
+      "Comets",
+      "Asteroids",
+      "Galaxies"
+    ],
+    "answerIndex": 3,
+    "reason": "Galaxies are the basic units in the structure of the universe (p. 186; PET CBT 2025 C4; PST Bannu-Kohat 2022 #207)."
+  },
+  {
+    "id": "c8_science_ch11_12_q184",
+    "qNum": 184,
+    "question": "A light-year is the distance light travels in one year. Approximately how many kilometres (and metres) is ONE light-year?",
+    "options": [
+      "10 trillion km (9,500,000,000,000,000 m or 9.5 × 10¹⁵ m)",
+      "300,000 km (3 × 10⁸ m)",
+      "150 million km",
+      "10 billion km (9.5 × 10¹² m)"
+    ],
+    "answerIndex": 0,
+    "reason": "One light-year ≈ 10 trillion km, more precisely 9,500,000,000,000,000 m (9.5 × 10¹⁵ m) (p. 186)."
+  },
+  {
+    "id": "c8_science_ch11_12_q185",
+    "qNum": 185,
+    "question": "Expressed in light travel time, the average distance from the Sun to the Earth is about:",
+    "options": [
+      "8 light-years",
+      "8 light-seconds",
+      "8 light-hours",
+      "8 light-minutes"
+    ],
+    "answerIndex": 3,
+    "reason": "Sunlight takes ~8 minutes to reach Earth, so the Sun is 8 light-minutes away (p. 186; PST Malakand P2 2025 #35)."
+  },
+  {
+    "id": "c8_science_ch11_12_q186",
+    "qNum": 186,
+    "question": "After the Sun, what is the nearest star to Earth, and approximately how far away is it?",
+    "options": [
+      "Sirius B — 8.6 light-years",
+      "Andromeda — 2.4 million light-years",
+      "Alpha Centauri — about 4.5 light-years (also cited as 4.3 light-years)",
+      "Polaris — 100,000 light-years"
+    ],
+    "answerIndex": 2,
+    "reason": "Alpha Centauri is the closest star after the Sun, at ~4.5 light-years (p. 186; 4.3 ly on p. 192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q187",
+    "qNum": 187,
+    "question": "The scientific study of the character, origin, and evolution of the universe is called:",
+    "options": [
+      "saponification",
+      "cosmology",
+      "biotechnology",
+      "ecology"
+    ],
+    "answerIndex": 1,
+    "reason": "Cosmology is the study of the character and evolution of the universe (p. 195 Key Points)."
+  },
+  {
+    "id": "c8_science_ch11_12_q188",
+    "qNum": 188,
+    "question": "A 'light-year' is a unit of which physical quantity?",
+    "options": [
+      "Distance",
+      "Mass",
+      "Time",
+      "Speed"
+    ],
+    "answerIndex": 0,
+    "reason": "Despite containing the word 'year', a light-year measures DISTANCE (the distance light travels in one year) (p. 186)."
+  },
+  {
+    "id": "c8_science_ch11_12_q189",
+    "qNum": 189,
+    "question": "Approximately how far away from Earth is the most distant known object in the observable universe?",
+    "options": [
+      "32 thousand light-years",
+      "32 million light-years",
+      "320 light-years",
+      "32 billion light-years"
+    ],
+    "answerIndex": 3,
+    "reason": "The most distant known object from Earth is 32 billion light-years away (p. 186 Do You Know?)."
+  },
+  {
+    "id": "c8_science_ch11_12_q190",
+    "qNum": 190,
+    "question": "What is the universe?",
+    "options": [
+      "Only the Milky Way galaxy",
+      "Earth's atmosphere",
+      "The whole of space and all the stars, planets, and other forms of matter and energy in it",
+      "Only our solar system"
+    ],
+    "answerIndex": 2,
+    "reason": "The universe comprises all of space, stars, planets, and every form of matter and energy (p. 186)."
+  },
+  {
+    "id": "c8_science_ch11_12_q191",
+    "qNum": 191,
+    "question": "Stars (including our Sun) are best described as:",
+    "options": [
+      "dark clouds of dust",
+      "huge balls of very hot gas that emit light and other radiation",
+      "solid rocky spheres reflecting moonlight",
+      "frozen balls of ice"
+    ],
+    "answerIndex": 1,
+    "reason": "Stars are enormous balls of very hot gas radiating light and other energy (pp. 186, 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q192",
+    "qNum": 192,
+    "question": "Why does the Sun appear so much larger and brighter than all other stars in the night sky?",
+    "options": [
+      "Because it is much closer to Earth than any other star",
+      "Because it is the largest star in the universe",
+      "Because it is made of solid metal",
+      "Because it orbits the Moon"
+    ],
+    "answerIndex": 0,
+    "reason": "The Sun is an ordinary star that appears uniquely large and bright simply because it is very close to us (p. 186)."
+  },
+  {
+    "id": "c8_science_ch11_12_q193",
+    "qNum": 193,
+    "question": "Roughly how long would a modern jet fighter take to reach the nearest star to our Sun?",
+    "options": [
+      "1,000 years",
+      "8 minutes",
+      "10 years",
+      "More than a million years"
+    ],
+    "answerIndex": 3,
+    "reason": "Even a modern jet fighter would require over one million years to reach the nearest star to the Sun (p. 186)."
+  },
+  {
+    "id": "c8_science_ch11_12_q194",
+    "qNum": 194,
+    "question": "Travelling at the speed of light (300,000 km/s), how long would it take to cross our Milky Way galaxy from one side to the other?",
+    "options": [
+      "10 billion years",
+      "100 years",
+      "100,000 years",
+      "1,000 years"
+    ],
+    "answerIndex": 2,
+    "reason": "Because the Milky Way is ~100,000 light-years across, light itself takes 100,000 years to cross it (pp. 186, 188)."
+  },
+  {
+    "id": "c8_science_ch11_12_q195",
+    "qNum": 195,
+    "question": "When using a smartphone sky-map app (such as SkyView or Sky Map), near which constellation is Alpha Centauri located?",
+    "options": [
+      "Big Dipper",
+      "Southern Cross",
+      "Orion",
+      "Cassiopeia"
+    ],
+    "answerIndex": 1,
+    "reason": "Alpha Centauri lies near the Southern Cross constellation (p. 188 Activity 12.1)."
+  },
+  {
+    "id": "c8_science_ch11_12_q196",
+    "qNum": 196,
+    "question": "Milky Way galaxy is classified as",
+    "options": [
+      "spiral galaxy.",
+      "elliptical galaxy.",
+      "irregular galaxy.",
+      "spherical galaxy."
+    ],
+    "answerIndex": 0,
+    "reason": "The Milky Way is a spiral galaxy with rotating arms and a central galactic bulge (pp. 187, 196)."
+  },
+  {
+    "id": "c8_science_ch11_12_q197",
+    "qNum": 197,
+    "question": "With no or very little star formation, galaxy is called",
+    "options": [
+      "spiral.",
+      "elliptical.",
+      "irregular.",
+      "spherical."
+    ],
+    "answerIndex": 1,
+    "reason": "Elliptical galaxies contain mostly old stars with very little new star formation (pp. 187, 196)."
+  },
+  {
+    "id": "c8_science_ch11_12_q198",
+    "qNum": 198,
+    "question": "Into which three main categories are galaxies broadly classified based on their shape?",
+    "options": [
+      "Solid, liquid, and gaseous galaxies",
+      "Red, blue, and white galaxies",
+      "Spiral, elliptical, and irregular galaxies",
+      "Inner, outer, and dwarf galaxies"
+    ],
+    "answerIndex": 2,
+    "reason": "Galaxies are classified into spiral, elliptical, and irregular galaxies (pp. 186–187, 197 Ex. C Q1)."
+  },
+  {
+    "id": "c8_science_ch11_12_q199",
+    "qNum": 199,
+    "question": "Which type of galaxy includes BOTH the largest galaxies and the smallest galaxies in the universe, and has NO central galactic bulge?",
+    "options": [
+      "Irregular galaxy",
+      "Elliptical galaxy",
+      "Milky Way galaxy",
+      "Spiral galaxy"
+    ],
+    "answerIndex": 1,
+    "reason": "Elliptical galaxies have no galactic bulge and range from a few hundred million to a hundred trillion stars (largest & smallest) (pp. 187, 197 Ex. D Q1)."
+  },
+  {
+    "id": "c8_science_ch11_12_q200",
+    "qNum": 200,
+    "question": "Which type of galaxy contains mainly OLD stars?",
+    "options": [
+      "Elliptical galaxy",
+      "None of these",
+      "Spiral galaxy",
+      "Irregular galaxy"
+    ],
+    "answerIndex": 0,
+    "reason": "Most elliptical galaxies contain old stars with little new star formation (p. 187; PET Malakand P2 2025 #3)."
+  },
+  {
+    "id": "c8_science_ch11_12_q201",
+    "qNum": 201,
+    "question": "Which type of galaxy has NO definite shape?",
+    "options": [
+      "Elliptical galaxy",
+      "Spiral galaxy",
+      "Bulge galaxy",
+      "Irregular galaxy"
+    ],
+    "answerIndex": 3,
+    "reason": "Irregular galaxies have no definite shape (p. 187; PST Mardan 2022 #129)."
+  },
+  {
+    "id": "c8_science_ch11_12_q202",
+    "qNum": 202,
+    "question": "Roughly how many galaxies are thought to exist in the observable universe, and how many stars does an average galaxy contain?",
+    "options": [
+      "About 2 million galaxies, averaging 1 million stars each",
+      "Exactly 100 galaxies",
+      "Over 2 trillion galaxies, averaging about 100 billion stars each",
+      "About 40 galaxies, averaging 100 stars each"
+    ],
+    "answerIndex": 2,
+    "reason": "The observable universe contains over 2 trillion galaxies, each averaging ~100 billion stars (p. 186)."
+  },
+  {
+    "id": "c8_science_ch11_12_q203",
+    "qNum": 203,
+    "question": "Most galaxies are grouped together into clusters. Our Milky Way belongs to a cluster of about 40 galaxies called the:",
+    "options": [
+      "Andromeda Ring",
+      "Local Group",
+      "Solar Cluster",
+      "Galactic Bulge"
+    ],
+    "answerIndex": 1,
+    "reason": "The Milky Way is part of the Local Group, a cluster of about 40 galaxies (p. 186)."
+  },
+  {
+    "id": "c8_science_ch11_12_q204",
+    "qNum": 204,
+    "question": "Which of the three galaxy types is the MOST COMMON in the universe?",
+    "options": [
+      "Spiral galaxies",
+      "Elliptical galaxies",
+      "Irregular galaxies",
+      "Spherical galaxies"
+    ],
+    "answerIndex": 0,
+    "reason": "Spiral galaxies are the most common type of galaxy in the universe (p. 187)."
+  },
+  {
+    "id": "c8_science_ch11_12_q205",
+    "qNum": 205,
+    "question": "What is the bright central core region of a spiral galaxy called?",
+    "options": [
+      "The irregular arm",
+      "The red giant",
+      "The halo",
+      "The galactic bulge"
+    ],
+    "answerIndex": 3,
+    "reason": "The bright central core of a spiral galaxy is the galactic bulge, surrounded by a rotating disk and halo (p. 187)."
+  },
+  {
+    "id": "c8_science_ch11_12_q206",
+    "qNum": 206,
+    "question": "Elliptical galaxies are roughly what geometric shape?",
+    "options": [
+      "Zig-zag lines",
+      "Flat squares",
+      "Egg-shaped (ellipsoidal)",
+      "Pinwheel arms"
+    ],
+    "answerIndex": 2,
+    "reason": "Elliptical galaxies are roughly egg-shaped (ellipsoidal) with no galactic bulge (p. 187)."
+  },
+  {
+    "id": "c8_science_ch11_12_q207",
+    "qNum": 207,
+    "question": "What fundamental force holds the billions of stars, gases, and dust of a galaxy together?",
+    "options": [
+      "Magnetic force",
+      "Mutual gravitational attraction (gravity)",
+      "Static electricity",
+      "Air pressure"
+    ],
+    "answerIndex": 1,
+    "reason": "A galaxy's stars, gases, and dust are bound together by mutual gravitational attraction (p. 186)."
+  },
+  {
+    "id": "c8_science_ch11_12_q208",
+    "qNum": 208,
+    "question": "An astronomer photographs a galaxy showing bright curved pinwheel-like arms winding outward from a glowing central bulge. Which galaxy type is it?",
+    "options": [
+      "Spiral galaxy",
+      "Irregular galaxy",
+      "White dwarf",
+      "Elliptical galaxy"
+    ],
+    "answerIndex": 0,
+    "reason": "Rotating spiral arms around a bright central bulge are the hallmark of a spiral galaxy (pp. 187, 197)."
+  },
+  {
+    "id": "c8_science_ch11_12_q209",
+    "qNum": 209,
+    "question": "Which pair correctly matches a named galaxy with its galaxy type?",
+    "options": [
+      "ESO-305-G004 → Spiral galaxy",
+      "Andromeda → Irregular galaxy",
+      "Milky Way → Elliptical galaxy",
+      "Andromeda → Spiral galaxy"
+    ],
+    "answerIndex": 3,
+    "reason": "Both Milky Way and Andromeda are spiral galaxies; ESO-305-G004 is elliptical; NGC 1569 is irregular (p. 187)."
+  },
+  {
+    "id": "c8_science_ch11_12_q210",
+    "qNum": 210,
+    "question": "The Magellanic Clouds (small companion galaxies near the Milky Way) are classic examples of which galaxy type?",
+    "options": [
+      "Spiral",
+      "Elliptical",
+      "Irregular",
+      "Not a galaxy"
+    ],
+    "answerIndex": 2,
+    "reason": "The Magellanic Clouds have no definite shape and are irregular galaxies (p. 187; CT Dir/Swat 2022 #137)."
+  },
+  {
+    "id": "c8_science_ch11_12_q211",
+    "qNum": 211,
+    "question": "Many spiral galaxies possess a surrounding region of stars and star clusters above and below their flat rotating disk called a:",
+    "options": [
+      "pulsar",
+      "halo",
+      "crater",
+      "bulge"
+    ],
+    "answerIndex": 1,
+    "reason": "Many spirals have a halo of stars and star clusters above and below the main disk (p. 187)."
+  },
+  {
+    "id": "c8_science_ch11_12_q212",
+    "qNum": 212,
+    "question": "Is our Sun stationary in space, or is it in motion?",
+    "options": [
+      "It is in continuous motion, orbiting around the centre of the Milky Way galaxy along with the entire solar system.",
+      "It orbits around the Earth.",
+      "It is completely stationary at the centre of the universe.",
+      "It moves only during solar eclipses."
+    ],
+    "answerIndex": 0,
+    "reason": "Our Sun and solar system revolve continuously within the rotating disk of the Milky Way galaxy (pp. 187–189, 196 Ex. B Q2)."
+  },
+  {
+    "id": "c8_science_ch11_12_q213",
+    "qNum": 213,
+    "question": "What is the approximate diameter of the Milky Way galaxy from edge to edge?",
+    "options": [
+      "2,000 light-years",
+      "10,000 light-years",
+      "26,000 light-years",
+      "100,000 light-years"
+    ],
+    "answerIndex": 3,
+    "reason": "The Milky Way has a diameter of about 100,000 light-years (p. 188)."
+  },
+  {
+    "id": "c8_science_ch11_12_q214",
+    "qNum": 214,
+    "question": "Where is our Sun located inside the Milky Way galaxy?",
+    "options": [
+      "Outside the Milky Way in Andromeda",
+      "Only 8 light-minutes from the galactic centre",
+      "About halfway from the galactic centre to the edge, roughly 26,000 light-years from the centre",
+      "At the exact galactic centre"
+    ],
+    "answerIndex": 2,
+    "reason": "Our Sun lies halfway from the galactic centre to the edge, about 26,000 light-years from the centre (p. 188)."
+  },
+  {
+    "id": "c8_science_ch11_12_q215",
+    "qNum": 215,
+    "question": "In the Milky Way galaxy, the central galactic bulge is about ____ across and the spiral arms are about ____ thick.",
+    "options": [
+      "4.5 light-years; 8 light-minutes",
+      "10,000 light-years; 2,000 light-years",
+      "100,000 light-years; 26,000 light-years",
+      "200 light-years; 50 light-years"
+    ],
+    "answerIndex": 1,
+    "reason": "The Milky Way's central bulge is ~10,000 light-years across and its spiral arms are ~2,000 light-years thick (p. 188)."
+  },
+  {
+    "id": "c8_science_ch11_12_q216",
+    "qNum": 216,
+    "question": "Which galaxy is the LARGEST member of our Local Group and can be seen with the naked eye on a clear dark night?",
+    "options": [
+      "Andromeda Galaxy",
+      "Triangulum",
+      "NGC 1569",
+      "Sirius B"
+    ],
+    "answerIndex": 0,
+    "reason": "Andromeda is the largest galaxy in the Local Group and is visible to the naked eye on a clear night (p. 189 Interesting Facts)."
+  },
+  {
+    "id": "c8_science_ch11_12_q217",
+    "qNum": 217,
+    "question": "In roughly how many years is our Milky Way galaxy predicted to collide (bump into) the Andromeda Galaxy?",
+    "options": [
+      "500 million years",
+      "500 years",
+      "5 million years",
+      "About 5 billion years"
+    ],
+    "answerIndex": 3,
+    "reason": "The Milky Way and Andromeda are predicted to collide in about five billion years (p. 189 Interesting Facts)."
+  },
+  {
+    "id": "c8_science_ch11_12_q218",
+    "qNum": 218,
+    "question": "Although stars appear fixed in the night sky over a single human lifetime, astronomers know that:",
+    "options": [
+      "galaxies are frozen in place",
+      "stars never move",
+      "stars are actually moving through space, and their motion can be detected over time with telescopes",
+      "only the Moon moves"
+    ],
+    "answerIndex": 2,
+    "reason": "Stars are in constant motion, though their vast distances make movement imperceptible without instruments (p. 189)."
+  },
+  {
+    "id": "c8_science_ch11_12_q219",
+    "qNum": 219,
+    "question": "Approximately how many stars does the Milky Way galaxy contain (according to the Milky Way overview)?",
+    "options": [
+      "400 million stars",
+      "Roughly 400 billion stars (also estimated at 200 billion)",
+      "40 billion stars",
+      "100 million stars"
+    ],
+    "answerIndex": 1,
+    "reason": "The Milky Way contains roughly 400 billion stars (p. 188; p. 186 estimates 200 billion)."
+  },
+  {
+    "id": "c8_science_ch11_12_q220",
+    "qNum": 220,
+    "question": "How does the Milky Way galaxy compare in size and star count to an average galaxy in the universe?",
+    "options": [
+      "Larger than average in both number of stars and dimensions",
+      "The smallest galaxy known",
+      "Contains fewer stars than a single solar system",
+      "Smaller than average"
+    ],
+    "answerIndex": 0,
+    "reason": "The Milky Way is larger than average galaxies in both star count and dimensions (p. 188)."
+  },
+  {
+    "id": "c8_science_ch11_12_q221",
+    "qNum": 221,
+    "question": "Even when the Milky Way and Andromeda galaxies eventually collide, why will individual planets and solar systems almost never crash directly into one another?",
+    "options": [
+      "Because planets turn into gas",
+      "Because gravity turns off during collisions",
+      "Because Andromeda has no stars",
+      "Because galaxies are so vast and stars are so widely spread out that solar systems rarely come close to colliding"
+    ],
+    "answerIndex": 3,
+    "reason": "Because distances between stars inside galaxies are huge, planets and solar systems rarely collide even during galaxy mergers (p. 189)."
+  },
+  {
+    "id": "c8_science_ch11_12_q222",
+    "qNum": 222,
+    "question": "When we look at our neighbouring Andromeda Galaxy today, we are actually seeing it as it looked:",
+    "options": [
+      "8 minutes ago",
+      "4.3 years ago",
+      "2.4 million years ago",
+      "100,000 years ago"
+    ],
+    "answerIndex": 2,
+    "reason": "Andromeda is 2.4 million light-years away, so its light reaching us today left 2.4 million years ago (p. 192 Do You Know?)."
+  },
+  {
+    "id": "c8_science_ch11_12_q223",
+    "qNum": 223,
+    "question": "Since the Milky Way's diameter is 100,000 light-years (radius 50,000 ly) and our Sun is 26,000 ly from the centre, our Sun sits:",
+    "options": [
+      "inside the central black hole",
+      "about halfway between the galactic centre and the outer edge",
+      "100,000 ly outside the galaxy",
+      "right at the outer tip"
+    ],
+    "answerIndex": 1,
+    "reason": "26,000 ly is roughly half of the 50,000 ly galactic radius (p. 188)."
+  },
+  {
+    "id": "c8_science_ch11_12_q224",
+    "qNum": 224,
+    "question": "How does our entire solar system compare in scale to the Milky Way galaxy?",
+    "options": [
+      "Our solar system is a tiny part of the Milky Way galaxy.",
+      "Our solar system makes up half the Milky Way.",
+      "Our solar system is larger than the Milky Way.",
+      "Our solar system is outside the Milky Way."
+    ],
+    "answerIndex": 0,
+    "reason": "Our solar system is just one small part among hundreds of billions of stars in the Milky Way (pp. 188, 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q225",
+    "qNum": 225,
+    "question": "Which resource helps amateur stargazers identify constellations and stars like Alpha Centauri in the night sky?",
+    "options": [
+      "A voltmeter",
+      "A soap mold",
+      "A windsock",
+      "A smartphone star-map app (such as SkyView or Sky Map) or online sky guide"
+    ],
+    "answerIndex": 3,
+    "reason": "Free star-map apps like SkyView or Sky Map identify celestial objects when pointed at the sky (p. 188)."
+  },
+  {
+    "id": "c8_science_ch11_12_q226",
+    "qNum": 226,
+    "question": "True or false: Andromeda is the closest galaxy of any size to the Milky Way.",
+    "options": [
+      "True — Andromeda is inside our solar system.",
+      "False — Andromeda is not in the Local Group.",
+      "False — other smaller galaxies are closer, but Andromeda is the LARGEST galaxy in the Local Group.",
+      "True — no smaller galaxy is closer."
+    ],
+    "answerIndex": 2,
+    "reason": "Other smaller galaxies are closer to the Milky Way, while Andromeda is the largest galaxy in the Local Group (p. 189)."
+  },
+  {
+    "id": "c8_science_ch11_12_q227",
+    "qNum": 227,
+    "question": "During star formation the stars are prevented to collapse under gravity by",
+    "options": [
+      "black holes.",
+      "other stars.",
+      "mass of gases.",
+      "nuclear reactions."
+    ],
+    "answerIndex": 3,
+    "reason": "Energy and outward pressure from nuclear reactions counteract inward gravity and stabilize the star (pp. 189, 196; CT Mardan 2025 #105/#8)."
+  },
+  {
+    "id": "c8_science_ch11_12_q228",
+    "qNum": 228,
+    "question": "What is the ultimate source of the enormous heat and light energy emitted by the Sun and other stars?",
+    "options": [
+      "Nuclear reactions (fusing lighter elements into heavier ones) at the star's core",
+      "Burning coal",
+      "Friction with Earth's atmosphere",
+      "Reflected moonlight"
+    ],
+    "answerIndex": 0,
+    "reason": "Stars are energized by core nuclear reactions that fuse lighter elements into heavier ones, releasing huge energy (pp. 189, 192, 197 Ex. B Q3)."
+  },
+  {
+    "id": "c8_science_ch11_12_q229",
+    "qNum": 229,
+    "question": "What triggers the birth of a new star out of vast clouds of interstellar gas and dust?",
+    "options": [
+      "Water freezes the dust.",
+      "A space probe ignites the cloud.",
+      "Wind blows the gas into a sphere.",
+      "The gaseous clouds contract inward due to the pull of gravity, raising kinetic energy until nuclear reactions ignite."
+    ],
+    "answerIndex": 3,
+    "reason": "Gravitational contraction increases particle kinetic energy and temperature until nuclear reactions begin and the star glows (pp. 189, 195, 197)."
+  },
+  {
+    "id": "c8_science_ch11_12_q230",
+    "qNum": 230,
+    "question": "During nuclear reactions inside a star, what happens to the chemical elements?",
+    "options": [
+      "Carbon turns into plastic.",
+      "Lighter elements combine into heavier elements, releasing vast amounts of energy.",
+      "Heavy metals split into water.",
+      "Elements disappear completely."
+    ],
+    "answerIndex": 1,
+    "reason": "Nuclear fusion reactions change lighter elements into heavier ones and release energy making stars shine (p. 189)."
+  },
+  {
+    "id": "c8_science_ch11_12_q231",
+    "qNum": 231,
+    "question": "What happens once nuclear reactions begin releasing a very large amount of energy in a newly formed star?",
+    "options": [
+      "The star collapses instantly to zero size.",
+      "The outward energy/pressure halts further gravitational contraction and stabilizes the star's size.",
+      "The star stops glowing.",
+      "The star splits into planets."
+    ],
+    "answerIndex": 1,
+    "reason": "Outward nuclear energy balances inward gravity, stabilizing the star for billions of years (pp. 189, 192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q232",
+    "qNum": 232,
+    "question": "A stable star like our Sun maintains its steady size because of a balance between two opposing effects:",
+    "options": [
+      "inward pull of gravity and outward pressure from core nuclear reactions",
+      "wind speed and air temperature",
+      "refraction and reflection",
+      "magnetism and friction"
+    ],
+    "answerIndex": 0,
+    "reason": "Inward gravity is counterbalanced by outward pressure generated by core nuclear reactions (pp. 189, 192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q233",
+    "qNum": 233,
+    "question": "As particles in a collapsing interstellar gas cloud merge closer together under gravity, what increases first to ignite nuclear reactions?",
+    "options": [
+      "Their electrical resistance",
+      "Their colour",
+      "Their distance apart",
+      "Their kinetic energy (producing intense heat and pressure)"
+    ],
+    "answerIndex": 3,
+    "reason": "Merging particles gain kinetic energy and heat up by friction/compression, triggering nuclear reactions (pp. 189, 192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q234",
+    "qNum": 234,
+    "question": "Through modern telescopes, astronomers observe that stars are NOT permanent; instead they have a life cycle in which they:",
+    "options": [
+      "stay identical forever",
+      "turn into wooden planets",
+      "are born, radiate energy, expand, possibly explode, and die",
+      "shrink only in winter"
+    ],
+    "answerIndex": 2,
+    "reason": "Stars undergo a complete life cycle: birth, stable energy radiation, expansion, possible explosion, and death (p. 189)."
+  },
+  {
+    "id": "c8_science_ch11_12_q235",
+    "qNum": 235,
+    "question": "According to the birth-of-stars section, roughly how long did our Sun spend reaching stability after beginning to form?",
+    "options": [
+      "8 minutes",
+      "30 million years (with full cloud-to-star formation noted as ~100 million years)",
+      "50 billion years",
+      "30 years"
+    ],
+    "answerIndex": 1,
+    "reason": "The text notes the Sun spent ~30 million years reaching stability (p. 189; p. 192 cites ~100 million years for the full process)."
+  },
+  {
+    "id": "c8_science_ch11_12_q236",
+    "qNum": 236,
+    "question": "Stars are born out of huge clouds of:",
+    "options": [
+      "gaseous matter (mostly hydrogen) and cosmic dust",
+      "plastic polymers",
+      "liquid water",
+      "solid iron bars"
+    ],
+    "answerIndex": 0,
+    "reason": "Stars form from contracting clouds of gas (mostly hydrogen) and dust (pp. 189, 192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q237",
+    "qNum": 237,
+    "question": "Comparing our Sun to other stars in the universe, which statement is TRUE?",
+    "options": [
+      "All stars were born on the exact same day.",
+      "The Sun is the very first star ever born.",
+      "No new stars can form anymore.",
+      "Many stars formed long before the Sun, and many others formed after the Sun."
+    ],
+    "answerIndex": 3,
+    "reason": "Stars form continuously over cosmic time—many predate our Sun and many are younger (p. 189)."
+  },
+  {
+    "id": "c8_science_ch11_12_q238",
+    "qNum": 238,
+    "question": "What force pulls scattered gas and dust particles together to begin star formation?",
+    "options": [
+      "Buoyancy",
+      "Static electricity",
+      "Gravity",
+      "Friction"
+    ],
+    "answerIndex": 2,
+    "reason": "The pull of gravity contracts gaseous clouds to form stars (pp. 189, 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q239",
+    "qNum": 239,
+    "question": "Why do stars appear to glow brightly in the night sky?",
+    "options": [
+      "They are powered by batteries.",
+      "Nuclear reactions inside them release enormous energy as light and radiation.",
+      "They reflect light from Earth.",
+      "They are covered with aluminium foil."
+    ],
+    "answerIndex": 1,
+    "reason": "Nuclear reactions release energy that makes stars shine brightly (pp. 186, 189)."
+  },
+  {
+    "id": "c8_science_ch11_12_q240",
+    "qNum": 240,
+    "question": "What external cosmic event may have disturbed the ancient gas-and-dust cloud, causing condensed lumps to collapse and form our Sun?",
+    "options": [
+      "A blast wave from a nearby stellar explosion",
+      "A solar cooker",
+      "A lunar eclipse",
+      "An ocean tide"
+    ],
+    "answerIndex": 0,
+    "reason": "Condensed lumps likely collapsed after a disturbance such as a blast wave from a nearby exploding star (p. 192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q241",
+    "qNum": 241,
+    "question": "Which of the following is NOT part of a star's birth process?",
+    "options": [
+      "Increase in particle kinetic energy",
+      "Start of nuclear reactions",
+      "Contraction of gas clouds under gravity",
+      "Cooling immediately into a black dwarf"
+    ],
+    "answerIndex": 3,
+    "reason": "A black dwarf is the final cooled end-stage of a dead low-mass star, not its birth (pp. 189–190)."
+  },
+  {
+    "id": "c8_science_ch11_12_q242",
+    "qNum": 242,
+    "question": "When the mass of star is equal to our sun it will turn into",
+    "options": [
+      "white dwarf.",
+      "neutron star.",
+      "black-hole.",
+      "singularity."
+    ],
+    "answerIndex": 0,
+    "reason": "A star with initial mass ≤ 1 solar mass (equal to our Sun) ends its life as a white dwarf (pp. 190, 196)."
+  },
+  {
+    "id": "c8_science_ch11_12_q243",
+    "qNum": 243,
+    "question": "A low-to-average mass star (like our Sun) expands into a red giant near the end of its life. What is its final remnant stage?",
+    "options": [
+      "Black hole",
+      "Neutron star",
+      "White dwarf",
+      "Spiral galaxy"
+    ],
+    "answerIndex": 2,
+    "reason": "Low-to-average mass stars pass through the red giant phase and end as a white dwarf (pp. 190, 198 Ex. D Q2)."
+  },
+  {
+    "id": "c8_science_ch11_12_q244",
+    "qNum": 244,
+    "question": "When does the death of a star begin?",
+    "options": [
+      "When the fuel for nuclear reactions (lighter elements) in its core is used up",
+      "When a planet orbits it",
+      "When its colour turns blue",
+      "When it moves away from the Milky Way"
+    ],
+    "answerIndex": 0,
+    "reason": "Star death begins when core nuclear fuel (lighter elements) is exhausted and core energy flow stops (pp. 190, 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q245",
+    "qNum": 245,
+    "question": "Before collapsing into its final remnant, nuclear reactions outside the dying star's core cause the star to expand outward into the:",
+    "options": [
+      "black dwarf phase",
+      "white dwarf phase",
+      "pulsar phase",
+      "red giant phase"
+    ],
+    "answerIndex": 3,
+    "reason": "Shell nuclear reactions outside the core swell the dying star into a red giant (p. 190)."
+  },
+  {
+    "id": "c8_science_ch11_12_q246",
+    "qNum": 246,
+    "question": "After the red giant phase, the core of a dying star ends up as one of which three remnants depending on its initial mass?",
+    "options": [
+      "Planet, moon, or comet",
+      "Spiral, elliptical, or irregular galaxy",
+      "White dwarf, neutron star (or pulsar), or black hole",
+      "Asteroid, meteor, or nebula"
+    ],
+    "answerIndex": 2,
+    "reason": "Depending on initial mass, a red giant core becomes a white dwarf, neutron star (pulsar), or black hole (p. 190)."
+  },
+  {
+    "id": "c8_science_ch11_12_q247",
+    "qNum": 247,
+    "question": "What is the name of the nearest known white dwarf star to Earth, and how far away is it?",
+    "options": [
+      "Andromeda — 2.4 million light-years",
+      "Sirius B — 8.6 light-years",
+      "Galileo — 100 light-years",
+      "Alpha Centauri — 4.5 light-years"
+    ],
+    "answerIndex": 1,
+    "reason": "Sirius B is the nearest known white dwarf, located 8.6 light-years from Earth (p. 190; PET CBT 2025 C15)."
+  },
+  {
+    "id": "c8_science_ch11_12_q248",
+    "qNum": 248,
+    "question": "As a white dwarf slowly cools over vast time, its colour changes in which sequence before becoming a black dwarf?",
+    "options": [
+      "White → yellow → red → black (black dwarf)",
+      "Yellow → blue → green → black",
+      "Black → red → blue → white",
+      "Green → purple → orange → white"
+    ],
+    "answerIndex": 0,
+    "reason": "A white dwarf cools from white to yellow to red and finally becomes a dark black dwarf (p. 190)."
+  },
+  {
+    "id": "c8_science_ch11_12_q249",
+    "qNum": 249,
+    "question": "When a Sun-like red giant collapses into a white dwarf, its physical size shrinks to roughly the size of:",
+    "options": [
+      "the Milky Way galaxy",
+      "a basketball",
+      "a city",
+      "the Earth"
+    ],
+    "answerIndex": 3,
+    "reason": "A white dwarf shrinks down to approximately the size of planet Earth (p. 190)."
+  },
+  {
+    "id": "c8_science_ch11_12_q250",
+    "qNum": 250,
+    "question": "Which single property of a star determines whether it ends its life as a white dwarf, a neutron star, or a black hole?",
+    "options": [
+      "Its colour on day one",
+      "The number of planets around it",
+      "Its initial mass",
+      "Its distance from Earth"
+    ],
+    "answerIndex": 2,
+    "reason": "The initial mass of a star determines its final end-stage remnant (pp. 190–191, 198)."
+  },
+  {
+    "id": "c8_science_ch11_12_q251",
+    "qNum": 251,
+    "question": "A star becomes a white dwarf if its initial mass is:",
+    "options": [
+      "more than 100 solar masses",
+      "less than or equal to 1 solar mass (the mass of our Sun)",
+      "between 1 and 5 solar masses",
+      "more than 5 solar masses"
+    ],
+    "answerIndex": 1,
+    "reason": "Initial mass ≤ 1 solar mass leads to a white dwarf (p. 190)."
+  },
+  {
+    "id": "c8_science_ch11_12_q252",
+    "qNum": 252,
+    "question": "At its current age of about 4.5 billion years, roughly how much of its nuclear fuel has our Sun already used up?",
+    "options": [
+      "About half of its nuclear fuel",
+      "None yet",
+      "99% of its fuel",
+      "All of its fuel"
+    ],
+    "answerIndex": 0,
+    "reason": "Our 4.5-billion-year-old Sun has used about half its nuclear fuel and will become a white dwarf in ~5 billion years (p. 190)."
+  },
+  {
+    "id": "c8_science_ch11_12_q253",
+    "qNum": 253,
+    "question": "What is a 'black dwarf'?",
+    "options": [
+      "An irregular galaxy",
+      "A newly born star",
+      "A supermassive black hole",
+      "A white dwarf that has cooled completely until it no longer emits visible light"
+    ],
+    "answerIndex": 3,
+    "reason": "When a white dwarf cools through yellow and red to black, it is called a black dwarf (p. 190)."
+  },
+  {
+    "id": "c8_science_ch11_12_q254",
+    "qNum": 254,
+    "question": "Why does a dying star's core collapse inward once nuclear fuel runs out?",
+    "options": [
+      "Because it hits another star",
+      "Because wind pushes it",
+      "Because nuclear reactions stop supplying outward energy, allowing gravity to pull the core inward",
+      "Because light slows down"
+    ],
+    "answerIndex": 2,
+    "reason": "Without outward energy flow from core fusion, gravity overwhelms and collapses the core (p. 190)."
+  },
+  {
+    "id": "c8_science_ch11_12_q255",
+    "qNum": 255,
+    "question": "Which sequence correctly shows the life stages of a Sun-like star from birth to final cooled state?",
+    "options": [
+      "Black hole → White dwarf → Red giant → Gas cloud",
+      "Gas cloud → Star → Red giant → White dwarf → Black dwarf",
+      "Neutron star → Star → Pulsar → White dwarf",
+      "White dwarf → Red giant → Star → Gas cloud"
+    ],
+    "answerIndex": 1,
+    "reason": "A ≤1 solar mass star evolves from gas cloud → stable star → red giant → white dwarf → black dwarf (pp. 189–190)."
+  },
+  {
+    "id": "c8_science_ch11_12_q256",
+    "qNum": 256,
+    "question": "Sirius B, the nearest known white dwarf, is approximately how many light-years away?",
+    "options": [
+      "8.6 light-years",
+      "26,000 light-years",
+      "2.4 million light-years",
+      "4.3 light-years"
+    ],
+    "answerIndex": 0,
+    "reason": "Sirius B is located at a distance of 8.6 light-years (p. 190)."
+  },
+  {
+    "id": "c8_science_ch11_12_q257",
+    "qNum": 257,
+    "question": "A pulsar is type of",
+    "options": [
+      "white dwarf.",
+      "neutron star.",
+      "black hole.",
+      "red giant."
+    ],
+    "answerIndex": 1,
+    "reason": "A pulsar is a highly magnetized, rotating neutron star emitting beams of radiation (pp. 191, 196)."
+  },
+  {
+    "id": "c8_science_ch11_12_q258",
+    "qNum": 258,
+    "question": "A dying star's red-giant core becomes a NEUTRON STAR if the star's initial mass is:",
+    "options": [
+      "less than 1 solar mass",
+      "more than 5 times the solar mass",
+      "between 1 and 5 times the solar mass",
+      "equal to Earth's mass"
+    ],
+    "answerIndex": 2,
+    "reason": "Stars with initial mass between 1 and 5 solar masses collapse into neutron stars (p. 190)."
+  },
+  {
+    "id": "c8_science_ch11_12_q259",
+    "qNum": 259,
+    "question": "Why is a neutron star given the name 'neutron star'?",
+    "options": [
+      "Because it has zero gravity",
+      "Because gravitational contraction compresses it so densely that it is composed almost entirely of neutrons",
+      "Because it emits only neutral light",
+      "Because it is made of pure hydrogen gas"
+    ],
+    "answerIndex": 1,
+    "reason": "Extreme contraction crushes matter until the star consists almost entirely of neutrons (p. 190)."
+  },
+  {
+    "id": "c8_science_ch11_12_q260",
+    "qNum": 260,
+    "question": "A neutron star is so extraordinarily dense that a single TEASPOON of neutron star material would weigh approximately:",
+    "options": [
+      "10 grams",
+      "10 kilograms",
+      "10 thousand tons",
+      "10 million tons"
+    ],
+    "answerIndex": 3,
+    "reason": "One teaspoon of neutron star matter weighs about 10 million tons (p. 191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q261",
+    "qNum": 261,
+    "question": "What is the estimated diameter of a typical neutron star?",
+    "options": [
+      "12,700 kilometres (the size of Earth)",
+      "100,000 light-years",
+      "1 metre",
+      "10–20 kilometres (about the size of an average city)"
+    ],
+    "answerIndex": 3,
+    "reason": "A neutron star is only about 10–20 km across— comparable to an average city (p. 191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q262",
+    "qNum": 262,
+    "question": "Although all rotating magnetized neutron stars emit beams of electromagnetic radiation from their magnetic poles, when is one actually observed as a PULSAR from Earth?",
+    "options": [
+      "Only when it turns into a black hole",
+      "Only when viewed without a telescope",
+      "Only if Earth happens to lie in the sweeping path of its radiation beam",
+      "Only during solar eclipses"
+    ],
+    "answerIndex": 2,
+    "reason": "A neutron star appears as a blinking pulsar only when its rotating beam sweeps directly toward Earth (p. 191 Teaching Point)."
+  },
+  {
+    "id": "c8_science_ch11_12_q263",
+    "qNum": 263,
+    "question": "Which statement best defines a pulsar?",
+    "options": [
+      "A comet approaching the Sun",
+      "A highly magnetized rotating neutron star that emits beams of electromagnetic radiation out of its magnetic poles",
+      "A stationary cold planet",
+      "A spiral galaxy with two arms"
+    ],
+    "answerIndex": 1,
+    "reason": "A pulsar is a rapidly rotating, highly magnetized neutron star beaming EM radiation from its poles (p. 191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q264",
+    "qNum": 264,
+    "question": "For an individual pulsar, the precise time interval between consecutive observed radiation pulses typically ranges from:",
+    "options": [
+      "milliseconds to seconds",
+      "days to years",
+      "centuries to millennia",
+      "millions of years"
+    ],
+    "answerIndex": 0,
+    "reason": "Pulsars rotate rapidly with very precise pulse intervals ranging from milliseconds to seconds (p. 191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q265",
+    "qNum": 265,
+    "question": "From which specific parts of a rotating pulsar do its beams of electromagnetic radiation shoot out?",
+    "options": [
+      "Its planetary rings",
+      "Its dark core",
+      "Its equator only",
+      "Its magnetic poles"
+    ],
+    "answerIndex": 3,
+    "reason": "Pulsars emit narrow beams of electromagnetic radiation from their magnetic poles (p. 191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q266",
+    "qNum": 266,
+    "question": "Comparing the typical diameters of a white dwarf and a neutron star:",
+    "options": [
+      "A white dwarf is 10 km wide.",
+      "A neutron star is larger than a red giant.",
+      "A white dwarf is roughly Earth-sized, whereas a neutron star is much smaller—only 10–20 km (city-sized).",
+      "Both are 100,000 light-years wide."
+    ],
+    "answerIndex": 2,
+    "reason": "White dwarfs shrink to Earth's size; neutron stars compress even further to 10–20 km (pp. 190–191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q267",
+    "qNum": 267,
+    "question": "A star begins its life with an initial mass equal to 3 times the mass of our Sun (3 solar masses). What final remnant will it form?",
+    "options": [
+      "White dwarf",
+      "Neutron star",
+      "Black hole",
+      "Planet"
+    ],
+    "answerIndex": 1,
+    "reason": "3 solar masses falls in the 1–5 solar mass range, forming a neutron star (p. 190)."
+  },
+  {
+    "id": "c8_science_ch11_12_q268",
+    "qNum": 268,
+    "question": "Why does a pulsar appear to blink on and off at regular intervals when viewed from Earth?",
+    "options": [
+      "Its rotation sweeps its steady polar radiation beam across Earth like a lighthouse beam.",
+      "Clouds in space block it every second.",
+      "Its nuclear fuel turns on and off.",
+      "It keeps exploding and reforming."
+    ],
+    "answerIndex": 0,
+    "reason": "The steady polar beam sweeps past Earth once per rotation, producing a pulsed appearance (p. 191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q269",
+    "qNum": 269,
+    "question": "Which of the following is NOT true about a neutron star?",
+    "options": [
+      "Its diameter is about 10–20 km.",
+      "It forms from a star of 1–5 solar masses.",
+      "A teaspoon of its matter weighs ~10 million tons.",
+      "Its gravity is so weak that light easily drifts away at 1 km/s."
+    ],
+    "answerIndex": 3,
+    "reason": "Neutron stars are ultra-dense objects with immense gravity, not weak gravity (p. 191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q270",
+    "qNum": 270,
+    "question": "How regular is the time interval between pulses from an individual pulsar?",
+    "options": [
+      "Completely random",
+      "Changes every minute",
+      "Very precise",
+      "Occurs only once per century"
+    ],
+    "answerIndex": 2,
+    "reason": "Pulsar rotation produces a very precise interval between pulses (p. 191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q271",
+    "qNum": 271,
+    "question": "A large-mass star (between 1 and 5 solar masses) passes through the red giant stage and collapses into a:",
+    "options": [
+      "spiral galaxy",
+      "neutron star",
+      "comet",
+      "white dwarf"
+    ],
+    "answerIndex": 1,
+    "reason": "Initial mass 1–5 solar masses → red giant → neutron star (pp. 190, 198; CT CBT 2025 C4)."
+  },
+  {
+    "id": "c8_science_ch11_12_q272",
+    "qNum": 272,
+    "question": "To form a black hole, the initial mass of the star in solar masses should be",
+    "options": [
+      "0.5",
+      "1",
+      "3",
+      "7"
+    ],
+    "answerIndex": 3,
+    "reason": "A star needs an initial mass MORE than 5 solar masses to form a black hole; among the options, only 7 > 5 (pp. 191, 196)."
+  },
+  {
+    "id": "c8_science_ch11_12_q273",
+    "qNum": 273,
+    "question": "Why will our Sun NEVER become a black hole at the end of its life?",
+    "options": [
+      "Because a black hole requires an initial mass greater than 5 solar masses, whereas our Sun has only 1 solar mass (so it will become a white dwarf).",
+      "Because the Sun has no gravity.",
+      "Because the Sun is too hot.",
+      "Because the Sun is a planet."
+    ],
+    "answerIndex": 0,
+    "reason": "Only stars with mass > 5 solar masses collapse into black holes; our 1-solar-mass Sun becomes a white dwarf (pp. 190–191, 197 Ex. B Q4)."
+  },
+  {
+    "id": "c8_science_ch11_12_q274",
+    "qNum": 274,
+    "question": "If the initial mass of a star is MORE than 5 times the mass of our Sun, what final object does its red-giant core become?",
+    "options": [
+      "Comet",
+      "Spiral arm",
+      "Black hole",
+      "White dwarf"
+    ],
+    "answerIndex": 2,
+    "reason": "Stars exceeding 5 solar masses undergo uncontrolled collapse into a black hole (p. 191; CT CBT 2025 C14)."
+  },
+  {
+    "id": "c8_science_ch11_12_q275",
+    "qNum": 275,
+    "question": "Why does a black hole appear completely black?",
+    "options": [
+      "It reflects only green light.",
+      "Uncontrolled gravitational collapse makes it so dense that nothing—not even light—can escape its gravity.",
+      "It is painted with dark soot.",
+      "It sits in a dark room."
+    ],
+    "answerIndex": 1,
+    "reason": "Extreme density creates gravity so strong that even light cannot escape, making it black (p. 191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q276",
+    "qNum": 276,
+    "question": "A supermassive black hole has been detected at the centre of our Milky Way galaxy. Approximately how massive is it?",
+    "options": [
+      "4.3 million solar masses",
+      "4.3 solar masses",
+      "4.3 thousand solar masses",
+      "4.3 billion solar masses"
+    ],
+    "answerIndex": 0,
+    "reason": "The supermassive black hole at the Milky Way's centre has a mass of about 4.3 million solar masses (p. 191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q277",
+    "qNum": 277,
+    "question": "Which of the following stars is MASSIVE ENOUGH to end its life as a black hole?",
+    "options": [
+      "A star of 2 solar masses",
+      "A star of 4.5 solar masses",
+      "A star of 0.8 solar masses",
+      "A star of 10 solar masses"
+    ],
+    "answerIndex": 3,
+    "reason": "Only a star with initial mass > 5 solar masses (10 solar masses) forms a black hole (p. 191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q278",
+    "qNum": 278,
+    "question": "Which matching of initial star mass to final remnant is COMPLETELY CORRECT?",
+    "options": [
+      "All stars become black holes",
+      "≤ 1 solar mass → Black hole; 1–5 → White dwarf; > 5 → Neutron star",
+      "≤ 1 solar mass → White dwarf; 1–5 solar masses → Neutron star; > 5 solar masses → Black hole",
+      "≤ 1 solar mass → Neutron star; > 5 → White dwarf"
+    ],
+    "answerIndex": 2,
+    "reason": "≤ 1 solar mass → white dwarf; 1–5 → neutron star; > 5 → black hole (pp. 190–191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q279",
+    "qNum": 279,
+    "question": "What force causes the massive core of a dying >5 solar-mass star to undergo uncontrolled contraction into a black hole?",
+    "options": [
+      "Solar wind",
+      "Inward pull of its own gravity",
+      "Magnetic repulsion",
+      "Centrifugal force"
+    ],
+    "answerIndex": 1,
+    "reason": "The core collapses uncontrollably under the inward pull of its own immense gravity (p. 191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q280",
+    "qNum": 280,
+    "question": "Nothing can escape from inside a black hole's gravitational grip—not even:",
+    "options": [
+      "light",
+      "plastic",
+      "water",
+      "sound"
+    ],
+    "answerIndex": 0,
+    "reason": "Even light (the fastest thing in the universe) cannot escape a black hole's gravity (p. 191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q281",
+    "qNum": 281,
+    "question": "Where in the Milky Way galaxy is the 4.3-million-solar-mass supermassive black hole located?",
+    "options": [
+      "Inside the Sun",
+      "At the outer rim",
+      "Next to Mars",
+      "At the centre of the Milky Way galaxy"
+    ],
+    "answerIndex": 3,
+    "reason": "A supermassive black hole (~4.3 million solar masses) resides at the Milky Way's centre (p. 191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q282",
+    "qNum": 282,
+    "question": "A very large-mass star expands into a red giant and then collapses to a tiny, ultra-dense point. This end result is a:",
+    "options": [
+      "white dwarf",
+      "planet",
+      "black hole",
+      "comet"
+    ],
+    "answerIndex": 2,
+    "reason": "Very large-mass stars (>5 solar masses) end as black holes (pp. 191, 198)."
+  },
+  {
+    "id": "c8_science_ch11_12_q283",
+    "qNum": 283,
+    "question": "Which sequence orders star remnants from LEAST dense to MOST extreme gravitational collapse?",
+    "options": [
+      "Neutron star < White dwarf < Black hole",
+      "White dwarf < Neutron star < Black hole",
+      "All three have identical density",
+      "Black hole < White dwarf < Neutron star"
+    ],
+    "answerIndex": 1,
+    "reason": "Collapse intensifies with mass: white dwarf (Earth-size) → neutron star (city-size) → black hole (light cannot escape) (pp. 190–191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q284",
+    "qNum": 284,
+    "question": "Which statement about black holes is FALSE?",
+    "options": [
+      "Every star smaller than our Sun turns into a black hole.",
+      "A supermassive black hole exists at the centre of the Milky Way.",
+      "They form from stars with initial mass > 5 solar masses.",
+      "Not even light can escape their gravity."
+    ],
+    "answerIndex": 0,
+    "reason": "Stars ≤ 1 solar mass become white dwarfs, not black holes (pp. 190–191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q285",
+    "qNum": 285,
+    "question": "Just before collapsing into a black hole, a massive >5 solar-mass star first expands through which phase?",
+    "options": [
+      "White dwarf phase",
+      "Black dwarf phase",
+      "Lunar phase",
+      "Red giant phase"
+    ],
+    "answerIndex": 3,
+    "reason": "Like other dying stars, massive stars pass through the red giant phase before core collapse (pp. 190–191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q286",
+    "qNum": 286,
+    "question": "The giant ~4.3-million-solar-mass black hole at the centre of our galaxy is classified as a:",
+    "options": [
+      "white dwarf",
+      "pulsar",
+      "supermassive black hole",
+      "micro black hole"
+    ],
+    "answerIndex": 2,
+    "reason": "It is termed a supermassive black hole (p. 191)."
+  },
+  {
+    "id": "c8_science_ch11_12_q287",
+    "qNum": 287,
+    "question": "The total life of sun (from birth to its death) is",
+    "options": [
+      "100 million years.",
+      "4.6 billion years.",
+      "5 billion years.",
+      "10 billion years."
+    ],
+    "answerIndex": 3,
+    "reason": "The Sun is ~4.5–4.6 billion years old and has ~5 billion years left—about 10 billion years total (pp. 189, 192, 196)."
+  },
+  {
+    "id": "c8_science_ch11_12_q288",
+    "qNum": 288,
+    "question": "Approximately how long ago was our Sun formed from a cloud of gas and dust in the Milky Way?",
+    "options": [
+      "4.5 billion years ago (also cited as 4.6 billion years ago)",
+      "100 million years ago",
+      "10 billion years ago",
+      "2.4 million years ago"
+    ],
+    "answerIndex": 0,
+    "reason": "Our Sun formed about 4.5 billion years ago (p. 189; p. 192 prints 4.6 billion years; PST Mardan 2022 #130)."
+  },
+  {
+    "id": "c8_science_ch11_12_q289",
+    "qNum": 289,
+    "question": "The vast cloud of gas and dust that collapsed to form our Sun consisted mostly of which gas?",
+    "options": [
+      "Carbon dioxide",
+      "Chlorine",
+      "Oxygen",
+      "Hydrogen"
+    ],
+    "answerIndex": 3,
+    "reason": "The solar nebula was a large cloud of gas (mostly hydrogen) and microscopic rock dust (p. 192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q290",
+    "qNum": 290,
+    "question": "When our Sun runs out of core nuclear fuel in about 5 billion years, it will grow into a red giant whose radius expands by how many times?",
+    "options": [
+      "3,000 times",
+      "30 times",
+      "3 times",
+      "300 times"
+    ],
+    "answerIndex": 1,
+    "reason": "The Sun's radius will grow by 30 times during its red giant phase (p. 192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q291",
+    "qNum": 291,
+    "question": "Approximately how long will our Sun's red-giant stage last before it turns into a white dwarf?",
+    "options": [
+      "2 million years",
+      "2 billion years",
+      "200 years",
+      "20 billion years"
+    ],
+    "answerIndex": 1,
+    "reason": "The Sun's red-giant stage will last for about 2 billion years (p. 192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q292",
+    "qNum": 292,
+    "question": "Why is observing distant stars and galaxies equivalent to 'looking into the past'?",
+    "options": [
+      "Because light travels at a finite speed, so light arriving today left distant stars years or millions of years ago",
+      "Because stars only shine yesterday",
+      "Because Earth stops rotating",
+      "Because telescopes travel backward in time"
+    ],
+    "answerIndex": 0,
+    "reason": "Light from Alpha Centauri takes 4.3 years and from Andromeda 2.4 million years, showing us their past (p. 192 Do You Know?)."
+  },
+  {
+    "id": "c8_science_ch11_12_q293",
+    "qNum": 293,
+    "question": "For roughly how many MORE years will nuclear reactions continue at the core of our Sun before it enters the red giant phase?",
+    "options": [
+      "Another 50 billion years",
+      "Another 5 million years",
+      "Another 500 years",
+      "Another 5 billion years"
+    ],
+    "answerIndex": 3,
+    "reason": "Core nuclear reactions in the Sun will continue for another ~5 billion years (p. 192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q294",
+    "qNum": 294,
+    "question": "During the Sun's future red-giant phase, coming close to Earth's orbit and radiating thousands of times more energy could:",
+    "options": [
+      "freeze Earth's oceans",
+      "turn Earth into a pulsar",
+      "evaporate all of Earth's atmosphere",
+      "double Earth's forests"
+    ],
+    "answerIndex": 2,
+    "reason": "Radiating thousands of times more energy near Earth's orbit could evaporate Earth's entire atmosphere (p. 192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q295",
+    "qNum": 295,
+    "question": "At the end of its red-giant phase, our Sun will turn into a ____ and glow white-hot for a near-eternity.",
+    "options": [
+      "neutron star",
+      "white dwarf",
+      "irregular galaxy",
+      "black hole"
+    ],
+    "answerIndex": 1,
+    "reason": "After the red-giant stage, the Sun becomes a white dwarf glowing white-hot for a near-eternity (pp. 192, 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q296",
+    "qNum": 296,
+    "question": "According to the Sun's birth narrative, roughly how long did the collapse process take from cloud lump to born Sun (and when did the Sun break away from sibling stars)?",
+    "options": [
+      "About 100 million years",
+      "About 10 billion years",
+      "About 100 years",
+      "About 8 minutes"
+    ],
+    "answerIndex": 0,
+    "reason": "The collapse took ~100 million years, and the Sun broke away early from companion stars in its first 100 million years (p. 192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q297",
+    "qNum": 297,
+    "question": "Because Alpha Centauri is about 4.3 light-years away, the starlight reaching our eyes tonight actually left Alpha Centauri:",
+    "options": [
+      "4.3 seconds ago",
+      "4.3 minutes ago",
+      "4.3 million years ago",
+      "4.3 years ago"
+    ],
+    "answerIndex": 3,
+    "reason": "Light from a star 4.3 light-years away took 4.3 years to travel here (p. 192 Do You Know?)."
+  },
+  {
+    "id": "c8_science_ch11_12_q298",
+    "qNum": 298,
+    "question": "Can we still see the light of some very distant stars today even if those stars already died years ago?",
+    "options": [
+      "Only through a microscope.",
+      "Only for planets.",
+      "Yes, because light emitted before they died is still travelling across space toward Earth.",
+      "No, light vanishes instantly everywhere."
+    ],
+    "answerIndex": 2,
+    "reason": "Many distant stars and galaxies we see today may have already changed or ceased to exist while their light was in transit (p. 192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q299",
+    "qNum": 299,
+    "question": "When the collapsing lump of hydrogen gas and dust that became our Sun produced great pressure and density at its centre, what released the heat that started nuclear reactions?",
+    "options": [
+      "Ocean waves",
+      "Friction of the in-falling particles",
+      "Sunlight from another planet",
+      "Electric batteries"
+    ],
+    "answerIndex": 1,
+    "reason": "High pressure, density, and friction of in-falling particles heated the core until nuclear fusion began (p. 192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q300",
+    "qNum": 300,
+    "question": "In the interstellar cloud that formed our Sun, what was the 'dust' component?",
+    "options": [
+      "Microscopic rocks",
+      "Wooden sawdust",
+      "Paper ash",
+      "Plastic beads"
+    ],
+    "answerIndex": 0,
+    "reason": "The cloud consisted of gas (mostly hydrogen) and dust (microscopic rocks) (p. 192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q301",
+    "qNum": 301,
+    "question": "Which statement about our Sun's life is INCORRECT?",
+    "options": [
+      "Its total lifespan is about 10 billion years.",
+      "It will expand into a red giant before becoming a white dwarf.",
+      "It is energized by nuclear reactions at its core.",
+      "It will end its life as a supermassive black hole."
+    ],
+    "answerIndex": 3,
+    "reason": "Our Sun's mass is 1 solar mass, so it ends as a white dwarf, never a black hole (pp. 190–192)."
+  },
+  {
+    "id": "c8_science_ch11_12_q302",
+    "qNum": 302,
+    "question": "Optical telescopes make use of",
+    "options": [
+      "X-rays.",
+      "infra red light.",
+      "visible light.",
+      "radio waves."
+    ],
+    "answerIndex": 2,
+    "reason": "Optical telescopes observe the universe using visible light (pp. 193, 196)."
+  },
+  {
+    "id": "c8_science_ch11_12_q303",
+    "qNum": 303,
+    "question": "A scientific tool that astronomers use to see far-away celestial objects enlarged is called a:",
+    "options": [
+      "periscope",
+      "voltmeter",
+      "telescope",
+      "windsock"
+    ],
+    "answerIndex": 2,
+    "reason": "A telescope gathers and focuses light so astronomers see distant objects enlarged (pp. 193, 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q304",
+    "qNum": 304,
+    "question": "What two optical components do telescopes use to gather and focus light from the night sky?",
+    "options": [
+      "Curved mirrors and glass lenses",
+      "Coils and iron nails",
+      "Fuses and plugs",
+      "Flat wood and rope"
+    ],
+    "answerIndex": 0,
+    "reason": "Telescopes use curved mirrors and lenses to gather and focus faint light from space (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q305",
+    "qNum": 305,
+    "question": "How does the size of a telescope's main mirror or lens affect its performance?",
+    "options": [
+      "Bigger mirrors block visible light.",
+      "Smaller mirrors gather more light.",
+      "Mirror size has no effect on brightness.",
+      "The bigger the mirror or lens, the more light the telescope can gather."
+    ],
+    "answerIndex": 3,
+    "reason": "Larger mirrors or lenses collect more light from faint, distant astronomical objects (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q306",
+    "qNum": 306,
+    "question": "Besides visible light, what other parts of the electromagnetic spectrum do broad-spectrum telescopes use to observe the universe?",
+    "options": [
+      "Sound waves and ocean waves",
+      "Wind and seismic waves",
+      "Radio waves, ultraviolet, infrared, X-rays, and gamma rays",
+      "Only red and green paint"
+    ],
+    "answerIndex": 2,
+    "reason": "Broad-spectrum telescopes detect radio waves, infrared, ultraviolet, X-rays, and gamma rays (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q307",
+    "qNum": 307,
+    "question": "What happens to the image seen through a telescope if its mirror or lens has spots, scratches, or shape flaws?",
+    "options": [
+      "The telescope starts detecting radio waves.",
+      "The image gets warped or blurry and is difficult to see.",
+      "Nothing changes.",
+      "The image becomes sharper."
+    ],
+    "answerIndex": 1,
+    "reason": "Telescope mirrors and lenses must be nearly perfect; spots, scratches, or flaws warp or blur the image (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q308",
+    "qNum": 308,
+    "question": "A telescope designed specifically to detect radio waves from distant galaxies is an example of a:",
+    "options": [
+      "broad-spectrum (non-optical) telescope",
+      "solar cooker",
+      "visible-light microscope",
+      "periscope"
+    ],
+    "answerIndex": 0,
+    "reason": "Telescopes using non-visible radiation (radio, UV, IR, X-ray, gamma) are broad-spectrum telescopes (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q309",
+    "qNum": 309,
+    "question": "Why must the mirrors or lenses inside a telescope have a very precise curved shape?",
+    "options": [
+      "To scatter light away",
+      "To absorb all colours",
+      "To make the tube heavier",
+      "To concentrate (focus) the gathered light accurately so a clear enlarged image forms"
+    ],
+    "answerIndex": 3,
+    "reason": "Precise curvature concentrates gathered light cleanly for the observer's eye or detector (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q310",
+    "qNum": 310,
+    "question": "Why do ground-based optical telescopes on Earth produce slightly less clear images than telescopes orbiting in space?",
+    "options": [
+      "Gravity stops visible light on Earth.",
+      "Stars do not shine above Earth.",
+      "Earth's atmosphere distorts incoming light and blocks certain wavelengths.",
+      "Ground telescopes have no lenses."
+    ],
+    "answerIndex": 2,
+    "reason": "Earth's atmosphere blurs starlight and blocks UV and X-rays (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q311",
+    "qNum": 311,
+    "question": "Which of the following is NOT an electromagnetic radiation band used by broad-spectrum telescopes?",
+    "options": [
+      "Gamma rays",
+      "Sound waves",
+      "Radio waves",
+      "Ultraviolet rays"
+    ],
+    "answerIndex": 1,
+    "reason": "Sound waves are mechanical waves that cannot travel through the vacuum of space (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q312",
+    "qNum": 312,
+    "question": "In simple optical terms, curved pieces of transparent glass used in telescopes to gather and focus light are called:",
+    "options": [
+      "lenses",
+      "conductors",
+      "resistors",
+      "axles"
+    ],
+    "answerIndex": 0,
+    "reason": "Telescopes use curved mirrors and glass lenses to gather and focus light (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q313",
+    "qNum": 313,
+    "question": "Telescope A has a flawless 2-metre mirror; Telescope B has a flawless 0.5-metre mirror. Which telescope can detect fainter, more distant galaxies?",
+    "options": [
+      "Both gather the exact same light",
+      "Neither can see galaxies",
+      "Telescope B, because smaller mirrors gather more light",
+      "Telescope A, because a bigger mirror gathers more light"
+    ],
+    "answerIndex": 3,
+    "reason": "Light-gathering power increases with mirror/lens size (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q314",
+    "qNum": 314,
+    "question": "Visible-light telescopes are specifically termed:",
+    "options": [
+      "thermal telescopes",
+      "nuclear telescopes",
+      "optical telescopes",
+      "magnetic telescopes"
+    ],
+    "answerIndex": 2,
+    "reason": "Visible-light telescopes are called optical telescopes (pp. 193, 196)."
+  },
+  {
+    "id": "c8_science_ch11_12_q315",
+    "qNum": 315,
+    "question": "Telescopes help astronomers primarily by:",
+    "options": [
+      "bringing distant celestial objects physically closer",
+      "gathering more light and making far-away objects appear enlarged and clearer",
+      "creating new stars",
+      "heating the night sky"
+    ],
+    "answerIndex": 1,
+    "reason": "Telescopes gather and focus light to show distant objects enlarged (pp. 193, 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q316",
+    "qNum": 316,
+    "question": "Which high-energy electromagnetic rays are used by specialized space telescopes to study extreme objects like black holes and neutron stars?",
+    "options": [
+      "X-rays and gamma rays",
+      "Only visible green light",
+      "Mechanical waves",
+      "Only sound waves"
+    ],
+    "answerIndex": 0,
+    "reason": "Broad-spectrum telescopes observe X-rays and gamma rays (as well as UV, IR, and radio) (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q317",
+    "qNum": 317,
+    "question": "Which types of light can be observed by a telescope located in outer space that are blocked by Earth's atmosphere?",
+    "options": [
+      "Only red light",
+      "Visible light only",
+      "Sound waves",
+      "Ultraviolet and X-rays"
+    ],
+    "answerIndex": 3,
+    "reason": "Space telescopes orbit above Earth's atmosphere, letting astronomers see ultraviolet and X-rays blocked by the atmosphere (p. 193; PET Malakand P1 2025 #36)."
+  },
+  {
+    "id": "c8_science_ch11_12_q318",
+    "qNum": 318,
+    "question": "The Hubble Space Telescope (HST), named after astronomer Edwin Hubble, was launched into orbit in which year?",
+    "options": [
+      "1969",
+      "1980",
+      "1990",
+      "2003"
+    ],
+    "answerIndex": 2,
+    "reason": "The Hubble Space Telescope was launched into orbit in 1990 (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q319",
+    "qNum": 319,
+    "question": "Which observatory is the LARGEST telescope ever flown in space?",
+    "options": [
+      "Voyager 1",
+      "James Webb Space Telescope (JWST)",
+      "Optical ground telescope",
+      "Galileo probe"
+    ],
+    "answerIndex": 1,
+    "reason": "The James Webb Space Telescope (JWST) is the largest telescope ever flown in space (p. 194 Interesting Facts)."
+  },
+  {
+    "id": "c8_science_ch11_12_q320",
+    "qNum": 320,
+    "question": "What are two major scientific goals of the James Webb Space Telescope (JWST)?",
+    "options": [
+      "Observing the oldest/most distant objects (first stars & galaxies) and analysing exoplanet atmospheres for potential habitability",
+      "Measuring wind speed on Earth",
+      "Making soap and boiling water",
+      "Landing on Jupiter's surface"
+    ],
+    "answerIndex": 0,
+    "reason": "JWST observes the first stars/galaxies and studies atmospheres of planets outside our solar system for habitability (p. 194)."
+  },
+  {
+    "id": "c8_science_ch11_12_q321",
+    "qNum": 321,
+    "question": "The Hubble Space Telescope can lock onto celestial targets with amazing accuracy— comparable to pointing a laser pointer steadily at the tip of a pencil located how far away?",
+    "options": [
+      "2 metres away",
+      "20 metres away",
+      "200 kilometres away",
+      "2 kilometres away"
+    ],
+    "answerIndex": 3,
+    "reason": "Hubble's pointing precision is comparable to holding a laser beam on a pencil tip 2 km away (p. 194 Interesting Facts)."
+  },
+  {
+    "id": "c8_science_ch11_12_q322",
+    "qNum": 322,
+    "question": "Which of the following is a famous example of a research satellite orbiting Earth to study space?",
+    "options": [
+      "UPS",
+      "Galileo thermometer",
+      "Hubble Space Telescope",
+      "Windsock"
+    ],
+    "answerIndex": 2,
+    "reason": "The Hubble Space Telescope is an orbiting space research observatory (p. 193; CT Bannu 2025 #53)."
+  },
+  {
+    "id": "c8_science_ch11_12_q323",
+    "qNum": 323,
+    "question": "An astronomical observatory instrument placed in outer space to observe distant planets, galaxies, and stars is called a:",
+    "options": [
+      "wind turbine",
+      "space telescope",
+      "periscope",
+      "solar cooker"
+    ],
+    "answerIndex": 1,
+    "reason": "A space telescope operates in outer space above Earth's atmosphere (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q324",
+    "qNum": 324,
+    "question": "How have scientists increased the capability and extended the operational lifetime of the Hubble Space Telescope since 1990?",
+    "options": [
+      "By constantly upgrading it and replacing aging parts",
+      "By landing it on the Moon",
+      "By turning off its mirrors",
+      "By filling it with sand"
+    ],
+    "answerIndex": 0,
+    "reason": "Hubble has been upgraded and had aging parts replaced, extending both its capability and lifetime (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q325",
+    "qNum": 325,
+    "question": "What are the TWO key advantages of placing a telescope above Earth's atmosphere?",
+    "options": [
+      "Closer to coal mines and heavier gravity",
+      "No need for mirrors or lenses",
+      "Cheaper repairs and stronger wind",
+      "Clearer images without atmospheric blurring, plus access to light bands (like UV and X-rays) blocked by the atmosphere"
+    ],
+    "answerIndex": 3,
+    "reason": "Being above the atmosphere provides sharper views and lets astronomers detect UV and X-rays (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q326",
+    "qNum": 326,
+    "question": "After which famous astronomer is the Hubble Space Telescope named?",
+    "options": [
+      "Euclid",
+      "Isaac Newton",
+      "Edwin Hubble",
+      "Hans Christian Oersted"
+    ],
+    "answerIndex": 2,
+    "reason": "HST is named after astronomer Edwin Hubble (p. 193)."
+  },
+  {
+    "id": "c8_science_ch11_12_q327",
+    "qNum": 327,
+    "question": "Which telescope is noted as having impacted astronomy more than any other object, person, or event in history—even more than Galileo?",
+    "options": [
+      "A classroom cardboard tube",
+      "Hubble Space Telescope (HST)",
+      "A windsock",
+      "A car mirror"
+    ],
+    "answerIndex": 1,
+    "reason": "HST is highlighted for its unmatched historical impact on modern astronomy (p. 194 Interesting Facts)."
+  },
+  {
+    "id": "c8_science_ch11_12_q328",
+    "qNum": 328,
+    "question": "How does the James Webb Space Telescope (JWST) help scientists search for potentially habitable worlds outside our solar system?",
+    "options": [
+      "By providing atmospheric details about planets orbiting other stars",
+      "By bringing rocks back to Earth",
+      "By sending astronauts there",
+      "By drilling into their soil"
+    ],
+    "answerIndex": 0,
+    "reason": "JWST analyses the atmospheres of exoplanets to assess potential habitability (p. 194)."
+  },
+  {
+    "id": "c8_science_ch11_12_q329",
+    "qNum": 329,
+    "question": "In modern space science, what does the acronym JWST stand for?",
+    "options": [
+      "Joint Weather Satellite Team",
+      "Jupiter Wind Survey Telescope",
+      "Jet Wave Solar Tracker",
+      "James Webb Space Telescope"
+    ],
+    "answerIndex": 3,
+    "reason": "JWST stands for James Webb Space Telescope (p. 194)."
+  },
+  {
+    "id": "c8_science_ch11_12_q330",
+    "qNum": 330,
+    "question": "What does the acronym HST stand for in astronomy?",
+    "options": [
+      "High-Speed Turbine",
+      "Hydrogen Star Tracker",
+      "Hubble Space Telescope",
+      "Heavy Solar Tube"
+    ],
+    "answerIndex": 2,
+    "reason": "HST stands for Hubble Space Telescope (p. 194)."
+  },
+  {
+    "id": "c8_science_ch11_12_q331",
+    "qNum": 331,
+    "question": "Which space telescope is specifically engineered to observe the formation of the very first stars and galaxies in the early universe?",
+    "options": [
+      "Periscope",
+      "James Webb Space Telescope (JWST)",
+      "Ammeter",
+      "Galileo probe"
+    ],
+    "answerIndex": 1,
+    "reason": "JWST is designed to observe the oldest, most distant objects including the first stars and galaxies (p. 194)."
+  },
+  {
+    "id": "c8_science_ch11_12_q332",
+    "qNum": 332,
+    "question": "The unmanned object launched into space to study celestial objects is",
+    "options": [
+      "steatite.",
+      "star.",
+      "space probe.",
+      "space telescope."
+    ],
+    "answerIndex": 2,
+    "reason": "A space probe is an unmanned space vehicle launched into space to explore celestial bodies (pp. 194–196)."
+  },
+  {
+    "id": "c8_science_ch11_12_q333",
+    "qNum": 333,
+    "question": "What is a major advantage of designing deep-space probes NOT to return back to Earth?",
+    "options": [
+      "They do not need cameras.",
+      "They can carry astronauts safely back.",
+      "They move slower than cars.",
+      "They save huge amounts of fuel, weight, and cost, allowing them to travel much farther and gather data for longer."
+    ],
+    "answerIndex": 3,
+    "reason": "One-way unmanned probes require no return fuel or life-support systems, enabling far deeper, cheaper, longer exploration (pp. 194, 197 Ex. B Q5)."
+  },
+  {
+    "id": "c8_science_ch11_12_q334",
+    "qNum": 334,
+    "question": "The space probe Galileo was the FIRST spacecraft to orbit which planet (studying it, its moons, and its rings)?",
+    "options": [
+      "Venus",
+      "Mercury",
+      "Jupiter",
+      "Mars"
+    ],
+    "answerIndex": 2,
+    "reason": "Galileo was the first spacecraft to orbit Jupiter and study Jupiter, its moons, and its rings (p. 194)."
+  },
+  {
+    "id": "c8_science_ch11_12_q335",
+    "qNum": 335,
+    "question": "When was the Galileo space probe launched, and when did it arrive near Jupiter?",
+    "options": [
+      "Launched 1969; arrived 1970",
+      "Launched October 1989; arrived December 1995",
+      "Launched 1990; arrived 1991",
+      "Launched 2003; arrived 2010"
+    ],
+    "answerIndex": 1,
+    "reason": "Galileo launched in October 1989 and arrived close to Jupiter in December 1995 (p. 194)."
+  },
+  {
+    "id": "c8_science_ch11_12_q336",
+    "qNum": 336,
+    "question": "How did the Galileo space probe's mission end in September 2003?",
+    "options": [
+      "It was deliberately crashed into Jupiter.",
+      "It landed safely back in Pakistan.",
+      "It entered Earth's ocean.",
+      "It orbited the Sun forever."
+    ],
+    "answerIndex": 0,
+    "reason": "At the end of its life in September 2003, Galileo was deliberately crashed into Jupiter (p. 194)."
+  },
+  {
+    "id": "c8_science_ch11_12_q337",
+    "qNum": 337,
+    "question": "Which human-made space probe has travelled beyond the orbit of Pluto and farther into space than any other human-made object?",
+    "options": [
+      "Hubble",
+      "James Webb",
+      "Galileo",
+      "Voyager 1"
+    ],
+    "answerIndex": 3,
+    "reason": "Voyager 1 has travelled past Pluto's orbit—farther into space than any other human-made object (p. 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q338",
+    "qNum": 338,
+    "question": "How do space probes send their scientific discoveries back to astronomers on Earth?",
+    "options": [
+      "By flashing visible mirrors",
+      "By mailing paper reports",
+      "They operate on their own, gathering measurements and transmitting data back to Earth for scientists to analyse.",
+      "By flying back to Earth every month"
+    ],
+    "answerIndex": 2,
+    "reason": "Space probes operate autonomously, collecting data and transmitting it back to Earth for analysis (p. 194)."
+  },
+  {
+    "id": "c8_science_ch11_12_q339",
+    "qNum": 339,
+    "question": "What are the TWO main reasons scientists use unmanned space probes?",
+    "options": [
+      "They carry large tourist crews and return daily.",
+      "They make measurements difficult to achieve on Earth, and they can be designed not to return back.",
+      "They generate electricity for homes.",
+      "They orbit only inside clouds."
+    ],
+    "answerIndex": 1,
+    "reason": "Probes perform measurements impossible on Earth and can be sent on one-way missions without returning (p. 194)."
+  },
+  {
+    "id": "c8_science_ch11_12_q340",
+    "qNum": 340,
+    "question": "Depending on the target celestial object, a space probe can be designed in which three mission forms?",
+    "options": [
+      "Placed in orbit around it, made to land on its soil, or sent just to impact it",
+      "Painted red, blue, or green",
+      "Powered by vinegar, soap, or milk",
+      "Floating in water, buried in sand, or hung from a balloon"
+    ],
+    "answerIndex": 0,
+    "reason": "Space probes can orbit a body, land on its surface, or be designed to impact it (p. 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q341",
+    "qNum": 341,
+    "question": "What key feature distinguishes a space probe from a crewed spaceship?",
+    "options": [
+      "A space probe is made of wood.",
+      "A space probe cannot leave Earth's atmosphere.",
+      "A space probe has no instruments.",
+      "A space probe carries NO astronauts (it is unmanned)."
+    ],
+    "answerIndex": 3,
+    "reason": "A space probe is an unmanned robotic space vehicle without astronauts aboard (pp. 194–195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q342",
+    "qNum": 342,
+    "question": "From its arrival at Jupiter in December 1995 until its deliberate crash in September 2003, roughly how many years did Galileo study the Jupiter system?",
+    "options": [
+      "About 1 year",
+      "50 years",
+      "Almost 8 years",
+      "2 months"
+    ],
+    "answerIndex": 2,
+    "reason": "December 1995 to September 2003 is nearly 8 years of active study at Jupiter (p. 194)."
+  },
+  {
+    "id": "c8_science_ch11_12_q343",
+    "qNum": 343,
+    "question": "Why are some space probes equipped to carry additional smaller self-sufficient devices (such as landers or atmospheric probes)?",
+    "options": [
+      "To replace radio antennas",
+      "To increase their field of investigation",
+      "To block sunlight",
+      "To make them heavier so they cannot leave Earth"
+    ],
+    "answerIndex": 1,
+    "reason": "Carrying extra self-sufficient devices broadens a space probe's scientific investigation (p. 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q344",
+    "qNum": 344,
+    "question": "Space probes have been sent to explore which range of destinations?",
+    "options": [
+      "Many planets in our solar system, toward the Sun, and even beyond the orbit of Pluto (like Voyager 1)",
+      "Only other galaxies",
+      "Only the Moon",
+      "Only Earth's oceans"
+    ],
+    "answerIndex": 0,
+    "reason": "Probes have visited solar-system planets, headed toward the Sun, and ventured past Pluto (p. 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q345",
+    "qNum": 345,
+    "question": "How many years did it take the Galileo probe to travel from Earth (Oct 1989) to Jupiter (Dec 1995)?",
+    "options": [
+      "About 6 months",
+      "About 20 years",
+      "About 8 minutes",
+      "About 6 years"
+    ],
+    "answerIndex": 3,
+    "reason": "October 1989 to December 1995 is just over 6 years of transit time (p. 194)."
+  },
+  {
+    "id": "c8_science_ch11_12_q346",
+    "qNum": 346,
+    "question": "Which statement about the Galileo space probe is FALSE?",
+    "options": [
+      "It was the first spacecraft to orbit Jupiter.",
+      "It studied Jupiter, its moons, and its rings.",
+      "It returned safely to Earth with astronauts in 2003.",
+      "It launched in October 1989."
+    ],
+    "answerIndex": 2,
+    "reason": "Galileo was unmanned and was deliberately crashed into Jupiter in September 2003 (p. 194)."
+  },
+  {
+    "id": "c8_science_ch11_12_q347",
+    "qNum": 347,
+    "question": "What does SUPARCO—the national space agency of Pakistan—stand for?",
+    "options": [
+      "South-Asian Upper Air Radio Corporation",
+      "Space and Upper Atmosphere Research Commission",
+      "Solar Utility Power And Research Company",
+      "Satellite Universe Probe And Rocket Council"
+    ],
+    "answerIndex": 1,
+    "reason": "SUPARCO stands for Space and Upper Atmosphere Research Commission (p. 195 Do You Know?)."
+  },
+  {
+    "id": "c8_science_ch11_12_q348",
+    "qNum": 348,
+    "question": "Artificial satellites sent into space over the last fifty years have directly improved daily life on Earth in which two major areas?",
+    "options": [
+      "Telecommunications (Internet & TV broadcasts) and weather forecasting",
+      "Soap making and milk plastic",
+      "Coal mining and wood cutting",
+      "Toothpaste flavouring"
+    ],
+    "answerIndex": 0,
+    "reason": "Artificial satellites have dramatically improved telecommunications (Internet, TV) and weather forecasting (p. 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q349",
+    "qNum": 349,
+    "question": "What hidden dangers within our own solar system could devastate planet Earth upon impact, which space exploration helps us locate in advance?",
+    "options": [
+      "White dwarfs",
+      "Wind turbines",
+      "Spiral galaxies",
+      "Asteroid and comet threats"
+    ],
+    "answerIndex": 3,
+    "reason": "Space exploration helps locate hazardous asteroids and comets early so humanity can prepare in advance (p. 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q350",
+    "qNum": 350,
+    "question": "Which satellite was launched FIRST by Pakistan's space agency SUPARCO?",
+    "options": [
+      "Voyager 1",
+      "PAKSAT-1R",
+      "Badr-I (Badar-I)",
+      "Badr-II"
+    ],
+    "answerIndex": 2,
+    "reason": "Badr-I was Pakistan's first satellite launched by SUPARCO (p. 195 SUPARCO; PST Malakand P1 2025 #18)."
+  },
+  {
+    "id": "c8_science_ch11_12_q351",
+    "qNum": 351,
+    "question": "In the sequence of Pakistan's SUPARCO satellite program, which satellite was sent into space after Badr-I?",
+    "options": [
+      "Galileo",
+      "Badr-II",
+      "Hubble",
+      "Sputnik-1"
+    ],
+    "answerIndex": 1,
+    "reason": "Badr-II followed Badr-I in SUPARCO's satellite program (p. 195 SUPARCO; CT Hazara 2025 #21)."
+  },
+  {
+    "id": "c8_science_ch11_12_q352",
+    "qNum": 352,
+    "question": "Which organization is officially responsible for Pakistan's national public space program?",
+    "options": [
+      "SUPARCO (Pakistan Space Agency)",
+      "ETEA",
+      "WHO",
+      "NASA"
+    ],
+    "answerIndex": 0,
+    "reason": "SUPARCO, also known as the Pakistan Space Agency, leads Pakistan's public space program (p. 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q353",
+    "qNum": 353,
+    "question": "Roughly how many years of human and robotic space activity have generated major societal benefits like global telecommunications and weather forecasting?",
+    "options": [
+      "Last 5,000 years",
+      "Last 5 years",
+      "Last 500 years",
+      "Last 50 years"
+    ],
+    "answerIndex": 3,
+    "reason": "The last fifty years of human and robotic space activity have yielded major societal benefits (p. 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q354",
+    "qNum": 354,
+    "question": "Which two everyday communication services are directly supported by artificial satellites orbiting Earth?",
+    "options": [
+      "Handwritten letters and chalkboards",
+      "Windmills and solar cookers",
+      "Internet and television broadcasts",
+      "Paper strainers and soap molds"
+    ],
+    "answerIndex": 2,
+    "reason": "Artificial satellites enable global Internet and television broadcasts (p. 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q355",
+    "qNum": 355,
+    "question": "Why is monitoring near-Earth space for asteroids and comets important for human survival?",
+    "options": [
+      "Because comets power UPS batteries.",
+      "Because locating potential impact hazards gives us an opportunity to prepare for an encounter in advance.",
+      "Because asteroids create wind.",
+      "Because asteroids produce rain."
+    ],
+    "answerIndex": 1,
+    "reason": "Early detection of asteroid and comet threats gives time to plan defense or mitigation (p. 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q356",
+    "qNum": 356,
+    "question": "When engineers design a space probe to land on or hover over another planet or moon, what environmental factor must they study first?",
+    "options": [
+      "Extreme weather conditions and surface/ atmospheric environment of the target world",
+      "Only the speed of sound in water",
+      "Only the colour of Earth's grass",
+      "The price of toothpaste"
+    ],
+    "answerIndex": 0,
+    "reason": "Engineers research extreme weather and environmental conditions to adapt the probe's design and instruments (p. 198)."
+  },
+  {
+    "id": "c8_science_ch11_12_q357",
+    "qNum": 357,
+    "question": "How do artificial satellites help farmers, pilots, and citizens prepare for storms and cyclones?",
+    "options": [
+      "By stopping the wind",
+      "By reflecting sunlight onto clouds",
+      "By launching comets",
+      "By providing accurate global weather forecasting from orbit"
+    ],
+    "answerIndex": 3,
+    "reason": "Weather satellites track clouds, storms, and atmospheric patterns to improve forecasting (p. 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q358",
+    "qNum": 358,
+    "question": "Modern space exploration combines which two types of missions to advance science and technology?",
+    "options": [
+      "Only steam engines",
+      "Only ground windmills",
+      "Human spaceflight and robotic space activity (satellites, telescopes, probes)",
+      "Only submarines"
+    ],
+    "answerIndex": 2,
+    "reason": "Both human and robotic space activities have produced scientific and societal benefits (p. 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q359",
+    "qNum": 359,
+    "question": "Which of the following is NOT a benefit of space exploration and artificial satellites?",
+    "options": [
+      "Early detection of asteroid and comet hazards",
+      "Causing tooth decay",
+      "Improved Internet and TV telecommunications",
+      "Accurate weather forecasting"
+    ],
+    "answerIndex": 1,
+    "reason": "Telecommunications, weather forecasting, and asteroid/ comet detection are key benefits of space tech (p. 195)."
+  },
+  {
+    "id": "c8_science_ch11_12_q360",
+    "qNum": 360,
+    "question": "Where do the asteroid and comet impact threats to Earth originate?",
+    "options": [
+      "Within our own solar system",
+      "Inside Earth's crust",
+      "Inside the Hubble telescope",
+      "Inside our lungs"
+    ],
+    "answerIndex": 0,
+    "reason": "Even within our own solar system, asteroids and comets pose potential impact threats to Earth (p. 195)."
+  }
+]
