@@ -281,6 +281,24 @@
           ]
         }
       ]
+    },
+    {
+      "id": "class9",
+      "name": "Class 9",
+      "subjects": [
+        {
+          "id": "science",
+          "name": "Science",
+          "chapters": [
+            {
+              "id": "c9_science_ch2",
+              "title": "Unit 2: Chemistry and Life",
+              "file": "data/class9/science/ch2.json",
+              "count": 180
+            }
+          ]
+        }
+      ]
     }
   ]
 }

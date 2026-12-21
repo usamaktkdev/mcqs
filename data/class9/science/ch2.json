@@ -1,0 +1,2342 @@
+[
+  {
+    "id": "c9_science_ch2_q1",
+    "qNum": 1,
+    "question": "Plastic chemically refers to as",
+    "options": [
+      "synthetic high molecular weight chain molecule",
+      "natural high molecular weight chain molecule",
+      "synthetic low molecular weight chain molecule",
+      "natural low molecular weight chain molecule"
+    ],
+    "answerIndex": 0,
+    "reason": "Chemically, plastic refers to a synthetic high molecular weight chain molecule, or polymer (pp. 32, 64, 66)."
+  },
+  {
+    "id": "c9_science_ch2_q2",
+    "qNum": 2,
+    "question": "Polyethylene is chemically synthesized from",
+    "options": [
+      "long chains of ethylene",
+      "short chains of ethylene",
+      "some are long and some are short chains of ethylene",
+      "long chains of ethane"
+    ],
+    "answerIndex": 0,
+    "reason": "Polyethylene is chemically synthesized from molecules containing long chains of ethylene (pp. 33, 64, 66)."
+  },
+  {
+    "id": "c9_science_ch2_q3",
+    "qNum": 3,
+    "question": "Why it is not desirable to wear clothes made up of polyester?",
+    "options": [
+      "it does not clean easily",
+      "it is out of fashion",
+      "it is highly flammable",
+      "it fibres thread apart easily"
+    ],
+    "answerIndex": 2,
+    "reason": "Polyester is highly flammable and catches fire quickly, so care must be taken when wearing it (pp. 33–34, 66)."
+  },
+  {
+    "id": "c9_science_ch2_q4",
+    "qNum": 4,
+    "question": "Because most plastics are carbon-based (organic), around what temperature do they typically begin to decompose?",
+    "options": [
+      "982°C (1800°F)",
+      "122°F (50°C)",
+      "392°F (200°C)",
+      "212°F (100°C)"
+    ],
+    "answerIndex": 2,
+    "reason": "Most plastics cannot withstand high temperatures and begin to decompose around 392°F / 200°C (p. 32)."
+  },
+  {
+    "id": "c9_science_ch2_q5",
+    "qNum": 5,
+    "question": "Approximately how many naturally occurring chemical elements exist?",
+    "options": [
+      "About 64",
+      "About 50",
+      "About 92",
+      "About 118"
+    ],
+    "answerIndex": 2,
+    "reason": "There are about 92 naturally occurring elements (p. 30)."
+  },
+  {
+    "id": "c9_science_ch2_q6",
+    "qNum": 6,
+    "question": "Which statement accurately distinguishes a compound from an element?",
+    "options": [
+      "An element can be decomposed into simpler substances, whereas a compound cannot",
+      "Compounds always consist of a single kind of atom",
+      "A compound can be decomposed into simpler pure substances, whereas an element cannot",
+      "Elements are always mixtures of two or more compounds"
+    ],
+    "answerIndex": 2,
+    "reason": "An element cannot be decomposed into simpler substances; a compound of 2+ elements can (e.g., water → H₂ + O₂) (p. 30)."
+  },
+  {
+    "id": "c9_science_ch2_q7",
+    "qNum": 7,
+    "question": "The word 'plastic' is derived from the Greek word 'plastikos', which means:",
+    "options": [
+      "To stretch or bend",
+      "To mold or form",
+      "To weave or spin",
+      "To melt or burn"
+    ],
+    "answerIndex": 1,
+    "reason": "'Plastic' derives from the Greek 'plastikos', meaning to mold or form (p. 31)."
+  },
+  {
+    "id": "c9_science_ch2_q8",
+    "qNum": 8,
+    "question": "Who created the first man-made plastic ('Parkesine') and demonstrated it at the 1862 Great International Exhibition in London?",
+    "options": [
+      "Alexander Parkes",
+      "Alexander Fleming",
+      "John Dalton",
+      "Michael Faraday"
+    ],
+    "answerIndex": 0,
+    "reason": "Alexander Parkes created the first man-made plastic, Parkesine, demonstrated in London in 1862 (p. 31)."
+  },
+  {
+    "id": "c9_science_ch2_q9",
+    "qNum": 9,
+    "question": "Polyester is a manufactured product made from synthesized polymers. Specifically, it is made from:",
+    "options": [
+      "Polyisoprene",
+      "Polyethylene terephthalate (PET)",
+      "Sodium silicate",
+      "Cellulose acetate"
+    ],
+    "answerIndex": 1,
+    "reason": "Polyester is made from polyethylene terephthalate (PET) (p. 33)."
+  },
+  {
+    "id": "c9_science_ch2_q10",
+    "qNum": 10,
+    "question": "What happens at the molecular level when plastics are heated to moderate temperatures?",
+    "options": [
+      "The plastic immediately converts into silica",
+      "The polymer chains break into pure hydrogen gas",
+      "The polymer chains are able to flow past each other",
+      "The carbon atoms turn into metallic crystals"
+    ],
+    "answerIndex": 2,
+    "reason": "At moderate temperatures, plastic polymer chains flow past each other, allowing molding (p. 32)."
+  },
+  {
+    "id": "c9_science_ch2_q11",
+    "qNum": 11,
+    "question": "What bonding feature allows the monomer ethylene to join with other carbon-based monomers to form polyethylene?",
+    "options": [
+      "Its inert noble-gas shell",
+      "Its ability to form a double bond",
+      "Its ionic charge of +3",
+      "Its metallic lattice"
+    ],
+    "answerIndex": 1,
+    "reason": "Ethylene is a monomer providing the ability to double bond with other carbon-based monomers to form polymers (p. 33)."
+  },
+  {
+    "id": "c9_science_ch2_q12",
+    "qNum": 12,
+    "question": "Which of the following is NOT a beneficial property of polyester fabric?",
+    "options": [
+      "Fireproof and non-flammable",
+      "Very resilient and holds form well",
+      "Dries quickly and is easy to wash",
+      "Resistant to mold and mildew attacks"
+    ],
+    "answerIndex": 0,
+    "reason": "Polyester is resilient, quick-drying, easy to wash, and mold/ mildew resistant, but it is highly flammable (pp. 33–34)."
+  },
+  {
+    "id": "c9_science_ch2_q13",
+    "qNum": 13,
+    "question": "From which organic raw material was the first man-made plastic, Parkesine, derived?",
+    "options": [
+      "Silica sand",
+      "Natural latex",
+      "Crude oil",
+      "Cellulose"
+    ],
+    "answerIndex": 3,
+    "reason": "Parkesine was an organic material derived from cellulose that could be molded when heated (p. 31)."
+  },
+  {
+    "id": "c9_science_ch2_q14",
+    "qNum": 14,
+    "question": "Passing an electric current through water decomposes it into which two elements?",
+    "options": [
+      "Sodium and chlorine",
+      "Carbon and oxygen",
+      "Hydrogen and oxygen",
+      "Nitrogen and hydrogen"
+    ],
+    "answerIndex": 2,
+    "reason": "Passing an electric current through water decomposes the compound into hydrogen and oxygen (p. 30)."
+  },
+  {
+    "id": "c9_science_ch2_q15",
+    "qNum": 15,
+    "question": "Besides textiles, what common everyday item is made from the same polymer material as polyester and frequently recycled back into polyester fibers?",
+    "options": [
+      "Glass laboratory flasks",
+      "Plastic drink bottles",
+      "Aluminum beverage cans",
+      "Rubber car tires"
+    ],
+    "answerIndex": 1,
+    "reason": "Plastic drink bottles use the same PET material and are reheated and recycled into polyester fibers (p. 34)."
+  },
+  {
+    "id": "c9_science_ch2_q16",
+    "qNum": 16,
+    "question": "The polymers from which the nylon is made up of are:",
+    "options": [
+      "polyethylene",
+      "polyether",
+      "polyesters",
+      "polyamides"
+    ],
+    "answerIndex": 3,
+    "reason": "Nylon belongs to a family of synthetic polymers known as polyamides (pp. 34, 64, 66)."
+  },
+  {
+    "id": "c9_science_ch2_q17",
+    "qNum": 17,
+    "question": "One of the following is a product of polymerization of ethane gas.",
+    "options": [
+      "polyethylene",
+      "polythene",
+      "polyesters",
+      "polyamides"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q5 keys polythene (note: text p. 35 specifies 'ethene gas'; printed typo 'ethane' logged )."
+  },
+  {
+    "id": "c9_science_ch2_q18",
+    "qNum": 18,
+    "question": "Which set of physical properties accurately describes polythene?",
+    "options": [
+      "Brittle, transparent, non-crystalline rigid liquid",
+      "Heavy, soft, gray poor electrical conductor",
+      "Tough, white, translucent, and waxy thermoplastic",
+      "Silvery-white, shiny, lightweight metal"
+    ],
+    "answerIndex": 2,
+    "reason": "Polythene is a tough, white, translucent, and waxy thermoplastic that softens when heated (p. 35)."
+  },
+  {
+    "id": "c9_science_ch2_q19",
+    "qNum": 19,
+    "question": "Polyamides can occur both artificially (as nylon) and naturally. Which of the following are examples of natural polyamides?",
+    "options": [
+      "Salts such as sodium chloride",
+      "Metals such as copper and tin",
+      "Minerals such as quartz and mica",
+      "Proteins such as wool and silk"
+    ],
+    "answerIndex": 3,
+    "reason": "Natural polyamides include proteins such as wool and silk (p. 34)."
+  },
+  {
+    "id": "c9_science_ch2_q20",
+    "qNum": 20,
+    "question": "Which of the following is NOT a characteristic of nylon?",
+    "options": [
+      "Poor abrasion resistance",
+      "Resistance to many chemicals",
+      "High resilience",
+      "High resistance to insects, fungi, molds, and mildew"
+    ],
+    "answerIndex": 0,
+    "reason": "Nylon has EXCELLENT abrasion resistance (withstands rubbing, scraping, and erosion), not poor (p. 34)."
+  },
+  {
+    "id": "c9_science_ch2_q21",
+    "qNum": 21,
+    "question": "How does nylon behave when exposed to fire/high heat compared to polyester?",
+    "options": [
+      "Nylon explodes instantly",
+      "Nylon turns directly into silica glass",
+      "Nylon hardens permanently without melting",
+      "Nylon melts instead of burning"
+    ],
+    "answerIndex": 3,
+    "reason": "Unlike highly flammable polyester, nylon melts instead of burning (p. 35)."
+  },
+  {
+    "id": "c9_science_ch2_q22",
+    "qNum": 22,
+    "question": "How is low-density polythene manufactured?",
+    "options": [
+      "By heating silica sand with sodium carbonate",
+      "By tapping latex sap from tree bark",
+      "By high-pressure polymerization of ethene gas",
+      "By lower-pressure polymerization using catalysts"
+    ],
+    "answerIndex": 2,
+    "reason": "Low-density polythene is made by high-pressure polymerization of ethene gas (p. 35)."
+  },
+  {
+    "id": "c9_science_ch2_q23",
+    "qNum": 23,
+    "question": "High-density polythene is produced at lower pressure by using:",
+    "options": [
+      "Natural latex",
+      "Catalysts",
+      "Bleaching agents",
+      "Liquid helium"
+    ],
+    "answerIndex": 1,
+    "reason": "High-density polythene is made at lower pressure by using catalysts (p. 35)."
+  },
+  {
+    "id": "c9_science_ch2_q24",
+    "qNum": 24,
+    "question": "Scientists are exploring which bacterium to shorten the biodegradation of some forms of polythene from hundreds of years to just a few months?",
+    "options": [
+      "Sphingomonas",
+      "Bordetella pertussis",
+      "Lactobacillus",
+      "Vibrio cholerae"
+    ],
+    "answerIndex": 0,
+    "reason": "Sphingomonas is a bacterium shown to shorten biodegrading of some forms of polythene to a few months (p. 36)."
+  },
+  {
+    "id": "c9_science_ch2_q25",
+    "qNum": 25,
+    "question": "What does 'abrasion resistance' mean in relation to nylon?",
+    "options": [
+      "The ability to dissolve quickly in cold water",
+      "The ability to decompose in sunlight within days",
+      "The ability to conduct high-voltage electric current",
+      "The ability to withstand mechanical action such as rubbing, scraping, or erosion"
+    ],
+    "answerIndex": 3,
+    "reason": "Abrasion resistance is the ability to withstand rubbing, scraping, or erosion that removes surface material (p. 34)."
+  },
+  {
+    "id": "c9_science_ch2_q26",
+    "qNum": 26,
+    "question": "Because polythene can be softened repeatedly by heating, it is classified as a:",
+    "options": [
+      "Crystalline salt",
+      "Thermosetting polymer",
+      "Thermoplastic",
+      "Noble solid"
+    ],
+    "answerIndex": 2,
+    "reason": "Polythene is a thermoplastic — a plastic that can be softened by heating (p. 35)."
+  },
+  {
+    "id": "c9_science_ch2_q27",
+    "qNum": 27,
+    "question": "Which group of everyday products is commonly manufactured from polythene?",
+    "options": [
+      "Laboratory flasks, optical lenses, and window panes",
+      "Packaging, bottles, toys, milk containers, and shopping bags",
+      "Car tires, electrical cable insulation, and gears",
+      "Cookware, refrigerators, and drinking water pipes"
+    ],
+    "answerIndex": 1,
+    "reason": "Polythene is used to make packaging, bottles, toys, milk containers, and plastic shopping bags (p. 35)."
+  },
+  {
+    "id": "c9_science_ch2_q28",
+    "qNum": 28,
+    "question": "Which set of products widely uses nylon?",
+    "options": [
+      "Electric cables, electrical connectors, gears, bearings, fishing nets, and brush bristles",
+      "Milk containers, shopping bags, and disposable cups",
+      "Fertilizers, pesticides, and bleaching powders",
+      "Window glass, mirrors, and chemical storage bottles"
+    ],
+    "answerIndex": 0,
+    "reason": "Nylon is used in electric cables, connectors, gears, bearings, fishing nets, brush bristles, fabric, carpets, and sportswear (pp. 34–35)."
+  },
+  {
+    "id": "c9_science_ch2_q29",
+    "qNum": 29,
+    "question": "Which surface finishes can nylon fibres be produced in?",
+    "options": [
+      "Only brittle crystalline",
+      "Only transparent and colourless",
+      "Only metallic silver",
+      "Lustrous, semi-lustrous, or dull"
+    ],
+    "answerIndex": 3,
+    "reason": "Nylon can be lustrous, semi-lustrous, or dull (p. 34)."
+  },
+  {
+    "id": "c9_science_ch2_q30",
+    "qNum": 30,
+    "question": "Why does polythene pose serious environmental hazards when discarded in landfills?",
+    "options": [
+      "It reacts explosively with rainwater",
+      "It releases liquid mercury upon cooling",
+      "It does not readily biodegrade and can reside in a landfill for hundreds of years",
+      "It evaporates into the upper atmosphere within hours"
+    ],
+    "answerIndex": 2,
+    "reason": "Polythene does not readily biodegrade and can remain in landfills for hundreds of years (p. 36)."
+  },
+  {
+    "id": "c9_science_ch2_q31",
+    "qNum": 31,
+    "question": "Latex is a natural source of:",
+    "options": [
+      "rubber",
+      "plastics",
+      "nylon",
+      "polythene"
+    ],
+    "answerIndex": 0,
+    "reason": "Natural rubber is an elastomer originally derived from latex, a milky colloid produced by some plants (pp. 36, 64, 66)."
+  },
+  {
+    "id": "c9_science_ch2_q32",
+    "qNum": 32,
+    "question": "Polyisoprene is a purified form of",
+    "options": [
+      "rubber",
+      "plastics",
+      "nylon",
+      "polythene"
+    ],
+    "answerIndex": 0,
+    "reason": "The purified form of natural rubber is the chemical polyisoprene (pp. 37, 67)."
+  },
+  {
+    "id": "c9_science_ch2_q33",
+    "qNum": 33,
+    "question": "A prefect storage container material of chemicals is:",
+    "options": [
+      "plastic",
+      "polythene",
+      "rubber",
+      "glass"
+    ],
+    "answerIndex": 3,
+    "reason": "Glass is strong, minimally conducting, and does not interact with stored materials, making it ideal for lab chemicals (pp. 38, 67; printed typo 'prefect' logged )."
+  },
+  {
+    "id": "c9_science_ch2_q34",
+    "qNum": 34,
+    "question": "Sand acts as a natural source for the production of which of the following product?",
+    "options": [
+      "plastic",
+      "polythene",
+      "rubber",
+      "glass"
+    ],
+    "answerIndex": 3,
+    "reason": "Silica (SiO₂), the main ingredient of glass, is most commonly obtained from sand (pp. 37–38, 67)."
+  },
+  {
+    "id": "c9_science_ch2_q35",
+    "qNum": 35,
+    "question": "When manufactured by humans, glass is a mixture of silica (SiO₂), soda, lime, and minor additives. What is the purpose of the minor additives?",
+    "options": [
+      "To make the glass flammable",
+      "To add colour to the glass",
+      "To make the glass conduct electricity",
+      "To convert glass into a crystalline metal"
+    ],
+    "answerIndex": 1,
+    "reason": "Minor additives are added to the silica, soda, and lime mixture to add colour (pp. 37, 64)."
+  },
+  {
+    "id": "c9_science_ch2_q36",
+    "qNum": 36,
+    "question": "Natural rubber is an elastomer consisting of long chains of which two elements?",
+    "options": [
+      "Hydrogen and carbon",
+      "Silicon and oxygen",
+      "Sodium and chlorine",
+      "Nitrogen and sulfur"
+    ],
+    "answerIndex": 0,
+    "reason": "Natural rubber is an elastomer made of long chains of hydrogen and carbon molecules (pp. 36, 64)."
+  },
+  {
+    "id": "c9_science_ch2_q37",
+    "qNum": 37,
+    "question": "Which chemical property makes rubber useful as an electrical insulator and protective coating?",
+    "options": [
+      "It is brittle and optically transparent",
+      "It reacts vigorously with weak acids",
+      "It dissolves rapidly in water and conducts electricity",
+      "It is water repellent, electrically resistant, and resistant to alkalies and weak acids"
+    ],
+    "answerIndex": 3,
+    "reason": "Rubber is water repellent, resistant to alkalies and weak acids, tough, impermeable, and electrically resistant (p. 37)."
+  },
+  {
+    "id": "c9_science_ch2_q38",
+    "qNum": 38,
+    "question": "Glass is best classified structurally as an:",
+    "options": [
+      "Natural elastomer",
+      "Ionic crystalline salt",
+      "Amorphous (non-crystalline) solid",
+      "Synthetic polyamide"
+    ],
+    "answerIndex": 2,
+    "reason": "Glass is an amorphous (non-crystalline) solid material that is brittle and optically transparent (p. 37)."
+  },
+  {
+    "id": "c9_science_ch2_q39",
+    "qNum": 39,
+    "question": "To what temperature are the raw ingredients of glass heated to form a workable fused liquid?",
+    "options": [
+      "392°F (200°C)",
+      "1800°F (982°C)",
+      "212°F (100°C)",
+      "500°F (260°C)"
+    ],
+    "answerIndex": 1,
+    "reason": "The elements of glass are heated to 1800°F (982°C) to form a fused liquid that can be molded or blown (p. 38)."
+  },
+  {
+    "id": "c9_science_ch2_q40",
+    "qNum": 40,
+    "question": "Why is sodium carbonate (soda) added during glass manufacturing?",
+    "options": [
+      "To lower the fusion point of silica, making glass light and workable",
+      "To make the glass opaque and magnetic",
+      "To turn glass into a biodegradable plastic",
+      "To increase the melting point of silica above 3000°C"
+    ],
+    "answerIndex": 0,
+    "reason": "Sodium carbonate (soda) lowers the fusion point of silica, making glass light and workable (p. 38)."
+  },
+  {
+    "id": "c9_science_ch2_q41",
+    "qNum": 41,
+    "question": "How is latex harvested from rubber-producing plants?",
+    "options": [
+      "The seeds are crushed with sodium carbonate",
+      "The roots are burned and the ash is dissolved in acid",
+      "The leaves are distilled at 982°C",
+      "An incision is made into the bark and the sticky, milk-coloured latex sap is collected"
+    ],
+    "answerIndex": 3,
+    "reason": "An incision is made into the bark to collect the sticky, milky latex sap, which is refined into rubber (p. 36)."
+  },
+  {
+    "id": "c9_science_ch2_q42",
+    "qNum": 42,
+    "question": "How does synthetic rubber compare to most materials under mechanical stress?",
+    "options": [
+      "It shatters immediately like brittle glass",
+      "It permanently stretches after minimal force",
+      "It can undergo much more elastic deformation under stress and return to its previous size without permanent deformation",
+      "It cannot be used as a substitute for natural rubber"
+    ],
+    "answerIndex": 2,
+    "reason": "Synthetic rubber is an artificial elastomer that undergoes greater elastic deformation and returns to its original size (p. 37)."
+  },
+  {
+    "id": "c9_science_ch2_q43",
+    "qNum": 43,
+    "question": "Why is glass widely used to manufacture laboratory apparatus?",
+    "options": [
+      "It is an excellent conductor of electricity",
+      "When cooled, it is strong, minimally conducting, and does not interact with materials stored inside",
+      "It reacts rapidly with acids to neutralize them",
+      "It is flexible, lightweight, and melts at 50°C"
+    ],
+    "answerIndex": 1,
+    "reason": "Cooled glass is strong, minimally conducting, and chemically non-reactive with stored substances (p. 38)."
+  },
+  {
+    "id": "c9_science_ch2_q44",
+    "qNum": 44,
+    "question": "How does glass form naturally in the Earth's crust?",
+    "options": [
+      "When rocks high in silicates melt at high temperatures and cool before forming a crystalline structure",
+      "When ethene gas polymerizes under sunlight",
+      "When limestone dissolves slowly in cold rainwater",
+      "When plant latex hardens under ocean pressure"
+    ],
+    "answerIndex": 0,
+    "reason": "Natural glass forms when silicate-rich rocks melt at high temperatures and cool too fast to crystallize (p. 37)."
+  },
+  {
+    "id": "c9_science_ch2_q45",
+    "qNum": 45,
+    "question": "Because glass maintains liquid-like properties while acting like a solid, how is it generally classified?",
+    "options": [
+      "As a superfluid gas",
+      "As a crystalline alloy",
+      "As an organic polymer",
+      "As a rigid liquid"
+    ],
+    "answerIndex": 3,
+    "reason": "Glass is generally classified as a rigid liquid; heating returns it to a workable liquid form for reuse and recycling (p. 39)."
+  },
+  {
+    "id": "c9_science_ch2_q46",
+    "qNum": 46,
+    "question": "Which of the following chemicals make the washing powder dry?",
+    "options": [
+      "sodium triphosphate or sodium carbonate",
+      "sodium triphosphate or sodium bicarbonate",
+      "sodium biphosphate or sodium tricarbonate",
+      "sodium sulphate and sodium silicate"
+    ],
+    "answerIndex": 3,
+    "reason": "Sodium sulphate and sodium silicate are added to washing powder to keep the powder dry (pp. 40, 67)."
+  },
+  {
+    "id": "c9_science_ch2_q47",
+    "qNum": 47,
+    "question": "What is the chemical name and molecular formula of common table sugar?",
+    "options": [
+      "Silica, SiO₂",
+      "Sucrose, C₁₂H₂₂O₁₁",
+      "Glucose, C₆H₁₂O₆",
+      "Sodium chloride, NaCl"
+    ],
+    "answerIndex": 1,
+    "reason": "Table sugar is the organic compound sucrose, with the molecular formula C₁₂H₂₂O₁₁ (p. 39)."
+  },
+  {
+    "id": "c9_science_ch2_q48",
+    "qNum": 48,
+    "question": "Sucrose is a disaccharide derived from which two simpler sugars?",
+    "options": [
+      "Glucose and fructose",
+      "Starch and cellulose",
+      "Lactose and maltose",
+      "Ethylene and ethene"
+    ],
+    "answerIndex": 0,
+    "reason": "Sucrose (C₁₂H₂₂O₁₁) is a disaccharide derived from glucose and fructose (p. 39)."
+  },
+  {
+    "id": "c9_science_ch2_q49",
+    "qNum": 49,
+    "question": "Table salt (rock salt) is a mineral composed primarily of:",
+    "options": [
+      "Sodium silicate",
+      "Calcium carbonate",
+      "Sodium chloride",
+      "Sodium perborate"
+    ],
+    "answerIndex": 2,
+    "reason": "Table salt / rock salt is composed primarily of sodium chloride (p. 40)."
+  },
+  {
+    "id": "c9_science_ch2_q50",
+    "qNum": 50,
+    "question": "Which ingredient in washing powder acts as the bleaching agent responsible for sparkling white clothes?",
+    "options": [
+      "Sodium sulphate",
+      "Carboxy methyl cellulose",
+      "Sodium perborate",
+      "Sodium silicate"
+    ],
+    "answerIndex": 2,
+    "reason": "Sodium perborate is added to washing powder as the bleaching agent for sparkling white clothes (p. 40)."
+  },
+  {
+    "id": "c9_science_ch2_q51",
+    "qNum": 51,
+    "question": "A washing powder removes dirt from clothes, but the dirt quickly redeposits onto the fabric instead of staying suspended in water. Which ingredient is most likely missing?",
+    "options": [
+      "Sodium perborate",
+      "Carboxy methyl cellulose",
+      "Sodium sulphate",
+      "Sodium chloride"
+    ],
+    "answerIndex": 1,
+    "reason": "Carboxy methyl cellulose is added so removed dirt particles remain suspended in the solution (p. 40)."
+  },
+  {
+    "id": "c9_science_ch2_q52",
+    "qNum": 52,
+    "question": "Why is sodium triphosphate or sodium carbonate added to washing powder?",
+    "options": [
+      "To make the solution alkaline, which helps remove dirt and soften water",
+      "To bleach coloured fabrics white",
+      "To give the powder a sweet taste",
+      "To keep the dry powder from clumping"
+    ],
+    "answerIndex": 0,
+    "reason": "Sodium triphosphate or sodium carbonate makes the solution alkaline to remove dirt and soften water (p. 40)."
+  },
+  {
+    "id": "c9_science_ch2_q53",
+    "qNum": 53,
+    "question": "Which pair of chemicals prevents moisture clumping and keeps washing powder dry?",
+    "options": [
+      "Carboxy methyl cellulose and silica",
+      "Sodium perborate and sodium chloride",
+      "Sodium carbonate and sucrose",
+      "Sodium sulphate and sodium silicate"
+    ],
+    "answerIndex": 3,
+    "reason": "Sodium sulphate and sodium silicate are added specifically to keep washing powder dry (p. 40)."
+  },
+  {
+    "id": "c9_science_ch2_q54",
+    "qNum": 54,
+    "question": "Which of the following is NOT an active component of commercial washing powder?",
+    "options": [
+      "Soaps and detergents",
+      "Sodium perborate",
+      "Polyisoprene",
+      "Carboxy methyl cellulose"
+    ],
+    "answerIndex": 2,
+    "reason": "Washing powder combines soaps, detergents, Na₂SO₄/ sodium silicate, Na triphosphate/Na₂CO₃, CMC, and sodium perborate — not polyisoprene (p. 40)."
+  },
+  {
+    "id": "c9_science_ch2_q55",
+    "qNum": 55,
+    "question": "Besides sweetening confectionery and desserts, what other food-related role can sugar play when used in sufficient concentrations?",
+    "options": [
+      "It acts as a water softener",
+      "It acts as a food preservative",
+      "It acts as an electrical insulator",
+      "It acts as a bleaching agent"
+    ],
+    "answerIndex": 1,
+    "reason": "In sufficient concentrations, sugar acts as a food preservative (p. 39)."
+  },
+  {
+    "id": "c9_science_ch2_q56",
+    "qNum": 56,
+    "question": "Which description matches the physical appearance of pure sucrose?",
+    "options": [
+      "A white, odourless, crystalline powder with a sweet taste",
+      "A dark gray, amorphous solid",
+      "A pale pink, waxy thermoplastic",
+      "A colourless liquid with a biting odour"
+    ],
+    "answerIndex": 0,
+    "reason": "Sucrose is a white, odourless, crystalline powder with a sweet taste (p. 39)."
+  },
+  {
+    "id": "c9_science_ch2_q57",
+    "qNum": 57,
+    "question": "In which three main forms is salt produced for human consumption?",
+    "options": [
+      "Liquid salt, gaseous salt, and amorphous salt",
+      "Low-density salt, high-density salt, and synthetic salt",
+      "Alkaline salt, acidic salt, and bleached salt",
+      "Unrefined salt (sea salt), refined salt (table salt), and iodized salt"
+    ],
+    "answerIndex": 3,
+    "reason": "Salt for human consumption is produced as unrefined (sea) salt, refined (table) salt, and iodized salt (p. 40)."
+  },
+  {
+    "id": "c9_science_ch2_q58",
+    "qNum": 58,
+    "question": "Why may edible rock salts appear slightly grayish in colour?",
+    "options": [
+      "Because of exposure to ozone",
+      "Because of dissolved sugar",
+      "Because of their mineral content",
+      "Because of added sodium perborate"
+    ],
+    "answerIndex": 2,
+    "reason": "Edible rock salts may be slightly grayish in colour due to their mineral content (p. 40)."
+  },
+  {
+    "id": "c9_science_ch2_q59",
+    "qNum": 59,
+    "question": "From which two primary natural sources is table salt obtained?",
+    "options": [
+      "Plant starch and petroleum",
+      "Sea water and rock deposits",
+      "Tree bark and sand dunes",
+      "Atmospheric air and volcanic lava"
+    ],
+    "answerIndex": 1,
+    "reason": "Table salt is normally obtained from sea water or rock deposits (p. 40)."
+  },
+  {
+    "id": "c9_science_ch2_q60",
+    "qNum": 60,
+    "question": "How many total atoms are present in a single molecule of sucrose (C₁₂H₂₂O₁₁)?",
+    "options": [
+      "45 atoms",
+      "24 atoms",
+      "33 atoms",
+      "12 atoms"
+    ],
+    "answerIndex": 0,
+    "reason": "Sucrose (C₁₂H₂₂O₁₁) contains 12 + 22 + 11 = 45 atoms per molecule (p. 39)."
+  },
+  {
+    "id": "c9_science_ch2_q61",
+    "qNum": 61,
+    "question": "Identify the correct statement in the following:",
+    "options": [
+      "hydrogen is inert and helium is explosive",
+      "hydrogen is explosive and helium is inert",
+      "hydrogen is light and helium is explosive",
+      "hydrogen is gas and helium is solid at room temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Hydrogen is highly flammable/explosive, whereas helium is an inert noble gas (pp. 41–43, 67)."
+  },
+  {
+    "id": "c9_science_ch2_q62",
+    "qNum": 62,
+    "question": "Why is helium preferred over hydrogen for filling balloons even though hydrogen is lighter?",
+    "options": [
+      "Helium reacts with air to produce extra lift",
+      "Helium is heavier than air while hydrogen sinks",
+      "Hydrogen is a solid at room temperature",
+      "Hydrogen is highly flammable and explosive, whereas helium is inert and safe"
+    ],
+    "answerIndex": 3,
+    "reason": "Both gases are lighter than air, but hydrogen is highly explosive from the slightest spark while helium is inert (p. 43)."
+  },
+  {
+    "id": "c9_science_ch2_q63",
+    "qNum": 63,
+    "question": "Which element is the most abundant element in the entire universe?",
+    "options": [
+      "Helium",
+      "Hydrogen",
+      "Oxygen",
+      "Carbon"
+    ],
+    "answerIndex": 1,
+    "reason": "Hydrogen is the most abundant element in the universe (p. 41)."
+  },
+  {
+    "id": "c9_science_ch2_q64",
+    "qNum": 64,
+    "question": "Which element is the second most abundant and second simplest chemical element in the universe?",
+    "options": [
+      "Helium",
+      "Silicon",
+      "Aluminium",
+      "Hydrogen"
+    ],
+    "answerIndex": 0,
+    "reason": "Helium is both the second most abundant and second simplest element in the universe (pp. 42, 64)."
+  },
+  {
+    "id": "c9_science_ch2_q65",
+    "qNum": 65,
+    "question": "What subatomic particles make up a standard helium atom versus a hydrogen atom?",
+    "options": [
+      "Helium has 4 protons and no neutrons; hydrogen has 1 neutron",
+      "Helium has 1 proton and 1 neutron; hydrogen has 2 protons and 2 electrons",
+      "Both helium and hydrogen have 2 neutrons",
+      "Helium has 2 protons, 2 neutrons, and 2 electrons; hydrogen has 1 proton, 1 electron, and no neutrons"
+    ],
+    "answerIndex": 3,
+    "reason": "Helium atoms consist of 2p, 2n, 2e; hydrogen atoms consist of 1p, 1e, and no neutrons (p. 42)."
+  },
+  {
+    "id": "c9_science_ch2_q66",
+    "qNum": 66,
+    "question": "Into what unusual state can helium transform at very low temperatures?",
+    "options": [
+      "Plasma",
+      "Amorphous solid",
+      "Superfluid",
+      "Crystalline salt"
+    ],
+    "answerIndex": 2,
+    "reason": "At very low temperatures, helium can become a superfluid (p. 42)."
+  },
+  {
+    "id": "c9_science_ch2_q67",
+    "qNum": 67,
+    "question": "Which strange physical behavior is exhibited by a superfluid material such as ultra-cold helium?",
+    "options": [
+      "It becomes permanently magnetic at room temperature",
+      "It can flow upwards out of a container against the force of gravity and squeeze through tiny holes",
+      "It turns into solid iron under normal pressure",
+      "It explodes spontaneously on contact with nitrogen"
+    ],
+    "answerIndex": 1,
+    "reason": "A superfluid can flow upwards out of a container against gravity and squeeze through very small holes (p. 42)."
+  },
+  {
+    "id": "c9_science_ch2_q68",
+    "qNum": 68,
+    "question": "Who won the 1996 Nobel Prize in Physics for discovering superfluidity?",
+    "options": [
+      "David M. Lee, Douglas D. Osheroff, and Robert C. Richardson",
+      "Dr. Abdus Salam, Steven Weinberg, and Sheldon Glashow",
+      "Alexander Parkes, John Dalton, and Michael Faraday",
+      "Albert Einstein, Niels Bohr, and Marie Curie"
+    ],
+    "answerIndex": 0,
+    "reason": "The 1996 Nobel Prize in Physics was awarded to David M. Lee, Douglas D. Osheroff, and Robert C. Richardson for discovering superfluidity (p. 42)."
+  },
+  {
+    "id": "c9_science_ch2_q69",
+    "qNum": 69,
+    "question": "Why are noble gases like helium also called inert gases?",
+    "options": [
+      "They burn rapidly with oxygen at room temperature",
+      "They dissolve readily in all acids",
+      "They exist only as diatomic molecules",
+      "They are not very active and do not combine with other elements or compounds"
+    ],
+    "answerIndex": 3,
+    "reason": "Inert means not very active; helium does not combine with other elements and no compounds of helium have ever been made (p. 42)."
+  },
+  {
+    "id": "c9_science_ch2_q70",
+    "qNum": 70,
+    "question": "Which statement correctly compares the densities of hydrogen, helium, and air?",
+    "options": [
+      "Hydrogen is heavier than air, whereas helium is lighter than air",
+      "Hydrogen and helium have the exact same density as air",
+      "Both hydrogen and helium are lighter than air, and hydrogen is even lighter than helium",
+      "Helium is lighter than hydrogen, and both are heavier than air"
+    ],
+    "answerIndex": 2,
+    "reason": "Both hydrogen and helium are lighter than air, making balloons rise; hydrogen is even lighter than helium (p. 43)."
+  },
+  {
+    "id": "c9_science_ch2_q71",
+    "qNum": 71,
+    "question": "Hydrogen exists as pairs of atoms (H₂). What term describes this molecular form?",
+    "options": [
+      "Elastomer",
+      "Diatomic",
+      "Monoatomic",
+      "Polymer"
+    ],
+    "answerIndex": 1,
+    "reason": "Hydrogen is diatomic, meaning it exists as pairs of atoms (p. 41)."
+  },
+  {
+    "id": "c9_science_ch2_q72",
+    "qNum": 72,
+    "question": "What happens to free hydrogen gas in Earth's atmosphere because of its extremely small mass?",
+    "options": [
+      "It can escape Earth's gravitational pull and fly off into space",
+      "It sinks to the bottom of the oceans",
+      "It condenses into liquid droplets at room temperature",
+      "It combines immediately with nitrogen at room temperature"
+    ],
+    "answerIndex": 0,
+    "reason": "Hydrogen has such a small mass that it can escape Earth's gravitational pull and fly off into space (p. 41)."
+  },
+  {
+    "id": "c9_science_ch2_q73",
+    "qNum": 73,
+    "question": "How does hydrogen's solubility compare in organic solvents versus water?",
+    "options": [
+      "Hydrogen dissolves violently in cold water",
+      "Hydrogen is ten times more soluble in water than in organic solvents",
+      "Hydrogen is completely insoluble in organic solvents",
+      "Hydrogen is slightly more soluble in organic solvents than in water"
+    ],
+    "answerIndex": 3,
+    "reason": "Hydrogen is slightly more soluble in organic solvents than in water and does not usually react at room temperature (p. 41)."
+  },
+  {
+    "id": "c9_science_ch2_q74",
+    "qNum": 74,
+    "question": "Carbon combined with hydrogen forms hydrocarbon fuels that burn, whereas carbon combined with oxygen forms:",
+    "options": [
+      "Polyethylene, a synthetic polymer",
+      "Hydrogen peroxide, a bleaching liquid",
+      "Carbon dioxide, a gas that extinguishes fire",
+      "Methane, a flammable explosive gas"
+    ],
+    "answerIndex": 2,
+    "reason": "Carbon with hydrogen forms flammable hydrocarbon fuels, whereas carbon with oxygen forms fire-extinguishing CO₂ (p. 41)."
+  },
+  {
+    "id": "c9_science_ch2_q75",
+    "qNum": 75,
+    "question": "How many chemical compounds of helium have ever been made according to its noble-gas reactivity?",
+    "options": [
+      "About 92 compounds",
+      "None — no compounds of helium have ever been made",
+      "Two compounds (with oxygen and chlorine)",
+      "Hundreds of organic polymers"
+    ],
+    "answerIndex": 1,
+    "reason": "Helium is an inert noble gas; no compounds of helium have ever been made (p. 42)."
+  },
+  {
+    "id": "c9_science_ch2_q76",
+    "qNum": 76,
+    "question": "If copper, aluminum, iron and lead are left in open air which one will rust?",
+    "options": [
+      "copper",
+      "aluminum",
+      "lead",
+      "iron"
+    ],
+    "answerIndex": 3,
+    "reason": "Rusting specifically occurs in iron (forming iron oxide); copper and aluminum resist rusting (pp. 44–45, 61, 67)."
+  },
+  {
+    "id": "c9_science_ch2_q77",
+    "qNum": 77,
+    "question": "Which one of the following will have lower life cycle cost if used as electrical cables?",
+    "options": [
+      "copper",
+      "aluminum",
+      "lead",
+      "iron"
+    ],
+    "answerIndex": 0,
+    "reason": "Although aluminum is cheaper upfront, copper is easier to install and less prone to failure, giving copper a lower full life cycle cost (pp. 45, 67)."
+  },
+  {
+    "id": "c9_science_ch2_q78",
+    "qNum": 78,
+    "question": "Compared to aluminum, how much greater is copper's ampacity (current-carrying capacity) for electrical wiring?",
+    "options": [
+      "0.5 times",
+      "5.0 times",
+      "1.6 times",
+      "10 times"
+    ],
+    "answerIndex": 2,
+    "reason": "Copper has a significant 1.6 times ampacity (current-carrying capacity) advantage over aluminum (p. 45)."
+  },
+  {
+    "id": "c9_science_ch2_q79",
+    "qNum": 79,
+    "question": "Because copper is highly malleable, it can be rolled into sheets as thin as:",
+    "options": [
+      "1/5000 of an inch",
+      "1/50,000 of an inch",
+      "1/50 of an inch",
+      "1/500 of an inch"
+    ],
+    "answerIndex": 3,
+    "reason": "Copper is malleable (bent/shaped hot or cold without cracking) and can be rolled into sheets as thin as 1/500 of an inch (p. 43)."
+  },
+  {
+    "id": "c9_science_ch2_q80",
+    "qNum": 80,
+    "question": "In its ability to conduct electricity, copper is second only to which metal?",
+    "options": [
+      "Silver",
+      "Lead",
+      "Aluminum",
+      "Iron"
+    ],
+    "answerIndex": 0,
+    "reason": "Copper is second only to silver in electrical conductivity (pp. 44, 65)."
+  },
+  {
+    "id": "c9_science_ch2_q81",
+    "qNum": 81,
+    "question": "When copper is exposed to moist air, it combines with oxygen, water, and carbon dioxide to form:",
+    "options": [
+      "Aluminum oxide, Al₂O₃",
+      "Iron oxide (rust)",
+      "Sodium silicate",
+      "Hydrated copper carbonate, Cu₂(OH)₂CO₃"
+    ],
+    "answerIndex": 3,
+    "reason": "In moist air, copper combines with O₂, H₂O, and CO₂ to form hydrated copper carbonate, Cu₂(OH)₂CO₃ (p. 44)."
+  },
+  {
+    "id": "c9_science_ch2_q82",
+    "qNum": 82,
+    "question": "Why does aluminum metal normally NOT react with air?",
+    "options": [
+      "It is coated naturally with liquid mercury",
+      "It has no valence electrons",
+      "Its surface is covered with a thin protective layer of oxide",
+      "It is an inert noble gas"
+    ],
+    "answerIndex": 2,
+    "reason": "A thin layer of aluminum oxide covers the surface and protects aluminum from attack by air (p. 45)."
+  },
+  {
+    "id": "c9_science_ch2_q83",
+    "qNum": 83,
+    "question": "If its protective oxide layer is damaged, aluminum burns in oxygen with what kind of flame to form Al₂O₃?",
+    "options": [
+      "A dark blue flame",
+      "A brilliant white flame",
+      "A pale green flame",
+      "A dull red flame"
+    ],
+    "answerIndex": 1,
+    "reason": "Exposed aluminum burns in oxygen with a brilliant white flame to form aluminum oxide, Al₂O₃ (p. 45)."
+  },
+  {
+    "id": "c9_science_ch2_q84",
+    "qNum": 84,
+    "question": "Which chemical reagent can dissolve copper, demonstrating that it is a moderately active metal?",
+    "options": [
+      "Alkalis such as sodium hydroxide",
+      "Pure distilled water at 0°C",
+      "Liquid helium",
+      "Dry nitrogen gas"
+    ],
+    "answerIndex": 0,
+    "reason": "Copper is a moderately active metal that dissolves in alkalis such as sodium hydroxide (p. 44)."
+  },
+  {
+    "id": "c9_science_ch2_q85",
+    "qNum": 85,
+    "question": "What costs are included in the 'life cycle cost' of an electrical cable?",
+    "options": [
+      "Only the initial purchase price at the store",
+      "Only the cost of shipping the cable",
+      "Only the raw metal weight at the mine",
+      "Preliminary purchase cost plus installation, maintenance, repairs, and replacement"
+    ],
+    "answerIndex": 3,
+    "reason": "Life cycle cost includes preliminary cost, installation, maintenance, repairs, and replacement (p. 45)."
+  },
+  {
+    "id": "c9_science_ch2_q86",
+    "qNum": 86,
+    "question": "Why is aluminum cable sometimes chosen initially despite having a higher life cycle cost than copper?",
+    "options": [
+      "Aluminum conducts electricity better than silver",
+      "Aluminum has 1.6 times higher ampacity than copper",
+      "Aluminum cable wire is sometimes less expensive to buy upfront",
+      "Aluminum is easier to install and never fails"
+    ],
+    "answerIndex": 2,
+    "reason": "Aluminum is sometimes cheaper to buy upfront, but is harder to install and more prone to failure than copper (p. 45)."
+  },
+  {
+    "id": "c9_science_ch2_q87",
+    "qNum": 87,
+    "question": "What does it mean to say that copper is 'ductile'?",
+    "options": [
+      "It shatters when hammered",
+      "It can be drawn out into thin wire",
+      "It floats on liquid water",
+      "It melts at room temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "Ductile means a metal can be drawn out into thin wire (p. 44)."
+  },
+  {
+    "id": "c9_science_ch2_q88",
+    "qNum": 88,
+    "question": "Besides electrical wiring, copper's excellent heat conductivity makes it an important metal in:",
+    "options": [
+      "Cookware, refrigerators, and radiators",
+      "Plastic bags and milk containers",
+      "Aerosol cans and fertilizers",
+      "Thermometer bulbs and barometers"
+    ],
+    "answerIndex": 0,
+    "reason": "Copper is an excellent conductor of heat, making it important in cookware, refrigerators, and radiators (p. 44)."
+  },
+  {
+    "id": "c9_science_ch2_q89",
+    "qNum": 89,
+    "question": "Which physical description best matches aluminum?",
+    "options": [
+      "A brittle, transparent amorphous solid",
+      "A heavy, soft, dull gray poor electrical conductor",
+      "A reddish-brown metal heavier than lead",
+      "A shiny, silvery-white metal that is lightweight and strong"
+    ],
+    "answerIndex": 3,
+    "reason": "Aluminum is a shiny, silvery-white coloured metal that is light in weight and strong (p. 45)."
+  },
+  {
+    "id": "c9_science_ch2_q90",
+    "qNum": 90,
+    "question": "What is the chemical formula of the oxide formed when aluminum burns in oxygen?",
+    "options": [
+      "AlO",
+      "Al₃O₂",
+      "Al₂O₃",
+      "Al(OH)₃"
+    ],
+    "answerIndex": 2,
+    "reason": "Aluminum burns in oxygen with a brilliant white flame to form aluminum oxide, Al₂O₃ (p. 45)."
+  },
+  {
+    "id": "c9_science_ch2_q91",
+    "qNum": 91,
+    "question": "One of the limitations for copper plumbing is",
+    "options": [
+      "it leaks easily",
+      "it is capable of carrying water with a specific pH",
+      "it is not easy to bend and cut",
+      "it works only in cold environment"
+    ],
+    "answerIndex": 1,
+    "reason": "Copper pipe plumbing is only suitable for water that has a pH between 6.5 and 8.5 (pp. 46, 68)."
+  },
+  {
+    "id": "c9_science_ch2_q92",
+    "qNum": 92,
+    "question": "Which set of physical properties accurately describes lead?",
+    "options": [
+      "Heavy, soft, gray solid; poor electrical conductor; ductile, malleable, and corrosion-resistant",
+      "Colourless, flammable gas lighter than air",
+      "Lightweight, silvery-white; excellent electrical conductor",
+      "Hard, brittle, transparent solid; high melting point"
+    ],
+    "answerIndex": 0,
+    "reason": "Lead is a heavy, soft, gray solid, poor electrical conductor, corrosion-resistant, ductile, and malleable (p. 45)."
+  },
+  {
+    "id": "c9_science_ch2_q93",
+    "qNum": 93,
+    "question": "How does the surface appearance of freshly cut lead change over time when exposed to air?",
+    "options": [
+      "It stays permanently mirror-bright forever",
+      "It has a shiny surface when first cut, but slowly tarnishes and becomes dull",
+      "It turns bright green within seconds",
+      "It bursts into a brilliant white flame"
+    ],
+    "answerIndex": 1,
+    "reason": "Lead is shiny when first cut, then slowly tarnishes (rusts) and becomes dull (p. 45)."
+  },
+  {
+    "id": "c9_science_ch2_q94",
+    "qNum": 94,
+    "question": "What is the exact water pH range required for copper plumbing pipes to be suitable?",
+    "options": [
+      "Between 9.5 and 13.0",
+      "Exactly 14.0",
+      "Between 6.5 and 8.5",
+      "Between 1.0 and 4.0"
+    ],
+    "answerIndex": 2,
+    "reason": "Copper pipe plumbing is only suitable for water with a pH between 6.5 and 8.5 (p. 46)."
+  },
+  {
+    "id": "c9_science_ch2_q95",
+    "qNum": 95,
+    "question": "Which property of copper pipes helps inhibit the growth of bacterial and viral organisms in potable water systems?",
+    "options": [
+      "Its high acidity",
+      "Its bacteriostatic quality",
+      "Its high flammability",
+      "Its low melting point"
+    ],
+    "answerIndex": 1,
+    "reason": "Due to its bacteriostatic quality, copper inhibits the growth of bacterial and viral organisms in water systems (p. 46)."
+  },
+  {
+    "id": "c9_science_ch2_q96",
+    "qNum": 96,
+    "question": "Which two human groups are especially vulnerable to the harmful health effects of lead?",
+    "options": [
+      "Young children and unborn babies",
+      "Only elderly adults over 80",
+      "Only athletes",
+      "Only people living in deserts"
+    ],
+    "answerIndex": 0,
+    "reason": "Lead is a known poison that is especially harmful to young children and unborn babies (p. 46)."
+  },
+  {
+    "id": "c9_science_ch2_q97",
+    "qNum": 97,
+    "question": "If treated water leaving the mains contains virtually no lead, how can tap water inside a home end up exceeding drinking-water lead limits?",
+    "options": [
+      "Air conditioners inject lead into kitchen taps",
+      "Water treatment plants intentionally add lead",
+      "Copper pipes convert oxygen into lead",
+      "Water dissolves tiny amounts of lead from the inside of lead supply pipes and internal plumbing"
+    ],
+    "answerIndex": 3,
+    "reason": "Water can dissolve tiny amounts of lead from the inside of lead supply pipes and internal plumbing (p. 46)."
+  },
+  {
+    "id": "c9_science_ch2_q98",
+    "qNum": 98,
+    "question": "Besides its water acidity (pH) restriction, what is another major disadvantage of copper pipe plumbing?",
+    "options": [
+      "Copper promotes rapid bacterial growth",
+      "Copper cannot be recycled after use",
+      "Copper is a considerably more expensive material",
+      "Copper melts in hot-water heating systems"
+    ],
+    "answerIndex": 2,
+    "reason": "The two disadvantages of copper plumbing are higher cost and sensitivity to water acidity outside pH 6.5–8.5 (p. 46)."
+  },
+  {
+    "id": "c9_science_ch2_q99",
+    "qNum": 99,
+    "question": "Why is copper considered a safe, long-lasting material for both potable water and high-temperature heating systems?",
+    "options": [
+      "It softens into a liquid at 100°C",
+      "It withstands extreme heat and high water pressure without burning or degrading",
+      "It dissolves slowly to release minerals into water",
+      "It works only in sub-zero temperatures"
+    ],
+    "answerIndex": 1,
+    "reason": "Copper resists corrosion, high water pressure, and heat extremes without burning or degrading (p. 46)."
+  },
+  {
+    "id": "c9_science_ch2_q100",
+    "qNum": 100,
+    "question": "Which of the following is NOT an advantage of copper plumbing pipes?",
+    "options": [
+      "Lowest upfront material cost",
+      "Complete recyclability without loss of quality",
+      "Easy to form into bends and assemble",
+      "Bacteriostatic protection against microbes"
+    ],
+    "answerIndex": 0,
+    "reason": "Copper is considerably more expensive, though it is bacteriostatic, bendable, and 100% recyclable (p. 46)."
+  },
+  {
+    "id": "c9_science_ch2_q101",
+    "qNum": 101,
+    "question": "Besides old plumbing pipes, what are two common environmental sources of lead?",
+    "options": [
+      "Natural rubber and polyester clothes",
+      "Helium balloons and glass bottles",
+      "Pure table sugar and sea salt",
+      "Car exhausts and old paint work"
+    ],
+    "answerIndex": 3,
+    "reason": "Lead comes from sources such as car exhausts and old paint work, and may occur in air, food, soil, and water (p. 46)."
+  },
+  {
+    "id": "c9_science_ch2_q102",
+    "qNum": 102,
+    "question": "Which statement is true about the historical discovery of lead?",
+    "options": [
+      "Lead was first synthesized in 1996",
+      "Lead was discovered by Alexander Parkes in 1862",
+      "Lead is one of only a few elements known to ancient peoples",
+      "Lead does not occur naturally on Earth"
+    ],
+    "answerIndex": 2,
+    "reason": "Lead is one of only a few elements known to ancient peoples (p. 45)."
+  },
+  {
+    "id": "c9_science_ch2_q103",
+    "qNum": 103,
+    "question": "What happens to the quality of copper when old copper plumbing pipes are recycled?",
+    "options": [
+      "Copper can only be downcycled into garbage bins",
+      "Copper is completely recyclable without loss of quality",
+      "Copper cannot be recycled once used for water",
+      "Copper loses 50% of its strength every time it is recycled"
+    ],
+    "answerIndex": 1,
+    "reason": "Copper is completely recyclable without loss of quality, which benefits the environment (p. 46)."
+  },
+  {
+    "id": "c9_science_ch2_q104",
+    "qNum": 104,
+    "question": "How easily can lead metal be mechanically worked?",
+    "options": [
+      "It can be easily bent, cut, shaped, and pulled",
+      "It shatters into powder if pulled",
+      "It is too brittle to bend or cut",
+      "It can only be shaped at 1800°F"
+    ],
+    "answerIndex": 0,
+    "reason": "Lead is soft, ductile, and malleable — easily bent, cut, shaped, and pulled (p. 45)."
+  },
+  {
+    "id": "c9_science_ch2_q105",
+    "qNum": 105,
+    "question": "A community's groundwater has a pH of 5.2 (acidic). Why would copper pipes be unsuitable there?",
+    "options": [
+      "Copper pipes burst if water pH is below 12",
+      "Copper pipes freeze at pH 5.2",
+      "Acidic water turns copper into helium",
+      "Copper plumbing is only suitable for water with pH between 6.5 and 8.5"
+    ],
+    "answerIndex": 3,
+    "reason": "pH 5.2 falls below copper plumbing's safe operating range of pH 6.5–8.5 (p. 46)."
+  },
+  {
+    "id": "c9_science_ch2_q106",
+    "qNum": 106,
+    "question": "Pure water has a pH of:",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "answerIndex": 1,
+    "reason": "Pure water has a pH of 7, which is neutral — neither acidic nor basic (pp. 47, 68)."
+  },
+  {
+    "id": "c9_science_ch2_q107",
+    "qNum": 107,
+    "question": "Thermometer is filled with material which should have:",
+    "options": [
+      "high freezing point",
+      "moderate freezing point",
+      "low freezing point",
+      "no fixed freezing point"
+    ],
+    "answerIndex": 2,
+    "reason": "Thermometer liquids like alcohol or mercury must have a very low freezing point so they stay liquid in cold weather (pp. 48, 68)."
+  },
+  {
+    "id": "c9_science_ch2_q108",
+    "qNum": 108,
+    "question": "Which one of the following ideal to be used in thermometers:",
+    "options": [
+      "water",
+      "alcohol",
+      "benzene",
+      "mercury"
+    ],
+    "answerIndex": 3,
+    "reason": "Mercury's low freezing point and high boiling point make it ideal for measuring most temperatures (pp. 49, 68)."
+  },
+  {
+    "id": "c9_science_ch2_q109",
+    "qNum": 109,
+    "question": "What are the two main drawbacks of using mercury in thermometers despite its wide temperature range?",
+    "options": [
+      "Mercury cannot expand in a capillary tube",
+      "Mercury is colourless and flammable",
+      "Mercury freezes at 0°C and boils at 50°C",
+      "Mercury is very expensive and dangerous (toxic)"
+    ],
+    "answerIndex": 3,
+    "reason": "Although ideal for most temperatures, mercury is very expensive and dangerous (p. 49)."
+  },
+  {
+    "id": "c9_science_ch2_q110",
+    "qNum": 110,
+    "question": "What makes water unique among all natural substances on Earth?",
+    "options": [
+      "It is the only compound containing carbon",
+      "It is the only liquid that conducts electricity like silver",
+      "It is the only natural substance found in all three states — liquid, solid (ice), and gas (steam)",
+      "Its solid form is denser than its liquid form"
+    ],
+    "answerIndex": 2,
+    "reason": "Water is the only natural substance found in all three states: liquid, solid (ice), and gas (steam) (pp. 47, 65)."
+  },
+  {
+    "id": "c9_science_ch2_q111",
+    "qNum": 111,
+    "question": "Why do water molecules attract each other, making water slightly 'sticky'?",
+    "options": [
+      "Water molecules contain metallic iron bonds",
+      "The hydrogen side carries a positive charge and the oxygen side carries a negative charge",
+      "Water molecules are completely non-polar",
+      "Oxygen atoms carry a positive charge"
+    ],
+    "answerIndex": 1,
+    "reason": "Opposite electrical charges on the H side (+) and O side (−) make water molecules attract each other (p. 47)."
+  },
+  {
+    "id": "c9_science_ch2_q112",
+    "qNum": 112,
+    "question": "Why does solid ice float on liquid water?",
+    "options": [
+      "Ice (solid water) is less dense than liquid water",
+      "Ice has a pH greater than 10",
+      "Ice boils at 0°C",
+      "Ice is denser than liquid water"
+    ],
+    "answerIndex": 0,
+    "reason": "Water is unusual in that its solid form (ice) is less dense than its liquid form, so ice floats (p. 47)."
+  },
+  {
+    "id": "c9_science_ch2_q113",
+    "qNum": 113,
+    "question": "Why is water valuable to industries and used in car radiators as a coolant?",
+    "options": [
+      "It never evaporates",
+      "It freezes at −100°C",
+      "It is highly flammable",
+      "It can absorb a lot of heat before it begins to get hot"
+    ],
+    "answerIndex": 3,
+    "reason": "Water can absorb a lot of heat before getting hot, making it an ideal coolant in industries and car radiators (p. 47)."
+  },
+  {
+    "id": "c9_science_ch2_q114",
+    "qNum": 114,
+    "question": "Which alcohol is used as a solvent in medical drugs, perfumes, and vanilla essence, as well as a skin antiseptic (often with iodine) before injections?",
+    "options": [
+      "Polyethylene",
+      "Sodium silicate",
+      "Ethanol",
+      "Methane"
+    ],
+    "answerIndex": 2,
+    "reason": "Because of its low toxicity and ability to dissolve non-polar substances, ethanol is used in drugs, perfumes, vanilla essence, and skin antiseptics (p. 48)."
+  },
+  {
+    "id": "c9_science_ch2_q115",
+    "qNum": 115,
+    "question": "In biology laboratories, alcohol is commonly used as a:",
+    "options": [
+      "Water softener",
+      "Preservative for specimens",
+      "Source of oxygen gas",
+      "Bleaching agent for glass"
+    ],
+    "answerIndex": 1,
+    "reason": "Alcohol is used as a preservative for biological specimens (pp. 48, 65)."
+  },
+  {
+    "id": "c9_science_ch2_q116",
+    "qNum": 116,
+    "question": "Why is water called the 'universal solvent'?",
+    "options": [
+      "Because it dissolves more substances than any other liquid",
+      "Because its pH is 14",
+      "Because it dissolves every metal including gold instantly",
+      "Because it exists only as a gas"
+    ],
+    "answerIndex": 0,
+    "reason": "Water is called the universal solvent because it dissolves more substances than any other liquid (p. 47)."
+  },
+  {
+    "id": "c9_science_ch2_q117",
+    "qNum": 117,
+    "question": "Why is water NOT used as the working liquid inside a bulb thermometer?",
+    "options": [
+      "It has too low a freezing point",
+      "It is more dangerous and toxic than mercury",
+      "It cannot be used to calibrate thermometers",
+      "It freezes at 0°C and its freezing and boiling points fluctuate with pressure"
+    ],
+    "answerIndex": 3,
+    "reason": "Water freezes at 0°C and its freezing/boiling points vary with pressure (though water is used as a calibration standard) (pp. 48–49)."
+  },
+  {
+    "id": "c9_science_ch2_q118",
+    "qNum": 118,
+    "question": "What is the main advantage and main limitation of using alcohol in a thermometer?",
+    "options": [
+      "It never expands with heat",
+      "It is heavier and more expensive than mercury",
+      "Low freezing point makes it ideal for cold temperatures, but low boiling point makes high temperatures hard to measure",
+      "High boiling point makes it ideal for furnaces, but it freezes at 50°C"
+    ],
+    "answerIndex": 2,
+    "reason": "Alcohol's low freezing point is great for low temperatures, but its low boiling point limits high-temperature measurement (p. 49)."
+  },
+  {
+    "id": "c9_science_ch2_q119",
+    "qNum": 119,
+    "question": "On what physical principle do common glass bulb thermometers operate?",
+    "options": [
+      "Air pressure compresses the glass bulb",
+      "A liquid changes its volume relative to its temperature (expands when warm, contracts when cold)",
+      "A solid turns into a gas at 0°C",
+      "Electrical resistance drops to zero at 100°C"
+    ],
+    "answerIndex": 1,
+    "reason": "Bulb thermometers rely on liquids expanding when warm and taking up less space when cold in a narrow capillary tube (pp. 48–49)."
+  },
+  {
+    "id": "c9_science_ch2_q120",
+    "qNum": 120,
+    "question": "Which two alcohols are now increasingly being used as fuel?",
+    "options": [
+      "Ethanol and methanol",
+      "Glycerol and cholesterol",
+      "Sucrose and fructose",
+      "Silica and lime"
+    ],
+    "answerIndex": 0,
+    "reason": "Some alcohols, mainly ethanol and methanol, are now being used as fuel (p. 48)."
+  },
+  {
+    "id": "c9_science_ch2_q121",
+    "qNum": 121,
+    "question": "How is recycling defined?",
+    "options": [
+      "Burning waste plastics to generate carbon dioxide",
+      "Mining fresh ores faster than existing ones are used",
+      "Burying all used materials deep in landfills",
+      "Reusing materials in original or changed forms rather than discarding them as wastes"
+    ],
+    "answerIndex": 3,
+    "reason": "Recycling is reusing materials in original or changed forms rather than discarding them as wastes (pp. 49, 65)."
+  },
+  {
+    "id": "c9_science_ch2_q122",
+    "qNum": 122,
+    "question": "Along with recycling, what other action is highlighted as our best means to counter the rapid depletion of Earth's natural resources?",
+    "options": [
+      "Replacing copper with lead",
+      "Increasing landfill volume",
+      "Reducing consumption",
+      "Using more disposable plastics"
+    ],
+    "answerIndex": 2,
+    "reason": "Recycling along with reducing consumption is our best means to counter resource depletion and environmental damage (p. 49)."
+  },
+  {
+    "id": "c9_science_ch2_q123",
+    "qNum": 123,
+    "question": "What percentage of glass is recyclable without any loss in purity or quality?",
+    "options": [
+      "50 percent",
+      "100 percent",
+      "75 percent",
+      "25 percent"
+    ],
+    "answerIndex": 1,
+    "reason": "Glass is 100% recyclable and can be recycled endlessly without loss in purity or quality (pp. 50, 65)."
+  },
+  {
+    "id": "c9_science_ch2_q124",
+    "qNum": 124,
+    "question": "What is the correct sequence of steps in recycling used glass at a treatment plant?",
+    "options": [
+      "Sorted by colour → washed → crushed → melted → moulded into new products",
+      "Crushed → burned → mixed with latex → baled",
+      "Deoxidized → fire refined → cast into billets",
+      "Melted → sorted by colour → crushed → discarded"
+    ],
+    "answerIndex": 0,
+    "reason": "Used glass is collected, sorted by colour, washed to remove impurities, crushed, melted, and moulded (p. 50)."
+  },
+  {
+    "id": "c9_science_ch2_q125",
+    "qNum": 125,
+    "question": "Recycling one ton of copper uses approximately what percentage of the energy needed to mine and extract the same amount of new copper?",
+    "options": [
+      "90%",
+      "50%",
+      "75%",
+      "15%"
+    ],
+    "answerIndex": 3,
+    "reason": "Recycling a ton of copper uses only 15% of the energy required to mine and extract the same copper (p. 51)."
+  },
+  {
+    "id": "c9_science_ch2_q126",
+    "qNum": 126,
+    "question": "Recycled copper is worth up to what percentage of the cost of original newly mined copper?",
+    "options": [
+      "Up to 15%",
+      "Up to 25%",
+      "Up to 90%",
+      "Up to 40%"
+    ],
+    "answerIndex": 2,
+    "reason": "Recycled copper is worth up to 90% of the cost of original copper (p. 51)."
+  },
+  {
+    "id": "c9_science_ch2_q127",
+    "qNum": 127,
+    "question": "What is the difference between 'old scrap' and 'new scrap' in copper recycling?",
+    "options": [
+      "Old scrap is melted; new scrap cannot be recycled",
+      "Old scrap comes from discarded public products (pipes, taps, cables); new scrap comes from factory off-cuts and shavings",
+      "Old scrap is pure aluminum; new scrap is pure iron",
+      "Old scrap comes from factories; new scrap comes from household garbage"
+    ],
+    "answerIndex": 1,
+    "reason": "Old scrap comes from discarded/obsolete public items; new scrap comes from factory off-cuts and shavings (pp. 51–52)."
+  },
+  {
+    "id": "c9_science_ch2_q128",
+    "qNum": 128,
+    "question": "After copper scrap is melted, fire-refined, chemically checked, and deoxidized, into what intermediate shapes is it cast for further processing?",
+    "options": [
+      "Billets, cakes, and ingots",
+      "Sheets and bristles",
+      "Pellets and fibers",
+      "Bottles and jars"
+    ],
+    "answerIndex": 0,
+    "reason": "Molten deoxidized copper is cast into intermediate shapes — billets, cakes, and ingots (p. 52)."
+  },
+  {
+    "id": "c9_science_ch2_q129",
+    "qNum": 129,
+    "question": "How does recycling glass help protect the atmosphere?",
+    "options": [
+      "It releases ozone directly into the stratosphere",
+      "It turns CO₂ into solid sand",
+      "It eliminates the need for oxygen in air",
+      "Lower energy demand during manufacturing reduces CO₂ emissions"
+    ],
+    "answerIndex": 3,
+    "reason": "Recycling glass lowers manufacturing costs, conserves raw materials, and reduces energy demand and CO₂ emissions (p. 50)."
+  },
+  {
+    "id": "c9_science_ch2_q130",
+    "qNum": 130,
+    "question": "Which of the following is an example of 'old scrap' copper?",
+    "options": [
+      "Unmined copper ore deep underground",
+      "Crushed green glass bottles",
+      "Old copper pipes, bathroom taps, hot water cylinders, and disused electrical cables",
+      "Fresh shavings from a bronze-making factory machine"
+    ],
+    "answerIndex": 2,
+    "reason": "Old scrap includes discarded/obsolete public products such as old pipes, taps, hot water cylinders, and disused cables (p. 51)."
+  },
+  {
+    "id": "c9_science_ch2_q131",
+    "qNum": 131,
+    "question": "In copper recycling, what is meant by 'fire refined'?",
+    "options": [
+      "Coating copper with sodium silicate",
+      "Bringing molten scrap copper to a higher purity level while molten",
+      "Burning copper into green ash",
+      "Sorting copper scrap by colour using sunlight"
+    ],
+    "answerIndex": 1,
+    "reason": "Scrap copper is melted and in some cases brought to higher purity while molten, known as fire refining (p. 52)."
+  },
+  {
+    "id": "c9_science_ch2_q132",
+    "qNum": 132,
+    "question": "Factories making articles from which three metals/alloys produce 'new scrap' returned for copper recycling?",
+    "options": [
+      "Copper, brass, and bronze",
+      "Iron, lead, and mercury",
+      "Aluminium, silicon, and glass",
+      "Sodium, chlorine, and calcium"
+    ],
+    "answerIndex": 0,
+    "reason": "New scrap comes from factories making articles from copper, brass, or bronze (p. 52)."
+  },
+  {
+    "id": "c9_science_ch2_q133",
+    "qNum": 133,
+    "question": "Besides new bottles and jars, recycled glass can also be used for:",
+    "options": [
+      "Car radiator coolant",
+      "Fertilizing wheat fields",
+      "Electrical transmission cables",
+      "Alternative purposes such as decorative uses"
+    ],
+    "answerIndex": 3,
+    "reason": "Recycled glass is moulded into new bottles/jars or used for alternative purposes like decorative uses (p. 50)."
+  },
+  {
+    "id": "c9_science_ch2_q134",
+    "qNum": 134,
+    "question": "Besides electrical and thermal conduction, copper is used as a building material and as a:",
+    "options": [
+      "Refrigerant in air conditioners",
+      "Bleaching agent in detergents",
+      "Constituent of various metal alloys",
+      "Food preservative in desserts"
+    ],
+    "answerIndex": 2,
+    "reason": "Copper is used as a conductor of heat/electricity, a building material, and a constituent of metal alloys (p. 51)."
+  },
+  {
+    "id": "c9_science_ch2_q135",
+    "qNum": 135,
+    "question": "What is the first step when copper scrap arrives at a recycling facility?",
+    "options": [
+      "It is immediately mixed with plastic pellets",
+      "It is visually inspected and graded (and chemically analyzed if necessary)",
+      "It is dissolved in drinking water",
+      "It is buried for 60 days"
+    ],
+    "answerIndex": 1,
+    "reason": "Incoming copper scrap is visually inspected, graded, and analyzed chemically if necessary (p. 52)."
+  },
+  {
+    "id": "c9_science_ch2_q136",
+    "qNum": 136,
+    "question": "How does the cost of recovered (recycled) rubber compare to natural or synthetic virgin rubber?",
+    "options": [
+      "Recovered rubber can cost half that of natural or synthetic rubber",
+      "Recovered rubber has the exact same cost as gold",
+      "Rubber cannot be recovered at all",
+      "Recovered rubber costs ten times more than virgin rubber"
+    ],
+    "answerIndex": 0,
+    "reason": "Recovered rubber can cost half that of natural or synthetic rubber and requires less production energy (pp. 55–56)."
+  },
+  {
+    "id": "c9_science_ch2_q137",
+    "qNum": 137,
+    "question": "Aluminium is the most abundant metal in the Earth's crust and the third most abundant element overall, right after:",
+    "options": [
+      "Carbon and nitrogen",
+      "Hydrogen and helium",
+      "Iron and copper",
+      "Oxygen and silicon"
+    ],
+    "answerIndex": 3,
+    "reason": "Aluminium is the most abundant metal and 3rd most abundant element in Earth's crust after oxygen and silicon (p. 52)."
+  },
+  {
+    "id": "c9_science_ch2_q138",
+    "qNum": 138,
+    "question": "In aluminium recycling, what does the re-melt process accomplish?",
+    "options": [
+      "It converts aluminium into iron oxide",
+      "It lowers the melting point of silica",
+      "It turns scrap into molten aluminium and removes coatings and inks",
+      "It separates aluminium into hydrogen and oxygen"
+    ],
+    "answerIndex": 2,
+    "reason": "Re-melting turns cleaned scrap into molten aluminium and removes coatings and inks (p. 53)."
+  },
+  {
+    "id": "c9_science_ch2_q139",
+    "qNum": 139,
+    "question": "Why are recycled aluminium ingots rolled out at mills?",
+    "options": [
+      "Rolling removes all oxygen from the air",
+      "Rolling gives the aluminium greater flexibility and strength",
+      "Rolling makes aluminium heavier than lead",
+      "Rolling turns aluminium into brittle glass"
+    ],
+    "answerIndex": 1,
+    "reason": "Rolling aluminium ingots at mills gives the metal greater flexibility and strength (p. 53)."
+  },
+  {
+    "id": "c9_science_ch2_q140",
+    "qNum": 140,
+    "question": "In plastic recycling, what is the difference between 'upcycling' and 'downcycling'?",
+    "options": [
+      "Upcycling makes plastic of higher quality than the original; downcycling makes materials of lesser quality (like garden furniture or garbage bins)",
+      "Both terms mean throwing plastic into landfills",
+      "Upcycling burns plastic; downcycling buries plastic",
+      "Upcycling lowers quality; downcycling raises quality"
+    ],
+    "answerIndex": 0,
+    "reason": "Upcycling yields higher-quality plastic; downcycling produces lesser-quality items like garden furniture and garbage bins (p. 54)."
+  },
+  {
+    "id": "c9_science_ch2_q141",
+    "qNum": 141,
+    "question": "During plastic recycling, after plastics are sorted, baled, chopped, cleaned, washed, purified, melted, and extruded, they are chopped into:",
+    "options": [
+      "Large iron casts",
+      "Copper billets",
+      "Glass sheets",
+      "Tiny pellets"
+    ],
+    "answerIndex": 3,
+    "reason": "Melted and extruded recycled plastic is chopped into tiny pellets used to make new bottles and products (p. 55)."
+  },
+  {
+    "id": "c9_science_ch2_q142",
+    "qNum": 142,
+    "question": "Which material is the primary source of iron used for recycling?",
+    "options": [
+      "Bauxite ore",
+      "Natural latex",
+      "Scrap iron",
+      "Silica sand"
+    ],
+    "answerIndex": 2,
+    "reason": "Scrap iron is an important source for the recycling of iron (p. 56)."
+  },
+  {
+    "id": "c9_science_ch2_q143",
+    "qNum": 143,
+    "question": "During iron recycling, after scrap iron is melted at high temperature, how are impurities removed?",
+    "options": [
+      "Impurities evaporate at 0°C",
+      "Impurities are scraped off from the top of the container of molten metal",
+      "Impurities are washed away with cold water",
+      "Impurities are sorted by colour by hand"
+    ],
+    "answerIndex": 1,
+    "reason": "Impurities float and are scraped off from the top of the molten iron before pouring pure iron into casts (p. 56)."
+  },
+  {
+    "id": "c9_science_ch2_q144",
+    "qNum": 144,
+    "question": "Recycling rubber helps conserve which non-renewable resource?",
+    "options": [
+      "Petroleum products used to produce synthetic rubbers",
+      "Silica sand used to make glass",
+      "Atmospheric helium used in balloons",
+      "Freshwater used in car radiators"
+    ],
+    "answerIndex": 0,
+    "reason": "Recovering rubber conserves non-renewable petroleum products used to make synthetic rubbers (p. 56)."
+  },
+  {
+    "id": "c9_science_ch2_q145",
+    "qNum": 145,
+    "question": "What happens if a mixture of different kinds of plastics is melted together during recycling?",
+    "options": [
+      "They turn into 100% pure glass",
+      "They require zero energy to process",
+      "They automatically upcycle into pure nylon",
+      "They can separate in the melt and degrade the final product"
+    ],
+    "answerIndex": 3,
+    "reason": "A mixture of different plastics in the melt can separate and degrade the final recycled product (p. 54)."
+  },
+  {
+    "id": "c9_science_ch2_q146",
+    "qNum": 146,
+    "question": "Approximately how quickly can a discarded aluminium beverage can be recycled, turned into a new can, and returned to store shelves?",
+    "options": [
+      "In 500 years",
+      "In 10 years",
+      "In about 60 days (or as little as 6 weeks for recycled aluminium products)",
+      "In 24 hours"
+    ],
+    "answerIndex": 2,
+    "reason": "An aluminium can is recycled and back on shelves in ~60 days (and recycled aluminium products in as little as 6 weeks) (p. 53)."
+  },
+  {
+    "id": "c9_science_ch2_q147",
+    "qNum": 147,
+    "question": "Which group of everyday products is partly made of aluminium?",
+    "options": [
+      "Only glass bottles and laboratory flasks",
+      "CDs, cars, refrigerators, kitchenware, power lines, computers, and aircrafts",
+      "Only table salt and washing powders",
+      "Only fishing nets and carpeting"
+    ],
+    "answerIndex": 1,
+    "reason": "Aluminium is used in CDs, cars, refrigerators, kitchenware, power lines, food/medicine packaging, computers, furniture, and aircrafts (p. 52)."
+  },
+  {
+    "id": "c9_science_ch2_q148",
+    "qNum": 148,
+    "question": "Which statement is true about the quality of recovered rubber?",
+    "options": [
+      "Recovered rubber has some properties that are better than those of virgin rubber",
+      "Recovered rubber cannot be molded",
+      "Recovered rubber requires more energy than virgin rubber",
+      "Recovered rubber is always completely unusable"
+    ],
+    "answerIndex": 0,
+    "reason": "Recovered rubber has some properties better than virgin rubber and requires less total production energy (pp. 55– 56)."
+  },
+  {
+    "id": "c9_science_ch2_q149",
+    "qNum": 149,
+    "question": "Why is recycling scrap iron preferred over extracting iron from ores in the ground?",
+    "options": [
+      "Recycled iron never rusts",
+      "Scrap iron has a lower melting point than water",
+      "Iron ores no longer exist on Earth",
+      "It is cheaper and less environmentally damaging"
+    ],
+    "answerIndex": 3,
+    "reason": "It is cheaper and less environmentally damaging to recycle iron than to extract it from its ores in the ground (p. 56)."
+  },
+  {
+    "id": "c9_science_ch2_q150",
+    "qNum": 150,
+    "question": "After recycled aluminium ingots are rolled at mills, what common packaging items are made from them?",
+    "options": [
+      "Glass jars and ceramic plates",
+      "Polyester shirts and nylon ropes",
+      "Cans, chocolate wrapping, and ready-meal packaging",
+      "Car tires and shoe soles"
+    ],
+    "answerIndex": 2,
+    "reason": "Rolled recycled aluminium is made into cans, chocolate wrapping, and ready-meal packaging (p. 53)."
+  },
+  {
+    "id": "c9_science_ch2_q151",
+    "qNum": 151,
+    "question": "In groundwater polluted by chemical fertilizers, high levels of nitrates and nitrites cause which medical condition?",
+    "options": [
+      "Rickets",
+      "Blue-baby syndrome (methemoglobinemia)",
+      "Scurvy",
+      "Smallpox"
+    ],
+    "answerIndex": 1,
+    "reason": "High levels of nitrates and nitrites in drinking groundwater cause blue-baby syndrome (methemoglobinemia) (p. 58)."
+  },
+  {
+    "id": "c9_science_ch2_q152",
+    "qNum": 152,
+    "question": "What is a key eco-friendly design feature of modern aerosol spray cans?",
+    "options": [
+      "The sealed container is made from more than 25 percent recycled metals and is designed for easy recycling",
+      "The container cannot be recycled after use",
+      "The container is made entirely from biodegradable paper",
+      "The container contains zero metal and dissolves in water"
+    ],
+    "answerIndex": 0,
+    "reason": "Aerosol spray cans are sealed containers made from >25% recycled metals and designed for easy recycling (p. 60)."
+  },
+  {
+    "id": "c9_science_ch2_q153",
+    "qNum": 153,
+    "question": "Which toxic heavy metals found in some fertilizers can cause disturbances of the kidneys, lungs, and liver?",
+    "options": [
+      "Hydrogen, helium, neon, and argon",
+      "Sodium, potassium, calcium, and sucrose",
+      "Copper, tin, silica, and lime",
+      "Mercury, lead, cadmium, and uranium"
+    ],
+    "answerIndex": 3,
+    "reason": "Mercury, lead, cadmium, and uranium in fertilizers can cause disturbances of the kidneys, lungs, and liver (p. 58)."
+  },
+  {
+    "id": "c9_science_ch2_q154",
+    "qNum": 154,
+    "question": "Organophosphates and carbamates are types of pesticides that primarily affect which system of the human body?",
+    "options": [
+      "Digestive system",
+      "Muscular system",
+      "Nervous system",
+      "Skeletal system"
+    ],
+    "answerIndex": 2,
+    "reason": "Organophosphates and carbamates are pesticides that affect the nervous system (p. 58)."
+  },
+  {
+    "id": "c9_science_ch2_q155",
+    "qNum": 155,
+    "question": "Besides affecting the nervous system and irritating skin or eyes, what other serious health risks can certain pesticides pose?",
+    "options": [
+      "They convert ozone into oxygen",
+      "Some may be carcinogens (cancer-causing) and others may disrupt the hormone/endocrine system",
+      "They permanently improve eyesight",
+      "They cure bacterial meningitis"
+    ],
+    "answerIndex": 1,
+    "reason": "Some pesticides may be carcinogens and others may affect the hormone or endocrine system (p. 58)."
+  },
+  {
+    "id": "c9_science_ch2_q156",
+    "qNum": 156,
+    "question": "Chlorofluorocarbons (CFCs) were invented in the late 1920s and early 1930s as safer alternatives to which older refrigerants?",
+    "options": [
+      "Sulfur dioxide and ammonia",
+      "Helium and hydrogen",
+      "Carbon dioxide and water",
+      "Ethanol and methanol"
+    ],
+    "answerIndex": 0,
+    "reason": "CFCs were invented in the late 1920s/early 1930s as safe alternatives to sulfur dioxide and ammonia refrigerants (p. 58)."
+  },
+  {
+    "id": "c9_science_ch2_q157",
+    "qNum": 157,
+    "question": "How do released CFCs harm the Earth's upper atmosphere?",
+    "options": [
+      "They freeze all atmospheric water vapour into hail",
+      "They remove all nitrogen from the troposphere",
+      "They increase the thickness of the ozone layer",
+      "They react with ozone, reducing the ozone layer's protective properties against ultraviolet (UV) radiation"
+    ],
+    "answerIndex": 3,
+    "reason": "CFCs react with ozone in the upper atmosphere, reducing protection against UV radiation (p. 59)."
+  },
+  {
+    "id": "c9_science_ch2_q158",
+    "qNum": 158,
+    "question": "Overexposure to ultraviolet (UV) radiation due to ozone depletion can cause:",
+    "options": [
+      "Improved vitamin K synthesis",
+      "Blue-baby syndrome and tooth decay",
+      "Skin cancers and suppression of the body's immune system and skin's natural defenses",
+      "Increased hair growth and lower blood pressure"
+    ],
+    "answerIndex": 2,
+    "reason": "Overexposure to UV radiation causes skin cancers and suppresses the immune system and skin's natural defenses (p. 59)."
+  },
+  {
+    "id": "c9_science_ch2_q159",
+    "qNum": 159,
+    "question": "High levels of Volatile Organic Compounds (VOCs) from household aerosol sprays may contribute to which condition in toddlers?",
+    "options": [
+      "Diabetes",
+      "Asthma",
+      "Rickets",
+      "Smallpox"
+    ],
+    "answerIndex": 1,
+    "reason": "High levels of Volatile Organic Compounds (VOCs) may contribute to asthma in toddlers (p. 60)."
+  },
+  {
+    "id": "c9_science_ch2_q160",
+    "qNum": 160,
+    "question": "What is the biggest health risk posed by toxic chemicals in agricultural fertilizers?",
+    "options": [
+      "When the chemicals seep into groundwater that is later extracted for drinking water",
+      "When fertilizers turn crops into plastic",
+      "When fertilizers cool down the soil",
+      "When fertilizers evaporate into pure helium"
+    ],
+    "answerIndex": 0,
+    "reason": "While fertilizer toxins enter the food chain via vegetables/ cereals, the biggest health risk is seepage into drinking groundwater (p. 57)."
+  },
+  {
+    "id": "c9_science_ch2_q161",
+    "qNum": 161,
+    "question": "Frequent use of household aerosols (air fresheners, polish, deodorants, hair sprays) increases the risk of which symptoms in infants versus adults?",
+    "options": [
+      "No health symptoms in either group",
+      "Skin cancer in infants; blue-baby syndrome in adults",
+      "Broken bones in infants; hair loss in adults",
+      "Diarrhoea and earache in infants; headaches and depression in adults"
+    ],
+    "answerIndex": 3,
+    "reason": "Aerosol products increase risk of diarrhoea and earache in infants, and headaches and depression in adults (p. 60)."
+  },
+  {
+    "id": "c9_science_ch2_q162",
+    "qNum": 162,
+    "question": "Which chemical properties originally made CFCs highly attractive for industrial use?",
+    "options": [
+      "Highly flammable, corrosive, and toxic",
+      "High radioactivity and metallic sheen",
+      "Low toxicity, nonflammable, noncorrosive, nonreactive, with desirable thermal conductivity and boiling point",
+      "Sweet taste and high water solubility"
+    ],
+    "answerIndex": 2,
+    "reason": "CFCs are low in toxicity, nonflammable, noncorrosive, nonreactive, with good thermal conductivity and boiling point (p. 59)."
+  },
+  {
+    "id": "c9_science_ch2_q163",
+    "qNum": 163,
+    "question": "Which group of household appliances historically relied on CFCs?",
+    "options": [
+      "Microscopes, telescopes, and barometers",
+      "Refrigerators, freezers, air conditioners, and dehumidifiers",
+      "Washing machines and sewing machines",
+      "Toasters, electric irons, and gas stoves"
+    ],
+    "answerIndex": 1,
+    "reason": "Refrigerators, freezers, air conditioners, and dehumidifiers started using CFCs (p. 59)."
+  },
+  {
+    "id": "c9_science_ch2_q164",
+    "qNum": 164,
+    "question": "Why do farmers apply fertilizers and pesticides to agricultural fields?",
+    "options": [
+      "Fertilizers re-energize soil with necessary nutrients; pesticides kill pests and insects that could wipe out crops",
+      "Both are used to purify drinking water",
+      "Fertilizers kill insects; pesticides add nitrates to soil",
+      "Both are used only to clean farm machinery"
+    ],
+    "answerIndex": 0,
+    "reason": "Fertilizers add necessary nutrients to soil to boost yield, while pesticides/insecticides kill crop-destroying pests (p. 57)."
+  },
+  {
+    "id": "c9_science_ch2_q165",
+    "qNum": 165,
+    "question": "What practical advantages make aerosol spray products popular in industry and homes?",
+    "options": [
+      "They never release any VOCs into indoor air",
+      "They work without any container pressure",
+      "They are made from pure glass",
+      "They are easy to use, provide a targeted stream that reduces waste, save money, and reach large and small spaces"
+    ],
+    "answerIndex": 3,
+    "reason": "Aerosol sprays are convenient, deliver a targeted stream that reduces waste, save money, and reach both large and small spaces (p. 60)."
+  },
+  {
+    "id": "c9_science_ch2_q166",
+    "qNum": 166,
+    "question": "Which of the following is the defining feature of a chemical change?",
+    "options": [
+      "It always cools the surroundings to 0°C",
+      "It only occurs inside industrial laboratories",
+      "It takes place at the molecular level and produces a new substance that was not there before",
+      "It only changes the shape or size of an object without making a new substance"
+    ],
+    "answerIndex": 2,
+    "reason": "Chemical changes take place at the molecular level and produce a new substance (p. 60)."
+  },
+  {
+    "id": "c9_science_ch2_q167",
+    "qNum": 167,
+    "question": "When organic molecules (made of carbon, hydrogen, and oxygen, such as wood) undergo combustion, what are the reaction products?",
+    "options": [
+      "Sucrose and sodium chloride",
+      "Carbon dioxide and water (as well as heat)",
+      "Oxygen and hydrogen gas",
+      "Iron oxide and nitrogen"
+    ],
+    "answerIndex": 1,
+    "reason": "Combustion of organic molecules always involves O₂ and produces carbon dioxide, water, and heat (p. 61)."
+  },
+  {
+    "id": "c9_science_ch2_q168",
+    "qNum": 168,
+    "question": "Combustion (burning) reactions are almost always exothermic. What does 'exothermic' mean?",
+    "options": [
+      "They give off (release) heat",
+      "They absorb heat and freeze surroundings",
+      "They occur only without oxygen",
+      "They produce no new substances"
+    ],
+    "answerIndex": 0,
+    "reason": "Exothermic means a reaction gives off heat; combustion always involves molecular oxygen (O₂) and releases heat (p. 61)."
+  },
+  {
+    "id": "c9_science_ch2_q169",
+    "qNum": 169,
+    "question": "What chemical product is formed during the rusting of iron?",
+    "options": [
+      "Aluminum oxide",
+      "Sodium silicate",
+      "Hydrated copper carbonate",
+      "Iron oxide"
+    ],
+    "answerIndex": 3,
+    "reason": "During rusting, iron (Fe) combines with atmospheric oxygen (O₂) to produce iron oxide (p. 61)."
+  },
+  {
+    "id": "c9_science_ch2_q170",
+    "qNum": 170,
+    "question": "During cellular respiration, cells 'burn' sugar in the presence of oxygen to produce which energy-storing molecule?",
+    "options": [
+      "Chlorofluorocarbon (CFC)",
+      "Polyethylene terephthalate (PET)",
+      "Adenosine triphosphate (ATP)",
+      "Carboxy methyl cellulose (CMC)"
+    ],
+    "answerIndex": 2,
+    "reason": "Cellular respiration breaks down sugar with O₂ to make adenosine triphosphate (ATP), with CO₂ and water as by-products (p. 62)."
+  },
+  {
+    "id": "c9_science_ch2_q171",
+    "qNum": 171,
+    "question": "What are the two waste by-products of cellular respiration?",
+    "options": [
+      "Oxygen and glucose",
+      "Carbon dioxide and water",
+      "Alcohol and lactic acid",
+      "Nitrogen and methane"
+    ],
+    "answerIndex": 1,
+    "reason": "Cellular respiration produces ATP along with carbon dioxide and water as by-products (p. 62)."
+  },
+  {
+    "id": "c9_science_ch2_q172",
+    "qNum": 172,
+    "question": "Fermentation occurs ONLY in oxygen-free (anaerobic) conditions. What is the key chemical conversion in fermentation?",
+    "options": [
+      "Yeast or bacteria convert sugar or other carbohydrates into either an acid or alcohol",
+      "Iron combines with atmospheric oxygen to form rust",
+      "Water splits into hydrogen and oxygen using electricity",
+      "Plants convert carbon dioxide into oxygen using sunlight"
+    ],
+    "answerIndex": 0,
+    "reason": "Fermentation uses yeast or bacteria under anaerobic conditions to convert sugar/carbohydrates into acid or alcohol (p. 62)."
+  },
+  {
+    "id": "c9_science_ch2_q173",
+    "qNum": 173,
+    "question": "What is the role of bacteria in the chemical change called decomposition?",
+    "options": [
+      "They produce chlorofluorocarbons in soil",
+      "They combine simple gases into synthetic plastics",
+      "They prevent dead organisms from decaying",
+      "They break down complex chemical compounds of dead plants and animals into simpler components to recycle elements in nature"
+    ],
+    "answerIndex": 3,
+    "reason": "Bacteria act as decomposers, breaking complex compounds in dead bodies into simpler compounds for element recycling (p. 63)."
+  },
+  {
+    "id": "c9_science_ch2_q174",
+    "qNum": 174,
+    "question": "Which list consists exclusively of daily-life chemical changes?",
+    "options": [
+      "Melting ice, cutting paper, bending copper wire, and dissolving salt",
+      "Freezing water, crushing glass, rolling aluminium, and baling plastic",
+      "Burning, rusting, respiration, fermentation, and decomposition",
+      "Boiling water, evaporating alcohol, chopping wood, and sorting bottles"
+    ],
+    "answerIndex": 2,
+    "reason": "Burning, rusting, respiration, fermentation, and decomposition are the five daily chemical changes highlighted (pp. 61–63)."
+  },
+  {
+    "id": "c9_science_ch2_q175",
+    "qNum": 175,
+    "question": "What happens to the iron atoms in iron's metallic crystalline matrix when rusting occurs?",
+    "options": [
+      "Iron atoms evaporate into the air",
+      "Oxygen bonds chemically to the iron atoms (which were not chemically bonded to anything before) to create an oxide of iron",
+      "Iron atoms form long hydrocarbon polymers",
+      "Iron atoms turn into copper atoms"
+    ],
+    "answerIndex": 1,
+    "reason": "In rusting, oxygen bonds to iron atoms in the metallic crystalline matrix to create iron oxide (p. 61)."
+  },
+  {
+    "id": "c9_science_ch2_q176",
+    "qNum": 176,
+    "question": "What are the two main steps into which respiration is divided?",
+    "options": [
+      "Breathing (gas exchange in lungs) and cellular respiration (energy release in cells)",
+      "Melting and solidification",
+      "Photosynthesis and transpiration",
+      "Fermentation and decomposition"
+    ],
+    "answerIndex": 0,
+    "reason": "Respiration has two steps: (1) breathing (O₂ into blood, CO₂ out in lungs) and (2) cellular respiration (making ATP) (p. 62)."
+  },
+  {
+    "id": "c9_science_ch2_q177",
+    "qNum": 177,
+    "question": "During the breathing step of respiration, how do gases move between the lungs and blood?",
+    "options": [
+      "Carbon dioxide diffuses into the blood and oxygen diffuses out",
+      "Both oxygen and nitrogen diffuse permanently into bones",
+      "Only water vapour diffuses into the blood",
+      "Oxygen diffuses out of the air in the lungs into the blood, and carbon dioxide diffuses out of the blood into the air in the lungs"
+    ],
+    "answerIndex": 3,
+    "reason": "In the lungs, O₂ diffuses from air into blood, while CO₂ diffuses from blood into air in the lungs (p. 62)."
+  },
+  {
+    "id": "c9_science_ch2_q178",
+    "qNum": 178,
+    "question": "In which common foods does fermentation occur naturally?",
+    "options": [
+      "Silica sand and rock salt",
+      "Glass and aluminium foil",
+      "Dough and curds",
+      "Table salt and pure water"
+    ],
+    "answerIndex": 2,
+    "reason": "Fermentation occurs naturally in foods such as dough and curds (p. 62)."
+  },
+  {
+    "id": "c9_science_ch2_q179",
+    "qNum": 179,
+    "question": "What condition is strictly required for fermentation to take place?",
+    "options": [
+      "Direct ultraviolet radiation",
+      "Oxygen-free (anaerobic) conditions",
+      "High-pressure oxygen gas",
+      "Temperatures above 982°C"
+    ],
+    "answerIndex": 1,
+    "reason": "Fermentation only happens in oxygen-free or anaerobic conditions (p. 62)."
+  },
+  {
+    "id": "c9_science_ch2_q180",
+    "qNum": 180,
+    "question": "What large-scale equipment is used in industries for the production of various fermentation products?",
+    "options": [
+      "Large-scale fermenters",
+      "Solar parabolic cookers",
+      "Mercury bulb thermometers",
+      "Copper fire-refining furnaces"
+    ],
+    "answerIndex": 0,
+    "reason": "Industries use large-scale fermenters to produce various fermentation products (p. 62)."
+  }
+]
