@@ -291,6 +291,12 @@
           "name": "Science",
           "chapters": [
             {
+              "id": "c9_science_ch1",
+              "title": "Unit 1: Introduction and Role of Science",
+              "file": "data/class9/science/ch1.json",
+              "count": 180
+            },
+            {
               "id": "c9_science_ch2",
               "title": "Unit 2: Chemistry and Life",
               "file": "data/class9/science/ch2.json",

@@ -1,0 +1,2342 @@
+[
+  {
+    "id": "c9_science_ch1_q1",
+    "qNum": 1,
+    "question": "Science is originated from a Latin word Scientia, which means to:",
+    "options": [
+      "Know",
+      "Act",
+      "Teach",
+      "Behave"
+    ],
+    "answerIndex": 0,
+    "reason": "Latin 'Scientia' literally means 'to know' (pp. 3, 24, 26)."
+  },
+  {
+    "id": "c9_science_ch1_q2",
+    "qNum": 2,
+    "question": "The scientific method of inquiry is different from other methods of inquiry because it:",
+    "options": [
+      "Requires that hypotheses be tested empirically",
+      "Is limited to experimental research",
+      "Does not require revision and retesting of hypotheses that are not fully supported",
+      "All of the above"
+    ],
+    "answerIndex": 0,
+    "reason": "Scientific inquiry uniquely requires empirical testing of hypotheses through observation and experimentation (pp. 3–4, 26–27)."
+  },
+  {
+    "id": "c9_science_ch1_q3",
+    "qNum": 3,
+    "question": "Science is best defined as an organized form of knowledge obtained through:",
+    "options": [
+      "Mythology and oral tradition",
+      "Guesswork and personal opinion",
+      "Memorization of ancient poetry",
+      "Observation and experimentation"
+    ],
+    "answerIndex": 3,
+    "reason": "Science is systematic, tested knowledge obtained by observation and experimentation and brought under general principles (pp. 3, 24)."
+  },
+  {
+    "id": "c9_science_ch1_q4",
+    "qNum": 4,
+    "question": "Early metallurgists developed the extraction of iron—leading to the Iron Age— primarily through:",
+    "options": [
+      "Computer-simulated chemistry",
+      "Studying ancient Greek manuscripts",
+      "Modern atomic theory",
+      "Trial and error"
+    ],
+    "answerIndex": 3,
+    "reason": "Early metallurgists learned iron extraction by trial and error without understanding the underlying chemistry (p. 2; ETEA DM 2025)."
+  },
+  {
+    "id": "c9_science_ch1_q5",
+    "qNum": 5,
+    "question": "Around 4000 BC, which ancient people tried to explain their observations by suggesting that Earth was the center of the Universe?",
+    "options": [
+      "Mayans",
+      "Romans",
+      "Vikings",
+      "Mesopotamians"
+    ],
+    "answerIndex": 3,
+    "reason": "Around 4000 BC, the Mesopotamians suggested Earth was the center of the Universe with other heavenly bodies moving around it (p. 2)."
+  },
+  {
+    "id": "c9_science_ch1_q6",
+    "qNum": 6,
+    "question": "Before iron was extracted in the Iron Age, which two metals were extracted first to usher in the Bronze Age?",
+    "options": [
+      "Gold and silver",
+      "Aluminum and magnesium",
+      "Copper and tin",
+      "Lead and mercury"
+    ],
+    "answerIndex": 2,
+    "reason": "Copper and tin were extracted before iron, leading to the Bronze Age, and later zinc was extracted (p. 2)."
+  },
+  {
+    "id": "c9_science_ch1_q7",
+    "qNum": 7,
+    "question": "Which sequence correctly represents the core steps of the scientific method?",
+    "options": [
+      "Testing random guesses → discarding data → avoiding prediction",
+      "Collecting data → developing hypotheses → testing hypotheses with experimentation",
+      "Reading literature → memorizing facts → skipping observation",
+      "Accepting an opinion → rejecting experiments → publishing a law"
+    ],
+    "answerIndex": 1,
+    "reason": "The scientific method collects data, develops hypotheses about that data, and tests them by experimentation (p. 4)."
+  },
+  {
+    "id": "c9_science_ch1_q8",
+    "qNum": 8,
+    "question": "Which systematic approach makes science distinct from other branches of knowledge such as history and literature?",
+    "options": [
+      "Dependence on ancient legends",
+      "Use of the scientific method of study",
+      "Reliance on subjective storytelling",
+      "Avoidance of general principles"
+    ],
+    "answerIndex": 1,
+    "reason": "Using the systematic, practical scientific method distinguishes science from history, literature, etc. (pp. 3–4)."
+  },
+  {
+    "id": "c9_science_ch1_q9",
+    "qNum": 9,
+    "question": "The word 'Science' comes from which ancient language?",
+    "options": [
+      "Greek",
+      "Arabic",
+      "Sanskrit",
+      "Latin"
+    ],
+    "answerIndex": 3,
+    "reason": "Science originates from the Latin word 'Scientia' meaning 'to know' (pp. 3, 24)."
+  },
+  {
+    "id": "c9_science_ch1_q10",
+    "qNum": 10,
+    "question": "Which statement is NOT true about the scientific method of inquiry?",
+    "options": [
+      "It develops testable hypotheses to explain data",
+      "It tests hypotheses empirically against the natural world",
+      "It forbids revising hypotheses that fail experimental tests",
+      "It collects observational or experimental data"
+    ],
+    "answerIndex": 2,
+    "reason": "Scientific hypotheses MUST be revised and retested when not supported by evidence (pp. 4, 26–27)."
+  },
+  {
+    "id": "c9_science_ch1_q11",
+    "qNum": 11,
+    "question": "Which combination of qualities best characterizes scientific knowledge?",
+    "options": [
+      "Fixed forever without observation or prediction",
+      "Systematic, tested, and brought under general principles",
+      "Unorganized, untested, and purely speculative",
+      "Secretive, unrepeatable, and purely philosophical"
+    ],
+    "answerIndex": 1,
+    "reason": "Science is systematic, tested knowledge brought under general principles (pp. 3, 24)."
+  },
+  {
+    "id": "c9_science_ch1_q12",
+    "qNum": 12,
+    "question": "According to early metallurgy history, which metal was extracted AFTER copper and tin (Bronze Age) alongside early metallurgical developments?",
+    "options": [
+      "Zinc",
+      "Uranium",
+      "Titanium",
+      "Platinum"
+    ],
+    "answerIndex": 0,
+    "reason": "Copper and tin led to the Bronze Age, and later zinc was extracted (p. 2)."
+  },
+  {
+    "id": "c9_science_ch1_q13",
+    "qNum": 13,
+    "question": "Humankind has always been inquisitive, trying to link observation with which of the following?",
+    "options": [
+      "Artistic taste",
+      "Political power",
+      "Superstition",
+      "Prediction"
+    ],
+    "answerIndex": 3,
+    "reason": "Humans try to understand why things behave a certain way and link observation with prediction (pp. 2, 24)."
+  },
+  {
+    "id": "c9_science_ch1_q14",
+    "qNum": 14,
+    "question": "Early metallurgical discoveries like extracting bronze and iron provide clear evidence that:",
+    "options": [
+      "Chemistry existed only after computers were invented",
+      "Early humans never used observation or experiments",
+      "Science and a scientific attitude are part of human nature",
+      "Science began only in the 20th century"
+    ],
+    "answerIndex": 2,
+    "reason": "Early tool-making and metallurgy prove that science and scientific attitude are part of human nature (p. 3)."
+  },
+  {
+    "id": "c9_science_ch1_q15",
+    "qNum": 15,
+    "question": "The extraction of iron from its ore—which gave rise to the Iron Age—is fundamentally what type of process?",
+    "options": [
+      "A purely astronomical process",
+      "A chemical process",
+      "A biological fermentation process",
+      "A magnetic sorting process"
+    ],
+    "answerIndex": 1,
+    "reason": "The extraction of iron is a chemical process learned by early metallurgists via trial and error (p. 2)."
+  },
+  {
+    "id": "c9_science_ch1_q16",
+    "qNum": 16,
+    "question": "Which two modern biological techniques play prominent roles in increasing crop yield by producing disease- and drought-resistant varieties?",
+    "options": [
+      "Tissue culture and genetic engineering",
+      "X-rays and sonography",
+      "Pacemakers and bypass grafting",
+      "Distillation and sublimation"
+    ],
+    "answerIndex": 0,
+    "reason": "Tissue culture and genetic engineering produce disease- and drought-resistant high-yield crop varieties (p. 5)."
+  },
+  {
+    "id": "c9_science_ch1_q17",
+    "qNum": 17,
+    "question": "Which fundamental human feature has led humankind to wonder, ponder, and then learn?",
+    "options": [
+      "Habitual routine",
+      "Indifference",
+      "Fear of change",
+      "Curiosity"
+    ],
+    "answerIndex": 3,
+    "reason": "Curiosity is a fundamental human feature that drives humans to wonder, ponder, learn, and solve problems (pp. 4, 24)."
+  },
+  {
+    "id": "c9_science_ch1_q18",
+    "qNum": 18,
+    "question": "Over approximately how many recent centuries has modern scientific knowledge been accumulated to transform human life through technology?",
+    "options": [
+      "The last ten millennia",
+      "Only the last decade",
+      "The last three centuries",
+      "The first century AD"
+    ],
+    "answerIndex": 2,
+    "reason": "Scientific knowledge has been accumulated over the last three centuries, transforming lives dramatically in the past 100 years (p. 4)."
+  },
+  {
+    "id": "c9_science_ch1_q19",
+    "qNum": 19,
+    "question": "Which group of modern agricultural machines has helped farmers achieve maximum crop production?",
+    "options": [
+      "Lasers, pacemakers, and biopsy needles",
+      "Tractors, scrapers, harvesters, and tube wells",
+      "Microscopes, retorts, and crucibles",
+      "Telescopes, barometers, and clocks"
+    ],
+    "answerIndex": 1,
+    "reason": "Modern machines like tractors, scrapers, harvesters, and tube wells have revolutionized agriculture (p. 5)."
+  },
+  {
+    "id": "c9_science_ch1_q20",
+    "qNum": 20,
+    "question": "Modern agricultural technology has helped reclaim vast areas of farmland by overcoming which twin deadly menace?",
+    "options": [
+      "Waterlogging and salinity",
+      "Solar flares and acid fog",
+      "Earthquakes and volcanic ash",
+      "Glaciation and frostbite"
+    ],
+    "answerIndex": 0,
+    "reason": "Modern technology has helped overcome waterlogging and salinity to reclaim vast land for agriculture (p. 5)."
+  },
+  {
+    "id": "c9_science_ch1_q21",
+    "qNum": 21,
+    "question": "Telecommunication across thousands of kilometers has been greatly facilitated by the use of:",
+    "options": [
+      "Bronze Age metal tools",
+      "Hand-carried couriers",
+      "Simple magnetic compasses",
+      "Inter-continental satellite systems"
+    ],
+    "answerIndex": 3,
+    "reason": "Inter-continental satellite systems and the Internet have revolutionized global communication (p. 8)."
+  },
+  {
+    "id": "c9_science_ch1_q22",
+    "qNum": 22,
+    "question": "A rising human population created an urgent demand in agriculture for:",
+    "options": [
+      "Abandoning all farm machinery",
+      "Reducing irrigation and land reclamation",
+      "Higher-yield and pest-resistant crops",
+      "Lower-yield heirloom seeds only"
+    ],
+    "answerIndex": 2,
+    "reason": "Population rise demanded higher-yield and pest-resistant crops, improving both food quality and quantity (p. 4)."
+  },
+  {
+    "id": "c9_science_ch1_q23",
+    "qNum": 23,
+    "question": "All of the following are examples of modern technology improving agriculture EXCEPT:",
+    "options": [
+      "Producing drought-resistant crops via genetic engineering",
+      "Using laser beams to kill cancer cells",
+      "Reclaiming waterlogged and saline soil",
+      "Using tractors, harvesters, and tube wells"
+    ],
+    "answerIndex": 1,
+    "reason": "Laser treatment of cancer cells is a medical technology, not an agricultural one (pp. 5, 7)."
+  },
+  {
+    "id": "c9_science_ch1_q24",
+    "qNum": 24,
+    "question": "Human characteristics are described as falling into three origins: innate, formed through experiences, and developed through:",
+    "options": [
+      "Wisdom and understanding",
+      "Random genetic drift only",
+      "Climate and altitude alone",
+      "Economic wealth"
+    ],
+    "answerIndex": 0,
+    "reason": "Human characteristics are innate, formed through experiences, or developed through wisdom and understanding (p. 4)."
+  },
+  {
+    "id": "c9_science_ch1_q25",
+    "qNum": 25,
+    "question": "Practical application of accumulated scientific knowledge to solve human needs is called:",
+    "options": [
+      "Astrology",
+      "Philosophy",
+      "Mythology",
+      "Technology"
+    ],
+    "answerIndex": 3,
+    "reason": "Practical application of scientific knowledge takes the form of technology (p. 4)."
+  },
+  {
+    "id": "c9_science_ch1_q26",
+    "qNum": 26,
+    "question": "Although modern science is of relatively recent origin, it transformed human life more rapidly in the past:",
+    "options": [
+      "Five hundred years than in the 20th century",
+      "Ten years than in the past century",
+      "One hundred years than in thousands of years earlier",
+      "Five thousand years than in the last century"
+    ],
+    "answerIndex": 2,
+    "reason": "Modern science transformed our lives more in the past 100 years than in thousands of years earlier (p. 4)."
+  },
+  {
+    "id": "c9_science_ch1_q27",
+    "qNum": 27,
+    "question": "Why have alternate forms of energy resources been actively identified by scientists?",
+    "options": [
+      "Because fossil fuels are infinitely renewable",
+      "Keeping in view the limitations posed by fossil fuels",
+      "Because electricity is no longer needed",
+      "To stop all land and air travel"
+    ],
+    "answerIndex": 1,
+    "reason": "Alternate energy resources have been identified because of the limitations posed by finite fossil fuels (p. 8)."
+  },
+  {
+    "id": "c9_science_ch1_q28",
+    "qNum": 28,
+    "question": "Which technology has revolutionized daily life and global information sharing alongside satellite telecommunication?",
+    "options": [
+      "The Internet",
+      "The sundial",
+      "The wooden waterwheel",
+      "The Iron Age plow"
+    ],
+    "answerIndex": 0,
+    "reason": "The Internet has revolutionized our life, and rapid land and air traveling has become possible (p. 8)."
+  },
+  {
+    "id": "c9_science_ch1_q29",
+    "qNum": 29,
+    "question": "Modern technology has transformed agriculture from a subsistence struggle into:",
+    "options": [
+      "A process requiring no water or land",
+      "An obsolete sector replaced by mining",
+      "A purely theoretical field",
+      "A profitable business with maximum production"
+    ],
+    "answerIndex": 3,
+    "reason": "Modern technology has made agriculture a profitable business with maximum production (p. 5)."
+  },
+  {
+    "id": "c9_science_ch1_q30",
+    "qNum": 30,
+    "question": "Ultimately, human curiosity leading to problem identification and scientific solutions has made human life:",
+    "options": [
+      "Less secure and isolated from other communities",
+      "Free of all natural laws",
+      "Comfortable, healthy, and more secure with rising living standards",
+      "Unchanged since ancient Mesopotamia"
+    ],
+    "answerIndex": 2,
+    "reason": "Science and technology have made life comfortable, healthy, and more secure, raising living standards (pp. 8, 24)."
+  },
+  {
+    "id": "c9_science_ch1_q31",
+    "qNum": 31,
+    "question": "_______________ is a medical test involving the removal of cells or tissues for examination.",
+    "options": [
+      "Sonography",
+      "X-rays",
+      "Biopsy",
+      "M.R.I"
+    ],
+    "answerIndex": 2,
+    "reason": "A biopsy removes a small sample of cells or tissues (e.g., via a biopsy needle) for medical examination (pp. 7, 27; ETEA CT 2025)."
+  },
+  {
+    "id": "c9_science_ch1_q32",
+    "qNum": 32,
+    "question": "Which medical imaging technique (ultrasound) is effectively used to monitor the development of a fetus inside the mother's body?",
+    "options": [
+      "Sonography",
+      "Bypass grafting",
+      "Biopsy",
+      "Pacemaker"
+    ],
+    "answerIndex": 0,
+    "reason": "Sonography (ultrasound) is an effective diagnostic method for monitoring fetal development (p. 6)."
+  },
+  {
+    "id": "c9_science_ch1_q33",
+    "qNum": 33,
+    "question": "In which year did the World Health Organization (WHO) launch its worldwide campaign to eradicate smallpox?",
+    "options": [
+      "1977",
+      "1980",
+      "1950",
+      "1967"
+    ],
+    "answerIndex": 3,
+    "reason": "WHO started the worldwide smallpox eradication campaign in 1967 and accomplished it in 10 years (p. 6)."
+  },
+  {
+    "id": "c9_science_ch1_q34",
+    "qNum": 34,
+    "question": "In which country and year did the last natural case of smallpox occur?",
+    "options": [
+      "Pakistan in 1967",
+      "Egypt in 1970",
+      "Somalia in 1977",
+      "Kenya in 1980"
+    ],
+    "answerIndex": 2,
+    "reason": "The last case of smallpox occurred in Somalia in 1977 (p. 6)."
+  },
+  {
+    "id": "c9_science_ch1_q35",
+    "qNum": 35,
+    "question": "On what exact date did the World Health Assembly declare the world free of smallpox?",
+    "options": [
+      "October 10, 1977",
+      "May 8, 1980",
+      "May 28, 1998",
+      "April 7, 1967"
+    ],
+    "answerIndex": 1,
+    "reason": "On May 8, 1980, the World Health Assembly declared the world free of smallpox (p. 6)."
+  },
+  {
+    "id": "c9_science_ch1_q36",
+    "qNum": 36,
+    "question": "Laser technology in modern medicine is used to kill cancer cells and is applied in microsurgery such as:",
+    "options": [
+      "Treatment of the retina",
+      "Extracting iron from ore",
+      "Reclaiming saline farmland",
+      "Launching communication satellites"
+    ],
+    "answerIndex": 0,
+    "reason": "Laser technology kills cancer cells and is used in microsurgery, including retinal treatment (p. 7)."
+  },
+  {
+    "id": "c9_science_ch1_q37",
+    "qNum": 37,
+    "question": "Which trio of modern medical interventions is specifically helpful to heart patients?",
+    "options": [
+      "Sonography, X-rays, and vaccination alone",
+      "Distillation, sublimation, and crystallization",
+      "Biopsy needles, tissue culture, and tube wells",
+      "Repair of heart valves, bypass grafting, and pacemakers"
+    ],
+    "answerIndex": 3,
+    "reason": "Repair of heart valves, bypass grafting, and pacemakers are major life-saving aids for heart patients (p. 7)."
+  },
+  {
+    "id": "c9_science_ch1_q38",
+    "qNum": 38,
+    "question": "When a doctor removes a small slender core of tissue from the liver using a needle to examine it under a microscope, the procedure is called:",
+    "options": [
+      "Vaccination",
+      "Sonography",
+      "Biopsy",
+      "Radiotherapy"
+    ],
+    "answerIndex": 2,
+    "reason": "A biopsy uses a biopsy needle to remove a slender core of tissue (such as liver tissue) for examination (p. 7)."
+  },
+  {
+    "id": "c9_science_ch1_q39",
+    "qNum": 39,
+    "question": "Which group of organs can now commonly be transplanted to save or improve patients' lives?",
+    "options": [
+      "Brain, spinal cord, and skeleton",
+      "Eye, heart, kidneys, and lungs",
+      "Hair, nails, and teeth only",
+      "Stomach, trachea, and ribs only"
+    ],
+    "answerIndex": 1,
+    "reason": "Transplantation of eye, heart, kidneys, and lungs is now a common feature of modern medicine (p. 7)."
+  },
+  {
+    "id": "c9_science_ch1_q40",
+    "qNum": 40,
+    "question": "How many years did the WHO worldwide smallpox eradication campaign take from its launch in 1967 to the last case in 1977?",
+    "options": [
+      "10 years",
+      "25 years",
+      "50 years",
+      "3 years"
+    ],
+    "answerIndex": 0,
+    "reason": "The WHO campaign started in 1967 and accomplished eradication in 10 years via massive vaccination (p. 6)."
+  },
+  {
+    "id": "c9_science_ch1_q41",
+    "qNum": 41,
+    "question": "Which set of historically fatal epidemic ('killer') diseases has been brought under control with vaccines and drugs?",
+    "options": [
+      "Rusting, corrosion, and erosion",
+      "Salinity, waterlogging, and drought",
+      "Myopia, color blindness, and fractures",
+      "Plague, cholera, typhoid, polio, and pneumonia"
+    ],
+    "answerIndex": 3,
+    "reason": "Plague, cholera, typhoid, polio, and pneumonia were killer epidemics now controlled by vaccines and drugs (p. 6)."
+  },
+  {
+    "id": "c9_science_ch1_q42",
+    "qNum": 42,
+    "question": "Why is accurate diagnosis of a disease considered essential in modern medicine?",
+    "options": [
+      "It replaces the need for all medicines",
+      "It prevents any future vaccination",
+      "It is very important for proper treatment",
+      "It eliminates the human immune system"
+    ],
+    "answerIndex": 2,
+    "reason": "Proper diagnosis using tools like X-rays, sonography, and biopsy is vital for proper treatment (p. 6)."
+  },
+  {
+    "id": "c9_science_ch1_q43",
+    "qNum": 43,
+    "question": "What is considered a major step toward the development of a healthy future against fatal diseases?",
+    "options": [
+      "Relying only on trial-and-error metallurgy",
+      "Vaccination against various diseases",
+      "Stopping medical research",
+      "Avoiding all diagnostic tests"
+    ],
+    "answerIndex": 1,
+    "reason": "Vaccination against various diseases is a major step toward a healthy future (p. 7)."
+  },
+  {
+    "id": "c9_science_ch1_q44",
+    "qNum": 44,
+    "question": "Which of the following is NOT listed as a diagnostic tool for identifying diseases?",
+    "options": [
+      "Pacemaker",
+      "Biopsy",
+      "X-rays",
+      "Sonography"
+    ],
+    "answerIndex": 0,
+    "reason": "X-rays, sonography, and biopsy are diagnostic tools; a pacemaker is a therapeutic device for heart patients (pp. 6– 7)."
+  },
+  {
+    "id": "c9_science_ch1_q45",
+    "qNum": 45,
+    "question": "The worldwide eradication of smallpox was primarily achieved through:",
+    "options": [
+      "Laser microsurgery",
+      "Organ transplantation",
+      "Antibiotic crop spraying",
+      "Massive vaccination efforts"
+    ],
+    "answerIndex": 3,
+    "reason": "WHO achieved smallpox eradication in 10 years due to massive vaccination efforts (p. 6)."
+  },
+  {
+    "id": "c9_science_ch1_q46",
+    "qNum": 46,
+    "question": "The Muslim period of science ranges from",
+    "options": [
+      "1st to 6th century A.D",
+      "7th to 13th century A.D",
+      "14th to 16th century A.D",
+      "17th to 20th century A.D"
+    ],
+    "answerIndex": 1,
+    "reason": "Muslim scientists contributed immensely especially between the 7th and 13th centuries AD (pp. 8, 16, 26)."
+  },
+  {
+    "id": "c9_science_ch1_q47",
+    "qNum": 47,
+    "question": "Al-Havi was the name of book written by:",
+    "options": [
+      "Jabir-bin-Hayyan",
+      "Bu-Ali-Sina",
+      "Al-Bairuni",
+      "Al-Razi"
+    ],
+    "answerIndex": 3,
+    "reason": "Muhammad bin Zakriya Al-Razi authored Al-Hawi (Al-Havi), the largest medical encyclopedia of its time (pp. 9, 26)."
+  },
+  {
+    "id": "c9_science_ch1_q48",
+    "qNum": 48,
+    "question": "Which Muslim scientist is considered the 'Father of Chemistry' and established his own laboratory?",
+    "options": [
+      "Al-Bairuni",
+      "Jaber bin Hayyan",
+      "Ibn-ul-Haitham",
+      "Bu-Ali-Sina"
+    ],
+    "answerIndex": 1,
+    "reason": "Jaber bin Hayyan (722–817 AD) established his own laboratory and is regarded as the Father of Chemistry (p. 8)."
+  },
+  {
+    "id": "c9_science_ch1_q49",
+    "qNum": 49,
+    "question": "Which three mineral acids were invented by Jaber bin Hayyan?",
+    "options": [
+      "Carbonic acid, boric acid, and phosphoric acid",
+      "Formic acid, malic acid, and tartaric acid",
+      "Sulfuric acid, nitric acid, and hydrochloric acid",
+      "Citric acid, lactic acid, and acetic acid"
+    ],
+    "answerIndex": 2,
+    "reason": "Jaber bin Hayyan invented sulfuric acid, nitric acid, hydrochloric acid, and several other compounds (p. 8)."
+  },
+  {
+    "id": "c9_science_ch1_q50",
+    "qNum": 50,
+    "question": "Which set of four laboratory separation techniques is credited to Jaber bin Hayyan?",
+    "options": [
+      "Reflection, refraction, dispersion, and diffraction",
+      "Biopsy, sonography, X-rays, and laser surgery",
+      "Crystallization, distillation, sublimation, and evaporation",
+      "Tissue culture, cloning, grafting, and vaccination"
+    ],
+    "answerIndex": 2,
+    "reason": "Jaber bin Hayyan contributed crystallization, distillation, sublimation, and evaporation to chemistry (p. 9)."
+  },
+  {
+    "id": "c9_science_ch1_q51",
+    "qNum": 51,
+    "question": "What was a landmark feature of Al-Hawi, the medical encyclopedia composed by Muhammad bin Zakriya Al-Razi?",
+    "options": [
+      "It contained only astronomical tables for solar and lunar motions",
+      "It was the largest medical encyclopedia of its time, combining important Greek and Arab medical knowledge",
+      "It was the first textbook solely on optics and lenses",
+      "It dealt exclusively with mineral acids and metallurgy"
+    ],
+    "answerIndex": 1,
+    "reason": "Al-Hawi was the largest medical encyclopedia till that time, containing all important Greek and Arab sources (p. 9; ETEA CT 2025)."
+  },
+  {
+    "id": "c9_science_ch1_q52",
+    "qNum": 52,
+    "question": "Muhammad bin Zakriya Al-Razi was the first physician to describe the details of which two diseases and the first to use which substance for anesthesia?",
+    "options": [
+      "Smallpox and measles; opium for anesthesia",
+      "Polio and typhoid; ether for anesthesia",
+      "Pneumonia and plague; alcohol for anesthesia",
+      "Meningitis and cholera; chloroform for anesthesia"
+    ],
+    "answerIndex": 0,
+    "reason": "Al-Razi first detailed smallpox and measles and was the first man to use opium for anesthesia (p. 10)."
+  },
+  {
+    "id": "c9_science_ch1_q53",
+    "qNum": 53,
+    "question": "Before learning medicine, Muhammad bin Zakriya Al-Razi studied which three subjects?",
+    "options": [
+      "Astronomy, geography, and navigation",
+      "Geology, botany, and oceanography",
+      "Calculus, fiber optics, and electronics",
+      "Philosophy, alchemy, and music"
+    ],
+    "answerIndex": 3,
+    "reason": "Before learning medicine, Al-Razi studied philosophy, alchemy, and music (p. 9; note ETEA DM 2025 key variance logged )."
+  },
+  {
+    "id": "c9_science_ch1_q54",
+    "qNum": 54,
+    "question": "Jaber bin Hayyan lived during which life span?",
+    "options": [
+      "865–930 AD",
+      "965–1039 AD",
+      "722–817 AD",
+      "980–1037 AD"
+    ],
+    "answerIndex": 2,
+    "reason": "Jaber bin Hayyan lived from 722 to 817 AD (p. 8)."
+  },
+  {
+    "id": "c9_science_ch1_q55",
+    "qNum": 55,
+    "question": "Besides Al-Hawi, which other major medical book describing diseases, symptoms, and treatments was written by Al-Razi?",
+    "options": [
+      "Kitab-ul-Hind",
+      "Kitab al-Mansuri fil-tibb",
+      "Al-Shifa",
+      "Kitab-Al-Manazir"
+    ],
+    "answerIndex": 1,
+    "reason": "Al-Razi also authored Kitab al-Mansuri fil-tibb on diseases, their symptoms, and treatment (p. 10)."
+  },
+  {
+    "id": "c9_science_ch1_q56",
+    "qNum": 56,
+    "question": "Ten centuries before English chemist John Dalton (1766–1844), Jaber bin Hayyan defined chemical reactions as:",
+    "options": [
+      "The union of elements together in tiny invisible particles without losing their character",
+      "The heating of metals without any change in composition",
+      "The complete destruction of all matter into empty space",
+      "The conversion of water into pure gold by magic"
+    ],
+    "answerIndex": 0,
+    "reason": "Jaber bin Hayyan defined chemical reactions as the union of elements in particles too small for the naked eye without loss of character (p. 9)."
+  },
+  {
+    "id": "c9_science_ch1_q57",
+    "qNum": 57,
+    "question": "What was the life span of Muhammad bin Zakriya Al-Razi?",
+    "options": [
+      "722–817 AD",
+      "973–1048 AD",
+      "980–1037 AD",
+      "865–930 AD"
+    ],
+    "answerIndex": 3,
+    "reason": "Muhammad bin Zakriya Al-Razi lived from 865 to 930 AD (p. 9)."
+  },
+  {
+    "id": "c9_science_ch1_q58",
+    "qNum": 58,
+    "question": "Al-Razi's medical books were widely translated into which three European languages?",
+    "options": [
+      "Greek, Italian, and Dutch",
+      "Portuguese, Polish, and Swedish",
+      "Latin, French, and English",
+      "German, Russian, and Spanish"
+    ],
+    "answerIndex": 2,
+    "reason": "Al-Razi's books were translated into Latin, French, and English (p. 10)."
+  },
+  {
+    "id": "c9_science_ch1_q59",
+    "qNum": 59,
+    "question": "At an early age, Muhammad bin Zakriya Al-Razi gained eminence as an expert in:",
+    "options": [
+      "Nuclear physics and lasers",
+      "Medicine and alchemy",
+      "Optics and astronomy",
+      "Geography and geology"
+    ],
+    "answerIndex": 1,
+    "reason": "Al-Razi gained early eminence in medicine and alchemy, attracting patients and students across Asia (p. 9)."
+  },
+  {
+    "id": "c9_science_ch1_q60",
+    "qNum": 60,
+    "question": "Which of the following is NOT attributed to Jaber bin Hayyan?",
+    "options": [
+      "Describing meningitis and heart valves",
+      "Inventing sulfuric, nitric, and hydrochloric acids",
+      "Developing distillation and sublimation techniques",
+      "Establishing his own chemistry laboratory"
+    ],
+    "answerIndex": 0,
+    "reason": "Meningitis and heart valves were described by Bu-Ali-Sina (Ibn Sina), not Jaber bin Hayyan (pp. 8–9, 12)."
+  },
+  {
+    "id": "c9_science_ch1_q61",
+    "qNum": 61,
+    "question": "\"Qanoon-al-Masoodi Fil Hayat wan-Najoom\" was written by",
+    "options": [
+      "Jabir-bin-Hayyan",
+      "Bu- Ali-Sina",
+      "Al-Bairuni",
+      "Al-Razi"
+    ],
+    "answerIndex": 2,
+    "reason": "Al-Bairuni wrote Qanoon-al-Masoodi Fil Hayat wan-Najoom on astronomy and solar/lunar motions (pp. 10, 27)."
+  },
+  {
+    "id": "c9_science_ch1_q62",
+    "qNum": 62,
+    "question": "\"Al– Qanoon Fil-Tib\" was written by",
+    "options": [
+      "Jabir-bin-Hayyan",
+      "Bu-Ali-Sina",
+      "Al-Bairuni",
+      "Al-Razi"
+    ],
+    "answerIndex": 1,
+    "reason": "Bu-Ali-Sina wrote Al-Qanoon Fil-Tib, prescribed in European medical institutes till the 17th century (pp. 11, 27)."
+  },
+  {
+    "id": "c9_science_ch1_q63",
+    "qNum": 63,
+    "question": "Who was the first physician to describe meningitis?",
+    "options": [
+      "Jabir-bin-Hayyan",
+      "Bu-Ali-Sina",
+      "Al-Bairuni",
+      "Al-Razi"
+    ],
+    "answerIndex": 1,
+    "reason": "Ibn Sina (Bu-Ali-Sina) was the first physician to describe meningitis, eye parts, and heart valves (pp. 12, 27)."
+  },
+  {
+    "id": "c9_science_ch1_q64",
+    "qNum": 64,
+    "question": "Who is considered the 'Father of Optics' for giving basic principles of reflection, refraction, lenses, and the working of the eye?",
+    "options": [
+      "Jaber bin Hayyan",
+      "Al-Razi",
+      "Al-Bairuni",
+      "Ibn-ul-Haitham"
+    ],
+    "answerIndex": 3,
+    "reason": "Ibn-ul-Haitham (965–1039 AD) gave basic principles of reflection, refraction, lenses, and eye function, earning the title Father of Optics (p. 10)."
+  },
+  {
+    "id": "c9_science_ch1_q65",
+    "qNum": 65,
+    "question": "Ibn-ul-Haitham's famous optics book, which was translated into Latin, is titled:",
+    "options": [
+      "Al-Shifa",
+      "Kitab-ul-Hind",
+      "Al-Hawi",
+      "Kitab-Al-Manazir"
+    ],
+    "answerIndex": 3,
+    "reason": "Ibn-ul-Haitham wrote Kitab-Al-Manazir, which was translated into Latin (p. 10)."
+  },
+  {
+    "id": "c9_science_ch1_q66",
+    "qNum": 66,
+    "question": "What was Al-Bairuni's major geodetic contribution, and in which district of Pakistan was his observatory located?",
+    "options": [
+      "Inventing the telescope; District Peshawar",
+      "Discovering uranium enrichment; District Chaghi",
+      "Determining the diameter of Earth; District Jhelum",
+      "Mapping Mars; District Rawalpindi"
+    ],
+    "answerIndex": 2,
+    "reason": "Al-Bairuni determined the diameter of Earth, and his observatory was in District Jhelum of Pakistan (p. 11)."
+  },
+  {
+    "id": "c9_science_ch1_q67",
+    "qNum": 67,
+    "question": "After travelling through the subcontinent, Al-Bairuni recorded his observations in which famous book?",
+    "options": [
+      "Al-Qanoon Fil-Tib",
+      "Kitab-ul-Hind",
+      "Kitab al-Mansuri",
+      "Kitab-Al-Manazir"
+    ],
+    "answerIndex": 1,
+    "reason": "Al-Bairuni recorded his observations of the subcontinent in Kitab-ul-Hind (p. 10)."
+  },
+  {
+    "id": "c9_science_ch1_q68",
+    "qNum": 68,
+    "question": "Until which century was Bu-Ali-Sina's medical masterpiece 'Al-Qanoon Fil-Tib' prescribed as a textbook in European medical institutes?",
+    "options": [
+      "17th century",
+      "20th century",
+      "13th century",
+      "11th century"
+    ],
+    "answerIndex": 0,
+    "reason": "Al-Qanoon Fil-Tib was prescribed as a textbook in European medical institutes until the 17th century (p. 11)."
+  },
+  {
+    "id": "c9_science_ch1_q69",
+    "qNum": 69,
+    "question": "In his famous book 'Qanoon-al-Masoodi Fil Hayat wan-Najoom', Al-Bairuni primarily discussed:",
+    "options": [
+      "Smallpox, measles, and opium anesthesia",
+      "Mineral acids, distillation, and crystallization",
+      "Heart valves, meningitis, and muscle pain",
+      "Astronomy, solar motions, and lunar motions"
+    ],
+    "answerIndex": 3,
+    "reason": "Qanoon-al-Masoodi Fil Hayat wan-Najoom deals with astronomy and solar and lunar motions (p. 10)."
+  },
+  {
+    "id": "c9_science_ch1_q70",
+    "qNum": 70,
+    "question": "In addition to Al-Qanoon Fil-Tib, Bu-Ali-Sina contributed to physics, chemistry, arithmetic, biology, and even music in which famous book?",
+    "options": [
+      "Kitab-ul-Hind",
+      "Kitab-Al-Manazir",
+      "Al-Shifa",
+      "Al-Hawi"
+    ],
+    "answerIndex": 2,
+    "reason": "In Al-Shifa, Bu-Ali-Sina made contributions to physics, chemistry, arithmetic, biology, and music (p. 11)."
+  },
+  {
+    "id": "c9_science_ch1_q71",
+    "qNum": 71,
+    "question": "Meningitis—first described by Ibn Sina—is a bacterial infection of the:",
+    "options": [
+      "Air sacs inside the lungs",
+      "Membranes (meninges) covering the brain and spinal cord",
+      "Valves inside the human heart",
+      "Retina and lens of the human eye"
+    ],
+    "answerIndex": 1,
+    "reason": "Meningitis is a bacterial infection of the membranes (meninges) covering the brain and spinal cord (p. 12)."
+  },
+  {
+    "id": "c9_science_ch1_q72",
+    "qNum": 72,
+    "question": "Approximately how many books did Al-Bairuni write on various topics, and how many did Bu-Ali-Sina write?",
+    "options": [
+      "Al-Bairuni: more than 150 books; Bu-Ali-Sina: more than 100 books",
+      "Al-Bairuni: 15 books; Bu-Ali-Sina: 10 books",
+      "Al-Bairuni: 50 books; Bu-Ali-Sina: 250 books",
+      "Both wrote exactly 25 books"
+    ],
+    "answerIndex": 0,
+    "reason": "Al-Bairuni wrote more than 150 books (p. 10) and Bu-Ali-Sina wrote more than 100 books (p. 11)."
+  },
+  {
+    "id": "c9_science_ch1_q73",
+    "qNum": 73,
+    "question": "Besides meningitis, parts of the eye, and heart valves, what did Ibn Sina discover about muscle pain?",
+    "options": [
+      "That muscle pain is caused only by blood clotting",
+      "That opium permanently eliminates nerve cells",
+      "That bones generate all muscle pain directly",
+      "That nerves are responsible for perceived muscle pain"
+    ],
+    "answerIndex": 3,
+    "reason": "Ibn Sina found that nerves are responsible for perceived muscle pain (p. 12)."
+  },
+  {
+    "id": "c9_science_ch1_q74",
+    "qNum": 74,
+    "question": "Which life spans correctly match Ibn-ul-Haitham, Al-Bairuni, and Bu-Ali-Sina?",
+    "options": [
+      "Ibn-ul-Haitham (980–1037 AD), Al-Bairuni (965– 1039 AD), Bu-Ali-Sina (722–817 AD)",
+      "Ibn-ul-Haitham (722–817 AD), Al-Bairuni (865–930 AD), Bu-Ali-Sina (1766–1844 AD)",
+      "Ibn-ul-Haitham (965–1039 AD), Al-Bairuni (973– 1048 AD), Bu-Ali-Sina (980–1037 AD)",
+      "Ibn-ul-Haitham (600–300 BC), Al-Bairuni (1700– 1900 AD), Bu-Ali-Sina (1926–1996 AD)"
+    ],
+    "answerIndex": 2,
+    "reason": "Dates per pp. 10–11: Ibn-ul-Haitham 965–1039 AD, Al-Bairuni 973–1048 AD, Bu-Ali-Sina 980–1037 AD."
+  },
+  {
+    "id": "c9_science_ch1_q75",
+    "qNum": 75,
+    "question": "Al-Bairuni was a renowned scholar in which four major fields?",
+    "options": [
+      "Surgery, dentistry, pharmacy, and nursing",
+      "Physics, mathematics, geography, and astronomy",
+      "Botany, zoology, genetics, and microbiology",
+      "Metallurgy, ceramics, textiles, and architecture"
+    ],
+    "answerIndex": 1,
+    "reason": "Al-Bairuni was a great scholar of physics, mathematics, geography, and astronomy (p. 10)."
+  },
+  {
+    "id": "c9_science_ch1_q76",
+    "qNum": 76,
+    "question": "What was the most important approach of Muslim Scientists for solving scientific problems?",
+    "options": [
+      "Practical and experimentation approach",
+      "Theoretical approach",
+      "Philosophical approach",
+      "None of these."
+    ],
+    "answerIndex": 0,
+    "reason": "The most important contribution of Muslim scientists was their practical and experimental approach (pp. 13, 26)."
+  },
+  {
+    "id": "c9_science_ch1_q77",
+    "qNum": 77,
+    "question": "Who developed the atomic theory of matter?",
+    "options": [
+      "John Dalton",
+      "Michael Faraday",
+      "James Maxwell",
+      "Charles Darwin"
+    ],
+    "answerIndex": 0,
+    "reason": "In the 19th century, John Dalton developed the atomic theory of matter (pp. 9, 13, 27)."
+  },
+  {
+    "id": "c9_science_ch1_q78",
+    "qNum": 78,
+    "question": "Which ancient civilization was the first to try to develop scientific theories based on their observations?",
+    "options": [
+      "The Greeks",
+      "The Romans",
+      "The Vikings",
+      "The Renaissance Europeans"
+    ],
+    "answerIndex": 0,
+    "reason": "Greeks were the first to try and develop theory on the basis of observations (p. 12; ETEA PST 2025)."
+  },
+  {
+    "id": "c9_science_ch1_q79",
+    "qNum": 79,
+    "question": "Into how many major historical periods is the growth of scientific processes divided?",
+    "options": [
+      "Six periods (Stone, Bronze, Iron, Steam, Electric, Digital)",
+      "Four periods (Greek, Muslim, European, and Recent)",
+      "Three periods (Mesopotamian, Roman, and Asian)",
+      "Two periods (Ancient and Modern only)"
+    ],
+    "answerIndex": 1,
+    "reason": "Scientific growth is divided into four periods: Greek, Muslim, European, and Recent (pp. 12–13)."
+  },
+  {
+    "id": "c9_science_ch1_q80",
+    "qNum": 80,
+    "question": "Which Greek thinker concentrated on a mathematical view of the world, while Aristotle and Plato developed logical methods?",
+    "options": [
+      "Pythagoras",
+      "Charles Darwin",
+      "Galen",
+      "John Dalton"
+    ],
+    "answerIndex": 0,
+    "reason": "Pythagoras focused on a mathematical view of the world; Aristotle and Plato developed logical methods (p. 12)."
+  },
+  {
+    "id": "c9_science_ch1_q81",
+    "qNum": 81,
+    "question": "Who first suggested that matter is made up of fundamental particles called atoms that could not be broken down further?",
+    "options": [
+      "20th-century nuclear engineers",
+      "19th-century European biologists",
+      "Ancient Mesopotamian astronomers",
+      "The ancient Greeks"
+    ],
+    "answerIndex": 3,
+    "reason": "The Greeks first suggested that matter was made of indivisible fundamental particles called atoms (p. 12)."
+  },
+  {
+    "id": "c9_science_ch1_q82",
+    "qNum": 82,
+    "question": "During the 17th-century European Period—also known as the Age of Enlightenment— which four instruments enabled closer examination of the world?",
+    "options": [
+      "Tractor, harvester, scraper, and tube well",
+      "X-ray tube, MRI scanner, ultrasound, and biopsy needle",
+      "Telescope, microscope, clock, and barometer",
+      "Supercomputer, laser, pacemaker, and satellite"
+    ],
+    "answerIndex": 2,
+    "reason": "Modern science was born in the 17th century using the telescope, microscope, clock, and barometer (p. 13)."
+  },
+  {
+    "id": "c9_science_ch1_q83",
+    "qNum": 83,
+    "question": "Which two 19th-century European scientists put forward major theories concerning electricity and magnetism?",
+    "options": [
+      "Archimedes and Galen",
+      "Michael Faraday and James Maxwell",
+      "Aristotle and Plato",
+      "John Dalton and Charles Darwin"
+    ],
+    "answerIndex": 1,
+    "reason": "Michael Faraday and James Maxwell put forward theories of electricity and magnetism in the 19th century (p. 13)."
+  },
+  {
+    "id": "c9_science_ch1_q84",
+    "qNum": 84,
+    "question": "How did Muslim scientists of the Muslim Period (700–1300 AD) build upon earlier Greek scientific work?",
+    "options": [
+      "They took full benefit of Greek work and added their own logical, practical, and experimental research",
+      "They rejected all Greek observations and relied solely on folklore",
+      "They worked only in literature and avoided chemistry and astronomy",
+      "They stopped translating scientific texts"
+    ],
+    "answerIndex": 0,
+    "reason": "Muslim scientists built on Greek work by adding their own observations and practical, experimental methods (pp. 12– 13)."
+  },
+  {
+    "id": "c9_science_ch1_q85",
+    "qNum": 85,
+    "question": "Which 19th-century scientist proposed the (still controversial) theory of evolution?",
+    "options": [
+      "Michael Faraday",
+      "James Maxwell",
+      "John Dalton",
+      "Charles Darwin"
+    ],
+    "answerIndex": 3,
+    "reason": "Charles Darwin proposed the theory of evolution in the 19th century (p. 13)."
+  },
+  {
+    "id": "c9_science_ch1_q86",
+    "qNum": 86,
+    "question": "Which list consists exclusively of famous thinkers from the Greek Period of science?",
+    "options": [
+      "Abdus Salam, A.Q. Khan, and Munir Ahmad Khan",
+      "Dalton, Faraday, Maxwell, and Darwin",
+      "Aristotle, Archimedes, Galen, Pythagoras, and Plato",
+      "Al-Razi, Al-Bairuni, Ibn-ul-Haitham, and Bu-Ali-Sina"
+    ],
+    "answerIndex": 2,
+    "reason": "Aristotle, Archimedes, Galen, Pythagoras, and Plato were key figures of the Greek Period (p. 12)."
+  },
+  {
+    "id": "c9_science_ch1_q87",
+    "qNum": 87,
+    "question": "During the European Period (17th–19th century), books of Muslim scientists and scholars were translated into which three languages?",
+    "options": [
+      "Arabic, Persian, and Urdu",
+      "English, French, and German",
+      "Chinese, Japanese, and Korean",
+      "Greek, Aramaic, and Hebrew"
+    ],
+    "answerIndex": 1,
+    "reason": "Many books of Muslim scientists were translated into English, French, and German and remain in European libraries (p. 13)."
+  },
+  {
+    "id": "c9_science_ch1_q88",
+    "qNum": 88,
+    "question": "Which scientific laws started to be put forward during the 17th-century Age of Enlightenment?",
+    "options": [
+      "Laws of gravity, motion, and the relation of volume, pressure, and temperature of a gas",
+      "Laws of laser eye surgery and organ transplantation",
+      "Laws of uranium enrichment and missile guidance",
+      "Laws of genetic engineering and supercomputing"
+    ],
+    "answerIndex": 0,
+    "reason": "The 17th century saw laws for gravity, motion, and gas volume/pressure/temperature, plus basic biology and chemistry (p. 13)."
+  },
+  {
+    "id": "c9_science_ch1_q89",
+    "qNum": 89,
+    "question": "Which of the following is NOT listed among the major scientific achievements of the 20th century (Recent Period)?",
+    "options": [
+      "Nuclear energy and space exploration",
+      "Supercomputers and genetic engineering",
+      "Laser surgery and organ transplantation",
+      "Invention of the mechanical barometer and clock"
+    ],
+    "answerIndex": 3,
+    "reason": "The clock and barometer were 17th-century instruments; supercomputers, genetic engineering, laser surgery, organ transplants, nuclear energy, and space exploration belong to the 20th century (p. 13)."
+  },
+  {
+    "id": "c9_science_ch1_q90",
+    "qNum": 90,
+    "question": "The Muslim Period (700–1300 AD) saw major contributions in which five core disciplines?",
+    "options": [
+      "Nanotechnology, broadband ICT, and supercomputing",
+      "Only poetry, sculpture, and architecture",
+      "Chemistry, physics, medicine, mathematics, and astronomy",
+      "Only agriculture and textiles"
+    ],
+    "answerIndex": 2,
+    "reason": "Muslim thinkers made valuable contributions to chemistry, physics, medicine, mathematics, and astronomy (p. 12)."
+  },
+  {
+    "id": "c9_science_ch1_q91",
+    "qNum": 91,
+    "question": "Which world-famous Pakistani physicist (born 1926) won the Nobel Prize for presenting the theory unifying two of the four basic forces governing the universe?",
+    "options": [
+      "Dr. Ashfaq Ahmad Khan",
+      "Dr. Abdus Salam",
+      "Dr. Samar Mubarak Mand",
+      "Dr. Abdul Qadeer Khan"
+    ],
+    "answerIndex": 1,
+    "reason": "Dr. Abdus Salam (b. 1926) received the Nobel Prize for unifying two of the four fundamental forces (p. 14)."
+  },
+  {
+    "id": "c9_science_ch1_q92",
+    "qNum": 92,
+    "question": "Dr. Abdul Qadeer Khan (born 1936) excelled in uranium enrichment, established Kahuta Research Laboratories (KRL), and successfully tested Pakistan's nuclear device at:",
+    "options": [
+      "Chaghi, Balochistan on May 28, 1998",
+      "Vienna, Austria on July 16, 1990",
+      "Jhelum, Punjab on May 8, 1980",
+      "Rawalpindi on August 14, 1962"
+    ],
+    "answerIndex": 0,
+    "reason": "Dr. A.Q. Khan and colleagues tested the nuclear device at Chaghi (Chagai), Balochistan on May 28, 1998 (p. 14)."
+  },
+  {
+    "id": "c9_science_ch1_q93",
+    "qNum": 93,
+    "question": "Which eminent Pakistani nuclear scientist (born 1930) served as Chairman of PAEC for 10 years, established GCISC, and received the Nishan-i-Imtiaz?",
+    "options": [
+      "Dr. Abdus Salam",
+      "Dr. Samar Mubarak Mand",
+      "Dr. Munir Ahmad Khan",
+      "Dr. Ashfaq Ahmad Khan"
+    ],
+    "answerIndex": 3,
+    "reason": "Dr. Ashfaq Ahmad Khan (b. 1930) chaired PAEC for 10 years, founded GCISC, and received Nishan-i-Imtiaz (p. 14)."
+  },
+  {
+    "id": "c9_science_ch1_q94",
+    "qNum": 94,
+    "question": "Which Pakistani scientist (born 1926) served the International Atomic Energy Agency (IAEA) in Vienna and helped establish PINSTECH and the Centre for Nuclear Studies?",
+    "options": [
+      "Dr. Abdus Salam",
+      "Dr. Samar Mubarak Mand",
+      "Dr. Munir Ahmad Khan",
+      "Dr. Abdul Qadeer Khan"
+    ],
+    "answerIndex": 2,
+    "reason": "Dr. Munir Ahmad Khan (b. 1926) served at IAEA in Vienna and helped establish PINSTECH and the Centre for Nuclear Studies (p. 15)."
+  },
+  {
+    "id": "c9_science_ch1_q95",
+    "qNum": 95,
+    "question": "Dr. Samar Mubarak Mand (born 1942 in Rawalpindi) joined PAEC in 1962 and specialized in:",
+    "options": [
+      "Unification of gravity and nuclear force",
+      "Lasers, fiber optics, nuclear instrumentation, nuclear diagnostics, and missile technology",
+      "Smallpox vaccination and retinal surgery",
+      "Uranium enrichment at KRL only"
+    ],
+    "answerIndex": 1,
+    "reason": "Dr. Samar Mubarak Mand specialized in lasers, fiber optics, nuclear instrumentation, nuclear diagnostics, and missile technology (p. 15)."
+  },
+  {
+    "id": "c9_science_ch1_q96",
+    "qNum": 96,
+    "question": "What does the acronym GCISC—founded by Dr. Ashfaq Ahmad Khan—stand for?",
+    "options": [
+      "Global Change Impact Studies Center",
+      "General Chemistry Institute of Science and Culture",
+      "Geological Center for Indus Soil Conservation",
+      "Global Communication and Internet Satellite Center"
+    ],
+    "answerIndex": 0,
+    "reason": "Dr. Ashfaq Ahmad Khan established the Global Change Impact Studies Center (GCISC) (p. 14)."
+  },
+  {
+    "id": "c9_science_ch1_q97",
+    "qNum": 97,
+    "question": "Which research organization was established by Dr. Abdul Qadeer Khan?",
+    "options": [
+      "IAEA Vienna",
+      "World Health Assembly",
+      "Global Change Impact Studies Center (GCISC)",
+      "Kahuta Research Laboratories (KRL)"
+    ],
+    "answerIndex": 3,
+    "reason": "Dr. Abdul Qadeer Khan established Kahuta Research Laboratories (KRL) (p. 14)."
+  },
+  {
+    "id": "c9_science_ch1_q98",
+    "qNum": 98,
+    "question": "Which two eminent Pakistani scientists were both born in 1926?",
+    "options": [
+      "Dr. Samar Mubarak Mand and Dr. Ashfaq Ahmad Khan",
+      "Dr. Abdul Qadeer Khan and Dr. Samar Mubarak Mand",
+      "Dr. Abdus Salam and Dr. Munir Ahmad Khan",
+      "Dr. Ashfaq Ahmad Khan and Dr. Abdul Qadeer Khan"
+    ],
+    "answerIndex": 2,
+    "reason": "Both Dr. Abdus Salam (p. 14) and Dr. Munir Ahmad Khan (p. 15) were born in 1926."
+  },
+  {
+    "id": "c9_science_ch1_q99",
+    "qNum": 99,
+    "question": "In which specific field of nuclear science did Dr. Abdul Qadeer Khan excel?",
+    "options": [
+      "Fiber optics communication",
+      "Enrichment of uranium",
+      "Global climate impact modeling",
+      "Organ transplantation"
+    ],
+    "answerIndex": 1,
+    "reason": "Dr. A.Q. Khan excelled in the enrichment of uranium (p. 14)."
+  },
+  {
+    "id": "c9_science_ch1_q100",
+    "qNum": 100,
+    "question": "For how many years did Dr. Ashfaq Ahmad Khan serve as Chairman of the Pakistan Atomic Energy Commission (PAEC)?",
+    "options": [
+      "10 years",
+      "25 years",
+      "5 years",
+      "2 years"
+    ],
+    "answerIndex": 0,
+    "reason": "Dr. Ashfaq Ahmad Khan remained Chairman of PAEC for 10 years (p. 14)."
+  },
+  {
+    "id": "c9_science_ch1_q101",
+    "qNum": 101,
+    "question": "Which highest civil award of the Government of Pakistan was conferred upon Dr. Ashfaq Ahmad Khan in recognition of his services?",
+    "options": [
+      "Tamgha-i-Shujaat",
+      "Nobel Prize",
+      "Sitara-i-Jurat",
+      "Nishan-i-Imtiaz"
+    ],
+    "answerIndex": 3,
+    "reason": "Dr. Ashfaq Ahmad Khan was awarded the highest civil award of Nishan-i-Imtiaz (p. 14)."
+  },
+  {
+    "id": "c9_science_ch1_q102",
+    "qNum": 102,
+    "question": "In which city is the International Atomic Energy Agency (IAEA) headquarters where Dr. Munir Ahmad Khan served?",
+    "options": [
+      "Geneva",
+      "London",
+      "Vienna",
+      "Paris"
+    ],
+    "answerIndex": 2,
+    "reason": "Dr. Munir Ahmad Khan served the International Atomic Energy Agency (IAEA) in Vienna (p. 15)."
+  },
+  {
+    "id": "c9_science_ch1_q103",
+    "qNum": 103,
+    "question": "In which city was Dr. Samar Mubarak Mand born in 1942, and in which year did he join PAEC?",
+    "options": [
+      "Quetta; joined PAEC in 1977",
+      "Rawalpindi; joined PAEC in 1962",
+      "Peshawar; joined PAEC in 1980",
+      "Lahore; joined PAEC in 1998"
+    ],
+    "answerIndex": 1,
+    "reason": "Dr. Samar Mubarak Mand was born in 1942 in Rawalpindi and joined PAEC in 1962 (p. 15)."
+  },
+  {
+    "id": "c9_science_ch1_q104",
+    "qNum": 104,
+    "question": "Besides PINSTECH, which teaching/research organization did Dr. Munir Ahmad Khan help establish?",
+    "options": [
+      "Centre for Nuclear Studies",
+      "Jhelum Observatory",
+      "Kahuta Research Laboratories",
+      "Global Change Impact Studies Center"
+    ],
+    "answerIndex": 0,
+    "reason": "Dr. Munir Ahmad Khan associated himself with establishing PINSTECH and the Centre for Nuclear Studies (p. 15)."
+  },
+  {
+    "id": "c9_science_ch1_q105",
+    "qNum": 105,
+    "question": "Dr. Abdus Salam's Nobel Prize-winning achievement belongs to which discipline of science?",
+    "options": [
+      "Life sciences (botany)",
+      "Earth sciences (paleontology)",
+      "Medical surgery",
+      "Physical sciences (theoretical physics)"
+    ],
+    "answerIndex": 3,
+    "reason": "Dr. Abdus Salam's unification of two of the four basic forces was a great achievement in physical sciences (p. 14)."
+  },
+  {
+    "id": "c9_science_ch1_q106",
+    "qNum": 106,
+    "question": "According to the saying of Prophet Muhammad (PBUH) highlighting the close link between Islam and knowledge, acquiring knowledge is:",
+    "options": [
+      "Restricted to scholars in the 7th century",
+      "Discouraged for studying the physical world",
+      "The duty of every Muslim man and woman",
+      "Optional only for astronomers and chemists"
+    ],
+    "answerIndex": 2,
+    "reason": "Prophet Muhammad (PBUH) said: 'to acquire the knowledge is the duty of every Muslim man and woman' (p. 16)."
+  },
+  {
+    "id": "c9_science_ch1_q107",
+    "qNum": 107,
+    "question": "Between which centuries was the Islamic world in the midst of its scientific 'Golden Age'?",
+    "options": [
+      "15th to 16th centuries",
+      "7th to 13th centuries",
+      "1st to 5th centuries",
+      "17th to 19th centuries"
+    ],
+    "answerIndex": 1,
+    "reason": "The Islamic world experienced its Golden Age between the 7th and 13th centuries (p. 16)."
+  },
+  {
+    "id": "c9_science_ch1_q108",
+    "qNum": 108,
+    "question": "Which Quranic verse states that Allah created every living thing from water—some that crawl, some tetrapods (four-legged), and some bipeds (two-legged)?",
+    "options": [
+      "Surah Nur, Ayah 45",
+      "Surah Al-Baqarah 2:164",
+      "Surah Al-Imran, Ayah 190",
+      "Surah Al-Imran, Ayah 191"
+    ],
+    "answerIndex": 0,
+    "reason": "Surah Nur, Ayah 45 states that Allah created every living thing from water—crawlers, tetrapods, and bipeds (p. 17)."
+  },
+  {
+    "id": "c9_science_ch1_q109",
+    "qNum": 109,
+    "question": "Which Quranic verse lists the creation of heavens and earth, alternation of night and day, sailing of ships, rain reviving dead earth, beasts, winds, and clouds as signs for people who are wise?",
+    "options": [
+      "Surah Al-Imran 3:191",
+      "Surah Al-Fatihah 1:1",
+      "Surah Nur 24:45",
+      "Surah Al-Baqarah 2:164"
+    ],
+    "answerIndex": 3,
+    "reason": "Surah Al-Baqarah 2:164 enumerates these physical-world phenomena as signs for wise people (p. 17)."
+  },
+  {
+    "id": "c9_science_ch1_q110",
+    "qNum": 110,
+    "question": "Which Quranic verse states: 'They ponder over the creation of earth and heavens (skies)'?",
+    "options": [
+      "Surah Yasin, Ayah 1",
+      "Surah Nur, Ayah 45",
+      "Surah Al-Imran, Ayah 191",
+      "Surah Al-Baqarah, Ayah 164"
+    ],
+    "answerIndex": 2,
+    "reason": "Surah Al-Imran, Ayah 191 highlights pondering over the creation of earth and heavens (p. 17)."
+  },
+  {
+    "id": "c9_science_ch1_q111",
+    "qNum": 111,
+    "question": "Which Quranic verse states: 'Indeed, the Creation of earth and heavens (skies), the difference of day and night, are the indications for the wise and intelligent'?",
+    "options": [
+      "Surah Nur, Ayah 45",
+      "Surah Al-Imran, Ayah 190",
+      "Surah Al-Baqarah, Ayah 164",
+      "Surah Al-Imran, Ayah 191"
+    ],
+    "answerIndex": 1,
+    "reason": "Surah Al-Imran, Ayah 190 describes the creation of earth/ heavens and day/night as indications for the wise and intelligent (p. 17)."
+  },
+  {
+    "id": "c9_science_ch1_q112",
+    "qNum": 112,
+    "question": "Why does the Holy Quran call upon Muslims to look around and study the physical world?",
+    "options": [
+      "So that they might appreciate the majesty of Allah's creation",
+      "To claim that natural phenomena have no order",
+      "To replace experimentation with superstition",
+      "To discourage observation of oceans and skies"
+    ],
+    "answerIndex": 0,
+    "reason": "The Quran calls on Muslims to study the physical world to appreciate the majesty of Allah's creation (p. 17)."
+  },
+  {
+    "id": "c9_science_ch1_q113",
+    "qNum": 113,
+    "question": "In Surah Nur (Ayah 45), what is the meaning of the terms 'tetrapods' and 'bipeds'?",
+    "options": [
+      "Cold-blooded and warm-blooded animals",
+      "Winged and finned creatures",
+      "Microscopic and aquatic plants",
+      "Four-legged and two-legged creatures"
+    ],
+    "answerIndex": 3,
+    "reason": "Surah Nur 24:45 explains tetrapods as four-legged and bipedal as two-legged living things (p. 17)."
+  },
+  {
+    "id": "c9_science_ch1_q114",
+    "qNum": 114,
+    "question": "During the Islamic Golden Age, Muslims led the world in which set of scientific disciplines before transmitting their work to the West?",
+    "options": [
+      "Only literature and sculpture",
+      "Supercomputing and fiber optics",
+      "Medicine, astronomy, mathematics, geography, chemistry, botany, and physics",
+      "Only metallurgy and iron mining"
+    ],
+    "answerIndex": 2,
+    "reason": "Muslims led in medicine, astronomy, mathematics, geography, chemistry, botany, and physics, and transmitted their studies to the West (p. 16)."
+  },
+  {
+    "id": "c9_science_ch1_q115",
+    "qNum": 115,
+    "question": "How does the religion of Islam treat the study of science?",
+    "options": [
+      "It limits scientific inquiry to men only",
+      "Rather than stifling science, Islam actively encourages its study",
+      "It rejects observation of nature",
+      "It forbids examining heavenly bodies and oceans"
+    ],
+    "answerIndex": 1,
+    "reason": "Islam encourages the study of science and lays great emphasis on acquiring knowledge (p. 16)."
+  },
+  {
+    "id": "c9_science_ch1_q116",
+    "qNum": 116,
+    "question": "The Holy Quran invites humankind to travel and search the hidden realities of the universe, and explains:",
+    "options": [
+      "The basic laws that govern the vital processes of life",
+      "Nothing about the physical world",
+      "Only ancient Greek mythology",
+      "How to build modern computer microchips"
+    ],
+    "answerIndex": 0,
+    "reason": "The Holy Quran invites man to travel and search hidden realities and explains basic laws governing vital life processes (p. 16)."
+  },
+  {
+    "id": "c9_science_ch1_q117",
+    "qNum": 117,
+    "question": "Which phenomena does the Quran stimulate humans to explore and ponder over?",
+    "options": [
+      "Only fictional stories",
+      "Only economic tariffs",
+      "None of the natural phenomena",
+      "Oceans, space, heavenly bodies, and processes occurring in the universe"
+    ],
+    "answerIndex": 3,
+    "reason": "Quranic verses stimulate humans to seek knowledge and explore oceans, space, and heavenly bodies (p. 16)."
+  },
+  {
+    "id": "c9_science_ch1_q118",
+    "qNum": 118,
+    "question": "According to Surah Al-Baqarah (2:164), what brings life to an earth that is dead?",
+    "options": [
+      "Ocean tides",
+      "Sunlight alone without water",
+      "Rain which Allah sends down from the skies",
+      "Volcanic lava"
+    ],
+    "answerIndex": 2,
+    "reason": "Surah Al-Baqarah 2:164 mentions the rain Allah sends down from the skies giving life to dead earth (p. 17)."
+  },
+  {
+    "id": "c9_science_ch1_q119",
+    "qNum": 119,
+    "question": "Which of the following living-thing locomotion types is NOT mentioned in Surah Nur, Ayah 45?",
+    "options": [
+      "Bipedal (two-legged)",
+      "Six-legged insects flying in space",
+      "Creatures that crawl",
+      "Tetrapods (four-legged)"
+    ],
+    "answerIndex": 1,
+    "reason": "Surah Nur 24:45 specifically mentions crawlers, tetrapods (four-legged), and bipedal (two-legged) creatures (p. 17)."
+  },
+  {
+    "id": "c9_science_ch1_q120",
+    "qNum": 120,
+    "question": "Islamic teachings are described as having what kind of values?",
+    "options": [
+      "Universal and everlasting values",
+      "Temporary and regional values",
+      "Anti-scientific values",
+      "Purely material values"
+    ],
+    "answerIndex": 0,
+    "reason": "Islamic teachings are of universal and everlasting values (p. 16)."
+  },
+  {
+    "id": "c9_science_ch1_q121",
+    "qNum": 121,
+    "question": "In how many primary areas can science NOT help us answer our questions?",
+    "options": [
+      "7",
+      "9",
+      "5",
+      "3"
+    ],
+    "answerIndex": 3,
+    "reason": "There are 3 primary areas science cannot answer: value, morality, and the supernatural (pp. 18–19; ETEA DM 2025)."
+  },
+  {
+    "id": "c9_science_ch1_q122",
+    "qNum": 122,
+    "question": "What are the three primary areas that lie outside the reach of scientific problem solving?",
+    "options": [
+      "Agriculture, medicine, and communication",
+      "Physics, chemistry, and biology",
+      "Value, morality, and the supernatural",
+      "Observation, hypothesis, and experimentation"
+    ],
+    "answerIndex": 2,
+    "reason": "Science cannot answer questions of value, morality, or the supernatural (pp. 18–19)."
+  },
+  {
+    "id": "c9_science_ch1_q123",
+    "qNum": 123,
+    "question": "Why do questions of value, morality, and the supernatural fall outside the venue of science?",
+    "options": [
+      "Because scientists lack laboratories",
+      "Because they do not have testable answers",
+      "Because they are too easy to measure",
+      "Because they require expensive telescopes"
+    ],
+    "answerIndex": 1,
+    "reason": "Testability is vital to the scientific process, and these three areas lack testable answers (p. 18)."
+  },
+  {
+    "id": "c9_science_ch1_q124",
+    "qNum": 124,
+    "question": "The scientific method is strictly limited to processes that are:",
+    "options": [
+      "Measurable and repeatable",
+      "Aesthetic and emotional",
+      "Supernatural and unobservable",
+      "Moral and spiritual"
+    ],
+    "answerIndex": 0,
+    "reason": "The scientific method is limited to processes that are measurable and repeatable (p. 18)."
+  },
+  {
+    "id": "c9_science_ch1_q125",
+    "qNum": 125,
+    "question": "In the word 'supernatural', what does the prefix 'super' mean?",
+    "options": [
+      "Equal to",
+      "Below (or under)",
+      "Inside (or within)",
+      "Above (or beyond)"
+    ],
+    "answerIndex": 3,
+    "reason": "The prefix 'super' means 'above', so supernatural means 'above (or beyond) the natural world phenomenon' (p. 19)."
+  },
+  {
+    "id": "c9_science_ch1_q126",
+    "qNum": 126,
+    "question": "Which pair of examples illustrates that science has great potential for BOTH good and evil depending on human values?",
+    "options": [
+      "Tractors vs. harvesters, and X-rays vs. sonography",
+      "Distillation vs. evaporation, and reflection vs. refraction",
+      "Vaccines vs. poisons, and nuclear power plants vs. nuclear weapons",
+      "Botany vs. zoology, and geology vs. oceanography"
+    ],
+    "answerIndex": 2,
+    "reason": "Science can make vaccines or poisons, nuclear power plants or nuclear weapons, and clean up or pollute the environment (p. 18)."
+  },
+  {
+    "id": "c9_science_ch1_q127",
+    "qNum": 127,
+    "question": "Why can science NOT scientifically determine whether one ounce of gold is more valuable than one ounce of steel?",
+    "options": [
+      "Because scientists cannot weigh gold or steel",
+      "Because value depends on human culture and context (e.g., soft gold is useless for building a skyscraper)",
+      "Because steel is a living organism",
+      "Because gold and steel have identical densities"
+    ],
+    "answerIndex": 1,
+    "reason": "Culture values gold, but soft gold is useless for building a skyscraper—value cannot be scientifically determined (p. 18)."
+  },
+  {
+    "id": "c9_science_ch1_q128",
+    "qNum": 128,
+    "question": "Deciding what is good and bad, or right and wrong, belongs to which area outside the determination of science?",
+    "options": [
+      "Morality",
+      "Quantitative data",
+      "Physical science",
+      "Applied technology"
+    ],
+    "answerIndex": 0,
+    "reason": "Science cannot answer questions of morality—deciding good/bad and right/wrong is outside science (p. 19)."
+  },
+  {
+    "id": "c9_science_ch1_q129",
+    "qNum": 129,
+    "question": "Asking 'Which of these flowers is prettier?' or 'Which smells worse?' is an example of a question about:",
+    "options": [
+      "Quantitative physics",
+      "Controlled experimentation",
+      "Empirical law",
+      "Value (outside science)"
+    ],
+    "answerIndex": 3,
+    "reason": "Aesthetic preferences like prettier flowers or worse smells are value questions science cannot answer (p. 18)."
+  },
+  {
+    "id": "c9_science_ch1_q130",
+    "qNum": 130,
+    "question": "What does 'the toolbox of a scientist' exclusively contain?",
+    "options": [
+      "Supernatural powers beyond nature",
+      "Personal aesthetic opinions",
+      "Only the natural laws of the universe",
+      "Moral codes and cultural values"
+    ],
+    "answerIndex": 2,
+    "reason": "A scientist's toolbox contains only the natural laws of the universe; supernatural questions are outside its reach (p. 19)."
+  },
+  {
+    "id": "c9_science_ch1_q131",
+    "qNum": 131,
+    "question": "What can science tell us about natural law, and what can it NOT tell us?",
+    "options": [
+      "It answers supernatural questions through experiments",
+      "It shows how natural law works, while telling us nothing about its ultimate origins",
+      "It reveals ultimate moral origins, while ignoring how natural law works",
+      "It proves every cultural value mathematically"
+    ],
+    "answerIndex": 1,
+    "reason": "All science can do is show how natural law works, telling us nothing about its ultimate origins (p. 18)."
+  },
+  {
+    "id": "c9_science_ch1_q132",
+    "qNum": 132,
+    "question": "Whether science is used to clean up the environment or pollute it depends on:",
+    "options": [
+      "The values and personal beliefs of the people who use it",
+      "The laws of thermodynamics alone",
+      "The atomic weight of the chemicals",
+      "The size of the laboratory"
+    ],
+    "answerIndex": 0,
+    "reason": "Science offers no moral guidance itself; its use depends on the values and personal beliefs of those who use it (p. 18)."
+  },
+  {
+    "id": "c9_science_ch1_q133",
+    "qNum": 133,
+    "question": "Which of the following questions CAN be answered by science?",
+    "options": [
+      "Which rose looks prettier in a garden?",
+      "What supernatural beings exist beyond the physical universe?",
+      "Is gold morally better than steel?",
+      "What is the melting point of pure gold?"
+    ],
+    "answerIndex": 3,
+    "reason": "Melting point is measurable, repeatable, and testable; value, morality, and supernatural questions are not (pp. 18–19)."
+  },
+  {
+    "id": "c9_science_ch1_q134",
+    "qNum": 134,
+    "question": "Which statement accurately summarizes humanity's view of science as a problem-solving tool?",
+    "options": [
+      "Science is inferior to guesswork for studying nature",
+      "Science can solve every possible human question including morality",
+      "Mankind has never devised a better tool for solving mysteries of the universe, yet it still has limitations",
+      "Science is completely useless for understanding natural laws"
+    ],
+    "answerIndex": 2,
+    "reason": "Science is the best tool for solving natural mysteries, yet it has clear limitations where testability ends (pp. 18, 24)."
+  },
+  {
+    "id": "c9_science_ch1_q135",
+    "qNum": 135,
+    "question": "Which property of gold makes it unsuitable for constructing the structural frame of a skyscraper?",
+    "options": [
+      "Gold is a non-metal gas",
+      "Gold is a very soft metal",
+      "Gold dissolves instantly in air",
+      "Gold cannot conduct electricity"
+    ],
+    "answerIndex": 1,
+    "reason": "Gold is a very soft metal, making it pretty useless if you need to build a skyscraper (p. 18)."
+  },
+  {
+    "id": "c9_science_ch1_q136",
+    "qNum": 136,
+    "question": "Science is a social activity that reflects which three key human values?",
+    "options": [
+      "Curiosity, creativity, and skepticism",
+      "Superstition, bias, and isolation",
+      "Greed, haste, and guesswork",
+      "Dogmatism, secrecy, and obedience"
+    ],
+    "answerIndex": 0,
+    "reason": "Science is a social activity reflecting curiosity, creativity, and skepticism (p. 19)."
+  },
+  {
+    "id": "c9_science_ch1_q137",
+    "qNum": 137,
+    "question": "Scientific knowledge should NOT be viewed as absolute; instead, it is best described as:",
+    "options": [
+      "Final and unchangeable once published",
+      "Unreliable and permanently fixed",
+      "Arbitrary and constantly guessed",
+      "Both reliable and tentative (revisionary)"
+    ],
+    "answerIndex": 3,
+    "reason": "Scientific knowledge is both reliable and tentative/ revisionary—durable once accepted, yet open to new evidence (p. 20)."
+  },
+  {
+    "id": "c9_science_ch1_q138",
+    "qNum": 138,
+    "question": "Change in scientific knowledge is NOT arbitrary; it occurs only as a result of:",
+    "options": [
+      "Popular voting and personal preference",
+      "Political decrees and ancient rumors",
+      "Further inquiry, debate, collaboration, and evidence",
+      "Random guesses without data"
+    ],
+    "answerIndex": 2,
+    "reason": "Scientific knowledge changes only through further inquiry, debate, collaboration, and evidence (p. 20)."
+  },
+  {
+    "id": "c9_science_ch1_q139",
+    "qNum": 139,
+    "question": "What forms the foundation of scientific knowledge, to which even theoretical ideas derived from logic must ultimately conform?",
+    "options": [
+      "Cultural opinions about beauty",
+      "Quantitative and qualitative observational or experimental data",
+      "Supernatural beliefs",
+      "Unverified philosophical essays"
+    ],
+    "answerIndex": 1,
+    "reason": "All scientific ideas must ultimately conform to observational or experimental data—both quantitative and qualitative (p. 19)."
+  },
+  {
+    "id": "c9_science_ch1_q140",
+    "qNum": 140,
+    "question": "Which statement about how scientists conduct investigations is TRUE?",
+    "options": [
+      "There exists no single 'scientific method' used by all scientists; they use a variety of creative approaches",
+      "New scientific ideas are accepted immediately without skepticism",
+      "Every scientist must follow one rigid, identical checklist without creativity",
+      "Scientists rely solely on logic and never use creativity"
+    ],
+    "answerIndex": 0,
+    "reason": "There is no single 'scientific method'; scientists use diverse creative approaches and subject new ideas to skepticism (p. 20)."
+  },
+  {
+    "id": "c9_science_ch1_q141",
+    "qNum": 141,
+    "question": "Scientific inquiry—serving as both content and a process for learning—helps students develop:",
+    "options": [
+      "Blind memorization without questioning",
+      "Avoidance of all experimental evidence",
+      "Disregard for observations",
+      "Critical thinking and deeper understanding of science contents"
+    ],
+    "answerIndex": 3,
+    "reason": "Scientific inquiry develops critical thinking and deepens understanding of science contents (p. 19)."
+  },
+  {
+    "id": "c9_science_ch1_q142",
+    "qNum": 142,
+    "question": "How can innovative scientific ideas affect widely accepted historic ideas?",
+    "options": [
+      "They erase all previous observations without evidence",
+      "They turn science into a static dogma",
+      "They can challenge, extend, and even unseat widely accepted historic ideas",
+      "They are never allowed to question historic ideas"
+    ],
+    "answerIndex": 2,
+    "reason": "Science continually changes, and innovative ideas can challenge and even unseat widely accepted historic ones (p. 19)."
+  },
+  {
+    "id": "c9_science_ch1_q143",
+    "qNum": 143,
+    "question": "What is the initial reaction of the scientific community to new scientific ideas— especially those challenging well-established concepts?",
+    "options": [
+      "Ignoring all data",
+      "Skepticism",
+      "Immediate uncritical acceptance",
+      "Complete censorship"
+    ],
+    "answerIndex": 1,
+    "reason": "New scientific ideas are subject to skepticism, especially when they challenge well-established ideas (p. 20)."
+  },
+  {
+    "id": "c9_science_ch1_q144",
+    "qNum": 144,
+    "question": "Once generally accepted by the scientific community, scientific knowledge becomes:",
+    "options": [
+      "Durable, giving reasonable confidence in it",
+      "Completely immune to future evidence forever",
+      "Arbitrary and untrustworthy",
+      "Independent of experimental verification"
+    ],
+    "answerIndex": 0,
+    "reason": "Once generally accepted, scientific knowledge is durable, making confidence in it reasonable (p. 20)."
+  },
+  {
+    "id": "c9_science_ch1_q145",
+    "qNum": 145,
+    "question": "Besides logic and rationality, what is described as a major source of inspiration and innovation in science?",
+    "options": [
+      "Strict uniformity",
+      "Memorization",
+      "Superstition",
+      "Creativity"
+    ],
+    "answerIndex": 3,
+    "reason": "Scientists do not rely solely on logic and rationality; creativity is a major source of inspiration and innovation (p. 20)."
+  },
+  {
+    "id": "c9_science_ch1_q146",
+    "qNum": 146,
+    "question": "What is described as the 'principal strength' of scientific knowledge?",
+    "options": [
+      "Its independence from collaboration",
+      "Its refusal to ever change after discovery",
+      "Its ability to change as needed to better fit existing data",
+      "Its reliance on supernatural explanations"
+    ],
+    "answerIndex": 2,
+    "reason": "The principal strength of scientific knowledge is that it can change as needed to better fit existing data (p. 20)."
+  },
+  {
+    "id": "c9_science_ch1_q147",
+    "qNum": 147,
+    "question": "Which three science-related fields are cited as clear verification that scientific inquiry works reliably?",
+    "options": [
+      "Astrology, palmistry, and alchemy",
+      "Medicine, agriculture, and engineering",
+      "Poetry, painting, and sculpture",
+      "Mythology, folklore, and legend"
+    ],
+    "answerIndex": 1,
+    "reason": "Advances in medicine, agriculture, and engineering verify that science works reliably (p. 20)."
+  },
+  {
+    "id": "c9_science_ch1_q148",
+    "qNum": 148,
+    "question": "Although scientific 'truths' are not absolute or final, they are:",
+    "options": [
+      "Among the most reliable and trustworthy understandings we have at any given point in time",
+      "Changed arbitrarily every week without evidence",
+      "Valid only in theoretical books, never in practice",
+      "Less reliable than unverified opinions"
+    ],
+    "answerIndex": 0,
+    "reason": "Scientific truths are not absolute/final, yet no other means of inquiry has proven more successful or trustworthy (p. 20)."
+  },
+  {
+    "id": "c9_science_ch1_q149",
+    "qNum": 149,
+    "question": "Even when a scientific idea is initially theoretical and derived from logic and reasoning, what MUST it ultimately do?",
+    "options": [
+      "Agree with cultural traditions",
+      "Remain purely theoretical forever",
+      "Avoid peer debate and testing",
+      "Conform to observational or experimental data"
+    ],
+    "answerIndex": 3,
+    "reason": "Theoretical ideas derived from logic must ultimately conform to observational or experimental data (p. 19)."
+  },
+  {
+    "id": "c9_science_ch1_q150",
+    "qNum": 150,
+    "question": "Which statement is INCORRECT regarding how scientific knowledge evolves?",
+    "options": [
+      "Scientific knowledge changes in light of new evidence and new ways of thinking",
+      "Changes in science move our understanding toward important truths about nature",
+      "Scientific knowledge is absolute and never revises itself",
+      "Collaboration and debate play key roles in refining scientific knowledge"
+    ],
+    "answerIndex": 2,
+    "reason": "Scientific knowledge is tentative and revisionary, never absolute (p. 20)."
+  },
+  {
+    "id": "c9_science_ch1_q151",
+    "qNum": 151,
+    "question": "Astronomy is the branch of science, which deals with:",
+    "options": [
+      "Heavenly bodies",
+      "Earthen bodies",
+      "Bodies in oceans",
+      "Anti-bodies"
+    ],
+    "answerIndex": 0,
+    "reason": "Astronomy involves the study of the universe beyond Earth (heavenly bodies) (pp. 22, 26)."
+  },
+  {
+    "id": "c9_science_ch1_q152",
+    "qNum": 152,
+    "question": "Which science deals with matter and energy and describe the material universe in terms of weight, mass etc.",
+    "options": [
+      "Life Science",
+      "Earth Sciences",
+      "Physical sciences",
+      "None of these"
+    ],
+    "answerIndex": 2,
+    "reason": "Physical sciences deal with matter and energy and describe the material universe in terms of weight, mass, and volume (pp. 21, 27–28)."
+  },
+  {
+    "id": "c9_science_ch1_q153",
+    "qNum": 153,
+    "question": "What is the largest distinction in categorizing the sciences that describe the physical universe?",
+    "options": [
+      "Whether a science is ancient or modern",
+      "Whether a science uses Latin or Greek names",
+      "Whether a science is studied indoors or outdoors",
+      "Whether a science is pure (theoretical) or applied (practical)"
+    ],
+    "answerIndex": 3,
+    "reason": "The largest distinction in science is pure/theoretical vs. applied/practical (pp. 21, 25)."
+  },
+  {
+    "id": "c9_science_ch1_q154",
+    "qNum": 154,
+    "question": "How does pure science differ from applied science?",
+    "options": [
+      "Pure science studies only living things, while applied science studies only rocks",
+      "There is no difference between pure and applied science",
+      "Pure science explains a phenomenon, while applied science determines how that phenomenon may be put to use",
+      "Pure science builds machines, while applied science only writes theories"
+    ],
+    "answerIndex": 2,
+    "reason": "Pure science explains a phenomenon; applied science determines how a phenomenon can be put to practical use (p. 21)."
+  },
+  {
+    "id": "c9_science_ch1_q155",
+    "qNum": 155,
+    "question": "In general, pure science is divided into which three main categories?",
+    "options": [
+      "ICT, nanotechnology, and engineering",
+      "Physical sciences, Earth sciences, and Life sciences",
+      "Ancient sciences, Medieval sciences, and Modern sciences",
+      "Optics, acoustics, and magnetism only"
+    ],
+    "answerIndex": 1,
+    "reason": "Pure science is generally divided into physical sciences, Earth sciences, and life sciences (p. 21)."
+  },
+  {
+    "id": "c9_science_ch1_q156",
+    "qNum": 156,
+    "question": "Which set of four branches belongs to Earth sciences?",
+    "options": [
+      "Geology, oceanography, meteorology, and paleontology",
+      "Botany, genetics, zoology, and medicine",
+      "Arithmetic, algebra, geometry, and calculus",
+      "Physics, chemistry, astronomy, and optics"
+    ],
+    "answerIndex": 0,
+    "reason": "Earth science includes geology, oceanography, meteorology, and paleontology (p. 22)."
+  },
+  {
+    "id": "c9_science_ch1_q157",
+    "qNum": 157,
+    "question": "Life science—also known as biology—is categorized into branches such as:",
+    "options": [
+      "Algebra, geometry, and calculus",
+      "Astronomy, acoustics, and metallurgy",
+      "Geology, meteorology, and oceanography",
+      "Botany, genetics, zoology, and medicine"
+    ],
+    "answerIndex": 3,
+    "reason": "Biology (life science) includes botany, genetics, zoology, medicine, etc. (p. 22)."
+  },
+  {
+    "id": "c9_science_ch1_q158",
+    "qNum": 158,
+    "question": "Which branch of physical science deals with the properties, composition, structure, and reactions of matter?",
+    "options": [
+      "Paleontology",
+      "Astronomy",
+      "Chemistry",
+      "Meteorology"
+    ],
+    "answerIndex": 2,
+    "reason": "Chemistry deals with the properties, composition, structure, and reactions of matter (p. 22)."
+  },
+  {
+    "id": "c9_science_ch1_q159",
+    "qNum": 159,
+    "question": "Astronomy—the study of the universe beyond Earth—is grouped under which major category of pure science?",
+    "options": [
+      "Life sciences",
+      "Physical sciences",
+      "Mathematical sciences",
+      "Medical sciences"
+    ],
+    "answerIndex": 1,
+    "reason": "Physical sciences include physics, chemistry, and astronomy (p. 22)."
+  },
+  {
+    "id": "c9_science_ch1_q160",
+    "qNum": 160,
+    "question": "Which specific physical science includes the study of time, light, and gravity?",
+    "options": [
+      "Physics",
+      "Paleontology",
+      "Zoology",
+      "Botany"
+    ],
+    "answerIndex": 0,
+    "reason": "Physics includes the study of time, light, and gravity (p. 22)."
+  },
+  {
+    "id": "c9_science_ch1_q161",
+    "qNum": 161,
+    "question": "Which branch of science includes arithmetic, algebra, geometry, and calculus?",
+    "options": [
+      "Medical science",
+      "Earth science",
+      "Life science",
+      "Mathematical science"
+    ],
+    "answerIndex": 3,
+    "reason": "Mathematical science involves arithmetic, algebra, geometry, and calculus (p. 22)."
+  },
+  {
+    "id": "c9_science_ch1_q162",
+    "qNum": 162,
+    "question": "Which category of pure science explains phenomena of Earth, its atmosphere, and the solar system to which it belongs?",
+    "options": [
+      "Life sciences",
+      "Biochemistry",
+      "Earth sciences",
+      "Applied medicine"
+    ],
+    "answerIndex": 2,
+    "reason": "Earth sciences explain Earth's structure, composition, atmosphere, and its solar system (pp. 21–22)."
+  },
+  {
+    "id": "c9_science_ch1_q163",
+    "qNum": 163,
+    "question": "What are the three basic tools used in the scientific process to obtain objective knowledge?",
+    "options": [
+      "Painting, writing, and reciting",
+      "Observations, reasoning, and experimentation",
+      "Mining, farming, and trading",
+      "Guessing, debating, and voting"
+    ],
+    "answerIndex": 1,
+    "reason": "In the scientific process, observations, reasoning, and experimentation are the basic tools (p. 21)."
+  },
+  {
+    "id": "c9_science_ch1_q164",
+    "qNum": 164,
+    "question": "Why has scientific knowledge been divided into several branches and sub-branches?",
+    "options": [
+      "To make scientific knowledge more systematic",
+      "Because physics cannot interact with biology",
+      "Because different branches have no relationship with each other",
+      "To prevent scientists from collaborating"
+    ],
+    "answerIndex": 0,
+    "reason": "Science is divided into branches and sub-branches to make scientific knowledge more systematic (p. 21)."
+  },
+  {
+    "id": "c9_science_ch1_q165",
+    "qNum": 165,
+    "question": "Life science (biology) studies which aspects of living organisms?",
+    "options": [
+      "Only weight, mass, and volume of non-living rocks",
+      "Only planetary orbits beyond Earth",
+      "Only algebraic equations and calculus",
+      "Evolution, development, distribution, origin, structure, and function"
+    ],
+    "answerIndex": 3,
+    "reason": "Biology studies the evolution, development, distribution, origin, structure, and function of living things (p. 22)."
+  },
+  {
+    "id": "c9_science_ch1_q166",
+    "qNum": 166,
+    "question": "When different categories of pure science overlap, a new 'compound science' can develop. Which compound science observes and explains chemical processes in living things such as photosynthesis and blood chemistry?",
+    "options": [
+      "Meteorology",
+      "Astronomy",
+      "Biochemistry",
+      "Paleontology"
+    ],
+    "answerIndex": 2,
+    "reason": "Biochemistry is a compound science observing and explaining chemical processes in living things like photosynthesis and blood chemistry (p. 22)."
+  },
+  {
+    "id": "c9_science_ch1_q167",
+    "qNum": 167,
+    "question": "Besides biochemistry, which trio represents examples of compound (overlapping) sciences?",
+    "options": [
+      "Tractors, scrapers, and harvesters",
+      "Biophysics, biostatistics, and environmental chemistry",
+      "Arithmetic, algebra, and geometry",
+      "Plague, cholera, and typhoid"
+    ],
+    "answerIndex": 1,
+    "reason": "Examples of compound sciences include biochemistry, biophysics, biostatistics, and environmental chemistry (p. 22)."
+  },
+  {
+    "id": "c9_science_ch1_q168",
+    "qNum": 168,
+    "question": "Nanotechnology is the study of manipulating matter on an atomic and molecular scale, developing structures with at least one dimension sized from:",
+    "options": [
+      "1 to 100 nanometres",
+      "1 to 100 millimetres",
+      "1 to 100 centimetres",
+      "1 to 100 kilometres"
+    ],
+    "answerIndex": 0,
+    "reason": "Nanotechnology deals with materials/devices having at least one dimension sized from 1 to 100 nanometres (p. 23)."
+  },
+  {
+    "id": "c9_science_ch1_q169",
+    "qNum": 169,
+    "question": "What does the acronym ICT stand for in modern science and technology?",
+    "options": [
+      "Industrial Computer Training",
+      "Integrated Cellular Therapy",
+      "International Chemical Testing",
+      "Information and Communications Technologies"
+    ],
+    "answerIndex": 3,
+    "reason": "ICT stands for Information and Communications Technologies (pp. 23, 25)."
+  },
+  {
+    "id": "c9_science_ch1_q170",
+    "qNum": 170,
+    "question": "How does photosynthesis illustrate the overlap among physics, chemistry, and biology?",
+    "options": [
+      "Photosynthesis proves that branches of science never overlap",
+      "Photosynthesis uses only mathematical geometry with no light or chemicals",
+      "Light (physics) supplies the energy for the chemical process of food production in plants (biology)",
+      "Photosynthesis occurs only in non-living rocks studied by geology"
+    ],
+    "answerIndex": 2,
+    "reason": "Light (physics) drives the chemical process of photosynthesis/food production in plants (biology) (p. 22)."
+  },
+  {
+    "id": "c9_science_ch1_q171",
+    "qNum": 171,
+    "question": "How have Information and Communications Technologies (ICT) impacted modern economies?",
+    "options": [
+      "Eliminated the need for agriculture and medicine",
+      "Enhanced productivity and enabled more individuals, firms, and countries to join the knowledge-based economy",
+      "Restricted scientific knowledge to only one country",
+      "Replaced all pure sciences with manual labor"
+    ],
+    "answerIndex": 1,
+    "reason": "ICT enhanced productivity in advanced economies and enabled broader participation in the knowledge-based economy (pp. 23, 25)."
+  },
+  {
+    "id": "c9_science_ch1_q172",
+    "qNum": 172,
+    "question": "Continuing progress in which three cutting-edge areas (including broadband technologies) promises further improvements in living standards and the economy?",
+    "options": [
+      "Biotechnology, nanotechnology, and Information Technology",
+      "Only fossil fuel burning and coal mining",
+      "Pure philosophy without experimentation",
+      "Bronze metallurgy, alchemy, and astrology"
+    ],
+    "answerIndex": 0,
+    "reason": "Progress in biotechnology, nanotechnology, and Information Technology (including broadband) promises further economic and living-standard gains (p. 23)."
+  },
+  {
+    "id": "c9_science_ch1_q173",
+    "qNum": 173,
+    "question": "Which of the following is a societal benefit of new technologies developed through Science and Technology (S&T)?",
+    "options": [
+      "Stopping medical advances in genetics",
+      "Preventing all branches of science from overlapping",
+      "Increasing waterlogging and salinity",
+      "Protecting the environment, building safer homes/ schools/factories, and developing energy-saving transport"
+    ],
+    "answerIndex": 3,
+    "reason": "New technologies protect the environment, build safer structures, and develop energy-saving transport systems (p. 22)."
+  },
+  {
+    "id": "c9_science_ch1_q174",
+    "qNum": 174,
+    "question": "Advances in which biological field are specifically noted for saving lives and improving health standards worldwide?",
+    "options": [
+      "Paleontology",
+      "Oceanography",
+      "Genetics",
+      "Cartography"
+    ],
+    "answerIndex": 2,
+    "reason": "Advances in genetics save lives and improve health standards throughout the world (p. 22)."
+  },
+  {
+    "id": "c9_science_ch1_q175",
+    "qNum": 175,
+    "question": "At what scale does nanotechnology manipulate matter?",
+    "options": [
+      "Kilometre geological scale",
+      "Atomic and molecular scale",
+      "Macroscopic architectural scale",
+      "Planetary and galactic scale"
+    ],
+    "answerIndex": 1,
+    "reason": "Nanotechnology is the study of manipulating matter on an atomic and molecular scale (p. 23)."
+  },
+  {
+    "id": "c9_science_ch1_q176",
+    "qNum": 176,
+    "question": "Which statement best describes the relationship between different branches of science?",
+    "options": [
+      "All branches of science are interrelated and frequently overlap",
+      "Biology has no connection to chemistry or physics",
+      "Every branch of science operates in complete isolation",
+      "Pure sciences never interact with applied sciences"
+    ],
+    "answerIndex": 0,
+    "reason": "All branches of science are interrelated, and distinctions between pure and applied sciences can blur into compound sciences (pp. 22, 24)."
+  },
+  {
+    "id": "c9_science_ch1_q177",
+    "qNum": 177,
+    "question": "Which compound science combines principles of biology and statistics?",
+    "options": [
+      "Biochemistry",
+      "Environmental chemistry",
+      "Geology",
+      "Biostatistics"
+    ],
+    "answerIndex": 3,
+    "reason": "Biostatistics is a compound science combining biology and statistics (p. 22)."
+  },
+  {
+    "id": "c9_science_ch1_q178",
+    "qNum": 178,
+    "question": "Which compound science combines principles of biology and physics?",
+    "options": [
+      "Meteorology",
+      "Arithmetic",
+      "Biophysics",
+      "Paleontology"
+    ],
+    "answerIndex": 2,
+    "reason": "Biophysics is a compound science formed where biology and physics overlap (p. 22)."
+  },
+  {
+    "id": "c9_science_ch1_q179",
+    "qNum": 179,
+    "question": "In the abbreviation 'S&T', what do the letters stand for?",
+    "options": [
+      "Surgery and Therapy",
+      "Science and Technology",
+      "Space and Time",
+      "Salinity and Temperature"
+    ],
+    "answerIndex": 1,
+    "reason": "S&T stands for Science and Technology, which pushes back the frontier of knowledge (pp. 22, 25)."
+  },
+  {
+    "id": "c9_science_ch1_q180",
+    "qNum": 180,
+    "question": "Blood chemistry is given as an example of a subject studied in which compound science?",
+    "options": [
+      "Biochemistry",
+      "Astronomy",
+      "Meteorology",
+      "Paleontology"
+    ],
+    "answerIndex": 0,
+    "reason": "Biochemistry observes and explains chemical processes of living things such as photosynthesis and blood chemistry (p. 22)."
+  }
+]
