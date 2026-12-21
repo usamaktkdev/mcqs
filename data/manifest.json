@@ -307,6 +307,12 @@
               "title": "Unit 3: Health, Diseases and Prevention",
               "file": "data/class9/science/ch3.json",
               "count": 180
+            },
+            {
+              "id": "c9_science_ch4",
+              "title": "Unit 4: Population and Environment",
+              "file": "data/class9/science/ch4.json",
+              "count": 180
             }
           ]
         }

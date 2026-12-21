@@ -1,0 +1,2342 @@
+[
+  {
+    "id": "c9_science_ch4_q1",
+    "qNum": 1,
+    "question": "Rapidly growing human population is regarded as a major modern concern primarily because it affects which spheres of life?",
+    "options": [
+      "Only educational and religious spheres",
+      "Only military and transport spheres",
+      "Only agricultural and industrial spheres",
+      "Economic, political, environmental, and social spheres"
+    ],
+    "answerIndex": 3,
+    "reason": "Population growth affects economic, political, environmental, and social spheres of life (p. 134, p. 150)."
+  },
+  {
+    "id": "c9_science_ch4_q2",
+    "qNum": 2,
+    "question": "Why are rich and developed nations also affected by overpopulation occurring mainly in poor and developing countries?",
+    "options": [
+      "Developed nations lack modern technology to monitor population",
+      "Developed countries have higher birth rates than developing countries",
+      "All nations share the same planet Earth, atmosphere, and resources, and environmental hazards see no rich or poor",
+      "Environmental hazards are legally restricted to rich nations"
+    ],
+    "answerIndex": 2,
+    "reason": "All humans share one planet, atmosphere, and resources; environmental hazards affect rich and poor alike (p. 134)."
+  },
+  {
+    "id": "c9_science_ch4_q3",
+    "qNum": 3,
+    "question": "According to the World Scientists Warning to Humanity, what must humanity accept if we are to halt the destruction of our environment?",
+    "options": [
+      "Complete abandonment of agriculture",
+      "Limits to unrestrained population growth",
+      "Elimination of all international trade",
+      "Stopping all medical research"
+    ],
+    "answerIndex": 1,
+    "reason": "World Scientists Warning to Humanity states we must accept limits to population growth to halt environmental destruction (p. 134)."
+  },
+  {
+    "id": "c9_science_ch4_q4",
+    "qNum": 4,
+    "question": "According to the World Scientists Warning to Humanity, pressures from unrestrained population growth put demands on the natural world that can overwhelm efforts to achieve a:",
+    "options": [
+      "Military alliance",
+      "Sustainable future",
+      "Space colony",
+      "Higher birth rate"
+    ],
+    "answerIndex": 1,
+    "reason": "Unrestrained population growth can overwhelm any efforts to achieve a sustainable future (p. 134)."
+  },
+  {
+    "id": "c9_science_ch4_q5",
+    "qNum": 5,
+    "question": "Which of the following socioeconomic problems commonly result directly from overpopulation?",
+    "options": [
+      "Decreased demand for schools and hospitals",
+      "Labour surplus in agriculture and zero inflation",
+      "Elimination of poverty and lower healthcare costs",
+      "Unemployment, poverty, and restriction of economic expansion"
+    ],
+    "answerIndex": 3,
+    "reason": "Unemployment, poverty, and restriction of economic expansion result from overpopulation (p. 135)."
+  },
+  {
+    "id": "c9_science_ch4_q6",
+    "qNum": 6,
+    "question": "When a country's population increases rapidly, public costs are directly strained in which areas of urban growth?",
+    "options": [
+      "Only space exploration and deep-sea mining",
+      "Only luxury tourism and aviation",
+      "Health, education, and other urban services",
+      "Only mineral exports"
+    ],
+    "answerIndex": 2,
+    "reason": "Increasing population affects costs on health, education, and other areas of urban growth (p. 135)."
+  },
+  {
+    "id": "c9_science_ch4_q7",
+    "qNum": 7,
+    "question": "Which statement is NOT true regarding the global impact of human overpopulation?",
+    "options": [
+      "Overpopulation in one part of the world can produce obvious environmental impacts in other parts",
+      "Rich and developed nations are completely immune to environmental hazards from overpopulation elsewhere",
+      "All nations share the same atmosphere and planet Earth",
+      "Overpopulation is more significant in poor and developing countries"
+    ],
+    "answerIndex": 1,
+    "reason": "Environmental hazards see no rich or poor; developed nations are also affected (p. 134)."
+  },
+  {
+    "id": "c9_science_ch4_q8",
+    "qNum": 8,
+    "question": "Why can overpopulation in one region of the world produce obvious environmental impacts in distant regions?",
+    "options": [
+      "Because the Earth's atmosphere and planetary resources are shared globally",
+      "Because oceans block all atmospheric pollutants",
+      "Because every nation has identical birth rates",
+      "Because censuses are only held in developed countries"
+    ],
+    "answerIndex": 0,
+    "reason": "Sharing the same planet, atmosphere, and resources means local overpopulation has global environmental effects (p. 134)."
+  },
+  {
+    "id": "c9_science_ch4_q9",
+    "qNum": 9,
+    "question": "Which of the following is NOT listed as a direct economic or social consequence of overpopulation?",
+    "options": [
+      "Unemployment",
+      "Poverty",
+      "Restriction of economic expansion",
+      "Rapid expansion of per-capita wealth"
+    ],
+    "answerIndex": 3,
+    "reason": "Overpopulation restricts economic expansion and causes unemployment and poverty, not per-capita wealth expansion (p. 135)."
+  },
+  {
+    "id": "c9_science_ch4_q10",
+    "qNum": 10,
+    "question": "In which group of countries is the problem of rapid human population growth currently most significant?",
+    "options": [
+      "Highly industrialized European nations only",
+      "Island nations with zero birth rate",
+      "Poor and developing countries",
+      "Thinly populated polar nations"
+    ],
+    "answerIndex": 2,
+    "reason": "Overpopulation is more significant in poor and developing countries, though developed nations are also affected (p. 134)."
+  },
+  {
+    "id": "c9_science_ch4_q11",
+    "qNum": 11,
+    "question": "Which international statement warned that unrestrained population growth puts overwhelming demands on the natural world?",
+    "options": [
+      "Global Maritime Treaty",
+      "World Scientists Warning to Humanity",
+      "Universal Postal Union Charter",
+      "International Aviation Accord"
+    ],
+    "answerIndex": 1,
+    "reason": "The World Scientists Warning to Humanity highlighted the threat of unrestrained population growth (p. 134)."
+  },
+  {
+    "id": "c9_science_ch4_q12",
+    "qNum": 12,
+    "question": "All of the following spheres of life are affected by rapid population growth EXCEPT:",
+    "options": [
+      "None of these — all four spheres are affected",
+      "Economic sphere",
+      "Political sphere",
+      "Environmental and social spheres"
+    ],
+    "answerIndex": 0,
+    "reason": "All four spheres—economic, political, environmental, and social—are affected by rapid population growth (p. 134)."
+  },
+  {
+    "id": "c9_science_ch4_q13",
+    "qNum": 13,
+    "question": "How does rapid population growth affect a developing nation's ability to fund health and education?",
+    "options": [
+      "It eliminates the need for national planning",
+      "It guarantees surplus government revenue",
+      "It reduces the total number of schools and clinics needed",
+      "It increases the financial burden and cost on health, education, and urban services"
+    ],
+    "answerIndex": 3,
+    "reason": "Rising population raises the cost and pressure on health, education, and other areas of urban growth (p. 135)."
+  },
+  {
+    "id": "c9_science_ch4_q14",
+    "qNum": 14,
+    "question": "Which phrase best summarizes why environmental hazards from overpopulation transcend national borders?",
+    "options": [
+      "Developed nations have separate atmospheres",
+      "Environmental hazards stay inside developing nations",
+      "Environmental hazards see no rich or poor",
+      "Only coastal nations experience environmental hazards"
+    ],
+    "answerIndex": 2,
+    "reason": "Environmental hazards see no rich or poor because all people share the same planet and atmosphere (p. 134)."
+  },
+  {
+    "id": "c9_science_ch4_q15",
+    "qNum": 15,
+    "question": "Which pair of economic problems is directly linked to unchecked population growth in developing regions?",
+    "options": [
+      "Deflation and surplus housing",
+      "Unemployment and restriction of economic expansion",
+      "Falling food demand and excess farmland",
+      "Zero taxation and labour excess in medicine"
+    ],
+    "answerIndex": 1,
+    "reason": "Unemployment, poverty, and restriction of economic expansion result from overpopulation (p. 135)."
+  },
+  {
+    "id": "c9_science_ch4_q16",
+    "qNum": 16,
+    "question": "What caused dramatic increases in human population growth during the 20th Century?",
+    "options": [
+      "Advancements in agriculture and technology",
+      "Decrease in global rainfall",
+      "Decline in food production",
+      "Expansion of ancient empires"
+    ],
+    "answerIndex": 0,
+    "reason": "20th-century advancements in agriculture and technology caused dramatic increases in human population growth (p. 135, p. 150; ETEA DM 2025 match)."
+  },
+  {
+    "id": "c9_science_ch4_q17",
+    "qNum": 17,
+    "question": "How did the world's human population behave before and during the 19th Century?",
+    "options": [
+      "It experienced its sharpest exponential explosion",
+      "It doubled every two years",
+      "It shrank continuously to under one million",
+      "It grew steadily but remained in a relatively stable state"
+    ],
+    "answerIndex": 3,
+    "reason": "Before and during the 19th Century, world population grew steadily but remained in a stable state (p. 135)."
+  },
+  {
+    "id": "c9_science_ch4_q18",
+    "qNum": 18,
+    "question": "What is the most basic way to measure a population—simply counting everyone in a particular area—called?",
+    "options": [
+      "Emigration",
+      "Urbanization",
+      "Census",
+      "Carrying capacity"
+    ],
+    "answerIndex": 2,
+    "reason": "Counting everyone in an area is called a census, usually undertaken by government officials (p. 135, p. 150)."
+  },
+  {
+    "id": "c9_science_ch4_q19",
+    "qNum": 19,
+    "question": "Who conducted the first census in the Islamic world?",
+    "options": [
+      "Hazrat Usman Ghani (R.A.A.)",
+      "Hazrat Umar Farooq (R.A.A.)",
+      "Hazrat Ali (R.A.A.)",
+      "Hazrat Abu Bakr Siddique (R.A.A.)"
+    ],
+    "answerIndex": 1,
+    "reason": "In the Islamic world, the first census was conducted by Hazrat Umar Farooq (R.A.A.) (p. 135)."
+  },
+  {
+    "id": "c9_science_ch4_q20",
+    "qNum": 20,
+    "question": "For what two primary purposes did the Roman Empire conduct censuses?",
+    "options": [
+      "Measuring the pool of military-age men and taxation purposes",
+      "Counting factory machinery and exports",
+      "Building schools and measuring rainfall",
+      "Tracking wildlife migration and forest area"
+    ],
+    "answerIndex": 0,
+    "reason": "The Roman Empire conducted censuses to measure the pool of military-age men and for taxation purposes (p. 135)."
+  },
+  {
+    "id": "c9_science_ch4_q21",
+    "qNum": 21,
+    "question": "According to historical estimates of world population, approximately how many humans lived on Earth at the dawn of the 20th century?",
+    "options": [
+      "200 million",
+      "50 million",
+      "10 million",
+      "1.5 billion"
+    ],
+    "answerIndex": 3,
+    "reason": "At the dawn of the 20th century, 1.5 billion humans lived on the planet (p. 135 FYI box)."
+  },
+  {
+    "id": "c9_science_ch4_q22",
+    "qNum": 22,
+    "question": "According to historical estimates of world population, roughly how many humans lived in 10,000 B.C.?",
+    "options": [
+      "200 million",
+      "1.5 billion",
+      "Between 1 million and 10 million",
+      "50 million"
+    ],
+    "answerIndex": 2,
+    "reason": "In 10,000 B.C., there were between 1 and 10 million humans (p. 135 FYI box)."
+  },
+  {
+    "id": "c9_science_ch4_q23",
+    "qNum": 23,
+    "question": "By 1,000 B.C., world human population had reached approximately:",
+    "options": [
+      "1.5 billion",
+      "50 million",
+      "10 million",
+      "200 million"
+    ],
+    "answerIndex": 1,
+    "reason": "By 1,000 B.C., there were approximately 50 million humans (p. 135 FYI box)."
+  },
+  {
+    "id": "c9_science_ch4_q24",
+    "qNum": 24,
+    "question": "By A.D. 600, worldwide human population had reached approximately:",
+    "options": [
+      "200 million",
+      "50 million",
+      "10 million",
+      "1.5 billion"
+    ],
+    "answerIndex": 0,
+    "reason": "In A.D. 600, worldwide population had reached 200 million (p. 135 FYI box)."
+  },
+  {
+    "id": "c9_science_ch4_q25",
+    "qNum": 25,
+    "question": "Why is a census regarded as a prerequisite in any modern country's successful planning?",
+    "options": [
+      "It automatically lowers the crude birth rate",
+      "It replaces environmental laws",
+      "It stops all migration across borders",
+      "It provides systematic data on population elements needed for national planning"
+    ],
+    "answerIndex": 3,
+    "reason": "A census is a prerequisite for successful planning and paves the way for systematic study of population elements (p. 136)."
+  },
+  {
+    "id": "c9_science_ch4_q26",
+    "qNum": 26,
+    "question": "In the past, besides governments, which organizations carried out censuses usually at a local or regional level?",
+    "options": [
+      "Sports federations",
+      "Commercial airlines",
+      "Religious organizations",
+      "Mining syndicates"
+    ],
+    "answerIndex": 2,
+    "reason": "In the past, religious organizations carried out censuses, usually on a local or regional level (p. 135)."
+  },
+  {
+    "id": "c9_science_ch4_q27",
+    "qNum": 27,
+    "question": "Which chronological sequence correctly matches historical world population estimates from earliest to latest?",
+    "options": [
+      "50 million (10,000 B.C.) → 1–10 million (1,000 B.C.) → 1.5 billion (A.D. 600) → 200 million (20th c.)",
+      "1–10 million (10,000 B.C.) → 50 million (1,000 B.C.) → 200 million (A.D. 600) → 1.5 billion (dawn of 20th c.)",
+      "200 million (10,000 B.C.) → 50 million (1,000 B.C.) → 10 million (A.D. 600) → 1.5 billion (20th c.)",
+      "1.5 billion (10,000 B.C.) → 200 million (1,000 B.C.) → 50 million (A.D. 600) → 10 million (20th c.)"
+    ],
+    "answerIndex": 1,
+    "reason": "World population rose from 1–10M (10,000 B.C.) to 50M (1,000 B.C.), 200M (A.D. 600), and 1.5B at the dawn of the 20th century (p. 135)."
+  },
+  {
+    "id": "c9_science_ch4_q28",
+    "qNum": 28,
+    "question": "Which statement about a census is accurate?",
+    "options": [
+      "It is the most basic way to measure population, though not necessarily the easiest or most accurate",
+      "It only counts infants under age one",
+      "It was invented in the 21st century",
+      "It is the easiest and always 100% error-free method"
+    ],
+    "answerIndex": 0,
+    "reason": "A census is the most basic way to measure population, though not necessarily the easiest or most accurate (p. 135)."
+  },
+  {
+    "id": "c9_science_ch4_q29",
+    "qNum": 29,
+    "question": "Who usually undertakes modern national censuses?",
+    "options": [
+      "Foreign airlines",
+      "Private tourist agencies",
+      "Local farmers only",
+      "Government officials"
+    ],
+    "answerIndex": 3,
+    "reason": "A census is usually undertaken by government officials (p. 135, p. 150)."
+  },
+  {
+    "id": "c9_science_ch4_q30",
+    "qNum": 30,
+    "question": "The dramatic increases in human population growth that began in the 20th Century have:",
+    "options": [
+      "Completely stopped by 1950",
+      "Reversed into rapid global depopulation",
+      "Continued through to the 21st Century",
+      "Occurred only in ancient Rome"
+    ],
+    "answerIndex": 2,
+    "reason": "Dramatic population increases from the 20th Century have continued through to the 21st Century (p. 135)."
+  },
+  {
+    "id": "c9_science_ch4_q31",
+    "qNum": 31,
+    "question": "Number of births per 1000 is:",
+    "options": [
+      "Growth rate",
+      "Conception rate",
+      "Reproduction rate",
+      "Crude birth rate"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q3: Crude birth rate is the number of live births per 1,000 people in a population (p. 136, p. 152)."
+  },
+  {
+    "id": "c9_science_ch4_q32",
+    "qNum": 32,
+    "question": "The study of population is called",
+    "options": [
+      "Demography",
+      "Population explosion",
+      "Population dynamics",
+      "Census"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q4: Demography is the study of human populations (p. 136, p. 152)."
+  },
+  {
+    "id": "c9_science_ch4_q33",
+    "qNum": 33,
+    "question": "Which definition best describes demography?",
+    "options": [
+      "The study of soil erosion and dam silting",
+      "The counting of livestock on a grassland",
+      "The study of atmospheric gases",
+      "The scientific study of human populations— including their size, composition, movement, growth, and control"
+    ],
+    "answerIndex": 3,
+    "reason": "Demography studies human population size, composition, movement, growth effects, and control (p. 136, Ex. B Q1)."
+  },
+  {
+    "id": "c9_science_ch4_q34",
+    "qNum": 34,
+    "question": "The word 'demography' is derived from a Greek word meaning:",
+    "options": [
+      "Counting of soldiers",
+      "Limits of nature",
+      "Description of people",
+      "Growth of cities"
+    ],
+    "answerIndex": 2,
+    "reason": "Demography comes from the Greek word meaning 'description of people' (p. 136)."
+  },
+  {
+    "id": "c9_science_ch4_q35",
+    "qNum": 35,
+    "question": "How do demographers calculate the crude birth rate of a population?",
+    "options": [
+      "(Number of live births in a year ÷ Total land area) × 1,000",
+      "(Number of live births in a year ÷ Total population) × 1,000",
+      "(Total population ÷ Number of live births in a year) × 100",
+      "(Number of live births in a year − Number of deaths) × 100"
+    ],
+    "answerIndex": 1,
+    "reason": "Crude birth rate = (live births in a year / total population) × 1,000 (p. 137, p. 150)."
+  },
+  {
+    "id": "c9_science_ch4_q36",
+    "qNum": 36,
+    "question": "Which set lists central demographic variables studied by demographers?",
+    "options": [
+      "Fertility, mortality and life expectancy, migration, urbanization, and carrying capacity",
+      "Photosynthesis, respiration, transpiration, and pollination",
+      "Salinity, silting, magnetism, and refraction",
+      "Condensation, evaporation, precipitation, and sublimation"
+    ],
+    "answerIndex": 0,
+    "reason": "Central demographic variables include fertility, mortality/life expectancy, migration, urbanization, and carrying capacity (p. 136)."
+  },
+  {
+    "id": "c9_science_ch4_q37",
+    "qNum": 37,
+    "question": "In 2005 data on countries with the most births per year, which two countries ranked first and second globally?",
+    "options": [
+      "Nigeria (5.3 million) and Indonesia (5.0 million)",
+      "US (4.1 million) and Brazil (3.1 million)",
+      "Pakistan (4.4 million) and Bangladesh (4.3 million)",
+      "India (24.1 million) and China (16.7 million)"
+    ],
+    "answerIndex": 3,
+    "reason": "In 2005, India (24.1M) and China (16.7M) had the most annual births (p. 136)."
+  },
+  {
+    "id": "c9_science_ch4_q38",
+    "qNum": 38,
+    "question": "In 2005 annual birth statistics, approximately how many million births were recorded in Pakistan?",
+    "options": [
+      "2.7 million",
+      "16.7 million",
+      "4.4 million",
+      "24.1 million"
+    ],
+    "answerIndex": 2,
+    "reason": "Pakistan recorded 4.4 million births in 2005, ranking 5th behind India, China, Nigeria, and Indonesia (p. 136)."
+  },
+  {
+    "id": "c9_science_ch4_q39",
+    "qNum": 39,
+    "question": "A city has a total population of 500,000 and records 12,500 live births in one year. What is its crude birth rate?",
+    "options": [
+      "2.5 per 1,000",
+      "25 per 1,000",
+      "40 per 1,000",
+      "250 per 1,000"
+    ],
+    "answerIndex": 1,
+    "reason": "CBR = (12,500 / 500,000) × 1,000 = 25 live births per 1,000 people (p. 137)."
+  },
+  {
+    "id": "c9_science_ch4_q40",
+    "qNum": 40,
+    "question": "A town of 200,000 people has 4,800 live births in a year. Its crude birth rate is:",
+    "options": [
+      "24 per 1,000",
+      "48 per 1,000",
+      "2.4 per 1,000",
+      "12 per 1,000"
+    ],
+    "answerIndex": 0,
+    "reason": "CBR = (4,800 / 200,000) × 1,000 = 24 per 1,000 (variant of B3)."
+  },
+  {
+    "id": "c9_science_ch4_q41",
+    "qNum": 41,
+    "question": "Scientists who specialize in working on different aspects of human populations—such as size, composition, and movement—are called:",
+    "options": [
+      "Botanists",
+      "Radiologists",
+      "Metallurgists",
+      "Demographers"
+    ],
+    "answerIndex": 3,
+    "reason": "Demographers are persons working on different aspects of human population (p. 136–137; variant of B4)."
+  },
+  {
+    "id": "c9_science_ch4_q42",
+    "qNum": 42,
+    "question": "Which of the following is NOT a core subject examined by demography?",
+    "options": [
+      "Size and composition of human populations",
+      "Movement of people from one region to another",
+      "Chemical composition of igneous rocks",
+      "Effects of population growth and its control"
+    ],
+    "answerIndex": 2,
+    "reason": "Demography studies human population size, composition, migration, growth, and control—not geology (p. 136; variant of B15)."
+  },
+  {
+    "id": "c9_science_ch4_q43",
+    "qNum": 43,
+    "question": "To determine a country's fertility rate and crude birth rate, demographers rely primarily on:",
+    "options": [
+      "Weather forecasts",
+      "Governmental records",
+      "Satellite maps of forests",
+      "Private diaries"
+    ],
+    "answerIndex": 1,
+    "reason": "Demographers use governmental records to figure the crude birth rate (p. 136)."
+  },
+  {
+    "id": "c9_science_ch4_q44",
+    "qNum": 44,
+    "question": "In 2005 data on countries with the most births per year, which country ranked third globally after India and China?",
+    "options": [
+      "Nigeria (5.3 million)",
+      "Brazil (3.1 million)",
+      "Pakistan (4.4 million)",
+      "United States (4.1 million)"
+    ],
+    "answerIndex": 0,
+    "reason": "Nigeria ranked 3rd with 5.3 million births in 2005, followed by Indonesia (5.0M) and Pakistan (4.4M) (p. 136)."
+  },
+  {
+    "id": "c9_science_ch4_q45",
+    "qNum": 45,
+    "question": "Which two countries each recorded 2.7 million births in 2005 among the top ten countries for annual births?",
+    "options": [
+      "India and China",
+      "Pakistan and Bangladesh",
+      "Nigeria and Indonesia",
+      "DR of Congo and Ethiopia"
+    ],
+    "answerIndex": 3,
+    "reason": "Both DR of Congo and Ethiopia recorded 2.7 million births in 2005 (p. 136)."
+  },
+  {
+    "id": "c9_science_ch4_q46",
+    "qNum": 46,
+    "question": "Crude death rate is",
+    "options": [
+      "Total death in a specific year / total population in that year multiplied by 1000",
+      "Total population in that year - total death in a specific year",
+      "Total population in that year + total death in a specific year",
+      "Total death in a specific year / total population in that multiplied by 100 year"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q7: Crude death rate = (total deaths in a year / total population) × 1,000 (p. 137, p. 153)."
+  },
+  {
+    "id": "c9_science_ch4_q47",
+    "qNum": 47,
+    "question": "Crude death rate is also known as",
+    "options": [
+      "Mortality rates",
+      "Infant mortality rate",
+      "life span",
+      "None of these"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q8: Crude death rate is also known as mortality rate (p. 137, p. 153)."
+  },
+  {
+    "id": "c9_science_ch4_q48",
+    "qNum": 48,
+    "question": "The maximum number of year that an individual could live",
+    "options": [
+      "Life span",
+      "Life expectancy",
+      "Birth rate",
+      "Fertility"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q9: Life span is the maximum number of years an individual could live, whereas life expectancy is the average lifespan of a society (p. 138, p. 153 )."
+  },
+  {
+    "id": "c9_science_ch4_q49",
+    "qNum": 49,
+    "question": "What is the key difference between crude birth rate and crude death rate?",
+    "options": [
+      "Crude birth rate counts live births per 1,000 population per year, whereas crude death rate counts deaths per 1,000 population per year",
+      "Crude birth rate applies only to infants, while crude death rate applies only to adults",
+      "Crude birth rate decreases population, while crude death rate increases population",
+      "Crude birth rate is multiplied by 100, while crude death rate is multiplied by 1,000"
+    ],
+    "answerIndex": 0,
+    "reason": "CBR measures annual live births per 1,000 population; CDR measures annual deaths per 1,000 population (pp. 136–137, Ex. B Q2)."
+  },
+  {
+    "id": "c9_science_ch4_q50",
+    "qNum": 50,
+    "question": "How is infant mortality rate defined by demographers?",
+    "options": [
+      "Average number of years a newborn is expected to live",
+      "Number of deaths among children under age five per 100 total population",
+      "Number of deaths among infants under age one for each 1,000 live births in a year",
+      "Total deaths of all ages divided by total population times 1,000"
+    ],
+    "answerIndex": 2,
+    "reason": "Infant mortality rate = deaths among infants under age one per 1,000 live births in a year (p. 138, Ex. B Q3)."
+  },
+  {
+    "id": "c9_science_ch4_q51",
+    "qNum": 51,
+    "question": "How is life expectancy defined in demography?",
+    "options": [
+      "The maximum theoretical age any human has ever reached",
+      "The average lifespan of a society's population",
+      "The number of births per 1,000 people",
+      "The number of immigrants entering a country"
+    ],
+    "answerIndex": 1,
+    "reason": "Life expectancy is the average lifespan of a society's population (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q52",
+    "qNum": 52,
+    "question": "How does a low infant mortality rate correlate with a society's life expectancy?",
+    "options": [
+      "A low infant mortality rate correlates with a higher life expectancy",
+      "Infant mortality rate has zero effect on life expectancy",
+      "Low infant mortality causes higher crude death rates",
+      "A low infant mortality rate correlates with a lower life expectancy"
+    ],
+    "answerIndex": 0,
+    "reason": "A low infant mortality rate correlates with a higher life expectancy (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q53",
+    "qNum": 53,
+    "question": "What does the demographic term 'mortality' refer to?",
+    "options": [
+      "The maximum number of cattle on a pasture",
+      "The number of live births in a society's population",
+      "The movement of people into cities",
+      "The number of deaths in a society's population"
+    ],
+    "answerIndex": 3,
+    "reason": "Mortality is the number of deaths in a society's population (p. 137)."
+  },
+  {
+    "id": "c9_science_ch4_q54",
+    "qNum": 54,
+    "question": "Among the countries with the highest death rates in the world, which African nation ranks highest (~29.92 deaths per 1,000 population), followed by Angola (25.86)?",
+    "options": [
+      "China",
+      "Pakistan",
+      "Botswana",
+      "Brazil"
+    ],
+    "answerIndex": 2,
+    "reason": "Botswana (~29.92) and Angola (25.86) top the highest death rates per 1,000 population (p. 137)."
+  },
+  {
+    "id": "c9_science_ch4_q55",
+    "qNum": 55,
+    "question": "Which South/Central Asian country appears among the top ten countries with the highest death rates in the world (21.12 deaths per 1,000 population)?",
+    "options": [
+      "India",
+      "Afghanistan",
+      "Bangladesh",
+      "China"
+    ],
+    "answerIndex": 1,
+    "reason": "Afghanistan appears in the highest death-rate list at 21.12 deaths per 1,000 population (p. 137)."
+  },
+  {
+    "id": "c9_science_ch4_q56",
+    "qNum": 56,
+    "question": "A district with a total population of 400,000 records 3,200 deaths in one year. What is its crude death rate?",
+    "options": [
+      "8 per 1,000",
+      "12.5 per 1,000",
+      "0.8 per 1,000",
+      "80 per 1,000"
+    ],
+    "answerIndex": 0,
+    "reason": "CDR = (3,200 / 400,000) × 1,000 = 8 deaths per 1,000 people (variant of B7)."
+  },
+  {
+    "id": "c9_science_ch4_q57",
+    "qNum": 57,
+    "question": "Which statement is INCORRECT regarding crude death rate?",
+    "options": [
+      "It is also known as mortality rate",
+      "It measures annual deaths per 1,000 people in the population",
+      "It directly influences population size",
+      "It is calculated by multiplying the death-to-population ratio by 100"
+    ],
+    "answerIndex": 3,
+    "reason": "Crude death rate multiplies by 1,000, not 100 (p. 137; variant of B8)."
+  },
+  {
+    "id": "c9_science_ch4_q58",
+    "qNum": 58,
+    "question": "Which pair correctly distinguishes life span from life expectancy?",
+    "options": [
+      "Both terms refer strictly to infant deaths under age one",
+      "Both terms refer to the annual birth rate per 1,000",
+      "Life span is the maximum years an individual could live; life expectancy is the average lifespan of a society's population",
+      "Life span is the average lifespan of a society; life expectancy is the maximum possible age"
+    ],
+    "answerIndex": 2,
+    "reason": "Life span = maximum possible age; life expectancy = average lifespan of a society (p. 138, p. 153; variant of B9)."
+  },
+  {
+    "id": "c9_science_ch4_q59",
+    "qNum": 59,
+    "question": "How does the denominator of the infant mortality rate differ from that of the crude death rate?",
+    "options": [
+      "Both use identical denominators",
+      "Infant mortality rate is measured per 1,000 live births, whereas crude death rate is measured per 1,000 total population",
+      "Infant mortality rate is per 100 people, whereas crude death rate is per 10,000 people",
+      "Infant mortality rate uses total deaths, whereas crude death rate uses total births"
+    ],
+    "answerIndex": 1,
+    "reason": "IMR is per 1,000 live births (infants under age 1); CDR is per 1,000 total population (pp. 137–138; variant of B16/B17)."
+  },
+  {
+    "id": "c9_science_ch4_q60",
+    "qNum": 60,
+    "question": "In a country with 50,000 live births in a year, 1,500 infants die before reaching age one. What is the infant mortality rate?",
+    "options": [
+      "30 per 1,000 live births",
+      "3 per 1,000 live births",
+      "300 per 1,000 live births",
+      "15 per 1,000 live births"
+    ],
+    "answerIndex": 0,
+    "reason": "IMR = (1,500 / 50,000) × 1,000 = 30 deaths per 1,000 live births (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q61",
+    "qNum": 61,
+    "question": "The changes in population take place primarily due to the changes in:",
+    "options": [
+      "Births",
+      "Migration",
+      "Death",
+      "All of the above"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q6: Population size changes primarily due to births, deaths, and migration (p. 139, p. 152)."
+  },
+  {
+    "id": "c9_science_ch4_q62",
+    "qNum": 62,
+    "question": "What is the difference between immigration and emigration?",
+    "options": [
+      "Immigration counts births, whereas emigration counts deaths",
+      "Immigration is movement within a country, whereas emigration is movement across continents",
+      "Immigration is migration into an area, whereas emigration is migration out of an area",
+      "Immigration is forced migration, whereas emigration is voluntary migration"
+    ],
+    "answerIndex": 2,
+    "reason": "Immigration = moving into an area; emigration = moving out of an area (p. 138, p. 150, Ex. B Q4)."
+  },
+  {
+    "id": "c9_science_ch4_q63",
+    "qNum": 63,
+    "question": "In demography, the movement of people from one place to another is called:",
+    "options": [
+      "Mortality",
+      "Migration",
+      "Fertility",
+      "Desertification"
+    ],
+    "answerIndex": 1,
+    "reason": "Migration is the movement of people from one place to another (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q64",
+    "qNum": 64,
+    "question": "How is the immigration rate measured?",
+    "options": [
+      "Number of live births per 1,000 people",
+      "Number of deaths per 1,000 people",
+      "Number of people leaving a region per 1,000 people in the population",
+      "Number of people entering a region per 1,000 people in the population"
+    ],
+    "answerIndex": 3,
+    "reason": "Immigration rate = number of people entering a region per 1,000 people in the population (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q65",
+    "qNum": 65,
+    "question": "How is the emigration rate measured?",
+    "options": [
+      "Number of infants surviving past age one",
+      "Number of people entering an area per 1,000 people in the population",
+      "Number of people moving within the same city",
+      "Number of people leaving an area per 1,000 people in the population"
+    ],
+    "answerIndex": 3,
+    "reason": "Emigration rate = number of people leaving an area per 1,000 people in the population (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q66",
+    "qNum": 66,
+    "question": "Movement of people from one area to another within the same country's borders is known as:",
+    "options": [
+      "International emigration",
+      "Involuntary deportation",
+      "Internal migration",
+      "Demographic transition"
+    ],
+    "answerIndex": 2,
+    "reason": "Internal migration is movement from one area to another within a country's borders (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q67",
+    "qNum": 67,
+    "question": "Which of the following is an example of involuntary migration?",
+    "options": [
+      "Workers relocating voluntarily for higher salaries",
+      "Slaves being brought forcibly to America",
+      "Students choosing a university in another city",
+      "Families choosing to move from cities into suburbs"
+    ],
+    "answerIndex": 1,
+    "reason": "Slaves brought to America is the classic example of involuntary migration (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q68",
+    "qNum": 68,
+    "question": "Families moving by choice from crowded cities into quieter suburbs is an example of:",
+    "options": [
+      "Voluntary migration",
+      "Mortality shift",
+      "Involuntary migration",
+      "Emigration abroad"
+    ],
+    "answerIndex": 0,
+    "reason": "Families moving from cities into suburbs is an example of voluntary migration (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q69",
+    "qNum": 69,
+    "question": "If 5,000 people permanently enter a region whose population is 250,000 in one year, what is the immigration rate?",
+    "options": [
+      "2 per 1,000",
+      "50 per 1,000",
+      "200 per 1,000",
+      "20 per 1,000"
+    ],
+    "answerIndex": 3,
+    "reason": "Immigration rate = (5,000 / 250,000) × 1,000 = 20 per 1,000 (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q70",
+    "qNum": 70,
+    "question": "If 3,000 people leave a region of 500,000 inhabitants in a year, what is the emigration rate?",
+    "options": [
+      "0.6 per 1,000",
+      "16.7 per 1,000",
+      "6 per 1,000",
+      "60 per 1,000"
+    ],
+    "answerIndex": 2,
+    "reason": "Emigration rate = (3,000 / 500,000) × 1,000 = 6 per 1,000 (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q71",
+    "qNum": 71,
+    "question": "Which three demographic factors together determine changes in the size of a human population?",
+    "options": [
+      "Inflation, taxation, and census",
+      "Fertility (births), mortality (deaths), and migration",
+      "Salinity, erosion, and silting",
+      "Deforestation, overgrazing, and urbanization"
+    ],
+    "answerIndex": 1,
+    "reason": "Fertility, mortality, and migration all influence population size (p. 139; variant of B6)."
+  },
+  {
+    "id": "c9_science_ch4_q72",
+    "qNum": 72,
+    "question": "A family moves from Peshawar to Lahore within Pakistan. How is this movement classified?",
+    "options": [
+      "Internal migration",
+      "International emigration",
+      "Involuntary exile",
+      "Zero migration"
+    ],
+    "answerIndex": 0,
+    "reason": "Movement from one area to another within a country's borders is internal migration (p. 138; variant of B18)."
+  },
+  {
+    "id": "c9_science_ch4_q73",
+    "qNum": 73,
+    "question": "How does high immigration affect the population size of the destination region (all else equal)?",
+    "options": [
+      "It leaves population size unchanged",
+      "It eliminates the birth rate",
+      "It decreases the population size",
+      "It increases the population size"
+    ],
+    "answerIndex": 3,
+    "reason": "Immigration (people entering a region) adds to the destination's population size (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q74",
+    "qNum": 74,
+    "question": "How does high emigration affect the population size of the origin region (all else equal)?",
+    "options": [
+      "It increases carrying capacity automatically",
+      "It increases the population size",
+      "It decreases the population size",
+      "It doubles the crude birth rate"
+    ],
+    "answerIndex": 2,
+    "reason": "Emigration (people leaving an area) reduces the origin region's population size (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q75",
+    "qNum": 75,
+    "question": "Which statement is NOT true about migration?",
+    "options": [
+      "Immigration refers to moving into an area",
+      "All human migration is involuntary",
+      "Emigration refers to moving out of an area",
+      "Internal migration takes place within a country's borders"
+    ],
+    "answerIndex": 1,
+    "reason": "Migration can be either voluntary (e.g., moving to suburbs) or involuntary (e.g., slavery) (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q76",
+    "qNum": 76,
+    "question": "Each environment supports a limited population depending upon its:",
+    "options": [
+      "Biotic potential",
+      "Carrying capacity",
+      "Birth rate",
+      "Reproductive potential"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q2: Carrying capacity is the maximum population an environment can support (p. 138, p. 152)."
+  },
+  {
+    "id": "c9_science_ch4_q77",
+    "qNum": 77,
+    "question": "What is the significance of the carrying capacity of an area?",
+    "options": [
+      "It defines the maximum number of organisms an area can sustainably support with available resources before degradation occurs",
+      "It determines the exact date of the next census",
+      "It guarantees unlimited economic growth regardless of population",
+      "It measures only the annual birth rate of a city"
+    ],
+    "answerIndex": 0,
+    "reason": "Carrying capacity sets the maximum population an area can support; exceeding it leads to degradation (pp. 138–141, Ex. B Q5)."
+  },
+  {
+    "id": "c9_science_ch4_q78",
+    "qNum": 78,
+    "question": "Which of the following is NOT one of the outcomes when a human population reaches an area's carrying capacity?",
+    "options": [
+      "People leave for a different area",
+      "Population pressure leads to war",
+      "Unlimited improvement in public health and sanitation",
+      "Unsanitary conditions and close proximity lead to a disease outbreak"
+    ],
+    "answerIndex": 2,
+    "reason": "Reaching carrying capacity leads to migration, poor health/ lower reproduction, war, or disease outbreaks (p. 139, B23)."
+  },
+  {
+    "id": "c9_science_ch4_q79",
+    "qNum": 79,
+    "question": "Carrying capacity is defined as the maximum number of humans an area is capable of supporting in terms of:",
+    "options": [
+      "Annual emigration rate",
+      "Available resources",
+      "Number of government officials",
+      "Total land area alone regardless of water or food"
+    ],
+    "answerIndex": 1,
+    "reason": "Carrying capacity is the maximum number of humans an area can support in terms of available resources (p. 138, p. 150)."
+  },
+  {
+    "id": "c9_science_ch4_q80",
+    "qNum": 80,
+    "question": "If one goat needs 50 square yards of grass to survive, what is the carrying capacity of a 200-square-yard grassland?",
+    "options": [
+      "4 goats",
+      "50 goats",
+      "2 goats",
+      "10 goats"
+    ],
+    "answerIndex": 0,
+    "reason": "200 square yards ÷ 50 square yards per goat = 4 goats carrying capacity (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q81",
+    "qNum": 81,
+    "question": "Why is calculating carrying capacity for humans much more complex than for animals?",
+    "options": [
+      "Humans do not require food or water",
+      "Humans cannot migrate to other regions",
+      "Human populations never change in density",
+      "Humans use technology to boost resource production, ship in resources from other areas, and build sanitation/infrastructure"
+    ],
+    "answerIndex": 3,
+    "reason": "Technology, resource shipping, and sanitation/infrastructure make human carrying capacity complex (p. 139)."
+  },
+  {
+    "id": "c9_science_ch4_q82",
+    "qNum": 82,
+    "question": "World Population Day is observed every year on:",
+    "options": [
+      "April 22",
+      "December 10",
+      "July 11",
+      "June 13"
+    ],
+    "answerIndex": 2,
+    "reason": "World Population Day is observed on July 11 to raise awareness about global population issues (p. 139 FYI box)."
+  },
+  {
+    "id": "c9_science_ch4_q83",
+    "qNum": 83,
+    "question": "What is the primary purpose of observing World Population Day on July 11?",
+    "options": [
+      "To ban international migration",
+      "To raise awareness about various global population issues",
+      "To conduct a worldwide census in one day",
+      "To celebrate industrial expansion"
+    ],
+    "answerIndex": 1,
+    "reason": "World Population Day raises awareness about various global population issues (p. 139 FYI box)."
+  },
+  {
+    "id": "c9_science_ch4_q84",
+    "qNum": 84,
+    "question": "When an area reaches its carrying capacity, what health-related consequence can reduce further population growth?",
+    "options": [
+      "People become generally less healthy and thus less able to reproduce",
+      "People become immune to all infectious diseases",
+      "Life expectancy doubles automatically",
+      "Infant mortality drops to zero"
+    ],
+    "answerIndex": 0,
+    "reason": "At carrying capacity, people can become less healthy and less able to reproduce (p. 139)."
+  },
+  {
+    "id": "c9_science_ch4_q85",
+    "qNum": 85,
+    "question": "When an area reaches carrying capacity, unsanitary conditions and close proximity among residents frequently trigger:",
+    "options": [
+      "Lower air pollution",
+      "Increased forest cover",
+      "Higher soil fertility",
+      "A disease outbreak"
+    ],
+    "answerIndex": 3,
+    "reason": "Unsanitary conditions and close proximity at carrying capacity lead to disease outbreaks (p. 139)."
+  },
+  {
+    "id": "c9_science_ch4_q86",
+    "qNum": 86,
+    "question": "If one sheep requires 40 square yards of pasture to survive, what is the carrying capacity of a 360-square-yard pasture?",
+    "options": [
+      "40 sheep",
+      "4 sheep",
+      "9 sheep",
+      "12 sheep"
+    ],
+    "answerIndex": 2,
+    "reason": "360 ÷ 40 = 9 sheep carrying capacity (numerical variant of p. 138 & B2)."
+  },
+  {
+    "id": "c9_science_ch4_q87",
+    "qNum": 87,
+    "question": "What slowly and gradually takes root once an area's carrying capacity is exceeded by overpopulation?",
+    "options": [
+      "Sustainable prosperity",
+      "Environmental degradation",
+      "Rapid reforestation",
+      "Permanent stability"
+    ],
+    "answerIndex": 1,
+    "reason": "Once carrying capacity is overtaken by overpopulation, degradation slowly and gradually takes root (p. 141; variant of B19)."
+  },
+  {
+    "id": "c9_science_ch4_q88",
+    "qNum": 88,
+    "question": "Which list contains ONLY documented outcomes when human population reaches an area's carrying capacity?",
+    "options": [
+      "Migration to other areas, poorer health/reduced reproduction, war, and disease outbreaks",
+      "Lower death rates, higher soil fertility, reforestation, and peace",
+      "Higher rainfall, lower temperatures, more wildlife, and larger dams",
+      "Higher literacy, zero unemployment, abundant housing, and clean canals"
+    ],
+    "answerIndex": 0,
+    "reason": "Migration, poorer health/lower reproduction, war, and disease outbreaks are the 4 listed outcomes (p. 139; variant of B23)."
+  },
+  {
+    "id": "c9_science_ch4_q89",
+    "qNum": 89,
+    "question": "Which human capability allows a city to support a higher population density than its local natural resources alone could sustain?",
+    "options": [
+      "Reducing the carrying capacity deliberately",
+      "Eliminating the need for oxygen",
+      "Stopping all technological development",
+      "Shipping in resources from other areas and building sanitation and infrastructure"
+    ],
+    "answerIndex": 3,
+    "reason": "Humans ship in resources and build sanitation/infrastructure to support higher density (p. 139)."
+  },
+  {
+    "id": "c9_science_ch4_q90",
+    "qNum": 90,
+    "question": "As population density in a given area increases, it approaches the area's:",
+    "options": [
+      "Crude birth rate",
+      "Emigration rate",
+      "Carrying capacity",
+      "Life span"
+    ],
+    "answerIndex": 2,
+    "reason": "As population density increases, it approaches the carrying capacity of the area (p. 138)."
+  },
+  {
+    "id": "c9_science_ch4_q91",
+    "qNum": 91,
+    "question": "A population with birth rate equal to death rate is:",
+    "options": [
+      "Increasing",
+      "Decreasing",
+      "Stable",
+      "Growing"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q1: When birth rate equals death rate (zero natural growth), the population is stable (p. 140, p. 152)."
+  },
+  {
+    "id": "c9_science_ch4_q92",
+    "qNum": 92,
+    "question": "Comparing Pakistan and its four neighbouring countries (China, India, Bangladesh, Afghanistan), which country has the highest population growth rate and which has the lowest?",
+    "options": [
+      "Afghanistan highest (2.21%) and China lowest (0.49%)",
+      "India highest (1.51%) and Bangladesh lowest (0.49%)",
+      "Pakistan highest (2.21%) and India lowest (0.49%)",
+      "China highest (2.21%) and Afghanistan lowest (0.49%)"
+    ],
+    "answerIndex": 0,
+    "reason": "Afghanistan has the highest growth rate (2.21%) and China the lowest (0.49%) among the five countries (p. 140, Ex. B Q6)."
+  },
+  {
+    "id": "c9_science_ch4_q93",
+    "qNum": 93,
+    "question": "How do demographers determine a population's natural growth rate?",
+    "options": [
+      "By adding the crude birth rate and crude death rate",
+      "By multiplying the infant mortality rate by 1,000",
+      "By dividing total population by land area",
+      "By subtracting the crude death rate from the crude birth rate"
+    ],
+    "answerIndex": 3,
+    "reason": "Natural growth rate = crude birth rate − crude death rate (p. 140, p. 151)."
+  },
+  {
+    "id": "c9_science_ch4_q94",
+    "qNum": 94,
+    "question": "How do population growth drivers differ between poorer countries and richer countries?",
+    "options": [
+      "Both grow exclusively from high death rates",
+      "Poorer countries grow almost completely from internal causes (high birth rates), while richer countries grow from both internal causes and migration",
+      "Richer countries grow solely from high infant mortality",
+      "Poorer countries grow mainly from immigration, while richer countries have zero migration"
+    ],
+    "answerIndex": 1,
+    "reason": "Poorer countries grow mostly from internal causes (high birth rates); richer countries grow from internal causes and migration (p. 139)."
+  },
+  {
+    "id": "c9_science_ch4_q95",
+    "qNum": 95,
+    "question": "The world's low-growth nations tend to be more industrialized, such as:",
+    "options": [
+      "Bangladesh and Ethiopia",
+      "The United States and European countries",
+      "Countries of Africa and Latin America",
+      "Afghanistan and Pakistan"
+    ],
+    "answerIndex": 1,
+    "reason": "Low-growth nations tend to be more industrialized, such as the US and European countries (p. 140)."
+  },
+  {
+    "id": "c9_science_ch4_q96",
+    "qNum": 96,
+    "question": "The world's high-growth nations tend to be less industrialized, such as countries of:",
+    "options": [
+      "Africa and Latin America",
+      "Western Europe and North America",
+      "Japan and Scandinavia",
+      "Australia and New Zealand"
+    ],
+    "answerIndex": 0,
+    "reason": "High-growth countries tend to be less industrialized, such as countries of Africa and Latin America (p. 140)."
+  },
+  {
+    "id": "c9_science_ch4_q97",
+    "qNum": 97,
+    "question": "Among Pakistan, China, India, Bangladesh, and Afghanistan, what is Pakistan's listed population growth rate?",
+    "options": [
+      "1.27%",
+      "2.21%",
+      "0.49%",
+      "1.51%"
+    ],
+    "answerIndex": 3,
+    "reason": "Pakistan's listed growth rate is 1.51%, second highest after Afghanistan (2.21%) (p. 140)."
+  },
+  {
+    "id": "c9_science_ch4_q98",
+    "qNum": 98,
+    "question": "Among Pakistan and its neighbours, which country has the lowest birth rate (12.2 per 1,000) and lowest death rate (6.9 per 1,000)?",
+    "options": [
+      "Bangladesh",
+      "Pakistan",
+      "China",
+      "India"
+    ],
+    "answerIndex": 2,
+    "reason": "China has the lowest birth rate (12.2/1,000), death rate (6.9/1,000), and growth rate (0.49%) (p. 140)."
+  },
+  {
+    "id": "c9_science_ch4_q99",
+    "qNum": 99,
+    "question": "In demographic statistics comparing Pakistan and its neighbours, what are Pakistan's birth rate and death rate per 1,000 population?",
+    "options": [
+      "12.2 births and 6.9 deaths per 1,000",
+      "25.1 births and 7.1 deaths per 1,000",
+      "40 births and 15 deaths per 1,000",
+      "21.3 births and 7.5 deaths per 1,000"
+    ],
+    "answerIndex": 1,
+    "reason": "Pakistan has 25.1 births per 1,000 and 7.1 deaths per 1,000 (population 177.2 million, growth rate 1.51%) (p. 140)."
+  },
+  {
+    "id": "c9_science_ch4_q100",
+    "qNum": 100,
+    "question": "Which country among China, Pakistan, Bangladesh, India, and Afghanistan has the highest crude birth rate (40 per 1,000) and highest crude death rate (15 per 1,000)?",
+    "options": [
+      "Afghanistan",
+      "Bangladesh",
+      "India",
+      "Pakistan"
+    ],
+    "answerIndex": 0,
+    "reason": "Afghanistan has 40 births/1,000, 15 deaths/1,000, and 2.21% growth rate (p. 140)."
+  },
+  {
+    "id": "c9_science_ch4_q101",
+    "qNum": 101,
+    "question": "If a country's crude birth rate is 22 per 1,000 and its crude death rate is 22 per 1,000 (with zero net migration), the population is:",
+    "options": [
+      "Doubling every decade",
+      "Rapidly expanding",
+      "Rapidly shrinking",
+      "Stable (zero natural growth)"
+    ],
+    "answerIndex": 3,
+    "reason": "Natural growth = 22 − 22 = 0, so the population is stable (p. 140; variant of B1)."
+  },
+  {
+    "id": "c9_science_ch4_q102",
+    "qNum": 102,
+    "question": "Arrange Pakistan, China, India, Bangladesh, and Afghanistan in descending order of population growth rate (highest to lowest):",
+    "options": [
+      "China > India > Pakistan > Bangladesh > Afghanistan",
+      "Pakistan > Afghanistan > Bangladesh > India > China",
+      "Afghanistan (2.21%) > Pakistan (1.51%) > India (1.38%) > Bangladesh (1.27%) > China (0.49%)",
+      "India > Pakistan > Afghanistan > China > Bangladesh"
+    ],
+    "answerIndex": 2,
+    "reason": "Growth rates: Afghanistan 2.21%, Pakistan 1.51%, India 1.38%, Bangladesh 1.27%, China 0.49% (p. 140; variant of B20)."
+  },
+  {
+    "id": "c9_science_ch4_q103",
+    "qNum": 103,
+    "question": "A country has a crude birth rate of 32 per 1,000 and a crude death rate of 10 per 1,000. What is its natural growth rate per 1,000 people?",
+    "options": [
+      "3.2 per 1,000",
+      "22 per 1,000",
+      "10 per 1,000",
+      "42 per 1,000"
+    ],
+    "answerIndex": 1,
+    "reason": "Natural growth rate = CBR − CDR = 32 − 10 = 22 per 1,000 (p. 140)."
+  },
+  {
+    "id": "c9_science_ch4_q104",
+    "qNum": 104,
+    "question": "In demographic statistics for South and East Asia, what are India's and Bangladesh's listed population growth rates?",
+    "options": [
+      "India 1.38% and Bangladesh 1.27%",
+      "India 1.51% and Bangladesh 2.21%",
+      "India 2.21% and Bangladesh 0.49%",
+      "India 0.49% and Bangladesh 1.51%"
+    ],
+    "answerIndex": 0,
+    "reason": "India's growth rate is 1.38% (1,100M pop) and Bangladesh's is 1.27% (158.1M pop) (p. 140)."
+  },
+  {
+    "id": "c9_science_ch4_q105",
+    "qNum": 105,
+    "question": "Why are many people in the developing world suffering from poverty, hunger, and disease alongside rapid population growth?",
+    "options": [
+      "Because developing countries have zero natural resources",
+      "Because industrialized nations banned food imports",
+      "Because death rates exceed birth rates everywhere",
+      "Due to bad governance and lack of strong economic growth"
+    ],
+    "answerIndex": 3,
+    "reason": "Due to bad governance and lack of strong economic growth, people suffer from poverty, hunger, and disease (p. 140)."
+  },
+  {
+    "id": "c9_science_ch4_q106",
+    "qNum": 106,
+    "question": "Removing natural resources and adding to environmental problems through pollution are major factors in a process called ___________.",
+    "options": [
+      "The green revolution",
+      "Environmental degradation",
+      "The biotechnological revolution",
+      "The greenhouse effect"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q5: Removing natural resources and polluting the environment drive environmental degradation (p. 141, p. 152)."
+  },
+  {
+    "id": "c9_science_ch4_q107",
+    "qNum": 107,
+    "question": "How does extensive agriculture driven by overpopulation affect natural habitats and irrigated farmland?",
+    "options": [
+      "Clearing land for crops increases wildlife habitats",
+      "Extensive agriculture restores forests and prevents salinity",
+      "Bringing more land under cultivation destroys habitats, while extensive canal irrigation causes waterlogging and salinity",
+      "Canal irrigation eliminates soil erosion permanently"
+    ],
+    "answerIndex": 2,
+    "reason": "Extensive cultivation destroys habitats, and canal development causes waterlogging and salinity (p. 141, Ex. B Q7)."
+  },
+  {
+    "id": "c9_science_ch4_q108",
+    "qNum": 108,
+    "question": "Extensive development of canal systems to supply water for agriculture commonly causes which twin soil problems?",
+    "options": [
+      "Waterlogging and salinity",
+      "Deforestation and volcanic ash",
+      "Glaciation and frost",
+      "Urbanization and noise pollution"
+    ],
+    "answerIndex": 0,
+    "reason": "Extensive supply of water and development of canals cause waterlogging and salinity (p. 141)."
+  },
+  {
+    "id": "c9_science_ch4_q109",
+    "qNum": 109,
+    "question": "What is the environmental effect of the over-use of pesticides and herbicides in modern agriculture?",
+    "options": [
+      "They prevent soil erosion completely",
+      "They restore top fertile soil",
+      "They increase dissolved oxygen in rivers",
+      "They make water toxic, which harms aquatic life"
+    ],
+    "answerIndex": 3,
+    "reason": "Over-use of pesticides and herbicides makes water toxic, affecting aquatic life (p. 142)."
+  },
+  {
+    "id": "c9_science_ch4_q110",
+    "qNum": 110,
+    "question": "What problem is caused by the over-use of chemical fertilizers in order to increase crop yields?",
+    "options": [
+      "Increase in dam storage capacity",
+      "Elimination of waterlogging",
+      "Pollution of soil and water",
+      "Increase in rainforest area"
+    ],
+    "answerIndex": 2,
+    "reason": "Over-use of fertilizers pollutes soil and water (p. 142)."
+  },
+  {
+    "id": "c9_science_ch4_q111",
+    "qNum": 111,
+    "question": "Why do plants whose genes have been altered create soil depletion problems in intensive farming?",
+    "options": [
+      "They stop absorbing water altogether",
+      "They absorb more nutrients from the soil",
+      "They convert soil directly into rock",
+      "They prevent sunlight from reaching leaves"
+    ],
+    "answerIndex": 1,
+    "reason": "Genetically altered plants absorb more nutrients, making soil depletion a problem (p. 142)."
+  },
+  {
+    "id": "c9_science_ch4_q112",
+    "qNum": 112,
+    "question": "How does soil erosion resulting from deforestation and land clearing shorten the lifespan of dams?",
+    "options": [
+      "Soil erosion causes silting, which fills reservoirs and reduces their water storage capacity",
+      "Soil erosion turns river water into freshwater ice",
+      "Soil erosion raises the dam wall height",
+      "Soil erosion cools the turbine blades too rapidly"
+    ],
+    "answerIndex": 0,
+    "reason": "Soil erosion results in silting, which decreases the lifespan and storage capacity of dams (pp. 142–143)."
+  },
+  {
+    "id": "c9_science_ch4_q113",
+    "qNum": 113,
+    "question": "Due to silting, Pakistan's Tarbela Dam reservoir has lost part of its storage capacity and is now left with approximately what fraction of its capacity to store water?",
+    "options": [
+      "Full original capacity",
+      "One-tenth capacity",
+      "Double capacity",
+      "Two-thirds capacity"
+    ],
+    "answerIndex": 3,
+    "reason": "Tarbela Dam has lost storage capacity due to silting and is left with two-thirds capacity (p. 143)."
+  },
+  {
+    "id": "c9_science_ch4_q114",
+    "qNum": 114,
+    "question": "Approximately how many square miles of rainforest are destroyed each year to make way for expanding coca farms?",
+    "options": [
+      "6 square miles",
+      "600 square miles",
+      "60 square miles",
+      "6,000 square miles"
+    ],
+    "answerIndex": 2,
+    "reason": "Sixty square miles of rainforest are destroyed each year to make way for expanding coca farms (p. 143)."
+  },
+  {
+    "id": "c9_science_ch4_q115",
+    "qNum": 115,
+    "question": "What does excessive irrigation do to the upper layer of agricultural land?",
+    "options": [
+      "It stops nutrient absorption by crops",
+      "It causes loss of top fertile soil",
+      "It eliminates silting in dams",
+      "It prevents waterlogging and salinity"
+    ],
+    "answerIndex": 1,
+    "reason": "Excessive irrigation can cause loss of top fertile soil (p. 142)."
+  },
+  {
+    "id": "c9_science_ch4_q116",
+    "qNum": 116,
+    "question": "Which combination of human actions directly accelerates environmental degradation?",
+    "options": [
+      "Depleting natural resources and releasing agricultural/industrial pollutants into soil and water",
+      "Treating sewage before discharging water",
+      "Conserving forests and reducing chemical runoff",
+      "Practising sustainable resource management"
+    ],
+    "answerIndex": 0,
+    "reason": "Removing natural resources and adding pollution are major drivers of environmental degradation (p. 152; variant of B5)."
+  },
+  {
+    "id": "c9_science_ch4_q117",
+    "qNum": 117,
+    "question": "All of the following are negative environmental effects of intensive agriculture driven by overpopulation EXCEPT:",
+    "options": [
+      "Waterlogging and salinity from canals",
+      "Toxic water harming aquatic life from pesticides",
+      "Soil erosion and silting of dams",
+      "Expansion of natural wildlife habitats"
+    ],
+    "answerIndex": 3,
+    "reason": "Extensive agriculture destroys—not expands—wildlife habitats (pp. 141–142; variant of B21)."
+  },
+  {
+    "id": "c9_science_ch4_q118",
+    "qNum": 118,
+    "question": "Extensive spraying of insecticides and pesticides in modern agriculture is primarily a potential threat for:",
+    "options": [
+      "Preventing canal salinity",
+      "Increasing dam lifespan",
+      "Different types of environmental pollution",
+      "Reducing crop nutrient uptake"
+    ],
+    "answerIndex": 2,
+    "reason": "Extensive sprays of insecticides and pesticides are a potential threat for different types of pollution (p. 142)."
+  },
+  {
+    "id": "c9_science_ch4_q119",
+    "qNum": 119,
+    "question": "If Tarbela Dam is left with two-thirds of its original water storage capacity due to silting, roughly what fraction of its storage capacity has been lost?",
+    "options": [
+      "One-half",
+      "One-third",
+      "Two-thirds",
+      "Three-fourths"
+    ],
+    "answerIndex": 1,
+    "reason": "1 − 2/3 = 1/3 of storage capacity has been lost due to silting (p. 143)."
+  },
+  {
+    "id": "c9_science_ch4_q120",
+    "qNum": 120,
+    "question": "Over the last hundred years, the sharp rise in human population has been more serious in which part of the world?",
+    "options": [
+      "The developing world",
+      "The developed world",
+      "Antarctica",
+      "Northern Europe only"
+    ],
+    "answerIndex": 0,
+    "reason": "Over the last hundred years, the sharp population rise has been more serious in the developing world (p. 140)."
+  },
+  {
+    "id": "c9_science_ch4_q121",
+    "qNum": 121,
+    "question": "Why is the rate of urban growth in the world's less developed regions so much higher than elsewhere?",
+    "options": [
+      "Rates of population growth are higher in developing countries as compared to industrialized nations.",
+      "Rates of population growth are lower in developing countries than they are in industrialized nations.",
+      "There is widespread internal warfare in rural areas.",
+      "There is lack of education in the developing countries"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q11: Higher overall population growth rates in developing nations drive faster urban growth (p. 140, p. 154)."
+  },
+  {
+    "id": "c9_science_ch4_q122",
+    "qNum": 122,
+    "question": "As the population of developing countries undergoes a demographic transition in the years to come, what is likely to be the consequence?",
+    "options": [
+      "The population of these countries will steadily fall.",
+      "There will be rapid growth of cities as more people migrate there in search of employment.",
+      "There will be less famine and food shortages will decrease",
+      "There will be a decrease in religiosity."
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q12: Developing countries experience rapid city growth as rural residents migrate for employment (p. 144, p. 154)."
+  },
+  {
+    "id": "c9_science_ch4_q123",
+    "qNum": 123,
+    "question": "Urbanization mean:",
+    "options": [
+      "The overcrowding of immigrant neighborhoods",
+      "The result of what happens to an individual when exposed to city life.",
+      "Decisions reached about the use of available land in a city",
+      "Rapid growth of cities"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q13: Urbanization means rapid growth of cities driven by rural-to-urban migration (p. 144, p. 154)."
+  },
+  {
+    "id": "c9_science_ch4_q124",
+    "qNum": 124,
+    "question": "Why do people primarily migrate from rural areas to big cities?",
+    "options": [
+      "To avoid all public transport",
+      "In search of jobs and comforts of life",
+      "To reduce housing demand",
+      "To increase agricultural labour in villages"
+    ],
+    "answerIndex": 1,
+    "reason": "People migrate from rural areas to big cities in search of jobs and comforts of life (p. 144)."
+  },
+  {
+    "id": "c9_science_ch4_q125",
+    "qNum": 125,
+    "question": "Approximately what percentage of housing units in big cities are substandard due to rapid urbanization?",
+    "options": [
+      "About 45%",
+      "About 20%",
+      "About 5%",
+      "About 80%"
+    ],
+    "answerIndex": 3,
+    "reason": "About 80% of the housing units in big cities are substandard due to acute housing shortages (p. 144)."
+  },
+  {
+    "id": "c9_science_ch4_q126",
+    "qNum": 126,
+    "question": "What direct effect does heavy migration from rural areas to cities have on the agriculture sector?",
+    "options": [
+      "It doubles the number of farm workers",
+      "It eliminates the need for irrigation",
+      "It creates a shortage of labour in the agriculture sector",
+      "It stops soil erosion completely"
+    ],
+    "answerIndex": 2,
+    "reason": "Migration from rural areas creates a shortage of labour in the agriculture sector (p. 144)."
+  },
+  {
+    "id": "c9_science_ch4_q127",
+    "qNum": 127,
+    "question": "The rapid influx of people into cities puts great pressure on which set of basic civic facilities?",
+    "options": [
+      "Only national parks and wildlife reserves",
+      "Water, electricity, gas, public transport, health care, and sewage systems",
+      "Only postal stamps and libraries",
+      "Only international airports and seaports"
+    ],
+    "answerIndex": 1,
+    "reason": "Urban influx strains water, electricity, gas, public transport, health care, and sewage systems (p. 144)."
+  },
+  {
+    "id": "c9_science_ch4_q128",
+    "qNum": 128,
+    "question": "As a result of poor city planning and outdated sanitation systems in many big cities of Pakistan, domestic sewage lines are often opened directly into:",
+    "options": [
+      "Nearby passing irrigation canals, polluting precious irrigation water",
+      "Desalination plants",
+      "Deep underground oil reservoirs",
+      "Mountain glaciers"
+    ],
+    "answerIndex": 0,
+    "reason": "Poor city planning opens sewerage lines directly into nearby irrigation canals, polluting irrigation water (p. 145)."
+  },
+  {
+    "id": "c9_science_ch4_q129",
+    "qNum": 129,
+    "question": "Which everyday urban hazard in Pakistan's major cities is highlighted as a significant consequence of rapid urbanization?",
+    "options": [
+      "Disappearance of motor vehicles",
+      "Empty roads and surplus public transport",
+      "Zero demand for electricity",
+      "Long queues of never-ending traffic jams and increased traffic hazards"
+    ],
+    "answerIndex": 3,
+    "reason": "Long queues of traffic jams and increased traffic hazards are major consequences of urbanization (p. 144)."
+  },
+  {
+    "id": "c9_science_ch4_q130",
+    "qNum": 130,
+    "question": "Why do cities in industrialized nations generally grow more slowly than cities in developing regions?",
+    "options": [
+      "Developing countries have zero rural-to-urban migration",
+      "Industrialized nations forbid living in cities",
+      "Industrialized nations have lower overall population growth rates than developing countries",
+      "Industrialized nations have no roads or transport"
+    ],
+    "answerIndex": 2,
+    "reason": "Lower overall population growth rates in industrialized nations lead to slower urban growth (p. 140, p. 154; variant of B11)."
+  },
+  {
+    "id": "c9_science_ch4_q131",
+    "qNum": 131,
+    "question": "Which urban trend is expected as developing nations continue through demographic transition?",
+    "options": [
+      "Total end of traffic congestion",
+      "Accelerated migration to cities in search of employment and rapid urban expansion",
+      "Mass abandonment of all cities",
+      "Immediate elimination of substandard housing"
+    ],
+    "answerIndex": 1,
+    "reason": "People migrate rapidly to cities in search of employment during demographic transition (p. 154; variant of B12)."
+  },
+  {
+    "id": "c9_science_ch4_q132",
+    "qNum": 132,
+    "question": "All of the following are consequences of rapid urbanization EXCEPT:",
+    "options": [
+      "Surplus of agricultural labour in rural villages",
+      "Acute shortage of housing with ~80% substandard units",
+      "Pressure on water, electricity, gas, and health care",
+      "Severe strain on outdated sanitation and sewage systems"
+    ],
+    "answerIndex": 0,
+    "reason": "Urbanization causes a shortage—not a surplus—of labour in agriculture (pp. 144–145; variant of B13)."
+  },
+  {
+    "id": "c9_science_ch4_q133",
+    "qNum": 133,
+    "question": "Rapid urbanization puts tremendous pressure on the old and outdated ________ systems in most big cities of Pakistan.",
+    "options": [
+      "Forestry",
+      "Mining",
+      "Irrigation canal construction",
+      "Sanitation"
+    ],
+    "answerIndex": 3,
+    "reason": "Rapid urbanization puts tremendous pressure on old and outdated sanitation systems (p. 145)."
+  },
+  {
+    "id": "c9_science_ch4_q134",
+    "qNum": 134,
+    "question": "If 80% of housing units in a rapidly growing city of 500,000 housing units are substandard, how many units are substandard?",
+    "options": [
+      "250,000 units",
+      "80,000 units",
+      "400,000 units",
+      "100,000 units"
+    ],
+    "answerIndex": 2,
+    "reason": "80% of 500,000 = 0.80 × 500,000 = 400,000 substandard housing units (p. 144)."
+  },
+  {
+    "id": "c9_science_ch4_q135",
+    "qNum": 135,
+    "question": "Which pair accurately connects urbanization to both city infrastructure and rural farming?",
+    "options": [
+      "Improved city sewage and excess rural labour",
+      "Strained civic utilities/housing in cities and labour shortage in rural agriculture",
+      "Lower city transport demand and higher forest cover",
+      "Zero housing shortage and higher crop yields"
+    ],
+    "answerIndex": 1,
+    "reason": "Urbanization strains city utilities/housing while creating a labour shortage in rural agriculture (p. 144)."
+  },
+  {
+    "id": "c9_science_ch4_q136",
+    "qNum": 136,
+    "question": "Besides meat and dairy products, which other useful products are obtained from cattle and livestock?",
+    "options": [
+      "Leather, wool, hides/skins, and organic manure",
+      "Silica sand, limestone, and soda ash",
+      "Polythene, nylon, and polyester",
+      "Crude oil, natural gas, and coal"
+    ],
+    "answerIndex": 0,
+    "reason": "Cattle provide leather, hides, wool, manure, and bones/ horns in addition to meat and dairy (p. 145, B24 )."
+  },
+  {
+    "id": "c9_science_ch4_q137",
+    "qNum": 137,
+    "question": "The specific maximum number of cattle that a grassland can sustainably support is known as its:",
+    "options": [
+      "Life expectancy",
+      "Crude birth rate",
+      "Urbanization index",
+      "Carrying capacity"
+    ],
+    "answerIndex": 3,
+    "reason": "A grassland can support a specific number of cattle, called its carrying capacity (p. 145; ETEA PST 2025 match)."
+  },
+  {
+    "id": "c9_science_ch4_q138",
+    "qNum": 138,
+    "question": "Under normal (sustainable) grazing, why are grasses able to recover and grow back to their normal size?",
+    "options": [
+      "Grasses grow without roots or soil minerals",
+      "Cattle plant new grass seeds as they walk",
+      "Animals consume only the upper portion of grasses while the roots remain alive to hold soil and absorb water and minerals",
+      "Rain dissolves the entire grass root system"
+    ],
+    "answerIndex": 2,
+    "reason": "Under normal grazing, animals eat upper grass parts while live roots hold soil and absorb water/minerals so plants recover (p. 145)."
+  },
+  {
+    "id": "c9_science_ch4_q139",
+    "qNum": 139,
+    "question": "What happens to grassland plants when more than the required (carrying-capacity) number of animals graze on the same area?",
+    "options": [
+      "Roots become thicker and prevent erosion permanently",
+      "Plants are unable to recover and ultimately die",
+      "Grasslands automatically turn into dense forests",
+      "Plants grow twice as tall and dense"
+    ],
+    "answerIndex": 1,
+    "reason": "When more than the sustainable number of animals graze, plants cannot recover and ultimately die (p. 145)."
+  },
+  {
+    "id": "c9_science_ch4_q140",
+    "qNum": 140,
+    "question": "Overgrazing leaves the land barren and exposed, which leads to rapid soil erosion and ultimately results in:",
+    "options": [
+      "Desertification",
+      "Reforestation",
+      "Waterlogging",
+      "Urbanization"
+    ],
+    "answerIndex": 0,
+    "reason": "Overgrazing results in barren, exposed soil that is easily eroded and leads to desertification (p. 145)."
+  },
+  {
+    "id": "c9_science_ch4_q141",
+    "qNum": 141,
+    "question": "Why has the demand for meat, dairy products, and cattle rearing increased sharply in recent decades?",
+    "options": [
+      "Because grasslands have expanded globally",
+      "Because humans stopped eating crops",
+      "Because cattle no longer feed on plants",
+      "Because of the fast-growing human population"
+    ],
+    "answerIndex": 3,
+    "reason": "Fast-growing human population increases demand for meat and dairy products, driving cattle rearing (p. 145)."
+  },
+  {
+    "id": "c9_science_ch4_q142",
+    "qNum": 142,
+    "question": "Which two vital ecological functions do live grass roots perform in a healthy grassland?",
+    "options": [
+      "Creating salinity and silting rivers",
+      "Forming deserts and eroding topsoil",
+      "Holding soil particles together and absorbing water and minerals",
+      "Producing pesticides and blocking rainfall"
+    ],
+    "answerIndex": 2,
+    "reason": "Alive grass roots hold soil particles together and absorb water and minerals (p. 145)."
+  },
+  {
+    "id": "c9_science_ch4_q143",
+    "qNum": 143,
+    "question": "Which sequence correctly describes the environmental progression of overgrazing?",
+    "options": [
+      "Excess livestock → urban migration → traffic jams → air pollution",
+      "Excess livestock → plants fail to recover and die → barren exposed soil → soil erosion → desertification",
+      "Excess livestock → stronger roots → lush forest → lower temperature",
+      "Excess livestock → canal building → waterlogging → salinity"
+    ],
+    "answerIndex": 1,
+    "reason": "Overgrazing kills plants, exposing barren soil to erosion and causing desertification (p. 145)."
+  },
+  {
+    "id": "c9_science_ch4_q144",
+    "qNum": 144,
+    "question": "What is the primary food source on which cattle are fed in pastoral cattle rearing?",
+    "options": [
+      "Plants (grasses)",
+      "Marine fish",
+      "Synthetic polymers",
+      "Mineral salts only"
+    ],
+    "answerIndex": 0,
+    "reason": "Cattle are fed mainly on plants/grasses in grasslands (p. 145)."
+  },
+  {
+    "id": "c9_science_ch4_q145",
+    "qNum": 145,
+    "question": "Which statement is NOT true regarding overgrazing?",
+    "options": [
+      "Overgrazing exposes barren soil to erosion",
+      "Overgrazing prevents grazed plants from recovering",
+      "Overgrazing occurs when livestock exceed a grassland's carrying capacity",
+      "Overgrazing strengthens grass root networks and prevents desertification"
+    ],
+    "answerIndex": 3,
+    "reason": "Overgrazing kills grass plants and promotes—rather than prevents—desertification (p. 145)."
+  },
+  {
+    "id": "c9_science_ch4_q146",
+    "qNum": 146,
+    "question": "Which of the following is NOT an animal-derived product obtained from cattle rearing?",
+    "options": [
+      "Leather and hides",
+      "Meat",
+      "Polyester fibre",
+      "Milk and dairy products"
+    ],
+    "answerIndex": 2,
+    "reason": "Polyester is a synthetic polymer, not a cattle product (p. 145; variant of B24)."
+  },
+  {
+    "id": "c9_science_ch4_q147",
+    "qNum": 147,
+    "question": "A grassland has a carrying capacity of 60 cattle. If a herder grazes 150 cattle continuously on it, what is the most likely long-term outcome?",
+    "options": [
+      "The grassland doubles its carrying capacity",
+      "Grass plants die, leaving barren soil that erodes into desert",
+      "Soil fertility increases indefinitely",
+      "Roots survive and recover faster"
+    ],
+    "answerIndex": 1,
+    "reason": "Exceeding carrying capacity causes overgrazing, plant death, erosion, and desertification (p. 145)."
+  },
+  {
+    "id": "c9_science_ch4_q148",
+    "qNum": 148,
+    "question": "Which part of the grass plant is normally consumed during sustainable grazing without killing the plant?",
+    "options": [
+      "The upper portion of the grasses",
+      "Only the soil minerals",
+      "The entire root crown and subsoil",
+      "The deep underground roots"
+    ],
+    "answerIndex": 0,
+    "reason": "Animals consume the upper portion of grasses while the roots stay alive (p. 145)."
+  },
+  {
+    "id": "c9_science_ch4_q149",
+    "qNum": 149,
+    "question": "Why does barren soil resulting from overgrazing erode so easily?",
+    "options": [
+      "Because grass roots dissolve into water",
+      "Because cattle compact the soil into solid granite",
+      "Because overgrazing stops wind and rain completely",
+      "Because dead grass roots no longer hold the soil particles together"
+    ],
+    "answerIndex": 3,
+    "reason": "Without living grass roots to bind soil particles together, exposed barren soil erodes rapidly (p. 145)."
+  },
+  {
+    "id": "c9_science_ch4_q150",
+    "qNum": 150,
+    "question": "Both overgrazing and deforestation share which major ultimate environmental consequence?",
+    "options": [
+      "Waterlogging from irrigation canals",
+      "Substandard urban housing",
+      "Soil erosion and desertification",
+      "Higher infant mortality from vaccines"
+    ],
+    "answerIndex": 2,
+    "reason": "Both overgrazing (p. 145) and deforestation (p. 146) lead to soil erosion and desertification."
+  },
+  {
+    "id": "c9_science_ch4_q151",
+    "qNum": 151,
+    "question": "Deforestation brings about:",
+    "options": [
+      "Increased sunlight",
+      "Weeds or unwanted plants Control",
+      "Soil erosion",
+      "Increased grazing area"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q14: Deforestation leads to soil erosion (along with habitat loss, extinction, floods, climate change, desertification) (p. 146, p. 155)."
+  },
+  {
+    "id": "c9_science_ch4_q152",
+    "qNum": 152,
+    "question": "How is deforestation defined?",
+    "options": [
+      "The unwise and unplanned destruction or removal of trees",
+      "The conservation of wildlife in national parks",
+      "The planting of new saplings on barren hills",
+      "The seasonal shedding of leaves in autumn"
+    ],
+    "answerIndex": 0,
+    "reason": "Deforestation is the unwise and unplanned destruction or removal of trees (p. 146)."
+  },
+  {
+    "id": "c9_science_ch4_q153",
+    "qNum": 153,
+    "question": "Why are forests described as 'natural factories' vital to human life?",
+    "options": [
+      "They manufacture synthetic plastics",
+      "They produce fossil fuels overnight",
+      "They generate nuclear electricity",
+      "They are the natural factories for the production of oxygen"
+    ],
+    "answerIndex": 3,
+    "reason": "Forests are the natural factories for the production of oxygen (p. 146)."
+  },
+  {
+    "id": "c9_science_ch4_q154",
+    "qNum": 154,
+    "question": "Which of the following is NOT listed as a human cause of deforestation driven by overpopulation?",
+    "options": [
+      "Clearing land for cultivation and grazing pastures",
+      "Cutting wood for timber and fuel wood",
+      "Observing World Population Day",
+      "Building roads and houses due to urbanization"
+    ],
+    "answerIndex": 2,
+    "reason": "Urbanization, cultivation, grazing pastures, timber, and fuel wood drive deforestation (p. 146)."
+  },
+  {
+    "id": "c9_science_ch4_q155",
+    "qNum": 155,
+    "question": "Which term specifically means 'the process of formation of deserts'?",
+    "options": [
+      "Salinity",
+      "Desertification",
+      "Urbanization",
+      "Demography"
+    ],
+    "answerIndex": 1,
+    "reason": "Desertification is explicitly defined as the process of formation of deserts (p. 146)."
+  },
+  {
+    "id": "c9_science_ch4_q156",
+    "qNum": 156,
+    "question": "Which set lists six direct environmental consequences of deforestation?",
+    "options": [
+      "Soil erosion, habitat destruction, species extinction, floods, climatic changes, and desertification",
+      "Lower birth rates, cleaner air, flood control, more wildlife, cooler summers, and higher dam capacity",
+      "Waterlogging, salinity, traffic jams, substandard housing, inflation, and census errors",
+      "Immigration, emigration, life expectancy, mortality, fertility, and urbanization"
+    ],
+    "answerIndex": 0,
+    "reason": "Deforestation leads to soil erosion, destruction of habitats, extinction of species, floods, climatic changes, and desertification (p. 146)."
+  },
+  {
+    "id": "c9_science_ch4_q157",
+    "qNum": 157,
+    "question": "All of the following are benefits provided by forests EXCEPT:",
+    "options": [
+      "Controlling floods and preventing formation of deserts",
+      "Keeping the air clean and providing timber, fuel, and recreation",
+      "Providing green cover and a living place for wildlife",
+      "Accelerating soil erosion and floods"
+    ],
+    "answerIndex": 3,
+    "reason": "Forests control floods and prevent erosion; removing them accelerates floods and erosion (p. 146)."
+  },
+  {
+    "id": "c9_science_ch4_q158",
+    "qNum": 158,
+    "question": "How does urbanization directly contribute to deforestation?",
+    "options": [
+      "Urbanization prevents grazing pastures from forming",
+      "Urbanization requires planting trees on every street",
+      "Urbanization requires more land, so forests are cut to build roads and houses",
+      "Urbanization reduces the demand for timber"
+    ],
+    "answerIndex": 2,
+    "reason": "Urbanization requires more land, so forests are cut down to build roads and houses (p. 146)."
+  },
+  {
+    "id": "c9_science_ch4_q159",
+    "qNum": 159,
+    "question": "How does deforestation threaten global biodiversity?",
+    "options": [
+      "By creating more forest canopies for birds",
+      "By destroying natural habitats and causing the extinction of many species",
+      "By increasing oxygen supply for wildlife",
+      "By stopping climatic changes"
+    ],
+    "answerIndex": 1,
+    "reason": "Deforestation causes destruction of habitats and extinction of many species (p. 146)."
+  },
+  {
+    "id": "c9_science_ch4_q160",
+    "qNum": 160,
+    "question": "Besides timber for construction and furniture, what other major use of wood leads to the removal of trees?",
+    "options": [
+      "Fuel wood",
+      "Drinking water filtration",
+      "Metal smelting catalysts",
+      "Electronic wiring"
+    ],
+    "answerIndex": 0,
+    "reason": "Wood is used both as timber and as fuel wood, leading to tree removal (p. 146)."
+  },
+  {
+    "id": "c9_science_ch4_q161",
+    "qNum": 161,
+    "question": "Which environmental disaster becomes more frequent when mountain and watershed forests are cut down?",
+    "options": [
+      "Decrease in atmospheric carbon dioxide",
+      "Formation of new rainforests",
+      "Increase in dam water storage",
+      "Floods and soil erosion"
+    ],
+    "answerIndex": 3,
+    "reason": "Forests control floods and prevent erosion; deforestation brings about floods and soil erosion (p. 146; variant of B14)."
+  },
+  {
+    "id": "c9_science_ch4_q162",
+    "qNum": 162,
+    "question": "Which statement is INCORRECT about forests and deforestation?",
+    "options": [
+      "Forests provide recreation, fuel, and timber to humans",
+      "Forests keep the air clean and produce oxygen",
+      "Deforestation helps prevent the formation of deserts",
+      "Trees are often removed to develop pastures for grazing"
+    ],
+    "answerIndex": 2,
+    "reason": "Forests prevent deserts; deforestation causes desertification (p. 146; variant of B14)."
+  },
+  {
+    "id": "c9_science_ch4_q163",
+    "qNum": 163,
+    "question": "Which natural resource is described as 'our most precious wealth' on which human life is greatly dependent?",
+    "options": [
+      "Substandard housing",
+      "Forests",
+      "Pesticides",
+      "Synthetic plastics"
+    ],
+    "answerIndex": 1,
+    "reason": "Forests are described as our most precious wealth on which life is greatly dependent (p. 146)."
+  },
+  {
+    "id": "c9_science_ch4_q164",
+    "qNum": 164,
+    "question": "Why are trees cleared in many rural regions specifically for livestock management?",
+    "options": [
+      "To develop pastures for grazing",
+      "To prevent soil erosion",
+      "To build underground subways",
+      "To increase oxygen factories"
+    ],
+    "answerIndex": 0,
+    "reason": "Trees are removed to develop pastures for grazing (p. 146)."
+  },
+  {
+    "id": "c9_science_ch4_q165",
+    "qNum": 165,
+    "question": "Which combination correctly lists ecological services of intact forests?",
+    "options": [
+      "Soil erosion, species extinction, silting, and climatic changes",
+      "Salinity, waterlogging, and toxic runoff",
+      "Inflation, unemployment, and housing shortages",
+      "Oxygen production, wildlife habitat, flood control, desert prevention, and clean air"
+    ],
+    "answerIndex": 3,
+    "reason": "Intact forests produce oxygen, shelter wildlife, control floods, prevent deserts, and keep air clean (p. 146)."
+  },
+  {
+    "id": "c9_science_ch4_q166",
+    "qNum": 166,
+    "question": "What is the official definition of Sustainable Development?",
+    "options": [
+      "Reducing environmental impact",
+      "Using less energy in production",
+      "Economic development that takes future generations into account",
+      "None of these"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q10: Sustainable development meets present needs while taking future generations into account (p. 147, p. 153; ETEA CT 2025 match)."
+  },
+  {
+    "id": "c9_science_ch4_q167",
+    "qNum": 167,
+    "question": "Why is sustainable development considered the key to human survival in the modern world?",
+    "options": [
+      "Sustainable development eliminates the need for food and water",
+      "Earth's resources (fossil fuels, water, forests, food) are limited and will vanish if not used wisely for both present and future generations",
+      "Earth's fossil fuels and forests regenerate infinitely within days",
+      "Population control has no connection to resource planning"
+    ],
+    "answerIndex": 1,
+    "reason": "Earth's limited resources are constantly depleted; sustainable development conserves them for future generations (pp. 146–149, Ex. B Q8)."
+  },
+  {
+    "id": "c9_science_ch4_q168",
+    "qNum": 168,
+    "question": "According to the World Commission on Environment and Development (WCED), sustainable development is development that:",
+    "options": [
+      "Uses all available fossil fuels as quickly as possible",
+      "Stops all economic growth permanently",
+      "Meets the needs of the present without compromising the ability of future generations to meet their own needs",
+      "Focuses exclusively on industrialized nations"
+    ],
+    "answerIndex": 2,
+    "reason": "WCED defines sustainable development as meeting present needs without compromising future generations (p. 147, p. 151)."
+  },
+  {
+    "id": "c9_science_ch4_q169",
+    "qNum": 169,
+    "question": "Which major international meeting in 1992 introduced the concept of sustainable development to the world?",
+    "options": [
+      "The London Maritime Convention",
+      "The Paris Aviation Congress",
+      "The Geneva Postal Conference",
+      "The United Nations Earth Summit in Rio de Janeiro, Brazil"
+    ],
+    "answerIndex": 3,
+    "reason": "The Earth Summit in Rio de Janeiro, Brazil (1992) introduced sustainable development to the world (p. 147)."
+  },
+  {
+    "id": "c9_science_ch4_q170",
+    "qNum": 170,
+    "question": "On what exact date did heads of state and government gather for the United Nations Earth Summit in Rio de Janeiro, Brazil?",
+    "options": [
+      "1 January 2000",
+      "11 July 1992",
+      "13 June 1992",
+      "15 August 1985"
+    ],
+    "answerIndex": 2,
+    "reason": "Heads of state gathered at the UN Earth Summit in Rio de Janeiro, Brazil, on 13 June 1992 (p. 147)."
+  },
+  {
+    "id": "c9_science_ch4_q171",
+    "qNum": 171,
+    "question": "What is described as the key factor that every country must keep in view when making long-term and short-term national plans?",
+    "options": [
+      "Its altitude above sea level",
+      "Its population",
+      "Its latitude only",
+      "Its number of football stadiums"
+    ],
+    "answerIndex": 1,
+    "reason": "Population is a key factor in planning; sustainable development requires a proper system of population check and control (p. 148)."
+  },
+  {
+    "id": "c9_science_ch4_q172",
+    "qNum": 172,
+    "question": "How does rapid population growth hinder poverty reduction in the world's poorest countries?",
+    "options": [
+      "With limited resources, rapid growth causes the number of people living below the poverty line to increase daily",
+      "It eliminates the need for healthcare investment",
+      "It lowers the cost of balanced diets",
+      "It automatically raises wages above inflation"
+    ],
+    "answerIndex": 0,
+    "reason": "Rapid population growth with limited resources is a major obstacle to poverty reduction (p. 148)."
+  },
+  {
+    "id": "c9_science_ch4_q173",
+    "qNum": 173,
+    "question": "In third-world countries, rising unemployment and inflation caused by overpopulation increase the risks of:",
+    "options": [
+      "Permanent economic prosperity",
+      "Rapid reforestation",
+      "Lower healthcare spending",
+      "Political instability and conflict"
+    ],
+    "answerIndex": 3,
+    "reason": "Rising unemployment and inflation increase risks of political instability and conflict (p. 148)."
+  },
+  {
+    "id": "c9_science_ch4_q174",
+    "qNum": 174,
+    "question": "How do health challenges from overpopulation affect economic development in developing countries?",
+    "options": [
+      "Infections boost industrial output",
+      "Balanced nutritious diets become free for everyone",
+      "Governments must invest more in health, and infections and epidemics seriously hurt economic development",
+      "Health facilities never face shortages"
+    ],
+    "answerIndex": 2,
+    "reason": "Shortages of health facilities and nutrition force higher health spending, and epidemics hurt economic development (p. 148)."
+  },
+  {
+    "id": "c9_science_ch4_q175",
+    "qNum": 175,
+    "question": "Which set consists of limited Earth resources that are constantly being depleted by excessive and unwise use?",
+    "options": [
+      "Artificial satellites and radio waves",
+      "Fossil fuels, water, forests, and food",
+      "Plastic waste and carbon monoxide",
+      "Sunlight and gravity only"
+    ],
+    "answerIndex": 1,
+    "reason": "Earth has limited resources like fossil fuels, water, forests, and food (p. 146)."
+  },
+  {
+    "id": "c9_science_ch4_q176",
+    "qNum": 176,
+    "question": "Which international body formulated the widely cited definition of sustainable development emphasizing future generations?",
+    "options": [
+      "World Commission on Environment and Development",
+      "International Civil Aviation Organization",
+      "International Atomic Energy Agency",
+      "World Meteorological Union"
+    ],
+    "answerIndex": 0,
+    "reason": "The World Commission on Environment and Development (WCED) gave the official definition (p. 147; variant of B10)."
+  },
+  {
+    "id": "c9_science_ch4_q177",
+    "qNum": 177,
+    "question": "According to sustainable development principles, what will remain 'a dream never to be achieved' unless countries control their overpopulation?",
+    "options": [
+      "Overgrazing",
+      "Desertification",
+      "Inflation",
+      "Prosperity"
+    ],
+    "answerIndex": 3,
+    "reason": "Until countries control their population, prosperity will remain a dream never to be achieved (p. 149; variant of B22)."
+  },
+  {
+    "id": "c9_science_ch4_q178",
+    "qNum": 178,
+    "question": "What does unwise and unmanaged environmental exploitation by a rapidly growing population ultimately lead to?",
+    "options": [
+      "Elimination of poverty",
+      "Decline in inflation",
+      "Environmental degeneration and degradation",
+      "Sustainable resource management"
+    ],
+    "answerIndex": 2,
+    "reason": "Unwise environmental exploitation is a major hurdle and leads to environmental degeneration and degradation (p. 148)."
+  },
+  {
+    "id": "c9_science_ch4_q179",
+    "qNum": 179,
+    "question": "Any national plan for sustainable development requires a proper system of:",
+    "options": [
+      "Stopping agricultural conservation",
+      "Check and control of population",
+      "Unrestrained population expansion",
+      "Eliminating all censuses"
+    ],
+    "answerIndex": 1,
+    "reason": "Any plan for sustainable development requires a proper system of check and control of population (p. 148)."
+  },
+  {
+    "id": "c9_science_ch4_q180",
+    "qNum": 180,
+    "question": "What is the core strategy recommended by conservationists and planners to cope with rapidly depleting natural resources?",
+    "options": [
+      "Use resources for the present generation while conserving them for coming generations",
+      "Exhaust all fossil fuels before switching to conservation",
+      "Ban all human use of water and food",
+      "Ignore population size in national planning"
+    ],
+    "answerIndex": 0,
+    "reason": "The strategy is to use resources for the present generation while conserving them for coming generations (p. 146)."
+  }
+]
