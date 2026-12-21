@@ -313,6 +313,12 @@
               "title": "Unit 4: Population and Environment",
               "file": "data/class9/science/ch4.json",
               "count": 180
+            },
+            {
+              "id": "c9_science_ch5",
+              "title": "Unit 5: Energy Sources",
+              "file": "data/class9/science/ch5.json",
+              "count": 180
             }
           ]
         }

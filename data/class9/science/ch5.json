@@ -1,0 +1,2342 @@
+[
+  {
+    "id": "c9_science_ch5_q1",
+    "qNum": 1,
+    "question": "Which of these is not a renewable source of energy?",
+    "options": [
+      "The sun",
+      "Natural gas",
+      "Wind",
+      "Ocean tidal energy"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q3: Natural gas is a finite non-renewable fossil fuel (p. 158, p. 185)."
+  },
+  {
+    "id": "c9_science_ch5_q2",
+    "qNum": 2,
+    "question": "If there were no electricity in a modern society, which major consequence would occur?",
+    "options": [
+      "Lighting, industries, healthcare, and communication systems would halt",
+      "All mechanical work by human muscles would cease",
+      "Fossil fuel reserves would double overnight",
+      "Solar energy would stop reaching the Earth"
+    ],
+    "answerIndex": 0,
+    "reason": "Modern cities, industries, health, and daily life depend critically on electricity (pp. 157, 175–177, Ex. B Q1)."
+  },
+  {
+    "id": "c9_science_ch5_q3",
+    "qNum": 3,
+    "question": "What is meant by the overuse of electricity?",
+    "options": [
+      "Leaving electrical appliances running needlessly or wasting electrical power",
+      "Generating electricity from hydroelectric dams",
+      "Measuring household consumption in kilowatt-hours",
+      "Using solar cells in calculators and watches"
+    ],
+    "answerIndex": 0,
+    "reason": "Overuse/wastage of electricity means running appliances when not required, depleting limited resources (p. 182, Ex. B Q2)."
+  },
+  {
+    "id": "c9_science_ch5_q4",
+    "qNum": 4,
+    "question": "Which statement accurately defines conventional energy sources?",
+    "options": [
+      "Typically fully developed energy sources that include non-renewable fossil fuels and nuclear power",
+      "Inexhaustible energy sources that produce zero greenhouse gases",
+      "Energy sources that operate only on sunny or windy days",
+      "Newly emerging renewable sources still undergoing research and development"
+    ],
+    "answerIndex": 0,
+    "reason": "Conventional sources are fully developed and include non-renewable fossil fuels and nuclear power (p. 158, Ex. B Q5)."
+  },
+  {
+    "id": "c9_science_ch5_q5",
+    "qNum": 5,
+    "question": "How do renewable energy sources fundamentally differ from non-renewable energy sources?",
+    "options": [
+      "Both categories have identical environmental impacts and supply limits",
+      "Renewable sources include coal and oil, whereas non-renewable sources include wind and solar",
+      "Non-renewable sources are inexhaustible, whereas renewable sources run out quickly",
+      "Renewable sources are clean and virtually inexhaustible, whereas non-renewable sources are finite and pollute"
+    ],
+    "answerIndex": 3,
+    "reason": "Renewables (solar, wind, hydro, biomass, geothermal) are clean and inexhaustible; non-renewables are limited (pp. 157–158, 163, Ex. B Q11)."
+  },
+  {
+    "id": "c9_science_ch5_q6",
+    "qNum": 6,
+    "question": "Which key difference distinguishes conventional from non-conventional energy sources?",
+    "options": [
+      "Non-conventional sources rely exclusively on coal and uranium",
+      "Conventional sources have a much smaller environmental impact than non-conventional sources",
+      "Conventional sources can generate power round the clock with established technology, whereas non-conventional sources are often weather-dependent and still developing",
+      "Non-conventional sources have a strictly limited underground supply"
+    ],
+    "answerIndex": 2,
+    "reason": "Conventional sources work round the clock with established tech but pollute; non-conventional renewables have smaller impact but depend on sunny/windy conditions (p. 158, Ex. B Q12)."
+  },
+  {
+    "id": "c9_science_ch5_q7",
+    "qNum": 7,
+    "question": "In science, energy is fundamentally defined as:",
+    "options": [
+      "The speed of light in vacuum",
+      "The ability to do work",
+      "The pressure exerted by a liquid",
+      "The total mass of matter in an object"
+    ],
+    "answerIndex": 1,
+    "reason": "Energy is defined as 'the ability to do work' (p. 157 & p. 183 Key Point 1)."
+  },
+  {
+    "id": "c9_science_ch5_q8",
+    "qNum": 8,
+    "question": "Which group lists ONLY renewable energy sources?",
+    "options": [
+      "Solar, wind, hydroelectric, biomass, and geothermal power",
+      "Biomass, coal, hydropower, and uranium",
+      "Coal, petroleum, natural gas, and nuclear power",
+      "Solar, wind, natural gas, and geothermal power"
+    ],
+    "answerIndex": 0,
+    "reason": "Renewable energy sources are solar, wind, hydroelectric, biomass, and geothermal power (p. 157 Fig. 5.1 & p. 183 Key Point 3)."
+  },
+  {
+    "id": "c9_science_ch5_q9",
+    "qNum": 9,
+    "question": "All of the following are renewable energy resources EXCEPT:",
+    "options": [
+      "Solar energy",
+      "Geothermal energy",
+      "Biomass energy",
+      "Nuclear energy"
+    ],
+    "answerIndex": 3,
+    "reason": "Nuclear energy relies on finite nuclear elements and is non-renewable (p. 158; ETEA DM 2025 pattern; variant of B3)."
+  },
+  {
+    "id": "c9_science_ch5_q10",
+    "qNum": 10,
+    "question": "Why is uninterrupted electricity essential for a country's industries and households?",
+    "options": [
+      "Because electricity replaces food energy inside the human body",
+      "Because electricity eliminates the need for any other fuel",
+      "Because modern factories, lighting, healthcare, and daily appliances transform electrical energy into useful work",
+      "Because electricity is the only form of energy that exists in nature"
+    ],
+    "answerIndex": 2,
+    "reason": "Uninterrupted energy sustains industries, employment, lighting, and standard of living (pp. 157, 175; variant of B16)."
+  },
+  {
+    "id": "c9_science_ch5_q11",
+    "qNum": 11,
+    "question": "Which household habit directly represents overuse of electricity?",
+    "options": [
+      "Designing rooms for natural sunlight and ventilation",
+      "Keeping lights, fans, and appliances switched on in empty rooms",
+      "Switching off appliances when not required",
+      "Using energy-saver bulbs and tube lights"
+    ],
+    "answerIndex": 1,
+    "reason": "Running appliances when not needed wastes electricity and strains limited energy supplies (p. 182; variant of B17)."
+  },
+  {
+    "id": "c9_science_ch5_q12",
+    "qNum": 12,
+    "question": "Why do conventional sources of energy have a limited supply?",
+    "options": [
+      "Because fossil fuels and nuclear elements will eventually be used up",
+      "Because sunlight only shines during winter",
+      "Because rivers stop flowing permanently after dams are built",
+      "Because wind turbines consume atmospheric oxygen"
+    ],
+    "answerIndex": 0,
+    "reason": "Conventional sources have a limited supply because nuclear elements and fossil fuels will eventually be exhausted (p. 158; variant of B20)."
+  },
+  {
+    "id": "c9_science_ch5_q13",
+    "qNum": 13,
+    "question": "Which of the following is NOT a non-renewable energy resource?",
+    "options": [
+      "Natural gas",
+      "Nuclear power",
+      "Coal",
+      "Hydropower"
+    ],
+    "answerIndex": 3,
+    "reason": "Hydropower is a renewable source; coal, natural gas, and nuclear are non-renewable (p. 157–158; ETEA CT 2025 pattern; variant of B26)."
+  },
+  {
+    "id": "c9_science_ch5_q14",
+    "qNum": 14,
+    "question": "Which limitation still affects non-conventional energy sources like solar panels and windmills?",
+    "options": [
+      "They cannot be converted into electrical energy",
+      "They release more greenhouse gases than coal combustion",
+      "They are still expensive and produce energy only under specific weather conditions such as sunny or windy days",
+      "They depend on underground fossil fuel reserves"
+    ],
+    "answerIndex": 2,
+    "reason": "Non-conventional sources are still expensive and limited to sunny days for solar panels and windy days for windmills (p. 158; variant of B27)."
+  },
+  {
+    "id": "c9_science_ch5_q15",
+    "qNum": 15,
+    "question": "When humans eat food, what energy transformation enables the body to perform physical tasks?",
+    "options": [
+      "Nuclear energy in food is converted into light energy",
+      "Chemical energy stored in food is transformed into energy to do work",
+      "Electrical energy from food is stored as magnetism",
+      "Thermal energy from sunlight is directly stored as coal"
+    ],
+    "answerIndex": 1,
+    "reason": "When we eat, our bodies transform the energy stored in food into energy to do work (p. 157)."
+  },
+  {
+    "id": "c9_science_ch5_q16",
+    "qNum": 16,
+    "question": "Fuel formed under the earth's surface by the decomposition of organic matter is called ________.",
+    "options": [
+      "Organic fuel",
+      "Biogas",
+      "Fossil fuel",
+      "Inorganic fuel"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q1: Fossil fuels form underground from decomposed organic matter (pp. 159–161, 185)."
+  },
+  {
+    "id": "c9_science_ch5_q17",
+    "qNum": 17,
+    "question": "The state of coal, with lowest carbon content is ________.",
+    "options": [
+      "Bituminous coal",
+      "Anthracite coal",
+      "Lignite",
+      "None of these"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q7: Lignite has the lowest carbon content among lignite, bituminous, and anthracite (p. 160, p. 186; ETEA PET 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q18",
+    "qNum": 18,
+    "question": "Fossils are the",
+    "options": [
+      "Dead remains of living organism",
+      "Coal mines",
+      "Kind of natural resource",
+      "Living beings"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q13: Fossils are dead remains of living organisms preserved in rocks (p. 159, p. 187)."
+  },
+  {
+    "id": "c9_science_ch5_q19",
+    "qNum": 19,
+    "question": "Which three fuels are the most important types of fossil fuels?",
+    "options": [
+      "Uranium, hydrogen, and thorium",
+      "Solar, wind, and geothermal",
+      "Coal, petroleum, and natural gas",
+      "Wood, charcoal, and biogas"
+    ],
+    "answerIndex": 2,
+    "reason": "The three most important fossil fuels are coal, petroleum, and natural gas (p. 159, Ex. B Q8)."
+  },
+  {
+    "id": "c9_science_ch5_q20",
+    "qNum": 20,
+    "question": "Why is coal extensively used in power stations and industry despite its environmental impact?",
+    "options": [
+      "It generates energy easily through simple direct combustion for electricity production and running industries",
+      "It forms in just a few decades inside lakes",
+      "It is a completely clean, inexhaustible renewable fuel",
+      "It contains zero carbon and produces no greenhouse gases"
+    ],
+    "answerIndex": 0,
+    "reason": "Coal is widely used for generating electricity and running industries via simple direct combustion (pp. 158–160, Ex. B Q9)."
+  },
+  {
+    "id": "c9_science_ch5_q21",
+    "qNum": 21,
+    "question": "Under what essential atmospheric condition did prehistoric plants decompose to form coal?",
+    "options": [
+      "In the presence of abundant oxygen on dry mountain peaks",
+      "By rapid volcanic burning in open air",
+      "Through exposure to ultraviolet sunlight without burial",
+      "In the absence of oxygen, covered by water and compressed by sand and dirt"
+    ],
+    "answerIndex": 3,
+    "reason": "Prehistoric swamp plants decomposed slowly in the absence of oxygen, losing hydrogen and becoming compressed into coal (p. 159 & p. 183; ETEA DM 2021 match; Ex. B Q13)."
+  },
+  {
+    "id": "c9_science_ch5_q22",
+    "qNum": 22,
+    "question": "Since which historical period have fossil fuels been widely used as a primary energy source?",
+    "options": [
+      "Since the discovery of nuclear fission in 1992",
+      "Since 3000 BC in ancient Egypt",
+      "Since the Industrial Revolution just before the dawn of the 20th century",
+      "Since the invention of space shuttles in the 1970s"
+    ],
+    "answerIndex": 2,
+    "reason": "Fossil fuels have been widely used since the Industrial Revolution just before the dawn of the 20th century (p. 158)."
+  },
+  {
+    "id": "c9_science_ch5_q23",
+    "qNum": 23,
+    "question": "Approximately how long ago did the prehistoric ferns and swamp plants live that eventually formed coal?",
+    "options": [
+      "About 3,000 years ago",
+      "About 300 million years ago",
+      "About 30,000 years ago",
+      "About 3 million years ago"
+    ],
+    "answerIndex": 1,
+    "reason": "About 300 million years back, ferns and prehistoric plants on swamp-like Earth died and formed coal (p. 159)."
+  },
+  {
+    "id": "c9_science_ch5_q24",
+    "qNum": 24,
+    "question": "What is the estimated size and global rank of Pakistan's Thar coal reserves?",
+    "options": [
+      "About 850 trillion cubic feet, one of the 5th largest coal reservoirs in the world",
+      "About 85 billion cubic feet, 15th largest in the world",
+      "About 850 million tons, 2nd largest in the world",
+      "About 62.88 million tons, 10th largest in the world"
+    ],
+    "answerIndex": 0,
+    "reason": "Thar coal ('black gold of Pakistan') is one of the 5th largest coal reservoirs in the world with ~850 trillion cubic feet of reserves (p. 160)."
+  },
+  {
+    "id": "c9_science_ch5_q25",
+    "qNum": 25,
+    "question": "Why are fossil fuels relatively easy to use for generating energy?",
+    "options": [
+      "Because they need photovoltaic silicon wafers",
+      "Because they work only through electrolysis",
+      "Because they require nuclear bombardment by slow neutrons",
+      "Because they only require a simple direct combustion"
+    ],
+    "answerIndex": 3,
+    "reason": "Fossil fuels are relatively easy to use because they only require simple direct combustion (p. 158 & p. 183; variant of B1)."
+  },
+  {
+    "id": "c9_science_ch5_q26",
+    "qNum": 26,
+    "question": "Arrange the states of coal in order from LOWEST carbon content to HIGHEST carbon content (followed by almost pure carbon):",
+    "options": [
+      "Graphite → Anthracite coal → Bituminous coal → Lignite",
+      "Anthracite coal → Bituminous coal → Lignite → Graphite",
+      "Lignite → Bituminous coal → Anthracite coal → Graphite",
+      "Bituminous coal → Lignite → Graphite → Anthracite coal"
+    ],
+    "answerIndex": 2,
+    "reason": "From lowest to highest carbon: lignite, bituminous coal, anthracite coal; further heat/compression yields graphite (p. 160; variant of B7)."
+  },
+  {
+    "id": "c9_science_ch5_q27",
+    "qNum": 27,
+    "question": "Plant and animal fossils preserved in sedimentary rocks serve as the natural origin of:",
+    "options": [
+      "Nuclear fission fuel",
+      "Fossil fuels",
+      "Geothermal steam",
+      "Hydroelectric energy"
+    ],
+    "answerIndex": 1,
+    "reason": "Plant and animal fossils preserved in rocks are the source of fossil fuels (p. 159 Fig. 5.2 caption; variant of B13)."
+  },
+  {
+    "id": "c9_science_ch5_q28",
+    "qNum": 28,
+    "question": "Which two major environmental problems are directly caused by fossil fuels?",
+    "options": [
+      "Excavation alters the environment, and combustion causes heavy air pollution",
+      "They lower global temperatures and cause ice ages",
+      "They increase forest cover and block rivers",
+      "They cause radioactive fallout and ozone thickening"
+    ],
+    "answerIndex": 0,
+    "reason": "Excavating fossil fuels alters the environment, and burning them leads to a great deal of air pollution (p. 159; variant of B23)."
+  },
+  {
+    "id": "c9_science_ch5_q29",
+    "qNum": 29,
+    "question": "What happens to the burning quality of coal as its carbon content increases?",
+    "options": [
+      "It releases only pure oxygen",
+      "It becomes non-combustible",
+      "It turns into liquid crude oil",
+      "It burns more cleanly and brilliantly"
+    ],
+    "answerIndex": 3,
+    "reason": "The higher the carbon content of coal, the more cleanly and brilliantly it burns (p. 159; variant of B24)."
+  },
+  {
+    "id": "c9_science_ch5_q30",
+    "qNum": 30,
+    "question": "During the anaerobic decomposition of prehistoric swamp plants into coal, which element was largely eroded away, leaving a carbon-rich material?",
+    "options": [
+      "Uranium",
+      "Silicon",
+      "Hydrogen",
+      "Sodium"
+    ],
+    "answerIndex": 2,
+    "reason": "As decomposition occurred without oxygen, much of the hydrogen content was eroded away, leaving carbon-rich coal (p. 159; variant of B28)."
+  },
+  {
+    "id": "c9_science_ch5_q31",
+    "qNum": 31,
+    "question": "Which of the following causes the least pollution when burnt?",
+    "options": [
+      "Petrol",
+      "Diesel",
+      "Coal",
+      "Natural gas"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q2: Natural gas is relatively clean-burning due to only trace sulfur and nitrogen (p. 162, p. 185)."
+  },
+  {
+    "id": "c9_science_ch5_q32",
+    "qNum": 32,
+    "question": "Petroleum is mixture of",
+    "options": [
+      "Petrol",
+      "Diesel",
+      "Petroleum gas",
+      "All of these"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q14: Petroleum (crude oil) is a mixture yielding petrol, diesel, and petroleum gas (p. 161, p. 187)."
+  },
+  {
+    "id": "c9_science_ch5_q33",
+    "qNum": 33,
+    "question": "Which pair correctly states an advantage and a disadvantage of using petroleum?",
+    "options": [
+      "Advantage: inexhaustible supply; Disadvantage: cannot be used in transport",
+      "Advantage: produces zero CO₂; Disadvantage: exists only in solid state",
+      "Advantage: found only in freshwater lakes; Disadvantage: cannot produce heat",
+      "Advantage: versatile uses in electricity, medicines, and plastics; Disadvantage: finite non-renewable supply and air pollution"
+    ],
+    "answerIndex": 3,
+    "reason": "Petroleum powers electricity, medicines, plastics, and commercial items, but is non-renewable and polluting (pp. 158–159, 161, Ex. B Q3)."
+  },
+  {
+    "id": "c9_science_ch5_q34",
+    "qNum": 34,
+    "question": "What is petroleum commonly called, and in what physical state does it occur?",
+    "options": [
+      "Crude oil, a liquid fuel",
+      "Methane, a gaseous element",
+      "Silt, a fine rock powder",
+      "Black gold, a solid metal"
+    ],
+    "answerIndex": 0,
+    "reason": "Petroleum, or 'crude oil', is a liquid fuel present in various locations worldwide (p. 161)."
+  },
+  {
+    "id": "c9_science_ch5_q35",
+    "qNum": 35,
+    "question": "How did the dead remains of ancient sea animals turn into petroleum on the ocean floor?",
+    "options": [
+      "They were split by slow neutrons in ocean water",
+      "They were covered by layers of fine dirt called silt and compressed by pressure from overlying layers",
+      "They were frozen in polar glaciers without pressure",
+      "They burned in open sunlight on mountain slopes"
+    ],
+    "answerIndex": 1,
+    "reason": "Sea animals died underwater, were covered by fine dirt ('silt'), and pressure from overlying layers compressed them into oil (p. 161; ETEA DM 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q36",
+    "qNum": 36,
+    "question": "What offshore structures are used to drill holes and extract enormous quantities of oil beneath the sea?",
+    "options": [
+      "Oil rigs",
+      "Windmills",
+      "Cooling towers",
+      "Barrages"
+    ],
+    "answerIndex": 0,
+    "reason": "Oil rigs are used at sea to create holes and drill oil wells (p. 161 Fig. 5.3 caption)."
+  },
+  {
+    "id": "c9_science_ch5_q37",
+    "qNum": 37,
+    "question": "Natural gas consists primarily of which hydrocarbon, and what atoms make up one molecule of it?",
+    "options": [
+      "Carbon dioxide (CO₂), composed of one carbon atom and two oxygen atoms",
+      "Propane (C₃H₈), composed of three carbon atoms and eight hydrogen atoms",
+      "Ethane (C₂H₆), composed of two carbon atoms and six hydrogen atoms",
+      "Methane (CH₄), composed of one carbon atom and four hydrogen atoms"
+    ],
+    "answerIndex": 3,
+    "reason": "Natural gas consists primarily of methane (CH₄) — 1 carbon atom attached to 4 hydrogen atoms (p. 162; ETEA CT 2022 match)."
+  },
+  {
+    "id": "c9_science_ch5_q38",
+    "qNum": 38,
+    "question": "In a burning natural gas flame, what does the blue colour indicate versus other colours in the flame?",
+    "options": [
+      "Blue indicates water vapour; green indicates pure carbon",
+      "Blue indicates tar and dust; yellow indicates pure methane",
+      "Blue indicates methane; other colours represent condensates such as benzene, toluene, tar, oil, dust, and rust",
+      "Blue indicates sulphur dioxide; red indicates pure oxygen"
+    ],
+    "answerIndex": 2,
+    "reason": "Blue colour in the flame indicates methane, while other colours represent condensates like benzene, toluene, tar, oil, dust, and rust (p. 162)."
+  },
+  {
+    "id": "c9_science_ch5_q39",
+    "qNum": 39,
+    "question": "Where is Pakistan's Sui Gas Field located, and approximately how far is it from Karachi?",
+    "options": [
+      "Mianwali, Punjab — about 32 km from Karachi",
+      "Dera Bugti, Balochistan — about 650 km from Karachi",
+      "Thar Desert, Sindh — about 150 km from Karachi",
+      "Warsak, Khyber Pakhtunkhwa — about 15 miles from Karachi"
+    ],
+    "answerIndex": 1,
+    "reason": "Sui Gas Field is located ~650 km from Karachi in Dera Bugti, Balochistan (p. 163)."
+  },
+  {
+    "id": "c9_science_ch5_q40",
+    "qNum": 40,
+    "question": "Why is natural gas considered relatively clean-burning compared to coal and petroleum?",
+    "options": [
+      "Because it contains only trace portions of sulfur and nitrogen",
+      "Because it burns without requiring oxygen",
+      "Because it is a renewable energy source",
+      "Because it contains no carbon atoms"
+    ],
+    "answerIndex": 0,
+    "reason": "Natural gas is relatively clean-burning because it contains only trace portions of sulfur and nitrogen (p. 162; variant of B2)."
+  },
+  {
+    "id": "c9_science_ch5_q41",
+    "qNum": 41,
+    "question": "Besides electricity generation and transport fuels, petroleum is used to manufacture which commercial products?",
+    "options": [
+      "Windmill towers and sails",
+      "Uranium rods and silicon solar wafers",
+      "Hydroelectric turbines and dams",
+      "Medicines, plastics, and other commercial items"
+    ],
+    "answerIndex": 3,
+    "reason": "Petroleum is used from electricity generation to the manufacture of medicines, plastics, and other commercial items (p. 161; variant of B14)."
+  },
+  {
+    "id": "c9_science_ch5_q42",
+    "qNum": 42,
+    "question": "How is natural gas typically transported from production fields to homes and industries?",
+    "options": [
+      "By open railway coal wagons",
+      "Through overhead electric transmission lines",
+      "Through pipelines",
+      "By irrigation canals"
+    ],
+    "answerIndex": 2,
+    "reason": "Natural gas is usually transported by pipelines (p. 162; variant of B18)."
+  },
+  {
+    "id": "c9_science_ch5_q43",
+    "qNum": 43,
+    "question": "Which regions of the world contain the largest natural gas deposits?",
+    "options": [
+      "Australia and New Zealand only",
+      "The Western Hemisphere, Europe, and parts of Africa",
+      "South Asia and Japan only",
+      "Antarctica and the Arctic Ocean only"
+    ],
+    "answerIndex": 1,
+    "reason": "The western hemisphere, Europe, and parts of Africa contain the largest natural gas deposits (p. 162)."
+  },
+  {
+    "id": "c9_science_ch5_q44",
+    "qNum": 44,
+    "question": "Where is natural gas almost always found underground?",
+    "options": [
+      "Associated with petroleum deposits, though wells with only natural gas also exist",
+      "Only dissolved in rainwater",
+      "Only inside anthracite coal mines",
+      "Exclusively inside granite mountain peaks"
+    ],
+    "answerIndex": 0,
+    "reason": "Natural gas is almost always found along with petroleum deposits, though gas-only wells also exist (p. 162)."
+  },
+  {
+    "id": "c9_science_ch5_q45",
+    "qNum": 45,
+    "question": "Which distinction still belongs to Pakistan's Sui Gas Field despite diminishing reserves over time?",
+    "options": [
+      "It is Pakistan's largest offshore oil rig in the Arabian Sea",
+      "It is Pakistan's largest hydroelectric power station",
+      "It is Pakistan's largest coal-fired power plant",
+      "It has the country's largest gas compressor station and purification plant and remains the highest natural gas producing field in Pakistan"
+    ],
+    "answerIndex": 3,
+    "reason": "SGF has Pakistan's largest gas compressor station and purification plant and remains the highest natural gas producing field (p. 163)."
+  },
+  {
+    "id": "c9_science_ch5_q46",
+    "qNum": 46,
+    "question": "Which statement best summarizes the nature and utility of wind energy as a non-conventional source?",
+    "options": [
+      "It emits high levels of sulphur dioxide and ash",
+      "It requires nuclear fission of uranium to operate",
+      "It is clean and inexhaustible, turning wind turbines to generate megawatts of electricity and pump water",
+      "It is a finite underground fossil fuel burned in boilers"
+    ],
+    "answerIndex": 2,
+    "reason": "Wind is a clean, inexhaustible non-conventional source used for pumping water and generating megawatts of electricity (pp. 163–164, Ex. B Q10)."
+  },
+  {
+    "id": "c9_science_ch5_q47",
+    "qNum": 47,
+    "question": "Why is renewable energy expected to become a major energy choice for the 21st century?",
+    "options": [
+      "Because nuclear reactors can no longer boil water",
+      "Because fossil fuels are diminishing, while renewable sources are environmentally clean and virtually inexhaustible",
+      "Because fossil fuels have become completely free of pollution",
+      "Because renewable plants cost nothing to build or maintain"
+    ],
+    "answerIndex": 1,
+    "reason": "Due to diminishing fossil fuels, clean and virtually inexhaustible renewable energy may become a major 21st-century choice (p. 163)."
+  },
+  {
+    "id": "c9_science_ch5_q48",
+    "qNum": 48,
+    "question": "What are the two major drawbacks of renewable energy sources?",
+    "options": [
+      "Limited energy production (often unsuitable for large-scale power generation) and relative cost to build and maintain",
+      "Heavy sulphur dioxide emissions and rapid exhaustion of supply",
+      "Radioactive waste disposal and waterlogging",
+      "Complete inability to produce electricity in Europe or the United States"
+    ],
+    "answerIndex": 0,
+    "reason": "Major drawbacks are limited energy production (not suitable for large-scale power in most cases) and build/maintenance cost (p. 164)."
+  },
+  {
+    "id": "c9_science_ch5_q49",
+    "qNum": 49,
+    "question": "Approximately when did humans probably first use moving air to push a boat with a sail through water?",
+    "options": [
+      "In the 20th century",
+      "In 1992",
+      "About 700 years ago",
+      "About 3000 BC"
+    ],
+    "answerIndex": 3,
+    "reason": "About 3000 BC, people probably first used the force of moving air to push a boat with a sail through water (p. 164)."
+  },
+  {
+    "id": "c9_science_ch5_q50",
+    "qNum": 50,
+    "question": "In which region of the world were windmills first used?",
+    "options": [
+      "South America",
+      "North America",
+      "Central Asia",
+      "Australia"
+    ],
+    "answerIndex": 2,
+    "reason": "Windmills were first used in Central Asia (p. 164)."
+  },
+  {
+    "id": "c9_science_ch5_q51",
+    "qNum": 51,
+    "question": "For what two main purposes were windmills used in Europe more than 700 years ago?",
+    "options": [
+      "To generate nuclear power and refine oil",
+      "To grind grains and pump water",
+      "To smelt uranium and heat buildings",
+      "To power artificial satellites and radios"
+    ],
+    "answerIndex": 1,
+    "reason": "Windmills were used in Europe more than 700 years ago to grind grains and pump water (p. 164)."
+  },
+  {
+    "id": "c9_science_ch5_q52",
+    "qNum": 52,
+    "question": "Which energy source is described as the fastest-growing energy source in the world?",
+    "options": [
+      "Wind power",
+      "Nuclear power",
+      "Petroleum power",
+      "Coal power"
+    ],
+    "answerIndex": 0,
+    "reason": "Wind power is the fastest-growing energy source in the world (p. 164)."
+  },
+  {
+    "id": "c9_science_ch5_q53",
+    "qNum": 53,
+    "question": "At what height above the ground are wind turbines typically mounted on towers, and why?",
+    "options": [
+      "Exactly 50 feet above sea level to avoid clouds",
+      "10 feet above the ground, where the wind is slowest",
+      "Underground inside mine shafts to avoid rain",
+      "100 or more feet above the ground, where the wind is faster and less turbulent"
+    ],
+    "answerIndex": 3,
+    "reason": "Wind turbines are mounted on towers 100 or more feet above the ground where wind is faster and less turbulent (p. 164)."
+  },
+  {
+    "id": "c9_science_ch5_q54",
+    "qNum": 54,
+    "question": "Which main components make up a standard wind turbine tower assembly?",
+    "options": [
+      "A boiler, a cooling pond, a steam condenser, and a chimney",
+      "A barrage, a power channel, and a silt trap",
+      "Blades catching the wind, a generator at the top, a tower, and a power line",
+      "An anode, a cathode, and a liquid hydrogen tank"
+    ],
+    "answerIndex": 2,
+    "reason": "A wind turbine consists of rotor blades facing the wind direction, a generator, a tall tower, and a power line (p. 164 diagram)."
+  },
+  {
+    "id": "c9_science_ch5_q55",
+    "qNum": 55,
+    "question": "In Pakistan, efforts are currently being made to utilize wind energy mainly for:",
+    "options": [
+      "Manufacturing silicon chips",
+      "Pumping water and producing electricity",
+      "Propelling space shuttles",
+      "Refining crude oil into diesel"
+    ],
+    "answerIndex": 1,
+    "reason": "In Pakistan, efforts are being made to use wind energy for pumping water and producing electricity (p. 164)."
+  },
+  {
+    "id": "c9_science_ch5_q56",
+    "qNum": 56,
+    "question": "In which regions do many modern wind farms routinely generate several megawatts of electricity per day?",
+    "options": [
+      "The United States and Europe",
+      "Only the Arabian Sea coast",
+      "Antarctica and Greenland",
+      "Only the Thar Desert"
+    ],
+    "answerIndex": 0,
+    "reason": "In the United States and Europe, many wind farms routinely generate several megawatts of electricity a day (p. 164; variant of B25)."
+  },
+  {
+    "id": "c9_science_ch5_q57",
+    "qNum": 57,
+    "question": "Which three renewable energy sources are highlighted as the most important for the 21st century?",
+    "options": [
+      "Coal, petroleum, and natural gas",
+      "Uranium, thorium, and radium",
+      "Diesel, petrol, and kerosene",
+      "Wind, hydroelectric, and solar"
+    ],
+    "answerIndex": 3,
+    "reason": "Among the most important renewable energy sources are wind, hydroelectric, and solar (p. 163)."
+  },
+  {
+    "id": "c9_science_ch5_q58",
+    "qNum": 58,
+    "question": "Which early human use of moving air likely inspired the later invention of windmills?",
+    "options": [
+      "Using waterfalls to turn stone wheels",
+      "Using mirrors to focus sunlight",
+      "Using moving air to push a boat with a sail through water",
+      "Using steam to turn ship propellers"
+    ],
+    "answerIndex": 2,
+    "reason": "Using moving air to push a sailboat (~3000 BC) might have led to the invention of windmills (p. 164)."
+  },
+  {
+    "id": "c9_science_ch5_q59",
+    "qNum": 59,
+    "question": "Why is wind at 100 or more feet above the ground better for electricity generation than wind near ground level?",
+    "options": [
+      "It blows in only one constant temperature",
+      "It is faster and less turbulent",
+      "It is slower and denser with dust",
+      "It contains higher carbon dioxide"
+    ],
+    "answerIndex": 1,
+    "reason": "At 100 or more feet above ground, wind is faster and less turbulent (p. 164)."
+  },
+  {
+    "id": "c9_science_ch5_q60",
+    "qNum": 60,
+    "question": "Inside a wind turbine, what device converts the rotational mechanical energy of the blades into electricity?",
+    "options": [
+      "A generator",
+      "A gas meter",
+      "A photovoltaic cell",
+      "A heat exchanger"
+    ],
+    "answerIndex": 0,
+    "reason": "Wind turns the blades connected to a generator, which produces electricity delivered via a power line (p. 164)."
+  },
+  {
+    "id": "c9_science_ch5_q61",
+    "qNum": 61,
+    "question": "Why is hydel (hydroelectric) power generation critical for Pakistan's energy and agricultural sectors?",
+    "options": [
+      "It requires importing oil from Middle East countries",
+      "It completely eliminates the need for transmission lines",
+      "It is the only energy source currently supplying 99% of Pakistan's power",
+      "It is the cheapest source of energy, Pakistan has huge River Indus potential, and major dams both generate electricity and irrigate farmland"
+    ],
+    "answerIndex": 3,
+    "reason": "Hydel is the cheapest energy source; Pakistan has huge River Indus potential, and dams supply electricity and irrigation (pp. 166, 176, Ex. B Q15)."
+  },
+  {
+    "id": "c9_science_ch5_q62",
+    "qNum": 62,
+    "question": "What type of energy in flowing water is harnessed by hydroelectric power systems?",
+    "options": [
+      "Thermal energy from underground magma",
+      "Nuclear energy inside hydrogen nuclei",
+      "Kinetic energy of water flowing from higher elevations to lower elevations",
+      "Chemical energy of dissolved salts"
+    ],
+    "answerIndex": 2,
+    "reason": "Water has kinetic energy when flowing from higher to lower elevations, spinning turbines to generate electricity (pp. 165–166)."
+  },
+  {
+    "id": "c9_science_ch5_q63",
+    "qNum": 63,
+    "question": "How do turbines generate electricity once they are set spinning in a power plant?",
+    "options": [
+      "They burn methane directly inside copper cables",
+      "They spin coils of wire between magnets to produce electricity",
+      "They split uranium atoms with slow protons",
+      "They pass sunlight through silicon sheets"
+    ],
+    "answerIndex": 1,
+    "reason": "Turbines ('propellers') spin coils of wire between magnets to produce electricity (p. 165)."
+  },
+  {
+    "id": "c9_science_ch5_q64",
+    "qNum": 64,
+    "question": "How does spinning a turbine in a hydroelectric plant differ from spinning a turbine in a coal or natural gas plant?",
+    "options": [
+      "Hydropower uses moving water directly to spin turbines, whereas coal and gas plants burn fuel to boil water into steam that spins turbines",
+      "Hydropower does not use turbines at all",
+      "Coal plants use wind blades instead of steam turbines",
+      "Hydropower burns oil to boil water, whereas coal plants use flowing rivers"
+    ],
+    "answerIndex": 0,
+    "reason": "Coal/natural gas plants burn fuel to create steam that spins turbines; hydropower uses moving water directly (p. 165)."
+  },
+  {
+    "id": "c9_science_ch5_q65",
+    "qNum": 65,
+    "question": "What is the electricity generation capacity of Pakistan's Ghazi Barotha Hydropower Project?",
+    "options": [
+      "62.88 MW",
+      "325 MW",
+      "137 MW",
+      "1,450 MW"
+    ],
+    "answerIndex": 3,
+    "reason": "Ghazi Barotha Hydropower Project has a generation capacity of 1,450 MW (p. 165)."
+  },
+  {
+    "id": "c9_science_ch5_q66",
+    "qNum": 66,
+    "question": "What are the three main components of the Ghazi Barotha Hydropower Project?",
+    "options": [
+      "The Reactor Core, the Cooling Pond, and the Chimney",
+      "The Oil Rig, the Pipeline, and the Compressor Station",
+      "The Barrage, the Power Channel, and the Power Complex",
+      "The Solar Collector, the Heat Transfer Module, and the Boiler"
+    ],
+    "answerIndex": 2,
+    "reason": "Ghazi Barotha consists of three main components: the Barrage, the Power Channel, and the Power Complex (p. 165)."
+  },
+  {
+    "id": "c9_science_ch5_q67",
+    "qNum": 67,
+    "question": "Which major dam's normal water releases does the Ghazi Barotha Hydropower Project utilize for year-round maximum power generation?",
+    "options": [
+      "Mangla Dam",
+      "Tarbela Dam",
+      "Chashma Barrage",
+      "Warsak Dam"
+    ],
+    "answerIndex": 1,
+    "reason": "Ghazi Barotha utilizes the normal Tarbela Dam releases to provide year-round maximum power generation (p. 165)."
+  },
+  {
+    "id": "c9_science_ch5_q68",
+    "qNum": 68,
+    "question": "Which three main dams are vital for generating electricity and irrigating agricultural land in Pakistan?",
+    "options": [
+      "Tarbela, Mangla, and Warsak",
+      "Three Mile Island, Fukushima, and Tarbela",
+      "KANUPP, CHASNUPP-1, and Sui",
+      "Thar, Chashma, and Paradise Point"
+    ],
+    "answerIndex": 0,
+    "reason": "Tarbela, Mangla, and Warsak are Pakistan's three main dams for electricity generation and agricultural irrigation (p. 166)."
+  },
+  {
+    "id": "c9_science_ch5_q69",
+    "qNum": 69,
+    "question": "Pakistan's huge hydel power generation potential lies mainly along which river?",
+    "options": [
+      "River Thames",
+      "River Nile",
+      "River Amazon",
+      "River Indus"
+    ],
+    "answerIndex": 3,
+    "reason": "Pakistan has huge hydel power generation capacity mainly on River Indus (p. 166)."
+  },
+  {
+    "id": "c9_science_ch5_q70",
+    "qNum": 70,
+    "question": "Which energy source is still regarded as the cheapest source of energy?",
+    "options": [
+      "Crude oil",
+      "Liquid hydrogen",
+      "Hydel power",
+      "Nuclear power"
+    ],
+    "answerIndex": 2,
+    "reason": "Hydel power is still regarded as the cheapest source of energy (p. 176 Fig. 5.12 caption)."
+  },
+  {
+    "id": "c9_science_ch5_q71",
+    "qNum": 71,
+    "question": "Besides electricity generation, what second vital function do Tarbela, Mangla, and Warsak dams perform for Pakistan?",
+    "options": [
+      "Drilling offshore crude oil",
+      "Irrigating agricultural land",
+      "Purifying natural gas",
+      "Cooling nuclear reactor cores"
+    ],
+    "answerIndex": 1,
+    "reason": "Tarbela, Mangla, and Warsak dams generate electricity and irrigate agricultural land (p. 166; variant of B30)."
+  },
+  {
+    "id": "c9_science_ch5_q72",
+    "qNum": 72,
+    "question": "Why has Pakistan not yet exploited its huge hydel power potential to maximum capacity?",
+    "options": [
+      "Proper planning and a clear strategy in this regard have yet to be devised",
+      "The River Indus has completely dried up",
+      "Hydroelectricity is more expensive than imported oil",
+      "Water turbines cannot work in South Asia"
+    ],
+    "answerIndex": 0,
+    "reason": "Although blessed with huge hydel potential, proper planning and a clear strategy have yet to be devised (pp. 166, 176)."
+  },
+  {
+    "id": "c9_science_ch5_q73",
+    "qNum": 73,
+    "question": "In power stations, the propeller-like devices spun by steam or flowing water to drive generators are called:",
+    "options": [
+      "Field coils",
+      "Condensates",
+      "Photovoltaic cells",
+      "Turbines"
+    ],
+    "answerIndex": 3,
+    "reason": "Steam pressure or moving water turns 'propellers' called turbines (p. 165)."
+  },
+  {
+    "id": "c9_science_ch5_q74",
+    "qNum": 74,
+    "question": "Approximately what percentage of Pakistan's power generation is derived from hydroelectricity?",
+    "options": [
+      "1%",
+      "66%",
+      "30%",
+      "3%"
+    ],
+    "answerIndex": 2,
+    "reason": "Pakistan's power generation is ~66% fossil fuels, 30% hydroelectricity, and 3% nuclear energy (p. 177)."
+  },
+  {
+    "id": "c9_science_ch5_q75",
+    "qNum": 75,
+    "question": "Which of the following is NOT one of the three main components of the Ghazi Barotha Hydropower Project?",
+    "options": [
+      "The Barrage",
+      "The Gas Compressor Station",
+      "The Power Channel",
+      "The Power Complex"
+    ],
+    "answerIndex": 1,
+    "reason": "Ghazi Barotha's three components are the Barrage, Power Channel, and Power Complex; gas compressor station belongs to Sui Gas Field (pp. 163, 165)."
+  },
+  {
+    "id": "c9_science_ch5_q76",
+    "qNum": 76,
+    "question": "A solar cell is made up of",
+    "options": [
+      "Silicon",
+      "Teflon",
+      "Titanium",
+      "Magnesium"
+    ],
+    "answerIndex": 0,
+    "reason": "Printed Ex. A Q4: Solar cells are made of silicon (p. 185; ETEA DM 2021 match)."
+  },
+  {
+    "id": "c9_science_ch5_q77",
+    "qNum": 77,
+    "question": "A solar cell converts ________",
+    "options": [
+      "Heat energy into electrical energy",
+      "Solar energy into electrical energy",
+      "Heat energy into light energy",
+      "Solar energy into light energy"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q5: A solar cell converts solar (sunlight) energy directly into electrical energy (p. 167, p. 185)."
+  },
+  {
+    "id": "c9_science_ch5_q78",
+    "qNum": 78,
+    "question": "Solar energy stored in material such as wood, grain, sugar, and municipal waste is called ________.",
+    "options": [
+      "Fossil fuels",
+      "Biomass",
+      "Geothermal energy",
+      "Natural gas"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q10: Biomass is solar energy stored in organic material like wood, grain, sugar, and municipal waste (p. 186)."
+  },
+  {
+    "id": "c9_science_ch5_q79",
+    "qNum": 79,
+    "question": "When we burn wood or other plant-based fuels, what energy are we actually releasing?",
+    "options": [
+      "Geothermal energy of Earth's core",
+      "Stored energy of the Sun",
+      "Gravitational energy of the Moon",
+      "Nuclear fission energy of uranium"
+    ],
+    "answerIndex": 1,
+    "reason": "Most energy known to humans is derived from the Sun; burning wood or other fuels releases stored solar energy (p. 166)."
+  },
+  {
+    "id": "c9_science_ch5_q80",
+    "qNum": 80,
+    "question": "Why would there be no life on Earth without the Sun?",
+    "options": [
+      "The Sun provides energy needed for plant growth and, indirectly, the existence of all animal life",
+      "The Sun produces natural gas underground",
+      "The Sun directly supplies uranium for animal cells",
+      "The Sun generates Earth's magnetic field"
+    ],
+    "answerIndex": 0,
+    "reason": "Without the Sun, plants could not grow and animal life could not indirectly exist (p. 166)."
+  },
+  {
+    "id": "c9_science_ch5_q81",
+    "qNum": 81,
+    "question": "In which everyday pocket devices are small solar cells frequently used?",
+    "options": [
+      "Coal boilers and gas meters",
+      "Nuclear reactors and oil rigs",
+      "Steam turbines and barrages",
+      "Calculators and watches"
+    ],
+    "answerIndex": 3,
+    "reason": "Solar cells are frequently used in calculators and watches (p. 167)."
+  },
+  {
+    "id": "c9_science_ch5_q82",
+    "qNum": 82,
+    "question": "How are batteries made up of solar cells used in space exploration and communications?",
+    "options": [
+      "They cool uranium cores inside submarines",
+      "They pump groundwater from deep aquifers",
+      "They run radios, television, and equipment in artificial satellites orbiting the Earth",
+      "They propel liquid-fuel rockets through the atmosphere"
+    ],
+    "answerIndex": 2,
+    "reason": "Batteries of solar cells run radios, television, and equipment in artificial satellites going around the Earth (p. 167)."
+  },
+  {
+    "id": "c9_science_ch5_q83",
+    "qNum": 83,
+    "question": "What are the two main ways in which solar power can be converted to usable energy?",
+    "options": [
+      "Direct combustion and waterlogging",
+      "Solar thermal applications (directly heating air or liquid) and photoelectric applications (photovoltaic cells converting sunlight directly to electricity)",
+      "Nuclear fission and nuclear fusion",
+      "Reforming and electrolysis"
+    ],
+    "answerIndex": 1,
+    "reason": "Solar power is converted via solar thermal applications (heating air/liquid) and photoelectric applications (photovoltaic cells → electricity) (p. 169)."
+  },
+  {
+    "id": "c9_science_ch5_q84",
+    "qNum": 84,
+    "question": "In a solar house heating system, which central unit transfers solar heat to floors, ducts, boilers, washing machines, sinks, dishwashers, and bath showers?",
+    "options": [
+      "Heat transfer module",
+      "Gas compressor station",
+      "Electric field coil",
+      "Cooling tower"
+    ],
+    "answerIndex": 0,
+    "reason": "A solar heating system for a house uses a Heat transfer module to heat floors, ducts, boilers, washing machine, sink/ dishwasher, and bath showers (p. 168)."
+  },
+  {
+    "id": "c9_science_ch5_q85",
+    "qNum": 85,
+    "question": "Which semiconductor element is the primary material used to manufacture photovoltaic solar cells?",
+    "options": [
+      "Sulphur",
+      "Sodium",
+      "Uranium",
+      "Silicon"
+    ],
+    "answerIndex": 3,
+    "reason": "Photovoltaic solar cells are made of silicon (p. 185; variant of B4)."
+  },
+  {
+    "id": "c9_science_ch5_q86",
+    "qNum": 86,
+    "question": "Which type of solar energy conversion uses photovoltaic cells to produce electricity directly from sunlight?",
+    "options": [
+      "Nuclear fission",
+      "Solar thermal applications",
+      "Photoelectric applications",
+      "Steam reforming"
+    ],
+    "answerIndex": 2,
+    "reason": "Photoelectric applications use photovoltaic cells to convert solar energy directly into electricity (p. 169; variant of B5)."
+  },
+  {
+    "id": "c9_science_ch5_q87",
+    "qNum": 87,
+    "question": "Which of the following is an example of biomass energy material?",
+    "options": [
+      "Anthracite coal and crude oil",
+      "Wood, grain, sugar, and municipal waste",
+      "Uranium-235 and thorium",
+      "Liquid nitrogen and helium"
+    ],
+    "answerIndex": 1,
+    "reason": "Biomass consists of solar energy stored in wood, grain, sugar, and municipal waste (p. 186; variant of B10)."
+  },
+  {
+    "id": "c9_science_ch5_q88",
+    "qNum": 88,
+    "question": "Which three domestic appliances are already working successfully using solar energy?",
+    "options": [
+      "Solar cookers, solar geysers, and solar house heating systems",
+      "Nuclear turbines, oil rigs, and cooling ponds",
+      "Steam engines, blast furnaces, and windmills",
+      "Gas meters, coal stoves, and diesel generators"
+    ],
+    "answerIndex": 0,
+    "reason": "Solar cookers, solar geysers, and solar house heating systems work successfully using solar energy (pp. 166–167)."
+  },
+  {
+    "id": "c9_science_ch5_q89",
+    "qNum": 89,
+    "question": "Why does solar power have an exciting future for powering moving objects such as experimental solar cars?",
+    "options": [
+      "Because solar panels weigh less than air",
+      "Because solar panels work best underground without sunlight",
+      "Because solar cars burn methane as backup fuel",
+      "Because sunlight is a resource available everywhere and solar panels can be attached to automobiles"
+    ],
+    "answerIndex": 3,
+    "reason": "Solar power utilizes sunlight, which is everywhere, and panels can be attached to moving objects like automobiles (p. 167)."
+  },
+  {
+    "id": "c9_science_ch5_q90",
+    "qNum": 90,
+    "question": "A solar geyser that uses sunlight to directly heat water for household baths is an example of:",
+    "options": [
+      "A photoelectric application",
+      "A nuclear fission reaction",
+      "A solar thermal application",
+      "A hydrocarbon reforming process"
+    ],
+    "answerIndex": 2,
+    "reason": "Solar thermal applications use the Sun's energy to directly heat air or a liquid such as water (p. 169)."
+  },
+  {
+    "id": "c9_science_ch5_q91",
+    "qNum": 91,
+    "question": "The fuel used in the nuclear reactor is ________",
+    "options": [
+      "Cadmium",
+      "Uranium",
+      "Radium",
+      "Thorium"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q6: Uranium (specifically Uranium-235) is the fuel used in nuclear reactors (p. 169, p. 185; ETEA PET 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q92",
+    "qNum": 92,
+    "question": "Which two nuclear power plants represent Pakistan's main electricity-producing nuclear facilities?",
+    "options": [
+      "KANUPP (Karachi, 137 MW) and CHASNUPP-1 (Chashma, 325 MW)",
+      "Three Mile Island and Fukushima Daiichi",
+      "Ghazi Barotha (1,450 MW) and Tarbela Dam",
+      "Sui Gas Field and Thar Coal Plant"
+    ],
+    "answerIndex": 0,
+    "reason": "Pakistan's two main electricity-producing nuclear plants are KANUPP (137 MW) and CHASNUPP-1 (325 MW) (p. 170, Ex. B Q16)."
+  },
+  {
+    "id": "c9_science_ch5_q93",
+    "qNum": 93,
+    "question": "What are the two types of nuclear reactions by which energy can be produced from an atom?",
+    "options": [
+      "Reforming and electrolysis",
+      "Combustion and condensation",
+      "Conduction and convection",
+      "Fission and fusion"
+    ],
+    "answerIndex": 3,
+    "reason": "Fission and fusion reactions are the two types of nuclear reactions for producing atomic energy (p. 169)."
+  },
+  {
+    "id": "c9_science_ch5_q94",
+    "qNum": 94,
+    "question": "Nuclear energy is released from the nucleus of an atom when it is hit or bombarded by which slow-moving atomic particle?",
+    "options": [
+      "Electron",
+      "Positron",
+      "Neutron",
+      "Proton"
+    ],
+    "answerIndex": 2,
+    "reason": "Nuclear energy is released when an atomic nucleus is bombarded by a slow-moving neutron (p. 169 & p. 183; ETEA PST 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q95",
+    "qNum": 95,
+    "question": "What happens when an atom of Uranium-235 is hit by a slow-moving neutron inside a nuclear reactor?",
+    "options": [
+      "The nucleus absorbs heat and freezes the surrounding water",
+      "The unstable nucleus splits into parts, releasing an enormous amount of energy in a process called nuclear fission",
+      "Two hydrogen atoms combine to form helium in nuclear fusion",
+      "The uranium atom turns directly into methane gas"
+    ],
+    "answerIndex": 1,
+    "reason": "Uranium-235 bombarded by a slow neutron splits into parts with enormous energy release — nuclear fission (p. 169; ETEA PST 2022 match)."
+  },
+  {
+    "id": "c9_science_ch5_q96",
+    "qNum": 96,
+    "question": "How is heat from a nuclear reactor core converted into electricity?",
+    "options": [
+      "Cold water pushed into the core absorbs heat, turns into steam, and drives a steam turbine connected to a generator",
+      "Uranium rods directly touch household power lines",
+      "Radioactive gamma rays are converted directly by solar cells",
+      "Wind blows across the reactor core to spin propellers"
+    ],
+    "answerIndex": 0,
+    "reason": "Cold water absorbs reactor heat → turns to steam → turns steam turbine → drives generator to produce electricity (p. 170)."
+  },
+  {
+    "id": "c9_science_ch5_q97",
+    "qNum": 97,
+    "question": "Where is KANUPP located, and what is its electricity generation capacity?",
+    "options": [
+      "Dera Bugti, Balochistan, 650 km from Karachi — 1,450 MW",
+      "Thar Desert, Sindh — 850 MW",
+      "Near Chashma Barrage, 32 km south of Mianwali — 325 MW",
+      "Paradise Point on the Arabian Sea Coast, about 15 miles west of Karachi — 137 MW"
+    ],
+    "answerIndex": 3,
+    "reason": "KANUPP (137 MW) is located at Paradise Point on the Arabian Sea Coast, ~15 miles west of Karachi (p. 170)."
+  },
+  {
+    "id": "c9_science_ch5_q98",
+    "qNum": 98,
+    "question": "When was CHASNUPP-1 started, with which country's help, and what is its generation capacity?",
+    "options": [
+      "Started in 1986 with the help of Ukraine — capacity 650 MW",
+      "Started in 1979 with the help of the USA — capacity 137 MW",
+      "Started in 1992 with the help of the People's Republic of China — capacity 325 MW",
+      "Started in 2011 with the help of Japan — capacity 1,450 MW"
+    ],
+    "answerIndex": 2,
+    "reason": "CHASNUPP-1, Pakistan's second nuclear plant, was started in 1992 with China's help and has a capacity of 325 MW (p. 170)."
+  },
+  {
+    "id": "c9_science_ch5_q99",
+    "qNum": 99,
+    "question": "Where is CHASNUPP-1 located?",
+    "options": [
+      "In Sindh, at Paradise Point on the Arabian Sea Coast",
+      "In Punjab, near Chashma Barrage on the left bank of River Indus, 32 km south of Mianwali City",
+      "In Balochistan, in Dera Bugti district",
+      "In Khyber Pakhtunkhwa, near Warsak Dam"
+    ],
+    "answerIndex": 1,
+    "reason": "CHASNUPP-1 is in Punjab near Chashma Barrage on the left bank of River Indus, 32 km south of Mianwali City (p. 170)."
+  },
+  {
+    "id": "c9_science_ch5_q100",
+    "qNum": 100,
+    "question": "Which specific isotope of uranium undergoes fission when struck by a slow-moving neutron in a nuclear reactor?",
+    "options": [
+      "Uranium-235",
+      "Carbon-14",
+      "Hydrogen-1",
+      "Uranium-238"
+    ],
+    "answerIndex": 0,
+    "reason": "When Uranium-235 is hit by a slow neutron, it splits into parts releasing enormous energy (p. 169; variant of B6)."
+  },
+  {
+    "id": "c9_science_ch5_q101",
+    "qNum": 101,
+    "question": "What is the combined electricity generation capacity of Pakistan's KANUPP (137 MW) and CHASNUPP-1 (325 MW) plants?",
+    "options": [
+      "325 MW",
+      "188 MW",
+      "1,450 MW",
+      "462 MW"
+    ],
+    "answerIndex": 3,
+    "reason": "137 MW + 325 MW = 462 MW combined capacity (p. 170; variant of B31)."
+  },
+  {
+    "id": "c9_science_ch5_q102",
+    "qNum": 102,
+    "question": "'Harnessing the power of the atom appears to be one of the solutions' to diminishing natural resources refers to:",
+    "options": [
+      "Biomass energy",
+      "Wind energy",
+      "Nuclear energy",
+      "Geothermal energy"
+    ],
+    "answerIndex": 2,
+    "reason": "Harnessing the power of the atom refers to nuclear energy (p. 169; ETEA DM 2025 verbatim pattern)."
+  },
+  {
+    "id": "c9_science_ch5_q103",
+    "qNum": 103,
+    "question": "In a nuclear fission chain reaction diagram, what happens immediately after a slow neutron hits a heavy nucleus?",
+    "options": [
+      "The neutron turns into a silicon atom",
+      "The unstable nucleus splits into two smaller nuclei, emitting heat, radiation, and additional neutrons so the reaction continues",
+      "Water molecules fuse into uranium",
+      "The nucleus cools down and stops emitting any radiation"
+    ],
+    "answerIndex": 1,
+    "reason": "Neutron hits nucleus → unstable nucleus splits into two → heat and radiation released → reaction continues (p. 169 diagram)."
+  },
+  {
+    "id": "c9_science_ch5_q104",
+    "qNum": 104,
+    "question": "Approximately what percentage of Pakistan's electricity generation comes from nuclear energy?",
+    "options": [
+      "3%",
+      "55%",
+      "30%",
+      "66%"
+    ],
+    "answerIndex": 0,
+    "reason": "Nuclear energy contributes approximately 3% of Pakistan's power generation (p. 177)."
+  },
+  {
+    "id": "c9_science_ch5_q105",
+    "qNum": 105,
+    "question": "Which acronym stands for Karachi Nuclear Power Plant?",
+    "options": [
+      "CHASNUPP-1",
+      "SGF",
+      "MTOE",
+      "KANUPP"
+    ],
+    "answerIndex": 3,
+    "reason": "KANUPP stands for Karachi Nuclear Power Plant (p. 170)."
+  },
+  {
+    "id": "c9_science_ch5_q106",
+    "qNum": 106,
+    "question": "A fuel cell combines hydrogen and ________ to produce electricity, heat, and water.",
+    "options": [
+      "Carbon",
+      "Oxygen",
+      "Uranium",
+      "Silicon"
+    ],
+    "answerIndex": 1,
+    "reason": "Printed Ex. A Q12: A fuel cell combines hydrogen and oxygen to produce electricity, heat, and water (p. 172, p. 187; ETEA PST 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q107",
+    "qNum": 107,
+    "question": "Why is hydrogen considered the simplest element, and how abundant is it in the universe?",
+    "options": [
+      "It consists of two neutrons and zero electrons",
+      "Its atom has only one proton and one electron, and it is the most plentiful element in the universe",
+      "Its atom has 92 protons, and it is the rarest element in the universe",
+      "It exists only as a free gas on Earth and never combines with other elements"
+    ],
+    "answerIndex": 1,
+    "reason": "Hydrogen is the simplest element (1 proton, 1 electron) and the most plentiful element in the universe (p. 171; ETEA CT 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q108",
+    "qNum": 108,
+    "question": "In nature on Earth, hydrogen is always found combined with other elements such as water (H₂O) and which organic compounds?",
+    "options": [
+      "Inert noble gases such as helium and neon",
+      "Heavy metals such as lead and uranium",
+      "Hydrocarbons such as gasoline, natural gas, methanol, and propane",
+      "Silicate rocks such as granite and quartz"
+    ],
+    "answerIndex": 2,
+    "reason": "Hydrogen is always combined with other elements like H₂O and hydrocarbons (gasoline, natural gas, methanol, propane) (p. 171)."
+  },
+  {
+    "id": "c9_science_ch5_q109",
+    "qNum": 109,
+    "question": "What is the process of separating hydrogen from hydrocarbons through the application of heat called?",
+    "options": [
+      "Nuclear fission",
+      "Sublimation",
+      "Electrolysis",
+      "Reforming"
+    ],
+    "answerIndex": 3,
+    "reason": "Hydrogen is separated from hydrocarbons through heat in a process known as reforming (p. 171; ETEA CT/PST 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q110",
+    "qNum": 110,
+    "question": "Currently, from which raw material is most hydrogen produced via the reforming process?",
+    "options": [
+      "Uranium ore",
+      "Anthracite coal",
+      "Natural gas",
+      "Sea silt"
+    ],
+    "answerIndex": 2,
+    "reason": "Currently, most hydrogen is made through reforming from natural gas (p. 171; ETEA PET 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q111",
+    "qNum": 111,
+    "question": "What process uses an electrical current to separate water into its components of oxygen and hydrogen?",
+    "options": [
+      "Reforming",
+      "Electrolysis",
+      "Distillation",
+      "Combustion"
+    ],
+    "answerIndex": 1,
+    "reason": "Electrolysis uses an electrical current to split water into oxygen and hydrogen (p. 171)."
+  },
+  {
+    "id": "c9_science_ch5_q112",
+    "qNum": 112,
+    "question": "Which living organisms can give off hydrogen under certain conditions using sunlight as their energy source?",
+    "options": [
+      "Some algae and bacteria",
+      "Insects and birds",
+      "Ferns and pine trees",
+      "Mammals and reptiles"
+    ],
+    "answerIndex": 0,
+    "reason": "Some algae and bacteria, using sunlight as their energy source, give off hydrogen under certain conditions (p. 171; ETEA CT 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q113",
+    "qNum": 113,
+    "question": "On which fuel do fuel cells operate best?",
+    "options": [
+      "Lignite coal",
+      "Pure carbon",
+      "Crude petroleum",
+      "Pure hydrogen"
+    ],
+    "answerIndex": 3,
+    "reason": "Fuel cells operate best on pure hydrogen, though natural gas, methanol, or gasoline can be reformed to supply hydrogen (p. 172; ETEA CT/PST 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q114",
+    "qNum": 114,
+    "question": "Why are hydrogen fuel cells often compared to batteries?",
+    "options": [
+      "Both require burning coal inside a steam boiler",
+      "Both depend on nuclear fission of uranium",
+      "Both convert energy produced by a chemical reaction into usable electric power",
+      "Both store water under high dam pressure"
+    ],
+    "answerIndex": 2,
+    "reason": "Fuel cells are compared to batteries because both convert chemical-reaction energy into usable electric power (p. 172)."
+  },
+  {
+    "id": "c9_science_ch5_q115",
+    "qNum": 115,
+    "question": "Since which decade has NASA used liquid hydrogen to propel the space shuttle and other rockets into orbit?",
+    "options": [
+      "Since the 1990s",
+      "Since the 1970s",
+      "Since 2011",
+      "Since the 1920s"
+    ],
+    "answerIndex": 1,
+    "reason": "NASA has used liquid hydrogen since the 1970s to propel the space shuttle and other rockets into orbit (p. 173)."
+  },
+  {
+    "id": "c9_science_ch5_q116",
+    "qNum": 116,
+    "question": "What are the three outputs of a hydrogen fuel cell when hydrogen and oxygen combine inside it?",
+    "options": [
+      "Electricity, heat, and water",
+      "Alpha, beta, and gamma rays",
+      "Carbon dioxide, sulphur dioxide, and ash",
+      "Methane, petrol, and diesel"
+    ],
+    "answerIndex": 0,
+    "reason": "A fuel cell combines hydrogen and oxygen to produce electricity, heat, and water (p. 172; variant of B12)."
+  },
+  {
+    "id": "c9_science_ch5_q117",
+    "qNum": 117,
+    "question": "How does the space shuttle crew utilize the clean byproduct produced by the shuttle's hydrogen fuel cells?",
+    "options": [
+      "Carbon monoxide byproduct is used to heat the cabin",
+      "Sulphur dioxide byproduct is used to sterilize food",
+      "Liquid sodium byproduct is used as rocket coolant",
+      "Pure water produced as a byproduct is used by the crew for drinking"
+    ],
+    "answerIndex": 3,
+    "reason": "Hydrogen fuel cells power the shuttle's electrical systems, producing pure water used by the crew for drinking (p. 173)."
+  },
+  {
+    "id": "c9_science_ch5_q118",
+    "qNum": 118,
+    "question": "What are two practical terrestrial applications of hydrogen fuel cells?",
+    "options": [
+      "Running irrigation canals and grinding grain",
+      "Measuring natural gas volume and electricity units",
+      "Providing heat and electricity for buildings, and powering electric motors in vehicles",
+      "Drilling offshore oil wells and mining coal"
+    ],
+    "answerIndex": 2,
+    "reason": "Fuel cells provide heat and electricity for buildings and electrical power for electric motors propelling vehicles (p. 172)."
+  },
+  {
+    "id": "c9_science_ch5_q119",
+    "qNum": 119,
+    "question": "If pure hydrogen is unavailable, which three fuels can be reformed to produce the hydrogen required for fuel cells?",
+    "options": [
+      "Silt, sand, or graphite",
+      "Natural gas, methanol, or gasoline",
+      "Uranium, thorium, or cadmium",
+      "Silicon, titanium, or magnesium"
+    ],
+    "answerIndex": 1,
+    "reason": "Fuels like natural gas, methanol, or even gasoline can be reformed to produce hydrogen for fuel cells (p. 172)."
+  },
+  {
+    "id": "c9_science_ch5_q120",
+    "qNum": 120,
+    "question": "Which environmental advantage makes an engine burning pure hydrogen highly attractive?",
+    "options": [
+      "Hydrogen is high in energy yet produces almost no pollution when burned",
+      "Hydrogen is heavier than coal and never leaks",
+      "Hydrogen absorbs carbon dioxide from chimneys",
+      "Hydrogen occurs freely as pure liquid pools underground"
+    ],
+    "answerIndex": 0,
+    "reason": "Hydrogen is high in energy, yet an engine burning pure hydrogen produces almost no pollution (p. 173)."
+  },
+  {
+    "id": "c9_science_ch5_q121",
+    "qNum": 121,
+    "question": "A unit of electricity means",
+    "options": [
+      "Megawatt",
+      "Nanowatt",
+      "Kilowatt hour",
+      "Joule"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q8: The reading on an electric meter is in kilowatt-hours (kWh), simply called a unit (p. 174, p. 186)."
+  },
+  {
+    "id": "c9_science_ch5_q122",
+    "qNum": 122,
+    "question": "What does the natural gas billing unit MMBTU stand for, and how many BTUs does 1 MMBTU equal?",
+    "options": [
+      "One Hundred Megawatts per Hour",
+      "One Millimeter of British Thermal Unit (0.001 BTU)",
+      "One Million British Thermal Units (1,000,000 BTU)",
+      "One Thousand British Thermal Units (1,000 BTU)"
+    ],
+    "answerIndex": 2,
+    "reason": "MMBTU = Million British Thermal Units = 10⁶ BTU ≈ 1.055 × 10⁹ J (p. 175 BTU = 1055 J; Ex. B Q7)."
+  },
+  {
+    "id": "c9_science_ch5_q123",
+    "qNum": 123,
+    "question": "Which two systems of units of measurement are commonly used worldwide today?",
+    "options": [
+      "The Roman System and the Greek System",
+      "The Metric System (Systeme International) and the British System",
+      "The Thermal System and the Nuclear System",
+      "The Fossil System and the Renewable System"
+    ],
+    "answerIndex": 1,
+    "reason": "Two systems of units are commonly used worldwide: Metric System (SI) and British System (p. 173 & p. 183)."
+  },
+  {
+    "id": "c9_science_ch5_q124",
+    "qNum": 124,
+    "question": "Force applied to some form of matter (an object) multiplied by the distance that the object travels is defined as:",
+    "options": [
+      "Work",
+      "Pressure",
+      "Momentum",
+      "Power"
+    ],
+    "answerIndex": 0,
+    "reason": "Work = Force × Distance (p. 174; ETEA PET 2025 verbatim match)."
+  },
+  {
+    "id": "c9_science_ch5_q125",
+    "qNum": 125,
+    "question": "What is the unit of work or energy required to move an object with a force of 1 newton over a distance of 1 meter?",
+    "options": [
+      "Cubic meter",
+      "Newton",
+      "Watt",
+      "Joule"
+    ],
+    "answerIndex": 3,
+    "reason": "The work or energy required to move an object with 1 newton of force over 1 meter is 1 joule (p. 174)."
+  },
+  {
+    "id": "c9_science_ch5_q126",
+    "qNum": 126,
+    "question": "To which wire of the main electrical supply is an electric meter connected, and what sets its inner rotating coil into motion?",
+    "options": [
+      "Connected to the earth wire; gravitational pull rotates the disc",
+      "Connected to the neutral wire; heat from the wire spins the dial",
+      "Connected to the live wire; electric current produces a magnetic field that rotates the inner coil",
+      "Connected to a gas pipe; pressure rotates the gears"
+    ],
+    "answerIndex": 2,
+    "reason": "Electric meter connects to the live wire and field coils; current produces a magnetic field rotating the inner coil and disc (p. 174; ETEA CT 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q127",
+    "qNum": 127,
+    "question": "In what unit is natural gas volume measured by a household gas meter?",
+    "options": [
+      "Square meter (m²)",
+      "Cubic meter (m³)",
+      "Newton (N)",
+      "Kilowatt-hour (kWh)"
+    ],
+    "answerIndex": 1,
+    "reason": "Natural gas consumption is measured in cubic meters (m³) (p. 175; ETEA PST 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q128",
+    "qNum": 128,
+    "question": "Inside a gas meter, gas turns a wheel; which mechanism attached to the wheel displays the volume of gas consumed on the dial?",
+    "options": [
+      "Gears",
+      "Magnets",
+      "Photovoltaic cells",
+      "Field coils"
+    ],
+    "answerIndex": 0,
+    "reason": "Gears attached to the wheel display the volume of gas consumed on the dial (p. 175; ETEA PST 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q129",
+    "qNum": 129,
+    "question": "Nowadays, household natural gas bills are charged on the basis of British Thermal Unit (BTU). One BTU is equal to how many joules?",
+    "options": [
+      "105.5 joules",
+      "3,600 joules",
+      "1,450 joules",
+      "1,055 joules"
+    ],
+    "answerIndex": 3,
+    "reason": "One BTU is equal to 1,055 joules (p. 175)."
+  },
+  {
+    "id": "c9_science_ch5_q130",
+    "qNum": 130,
+    "question": "One kilowatt-hour (1 unit of electricity) is equal to how many joules of energy?",
+    "options": [
+      "1,000 J",
+      "60,000 J",
+      "3,600,000 J (3.6 × 10⁶ J)",
+      "1,055 J"
+    ],
+    "answerIndex": 2,
+    "reason": "1 kWh = 1,000 W × 3,600 s = 3,600,000 J (ETEA PET/PST 2021–2022 match; variant of B8)."
+  },
+  {
+    "id": "c9_science_ch5_q131",
+    "qNum": 131,
+    "question": "If 1 BTU equals 1,055 joules, how many joules of energy are equivalent to 2 BTU?",
+    "options": [
+      "21,100 joules",
+      "2,110 joules",
+      "1,055 joules",
+      "527.5 joules"
+    ],
+    "answerIndex": 1,
+    "reason": "2 BTU × 1,055 J/BTU = 2,110 joules (p. 175; variant of B22)."
+  },
+  {
+    "id": "c9_science_ch5_q132",
+    "qNum": 132,
+    "question": "A force of 15 N moves a box through a distance of 4 m in the direction of the force. How much work is done?",
+    "options": [
+      "60 J",
+      "19 J",
+      "3.75 J",
+      "11 J"
+    ],
+    "answerIndex": 0,
+    "reason": "Work = Force × Distance = 15 N × 4 m = 60 J (p. 174)."
+  },
+  {
+    "id": "c9_science_ch5_q133",
+    "qNum": 133,
+    "question": "After which famous physicist is the SI unit of force, the newton, named?",
+    "options": [
+      "James Watt",
+      "Michael Faraday",
+      "Albert Einstein",
+      "Sir Isaac Newton"
+    ],
+    "answerIndex": 3,
+    "reason": "Physicists describe force using the newton, named after Sir Isaac Newton (p. 174)."
+  },
+  {
+    "id": "c9_science_ch5_q134",
+    "qNum": 134,
+    "question": "In an electric meter, which moving component attached to the inner coil can be seen rotating from outside the meter case?",
+    "options": [
+      "The piston",
+      "The turbine",
+      "The disc",
+      "The barrage"
+    ],
+    "answerIndex": 2,
+    "reason": "The disc rotating along with the inner coil can be seen from outside, and gears attached to it display the dial reading (p. 174)."
+  },
+  {
+    "id": "c9_science_ch5_q135",
+    "qNum": 135,
+    "question": "What physical quantity does the British Thermal Unit (BTU) measure?",
+    "options": [
+      "Volume",
+      "Energy",
+      "Electric current",
+      "Distance"
+    ],
+    "answerIndex": 1,
+    "reason": "BTU is a unit of energy equal to 1,055 joules (p. 175)."
+  },
+  {
+    "id": "c9_science_ch5_q136",
+    "qNum": 136,
+    "question": "The world faces an energy crisis because ________.",
+    "options": [
+      "World demand for energy will increase",
+      "World oil production will peak and begin to decline",
+      "Shortages and the resulting escalation of prices can shock the economic and political order",
+      "All of the above"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q11: Rising demand, peaking/declining oil, and price shocks all drive the world energy crisis (p. 186)."
+  },
+  {
+    "id": "c9_science_ch5_q137",
+    "qNum": 137,
+    "question": "How can the level of development of a country be judged in terms of energy?",
+    "options": [
+      "By avoiding industrial electricity supplies",
+      "By having the lowest possible energy consumption",
+      "By relying solely on manual agricultural labour",
+      "By the amount of energy it consumes — developed countries have much larger energy demand than developing countries"
+    ],
+    "answerIndex": 3,
+    "reason": "A country's development can be judged by the amount of energy it consumes; developed countries have larger demand (p. 175 & p. 183, Ex. B Q14)."
+  },
+  {
+    "id": "c9_science_ch5_q138",
+    "qNum": 138,
+    "question": "Access to energy is described as a prerequisite for which national goal?",
+    "options": [
+      "Sustainable development",
+      "Thermal pollution",
+      "Desertification",
+      "Nuclear fallout"
+    ],
+    "answerIndex": 0,
+    "reason": "Access to energy is a prerequisite for sustainable development (p. 175)."
+  },
+  {
+    "id": "c9_science_ch5_q139",
+    "qNum": 139,
+    "question": "Because Pakistan's indigenous oil resources are insufficient for its growing economy, from which region does Pakistan import large quantities of oil and oil-based products?",
+    "options": [
+      "European countries",
+      "Middle East countries",
+      "Scandinavian countries",
+      "South American countries"
+    ],
+    "answerIndex": 1,
+    "reason": "Pakistan imports large quantities of oil and oil-based products from Middle East countries (p. 176)."
+  },
+  {
+    "id": "c9_science_ch5_q140",
+    "qNum": 140,
+    "question": "What was Pakistan's total primary energy supply during the year 2007–2008, and what does MTOE stand for?",
+    "options": [
+      "62.88 MTOE — Million Tons of Oil Equivalent",
+      "850 MTOE — Million Thermal Output Equivalents",
+      "145.0 MTOE — Mega Tons of Oxygen Equivalent",
+      "32.5 MTOE — Metric Tons of Organic Energy"
+    ],
+    "answerIndex": 0,
+    "reason": "Pakistan's total primary energy supply in 2007–2008 was 62.88 MTOE (million tons of oil equivalent) (p. 176)."
+  },
+  {
+    "id": "c9_science_ch5_q141",
+    "qNum": 141,
+    "question": "In Pakistan's 2007–2008 primary energy supply, what shares were supplied by conventional sources versus micro/mini renewable energy (RE)?",
+    "options": [
+      "50% from conventional sources and 50% from renewable energy",
+      "30% from conventional sources and 70% from renewable energy",
+      "80% from nuclear energy and 20% from wind energy",
+      "More than 99% from conventional sources and less than 1% from micro/mini renewable energy"
+    ],
+    "answerIndex": 3,
+    "reason": "More than 99% came from conventional sources (oil, gas, hydel, nuclear) and less than 1% from micro/mini RE (p. 176)."
+  },
+  {
+    "id": "c9_science_ch5_q142",
+    "qNum": 142,
+    "question": "Approximately what percentage of Pakistan's population has access to electricity?",
+    "options": [
+      "10%",
+      "85%",
+      "Only 55%",
+      "99%"
+    ],
+    "answerIndex": 2,
+    "reason": "Only 55% of Pakistan's population has access to electricity (p. 176)."
+  },
+  {
+    "id": "c9_science_ch5_q143",
+    "qNum": 143,
+    "question": "What is the approximate breakdown of Pakistan's power generation by energy source?",
+    "options": [
+      "80% nuclear, 15% oil, and 5% biomass",
+      "66% fossil fuels (primarily oil and gas), 30% hydroelectricity, and 3% nuclear energy",
+      "66% hydroelectricity, 30% nuclear energy, and 3% fossil fuels",
+      "50% wind, 40% solar, and 10% coal"
+    ],
+    "answerIndex": 1,
+    "reason": "Pakistan derives ~66% of power from fossil fuels (oil & gas), 30% from hydroelectricity, and 3% from nuclear energy (p. 177)."
+  },
+  {
+    "id": "c9_science_ch5_q144",
+    "qNum": 144,
+    "question": "Which abundant indigenous sustainable energy resources remain virtually untapped in Pakistan despite severe power shortages?",
+    "options": [
+      "Wind, solar, and biomass",
+      "Crude oil and uranium",
+      "Coal and diesel",
+      "Natural gas and petrol"
+    ],
+    "answerIndex": 0,
+    "reason": "Abundant indigenous sustainable resources such as wind, solar, and biomass remain virtually untapped (p. 177)."
+  },
+  {
+    "id": "c9_science_ch5_q145",
+    "qNum": 145,
+    "question": "How do prolonged and frequent power supply breakdowns affect a nation like Pakistan?",
+    "options": [
+      "They automatically expand renewable energy production",
+      "They improve the standard of living across all sectors",
+      "They increase factory employment and lower product prices",
+      "They negatively impact industrial operations, the economy, and the livelihood of citizens"
+    ],
+    "answerIndex": 3,
+    "reason": "Prolonged, frequent power breakdowns hurt industrial operations, the economy, and citizens' livelihoods (p. 177; variant of B11)."
+  },
+  {
+    "id": "c9_science_ch5_q146",
+    "qNum": 146,
+    "question": "How do uninterrupted energy supplies to modern industries raise a nation's standard of living?",
+    "options": [
+      "By replacing agriculture completely with oil imports",
+      "By eliminating all need for education and healthcare",
+      "By sustaining industrial activity, creating employment opportunities, and generating economic activity",
+      "By reducing energy demand to zero"
+    ],
+    "answerIndex": 2,
+    "reason": "Uninterrupted energy sustains industries → creates employment → generates economic activity → raises standard of life (p. 175; variant of B29)."
+  },
+  {
+    "id": "c9_science_ch5_q147",
+    "qNum": 147,
+    "question": "Besides industry, which three key national sectors require energy investment to achieve development and a higher standard of life?",
+    "options": [
+      "Only space tourism and mining",
+      "Agriculture, health, and education",
+      "Only fossil fuel excavation",
+      "Only military taxation"
+    ],
+    "answerIndex": 1,
+    "reason": "Development in agriculture, health, education, and industry requires energy investment (p. 175)."
+  },
+  {
+    "id": "c9_science_ch5_q148",
+    "qNum": 148,
+    "question": "On which two fossil fuel resources does Pakistan mainly depend to fulfill its overall energy requirements?",
+    "options": [
+      "Oil and gas",
+      "Wood and peat",
+      "Hydrogen and biomass",
+      "Coal and uranium"
+    ],
+    "answerIndex": 0,
+    "reason": "Pakistan mainly depends upon oil and gas resources to fulfill its energy requirements (p. 176)."
+  },
+  {
+    "id": "c9_science_ch5_q149",
+    "qNum": 149,
+    "question": "In Pakistan's power generation mix (66% fossil fuels, 30% hydroelectricity, 3% nuclear), which single category supplies roughly two-thirds of the country's electricity?",
+    "options": [
+      "Wind and solar",
+      "Hydroelectricity",
+      "Nuclear energy",
+      "Fossil fuels (primarily oil and gas)"
+    ],
+    "answerIndex": 3,
+    "reason": "Approximately 66% (about two-thirds) of Pakistan's power generation comes from fossil fuels (p. 177)."
+  },
+  {
+    "id": "c9_science_ch5_q150",
+    "qNum": 150,
+    "question": "Based on Pakistan's electricity access rate of 55%, approximately what percentage of the population lacks access to electricity?",
+    "options": [
+      "55%",
+      "1%",
+      "45%",
+      "30%"
+    ],
+    "answerIndex": 2,
+    "reason": "100% − 55% = 45% of Pakistan's population lacks access to electricity (p. 176)."
+  },
+  {
+    "id": "c9_science_ch5_q151",
+    "qNum": 151,
+    "question": "Which of the following problems is associated with the burning of coal?",
+    "options": [
+      "Acid rain",
+      "Carbon dioxide emissions",
+      "Ash with toxic metal impurities",
+      "All of these"
+    ],
+    "answerIndex": 3,
+    "reason": "Printed Ex. A Q9: Burning coal is associated with acid rain, CO₂ emissions, and ash with toxic metal impurities (pp. 178, 186)."
+  },
+  {
+    "id": "c9_science_ch5_q152",
+    "qNum": 152,
+    "question": "Burning of fossil fuel causes",
+    "options": [
+      "Air pollution",
+      "Global warming",
+      "Both (a) & (b)",
+      "None of these"
+    ],
+    "answerIndex": 2,
+    "reason": "Printed Ex. A Q15: Burning fossil fuels causes both air pollution and global warming via greenhouse gases (pp. 158–159, 178, 187)."
+  },
+  {
+    "id": "c9_science_ch5_q153",
+    "qNum": 153,
+    "question": "What does the word 'therm' mean, and what is heat in terms of particle motion?",
+    "options": [
+      "'Therm' means pressure; heat is the potential energy of stationary rocks",
+      "'Therm' means radiation; heat is the charge of electrons",
+      "'Therm' means gas; heat is the volume of air",
+      "'Therm' means heat; heat is the kinetic energy associated with the motion of atoms and molecules"
+    ],
+    "answerIndex": 3,
+    "reason": "The word therm means heat, which is the kinetic energy associated with the motion of atoms and molecules (p. 177)."
+  },
+  {
+    "id": "c9_science_ch5_q154",
+    "qNum": 154,
+    "question": "What is a thermal process, and which chemical reaction is given as its prime example?",
+    "options": [
+      "A process that uses zero heat exchange; e.g., electrolysis",
+      "A process that splits atomic nuclei; e.g., radioactivity",
+      "A process in which heat is produced or converted into other forms of energy; e.g., combustion reaction",
+      "A process in which water freezes; e.g., sedimentation"
+    ],
+    "answerIndex": 2,
+    "reason": "Thermal process produces or converts heat into other energy forms; combustion reaction is an example (pp. 177– 178, 184; ETEA CT 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q155",
+    "qNum": 155,
+    "question": "What four products are formed during a complete combustion reaction?",
+    "options": [
+      "Uranium, plutonium, alpha rays, and gamma rays",
+      "Carbon dioxide (CO₂), water (H₂O), light, and heat",
+      "Oxygen (O₂), hydrogen (H₂), salt, and ash",
+      "Nitrogen (N₂), methane (CH₄), steam, and oil"
+    ],
+    "answerIndex": 1,
+    "reason": "In a combustion reaction, carbon dioxide (CO₂), water (H₂O), light, and heat are produced (p. 178)."
+  },
+  {
+    "id": "c9_science_ch5_q156",
+    "qNum": 156,
+    "question": "Which deadly gas may be produced if the oxygen supply to a combustion reaction is insufficient?",
+    "options": [
+      "Carbon monoxide (CO)",
+      "Ozone (O₃)",
+      "Hydrogen (H₂)",
+      "Nitrogen (N₂)"
+    ],
+    "answerIndex": 0,
+    "reason": "Insufficient oxygen during combustion produces poisonous carbon monoxide (CO), which can cause death even in decimal concentrations (p. 178)."
+  },
+  {
+    "id": "c9_science_ch5_q157",
+    "qNum": 157,
+    "question": "What is the approximate sulphur content in coal and fuel oil compared to petrol?",
+    "options": [
+      "Both coal and petrol contain 15% sulphur",
+      "Coal contains 30% sulphur; petrol contains 5%",
+      "Coal contains 0.05% sulphur; petrol contains up to 3%",
+      "Coal and fuel oil contain up to 3% sulphur; petrol contains about 0.05%"
+    ],
+    "answerIndex": 3,
+    "reason": "Coal and fuel oil contain up to 3% sulphur, whereas petrol contains about 0.05% sulphur (p. 178; ETEA PST 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q158",
+    "qNum": 158,
+    "question": "How does even a low concentration of sulphur dioxide (SO₂) emitted by burning sulphur-containing fuels affect plants and humans?",
+    "options": [
+      "It improves soil fertility and purifies drinking water",
+      "It accelerates plant growth and cures asthma",
+      "It damages plant leaves, stunts plant growth, and makes people's respiratory illnesses much worse",
+      "It cools the atmosphere and prevents acid rain"
+    ],
+    "answerIndex": 2,
+    "reason": "Even low concentrations of SO₂ damage plant leaves, stunt growth, and worsen human respiratory illnesses (p. 178)."
+  },
+  {
+    "id": "c9_science_ch5_q159",
+    "qNum": 159,
+    "question": "How should the temperature of hot industrial wastewater from power plants, paper industries, and cement industries be reduced before discharge?",
+    "options": [
+      "By dumping it directly into drinking water canals",
+      "By adopting cooling ponds and cooling towers",
+      "By adding sulphur dioxide to the water",
+      "By burning additional coal near the outflow"
+    ],
+    "answerIndex": 1,
+    "reason": "Hot industrial wastewater from power plants, paper, and cement industries should be cooled using cooling ponds and towers (p. 179)."
+  },
+  {
+    "id": "c9_science_ch5_q160",
+    "qNum": 160,
+    "question": "Which gas released when sulphur-containing coal burns directly contributes to leaf damage, respiratory illness, and acid rain?",
+    "options": [
+      "Sulphur dioxide (SO₂)",
+      "Oxygen (O₂)",
+      "Helium (He)",
+      "Methane (CH₄)"
+    ],
+    "answerIndex": 0,
+    "reason": "Burning sulphur-containing coal gives off sulphur dioxide (SO₂) (p. 178; variant of B9)."
+  },
+  {
+    "id": "c9_science_ch5_q161",
+    "qNum": 161,
+    "question": "How does a high atmospheric concentration of carbon dioxide (CO₂) from fossil fuel combustion adversely affect Earth's environment?",
+    "options": [
+      "It lowers ocean levels permanently",
+      "It blocks all visible sunlight from reaching plants",
+      "It converts oxygen into liquid sodium",
+      "It increases the temperature of the atmosphere due to the greenhouse effect"
+    ],
+    "answerIndex": 3,
+    "reason": "High CO₂ concentration increases atmospheric temperature through the greenhouse effect (p. 178; variant of B15)."
+  },
+  {
+    "id": "c9_science_ch5_q162",
+    "qNum": 162,
+    "question": "Why is carbon monoxide (CO) considered exceptionally dangerous to human life?",
+    "options": [
+      "It freezes blood cells at room temperature",
+      "It emits gamma radiation",
+      "It is poisonous and can cause death even if its concentration is in decimals",
+      "It causes immediate waterlogging of lungs"
+    ],
+    "answerIndex": 2,
+    "reason": "Carbon monoxide (CO) is poisonous and can cause death even at decimal concentrations (p. 178)."
+  },
+  {
+    "id": "c9_science_ch5_q163",
+    "qNum": 163,
+    "question": "Which of the following is a recommended remedial measure to reduce thermal pollution from heat engines and industries?",
+    "options": [
+      "Discharging hot wastewater directly into rivers without cooling",
+      "Maximizing the efficiency of heat engines to minimize heat loss and enforcing strict industrial norms",
+      "Replacing solar panels with coal boilers",
+      "Increasing fossil fuel combustion in open chimneys"
+    ],
+    "answerIndex": 1,
+    "reason": "Remedies include maximizing heat-engine efficiency, reducing fossil fuel burning/wastage, strict norms, and cooling ponds/towers (p. 179)."
+  },
+  {
+    "id": "c9_science_ch5_q164",
+    "qNum": 164,
+    "question": "Which three types of industrial facilities are specifically identified as needing cooling ponds and towers to cool their wastewater?",
+    "options": [
+      "Power plants, paper industries, and cement industries",
+      "Hospitals, schools, and offices",
+      "Bakeries, watch factories, and textile shops",
+      "Solar farms, wind farms, and dams"
+    ],
+    "answerIndex": 0,
+    "reason": "Power plants, paper industries, and cement industries should cool wastewater via cooling ponds and towers (p. 179)."
+  },
+  {
+    "id": "c9_science_ch5_q165",
+    "qNum": 165,
+    "question": "In a thermal process, heat exchange typically occurs between which two entities?",
+    "options": [
+      "Only two identical vacuums",
+      "Only two magnetic poles",
+      "Only alpha and beta particles",
+      "The system and its surroundings"
+    ],
+    "answerIndex": 3,
+    "reason": "In a thermal process, heat exchange between system and surroundings may occur (p. 178)."
+  },
+  {
+    "id": "c9_science_ch5_q166",
+    "qNum": 166,
+    "question": "Which pair gives two effective ways to conserve energy at home?",
+    "options": [
+      "Block all windows to keep out sunlight and stop ventilation",
+      "Replace tube lights with high-wattage incandescent bulbs",
+      "Switch off electrical appliances and close gas/ water valves when not required, and use energy-saver bulbs/tube lights",
+      "Leave lights on overnight and keep gas heaters running continuously"
+    ],
+    "answerIndex": 2,
+    "reason": "Home conservation: turn off unused appliances, close gas/ water valves, use low-energy bulbs/tube lights, and design for sunlight/ventilation (p. 182, Ex. B Q4)."
+  },
+  {
+    "id": "c9_science_ch5_q167",
+    "qNum": 167,
+    "question": "Why is conserving energy critically important today?",
+    "options": [
+      "Because conserving energy stops the Sun from shining",
+      "Underground fossil fuel deposits are rapidly decreasing under rising population pressure, excessive use harms the environment, and conventional reserves will eventually be exhausted",
+      "Because renewable energy is already producing 99% of global electricity",
+      "Because coal and oil reserves regenerate every year"
+    ],
+    "answerIndex": 1,
+    "reason": "Conventional underground deposits are rapidly decreasing under population growth and will one day be exhausted (pp. 181–182, Ex. B Q6)."
+  },
+  {
+    "id": "c9_science_ch5_q168",
+    "qNum": 168,
+    "question": "What are the three types of radiation emitted by radioactive materials that can penetrate gases, liquids, and even solids?",
+    "options": [
+      "Alpha, Beta, and Gamma radiations",
+      "Infrared, Microwave, and Radio waves",
+      "Sound, Ultrasonic, and Seismic waves",
+      "Solar, Wind, and Thermal waves"
+    ],
+    "answerIndex": 0,
+    "reason": "Radioactive materials emit Alpha, Beta, and Gamma radiations, whose penetration power differs by size, velocity, and nature (p. 179)."
+  },
+  {
+    "id": "c9_science_ch5_q169",
+    "qNum": 169,
+    "question": "Why are uncontrolled or open nuclear reactions extremely dangerous to living beings?",
+    "options": [
+      "They release harmless steam and oxygen",
+      "They reduce soil erosion",
+      "They only absorb atmospheric nitrogen",
+      "They emit radiations that are carcinogenic (causing cancer) and cause deformation in newborn babies"
+    ],
+    "answerIndex": 3,
+    "reason": "Uncontrolled/open nuclear reactions emit carcinogenic (cancer-causing) and deformative radiations (p. 179; ETEA PST 2025 match)."
+  },
+  {
+    "id": "c9_science_ch5_q170",
+    "qNum": 170,
+    "question": "What two specific provisions must a nuclear reactor's design include to prevent nuclear fuel hazards?",
+    "options": [
+      "Provisions for irrigation canals and silt removal",
+      "Provisions for open-air combustion and coal storage",
+      "Provisions for human (operator) error and equipment failure",
+      "Provisions for wind speed and sunlight hours"
+    ],
+    "answerIndex": 2,
+    "reason": "Reactor design must include provisions for human (operator) error and equipment failure, alongside safe waste disposal (p. 179)."
+  },
+  {
+    "id": "c9_science_ch5_q171",
+    "qNum": 171,
+    "question": "Which major civil nuclear accident occurred in the USA in 1979, where the reactor was severely damaged but radiation was contained with no adverse health or environmental consequences?",
+    "options": [
+      "Chernobyl",
+      "Three Mile Island",
+      "Fukushima Daiichi",
+      "KANUPP"
+    ],
+    "answerIndex": 1,
+    "reason": "Three Mile Island (USA, 1979): reactor severely damaged, but radiation was contained with no adverse health/ environmental effects (p. 180)."
+  },
+  {
+    "id": "c9_science_ch5_q172",
+    "qNum": 172,
+    "question": "When did reactor no. 4 of the Chernobyl nuclear power station in Ukraine explode, and how much radiation did it release compared to the Hiroshima and Nagasaki atom bombs?",
+    "options": [
+      "26 April 1986 — 100 times more radiation than the Hiroshima and Nagasaki atom bombs",
+      "11 July 1979 — half as much radiation",
+      "11 March 2011 — 5 times more radiation",
+      "13 June 1992 — 10 times more radiation"
+    ],
+    "answerIndex": 0,
+    "reason": "Chernobyl (Ukraine, 26 April 1986, reactor no. 4) released 100 times more radiation than the Hiroshima and Nagasaki bombs (p. 180)."
+  },
+  {
+    "id": "c9_science_ch5_q173",
+    "qNum": 173,
+    "question": "What triggered the 2011 Fukushima Daiichi nuclear accident in Japan (located 150 miles northeast of Tokyo)?",
+    "options": [
+      "A hurricane and sandstorm",
+      "A volcanic eruption and acid rain",
+      "A coal mine explosion and drought",
+      "An earthquake and tsunami — the world's worst nuclear accident in 25 years"
+    ],
+    "answerIndex": 3,
+    "reason": "Fukushima Daiichi (Japan, 2011, 150 miles NE of Tokyo) was severely damaged by an earthquake and tsunami, worst in 25 years (p. 181)."
+  },
+  {
+    "id": "c9_science_ch5_q174",
+    "qNum": 174,
+    "question": "What substance is generally used as a coolant in nuclear reactors, and what alternative is used in reactors that cannot use it?",
+    "options": [
+      "Generally crude oil; alternative is methane gas",
+      "Generally liquid nitrogen; alternative is carbon dioxide",
+      "Generally water; reactors that cannot use water use sodium or sodium salts",
+      "Generally sulphur; alternative is silicon"
+    ],
+    "answerIndex": 2,
+    "reason": "Nuclear reactors generally use water as coolant; those that cannot use water use sodium or sodium salts (p. 181)."
+  },
+  {
+    "id": "c9_science_ch5_q175",
+    "qNum": 175,
+    "question": "How should both homes and schools be architecturally designed to minimize energy consumption?",
+    "options": [
+      "Underground with constant electric heating",
+      "So they are properly ventilated and receive maximum benefits of natural sunlight",
+      "With open gas valves in every room",
+      "With zero windows so artificial lights run all day"
+    ],
+    "answerIndex": 1,
+    "reason": "Both homes and schools should be designed for proper ventilation and maximum benefits of sunlight (p. 182; variant of B19)."
+  },
+  {
+    "id": "c9_science_ch5_q176",
+    "qNum": 176,
+    "question": "By which three strategies can industries minimize their huge energy consumption?",
+    "options": [
+      "Better management, reuse of by-products, and proper maintenance of machinery",
+      "Switching from electricity to open wood fires",
+      "Shutting down all factories permanently",
+      "Increasing coal wastage and ignoring machinery faults"
+    ],
+    "answerIndex": 0,
+    "reason": "Industrial energy consumption can be minimized by better management, reuse of by-products, and proper machinery maintenance (p. 182; variant of B21)."
+  },
+  {
+    "id": "c9_science_ch5_q177",
+    "qNum": 177,
+    "question": "Why do alpha, beta, and gamma radiations differ in their penetration power through matter?",
+    "options": [
+      "Due to differences in local wind direction",
+      "Due to differences in atmospheric humidity",
+      "Due to differences in river elevation",
+      "Due to differences in their size, velocity, and nature"
+    ],
+    "answerIndex": 3,
+    "reason": "Penetration power of alpha, beta, and gamma radiations differs due to their size, velocity, and nature (p. 179)."
+  },
+  {
+    "id": "c9_science_ch5_q178",
+    "qNum": 178,
+    "question": "What structural safety feature separates the radioactive core of a nuclear reactor from the outside environment?",
+    "options": [
+      "An open chimney stack",
+      "A shallow irrigation canal",
+      "A series of physical barriers",
+      "A single layer of paper"
+    ],
+    "answerIndex": 2,
+    "reason": "There is a series of physical barriers between the radioactive core and the environment (p. 181)."
+  },
+  {
+    "id": "c9_science_ch5_q179",
+    "qNum": 179,
+    "question": "Which reactor number exploded at the Chernobyl nuclear power station in Ukraine on 26 April 1986?",
+    "options": [
+      "Reactor no. 7",
+      "Reactor no. 4",
+      "Reactor no. 1",
+      "Reactor no. 2"
+    ],
+    "answerIndex": 1,
+    "reason": "Reactor no. 4 of the Chernobyl nuclear power station exploded on 26 April 1986 (p. 180)."
+  },
+  {
+    "id": "c9_science_ch5_q180",
+    "qNum": 180,
+    "question": "Which four everyday places are specifically listed where suitable steps should be taken to avoid energy wastage?",
+    "options": [
+      "Homes, schools, industries, and offices",
+      "Only oil rigs and coal mines",
+      "Only dams and nuclear plants",
+      "Only deserts and oceans"
+    ],
+    "answerIndex": 0,
+    "reason": "We must conserve energy by taking suitable steps at homes, schools, industries, and offices (p. 182 & p. 184)."
+  }
+]
