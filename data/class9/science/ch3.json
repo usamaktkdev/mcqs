@@ -1,0 +1,2342 @@
+[
+  {
+    "id": "c9_science_ch3_q1",
+    "qNum": 1,
+    "question": "Fast food or junk food has _______________ nutritional value.",
+    "options": [
+      "Less",
+      "High",
+      "Moderate",
+      "No"
+    ],
+    "answerIndex": 0,
+    "reason": "Fast/junk food is packed with calories, fat, sugar, and sodium but has less nutritional value (pp. 72, 124, 127)."
+  },
+  {
+    "id": "c9_science_ch3_q2",
+    "qNum": 2,
+    "question": "Excessive consumption of fast food rich in fat, sodium, and sugar can lead to obesity along with which group of attendant health problems?",
+    "options": [
+      "Diabetes, heart disease, and arthritis",
+      "Ringworm, tetanus, and leukemia",
+      "Malaria, typhoid, and cholera",
+      "Measles, smallpox, and polio"
+    ],
+    "answerIndex": 0,
+    "reason": "High fat, sodium, and sugar in fast food lead to obesity, diabetes, heart disease, and arthritis (p. 73)."
+  },
+  {
+    "id": "c9_science_ch3_q3",
+    "qNum": 3,
+    "question": "In physiological terms, how are health and disease contrasted?",
+    "options": [
+      "Health is absence of food and disease is excess sleep",
+      "Health is rapid aging and disease is slow growth",
+      "Health is metabolic efficiency and disease is metabolic inefficiency",
+      "Health is high blood pressure and disease is low pulse"
+    ],
+    "answerIndex": 2,
+    "reason": "Health is metabolic efficiency, whereas disease is metabolic inefficiency impairing normal physiological functioning (p. 71)."
+  },
+  {
+    "id": "c9_science_ch3_q4",
+    "qNum": 4,
+    "question": "Food that has been altered from its natural state for safety reasons and convenience is known as:",
+    "options": [
+      "Processed food",
+      "Raw food",
+      "Whole food",
+      "Organic food"
+    ],
+    "answerIndex": 0,
+    "reason": "Processed foods have been altered from their natural state for safety reasons and convenience (p. 72)."
+  },
+  {
+    "id": "c9_science_ch3_q5",
+    "qNum": 5,
+    "question": "Which of the following is NOT listed as a standard method used for processing foods?",
+    "options": [
+      "Aseptic processing",
+      "Canning",
+      "Dehydration",
+      "Photosynthesis"
+    ],
+    "answerIndex": 3,
+    "reason": "Food processing methods include canning, freezing, refrigeration, dehydration, and aseptic processing (pp. 72, 124)."
+  },
+  {
+    "id": "c9_science_ch3_q6",
+    "qNum": 6,
+    "question": "Why is packaged milk considered a processed food?",
+    "options": [
+      "It is dehydrated into crystals and mixed with sodium",
+      "It is boiled with artificial sweeteners and preservatives",
+      "It is pasteurized to kill bacteria and homogenized to keep fats from separating",
+      "It is frozen and mixed with vegetable oils"
+    ],
+    "answerIndex": 2,
+    "reason": "Milk is pasteurized to kill bacteria and homogenized to keep fats from separating (p. 72)."
+  },
+  {
+    "id": "c9_science_ch3_q7",
+    "qNum": 7,
+    "question": "Which nutrient is commonly added to fortify some orange juices to make them even more nutritious?",
+    "options": [
+      "Calcium",
+      "Lead",
+      "Cholesterol",
+      "Mercury"
+    ],
+    "answerIndex": 0,
+    "reason": "Some orange juice is fortified with calcium to make it even more nutritious (p. 72)."
+  },
+  {
+    "id": "c9_science_ch3_q8",
+    "qNum": 8,
+    "question": "Eating foods containing artificial sweeteners, additives, and unnaturally occurring fats and oils causes the body to:",
+    "options": [
+      "Build up toxins and generally lead to bad health and disease",
+      "Eliminate the need for physical exercise",
+      "Increase bone marrow production of red blood cells",
+      "Improve immunity against all viral infections"
+    ],
+    "answerIndex": 0,
+    "reason": "Artificial sweeteners, additives, and unnatural fats/oils cause toxin buildup and lead to bad health and disease (pp. 71– 72)."
+  },
+  {
+    "id": "c9_science_ch3_q9",
+    "qNum": 9,
+    "question": "Junk food is often described as 'full of calories' because it contains an abundance of:",
+    "options": [
+      "Vitamins, minerals, and dietary fiber",
+      "Pure water, calcium, and iron",
+      "Natural enzymes and antibodies",
+      "Fat, sugar, sodium, and other chemicals"
+    ],
+    "answerIndex": 3,
+    "reason": "Junk/fast food contains an abundance of fat, sugar, sodium, and other chemicals with less nutritional value (p. 72)."
+  },
+  {
+    "id": "c9_science_ch3_q10",
+    "qNum": 10,
+    "question": "Which of the following is an example of a healthy processed food that preserves vitamins and minerals for year-round cooking?",
+    "options": [
+      "Sugary candies",
+      "Salted fast-food burgers",
+      "Frozen vegetables",
+      "Deep-fried chips"
+    ],
+    "answerIndex": 2,
+    "reason": "Freezing vegetables preserves vitamins and minerals and makes them convenient to cook and eat all year round (p. 72)."
+  },
+  {
+    "id": "c9_science_ch3_q11",
+    "qNum": 11,
+    "question": "Which of the following causes can produce a disease (abnormal condition of an organism)?",
+    "options": [
+      "Eating fresh fruits and vegetables",
+      "Infection, inherent weakness, or environmental stress",
+      "Regular exercise and balanced diet",
+      "Adequate sleep and cleanliness"
+    ],
+    "answerIndex": 1,
+    "reason": "Disease is an abnormal condition produced as a result of infection, inherent weakness, or environmental stress (p. 71)."
+  },
+  {
+    "id": "c9_science_ch3_q12",
+    "qNum": 12,
+    "question": "Which four contributory factors directly affect an individual's health?",
+    "options": [
+      "Dietary intakes, eating habits, physical activities, and emotional health",
+      "Height, eye colour, hair length, and shoe size",
+      "Blood group, fingerprint pattern, and bone count",
+      "Only the amount of water drunk at night"
+    ],
+    "answerIndex": 0,
+    "reason": "Dietary intakes, eating habits, physical activities, and emotional health all affect our health (p. 71)."
+  },
+  {
+    "id": "c9_science_ch3_q13",
+    "qNum": 13,
+    "question": "Which processed foods should be avoided or eaten infrequently because they are made with fats and large amounts of sodium and sugar?",
+    "options": [
+      "Calcium-fortified orange juice",
+      "Fresh fruits and leafy greens",
+      "Pasteurized milk and frozen vegetables",
+      "Chips and candies"
+    ],
+    "answerIndex": 3,
+    "reason": "Chips and candies are examples of unhealthy processed foods high in fats, sodium, and sugar (p. 72)."
+  },
+  {
+    "id": "c9_science_ch3_q14",
+    "qNum": 14,
+    "question": "Why is eating natural and organic foods with plenty of fruits and vegetables a key factor in any nutrition program?",
+    "options": [
+      "It prevents homogenization of milk",
+      "It eliminates all carbohydrates from the diet",
+      "It helps avoid foods containing artificial sweeteners and other additives",
+      "It replaces the need for rest and sleep"
+    ],
+    "answerIndex": 2,
+    "reason": "Natural and organic foods with fruits and vegetables help avoid artificial sweeteners and other additives (p. 71)."
+  },
+  {
+    "id": "c9_science_ch3_q15",
+    "qNum": 15,
+    "question": "Which statement accurately describes how a person transitions from good health to illness?",
+    "options": [
+      "Every illness develops within exactly five minutes of exposure",
+      "People generally do not go from healthy to sick overnight, though they notice it when symptoms appear",
+      "Good health means only the absence of visible disease",
+      "The body cannot maintain good health even when given what it needs"
+    ],
+    "answerIndex": 1,
+    "reason": "Good health is more than merely the absence of disease, and people generally do not become sick overnight (p. 71)."
+  },
+  {
+    "id": "c9_science_ch3_q16",
+    "qNum": 16,
+    "question": "Malnutrition means",
+    "options": [
+      "Consuming enough nutrients",
+      "Consuming not enough nutrients",
+      "Consuming fats only",
+      "Eating at irregular intervals"
+    ],
+    "answerIndex": 1,
+    "reason": "Malnutrition is defined as a condition resulting from not consuming enough nutrients (pp. 74, 124, 127)."
+  },
+  {
+    "id": "c9_science_ch3_q17",
+    "qNum": 17,
+    "question": "In human body the first choice for the body to consume will be",
+    "options": [
+      "Body protein",
+      "Body fats",
+      "Body vitamins",
+      "Glycogen"
+    ],
+    "answerIndex": 3,
+    "reason": "When undernourished, the body initially starts using its glycogen (sugar reserves) first (pp. 74, 127)."
+  },
+  {
+    "id": "c9_science_ch3_q18",
+    "qNum": 18,
+    "question": "How does malnutrition differ from undernutrition (undereating)?",
+    "options": [
+      "Malnutrition only happens in infants, whereas undernutrition only happens in adults",
+      "Undernutrition is caused by excess fats, whereas malnutrition is caused by excess water",
+      "Malnutrition can occur despite overeating if the diet lacks nutrient variety, whereas undernutrition is a nutrient deficiency from not eating enough food",
+      "They are completely identical terms with no difference"
+    ],
+    "answerIndex": 2,
+    "reason": "Malnutrition is not synonymous with undereating — it can occur even during overeating if nutrient variety is lacking (pp. 74–75)."
+  },
+  {
+    "id": "c9_science_ch3_q19",
+    "qNum": 19,
+    "question": "Why do infants, children, and teenagers need more sleep than full-grown adults?",
+    "options": [
+      "Because children cannot digest food while awake",
+      "Because nerves stop functioning completely in adults",
+      "Because adults do not use their brains during the day",
+      "Because growth happens at night while they are sleeping"
+    ],
+    "answerIndex": 3,
+    "reason": "Infants, children, and teenagers need more sleep than adults because growth happens at night during sleep (p. 77)."
+  },
+  {
+    "id": "c9_science_ch3_q20",
+    "qNum": 20,
+    "question": "When reading a packaged food label to calculate total energy supply, which three macronutrients are recorded?",
+    "options": [
+      "Carbohydrates, fats, and proteins",
+      "Antibodies, enzymes, and hormones",
+      "Vitamins, water, and sodium",
+      "Calcium, iron, and iodine"
+    ],
+    "answerIndex": 0,
+    "reason": "Food labels list the amounts of carbohydrates, fats, and proteins to calculate total energy supply (p. 76)."
+  },
+  {
+    "id": "c9_science_ch3_q21",
+    "qNum": 21,
+    "question": "Although most nutrients can be harmful in excess, the danger of overnutrition relates mostly to which pair of nutrients?",
+    "options": [
+      "Vitamins and minerals",
+      "Water and fiber",
+      "Hormones and enzymes",
+      "Carbohydrates and fats"
+    ],
+    "answerIndex": 3,
+    "reason": "The danger of overnutrition relates mostly to carbohydrates and fats (p. 74)."
+  },
+  {
+    "id": "c9_science_ch3_q22",
+    "qNum": 22,
+    "question": "To fulfill daily calcium requirements, at least how many cups of milk are recommended daily for healthy eating?",
+    "options": [
+      "6 cups",
+      "10 cups",
+      "3 cups",
+      "1 cup"
+    ],
+    "answerIndex": 2,
+    "reason": "Healthy eating tips recommend drinking at least 3 cups of milk daily to fulfill calcium requirements (p. 75)."
+  },
+  {
+    "id": "c9_science_ch3_q23",
+    "qNum": 23,
+    "question": "For healthy eating, saturated fats such as banaspati ghee and butter should be limited to what percentage of daily calories?",
+    "options": [
+      "75 percent",
+      "10 percent",
+      "35 percent",
+      "50 percent"
+    ],
+    "answerIndex": 1,
+    "reason": "Saturated fats like banaspati ghee and butter should be limited to 10% of daily calories, preferring unsaturated fats (p. 75)."
+  },
+  {
+    "id": "c9_science_ch3_q24",
+    "qNum": 24,
+    "question": "To reduce the risk of heart diseases, what daily limit of salt intake is generally recommended?",
+    "options": [
+      "Less than 1 teaspoon each day",
+      "At least 3 tablespoons each day",
+      "Exactly 5 teaspoons each day",
+      "Between 4 and 6 teaspoons each day"
+    ],
+    "answerIndex": 0,
+    "reason": "Excessive salt should be avoided to reduce heart disease risk; less than 1 teaspoon per day is recommended (p. 75)."
+  },
+  {
+    "id": "c9_science_ch3_q25",
+    "qNum": 25,
+    "question": "Regular physical activity reduces the risk of premature death and specifically lowers the risk of all the following EXCEPT:",
+    "options": [
+      "Hypertension",
+      "Colon cancer and diabetes mellitus",
+      "Coronary heart disease",
+      "Haemophilia"
+    ],
+    "answerIndex": 3,
+    "reason": "Physical activity reduces the risk of coronary heart disease, hypertension, colon cancer, and diabetes mellitus (pp. 76, 124)."
+  },
+  {
+    "id": "c9_science_ch3_q26",
+    "qNum": 26,
+    "question": "If a person eats only rice in their daily diet, which specific nutrient deficiency may they develop even if they eat large quantities?",
+    "options": [
+      "Sodium excess",
+      "Carbohydrate deficiency",
+      "Protein deficiency",
+      "Starch deficiency"
+    ],
+    "answerIndex": 2,
+    "reason": "Eating rice only can cause protein deficiency, showing malnutrition can occur from lack of food variety (p. 75)."
+  },
+  {
+    "id": "c9_science_ch3_q27",
+    "qNum": 27,
+    "question": "In an undernourished person, after the body uses its initial glycogen reserves, stored water, and body protein, what does it consume next?",
+    "options": [
+      "Bone marrow and enamel",
+      "Stored fatty acids and lean muscle",
+      "Red blood cells and plasma",
+      "Hair and nails"
+    ],
+    "answerIndex": 1,
+    "reason": "After glycogen, stored water, and body protein, the undernourished body consumes stored fatty acids and lean muscle (p. 74)."
+  },
+  {
+    "id": "c9_science_ch3_q28",
+    "qNum": 28,
+    "question": "Which of the following is a cause of malnutrition that is unrelated to the amount of food a person eats?",
+    "options": [
+      "Digestion or absorption problems and certain medical conditions",
+      "Eating whole-grain cereals and green vegetables",
+      "Doing 30 minutes of brisk walking daily",
+      "Drinking 3 cups of milk daily"
+    ],
+    "answerIndex": 0,
+    "reason": "Digestion or absorption problems and certain medical conditions can cause malnutrition regardless of food quantity (p. 75)."
+  },
+  {
+    "id": "c9_science_ch3_q29",
+    "qNum": 29,
+    "question": "Which of the following daily exercise durations provides significant moderate-exercise health benefits?",
+    "options": [
+      "10 minutes of sitting still",
+      "2 minutes of brisk walking or 1 minute of running",
+      "5 hours of continuous sprinting without rest",
+      "30 minutes of brisk walking, 15 minutes of running, or 45 minutes of volleyball"
+    ],
+    "answerIndex": 3,
+    "reason": "Moderate exercise benefits come from 30 min brisk walking, 15 min running, or 45 min playing volleyball daily (p. 76)."
+  },
+  {
+    "id": "c9_science_ch3_q30",
+    "qNum": 30,
+    "question": "Which of the following processes occurs actively in the body during sleep?",
+    "options": [
+      "All brain activity and memory storage permanently stop",
+      "The body stops repairing damaged tissues",
+      "The body cleanses, repairs, restores brain tissues, stores memories, and recharges nerves",
+      "Blood circulation ceases until morning"
+    ],
+    "answerIndex": 2,
+    "reason": "During sleep, the body cleanses, repairs, heals, restores brain tissues, stores new memories, and recharges nerves (p. 77)."
+  },
+  {
+    "id": "c9_science_ch3_q31",
+    "qNum": 31,
+    "question": "What is drug abuse?",
+    "options": [
+      "Using drug when it is required",
+      "Taking drug in control quantities",
+      "Using drugs irregularly",
+      "Taking a prescription medication that is not prescribed"
+    ],
+    "answerIndex": 3,
+    "reason": "Drug abuse is using drugs improperly, such as taking a prescription medication that is not prescribed (pp. 78, 127)."
+  },
+  {
+    "id": "c9_science_ch3_q32",
+    "qNum": 32,
+    "question": "Which one of the following can results in increasing blood cholesterol level?",
+    "options": [
+      "Tar",
+      "Nicotine",
+      "Carbon dioxide",
+      "Carbon monoxide"
+    ],
+    "answerIndex": 1,
+    "reason": "Nicotine in cigarette smoke is addictive and increases cholesterol levels in the body (pp. 80, 127)."
+  },
+  {
+    "id": "c9_science_ch3_q33",
+    "qNum": 33,
+    "question": "What could be one of the possible health risk associated with smoking",
+    "options": [
+      "Production of red blood cells decreases",
+      "Brain cell degrade at a fast rate",
+      "Hardening and narrowing of arteries accelerate",
+      "All of the above"
+    ],
+    "answerIndex": 2,
+    "reason": "Smoking accelerates the hardening and narrowing of arteries (atherosclerosis) (pp. 81, 128)."
+  },
+  {
+    "id": "c9_science_ch3_q34",
+    "qNum": 34,
+    "question": "According to the widely accepted World Health Organization (1948) definition, health is a state of complete well-being in which three specific aspects?",
+    "options": [
+      "Physical, mental, and social",
+      "Only physical and muscular",
+      "Only dietary and genetic",
+      "Financial, political, and legal"
+    ],
+    "answerIndex": 0,
+    "reason": "WHO (1948) defines health as complete physical, mental, and social well-being, not merely the absence of disease (p. 83)."
+  },
+  {
+    "id": "c9_science_ch3_q35",
+    "qNum": 35,
+    "question": "Which habit is regarded as a first step before someone gets into serious drug addiction?",
+    "options": [
+      "Drinking milk",
+      "Smoking",
+      "Brisk walking",
+      "Hand washing"
+    ],
+    "answerIndex": 1,
+    "reason": "Smoking is regarded as a first step before someone gets into serious drug addiction (pp. 80, 124)."
+  },
+  {
+    "id": "c9_science_ch3_q36",
+    "qNum": 36,
+    "question": "Dirt is a source of which four groups of disease-causing microorganisms?",
+    "options": [
+      "Parasites, bacteria, fungi, and viruses",
+      "Algae, mosses, ferns, and conifers",
+      "Red blood cells, white blood cells, platelets, and plasma",
+      "Proteins, fats, vitamins, and minerals"
+    ],
+    "answerIndex": 0,
+    "reason": "Dirt is a source of disease-causing microorganisms including parasites, bacteria, fungi, and viruses (p. 84)."
+  },
+  {
+    "id": "c9_science_ch3_q37",
+    "qNum": 37,
+    "question": "Taking a recreational drug causes an increase in the brain level of which chemical that triggers feelings of pleasure and leads to addiction?",
+    "options": [
+      "Fibrinogen",
+      "Chloroquine",
+      "Haemoglobin",
+      "Dopamine"
+    ],
+    "answerIndex": 3,
+    "reason": "Recreational drugs increase dopamine in the brain, triggering pleasure that the brain wants repeated (p. 79)."
+  },
+  {
+    "id": "c9_science_ch3_q38",
+    "qNum": 38,
+    "question": "Cigarettes contain more than how many chemical compounds and at least how many toxic substances?",
+    "options": [
+      "Exactly 100 chemical compounds and 10 toxic substances",
+      "More than 400 chemical compounds and at least 40 toxic substances",
+      "More than 4,000 chemical compounds and at least 400 toxic substances",
+      "More than 40 chemical compounds and at least 4 toxic substances"
+    ],
+    "answerIndex": 2,
+    "reason": "Cigarettes contain more than 4,000 chemical compounds and at least 400 toxic substances (p. 80)."
+  },
+  {
+    "id": "c9_science_ch3_q39",
+    "qNum": 39,
+    "question": "On average, each cigarette shortens a smoker's life by around how many minutes, and reduces overall life expectancy by how many years?",
+    "options": [
+      "Around 1 minute; reduces life expectancy by 1 year",
+      "Around 11 minutes; reduces life expectancy by 7 to 8 years",
+      "Around 60 minutes; reduces life expectancy by 25 years",
+      "Around 30 minutes; reduces life expectancy by 2 years"
+    ],
+    "answerIndex": 1,
+    "reason": "Each cigarette shortens a smoker's life by around 11 minutes and reduces life expectancy by 7 to 8 years (p. 80)."
+  },
+  {
+    "id": "c9_science_ch3_q40",
+    "qNum": 40,
+    "question": "Which of the following is a common sign or symptom of drug abuse?",
+    "options": [
+      "Red eyes, unusual pupil size, sudden weight changes, and neglecting responsibilities",
+      "Normal appetite and stronger family relationships",
+      "Increased athletic endurance without fatigue",
+      "Improved sleep quality and steady school attendance"
+    ],
+    "answerIndex": 0,
+    "reason": "Common drug abuse signs include red eyes, altered pupils, appetite/weight changes, insomnia, and neglecting responsibilities (p. 79)."
+  },
+  {
+    "id": "c9_science_ch3_q41",
+    "qNum": 41,
+    "question": "In cigarette smoke, which toxic component is a carcinogen (cancer-causing substance), and which reduces oxygen in the body?",
+    "options": [
+      "Water vapour is a carcinogen; oxygen reduces carbon monoxide",
+      "Nicotine is a carcinogen; tar reduces oxygen",
+      "Carbon monoxide is a carcinogen; nicotine reduces oxygen",
+      "Tar is a carcinogen; carbon monoxide reduces oxygen"
+    ],
+    "answerIndex": 3,
+    "reason": "Tar is a carcinogen, nicotine is addictive and raises cholesterol, and carbon monoxide reduces oxygen in the body (p. 80)."
+  },
+  {
+    "id": "c9_science_ch3_q42",
+    "qNum": 42,
+    "question": "What is the main cause of death due to smoking, and in which two organs are blood clots the most common causes of sudden death?",
+    "options": [
+      "Ringworm; blood clots in the skin and nails",
+      "Anemia; blood clots in the stomach and liver",
+      "Cardiovascular disease; blood clots in the heart and brain",
+      "Diphtheria; blood clots in the tonsils and nose"
+    ],
+    "answerIndex": 2,
+    "reason": "Cardiovascular disease is the main cause of smoking deaths, and blood clots in the heart and brain cause sudden death (p. 81)."
+  },
+  {
+    "id": "c9_science_ch3_q43",
+    "qNum": 43,
+    "question": "According to a famous Hadith recorded in Sahih Muslim, cleanliness is described as:",
+    "options": [
+      "Needed only before festivals",
+      "Half of faith",
+      "Unrelated to inner purity",
+      "A minor optional habit"
+    ],
+    "answerIndex": 1,
+    "reason": "The Prophet (PBUH) said: 'Cleanliness is half of faith' (Sahih Muslim Book 2, Number 0432) (p. 83)."
+  },
+  {
+    "id": "c9_science_ch3_q44",
+    "qNum": 44,
+    "question": "Children growing up in a home where parents or relatives smoke face what level of risk of asthma and asthmatic bronchitis due to passive smoking?",
+    "options": [
+      "Twice the risk",
+      "Ten times lower risk",
+      "Half the risk",
+      "No added risk"
+    ],
+    "answerIndex": 0,
+    "reason": "Children exposed to passive smoking at home have twice the risk of getting asthma and asthmatic bronchitis (p. 82)."
+  },
+  {
+    "id": "c9_science_ch3_q45",
+    "qNum": 45,
+    "question": "Which personal hygiene habit specifically helps prevent skin infections?",
+    "options": [
+      "Avoiding all physical activity",
+      "Skipping hand washing after meals",
+      "Sharing towels with others",
+      "Taking a daily bath"
+    ],
+    "answerIndex": 3,
+    "reason": "A daily bath prevents skin infection, and washing hands after using the toilet and before eating protects health (p. 84)."
+  },
+  {
+    "id": "c9_science_ch3_q46",
+    "qNum": 46,
+    "question": "Erythrocyte is another name for a",
+    "options": [
+      "Red blood cell",
+      "White blood cell",
+      "Platelet",
+      "Plasma"
+    ],
+    "answerIndex": 0,
+    "reason": "Red blood cells (RBCs) are also called erythrocytes (pp. 85– 86, 125, 128)."
+  },
+  {
+    "id": "c9_science_ch3_q47",
+    "qNum": 47,
+    "question": "Leucocyte is another name for a",
+    "options": [
+      "Red blood cell",
+      "Platelet",
+      "Plasma",
+      "White blood cell"
+    ],
+    "answerIndex": 3,
+    "reason": "White blood cells (WBCs) are also called leucocytes/ leukocytes (pp. 85, 87, 128; p. 128 layout typo logged )."
+  },
+  {
+    "id": "c9_science_ch3_q48",
+    "qNum": 48,
+    "question": "Which of the following blood components provide the major defense for our bodies against invading bacteria and viruses?",
+    "options": [
+      "Platelets",
+      "Plasma",
+      "White blood cells",
+      "Red blood cells"
+    ],
+    "answerIndex": 2,
+    "reason": "White blood cells (leucocytes) protect the body against attacking microorganisms and diseases (pp. 87, 128)."
+  },
+  {
+    "id": "c9_science_ch3_q49",
+    "qNum": 49,
+    "question": "Most of the volume of normal human blood is composed of",
+    "options": [
+      "Platelets",
+      "Plasma",
+      "White blood cells",
+      "Red blood cells"
+    ],
+    "answerIndex": 1,
+    "reason": "Plasma is the liquid part of blood making up about 55% by volume (pp. 85, 128)."
+  },
+  {
+    "id": "c9_science_ch3_q50",
+    "qNum": 50,
+    "question": "When human blood mixed with an anti-coagulant separates in a test tube, what are its two visible layers?",
+    "options": [
+      "A single uniform blue layer that never separates",
+      "An upper reddish layer (80%) and a lower colourless water layer (20%)",
+      "An upper yellowish semi-transparent plasma layer (55%) and a lower thick reddish blood-cell layer (45%)",
+      "An upper solid platelet layer and a lower green bile layer"
+    ],
+    "answerIndex": 2,
+    "reason": "With anti-coagulant, blood separates into an upper yellowish plasma layer (~55%) and a lower reddish cell layer (~45%) (p. 85)."
+  },
+  {
+    "id": "c9_science_ch3_q51",
+    "qNum": 51,
+    "question": "Approximately how much blood does an average adult human body contain?",
+    "options": [
+      "About 1 liter",
+      "About 5 liters",
+      "About 12 liters",
+      "About 20 liters"
+    ],
+    "answerIndex": 1,
+    "reason": "An average adult human body has about five liters of blood (p. 84)."
+  },
+  {
+    "id": "c9_science_ch3_q52",
+    "qNum": 52,
+    "question": "What is the approximate composition of blood plasma by weight?",
+    "options": [
+      "90% water, 7–8% proteins, 0.9% salts, 0.1% glucose, and 2–3% digestion products",
+      "99% proteins and 1% water",
+      "70% salts and 30% red blood cells",
+      "50% water, 40% glucose, and 10% iron"
+    ],
+    "answerIndex": 0,
+    "reason": "Plasma is ~90% water, 7–8% proteins (fibrinogen, antibodies), 0.9% salts, 0.1% glucose, and 2–3% amino/fatty acids (p. 85)."
+  },
+  {
+    "id": "c9_science_ch3_q53",
+    "qNum": 53,
+    "question": "Where are most blood cells manufactured in the human body?",
+    "options": [
+      "In the outer layer of the skin",
+      "In the alveoli of the lungs",
+      "In the walls of the stomach",
+      "In the bone marrow (especially vertebrae, ribs, pelvis, skull, and sternum)"
+    ],
+    "answerIndex": 3,
+    "reason": "Blood cells are mostly manufactured in bone marrow, especially of vertebrae, ribs, pelvis, skull, and sternum (p. 86)."
+  },
+  {
+    "id": "c9_science_ch3_q54",
+    "qNum": 54,
+    "question": "What is the normal platelet count in one cubic millimeter of human blood, and what is their shape?",
+    "options": [
+      "7,000–8,000 per mm³; spherical with a large nucleus",
+      "5 million per mm³; biconcave with a nucleus",
+      "250,000–500,000 per mm³; oval in shape and without a nucleus",
+      "250–500 per mm³; rod-shaped with two nuclei"
+    ],
+    "answerIndex": 2,
+    "reason": "Platelets number 250,000–500,000 per mm³, are much smaller than RBCs/WBCs, oval in shape, and lack a nucleus (p. 88)."
+  },
+  {
+    "id": "c9_science_ch3_q55",
+    "qNum": 55,
+    "question": "Besides platelets, what special blood proteins are required to form a strong, stable blood clot to heal wounds?",
+    "options": [
+      "Digestive enzymes",
+      "Clotting factors",
+      "Dopamine molecules",
+      "Haemoglobin pigments"
+    ],
+    "answerIndex": 1,
+    "reason": "While platelets plug small leaks temporarily, clotting factor proteins are needed to produce a strong, stable clot (p. 87)."
+  },
+  {
+    "id": "c9_science_ch3_q56",
+    "qNum": 56,
+    "question": "Which set of characteristics accurately describes human red blood cells (erythrocytes)?",
+    "options": [
+      "About 5 million/mm³, biconcave, without a nucleus, containing iron-rich haemoglobin, lifespan ~120 days",
+      "About 1 million/mm³, cube-shaped, with two nuclei, lifespan 10 days",
+      "About 7,000/mm³, colourless, with a nucleus, lifespan 3–4 days",
+      "About 250,000/mm³, oval, without haemoglobin, lifespan 1 year"
+    ],
+    "answerIndex": 0,
+    "reason": "RBCs are ~5 million/mm³, biconcave, enucleated, contain iron-rich haemoglobin, and live about 120 days (pp. 86–87)."
+  },
+  {
+    "id": "c9_science_ch3_q57",
+    "qNum": 57,
+    "question": "How many white blood cells (leucocytes) are normally present in one cubic millimeter of human blood, and what is their typical lifespan?",
+    "options": [
+      "5 million per mm³; lifespan of 120 days",
+      "250,000 to 500,000 per mm³; lifespan of 60 days",
+      "100 to 200 per mm³; lifespan of 5 years",
+      "7,000 to 8,000 per mm³; short lifespan of 3 to 4 days"
+    ],
+    "answerIndex": 3,
+    "reason": "One cubic millimeter of blood contains 7,000–8,000 WBCs, most having a short lifespan of 3–4 days (p. 87)."
+  },
+  {
+    "id": "c9_science_ch3_q58",
+    "qNum": 58,
+    "question": "Which statement is NOT true regarding white blood cells (leucocytes)?",
+    "options": [
+      "Each white blood cell contains a nucleus",
+      "They are formed in red bone marrow",
+      "They are smaller than red blood cells and lack a nucleus",
+      "They are colourless and larger than red blood cells"
+    ],
+    "answerIndex": 2,
+    "reason": "WBCs are colourless, larger than RBCs, have a nucleus in each cell, and are formed in red bone marrow (p. 87)."
+  },
+  {
+    "id": "c9_science_ch3_q59",
+    "qNum": 59,
+    "question": "Which two proteins are given as examples of the 7–8% protein fraction dissolved in blood plasma?",
+    "options": [
+      "Mebendazole and piperazine",
+      "Fibrinogen and antibodies",
+      "Haemoglobin and chlorophyll",
+      "Keratin and collagen"
+    ],
+    "answerIndex": 1,
+    "reason": "Plasma contains 7–8% proteins such as fibrinogen and antibodies (p. 85)."
+  },
+  {
+    "id": "c9_science_ch3_q60",
+    "qNum": 60,
+    "question": "Which pigment gives human blood its red colour and enables red blood cells to carry oxygen to body tissues?",
+    "options": [
+      "Haemoglobin (an iron-containing pigment compound)",
+      "Fibrinogen (a yellow plasma salt)",
+      "Chlorophyll (a magnesium pigment)",
+      "Melanin (a skin pigment)"
+    ],
+    "answerIndex": 0,
+    "reason": "Haemoglobin is an iron-containing pigment compound that gives blood its red colour and carries oxygen (p. 87)."
+  },
+  {
+    "id": "c9_science_ch3_q61",
+    "qNum": 61,
+    "question": "In Leukemia the white blood cells are:",
+    "options": [
+      "Defective",
+      "Numerous but defective",
+      "Produce in less number",
+      "Helping the body immune responses"
+    ],
+    "answerIndex": 1,
+    "reason": "In leukemia, abnormal defective WBCs multiply uncontrollably in bone marrow and flood the bloodstream (pp. 88, 129)."
+  },
+  {
+    "id": "c9_science_ch3_q62",
+    "qNum": 62,
+    "question": "In anemia the body is unable to get:",
+    "options": [
+      "Proper immune response",
+      "Proper blood circulation",
+      "Adequate amount of nutritional support",
+      "Adequate amount of oxygen supply"
+    ],
+    "answerIndex": 3,
+    "reason": "Anemia is caused by an abnormality of RBCs to provide adequate oxygen supplies to body tissues (pp. 89, 125, 129)."
+  },
+  {
+    "id": "c9_science_ch3_q63",
+    "qNum": 63,
+    "question": "The main factor behind hemophilia is the absence of:",
+    "options": [
+      "Gene for platelets production",
+      "Normal bone marrow",
+      "Clotting factor protein",
+      "Normal hormonal control"
+    ],
+    "answerIndex": 2,
+    "reason": "People born with haemophilia have little or no clotting factor protein needed for normal blood clotting (pp. 91, 129)."
+  },
+  {
+    "id": "c9_science_ch3_q64",
+    "qNum": 64,
+    "question": "As leukemia progresses in the bone marrow, how does it affect other blood cells?",
+    "options": [
+      "It converts platelets into normal white blood cells",
+      "It interferes with the body's production of red blood cells and platelets",
+      "It eliminates blood plasma completely",
+      "It doubles the lifespan of healthy red blood cells"
+    ],
+    "answerIndex": 1,
+    "reason": "As leukemia progresses, the cancer interferes with production of red blood cells and platelets (p. 88)."
+  },
+  {
+    "id": "c9_science_ch3_q65",
+    "qNum": 65,
+    "question": "In Greek, what is the literal meaning of the word 'Leukemia'?",
+    "options": [
+      "Weak clot",
+      "Thin blood",
+      "Red marrow",
+      "White blood"
+    ],
+    "answerIndex": 3,
+    "reason": "In Greek, the meaning of Leukemia is 'white blood' (p. 88)."
+  },
+  {
+    "id": "c9_science_ch3_q66",
+    "qNum": 66,
+    "question": "Exposure to high levels of which chemical is specifically identified as a risk factor for developing leukemia?",
+    "options": [
+      "Sodium chloride",
+      "Calcium carbonate",
+      "Benzene",
+      "Glucose"
+    ],
+    "answerIndex": 2,
+    "reason": "Risk factors for leukemia include very high radiation, high levels of chemicals like benzene, and certain cancer drugs (p. 88)."
+  },
+  {
+    "id": "c9_science_ch3_q67",
+    "qNum": 67,
+    "question": "Most causes of anemia fall into three major mechanisms. Which of the following is NOT one of those three mechanisms?",
+    "options": [
+      "Inadequate production of red blood cells",
+      "Excessive production of white blood cells",
+      "Excessive destruction of red blood cells",
+      "Blood loss (excessive bleeding)"
+    ],
+    "answerIndex": 1,
+    "reason": "The three major mechanisms producing anemia are blood loss, inadequate RBC production, and excessive RBC destruction (p. 89)."
+  },
+  {
+    "id": "c9_science_ch3_q68",
+    "qNum": 68,
+    "question": "How is haemophilia usually acquired?",
+    "options": [
+      "It is usually inherited — passed from parents to children through genes",
+      "It is caused by eating fast food",
+      "It is caught from mosquito bites",
+      "It is spread through airborne respiratory droplets"
+    ],
+    "answerIndex": 0,
+    "reason": "Haemophilia is usually inherited, passed from parents to children through genes (p. 91)."
+  },
+  {
+    "id": "c9_science_ch3_q69",
+    "qNum": 69,
+    "question": "In a haemophilic patient, where does internal bleeding commonly occur inside the body?",
+    "options": [
+      "Only on the surface of the fingernails",
+      "Only in the hair follicles",
+      "Exclusively in the outer ear",
+      "In the kidneys/bladder (blood in urine), stomach/ intestines (blood in stool), large muscles, and joints (knees, elbow, ankle)"
+    ],
+    "answerIndex": 3,
+    "reason": "Internal bleeding in haemophilia causes blood in urine/stool, large muscle bruises, and joint bleeding (knees, elbow, ankle) (p. 90)."
+  },
+  {
+    "id": "c9_science_ch3_q70",
+    "qNum": 70,
+    "question": "Why can the abundant white blood cells produced in leukemia not protect the body from infections?",
+    "options": [
+      "Because they are actually red blood cells",
+      "Because they immediately turn into platelets",
+      "Because they are abnormal and defective",
+      "Because they have no plasma to swim in"
+    ],
+    "answerIndex": 2,
+    "reason": "Abnormal WBCs in leukemia flood the bloodstream but cannot protect against disease because they are defective (p. 88)."
+  },
+  {
+    "id": "c9_science_ch3_q71",
+    "qNum": 71,
+    "question": "Which trio of symptoms is typical of mild anemia?",
+    "options": [
+      "Circular white skin patches and nail loss",
+      "Fatigue, weakness, and paleness",
+      "High stepwise fever, body rash, and cough",
+      "Lockjaw, muscle spasms, and sore throat"
+    ],
+    "answerIndex": 1,
+    "reason": "Mild anemia often causes fatigue, weakness, and paleness (p. 90)."
+  },
+  {
+    "id": "c9_science_ch3_q72",
+    "qNum": 72,
+    "question": "Which of the following is a sign of external bleeding in a person with haemophilia?",
+    "options": [
+      "Nosebleeds for no obvious reason and heavy bleeding from a minor cut",
+      "Painful lower leg cramps during exercise",
+      "Coughing up blood for three weeks",
+      "Jaundice with dark urine"
+    ],
+    "answerIndex": 0,
+    "reason": "External bleeding signs in haemophilia include mouth bleeding from minor cuts/tooth loss, spontaneous nosebleeds, and heavy bleeding from minor cuts (p. 90)."
+  },
+  {
+    "id": "c9_science_ch3_q73",
+    "qNum": 73,
+    "question": "Which set of symptoms is commonly seen in patients with leukemia?",
+    "options": [
+      "Only painless watery diarrhea without fever",
+      "Only a rash 48 hours after backache",
+      "Only itching around the anus at night",
+      "Chronic fatigue, non-specific bone pain, fever of unknown origin, frequent infections, easy bruising, and bleeding gums/nose"
+    ],
+    "answerIndex": 3,
+    "reason": "Common leukemia symptoms include fatigue, headaches, skin rash, bone pain, fever, frequent infections, weight loss, easy bruising, and gum/nose bleeding (p. 89)."
+  },
+  {
+    "id": "c9_science_ch3_q74",
+    "qNum": 74,
+    "question": "Which additional symptoms can develop when anemia becomes severe?",
+    "options": [
+      "Spontaneous clotting of arteries",
+      "Skin turning bluish with bloody nasal drainage",
+      "Faintness, dizziness, weak rapid pulse, rapid breathing, painful lower leg cramps during exercise, shortness of breath, and chest pain",
+      "Uncontrolled growth of defective white blood cells"
+    ],
+    "answerIndex": 2,
+    "reason": "Severe anemia causes faintness, dizziness, thirst, sweating, weak rapid pulse, rapid breathing, leg cramps, shortness of breath, and chest pain (p. 90)."
+  },
+  {
+    "id": "c9_science_ch3_q75",
+    "qNum": 75,
+    "question": "Which statement about the treatment outcome of leukemia is accurate?",
+    "options": [
+      "Leukemia is always harmless and requires no treatment",
+      "Many cases of leukemia can be effectively treated, and some can be cured",
+      "Leukemia is cured with a single dose of mebendazole",
+      "Leukemia is prevented by the BCG vaccine"
+    ],
+    "answerIndex": 1,
+    "reason": "Many cases of leukemia can be effectively treated, and some can be cured (p. 89)."
+  },
+  {
+    "id": "c9_science_ch3_q76",
+    "qNum": 76,
+    "question": "Tuberculosis is treated by:",
+    "options": [
+      "Antiviral drugs",
+      "Antibiotics",
+      "Surgery",
+      "Chemotherapy"
+    ],
+    "answerIndex": 1,
+    "reason": "Tuberculosis is a bacterial disease cured by a course of antibiotics taken over several months (pp. 93–94, 129)."
+  },
+  {
+    "id": "c9_science_ch3_q77",
+    "qNum": 77,
+    "question": "Which group of diseases consists exclusively of bacterial infections?",
+    "options": [
+      "Malaria, threadworm, and ascariasis",
+      "Smallpox, polio, measles, hepatitis, and AIDS",
+      "Ringworm, athlete's foot, and histoplasmosis",
+      "Tuberculosis, whooping cough, diphtheria, tetanus, typhoid, and cholera"
+    ],
+    "answerIndex": 3,
+    "reason": "Bacterial diseases covered include tuberculosis, whooping cough, diphtheria, tetanus, typhoid, and cholera (p. 92)."
+  },
+  {
+    "id": "c9_science_ch3_q78",
+    "qNum": 78,
+    "question": "Harmful bacteria that cause bacterial infections and disease are specifically called:",
+    "options": [
+      "Saprophytic fungi",
+      "Healthy bacteria",
+      "Pathogenic bacteria",
+      "Erythrocytes"
+    ],
+    "answerIndex": 2,
+    "reason": "Harmful bacteria that cause infections and disease are called pathogenic bacteria (p. 91)."
+  },
+  {
+    "id": "c9_science_ch3_q79",
+    "qNum": 79,
+    "question": "Tuberculosis (TB) is a bacterial infection caused by which microorganism?",
+    "options": [
+      "Mycobacterium tuberculosis",
+      "Vibrio cholerae",
+      "Salmonella typhi",
+      "Bordetella pertussis"
+    ],
+    "answerIndex": 0,
+    "reason": "Tuberculosis is caused by the bacterium Mycobacterium tuberculosis (p. 92)."
+  },
+  {
+    "id": "c9_science_ch3_q80",
+    "qNum": 80,
+    "question": "Which vaccine is administered to infants to help prevent tuberculosis (TB)?",
+    "options": [
+      "BCG vaccine",
+      "Chloroquine",
+      "DTaP vaccine",
+      "Salk polio vaccine"
+    ],
+    "answerIndex": 0,
+    "reason": "Tuberculosis can be prevented by vaccinating infants with the BCG vaccine (pp. 93–94)."
+  },
+  {
+    "id": "c9_science_ch3_q81",
+    "qNum": 81,
+    "question": "Whooping cough (pertussis) is a respiratory infection caused by which bacterium?",
+    "options": [
+      "Corynebacterium diphtheriae",
+      "Clostridium tetani",
+      "Mycobacterium tuberculosis",
+      "Bordetella pertussis"
+    ],
+    "answerIndex": 3,
+    "reason": "Whooping cough (pertussis) is caused by the bacterium Bordetella pertussis (pp. 94, 125)."
+  },
+  {
+    "id": "c9_science_ch3_q82",
+    "qNum": 82,
+    "question": "What is the usual incubation period of whooping cough (pertussis), and how long can it occasionally extend?",
+    "options": [
+      "Usually 2 to 4 months, up to 1 year",
+      "Usually 1 to 2 days, up to 3 days",
+      "Usually 7 to 10 days, but can be as long as 21 days",
+      "Usually 2 to 5 hours, up to 24 hours"
+    ],
+    "answerIndex": 2,
+    "reason": "The incubation period for whooping cough is usually 7 to 10 days, but can be as long as 21 days (p. 95)."
+  },
+  {
+    "id": "c9_science_ch3_q83",
+    "qNum": 83,
+    "question": "The DTaP (diphtheria, tetanus, acellular pertussis) immunization is routinely given in how many doses before a child's sixth birthday?",
+    "options": [
+      "10 doses",
+      "5 doses",
+      "1 dose",
+      "2 doses"
+    ],
+    "answerIndex": 1,
+    "reason": "DTaP immunizations are routinely given in five doses before a child's sixth birthday (p. 96)."
+  },
+  {
+    "id": "c9_science_ch3_q84",
+    "qNum": 84,
+    "question": "Which antibiotic is specifically named for effectively treating whooping cough once it occurs?",
+    "options": [
+      "Erythromycin",
+      "Chloroquine",
+      "Mebendazole",
+      "Benzene"
+    ],
+    "answerIndex": 0,
+    "reason": "Once whooping cough occurs, it can be effectively treated with antibiotics like erythromycin (p. 96)."
+  },
+  {
+    "id": "c9_science_ch3_q85",
+    "qNum": 85,
+    "question": "How can the intestine become infected with tuberculosis bacteria?",
+    "options": [
+      "By breathing clean outdoor air",
+      "By taking erythromycin",
+      "By receiving the BCG vaccine",
+      "By drinking unpasteurized or unboiled milk"
+    ],
+    "answerIndex": 3,
+    "reason": "While TB spreads mainly via airborne droplets to the lungs, the intestine can become infected from unpasteurized or unboiled milk (p. 93)."
+  },
+  {
+    "id": "c9_science_ch3_q86",
+    "qNum": 86,
+    "question": "Which set of lung symptoms is characteristic of active tuberculosis (TB)?",
+    "options": [
+      "Painful swallowing with bluish skin",
+      "Painless watery diarrhea without fever",
+      "A bad cough lasting 3 weeks or longer, coughing up blood or mucus, weight loss, fatigue, and fever/ chills",
+      "Circular white itchy skin patches"
+    ],
+    "answerIndex": 2,
+    "reason": "Lung TB symptoms include a bad cough lasting ≥3 weeks, weight loss, coughing up blood/mucus, fatigue, and fever/ chills (p. 93)."
+  },
+  {
+    "id": "c9_science_ch3_q87",
+    "qNum": 87,
+    "question": "What happens when the immune system of a patient carrying inactive (dormant) TB becomes weakened?",
+    "options": [
+      "The bacteria permanently transform into beneficial gut flora",
+      "The dormant TB can become active (reactivate) and cause infection in the lungs or other organs",
+      "The patient automatically develops immunity against AIDS",
+      "The bacteria turn into red blood cells"
+    ],
+    "answerIndex": 1,
+    "reason": "Dormant TB can remain inactive for years and reactivate when the patient's immune system is weakened (p. 94)."
+  },
+  {
+    "id": "c9_science_ch3_q88",
+    "qNum": 88,
+    "question": "How do Bordetella pertussis bacteria cause the severe coughing spells of whooping cough?",
+    "options": [
+      "They produce toxins that damage tiny respiratory hairs (cilia), increasing airway inflammation",
+      "They infect motor neurons in the spinal cord",
+      "They form ulcers in the small intestine",
+      "They destroy red blood cells inside bone marrow"
+    ],
+    "answerIndex": 0,
+    "reason": "Bordetella pertussis produces toxins that damage respiratory cilia, causing airway inflammation and severe coughing spells (p. 95)."
+  },
+  {
+    "id": "c9_science_ch3_q89",
+    "qNum": 89,
+    "question": "For how long should a person with whooping cough be isolated to prevent spreading the infection?",
+    "options": [
+      "Isolation is never needed because pertussis is non-contagious",
+      "Only 12 hours after diagnosis",
+      "6 months regardless of antibiotic treatment",
+      "5 days after starting antibiotics, or 3 weeks after onset of coughing spasms if untreated"
+    ],
+    "answerIndex": 3,
+    "reason": "Pertussis patients should be isolated for 5 days after starting antibiotics or 3 weeks after spasm onset if untreated (p. 96)."
+  },
+  {
+    "id": "c9_science_ch3_q90",
+    "qNum": 90,
+    "question": "Which two age groups are mainly affected by whooping cough?",
+    "options": [
+      "Only adults older than 65 years",
+      "Only newborns during the first 24 hours of life",
+      "Infants younger than 6 months old and young people aged 11 to 18 whose immunity has faded",
+      "Only children aged 7 to 9 years"
+    ],
+    "answerIndex": 2,
+    "reason": "Whooping cough mainly affects infants under 6 months (before full immunization) and 11–18-year-olds with fading immunity (p. 96)."
+  },
+  {
+    "id": "c9_science_ch3_q91",
+    "qNum": 91,
+    "question": "One of the following is a bacterial disease:",
+    "options": [
+      "Small pox",
+      "AIDs",
+      "Diphtheria",
+      "Measles"
+    ],
+    "answerIndex": 2,
+    "reason": "Diphtheria is a bacterial disease caused by Corynebacterium diphtheriae; smallpox, AIDS, and measles are viral (pp. 98, 129)."
+  },
+  {
+    "id": "c9_science_ch3_q92",
+    "qNum": 92,
+    "question": "The agent that cause typhoid fever is:",
+    "options": [
+      "Salmonella typhi",
+      "Escherichia coli",
+      "Vibrio cholerae",
+      "Shigella"
+    ],
+    "answerIndex": 0,
+    "reason": "Typhoid fever is caused by the bacterium Salmonella typhi (pp. 99, 129)."
+  },
+  {
+    "id": "c9_science_ch3_q93",
+    "qNum": 93,
+    "question": "Which bacterial disease is also known as 'lockjaw' and is caused by the spore-forming bacterium Clostridium tetani?",
+    "options": [
+      "Diphtheria",
+      "Tetanus",
+      "Cholera",
+      "Typhoid"
+    ],
+    "answerIndex": 1,
+    "reason": "Tetanus (lockjaw) is caused by the spore-forming bacterium Clostridium tetani (pp. 97, 125)."
+  },
+  {
+    "id": "c9_science_ch3_q94",
+    "qNum": 94,
+    "question": "How do Clostridium tetani spores typically enter the human body, and what does the tetanus toxin cause?",
+    "options": [
+      "Through mosquito bites; the toxin destroys red blood cells",
+      "Through contaminated milk; the toxin causes circular skin lesions",
+      "Through deep cuts or puncture wounds; the toxin causes strong, continuous muscle contraction",
+      "Through inhaling droplets; the toxin causes watery diarrhea"
+    ],
+    "answerIndex": 2,
+    "reason": "Tetanus spores enter through deep cuts/puncture wounds, germinate into vegetative bacteria, and release toxin causing continuous muscle contraction (p. 97)."
+  },
+  {
+    "id": "c9_science_ch3_q95",
+    "qNum": 95,
+    "question": "Which body structures are usually affected by diphtheria (Corynebacterium diphtheriae), and how soon after contact do symptoms appear?",
+    "options": [
+      "Motor neurons in legs; symptoms appear in 6 weeks",
+      "Tonsils, pharynx, larynx, and occasionally skin; symptoms appear in 2 to 5 days",
+      "Small intestine only; symptoms appear in 2 to 4 months",
+      "Bone marrow and joints; symptoms appear in 1 hour"
+    ],
+    "answerIndex": 1,
+    "reason": "Diphtheria affects the tonsils, pharynx, larynx, and occasionally skin, with symptoms appearing 2–5 days after exposure (p. 99)."
+  },
+  {
+    "id": "c9_science_ch3_q96",
+    "qNum": 96,
+    "question": "How is diphtheria prevented, and which medicines are used to treat a patient who develops it?",
+    "options": [
+      "Prevented by DPT immunization; treated with antibiotics (penicillin, erythromycin) plus antitoxin (IM or IV)",
+      "Prevented by BCG vaccine; treated with chloroquine",
+      "Prevented by oral drops; treated with mebendazole",
+      "No vaccine exists; treated only with tap water"
+    ],
+    "answerIndex": 0,
+    "reason": "Diphtheria is prevented by DPT vaccination and treated with penicillin/erythromycin plus antitoxin given IM or IV (p. 99)."
+  },
+  {
+    "id": "c9_science_ch3_q97",
+    "qNum": 97,
+    "question": "How is typhoid fever diagnosed, and how high does its sustained fever typically reach?",
+    "options": [
+      "Detected with a skin scraping; fever stays below 98°F",
+      "Detected with an ultrasound; fever lasts 2 hours",
+      "Detected with an ECG; fever is usually absent",
+      "Detected with a stool culture; sustained fever reaches 103°F–104°F"
+    ],
+    "answerIndex": 3,
+    "reason": "Typhoid is diagnosed by stool culture and typically causes a sustained fever of 103°F–104°F (pp. 99–100)."
+  },
+  {
+    "id": "c9_science_ch3_q98",
+    "qNum": 98,
+    "question": "Cholera is an acute diarrheal infection of the small intestine caused by which bacterium?",
+    "options": [
+      "Bordetella pertussis",
+      "Salmonella typhi",
+      "Vibrio cholerae",
+      "Clostridium tetani"
+    ],
+    "answerIndex": 2,
+    "reason": "Cholera is caused by Vibrio cholerae, which infects the small intestine and releases a water-secreting toxin (pp. 100, 125)."
+  },
+  {
+    "id": "c9_science_ch3_q99",
+    "qNum": 99,
+    "question": "Approximately how many cholera bacteria are required to infect a healthy adult, making person-to-person spread uncommon?",
+    "options": [
+      "About 10",
+      "About 100 million",
+      "About 1,000",
+      "About 50,000"
+    ],
+    "answerIndex": 1,
+    "reason": "It takes about 100 million cholera bacteria to infect a healthy adult, so significant food/water contamination is needed (p. 101)."
+  },
+  {
+    "id": "c9_science_ch3_q100",
+    "qNum": 100,
+    "question": "Which of the following is a classic set of symptoms of diphtheria?",
+    "options": [
+      "Bluish coloration of skin, bloody and watery nasal drainage, breathing problems, chills, cough, and painful swallowing",
+      "Intense itching around the anus at night",
+      "Cycles of chills, fever, and sweating every 48 hours",
+      "Painless watery diarrhea and vomiting with no fever"
+    ],
+    "answerIndex": 0,
+    "reason": "Diphtheria symptoms include bluish skin, bloody/watery nasal drainage, breathing trouble, chills, cough, and painful swallowing (p. 99)."
+  },
+  {
+    "id": "c9_science_ch3_q101",
+    "qNum": 101,
+    "question": "After entering through contaminated food or water, what damage can Salmonella typhi cause inside the wall of the small intestine?",
+    "options": [
+      "Formation of circular white fungal patches",
+      "Hardening of arteries due to cholesterol plaque",
+      "Destruction of motor neurons causing leg paralysis",
+      "Localized destruction leading to the formation of an ulcer that may bleed"
+    ],
+    "answerIndex": 3,
+    "reason": "Salmonella typhi crosses the small intestine wall and can multiply within it, forming localized ulcers that may bleed (p. 100)."
+  },
+  {
+    "id": "c9_science_ch3_q102",
+    "qNum": 102,
+    "question": "How does a special form of tetanus occur in newborn babies, and how is suspected tetanus treated?",
+    "options": [
+      "From drinking cold water; treated with ORS only",
+      "From mosquito bites; treated with chloroquine",
+      "From birth in a dirty environment using unsterilized instruments; treated with antitoxin and antibiotics",
+      "From breathing pollen; treated with antifungal ointment"
+    ],
+    "answerIndex": 2,
+    "reason": "Neonatal tetanus occurs in dirty deliveries with unsterilized instruments; suspected tetanus is treated with antitoxin and antibiotics (p. 98)."
+  },
+  {
+    "id": "c9_science_ch3_q103",
+    "qNum": 103,
+    "question": "Which clinical feature helps distinguish cholera from typhoid fever?",
+    "options": [
+      "Cholera never causes dehydration",
+      "Cholera causes severe painless watery diarrhea and vomiting, and fever is usually absent",
+      "Cholera only spreads through respiratory droplets",
+      "Cholera causes sustained 104°F fever with constipation"
+    ],
+    "answerIndex": 1,
+    "reason": "Cholera presents with severe, painless watery diarrhea and vomiting, while fever is usually absent (p. 101)."
+  },
+  {
+    "id": "c9_science_ch3_q104",
+    "qNum": 104,
+    "question": "Why should cholera outbreak control prioritize clean water, safe food, and sanitation over vaccination?",
+    "options": [
+      "Because vaccination is not very effective in managing cholera outbreaks, and patients need fluids (ORS) and antibiotics",
+      "Because ORS destroys the cholera vaccine",
+      "Because cholera is a genetic disorder",
+      "Because cholera bacteria live only in dry dust"
+    ],
+    "answerIndex": 0,
+    "reason": "Vaccination is not very effective in managing cholera outbreaks; hygiene, clean water/food, ORS, and antibiotics are key (p. 101)."
+  },
+  {
+    "id": "c9_science_ch3_q105",
+    "qNum": 105,
+    "question": "Which insect plays an important mechanical role in spreading cholera by carrying germs from faeces to uncovered food?",
+    "options": [
+      "Anopheles mosquito",
+      "Honeybee",
+      "Butterfly",
+      "Housefly"
+    ],
+    "answerIndex": 3,
+    "reason": "Houseflies play an important role in spreading cholera germs from faeces to uncovered food (p. 100)."
+  },
+  {
+    "id": "c9_science_ch3_q106",
+    "qNum": 106,
+    "question": "Which symptom of small pox infection appears first?",
+    "options": [
+      "Rash",
+      "Fever",
+      "Painful muscles",
+      "Bleeding from nose"
+    ],
+    "answerIndex": 1,
+    "reason": "Smallpox initially presents with fever, body aches, headache, chills, and backache; the rash appears 48–72 hours later (pp. 103, 130)."
+  },
+  {
+    "id": "c9_science_ch3_q107",
+    "qNum": 107,
+    "question": "Which of the following is NOT a symptom of polio?",
+    "options": [
+      "Runny nose",
+      "Paralysis",
+      "Breathing difficulty",
+      "Unable to walk"
+    ],
+    "answerIndex": 0,
+    "reason": "Polio causes fever, fatigue, headache, vomiting, neck stiffness, limb pain, paralysis, and breathing muscle immobilization — not a runny nose (pp. 105, 130)."
+  },
+  {
+    "id": "c9_science_ch3_q108",
+    "qNum": 108,
+    "question": "Paramyxovirus causes which one of the following disease?",
+    "options": [
+      "Typhoid",
+      "Measles",
+      "Polio",
+      "Small pox"
+    ],
+    "answerIndex": 1,
+    "reason": "Measles is caused by the measles virus, which is a paramyxovirus (pp. 106, 126, 130)."
+  },
+  {
+    "id": "c9_science_ch3_q109",
+    "qNum": 109,
+    "question": "Why is immunization through oral polio drops critically important for all children under 5 years of age?",
+    "options": [
+      "Because polio only affects adults over 40 years old",
+      "Because oral polio drops also cure malaria",
+      "Because polio is cured easily with a single antibiotic tablet",
+      "Because once polio damages motor neurons, its paralytic effects cannot be reversed"
+    ],
+    "answerIndex": 3,
+    "reason": "Once polio occurs and damages motor neurons, its effects cannot be reversed, making oral vaccine immunization vital (pp. 104–105)."
+  },
+  {
+    "id": "c9_science_ch3_q110",
+    "qNum": 110,
+    "question": "In 1898, which two scientists found the first clue to viruses by showing that foot-and-mouth disease in livestock was caused by a particle smaller than any bacterium?",
+    "options": [
+      "Louis Pasteur and Robert Koch",
+      "Charles Laveran and Ronald Ross",
+      "Friedrich Loeffler and Paul Frosch",
+      "Jonas Salk and Horace Walpole"
+    ],
+    "answerIndex": 2,
+    "reason": "In 1898, Friedrich Loeffler and Paul Frosch discovered that foot-and-mouth disease was caused by an infectious particle smaller than bacteria (p. 102)."
+  },
+  {
+    "id": "c9_science_ch3_q111",
+    "qNum": 111,
+    "question": "Smallpox is caused by the variola virus (genus Orthopoxvirus). On what date did the last documented naturally occurring case occur, and in what year did WHO declare it eradicated?",
+    "options": [
+      "Last natural case: May 8, 1955; declared eradicated: 1960",
+      "Last natural case: October 26, 1977; declared eradicated: 1980",
+      "Last natural case: January 1, 1988; declared eradicated: 2010",
+      "Last natural case: July 4, 1898; declared eradicated: 1900"
+    ],
+    "answerIndex": 1,
+    "reason": "No naturally occurring smallpox case has occurred since October 26, 1977, and WHO declared smallpox eradicated in 1980 (p. 102)."
+  },
+  {
+    "id": "c9_science_ch3_q112",
+    "qNum": 112,
+    "question": "Who created the polio vaccine that became widely available in 1955?",
+    "options": [
+      "Jonas Salk",
+      "Ronald Ross",
+      "Charles Laveran",
+      "Friedrich Loeffler"
+    ],
+    "answerIndex": 0,
+    "reason": "The polio vaccination created by Jonas Salk became widely available in 1955 (p. 104)."
+  },
+  {
+    "id": "c9_science_ch3_q113",
+    "qNum": 113,
+    "question": "In polio infections, approximately what proportion of infections leads to irreversible paralysis, and what percentage of paralysed patients die when breathing muscles are immobilized?",
+    "options": [
+      "50 in 200 infections lead to paralysis; 50% die",
+      "1 in 2 infections leads to paralysis; 90% die",
+      "1 in 10,000 infections leads to paralysis; 0% die",
+      "1 in 200 infections leads to irreversible paralysis; 5% to 10% of paralysed patients die"
+    ],
+    "answerIndex": 3,
+    "reason": "One in 200 polio infections leads to irreversible paralysis (usually legs), and 5%–10% of paralysed patients die from breathing-muscle immobilization (p. 105)."
+  },
+  {
+    "id": "c9_science_ch3_q114",
+    "qNum": 114,
+    "question": "What type of fever is characteristic of measles, and what temperature does it often exceed?",
+    "options": [
+      "No fever at all during the entire illness",
+      "A sudden drop in temperature below 95°F",
+      "Stepwise fever progressively getting higher, often exceeding 103°F (39.4°C)",
+      "Fever occurring only once every three days"
+    ],
+    "answerIndex": 2,
+    "reason": "Measles causes a stepwise fever that progressively rises, often exceeding 103°F (39.4°C) (p. 106)."
+  },
+  {
+    "id": "c9_science_ch3_q115",
+    "qNum": 115,
+    "question": "After exposure to smallpox, how long can vaccination still be administered to reduce the severity of the illness, and how long is an infected person isolated?",
+    "options": [
+      "Vaccination is useless after exposure; isolation for 2 days",
+      "Vaccination up to 4 or 5 days after exposure; isolation for 17 days or until scabs fall off",
+      "Vaccination up to 3 weeks after exposure; isolation for 5 days",
+      "Vaccination up to 6 months after exposure; isolation for 1 day"
+    ],
+    "answerIndex": 1,
+    "reason": "Smallpox vaccination works up to 4–5 days post-exposure, and infected persons are isolated for 17 days or until scabs fall off (p. 103)."
+  },
+  {
+    "id": "c9_science_ch3_q116",
+    "qNum": 116,
+    "question": "How does the polio virus enter the body, and which specific nerve cells does it damage to cause paralysis?",
+    "options": [
+      "Enters through the mouth, crosses the gut into blood, and damages motor neurons attached to muscles",
+      "Enters through shared razors and destroys white blood cells",
+      "Enters through deep cuts and destroys red blood cells",
+      "Enters through mosquito bites and damages liver cells"
+    ],
+    "answerIndex": 0,
+    "reason": "Polio virus enters through the mouth, crosses the gut into the bloodstream, and damages motor neurons causing paralysis (p. 104)."
+  },
+  {
+    "id": "c9_science_ch3_q117",
+    "qNum": 117,
+    "question": "How does measles spread, and how long does it usually take to settle by itself if left untreated?",
+    "options": [
+      "Spreads through mosquito bites; settles in 2 days",
+      "Spreads through soil eggs; settles in 6 months",
+      "Spreads through unsterilized needles; never settles",
+      "Spreads through respiratory droplets; settles in about 2 weeks (though complications may occur)"
+    ],
+    "answerIndex": 3,
+    "reason": "Measles spreads via respiratory droplets and settles in about 2 weeks if untreated, though complications may occur (p. 106)."
+  },
+  {
+    "id": "c9_science_ch3_q118",
+    "qNum": 118,
+    "question": "According to the WHO Polio Eradication Programme launched in 1988, how many countries remained polio-endemic by 2010 (down from more than 125)?",
+    "options": [
+      "Twenty countries across Europe",
+      "Zero countries worldwide",
+      "Four countries: Afghanistan, India, Nigeria, and Pakistan",
+      "Two countries: Brazil and Japan"
+    ],
+    "answerIndex": 2,
+    "reason": "By 2010, only four countries (Afghanistan, India, Nigeria, and Pakistan) remained polio-endemic, down from >125 in 1988 (p. 105)."
+  },
+  {
+    "id": "c9_science_ch3_q119",
+    "qNum": 119,
+    "question": "In major types of smallpox, how long after infection do initial symptoms appear, and when does the rash appear?",
+    "options": [
+      "Initial symptoms in 30–60 days; rash appears immediately",
+      "Initial symptoms in 7–17 days; rash appears 48–72 hours after initial symptoms",
+      "Initial symptoms in 1 hour; rash appears after 2 months",
+      "Initial symptoms in 2–5 days; no rash appears"
+    ],
+    "answerIndex": 1,
+    "reason": "Smallpox symptoms take 7–17 days to appear, and the rash appears 48–72 hours after initial symptoms (p. 103)."
+  },
+  {
+    "id": "c9_science_ch3_q120",
+    "qNum": 120,
+    "question": "Which organisms are viruses capable of infecting?",
+    "options": [
+      "Animals, plants, and even bacteria",
+      "Only human red blood cells",
+      "Only fungi and algae",
+      "Only mammals and birds"
+    ],
+    "answerIndex": 0,
+    "reason": "Viruses are capable of infecting animals, plants, and even bacteria (p. 102)."
+  },
+  {
+    "id": "c9_science_ch3_q121",
+    "qNum": 121,
+    "question": "Which organ does hepatitis affect?",
+    "options": [
+      "Heart",
+      "Brain",
+      "Liver",
+      "Kidneys"
+    ],
+    "answerIndex": 2,
+    "reason": "Hepatitis is a viral disease that damages the liver and its functioning (pp. 107, 130)."
+  },
+  {
+    "id": "c9_science_ch3_q122",
+    "qNum": 122,
+    "question": "HIV is transmitted when the _______________________ of an infected person comes into contact with the blood or mucous membrane of a healthy person.",
+    "options": [
+      "clothing or skin",
+      "blood or other body fluids",
+      "drugs or alcohol",
+      "blood or hair"
+    ],
+    "answerIndex": 1,
+    "reason": "HIV spreads when blood or other body fluids of an infected person enter a healthy person (pp. 108, 130)."
+  },
+  {
+    "id": "c9_science_ch3_q123",
+    "qNum": 123,
+    "question": "HIV is ___________________.",
+    "options": [
+      "a virus that attacks the immune system",
+      "a sexually transmitted virus",
+      "the virus that causes AIDS",
+      "all of the above"
+    ],
+    "answerIndex": 3,
+    "reason": "HIV attacks the immune system (WBCs), can be sexually transmitted, and causes AIDS (pp. 108, 131)."
+  },
+  {
+    "id": "c9_science_ch3_q124",
+    "qNum": 124,
+    "question": "Drug abusers are at risk for HIV infection_____________________.",
+    "options": [
+      "only when they inject drugs",
+      "because drugs can affect the way people make decisions",
+      "when they share drug injection equipment",
+      "both B and C"
+    ],
+    "answerIndex": 3,
+    "reason": "Drug abusers face HIV risk both because drugs impair judgment/decisions and when sharing injection needles (pp. 79, 108, 131)."
+  },
+  {
+    "id": "c9_science_ch3_q125",
+    "qNum": 125,
+    "question": "Dengue fever has caused numerous deaths in various parts of Pakistan. Which type of disease-control study does investigating dengue mortality statistics represent?",
+    "options": [
+      "Testing blood clotting times in haemophilia",
+      "Measuring the boiling point of alcohol",
+      "Comparing copper and aluminum cables",
+      "Analyzing local and national statistics, spread factors, and precautionary measures for a germ-spread disease"
+    ],
+    "answerIndex": 3,
+    "reason": "Investigating dengue deaths in Pakistan examines spread factors and precautionary measures using disease statistics (pp. 70, 107)."
+  },
+  {
+    "id": "c9_science_ch3_q126",
+    "qNum": 126,
+    "question": "Among hepatitis A, B, and C viruses, which is less dangerous and which two are more dangerous?",
+    "options": [
+      "Hepatitis C is less dangerous; Hepatitis A and B are more dangerous",
+      "Hepatitis B is harmless; only Hepatitis A is fatal",
+      "Hepatitis A is less dangerous; Hepatitis B and C are more dangerous",
+      "All three have identical mild effects"
+    ],
+    "answerIndex": 2,
+    "reason": "Hepatitis A is less dangerous, whereas Hepatitis B and C are more dangerous infections (p. 107)."
+  },
+  {
+    "id": "c9_science_ch3_q127",
+    "qNum": 127,
+    "question": "For which hepatitis virus(es) are vaccines available, and for which is there NO vaccine?",
+    "options": [
+      "Vaccines are available for all three (A, B, and C) No vaccine exists for any hepatitis virus",
+      "Vaccines are available for Hepatitis A and B; there is NO vaccine for Hepatitis C",
+      "No vaccine exists for any hepatitis virus",
+      "Vaccines are available for Hepatitis B and C; none for A"
+    ],
+    "answerIndex": 1,
+    "reason": "Vaccines are available against Hepatitis A and B, while there is no vaccine for Hepatitis C (p. 107)."
+  },
+  {
+    "id": "c9_science_ch3_q128",
+    "qNum": 128,
+    "question": "In which year was AIDS first described, and in which year was HIV identified as its causative agent?",
+    "options": [
+      "AIDS first described in 1981; HIV identified in 1983",
+      "AIDS first described in 1898; HIV identified in 1900",
+      "AIDS first described in 1955; HIV identified in 1960",
+      "AIDS first described in 1977; HIV identified in 1980"
+    ],
+    "answerIndex": 0,
+    "reason": "AIDS was first described in 1981 and HIV was identified as the causative agent in 1983 (p. 108)."
+  },
+  {
+    "id": "c9_science_ch3_q129",
+    "qNum": 129,
+    "question": "How does HIV weaken the human body so severely that even a mild infection can cause death?",
+    "options": [
+      "It blocks the small intestine with roundworms",
+      "It hardens coronary arteries with cholesterol",
+      "It stops bone marrow from making calcium",
+      "It destroys the body's defense (immune) system by damaging white blood cells"
+    ],
+    "answerIndex": 3,
+    "reason": "HIV destroys the body's defense system by damaging white blood cells so even a mild infection can be fatal (p. 108)."
+  },
+  {
+    "id": "c9_science_ch3_q130",
+    "qNum": 130,
+    "question": "Which statement about the cure and prevention of AIDS is accurate?",
+    "options": [
+      "AIDS is prevented by the BCG vaccine at birth",
+      "AIDS spreads easily through sharing food utensils",
+      "There is no cure for AIDS yet, but it can be prevented using disposable syringes, new razors, and HIV-tested blood",
+      "AIDS is cured with a 5-day course of penicillin"
+    ],
+    "answerIndex": 2,
+    "reason": "There is no cure for AIDS as yet; prevention relies on disposable syringes, new razors, and HIV-screened blood (p. 109)."
+  },
+  {
+    "id": "c9_science_ch3_q131",
+    "qNum": 131,
+    "question": "Which set of signs and symptoms is characteristic of a patient suffering from hepatitis?",
+    "options": [
+      "Joint swelling from internal bleeding",
+      "Loss of appetite, jaundice, dark urine, and pale stools",
+      "Severe muscle spasms and lockjaw",
+      "Stepwise fever and whole-body measles rash"
+    ],
+    "answerIndex": 1,
+    "reason": "A hepatitis patient loses appetite and develops jaundice, dark urine, and pale stools (p. 107)."
+  },
+  {
+    "id": "c9_science_ch3_q132",
+    "qNum": 132,
+    "question": "What is the mainstay of prevention against Hepatitis B and C infections?",
+    "options": [
+      "Use of screened blood products, disposable syringes, and avoiding dangerous sexual practices",
+      "Drinking unboiled milk and sharing razors",
+      "Taking chloroquine before meals",
+      "Isolating patients for 5 days on erythromycin"
+    ],
+    "answerIndex": 0,
+    "reason": "Screened blood products, disposable syringes, and avoiding dangerous sexual practices are the mainstay of preventing Hepatitis B and C (p. 107)."
+  },
+  {
+    "id": "c9_science_ch3_q133",
+    "qNum": 133,
+    "question": "What do the acronyms AIDS and HIV stand for?",
+    "options": [
+      "Active immune defense system and Hepatitis infection virus",
+      "Acquired inherited disorder syndrome and Haemoglobin iron virus",
+      "Acute intestinal diarrhea syndrome and Human influenza virus",
+      "Acquired immunodeficiency syndrome and Human immunodeficiency virus"
+    ],
+    "answerIndex": 3,
+    "reason": "AIDS = Acquired immunodeficiency syndrome; HIV = Human immunodeficiency virus (pp. 108, 126)."
+  },
+  {
+    "id": "c9_science_ch3_q134",
+    "qNum": 134,
+    "question": "Which of the following practices directly reduces the risk of both HIV and Hepatitis B/C transmission?",
+    "options": [
+      "Eating only processed foods",
+      "Sharing needles after rinsing with tap water",
+      "Using new razors, disposable syringes, and screened blood products",
+      "Avoiding all vaccinations"
+    ],
+    "answerIndex": 2,
+    "reason": "Both HIV and Hepatitis B/C are prevented by disposable syringes, new razors, and screened blood (pp. 107–109)."
+  },
+  {
+    "id": "c9_science_ch3_q135",
+    "qNum": 135,
+    "question": "Which routes allow hepatitis viruses to enter the human body?",
+    "options": [
+      "Only through inhaling dust in soil",
+      "Contaminated water, food, blood products, razors, needles, and close personal contact",
+      "Only through deep cuts from rusty nails",
+      "Exclusively through dog saliva"
+    ],
+    "answerIndex": 1,
+    "reason": "Hepatitis viruses enter via contaminated water, food, blood products, razors, needles, and close personal contact (p. 107)."
+  },
+  {
+    "id": "c9_science_ch3_q136",
+    "qNum": 136,
+    "question": "Which causative agents, affected body parts, and treatments correctly match ringworm?",
+    "options": [
+      "Dermatophytes; infect skin, hair, and nails (circular white area); treated with antifungal tablets and ointments",
+      "Salmonella typhi; infects small intestine; treated with ORS",
+      "Variola virus; causes body sores; prevented by BCG vaccine",
+      "Plasmodium; infects red blood cells; treated with chloroquine"
+    ],
+    "answerIndex": 0,
+    "reason": "Ringworm is caused by dermatophytes infecting skin, hair, and nails, and is treated with antifungal tablets and ointments (pp. 110–111)."
+  },
+  {
+    "id": "c9_science_ch3_q137",
+    "qNum": 137,
+    "question": "Organisms in Kingdom Fungi are usually regarded as saprophytes and, along with bacteria, play what essential ecological role?",
+    "options": [
+      "Parasitic viruses infecting lungs",
+      "Producers making glucose by photosynthesis",
+      "Primary carnivores hunting herbivores",
+      "Decomposers breaking down complex organic matter into simple organic materials"
+    ],
+    "answerIndex": 3,
+    "reason": "Fungi are saprophytes that extract nutrition from decaying organic matter and act with bacteria as decomposers (p. 109)."
+  },
+  {
+    "id": "c9_science_ch3_q138",
+    "qNum": 138,
+    "question": "Which three diseases are listed as common fungal diseases in humans?",
+    "options": [
+      "Malaria, ascariasis, and threadworm",
+      "Diphtheria, tetanus, and pertussis",
+      "Ringworm, athlete's foot, and histoplasmosis",
+      "Smallpox, measles, and polio"
+    ],
+    "answerIndex": 2,
+    "reason": "Common fungal diseases in humans include ringworm, athlete's foot, and histoplasmosis (p. 109)."
+  },
+  {
+    "id": "c9_science_ch3_q139",
+    "qNum": 139,
+    "question": "The causative agents of ringworm are collectively known as:",
+    "options": [
+      "Erythrocytes",
+      "Dermatophytes",
+      "Nematodes",
+      "Paramyxoviruses"
+    ],
+    "answerIndex": 1,
+    "reason": "The causative agents of ringworm are collectively known as dermatophytes (pp. 110, 126)."
+  },
+  {
+    "id": "c9_science_ch3_q140",
+    "qNum": 140,
+    "question": "Malaria is an infectious disease caused by which parasite, and which blood cells does it infect?",
+    "options": [
+      "Plasmodium; infects red blood cells",
+      "Dermatophytes; infect plasma",
+      "Enterobius vermicularis; infects white blood cells",
+      "Bordetella pertussis; infects platelets"
+    ],
+    "answerIndex": 0,
+    "reason": "Malaria is caused by the parasite Plasmodium, which infects red blood cells (pp. 111, 126)."
+  },
+  {
+    "id": "c9_science_ch3_q141",
+    "qNum": 141,
+    "question": "Which two hosts are involved in the life cycle of the malaria parasite Plasmodium?",
+    "options": [
+      "Humans and houseflies",
+      "Dogs and ticks",
+      "Cattle and roundworms",
+      "Humans and Anopheles mosquitoes"
+    ],
+    "answerIndex": 3,
+    "reason": "The life cycle of Plasmodium involves two hosts: humans and Anopheles mosquitoes (p. 113)."
+  },
+  {
+    "id": "c9_science_ch3_q142",
+    "qNum": 142,
+    "question": "Which medicine is the drug of choice for all malarial parasites except chloroquine-resistant Plasmodium strains?",
+    "options": [
+      "Penicillin",
+      "Erythromycin",
+      "Chloroquine phosphate (Aralen)",
+      "Mebendazole"
+    ],
+    "answerIndex": 2,
+    "reason": "Chloroquine phosphate (Aralen) is the drug of choice for malaria except chloroquine-resistant strains (p. 112)."
+  },
+  {
+    "id": "c9_science_ch3_q143",
+    "qNum": 143,
+    "question": "Who first identified malaria parasites in human blood in 1880, and who discovered that mosquitoes transmitted malaria?",
+    "options": [
+      "R. Ross (1740) identified the parasite; C. Laveran named 'mal aria'",
+      "Laveran (1880) identified the parasite; R. Ross discovered mosquito transmission",
+      "H. Walpole (1880) identified the parasite; J. Salk discovered mosquito transmission",
+      "F. Loeffler (1880) identified the parasite; P. Frosch discovered mosquito transmission"
+    ],
+    "answerIndex": 1,
+    "reason": "C. Laveran identified malaria parasites in 1880 and R. Ross discovered mosquito transmission (p. 112; year 1889 vs. 1897 logged )."
+  },
+  {
+    "id": "c9_science_ch3_q144",
+    "qNum": 144,
+    "question": "Approximately how many countries have malaria, and what percentage of the world population is at risk of contracting it?",
+    "options": [
+      "About 100 countries; approximately 40% of the world population",
+      "About 4 countries; approximately 1% of the world population",
+      "About 10 countries; approximately 5% of the world population",
+      "All 200 countries; approximately 95% of the world population"
+    ],
+    "answerIndex": 0,
+    "reason": "Malaria occurs in about 100 countries, putting approximately 40% of the world population at risk (p. 111)."
+  },
+  {
+    "id": "c9_science_ch3_q145",
+    "qNum": 145,
+    "question": "Which set of preventive measures reduces the risk of contracting malaria?",
+    "options": [
+      "Avoiding common swimming pools and towels",
+      "Taking a daily bath with tap water",
+      "Receiving the annual malaria vaccine",
+      "Avoiding malaria-endemic areas, using mosquito repellents, covering exposed skin, and sleeping under mosquito nets"
+    ],
+    "answerIndex": 3,
+    "reason": "There is no malaria vaccine (per text); prevention uses repellents, covering skin, mosquito nets, and prescribed travel meds (p. 112)."
+  },
+  {
+    "id": "c9_science_ch3_q146",
+    "qNum": 146,
+    "question": "Besides causing diseases in some species, what two major benefits do fungi provide to humans?",
+    "options": [
+      "They eliminate all mosquitoes from swamps",
+      "They produce red blood cells and insulin naturally",
+      "Some are edible (e.g., mushrooms) and some are a great source for producing antibiotics",
+      "They manufacture plastics and glass"
+    ],
+    "answerIndex": 2,
+    "reason": "Some fungi are edible (e.g., mushrooms) and some are a great source for producing antibiotics (pp. 109, 126)."
+  },
+  {
+    "id": "c9_science_ch3_q147",
+    "qNum": 147,
+    "question": "How does ringworm commonly spread in a community, and how is it prevented?",
+    "options": [
+      "By airborne coughing droplets; prevented by BCG vaccine",
+      "By direct contact, common showers/pools, or sharing towels/sportswear; prevented by avoiding poorly managed pools and using personal towels/ sportswear",
+      "By Anopheles mosquitoes; prevented by mosquito nets",
+      "By unboiled milk; prevented by pasteurization"
+    ],
+    "answerIndex": 1,
+    "reason": "Ringworm spreads via direct contact, shared showers/pools, towels, or sportswear, and is prevented by personal hygiene items (pp. 110–111)."
+  },
+  {
+    "id": "c9_science_ch3_q148",
+    "qNum": 148,
+    "question": "Parasites range in size from microscopic one-celled organisms called _________ to _________ visible to the naked eye.",
+    "options": [
+      "Protozoa; worms",
+      "Platelets; erythrocytes",
+      "Mushrooms; spores",
+      "Bacteria; viruses"
+    ],
+    "answerIndex": 0,
+    "reason": "Parasites range in size from tiny one-celled protozoa to worms visible with the naked eye (p. 111)."
+  },
+  {
+    "id": "c9_science_ch3_q149",
+    "qNum": 149,
+    "question": "The Italian phrase 'mal aria' literally means 'bad air' and was first used in English in 1740 by whom?",
+    "options": [
+      "J. Salk",
+      "Laveran",
+      "R. Ross",
+      "H. Walpole"
+    ],
+    "answerIndex": 3,
+    "reason": "'Mal aria' (bad air in Italian) was first used in English in 1740 by H. Walpole and shortened to 'malaria' in the 20th century (p. 112)."
+  },
+  {
+    "id": "c9_science_ch3_q150",
+    "qNum": 150,
+    "question": "What repeating clinical pattern is typical of malaria?",
+    "options": [
+      "Continuous muscle contraction of the jaw and chest",
+      "A painless watery diarrhea with zero fever",
+      "Cycles of chills, fever, and sweating that repeat every one, two, or three days",
+      "A dry cough ending in a whooping sound"
+    ],
+    "answerIndex": 2,
+    "reason": "Malaria is characterized by cycles of chills, fever, pain, and sweating repeating every 1, 2, or 3 days (p. 111)."
+  },
+  {
+    "id": "c9_science_ch3_q151",
+    "qNum": 151,
+    "question": "What is the scientific name of the threadworm (also called pinworm or seatworm), the most commonly encountered human host-specific nematode?",
+    "options": [
+      "Plasmodium vivax",
+      "Enterobius vermicularis",
+      "Salmonella typhi",
+      "Ascaris lumbricoides"
+    ],
+    "answerIndex": 1,
+    "reason": "Enterobius vermicularis is the threadworm, pinworm, or seatworm — the most common human host-specific nematode (p. 113)."
+  },
+  {
+    "id": "c9_science_ch3_q152",
+    "qNum": 152,
+    "question": "What is the most characteristic sign of a threadworm infestation, and when does it usually occur?",
+    "options": [
+      "An intense itchy feeling around the anus, usually at night or early in the morning",
+      "High fever of 104°F lasting two weeks",
+      "Jaundice with dark urine at midday",
+      "Swollen bleeding gums after brushing"
+    ],
+    "answerIndex": 0,
+    "reason": "Common signs of threadworm include an intense itchy feeling around the anus at night or early morning (p. 114)."
+  },
+  {
+    "id": "c9_science_ch3_q153",
+    "qNum": 153,
+    "question": "Which two medicines are used to treat threadworm (with their minimum ages), and after how much time is a second dose sometimes needed?",
+    "options": [
+      "Chloroquine (over 5 years) and penicillin (over 1 year); second dose after 6 months",
+      "Erythromycin (over 2 years) and BCG (at birth); second dose after 1 day",
+      "Aspirin (over 10 years) and ORS (all ages); second dose after 2 hours",
+      "Mebendazole (over 6 months) and piperazine (over 3 months); second dose after 2 weeks if needed"
+    ],
+    "answerIndex": 3,
+    "reason": "Mebendazole (>6 months) or piperazine (>3 months) kills gut worms; a second dose 2 weeks later may be needed (pp. 114–115)."
+  },
+  {
+    "id": "c9_science_ch3_q154",
+    "qNum": 154,
+    "question": "Ascariasis is the most common human worm infection worldwide. Which parasitic roundworm causes it, and why is it prevalent in developing countries?",
+    "options": [
+      "Vibrio cholerae; mosquito bites in swamps",
+      "Clostridium tetani; unsterilized surgical blades",
+      "Ascaris lumbricoides; poor sanitary conditions leading to contamination of food, drink, or soil with eggs",
+      "Enterobius vermicularis; airborne coughing in schools"
+    ],
+    "answerIndex": 2,
+    "reason": "Ascariasis is caused by ingesting Ascaris lumbricoides eggs from soil/faeces, common where sanitary conditions are poor (p. 115)."
+  },
+  {
+    "id": "c9_science_ch3_q155",
+    "qNum": 155,
+    "question": "What is the definition of first aid?",
+    "options": [
+      "Routine annual vaccination at a clinic",
+      "Immediate help given at the place of accident until the patient is taken to the hospital",
+      "Major surgery performed inside an operating theatre",
+      "Long-term chemotherapy for cancer patients"
+    ],
+    "answerIndex": 1,
+    "reason": "First aid is immediate help given at the place of accident until definitive medical treatment at a hospital (pp. 117, 126)."
+  },
+  {
+    "id": "c9_science_ch3_q156",
+    "qNum": 156,
+    "question": "Why is a dog bite or scratch dangerous, and what immediate first aid should be applied if the wound bleeds?",
+    "options": [
+      "Saliva may contain rabies viruses; apply a pressure bandage until bleeding stops and cover with clean cotton or cloth",
+      "Saliva contains malaria parasites; suck the blood out immediately",
+      "Saliva contains tetanus spores only; pour boiling water on the wound",
+      "Dog bites are harmless and require no cleaning or covering"
+    ],
+    "answerIndex": 0,
+    "reason": "Dog saliva may carry rabies viruses; apply a pressure bandage until bleeding stops and cover with clean cotton/ cloth (p. 117)."
+  },
+  {
+    "id": "c9_science_ch3_q157",
+    "qNum": 157,
+    "question": "What are the immediate first-aid steps when part of the body is burnt?",
+    "options": [
+      "Tie a tight tourniquet above the burn and let it bleed",
+      "Keep burnt clothes pressed tightly against the wound",
+      "Rub butter and salt tightly over the burnt skin",
+      "Immediately remove clothes from the burnt part, run tap water over the burnt area, and rush severe cases to hospital"
+    ],
+    "answerIndex": 3,
+    "reason": "For burns: immediately remove clothes from the burnt part, run tap water over it, and rush severe injuries to hospital (p. 117)."
+  },
+  {
+    "id": "c9_science_ch3_q158",
+    "qNum": 158,
+    "question": "During mouth-to-mouth artificial respiration, how often should breaths be repeated for adults versus children?",
+    "options": [
+      "Every 60 seconds for both adults and children",
+      "Every 30 seconds for adults, and every 15 seconds for children",
+      "Every 5 seconds for adults, and every 3 seconds for children",
+      "Every 1 second for adults, and every 10 seconds for children"
+    ],
+    "answerIndex": 2,
+    "reason": "Artificial respiration breaths are repeated every 5 seconds for adults and every 3 seconds for children (p. 118)."
+  },
+  {
+    "id": "c9_science_ch3_q159",
+    "qNum": 159,
+    "question": "Which action must be strictly AVOIDED during snake-bite first aid because it may be fatal to the rescuer?",
+    "options": [
+      "Washing the wound with water",
+      "Sucking the patient's blood from the injury",
+      "Laying the patient down and restricting movement",
+      "Taking the patient to hospital as soon as possible"
+    ],
+    "answerIndex": 1,
+    "reason": "In snake-bite first aid, avoid sucking the patient's blood from the injury because it may be fatal for the rescuer (p. 119)."
+  },
+  {
+    "id": "c9_science_ch3_q160",
+    "qNum": 160,
+    "question": "How large can an adult female threadworm grow, and what do adult threadworms resemble?",
+    "options": [
+      "Up to 1.5 cm in length (larger than the male), resembling fine pieces of white cotton",
+      "Up to 0.01 mm, visible only under an electron microscope",
+      "Up to 1 meter in length, resembling green leaves",
+      "Up to 15 cm in length, resembling dark red ribbons"
+    ],
+    "answerIndex": 0,
+    "reason": "Adult threadworms resemble fine pieces of white cotton, and the female is larger than the male, growing up to 1.5 cm (p. 113)."
+  },
+  {
+    "id": "c9_science_ch3_q161",
+    "qNum": 161,
+    "question": "Why are hygiene measures essential alongside medication for threadworm?",
+    "options": [
+      "Medication kills only female mosquitoes",
+      "Medication only works if taken with unboiled milk",
+      "Threadworm eggs survive for 10 years inside red blood cells",
+      "Medication kills gut worms but not the eggs around the anus, which can survive up to 2 weeks outside the body"
+    ],
+    "answerIndex": 3,
+    "reason": "Medication kills gut worms but not eggs, which survive up to 2 weeks on underwear, bedding, and dust (p. 115)."
+  },
+  {
+    "id": "c9_science_ch3_q162",
+    "qNum": 162,
+    "question": "Why are children more likely than adults to develop gastrointestinal symptoms in ascariasis?",
+    "options": [
+      "Because children lack stomach acid completely",
+      "Because adult intestines are immune to all parasites",
+      "Because children have smaller intestines and are at greater risk of developing intestinal obstruction",
+      "Because Ascaris eggs only hatch in milk"
+    ],
+    "answerIndex": 2,
+    "reason": "Children have smaller intestines and are at greater risk of intestinal obstruction from Ascaris worms (p. 116)."
+  },
+  {
+    "id": "c9_science_ch3_q163",
+    "qNum": 163,
+    "question": "After starting oral antiparasitic treatment for ascariasis, when do symptoms usually disappear, and when may the stool be re-examined?",
+    "options": [
+      "Symptoms disappear after 2 months; stool is never re-examined",
+      "Symptoms usually disappear within 1 week; stool may be re-examined about 3 weeks after treatment",
+      "Symptoms never disappear; surgery is always required",
+      "Symptoms disappear in 1 hour; stool is re-examined after 6 months"
+    ],
+    "answerIndex": 1,
+    "reason": "Ascariasis symptoms usually clear within 1 week of treatment, and stool may be re-examined about 3 weeks later (p. 116)."
+  },
+  {
+    "id": "c9_science_ch3_q164",
+    "qNum": 164,
+    "question": "During artificial respiration, if you cannot get air into the victim's lungs and suspect foreign matter in the airway, what should you do?",
+    "options": [
+      "Retilt the head, place the victim on their back, straddle their thighs, perform 6–10 abdominal thrusts, clear the mouth, and resume",
+      "Apply a pressure bandage over the victim's nose",
+      "Pour cold water into the victim's mouth",
+      "Leave the victim standing upright for 10 minutes"
+    ],
+    "answerIndex": 0,
+    "reason": "If airway blockage is suspected: retilt head, place on back, straddle thighs, give 6–10 abdominal thrusts, clear mouth, and resume (p. 118)."
+  },
+  {
+    "id": "c9_science_ch3_q165",
+    "qNum": 165,
+    "question": "In snake-bite first aid, what is the first measure listed to keep the poison from moving further, and why is movement restricted?",
+    "options": [
+      "Make the patient run rapidly to sweat out the venom",
+      "Freeze the entire limb in ice for 3 hours",
+      "Give the patient heavy meals before visiting hospital",
+      "Tie up the bitten arm or leg tightly with cloth, wash the wound, lay the patient down, restrict movement, let wound bleed, and rush to hospital"
+    ],
+    "answerIndex": 3,
+    "reason": "Snake-bite first aid lists tying the bitten limb tightly with cloth, washing, laying still, not sucking blood, letting bleed, and rushing to hospital (p. 119)."
+  },
+  {
+    "id": "c9_science_ch3_q166",
+    "qNum": 166,
+    "question": "In primitive medicine, what device was used to arrest haemorrhage by forcibly compressing a blood vessel (such as a bandage tightened by twisting)?",
+    "options": [
+      "Thermometer",
+      "Microscope",
+      "Tourniquet",
+      "Stethoscope"
+    ],
+    "answerIndex": 2,
+    "reason": "Primitive haemorrhage was controlled by pressure, a tourniquet (device compressing a blood vessel), and plant substances (p. 120)."
+  },
+  {
+    "id": "c9_science_ch3_q167",
+    "qNum": 167,
+    "question": "Long before the colonial period in Africa, some tribes protected against smallpox by inserting fluid from smallpox blisters under the skin. What is this practice called?",
+    "options": [
+      "Homogenization",
+      "Variolation",
+      "Uroscopy",
+      "Amputation"
+    ],
+    "answerIndex": 1,
+    "reason": "Variolation (inserting fluid from smallpox blisters under the skin) produced a mild case conferring protection (p. 121)."
+  },
+  {
+    "id": "c9_science_ch3_q168",
+    "qNum": 168,
+    "question": "The ancient Greeks attributed all disease to disorders of bodily fluids called:",
+    "options": [
+      "Humors",
+      "Antibodies",
+      "Enzymes",
+      "Hormones"
+    ],
+    "answerIndex": 0,
+    "reason": "The ancient Greeks attributed all disease to disorders of bodily fluids called humors (p. 121)."
+  },
+  {
+    "id": "c9_science_ch3_q169",
+    "qNum": 169,
+    "question": "What diagnostic practice did doctors routinely perform during the late medieval period, and when did the clinical laboratory become a standard fixture of medicine?",
+    "options": [
+      "ECG testing during late medieval period; clinical lab in 1800",
+      "Ultrasound during late medieval period; clinical lab in 1980",
+      "MRI scanning during late medieval period; clinical lab in 1740",
+      "Uroscopy during late medieval period; clinical laboratory at the beginning of the 20th century"
+    ],
+    "answerIndex": 3,
+    "reason": "Late medieval doctors routinely performed uroscopy, while the clinical laboratory became standard at the beginning of the 20th century (pp. 121–122)."
+  },
+  {
+    "id": "c9_science_ch3_q170",
+    "qNum": 170,
+    "question": "Which diagnostic imaging test uses special X-rays and a computer to produce cross-sectional images of the body?",
+    "options": [
+      "Ultrasound",
+      "MRI scan",
+      "CT or CAT scan",
+      "Electrocardiogram (ECG)"
+    ],
+    "answerIndex": 2,
+    "reason": "CT or CAT scans are special X-ray tests producing cross-sectional body images using X-rays and a computer (p. 122)."
+  },
+  {
+    "id": "c9_science_ch3_q171",
+    "qNum": 171,
+    "question": "An MRI (magnetic resonance imaging) scan produces highly detailed images capable of detecting tiny structural changes by using:",
+    "options": [
+      "X-rays and photographic film",
+      "Magnetism, radio waves, and a computer",
+      "High-frequency sound wave echoes",
+      "Electric probes placed on the chest"
+    ],
+    "answerIndex": 1,
+    "reason": "MRI uses magnetism, radio waves, and a computer to produce detailed images detecting tiny structural changes (p. 122)."
+  },
+  {
+    "id": "c9_science_ch3_q172",
+    "qNum": 172,
+    "question": "Which diagnostic tool is routinely used to assess the electrical and muscular functions (rate, rhythm, and conduction patterns) of the heart?",
+    "options": [
+      "Electrocardiogram (ECG or EKG)",
+      "Ultrasound",
+      "Uroscopy",
+      "CT scan"
+    ],
+    "answerIndex": 0,
+    "reason": "The electrocardiogram (ECG or EKG) assesses the heart's electrical and muscular functions, rate, rhythm, and conduction (p. 122)."
+  },
+  {
+    "id": "c9_science_ch3_q173",
+    "qNum": 173,
+    "question": "Which imaging technique beams sound waves into the body and measures reflected return echoes to construct a shadow picture of structures beneath the skin?",
+    "options": [
+      "ECG",
+      "CT scan",
+      "MRI scan",
+      "Ultrasound"
+    ],
+    "answerIndex": 3,
+    "reason": "Ultrasound beams sound waves into the body and records return echoes to visualize structures beneath the skin (p. 123)."
+  },
+  {
+    "id": "c9_science_ch3_q174",
+    "qNum": 174,
+    "question": "What is the primary purpose of immunization (vaccination) given to children and adults at different stages of life?",
+    "options": [
+      "To take cross-sectional X-ray pictures of the sinuses",
+      "To measure body temperature and heart rate",
+      "To improve the immune system and prevent serious, life-threatening diseases such as polio, measles, and hepatitis",
+      "To replace lost blood plasma after accidents"
+    ],
+    "answerIndex": 2,
+    "reason": "Immunization (vaccination) improves the immune system to prevent fatal diseases like polio, measles, and hepatitis (p. 123)."
+  },
+  {
+    "id": "c9_science_ch3_q175",
+    "qNum": 175,
+    "question": "Among primitive peoples who believed illness was caused by gods, spirits, and magic, what was the main purpose of diagnosis?",
+    "options": [
+      "To measure electrical conduction patterns of the heart",
+      "To determine the offense committed and the person or spirit administering the punishment",
+      "To count red blood cells per cubic millimeter",
+      "To culture bacteria in a clinical laboratory"
+    ],
+    "answerIndex": 1,
+    "reason": "Primitive diagnosis sought to determine the offense committed and the person or spirit administering punishment (p. 120)."
+  },
+  {
+    "id": "c9_science_ch3_q176",
+    "qNum": 176,
+    "question": "In primitive surgery, what was the main reason amputations (cutting off limbs) appear to have been performed?",
+    "options": [
+      "They seem to have been mainly related to religious or cultural practices",
+      "To improve blood plasma volume",
+      "To treat common colds and coughs",
+      "To inject smallpox vaccines"
+    ],
+    "answerIndex": 0,
+    "reason": "Although amputations were performed in primitive times, they seem to have been mainly related to religious or cultural practices (p. 120)."
+  },
+  {
+    "id": "c9_science_ch3_q177",
+    "qNum": 177,
+    "question": "Which two diagnostic instruments — for measuring temperature and heart rate — were not in widespread use until the end of the 19th century?",
+    "options": [
+      "CT scanner and MRI machine",
+      "ECG machine and ultrasound probe",
+      "Microscope and tourniquet",
+      "Thermometer and stethoscope"
+    ],
+    "answerIndex": 3,
+    "reason": "The thermometer (temperature) and stethoscope (heart rate) were not in widespread use until the end of the 19th century (p. 121)."
+  },
+  {
+    "id": "c9_science_ch3_q178",
+    "qNum": 178,
+    "question": "What two crucial microscopic discoveries did the microscope reveal in medicine?",
+    "options": [
+      "Humors and evil spirits",
+      "Blood clotting factors and DNA codons",
+      "The cellular structure of human tissue and the organisms that cause disease",
+      "Radio waves and magnetic fields"
+    ],
+    "answerIndex": 2,
+    "reason": "The microscope revealed both the cellular structure of human tissue and the microorganisms that cause disease (p. 121)."
+  },
+  {
+    "id": "c9_science_ch3_q179",
+    "qNum": 179,
+    "question": "What is a medical doctor who specializes in interpreting images of the inside of the body (such as CT scans) called?",
+    "options": [
+      "Cardiologist",
+      "Radiologist",
+      "Dermatophyte",
+      "Pharmacist"
+    ],
+    "answerIndex": 1,
+    "reason": "A radiologist is a medical doctor who specializes in images of the body, such as CT scans (p. 122)."
+  },
+  {
+    "id": "c9_science_ch3_q180",
+    "qNum": 180,
+    "question": "Which body regions are CT scans frequently used to evaluate?",
+    "options": [
+      "Brain, neck, spine, chest, abdomen, pelvis, and sinuses",
+      "Only fingernails and hair follicles",
+      "Only teeth enamel and gums",
+      "Only blood plasma sugar levels"
+    ],
+    "answerIndex": 0,
+    "reason": "CT scans are frequently used to evaluate the brain, neck, spine, chest, abdomen, pelvis, and sinuses (p. 122)."
+  }
+]
